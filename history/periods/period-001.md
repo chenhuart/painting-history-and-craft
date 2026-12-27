@@ -44,6 +44,11 @@ works:
 - nebamun-fowling-in-the-marshes-1350bce
 - minoan-bull-leaping-fresco-1450bce
 - exekias-achilles-ajax-amphora-540bce
+- chauvet-cave-horses-31000bce
+- bhimbetka-rock-painting-7000bce
+- tassili-najjer-cattle-4000bce
+- ubirr-rock-art-5000bce
+- ishtar-gate-babylon-575bce
 hero_caption_zh: 拉斯科洞窟壁画，约前 17000 年。
 hero_caption_en: Lascaux Cave paintings, c. 17000 BCE.
 ---

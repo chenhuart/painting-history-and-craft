@@ -47,6 +47,14 @@ works:
 - gu-kaizhi-admonitions-scroll-400
 - buddha-in-the-preaching-attitude-618
 - shakyamuni-triad-buddha-attended-by-manjushri-and-samantabhadr-850
+- sigiriya-frescoes-480ce
+- bagh-caves-rang-mahal-550ce
+- mogao-cave257-nine-colored-deer-550ce
+- dunhuang-cave272-devas-430ce
+- rabula-gospels-crucifixion-586ce
+- utrecht-psalter-folio173-825ce
+- justinian-mosaic-san-vitale-547ce
+- bonampak-mural-790ce
 hero_caption_zh: 阿旃陀第一窟莲花手菩萨壁画，约 5 世纪。
 hero_caption_en: Bodhisattva Padmapani, Ajanta Cave 1, c. 5th century CE.
 ---

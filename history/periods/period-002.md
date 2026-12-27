@@ -44,6 +44,11 @@ works:
 - villa-of-livia-garden-fresco-20bce
 - terentius-neo-portrait-50ce
 - fayum-mummy-portrait-young-woman-170ce
+- tomb-of-leopards-tarquinia-470bce
+- tomb-of-diver-470bce
+- san-bartolo-mural-200bce
+- han-tomb-brick-henan-100ce
+- roman-fresco-london-goat-80ce
 hero_caption_zh: 利维娅别墅花园壁画，约前 30—前 20 年。
 hero_caption_en: Garden fresco from the Villa of Livia, c. 30–20 BCE.
 ---

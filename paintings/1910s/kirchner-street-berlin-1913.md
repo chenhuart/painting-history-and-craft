@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1910s/kirchner-street-berlin-1913-6d5a48f5.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/kirchner-street-berlin-1913-6d5a48f5.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner,_1913,_Street,_Berlin,_oil_on_canvas,_120.6_x_91.1_cm,_MoMA.jpg
 image_sha256: 2b9aaf4dd5c2a6cc93cd9aed79c284deba151b74f5c479a404fa1cbf4ac2510c
 image_width: 1200
@@ -87,7 +87,7 @@ note: |-
   基尔希纳将城市的刺激、速度和不安转化为视觉张力。表现主义并不在意街道是否正确，它在意的是城市在身体中产生的震动。这张画是柏林作为现代都市的神经图。1913 年的柏林是德意志帝国的首都，街头的时尚与不安在基尔希纳笔下同时成立。
 ---
 
-![《柏林街景》](https://20century.chenhua.net/paintings/1910s/kirchner-street-berlin-1913-6d5a48f5.jpg)
+![《柏林街景》](https://paint20c.chenhua.net/paintings/1910s/kirchner-street-berlin-1913-6d5a48f5.jpg)
 
 恩斯特·路德维希·基尔希纳 1913 年的布面油画，121.3 × 91.1 厘米，题为《柏林街景》，纽约现代艺术博物馆藏，属公有领域。
 

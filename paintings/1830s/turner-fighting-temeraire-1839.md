@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg
+image: https://paint19c.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AThe_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg
 image_sha256: 3e2e825eca2cce815af455554d5529f8c84bc631d6c99361be870c2a4651939d
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   补充：画面中风帆战列舰被拖船拉走，夕阳与光秃桅杆构成主体；观看时先找拖船的位置，再看船体的倾斜。
 ---
 
-![《被拖去解体的无畏号》](https://19century.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg)
+![《被拖去解体的无畏号》](https://paint19c.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg)
 
 一幅1839年的布面油画：《被拖去解体的无畏号》——风帆战列舰在夕阳里被拖船拉走，桅杆光秃，船体沉默。记录署名约瑟夫·马洛德·威廉·特纳——英国浪漫主义大师——现藏伦敦国家美术馆，画幅91×122厘米，公有领域。
 

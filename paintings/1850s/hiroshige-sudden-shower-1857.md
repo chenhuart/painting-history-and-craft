@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Hiroshige,_Sudden_shower_over_Shin-%C5%8Chashi_bridge_and_Atake,_1857.jpg
 image_sha256: d81b322ba716a3652e01eb5543dc6ac89c3366dacd1f1ded6f20ba39d8cff062
 image_width: 1056
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找留白：雨丝处反而空出来，衬得云更黑、人更急；再看伞被风掀翻的角度与桥身的斜线——广重的雨不是画出来的，是感觉出来的，人物倾斜的方向就是风向。
 ---
 
-![《大桥骤雨》](https://19century.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg)
+![《大桥骤雨》](https://paint19c.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg)
 
 一幅1857年的木版画：《大桥骤雨》——江户大桥（今日本桥）上暴雨突至，行人奔跑躲藏，桥下船只急转。记录署名歌川广重（1797–1858）——江户后期浮世绘师、《名所江户百景》作者——版画多版，多馆均有收藏，画幅36.6×24.4厘米，公有领域。
 

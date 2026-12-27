@@ -47,7 +47,7 @@ title_original: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Ki
 title_en: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)"
 creator_en: Kamisaka Sekka
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1900s/kamisaka-chrysanthemum-boy-1909-a420ee9f.jpg"
+image: "https://paint20c.chenhua.net/paintings/1900s/kamisaka-chrysanthemum-boy-1909-a420ee9f.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1989.85.20/1989.85.20_print.jpg"
 image_sha256: a7045f9212bfcfd5208008c3a089f934090524d1de720b8b5540087c277da28b
 image_width: 1600

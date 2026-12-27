@@ -47,7 +47,7 @@ title_original: Calavera de la Catrina (Skull of the Female Dandy)
 title_en: Calavera de la Catrina (Skull of the Female Dandy)
 creator_en: José Guadalupe Posada
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/posada-calavera-catrina-1910-9435d657.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/posada-calavera-catrina-1910-9435d657.jpg"
 source_image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Posada2.Catrina.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 image_sha256: 03ace892a155fa7273138d785ab1153ed84921b866dfbeb1e6a8ab84417374ed
 image_width: 956

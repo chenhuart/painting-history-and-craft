@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AAivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg
 image_sha256: 1e0c8632e5a8536cf5ecab477a6b52bcce99e6dfa3109e0a15d372407bc7d2e7
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先分清浪：浪峰、浪谷与船的位置各有光——他的海面光来自天与水的反射；再看幸存者抓住什么，那块漂浮的船板就是全画的支点。
 ---
 
-![《九级浪》](https://19century.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg)
+![《九级浪》](https://paint19c.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg)
 
 一幅1850年的布面油画：《九级浪》——风暴海面上，倾覆的船体与漂浮的幸存者在浪里起伏。记录署名伊凡·艾瓦佐夫斯基（1817–1900）——俄亚美尼亚裔海景画家，一生留下六千余件海景——现藏圣彼得堡俄罗斯博物馆，画幅221×332厘米，公有领域。
 

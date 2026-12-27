@@ -74,7 +74,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1880s/auto-ba3dba36-9cc30217.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/auto-ba3dba36-9cc30217.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Giovanni_Battista_Castagneto_-_Porto_do_Rio_de_Janeiro_%282%29.jpg/960px-Giovanni_Battista_Castagneto_-_Porto_do_Rio_de_Janeiro_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1db40d6a7d1b38a5222defa5bf3715f03b8e2a51d2ae13e3bd20518cdc6a3691
 image_width: 960
@@ -94,7 +94,7 @@ note: |-
   看这幅画先找水面与船只：港口场景是水上的船，倒影是关键；再看岸线与建筑——港口景观的深度由水到岸的层次叠加而成，数一数帆影有几重。
 ---
 
-![Giovanni Battista Castagneto - Porto do Rio de Janeiro (2)](https://19century.chenhua.net/paintings/1880s/auto-ba3dba36-9cc30217.jpg)
+![Giovanni Battista Castagneto - Porto do Rio de Janeiro (2)](https://paint19c.chenhua.net/paintings/1880s/auto-ba3dba36-9cc30217.jpg)
 
 一幅约1884年的油画：《里约热内卢港（第二幅）》。记录署名 Giovanni Battista Castagneto（乔瓦尼·巴蒂斯塔·卡斯塔涅托）——在巴西活动的意大利裔画家，印象主义倾向——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
 

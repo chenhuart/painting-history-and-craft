@@ -47,7 +47,7 @@ title_original: The Brook
 title_en: The Brook
 creator_en: Paul Cezanne
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1890s/cezanne-the-brook-1898-75f68b25.jpg"
+image: "https://paint19c.chenhua.net/paintings/1890s/cezanne-the-brook-1898-75f68b25.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg"
 image_sha256: fa6f021629769df1c33a6e7649d16c5f525554d80225532b44d4399a8b1046e2
 image_width: 1600

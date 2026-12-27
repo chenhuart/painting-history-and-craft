@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1860s/manet-olympia-1863-79c369d7.jpg
+image: https://paint19c.chenhua.net/paintings/1860s/manet-olympia-1863-79c369d7.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AEdouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
 image_sha256: e912ae9019af993c44b17c7c0fdac130bb0bc863bb5e40ca5704942662b6dc4f
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先迎上那道目光：她的眼睛不躲，平涂的光不塑造身体——立体感被压平成剪纸；再看女侍手中的卡片，那是小费的记录，交易被画得明白无误。
 ---
 
-![《奥林匹亚》](https://19century.chenhua.net/paintings/1860s/manet-olympia-1863-79c369d7.jpg)
+![《奥林匹亚》](https://paint19c.chenhua.net/paintings/1860s/manet-olympia-1863-79c369d7.jpg)
 
 一幅1863年的布面油画：《奥林匹亚》——裸女斜倚床上直视观者，黑人女侍上前献花，背景男影模糊。记录署名爱德华·马奈——法国现代绘画的起点人物——现藏巴黎奥赛博物馆，画幅130×190厘米，公有领域。
 

@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: Gift of George P. Bradley
 credit_line_en: Gift of George P. Bradley
 dimensions_note: 馆藏著录尺寸
-image: https://19century.chenhua.net/paintings/1880s/wenban-railroad-station-1883-aed39f7a.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/wenban-railroad-station-1883-aed39f7a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1920.154/1920.154_print.jpg
 image_sha256: aed39f7a833d8dc1151e457ac477e0f473ed7c8e6071b67466c7746d3bd48a5a
 image_width: 1600

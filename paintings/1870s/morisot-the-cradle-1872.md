@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3ABerthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg
 image_sha256: 5b2c2571f34029849ef4b20e706fc5bc7b81764308157ac1f5d2cac48c4ff3c6
 image_width: 1313
@@ -85,7 +85,7 @@ note: |-
   看这幅画先压低声音看：摇篮题材的小尺度要求安静的注视，画幅越小，观看越要放轻；再看母亲的手离摇篮边缘尚有距离——触碰被暗示而不被画出，温柔就留在这段空隙里；最后看婴儿的睡颜如何用几笔白与粉铺出来——印象派的温柔，是笔触的温柔。
 ---
 
-![《摇篮》](https://19century.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg)
+![《摇篮》](https://paint19c.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg)
 
 一幅1872年的布面油画：《摇篮》——婴儿睡在摇篮里，母亲在旁守看，画面安静。记录署名贝尔特·莫里索（1841–1895）——法国印象派女画家，以亲密的家庭场景著称，也是印象派群体中唯一的女性创始成员——现藏巴黎奥赛博物馆，画幅56×46厘米，公有领域。
 

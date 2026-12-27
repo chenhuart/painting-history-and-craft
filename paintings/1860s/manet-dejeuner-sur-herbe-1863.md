@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg
+image: https://paint19c.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3A%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe%2C_1863.jpg
 image_sha256: 25a840ec69b5775747cc43cabb5ce946fd3b397427a81a3a65055e2a67db479f
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找那道目光：裸女的眼睛直接对着画外——模特不是女神，是女人；再看前景沐浴者与中景野餐的关系，纵深被压成一个平面舞台，透视让位给了观看。
 ---
 
-![《草地上的午餐》](https://19century.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg)
+![《草地上的午餐》](https://paint19c.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg)
 
 一幅1863年的布面油画：《草地上的午餐》——两名衣冠楚楚的男子与一名裸女坐在郊外草地上，前景另有一名裸女在水边沐浴。记录署名爱德华·马奈（1832–1883）——法国从现实主义走向现代主义的关键人物——现藏巴黎奥赛博物馆，画幅207×265厘米，公有领域。
 

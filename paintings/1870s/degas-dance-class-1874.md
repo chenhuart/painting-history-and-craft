@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1870s/degas-dance-class-1874-4d4cc1f3.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/degas-dance-class-1874-4d4cc1f3.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AEdgar_Degas_-_La_Classe_de_danse.jpg
 image_sha256: f206f849172c4c2e904f4ece6d002bed9d389694a8bdf8d3e2e9bc5dffdc53ff
 image_width: 1394
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找角落里那两位观众：他们坐在边缘看着教室，观者的位置被画进了画面；再看教师扶住学生腰际的手——权力画在触碰里，整间教室的秩序就靠这只手维持。
 ---
 
-![《舞蹈课》](https://19century.chenhua.net/paintings/1870s/degas-dance-class-1874-4d4cc1f3.jpg)
+![《舞蹈课》](https://paint19c.chenhua.net/paintings/1870s/degas-dance-class-1874-4d4cc1f3.jpg)
 
 一幅1873–1876年的布面油画：《舞蹈课》——芭蕾舞教室里，教师扶着学生练功，舞伎们各就各位，画面一角还坐着两位观众。记录署名埃德加·德加（1834–1917）——法国印象派画家，以舞蹈题材与浴女系列著称——现藏巴黎奥赛博物馆，画幅85×75厘米，公有领域。
 

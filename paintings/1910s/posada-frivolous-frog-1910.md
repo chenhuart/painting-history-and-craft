@@ -47,7 +47,7 @@ title_original: The Frivolous Frog
 title_en: The Frivolous Frog
 creator_en: José Guadalupe Posada
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/posada-frivolous-frog-1910-4c843780.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/posada-frivolous-frog-1910-4c843780.jpg"
 source_image: "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Frivolous_Frog_by_Jos%C3%A9_Guadalupe_Posada%2C_woodcut%2C_Honolulu_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 image_sha256: 4716cd8649b726961ebe7940f7f632cce3de12eb04c8c4478590dca372620ccc
 image_width: 1280

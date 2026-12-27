@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji
 title_en: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1830s/hokusai-south-wind-clear-sky-1831-cfcc5c5b.jpg"
+image: "https://paint19c.chenhua.net/paintings/1830s/hokusai-south-wind-clear-sky-1831-cfcc5c5b.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_print.jpg"
 image_sha256: 3078bf2ed89de95c33744ca7bba9f0da4a5b01eefd1d7a877728f0e1a42a8f34
 image_width: 1600

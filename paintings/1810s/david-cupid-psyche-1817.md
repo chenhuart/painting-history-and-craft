@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Cupid and Psyche
 title_en: Cupid and Psyche
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1810s/david-cupid-psyche-1817-97db4173.jpg"
+image: "https://paint19c.chenhua.net/paintings/1810s/david-cupid-psyche-1817-97db4173.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_print.jpg"
 image_sha256: b3ac03fd023e2b1818c6a56e7059e899dd8be0e8d1e989283df73a0188759564
 image_width: 1600

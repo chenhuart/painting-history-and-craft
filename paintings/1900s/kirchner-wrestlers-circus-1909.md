@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Wrestlers in a Circus
 title_en: Wrestlers in a Circus
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1900s/kirchner-wrestlers-circus-1909-7f1d5aac.jpg"
+image: "https://paint20c.chenhua.net/paintings/1900s/kirchner-wrestlers-circus-1909-7f1d5aac.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_print.jpg"
 image_sha256: 6e7504695ebd15f78bd0e21771ec04c521fe997284d1c6933bf148a0b32d5cb2
 image_width: 1600

@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AEdvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg
 image_sha256: 661859b4b639ebea865d66ab1ca8e5475850ed079aaa5c64bf25196e16959bea
 image_width: 1289
@@ -87,7 +87,7 @@ note: |-
   此件与挪威国家博物馆藏的粉彩版本是同一主题的不同印痕，两者相隔数月，媒材之差即心态之差。在蒙克的作品系谱里，《呐喊》从私人日记变成公共图像，而每一个版本都是一次重新叙述。
 ---
 
-![《呐喊》](https://19century.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg)
+![《呐喊》](https://paint19c.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg)
 
 蒙克 1893 年的作品，媒材著录为蛋彩与油彩、纸板，91 × 73.5 厘米，题为《呐喊》，藏奥斯陆挪威国家美术馆，属公有领域。
 

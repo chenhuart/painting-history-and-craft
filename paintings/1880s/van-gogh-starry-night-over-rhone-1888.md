@@ -67,7 +67,7 @@ audit:
   reason: 公版名作；为修正旧记录图像与著录不一致，按奥赛博物馆与源站重新入库
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
 image_sha256: 1b0c759e519cc136a467630290918c07bb858c14e27fb7b2158f219e298c1169
 image_width: 1600

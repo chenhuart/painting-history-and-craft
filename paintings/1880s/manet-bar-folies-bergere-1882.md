@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/manet-bar-folies-bergere-1882-4397cb99.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/manet-bar-folies-bergere-1882-4397cb99.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3A%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg
 image_sha256: 2d3f905a2e4f0fa5ac151b7367d153cb87d77e0d2fe6843408ab95d63fcfe0ec
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   1882年马奈画下女神游乐厅的吧台：镜面反射成了主题本身——女侍的正面与舞厅的背面被玻璃折叠；电光与酒瓶构成现代室内。此画是马奈绝笔之一，次年他便去世；镜面把画面与观众也折叠了进去——你看画时也在镜中。看这幅画先找那面镜子：镜面把舞厅折叠进画面，现实与倒影难分；再看吧台顶——一杯啤酒是唯一的平物体，其余全在光里；最后问一句：镜中是否有你？马奈的答案是肯定的。
 ---
 
-![《女神游乐厅的吧台》](https://19century.chenhua.net/paintings/1880s/manet-bar-folies-bergere-1882-4397cb99.jpg)
+![《女神游乐厅的吧台》](https://paint19c.chenhua.net/paintings/1880s/manet-bar-folies-bergere-1882-4397cb99.jpg)
 
 一幅1882年的布面油画：《女神游乐厅的吧台》——女侍立于大理石吧台后，身后镜面映出整个舞厅，宾客与灯光在镜中折叠。记录署名爱德华·马奈（1832–1883）——法国现实主义向现代主义过渡的关键人物，此幅为他绝笔之一——现藏伦敦考陶尔德美术馆，画幅96×130厘米，公有领域。
 

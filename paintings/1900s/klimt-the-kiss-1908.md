@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1900s/klimt-the-kiss-1908-19170a76.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/klimt-the-kiss-1908-19170a76.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AThe_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
 image_sha256: 42a95655501402d8080b67ebddd29f4119731043c05ea1d2faf5fdd45815ce8e
 image_width: 1594
@@ -87,7 +87,7 @@ note: |-
   在“人物与自我”的线索里，《吻》把爱情画成仪式：不是瞬间的激情，而是被金箔封存的永恒。它也是新艺术运动最为人熟知的图像之一。《吻》的原题即《吻》，与《贝多芬横幅》《茱迪斯》同属美景宫收藏的金色组画。
 ---
 
-![《吻》](https://20century.chenhua.net/paintings/1900s/klimt-the-kiss-1908-19170a76.jpg)
+![《吻》](https://paint20c.chenhua.net/paintings/1900s/klimt-the-kiss-1908-19170a76.jpg)
 
 古斯塔夫·克里姆特 1907 至 1908 年的布面油画，180 × 180 厘米，题为《吻》，维也纳美景宫美术馆藏，属公有领域。
 

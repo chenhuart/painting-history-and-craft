@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg
+image: https://paint19c.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg
 image_sha256: 446e97d2a6841d6d6315265371aa67a9ff28574624a1e9a8aa01d657686edb99
 image_width: 871
@@ -85,7 +85,7 @@ note: |-
   看这幅画先看那只举到画面外的手：它几乎要伸出画框——黑暗里的暴力需要一个出口；再看父亲的眼睛，白多黑少，疯与醒的界线就画在那里。
 ---
 
-![《农神吞噬其子》](https://19century.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg)
+![《农神吞噬其子》](https://paint19c.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg)
 
 一幅1819–1823年间的油画：《农神吞噬其子》——罗马农神萨图尔努斯咬着自己儿子的头，眼白翻起，四肢在黑暗中挣动。记录署名弗朗西斯科·戈雅——此时已进入他在马德里郊外「欢愉之屋」创作的黑色绘画时期——现藏马德里普拉多博物馆，1820年前后转绘于布面，画幅143.5×81.4厘米，公有领域。
 

@@ -75,7 +75,7 @@ classification: 开放许可策展
 credit_line: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 credit_line_en: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 dimensions_note: dimensions not stated
-image: https://20century.chenhua.net/paintings/1990s/heijnsbroek-sun-1990-f0356097.jpg
+image: https://paint20c.chenhua.net/paintings/1990s/heijnsbroek-sun-1990-f0356097.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/16/%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas%2C_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek%2C_free_image_of_art_in_high_resolutions.jpg
 image_sha256: f03560972e516fadb1155edd00f16d6100ada2e2ce3f05fada2cb36cc0868ca5
 image_width: 1600

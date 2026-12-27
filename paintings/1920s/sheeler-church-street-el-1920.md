@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: Mr. and Mrs. William H. Marlatt Fund
 credit_line_en: Mr. and Mrs. William H. Marlatt Fund
 dimensions_note: 馆藏著录尺寸
-image: https://20century.chenhua.net/paintings/1920s/sheeler-church-street-el-1920-da55ccc9.jpg
+image: https://paint20c.chenhua.net/paintings/1920s/sheeler-church-street-el-1920-da55ccc9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1977.43/1977.43_print.jpg
 image_sha256: da55ccc9b475205724c981e952e550e36e05ff5af75f4e2b71cb0460d14841a1
 image_width: 1600

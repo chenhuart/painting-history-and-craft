@@ -75,7 +75,7 @@ classification: 开放许可策展
 credit_line: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 credit_line_en: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 dimensions_note: c. 66 × 50 cm
-image: https://20century.chenhua.net/paintings/1980s/heijnsbroek-sunday-1987-515b68df.jpg
+image: https://paint20c.chenhua.net/paintings/1980s/heijnsbroek-sunday-1987-515b68df.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/1987_-_A_Sunday_afternoon_-_acrylic_painting_on_canvas_by_artist_Fons_Heijnsbroek.tif
 image_sha256: 515b68df364d8e9a6dd4e35036d54a776ebe242686a51353eb9b5bb6c6896ac3
 image_width: 1387

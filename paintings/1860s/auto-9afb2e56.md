@@ -78,7 +78,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1860s/auto-9afb2e56-1001ca46.jpg
+image: https://paint19c.chenhua.net/paintings/1860s/auto-9afb2e56-1001ca46.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Portrait_of_an_old_woman_LACMA_83.1.1354c.jpg/960px-Portrait_of_an_old_woman_LACMA_83.1.1354c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 14069b334d50b32fc4b6cbd25174cf1c5c43a9d60c3390c20e1aa0bff26ea866
 image_width: 960
@@ -96,7 +96,7 @@ note: |-
   看这幅版画先找脸：老妇的皱纹如何用线与色调分层——莱布尔的版画不回避皮肤；再看头巾与衣领，那是身份的坐标。
 ---
 
-![《女史箴图》](https://19century.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
+![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
 
 一幅约1865年的版画：《老妇肖像》。记录署名 Wilhelm Leibl（威廉·莱布尔，1844–1900）——德国现实主义画家，以农民与市民肖像著称——现藏洛杉矶郡立美术馆，版画；源站未著录尺寸与画面细节，公有领域，此条依字段与题材通例收敛为档案卡正文。
 

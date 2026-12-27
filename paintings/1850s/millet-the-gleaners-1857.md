@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AJean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg
 image_sha256: b1ec5aa7be3b03891bd8305a2a0b99e5ba5176378bc2440c34ba3336e003ac8b
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先看三个背影：她们占满画面下半，弯腰的动作重复成节奏，像一组雕刻；再看背景——满载的马车与监督的人站在高处，拾穗者离他们只有几步，这几步就是米勒的全部立场。
 ---
 
-![《拾穗者》](https://19century.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg)
+![《拾穗者》](https://paint19c.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg)
 
 一幅1857年的布面油画：《拾穗者》——三名农妇在收割后的麦田里弯腰拾取遗穗，背景是满载的马车与监工。记录署名让-弗朗索瓦·米勒——巴比松画派代表、法国农民题材的定名人——现藏巴黎奥赛博物馆，画幅83.5×110厘米，公有领域。
 

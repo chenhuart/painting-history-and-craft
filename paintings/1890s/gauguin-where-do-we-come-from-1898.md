@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3APaul_Gauguin_-_D%27ou_venons-nous.jpg
 image_sha256: 7e1e09cd6519fffc0f5419fde90e908bded30c84d1fd0bf0d4ff151aa89bcf44
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   高更于 1897 年在塔希提完成此画，那时他已贫病交加。题目借自他的疑问，答案留给画面：出生、生活、死亡，是任何人都要读完的一幅画。
 ---
 
-![《我们从何处来？我们是谁？我们向何处去？》](https://19century.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg)
+![《我们从何处来？我们是谁？我们向何处去？》](https://paint19c.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg)
 
 高更 1897 至 1898 年的布面油画，139.1 × 374.6 厘米，波士顿美术馆藏，属公有领域。全题是《我们从何处来？我们是谁？我们向何处去？》，是他在塔希提岛完成的巨幅三联式作品。
 

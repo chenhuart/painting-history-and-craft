@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AComposition_VII_-_Wassily_Kandinsky%2C_GAC.jpg
 image_sha256: c5be5eea6a90aba9300497360a1ba2f55be76cc84184f2ff31625c0b553a0cc1
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   康定斯基把绘画比作音乐：不是描述世界，而是直接作用于感情。在抽象艺术的历史里，《构成第七号》常被当作第一张“纯音乐”的画。
 ---
 
-![《构成第七号》](https://20century.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg)
+![《构成第七号》](https://paint20c.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg)
 
 瓦西里·康定斯基 1913 年的布面油画，200.5 × 302 厘米，题为《构成第七号》，莫斯科特列季亚科夫画廊藏，属公有领域。
 

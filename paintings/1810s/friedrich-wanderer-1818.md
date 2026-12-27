@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg
+image: https://paint19c.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3ACaspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
 image_sha256: 1c74b4128db1ce061b156ab3b9684f5f594c1c507fcbaf5cb1a33f916b7cb594
 image_width: 1247
@@ -85,7 +85,7 @@ note: |-
   看这幅画先走一遍层次：近景的岩、中景的树与雾、远景的山尖，三层之间只隔着云；再想那个背影——他站的地方，正是你此刻站的地方。
 ---
 
-![《雾海上的漫游者》](https://19century.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg)
+![《雾海上的漫游者》](https://paint19c.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg)
 
 一幅约1818年的布面油画：《雾海上的漫游者》——黑衣男子背对观者，立于嶙峋岩顶，俯瞰漫过群山的云海。记录署名卡斯帕·大卫·弗里德里希——德国浪漫主义风景画的奠基者——现藏汉堡汉堡美术馆，画幅94.8×74.8厘米，公有领域。
 

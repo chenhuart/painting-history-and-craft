@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1870s/monet-impression-sunrise-1872-c561a581.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/monet-impression-sunrise-1872-c561a581.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AMonet_-_Impression%2C_Sunrise.jpg
 image_sha256: d51e82903db719f2f1bb5a57dac707272494efed012668eac8146e3adf44e528
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找那轮橙红的太阳：它是全画唯一清晰的形状，其余都在雾里化着；再看水面那道倒影的光柱——太阳把路画在海面上，光才是主角，港口只是布景；最后退远一步，问自己是否还记得船的样子——记不住，就对了。
 ---
 
-![《印象·日出》](https://19century.chenhua.net/paintings/1870s/monet-impression-sunrise-1872-c561a581.jpg)
+![《印象·日出》](https://paint19c.chenhua.net/paintings/1870s/monet-impression-sunrise-1872-c561a581.jpg)
 
 一幅1872年的布面油画：《印象·日出》——勒阿弗尔港的晨雾里，橙色太阳悬在水天之间，几条船影浮在灰蓝的水面。记录署名克劳德·莫奈——法国印象派领袖——现藏巴黎马蒙丹莫奈美术馆，画幅48×63厘米，公有领域。
 

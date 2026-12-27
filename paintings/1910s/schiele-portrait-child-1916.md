@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Portrait of a Child (Anton Peschka Jr.)
 title_en: Portrait of a Child (Anton Peschka Jr.)
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/schiele-portrait-child-1916-130fc5a1.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/schiele-portrait-child-1916-130fc5a1.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1964.285/1964.285_print.jpg"
 image_sha256: 34beb96ffd18c0299aca14b48c984330fbba8df279e6d5d202b9a286cdf4cdfe
 image_width: 1042

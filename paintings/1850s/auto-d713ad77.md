@@ -75,7 +75,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Classroom_19th_century_English_School.jpg/960px-Classroom_19th_century_English_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a76209f91047ef7cadbada737fa00534ad1a22a91757e1ce3880413209e42fd6
 image_width: 960
@@ -93,7 +93,7 @@ note: |-
   看这幅画先排座位：座位的疏密与高低说明课堂秩序；再看光线从哪扇窗进来——风俗画的窗总是叙事的方向，光落在谁身上，谁就是主角。
 ---
 
-![Classroom 19th century English School](https://19century.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg)
+![Classroom 19th century English School](https://paint19c.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg)
 
 一幅约1850年的油画：《教室》（Classroom），十九世纪英国画派的风俗画。记录作者不详（源站未著录），现藏处与尺寸均未著录，公有领域；源站著录未附画面细节，此条依字段与题材通例收敛为档案卡正文。
 

@@ -47,7 +47,7 @@ title_original: Still-life
 title_en: Still-life
 creator_en: Frans Oerder
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1900s/oerder-still-life-1900-5ef5a3fd.jpg"
+image: "https://paint20c.chenhua.net/paintings/1900s/oerder-still-life-1900-5ef5a3fd.jpg"
 source_image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 image_sha256: 3790c58c9e66700acd4de865f97bf7060a9e2c16cd4736c45b14786b8e3eb186
 image_width: 1280

@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1890s/pissarro-boulevard-montmartre-night-1897-0832eeb6.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/pissarro-boulevard-montmartre-night-1897-0832eeb6.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3ACamille_Pissarro%2C_The_Boulevard_Montmartre_at_Night%2C_1897.jpg
 image_sha256: 9cd5e9db6099f73aaaa3f905edc19349d8535bd7cdcfb2ad72c16f0fe3dee415
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   毕沙罗不再画乡村风景，而是描绘现代城市的节奏与光影。印象派的“瞬间”变成了大都市的夜脉动，这张画是其中较早的一张。
 ---
 
-![《蒙马特大道·夜色》](https://19century.chenhua.net/paintings/1890s/pissarro-boulevard-montmartre-night-1897-0832eeb6.jpg)
+![《蒙马特大道·夜色》](https://paint19c.chenhua.net/paintings/1890s/pissarro-boulevard-montmartre-night-1897-0832eeb6.jpg)
 
 卡米耶·毕沙罗 1897 年的布面油画，53.3 × 64.8 厘米，题为《蒙马特大道·夜色》，藏伦敦国家美术馆，属公有领域。
 

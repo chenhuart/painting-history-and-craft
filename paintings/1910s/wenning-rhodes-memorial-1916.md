@@ -47,7 +47,7 @@ title_original: Rhodes Memorial
 title_en: Rhodes Memorial
 creator_en: Pieter Wenning
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/wenning-rhodes-memorial-1916-9c0b1c14.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/wenning-rhodes-memorial-1916-9c0b1c14.jpg"
 source_image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 image_sha256: 7f378a9424f81e8198f6b925a7797162f64ac6f7d40fde5273ca4030deebd41e
 image_width: 1280

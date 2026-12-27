@@ -74,7 +74,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Leo_Tolstoy_by_I.S.Kazakov_%281900%2C_Odessa%29.jpg/960px-Leo_Tolstoy_by_I.S.Kazakov_%281900%2C_Odessa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1fa96a1a65bebd4211bec82e173be440a268c9c2b3fe3a58c9987ef406120cda
 image_width: 960
@@ -96,7 +96,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，托尔斯泰肖像的记录价值大于美学价值：它保存的是一位作家在世纪之交的面貌，也是一代画家的观看方式。
 ---
 
-![Leo Tolstoy by I.S. Kazakov (1900, Odessa)](https://20century.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg)
+![Leo Tolstoy by I.S. Kazakov (1900, Odessa)](https://paint20c.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg)
 
 伊万·卡扎科夫约 1900 年的作品，题为《列夫·托尔斯泰肖像》，据记录作于 1900 年的敖德萨，归入现实主义传统，现藏信息未著录，图像属公有领域。
 

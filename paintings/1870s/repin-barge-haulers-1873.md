@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AIlya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg
 image_sha256: 64046753b2f99df3e855fdf979cb61e26425d6d20c50fe7aa8d94f90de223428
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先数那十一张脸：领头的长者在前，少年押尾——队列的斜线把视线拉进纵深；再看河岸的空旷，除了石头什么也没有，风景的贫瘠与劳作的尊严同框。
 ---
 
-![《伏尔加河上的纤夫》](https://19century.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg)
+![《伏尔加河上的纤夫》](https://paint19c.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg)
 
 一幅1870–1873年的布面油画：《伏尔加河上的纤夫》——十余名纤夫在河岸拉船，队列排成斜线，最前的领纤者与最后的少年各占一角。记录署名伊利亚·列宾（1844–1930）——俄罗斯现实主义画家、巡回展览画派核心——现藏圣彼得堡俄罗斯博物馆，画幅131.5×281厘米，公有领域。
 

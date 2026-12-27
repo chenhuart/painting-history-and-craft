@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg
+image: https://paint19c.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg
 image_sha256: fdec08cb8ef7ee7a9a019967d1b33b7c2a099bb298cdd35dfbd3152759accf54
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找富士山：它在浪与船之后，小得几乎被忽略——北斋的「巨浪」其实是背景里的山；再看浪尖那几只「爪」，白色的飞沫被刻成鹰爪状，暴力被画出了形状。
 ---
 
-![《神奈川冲浪里》](https://19century.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg)
+![《神奈川冲浪里》](https://paint19c.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg)
 
 一幅约1831年的木版画：《神奈川冲浪里》——巨浪如爪，三艘押送船在浪谷里挣扎，远处富士山低低地伏着。记录署名葛饰北斋（1760–1849）——江户后期浮世绘师、画狂老人——出自《富岳三十六景》系列，版画多版，多馆均有收藏，画幅25.7×37.9厘米，公有领域。
 

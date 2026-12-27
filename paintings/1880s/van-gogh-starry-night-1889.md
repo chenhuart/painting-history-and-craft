@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
 image_sha256: 1b0c759e519cc136a467630290918c07bb858c14e27fb7b2158f219e298c1169
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找星涡：星云涡卷的方向与柏树的焰状互相呼应；再看村庄的安静与天空的沸腾——一静一动，夜空就这样立起来；退后一步看整幅画的蓝与黄比例——夜空的蓝从不是黑的。
 ---
 
-![《星月夜》](https://19century.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg)
+![《星月夜》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg)
 
 一幅1889年的布面油画：《星月夜》——圣雷米疗养院窗外的夜空，涡卷的星云与明亮的月，柏树如火焰直上，村庄安静地卧在山谷。记录署名文森特·梵高——荷兰后印象主义画家，此幅作于圣雷米疗养院时期——现藏纽约现代艺术博物馆，画幅73.7×92.1厘米，公有领域。
 

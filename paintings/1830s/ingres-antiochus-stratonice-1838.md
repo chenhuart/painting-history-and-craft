@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Antiochus and Stratonice
 title_en: Antiochus and Stratonice
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1830s/ingres-antiochus-stratonice-1838-3ea18326.jpg"
+image: "https://paint19c.chenhua.net/paintings/1830s/ingres-antiochus-stratonice-1838-3ea18326.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg"
 image_sha256: 595b6dbebd8be9ab57c3bab0872d88467c9d5fdeadce417647ee042e7982928d
 image_width: 1600

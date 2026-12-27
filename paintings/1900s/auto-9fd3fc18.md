@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-9fd3fc18-e4dd26e8.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/auto-9fd3fc18-e4dd26e8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Anders_Zorn_-_Billy_Mason_1900_-_Museum_of_New_Zealand_1971-0012-48.jpg/960px-Anders_Zorn_-_Billy_Mason_1900_-_Museum_of_New_Zealand_1971-0012-48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f3ae1c439975cb35fba135c30524850caf896513f00638918340df62d6214615
 image_width: 960
@@ -95,7 +95,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，佐恩的肖像版画把普通人画得有尊严：不美化，也不贬低，只是一次认真的观看。佐恩的铜版与石版技术当时属欧洲一流，他的线能在黑白之间留出呼吸的空隙。
 ---
 
-![《女史箴图》](https://19century.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
+![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
 
 安德斯·佐恩约 1900 年的版画，题为 Billy Mason（比利·梅森），归入现实主义传统，现藏信息未著录，图像属公有领域。
 

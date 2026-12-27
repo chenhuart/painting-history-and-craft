@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1810s/goya-third-of-may-1814-ff222668.jpg
+image: https://paint19c.chenhua.net/paintings/1810s/goya-third-of-may-1814-ff222668.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AEl_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_%28cropped%29.jpg
 image_sha256: ba98100f176dac2dd923cecd841197430bfcbe0af0cfccb5da70522dab7d7ced
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   临这幅画先数光：中央那盏灯把画面劈成明暗两半——举臂的人被灯照着，行刑的排枪隐在暗处；再看跪地者的手，那是全画最无辜的一笔。
 ---
 
-![《1808年5月3日》](https://19century.chenhua.net/paintings/1810s/goya-third-of-may-1814-ff222668.jpg)
+![《1808年5月3日》](https://paint19c.chenhua.net/paintings/1810s/goya-third-of-may-1814-ff222668.jpg)
 
 一幅1814年的布面油画：《1808年5月3日》——拿破仑军队在马德里枪杀起义民众的夜景。记录署名弗朗西斯科·戈雅——西班牙宫廷画家、晚期转向黑暗题材的现实主义先驱——现藏马德里普拉多博物馆，画幅268×347厘米，公有领域。
 

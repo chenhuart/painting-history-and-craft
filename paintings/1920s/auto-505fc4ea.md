@@ -77,7 +77,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg
+image: https://paint20c.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ivan_%C5%BDabota_-_Portret_starca.jpg/960px-Ivan_%C5%BDabota_-_Portret_starca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d4aa0969e00da1d085908eaeff7cf98610e9a94ea7dc3b150a88ec583b50ed4b
 image_width: 960
@@ -98,7 +98,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，这张老人肖像的记录价值大于美学价值：它保存的是一个普通老人在世纪之交的面貌。1920 年的中欧经历战争与动荡，老人脸上的皱纹因此不只属于一个人，也属于一个时代。扎博塔的肖像以暗色为底，脸部的亮部集中在额头与颧骨，是东欧现实主义常见的手法。
 ---
 
-![Ivan Žabota - Portret starca](https://20century.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg)
+![Ivan Žabota - Portret starca](https://paint20c.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg)
 
 伊万·扎博塔约 1920 年的油画，题为《老人肖像》，归入现实主义传统，现藏信息未著录，图像属公有领域。
 

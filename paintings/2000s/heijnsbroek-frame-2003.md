@@ -75,7 +75,7 @@ classification: 开放许可策展
 credit_line: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 credit_line_en: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 dimensions_note: 按艺术家发布说明换算
-image: https://21century.chenhua.net/paintings/2000s/heijnsbroek-frame-2003-2b7ea1a6.jpg
+image: https://paint21c.chenhua.net/paintings/2000s/heijnsbroek-frame-2003-2b7ea1a6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0d/Abstract_gouache_painting_%27Frame%27_-_watercolor_art_on_paper_in_red%2C_purple_and_black_shapes%2C_made_in_2003_by_Dutch_artist_Fons_Heijnsbroek.tif
 image_sha256: 2b7ea1a6be6d15d6a9980bdc415f772aa510c472eddb3751dbd0c0d0269e5d2b
 image_width: 1600

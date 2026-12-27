@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: John L. Severance Fund
 credit_line_en: John L. Severance Fund
 dimensions_note: 馆藏著录尺寸
-image: https://19century.chenhua.net/paintings/1890s/pissarro-rue-saint-lazare-1897-26178677.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/pissarro-rue-saint-lazare-1897-26178677.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.80/1987.80_print.jpg
 image_sha256: 261786777515adb35517d4f2d82a07aa8fd228c2b11acfca1fc9924f7b56a94b
 image_width: 1046

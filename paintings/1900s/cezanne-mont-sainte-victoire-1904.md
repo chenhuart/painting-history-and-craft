@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1900s/cezanne-mont-sainte-victoire-1904-0629aae6.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/cezanne-mont-sainte-victoire-1904-0629aae6.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AMontagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg
 image_sha256: a0041c57db2fe627c56c057f0ae2b6e269ed3b05b7fcfe9f5b2c2745b1808106
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   塞尚同一个景色画了几十次，不是为了记录风景，而是为了找到结构。他把绘画从“看到的东西”转向“视觉如何被组织”，这是立体主义将要采纳的一步。圣维克多山因此不是一座山，而是塞尚反复校准的坐标系。
 ---
 
-![《圣维克多山》](https://20century.chenhua.net/paintings/1900s/cezanne-mont-sainte-victoire-1904-0629aae6.jpg)
+![《圣维克多山》](https://paint20c.chenhua.net/paintings/1900s/cezanne-mont-sainte-victoire-1904-0629aae6.jpg)
 
 塞尚 1902 至 1904 年的布面油画，65.4 × 81.3 厘米，题为《圣维克多山》，费城艺术博物馆藏，属公有领域。
 

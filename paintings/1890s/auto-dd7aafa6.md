@@ -75,7 +75,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1890s/auto-dd7aafa6-62bb30be.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/auto-dd7aafa6-62bb30be.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Marius_Bauer.%27A_Street_in_Cairo%27.Etching_on_paper%2C28.5cm_%D1%85_23.1cm.jpg/960px-Marius_Bauer.%27A_Street_in_Cairo%27.Etching_on_paper%2C28.5cm_%D1%85_23.1cm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 86499f018cf045ba49d9ced2b01be98878c2b2dd52a022a9e9aa3ee73dabcb76
 image_width: 960
@@ -97,7 +97,7 @@ note: |-
   此件记录未提供进一步著录，观看以画面本身为准。在“城市与日常”的街巷线索里，开罗街景是 19 世纪末欧洲读者想象东方城市的主要图像之一，它记录的不只是街道，也是一种观看方式。
 ---
 
-![《女史箴图》](https://19century.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
+![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
 
 一幅约 1890 年的蚀刻版画，原题 A Street in Cairo（开罗街景），作者是荷兰艺术家马里乌斯·鲍尔，馆藏分类将其归入象征主义。记录未著录尺寸与馆藏，图像由维基共享资源提供，属公有领域。
 

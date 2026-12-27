@@ -47,7 +47,7 @@ title_original: Tianheng and His Five Hundred Followers
 title_en: Tianheng and His Five Hundred Followers
 creator_en: Xu Beihong
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1930s/xu-beihong-tianheng-five-hundred-1930-bf963f65.jpg"
+image: "https://paint20c.chenhua.net/paintings/1930s/xu-beihong-tianheng-five-hundred-1930-bf963f65.jpg"
 source_image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Xu_beihong_Painting_Tianheng%27s_five_hundreds_heroes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 image_sha256: 1e199a10f9cc921dc296971b99c0321f21a035056ee02bdaf5525e32a50f1952
 image_width: 1280

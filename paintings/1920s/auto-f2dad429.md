@@ -74,7 +74,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg
+image: https://paint20c.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lesser_Ury_-_N%C3%A4chtliche_Strassenszene%2C_Berlin_%281920%29.jpg/960px-Lesser_Ury_-_N%C3%A4chtliche_Strassenszene%2C_Berlin_%281920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 072664a75d91d88ff93bd50cb94fffe30049c6969e108901cb3baebeac04c46f
 image_width: 960
@@ -96,7 +96,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，乌里把柏林的夜画成光的河流：城市不是背景，而是被灯光照亮的主体。乌里一生画了大量夜景，这张 1920 年的柏林街景属于其中成熟的一批。电车灯与橱窗的暖黄在蓝黑的夜里是唯一的高光。
 ---
 
-![Lesser Ury - Nächtliche Strassenszene, Berlin (1920)](https://20century.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg)
+![Lesser Ury - Nächtliche Strassenszene, Berlin (1920)](https://paint20c.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg)
 
 莱塞·乌里约 1920 年的油画，原题 Nächtliche Strassenszene, Berlin（柏林夜间街景），归入印象主义传统，现藏信息未著录，图像属公有领域。
 

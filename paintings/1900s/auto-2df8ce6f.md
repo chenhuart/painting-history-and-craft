@@ -74,7 +74,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-2df8ce6f-c63d1c32.png
+image: https://paint20c.chenhua.net/paintings/1900s/auto-2df8ce6f-c63d1c32.png
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ee/Portrait_of_a_Boy%2C_by_George_Benjamin_Luks.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8042c6cd2be109faa75e3f19b5f00cfb158d82d6878ed248a15d3ae0b9664ab8
 image_width: 793
@@ -96,7 +96,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在垃圾箱画派的传统里，卢克斯把肖像画成一种社会记录：男孩的脸不是理想化的美，而是纽约街头一张具体的、未被磨平的脸。这张画因此有了档案价值：一个世纪之交的男孩，被一双画家的眼睛认真看过。
 ---
 
-![Portrait of a Boy, by George Benjamin Luks](https://20century.chenhua.net/paintings/1900s/auto-2df8ce6f-c63d1c32.png)
+![Portrait of a Boy, by George Benjamin Luks](https://paint20c.chenhua.net/paintings/1900s/auto-2df8ce6f-c63d1c32.png)
 
 乔治·本杰明·卢克斯约 1900 年的油画，题为《男孩肖像》，归入垃圾箱画派传统，现藏信息未著录，图像属公有领域。
 

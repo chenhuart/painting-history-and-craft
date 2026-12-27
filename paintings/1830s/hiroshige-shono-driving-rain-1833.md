@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō
 title_en: Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1830s/hiroshige-shono-driving-rain-1833-c00590f0.jpg"
+image: "https://paint19c.chenhua.net/paintings/1830s/hiroshige-shono-driving-rain-1833-c00590f0.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_print.jpg"
 image_sha256: eb80b1577fe2d7667103ef1b3b1c3f30c0124cba367db0c3a5be9ec16b125bd5
 image_width: 1600

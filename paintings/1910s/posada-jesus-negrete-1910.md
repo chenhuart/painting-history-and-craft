@@ -47,7 +47,7 @@ title_original: The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of
 title_en: The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia
 creator_en: José Guadalupe Posada
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/posada-jesus-negrete-1910-f713d791.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/posada-jesus-negrete-1910-f713d791.jpg"
 source_image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jos%C3%A9_Guadalupe_Posada_-_The_very_Sensational_Plot_of_Jes%C3%BAs_Negrete%2C_a.k.a.%2C_The_Tiger_of_Santa_Julia_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 image_sha256: abddca92176631f740e2f5ba9362d01976d0d9a33c4ea7fd3c76ba5b512da066
 image_width: 1110

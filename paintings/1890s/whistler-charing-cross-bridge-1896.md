@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: Gift of Mr. and Mrs. Ralph King
 credit_line_en: Gift of Mr. and Mrs. Ralph King
 dimensions_note: 馆藏著录尺寸
-image: https://19century.chenhua.net/paintings/1890s/whistler-charing-cross-bridge-1896-9f475e83.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/whistler-charing-cross-bridge-1896-9f475e83.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1924.5/1924.5_print.jpg
 image_sha256: 9f475e8333fa7a5477b1fe0f9ba277bb810f11145ebbbdb5fad268435cdba0dc
 image_width: 1600

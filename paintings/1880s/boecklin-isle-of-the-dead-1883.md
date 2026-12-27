@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AArnold_B%C3%B6cklin_-_The_Isle_of_the_Dead_-_WGA3029.jpg
 image_sha256: eafffca298aecbe58d2178fd63513d6a48079c1fd0aa04bf84c90fc8e6d797cb
 image_width: 1431
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找那个白衣人：船夫的白衣与岛上的白墙呼应，是全画仅有的两个生者颜色；再听寂静——海面无风，没有水手的号子，死亡被画得很安静，安静得像一首慢板。
 ---
 
-![《死之岛》](https://19century.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg)
+![《死之岛》](https://paint19c.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg)
 
 一幅1883年的布面油画：《死之岛》——一座岩岛耸立在静止的海面上，白衣船夫撑船靠岸，岛上是深色柏树与白色墓室。记录署名阿诺德·勃克林（1827–1901）——瑞士象征主义画家，此题曾反复描绘——现藏柏林老国家美术馆，画幅80×150厘米，公有领域。
 

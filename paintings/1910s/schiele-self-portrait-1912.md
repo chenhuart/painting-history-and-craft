@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg
 image_sha256: f17332bb3f750ed506ca3d7b6c55dbd6729f0cc517533230bf3eed97a42464b1
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的自画像不是记录容貌，而是记录一种观看自己的方式：脸是花，花也是脸。1912 年席勒的木板油画尺寸普遍偏小，这张 32.2 × 39.8 厘米正属于他的小幅阶段。
 ---
 
-![《与中国灯笼花自画像》](https://20century.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg)
+![《与中国灯笼花自画像》](https://paint20c.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg)
 
 埃贡·席勒 1912 年的木板油画，32.2 × 39.8 厘米，题为《与中国灯笼花自画像》，维也纳利奥波德博物馆藏，属公有领域。
 

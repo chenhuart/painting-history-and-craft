@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3ACourbet_LAtelier_du_peintre.jpg
 image_sha256: 06a8321f64afb0fe238d5f99fa39f8e05b0959aaad9d385543a3d92d4aefb708
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找中央的画架：库尔贝的背影挡住了他正在画的内容——他拒绝天才自画像，让劳动与旁观者平分画面；再看左边的人群与右边的梦境，那是他立场的两极。
 ---
 
-![《画室》](https://19century.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg)
+![《画室》](https://paint19c.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg)
 
 一幅1855年的布面油画：库尔贝的画室全景——他把自己七年的艺术生活与周围的人群一起画进一间屋子。记录署名居斯塔夫·库尔贝——现实主义旗手——现藏巴黎奥赛博物馆，画幅361×598厘米，公有领域。源站著录未附画面细述，画面依画史通例收敛描述。
 

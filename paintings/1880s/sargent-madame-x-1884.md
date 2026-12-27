@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AMadame_X_%28Madame_Pierre_Gautreau%29%2C_John_Singer_Sargent%2C_1884_%28unfree_frame_crop%29.jpg
 image_sha256: aae5dc35559010b170717d39ca04431b98a07ed3b66f109a1815e7df1650bec7
 image_width: 824
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找那黑纱：纱衣让皮肤半透，白与黑之间只有灰；再看目光——她看向画外右侧，不在看你。
 ---
 
-![《X夫人》](https://19century.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg)
+![《X夫人》](https://paint19c.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg)
 
 一幅1883–1884年的布面油画：《X夫人》——黑衣黑纱的贵妇侧身立于画框边缘，目光越过观者。记录署名约翰·辛格·萨金特（1856–1925）——旅美英国肖像画家——现藏纽约大都会艺术博物馆，画幅208.6×109.9厘米，公有领域。
 

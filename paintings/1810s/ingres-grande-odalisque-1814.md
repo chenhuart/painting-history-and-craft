@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg
+image: https://paint19c.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AJean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg
 image_sha256: c3280ca80ece7e9990abb6d2b74b9a07d3323f16cc32cb0f4a65cc50c8246509
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先看那条背：从肩到腰的弧线被刻意拉长，与横躺的姿态构成一个 S；再看背景的织物与侍者——安格尔用「异域」为裸体提供借口，这条借口本身就是东方主义的标本。
 ---
 
-![《大宫女》](https://19century.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg)
+![《大宫女》](https://paint19c.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg)
 
 一幅1814年的布面油画：《大宫女》——斜倚的裸女背对观者，侧首回望，身后是土耳其侍者与陈设。记录署名让-奥古斯特-多米尼克·安格尔——大卫的信徒、新古典主义线条的护法——现藏巴黎卢浮宫，画幅88.9×162.5厘米，公有领域。
 

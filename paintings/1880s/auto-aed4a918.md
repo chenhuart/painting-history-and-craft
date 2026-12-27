@@ -75,7 +75,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1880s/auto-aed4a918-6ade0e9d.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/auto-aed4a918-6ade0e9d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_off_the_Black_Sea_Coast.jpg/960px-Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_off_the_Black_Sea_Coast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a7f16ae74c2de44ba4d15f1b254cda61b69e9e542d2df0d66730e789b9fc0475
 image_width: 960
@@ -95,7 +95,7 @@ note: |-
   看这幅画先找水面上的光：他的海面光来自天与水的反射，沉船被光托出；再看沉船的位置——它在浪里还是岸边，决定叙事的走向是正在沉还是已沉；光的落处与船的位置一道看下去，沉船的悲剧就被安排在浪与岸之间。
 ---
 
-![Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast](https://19century.chenhua.net/paintings/1880s/auto-aed4a918-6ade0e9d.jpg)
+![Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast](https://paint19c.chenhua.net/paintings/1880s/auto-aed4a918-6ade0e9d.jpg)
 
 一幅约1887年的油画：《黑海海岸的沉船》。记录署名 Ivan Aivazovsky（伊凡·艾瓦佐夫斯基，1817–1900）——俄亚美尼亚裔海景画家，一生六千余件海景——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
 

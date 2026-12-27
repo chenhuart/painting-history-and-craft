@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg
+image: https://paint19c.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Still_life_with_orange_and_book-raphaelle_peale.JPG/960px-Still_life_with_orange_and_book-raphaelle_peale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 876457560bacf0aed2516f7d3ad1695a09928956e232ef7fb854e4598cb2cc0f
 image_width: 960
@@ -93,7 +93,7 @@ note: |-
   看这幅画先找光源：橙子的高光落在哪一侧、书脊的暗面多深——皮尔的静物以「摸得着」的质感著称；再看橙子与书的位置关系：水果与书并置，是那个年代静物画惯用的「感官与理智」的对话。
 ---
 
-![Still life with orange and book](https://19century.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg)
+![Still life with orange and book](https://paint19c.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg)
 
 一幅1815年的静物画：《橙子与书》。记录署名 Raphaelle Peale（拉斐尔·皮尔，1774–1825）——美国第一位职业静物画家、查尔斯·威尔逊·皮尔之弟——现藏洛杉矶郡立美术馆（LACMA 83.1.13），公有领域；源站未著录尺寸与画面细节，此条依字段与题材通例收敛为档案卡正文。
 

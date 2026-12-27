@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AGustave_Moreau_Jupiter_et_Semele_MG-M.jpg
 image_sha256: 0b09eee8d8141eb4d735985b735a851caf3ae44540d0f111989e718bc48d3f97
 image_width: 1286
@@ -87,7 +87,7 @@ note: |-
   莫罗美术馆由画家本人捐赠给巴黎，收藏他最完整的一批作品，此件即其中之一。在象征主义一路，莫罗证明神话可以不被复述，而能被重绘成一场关于欲望与恐惧的梦。
 ---
 
-![《朱庇特与塞墨勒》](https://19century.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg)
+![《朱庇特与塞墨勒》](https://paint19c.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg)
 
 居斯塔夫·莫罗 1895 年的布面油画，213 × 233 厘米，巴黎居斯塔夫·莫罗美术馆藏，属公有领域。题材取自希腊神话：众神之王朱庇特与凡人女子塞墨勒相会的一刻。
 

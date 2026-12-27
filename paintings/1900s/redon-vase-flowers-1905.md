@@ -47,7 +47,7 @@ title_original: Vase of Flowers
 title_en: Vase of Flowers
 creator_en: Odilon Redon
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1900s/redon-vase-flowers-1905-b1a33dfe.jpg"
+image: "https://paint20c.chenhua.net/paintings/1900s/redon-vase-flowers-1905-b1a33dfe.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1935.233/1935.233_print.jpg"
 image_sha256: 285a6966910a98aadb98d55fcdcd47944620320c7e565461e62f51f3a78e806c
 image_width: 1176

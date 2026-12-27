@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Mountain Landscape with Fir Trees
 title_en: Mountain Landscape with Fir Trees
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/kirchner-mountain-landscape-1918-f4580aae.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/kirchner-mountain-landscape-1918-f4580aae.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1963.86/1963.86_print.jpg"
 image_sha256: 452822545bd6bc91feecabe6a34b9cd249eb9cda1090b74bf39ef6198c24fae2
 image_width: 1600

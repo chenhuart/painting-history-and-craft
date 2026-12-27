@@ -75,7 +75,7 @@ classification: 开放许可策展
 credit_line: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 credit_line_en: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 dimensions_note: dimensions not stated
-image: https://20century.chenhua.net/paintings/1980s/heijnsbroek-winter-1984-954ac524.jpg
+image: https://paint20c.chenhua.net/paintings/1980s/heijnsbroek-winter-1984-954ac524.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a5/Winter_landscape_in_East_of_The_Netherlands%2C_painting_by_Dutch_artist_Fons_Heijnsbroek%2C_1984.png
 image_sha256: 954ac5242398918c1d4d6862130fae2ccb112b04136e82b72dc0f42af2255076
 image_width: 1600

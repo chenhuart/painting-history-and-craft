@@ -78,7 +78,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Victor_Meirelles_-_Estudo_para_Panorama_do_Rio_de_Janeiro_-_Ilha_das_Cobras_e_Morro_de_Santo_Ant%C3%B4nio_-_c._1885.jpg/960px-Victor_Meirelles_-_Estudo_para_Panorama_do_Rio_de_Janeiro_-_Ilha_das_Cobras_e_Morro_de_Santo_Ant%C3%B4nio_-_c._1885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c5f5c921a755b7a7569664170628c1837c903bd523e507fd3a9a020828ae5130
 image_width: 960
@@ -98,7 +98,7 @@ note: |-
   看这幅研究稿先想象它属于一张圆形画布：它是360度视图的一块碎片，山脊线与海湾的走向都为圆厅的中心而安排；再看笔触的速写感——准备稿不追求完成度，追求机位与层次的确定。
 ---
 
-![Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885](https://19century.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg)
+![Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885](https://paint19c.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg)
 
 一幅约1885年的油画：《里约热内卢全景与圣安东尼奥山研究》。记录署名 Victor Meirelles（维克多·梅雷列斯，1832–1903）——巴西画家、历史画与全景画名家——学院派；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
 

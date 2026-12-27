@@ -64,7 +64,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1930s/mondrian-composition-red-blue-yellow-1930-00acc9e9.jpg
+image: https://paint20c.chenhua.net/paintings/1930s/mondrian-composition-red-blue-yellow-1930-00acc9e9.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg
 image_sha256: abe069844ee4349ee1c74c19f8b5ad63611ca9ec755aa900efe55f7f4146d451
 image_width: 1578
@@ -86,7 +86,7 @@ note: |-
   蒙德里安称这种关系为新造型主义：水平和垂直代表宇宙的两种基本力量，原色代表纯净能量，白色代表空间。没有故事，但画作需要长时间凝视：每次注意力的转移，颜色的重量都会改变。这张 45 × 45 厘米的画与苏黎世美术馆藏的另一张《红、蓝、黄构成 II》同年，是蒙德里安新造型主义成熟期的双生子。
 ---
 
-![《红、蓝、黄构图》](https://20century.chenhua.net/paintings/1930s/mondrian-composition-red-blue-yellow-1930-00acc9e9.jpg)
+![《红、蓝、黄构图》](https://paint20c.chenhua.net/paintings/1930s/mondrian-composition-red-blue-yellow-1930-00acc9e9.jpg)
 
 皮特·蒙德里安 1930 年的布面油画，45 × 45 厘米，题为《红、蓝、黄构图》，苏黎世艺术馆藏，属公有领域。
 

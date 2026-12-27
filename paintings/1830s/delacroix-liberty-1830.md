@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1830s/delacroix-liberty-1830-6ea9fb95.jpg
+image: https://paint19c.chenhua.net/paintings/1830s/delacroix-liberty-1830-6ea9fb95.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AEug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg
 image_sha256: 8676c88fbf4562c9e06b3dbb413ece0fec75acea4bc805cefec0d7bd3605593c
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   临这幅画先找三色旗：旗在画面中上部，红白蓝正压在人群之上——构图的中心不是女神的脸，是旗；再看前景那个举枪的少年，他的姿势几乎要把观者一起卷进街垒。
 ---
 
-![《自由引导人民》](https://19century.chenhua.net/paintings/1830s/delacroix-liberty-1830-6ea9fb95.jpg)
+![《自由引导人民》](https://paint19c.chenhua.net/paintings/1830s/delacroix-liberty-1830-6ea9fb95.jpg)
 
 一幅1830年的布面油画：《自由引导人民》——袒露上身的自由女神高举三色旗，引领街垒后的民众向前。记录署名欧仁·德拉克罗瓦——法国浪漫主义的主将、色彩与笔触的解放者——现藏巴黎卢浮宫，画幅260×325厘米，公有领域。
 

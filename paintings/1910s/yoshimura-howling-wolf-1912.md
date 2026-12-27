@@ -47,7 +47,7 @@ title_original: Howling Wolf in a Deep Mountain Valley
 title_en: Howling Wolf in a Deep Mountain Valley
 creator_en: Yoshimura Hōryū
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1910s/yoshimura-howling-wolf-1912-3b6d6a4d.jpg"
+image: "https://paint20c.chenhua.net/paintings/1910s/yoshimura-howling-wolf-1912-3b6d6a4d.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1989.474/1989.474_print.jpg"
 image_sha256: 94d6b3068b60b1e893bdf6c1551458c475511806a8c038359a114ee2a28bd841
 image_width: 577

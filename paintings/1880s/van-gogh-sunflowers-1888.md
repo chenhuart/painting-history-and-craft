@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg
 image_sha256: 38d1357e20aefb102d57afb01d5a94af4096edf95a678948d9a4e8e88ff8c240
 image_width: 1259
@@ -85,7 +85,7 @@ note: |-
   看这幅画先数花：十五朵花各有向背，有的朝阳、有的回头、有的已经谢了——一束花被画成一生；再看黄与黄的层叠——厚涂让花瓣有雕塑感；最后看背景：同样的黄让花不靠轮廓、靠明暗站住，这就是梵高的黄的交响乐；再想一想这束花的命运——它是为等待一个朋友而画的，而那次相遇只有短短一段日子。
 ---
 
-![《向日葵》](https://19century.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg)
+![《向日葵》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg)
 
 一幅1888年的布面油画：《向日葵》——瓶插向日葵十余朵，黄色在黄色里层叠，背景同为暖调。记录署名文森特·梵高——荷兰后印象主义画家——现藏伦敦国家美术馆，画幅92.1×73厘米，公有领域。
 

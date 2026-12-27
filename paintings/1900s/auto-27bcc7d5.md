@@ -77,7 +77,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Camille_Pissarro%2C_Still_Life_with_a_Coffeepot%2C_1900%2C_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527%2C_Hermitage_Museum.jpg/960px-Camille_Pissarro%2C_Still_Life_with_a_Coffeepot%2C_1900%2C_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527%2C_Hermitage_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 48e9857ad1a02fd24a27ec8c87894b264e1af457d13cd9b32cd9493b18909b7f
 image_width: 960
@@ -99,7 +99,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，毕沙罗把静物也当成光线研究的场所：壶、布与果物只是让光停下来的借口。咖啡壶的铜色、桌布的白与背景灰在一张小画里互相校准，这是印象派最日常的训练。
 ---
 
-![Camille Pissarro, Still Life with a Coffeepot](https://20century.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg)
+![Camille Pissarro, Still Life with a Coffeepot](https://paint20c.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg)
 
 卡米耶·毕沙罗约 1900 年的作品，题为《咖啡壶静物》，归入印象主义传统，现藏信息未著录，图像属公有领域。
 

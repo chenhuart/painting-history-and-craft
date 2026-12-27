@@ -47,7 +47,7 @@ title_original: Composition with Red, Yellow, and Blue
 title_en: Composition with Red, Yellow, and Blue
 creator_en: Piet Mondrian
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://20century.chenhua.net/paintings/1920s/mondrian-composition-red-yellow-blue-1927-d4c60555.jpg"
+image: "https://paint20c.chenhua.net/paintings/1920s/mondrian-composition-red-yellow-blue-1927-d4c60555.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg"
 image_sha256: 656b90561eb1fd10b2ad8084b59f31886daed1fd0d903f0bef3cd3487f9770e1
 image_width: 1577

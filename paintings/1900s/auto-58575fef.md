@@ -79,7 +79,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png
+image: https://paint20c.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Vilhelm_Arnesen_-_Dampskibet_Annam_p%C3%A5_Mekongfloden_ved_Saigon_-_1900.png/960px-Vilhelm_Arnesen_-_Dampskibet_Annam_p%C3%A5_Mekongfloden_ved_Saigon_-_1900.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5328ddbb3e277eef35cf30dca65b8bcf8139fc2e254e9e382e36a44084710347
 image_width: 960
@@ -101,7 +101,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，汽船题材记录了 19 世纪末水运的现代化：帆被烟取代，河道成为殖民贸易的动脉。安南号是这条河上法国的蒸汽船，画面因此也是殖民水路的图像档案。
 ---
 
-![Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900](https://20century.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png)
+![Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png)
 
 维尔赫尔姆·阿内森约 1900 年的油画，原题 Dampskibet Annam på Mekongfloden ved Saigon（湄公河畔西贡的“安南号”汽船），归入海洋画传统，现藏信息未著录，图像属公有领域。
 

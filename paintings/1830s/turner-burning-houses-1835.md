@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: The Burning of the Houses of Lords and Commons, 16 October 1834
 title_en: The Burning of the Houses of Lords and Commons, 16 October 1834
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1830s/turner-burning-houses-1835-cf212716.jpg"
+image: "https://paint19c.chenhua.net/paintings/1830s/turner-burning-houses-1835-cf212716.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_print.jpg"
 image_sha256: 9e527611bb2cc1972afd6b80b3c6ade40cbd08416efd738cfee61a1f246d4646
 image_width: 1600

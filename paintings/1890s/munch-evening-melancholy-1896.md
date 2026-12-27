@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: Evening, Melancholy I
 title_en: Evening, Melancholy I
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1890s/munch-evening-melancholy-1896-b859b40f.jpg"
+image: "https://paint19c.chenhua.net/paintings/1890s/munch-evening-melancholy-1896-b859b40f.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1959.82/1959.82_print.jpg"
 image_sha256: fb6860e55e7d6d39e378d755c49f472b9b27e17f668929b42f83c9d30fd00804
 image_width: 1600

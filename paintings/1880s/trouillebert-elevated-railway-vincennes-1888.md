@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: Bequest of Noah L. Butkin
 credit_line_en: Bequest of Noah L. Butkin
 dimensions_note: 馆藏著录尺寸
-image: https://19century.chenhua.net/paintings/1880s/trouillebert-elevated-railway-vincennes-1888-72f2f33e.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/trouillebert-elevated-railway-vincennes-1888-72f2f33e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1980.289/1980.289_print.jpg
 image_sha256: 72f2f33e9ed6ec7e5f73db863ff8d7c047d3ba3740fcb769ca093f79adbaed8e
 image_width: 1600

@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: John L. Severance Fund
 credit_line_en: John L. Severance Fund
 dimensions_note: 馆藏著录尺寸
-image: https://20century.chenhua.net/paintings/1940s/bone-weymouth-victory-day-1946-cc7218da.jpg
+image: https://paint20c.chenhua.net/paintings/1940s/bone-weymouth-victory-day-1946-cc7218da.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1954.772/1954.772_print.jpg
 image_sha256: cc7218dab84f057f10590ae5e6f5f181f1f4664b5946665cfcdda4948be4052c
 image_width: 1600

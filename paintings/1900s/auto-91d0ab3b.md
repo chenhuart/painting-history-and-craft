@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png
+image: https://paint20c.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vilhelm_Arnesen_-_Under_Ceylon_-_1900.png/960px-Vilhelm_Arnesen_-_Under_Ceylon_-_1900.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f6b9d5370eb537321f6f8795bc7b071455d9a82928fa46949118d1244294fafc
 image_width: 960
@@ -93,7 +93,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，锡兰题材的记录价值在于它标出了航线：海不是风景，而是地图的一部分。锡兰是印度洋航线的补煤站，海面的船影因此比任何文字都更直接地说明航路的繁忙。
 ---
 
-![Vilhelm Arnesen - Under Ceylon - 1900](https://20century.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png)
+![Vilhelm Arnesen - Under Ceylon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png)
 
 维尔赫尔姆·阿内森约 1900 年的油画，原题 Under Ceylon（锡兰海域），归入海洋画传统，现藏信息未著录，图像属公有领域。
 

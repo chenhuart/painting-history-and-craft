@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1820s/constable-hay-wain-1821-ac37daeb.jpg
+image: https://paint19c.chenhua.net/paintings/1820s/constable-hay-wain-1821-ac37daeb.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AJohn-constable-the-hay-wain.jpg
 image_sha256: 5ef8876988447bc57544d2e3831347c9459ba900b42e0c3f4bf6c5e490b5a3ff
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找水：河面的反光被点成无数白块，那是康斯太勃尔的色调观——光不在颜色里，在眼睛接住的光点里；再看云，天上的云与地上的草是同一套笔法。
 ---
 
-![《干草车》](https://19century.chenhua.net/paintings/1820s/constable-hay-wain-1821-ac37daeb.jpg)
+![《干草车》](https://paint19c.chenhua.net/paintings/1820s/constable-hay-wain-1821-ac37daeb.jpg)
 
 一幅1821年的布面油画：《干草车》——萨福克郡 Flatford 的斯陶尔河边，一辆干草车正趟过水面，农舍、柳树与晚霞依次排开。记录署名约翰·康斯太勃尔——英国风景画的革命者、以「阳光下的乡村」对抗学院惯例——现藏伦敦国家美术馆，画幅130.2×185.4厘米，公有领域。
 

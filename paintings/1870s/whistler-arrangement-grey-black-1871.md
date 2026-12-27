@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg
 image_sha256: d81d089ff3fec62ea4d3926bb6ce1f200dbad39bf4975b6a576896d0f891856e
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先读标题：协奏曲意味着音乐而非叙述，人物只是色调的乐器；再看母亲搭在扶手上的手与膝上的书——那两块灰白的色块，就是整支灰与黑曲子的两个主音，门外的街道是低音部。
 ---
 
-![《灰与黑的协奏曲：画家母亲肖像》](https://19century.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg)
+![《灰与黑的协奏曲：画家母亲肖像》](https://paint19c.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg)
 
 一幅1871年的布面油画：《灰与黑的协奏曲：画家母亲肖像》——母亲端坐于灰调子的室内，身后垂着白窗帘，一扇敞开的门露出街道。记录署名詹姆斯·麦克尼尔·惠斯勒（1834–1903）——旅美英国画家，以夜曲与协奏曲式构图著称——现藏巴黎奥赛博物馆，画幅144.3×162.4厘米，公有领域。
 

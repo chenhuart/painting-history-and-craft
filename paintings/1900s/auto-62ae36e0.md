@@ -77,7 +77,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Heinrich_Hermann_-_Cape_Town_from_the_Top_of_Kloof_Street_-_Google_Art_Project.jpg/960px-Heinrich_Hermann_-_Cape_Town_from_the_Top_of_Kloof_Street_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d7edfbcdf76744411e1698568a74f8ca7edb126d92b0fbd0098796ff75c21677
 image_width: 960
@@ -99,7 +99,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。
 ---
 
-![Heinrich Hermann - Cape Town from the Top of Kloof Street](https://20century.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg)
+![Heinrich Hermann - Cape Town from the Top of Kloof Street](https://paint20c.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg)
 
 海因里希·赫尔曼约 1900 年的水彩，原题 Cape Town from the Top of Kloof Street（从克洛夫街高处看开普敦），归入殖民地地形水彩传统，现藏信息未著录，图像属公有领域。
 

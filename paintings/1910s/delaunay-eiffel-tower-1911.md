@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
 image_sha256: 96ec3792f55a45d628bca78382c685f2fa85eeadcdf3656951935ae0e7401333
 image_width: 1109
@@ -87,7 +87,7 @@ note: |-
   1911 年的巴黎是一个充满飞机、海报、地铁和电灯的城市。这幅画让“同时性”变成了视觉体验：你无法一次看到整座铁塔，只能同时感受到它的几个面。德劳内由此走向奥费主义。
 ---
 
-![《埃菲尔铁塔》](https://20century.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg)
+![《埃菲尔铁塔》](https://paint20c.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg)
 
 罗贝尔·德劳内 1911 年的布面油画，202.6 × 138.4 厘米，题为《埃菲尔铁塔》，纽约古根海姆博物馆藏，属公有领域。
 

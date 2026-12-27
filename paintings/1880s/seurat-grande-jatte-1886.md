@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3AA_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg
 image_sha256: acd936c7e454b76cb4e136ea88a03603d4e5e7449d1b5c6af6287c63059cb5d1
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先站远三米：点在三米外合成人物与树影；再凑近看色点——红与绿并置处最亮，这就是视觉混合的原理；最后看前景那对散步者与picnic的人群，修拉把动作画成姿态，每个人物都是一根立着的柱。
 ---
 
-![《大碗岛的星期天下午》](https://19century.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg)
+![《大碗岛的星期天下午》](https://paint19c.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg)
 
 一幅1884–1886年的布面油画：《大碗岛的星期天下午》——塞纳河畔大碗岛上，市民 picnic、散步、休憩，人物以细点排列。记录署名乔治·修拉（1859–1891）——法国新印象主义（点彩派）创始人，此幅为他毕生之作——现藏芝加哥艺术博物馆，画幅207.6×308厘米，公有领域。
 

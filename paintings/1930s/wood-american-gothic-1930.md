@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg
+image: https://paint20c.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg
 image_sha256: 48dde5b975dd66a48075618e52c0e8184415b9974443b3be386e44e6fd92467e
 image_width: 1326
@@ -87,7 +87,7 @@ note: |-
   格兰特·伍德把中西部的本地人物变成了几乎宗教般的肖像：严肃、封闭，又带着一种防御性的尊严。这幅画成了美国画作里最容易被误解的作品——有人看到坚忍不拔，有人看到压抑，两种解读都成立。
 ---
 
-![《美国哥特式》](https://20century.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg)
+![《美国哥特式》](https://paint20c.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg)
 
 格兰特·伍德 1930 年的纤维板油画，78 × 65.3 厘米，题为《美国哥特式》，芝加哥艺术博物馆藏，属公有领域。
 

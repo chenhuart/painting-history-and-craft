@@ -45,7 +45,7 @@ classification: P2 首批补画（馆方开放数据，AI 辅助核对）
 title_original: The Red Kerchief
 title_en: The Red Kerchief
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://19century.chenhua.net/paintings/1870s/monet-red-kerchief-1870-aa613d89.jpg"
+image: "https://paint19c.chenhua.net/paintings/1870s/monet-red-kerchief-1870-aa613d89.jpg"
 source_image: "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_print.jpg"
 image_sha256: 85211ec25cf825b9aae636aa972be4f9fcea047e6b24ae35935dd78b8369526e
 image_width: 1286

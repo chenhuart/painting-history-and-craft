@@ -65,7 +65,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://19century.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg
 source_image: https://commons.wikimedia.org/wiki/File%3ARenoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg
 image_sha256: 2fde157a72cf0c3bc7318d7d1c48655174d223eed0a7db6add0f80c4f004a0cd
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这幅画先找光斑：太阳透过树叶滤成碎点，裙子、面孔与地面都被穿透；再看前景交谈的两人——对话被画成色彩的交换，声音不在画里，光的节奏就是节奏。
 ---
 
-![《煎饼磨坊的舞会》](https://19century.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg)
+![《煎饼磨坊的舞会》](https://paint19c.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg)
 
 一幅1876年的布面油画：《煎饼磨坊的舞会》——蒙马特露天舞会上，阳光透过树叶洒下光斑，人群在光斑里跳舞、交谈。记录署名皮埃尔-奥古斯特·雷诺阿（1841–1919）——法国印象派画家，以舞会与沐浴题材著称——现藏巴黎奥赛博物馆，画幅131×175厘米，公有领域。
 

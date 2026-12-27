@@ -64,7 +64,7 @@ audit:
   reason: 公版名作，按馆藏与通行著录整理
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg
 image_sha256: 02e780f92e7d0a575d4939881810b8cd44076e186bebdac68b1ba3296305523e
 image_width: 848
@@ -86,7 +86,7 @@ note: |-
   背景中的对角线与衣领的三角形相互交错，把肖像变成了建筑。这标志着分析立体主义从拆解物体转向构建画面，同时格里斯也不再仅仅是追随者。
 ---
 
-![《毕加索肖像》](https://20century.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg)
+![《毕加索肖像》](https://paint20c.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg)
 
 胡安·格里斯 1912 年的布面油画，93.5 × 74.3 厘米，题为《毕加索肖像》，芝加哥艺术博物馆藏，属公有领域。
 

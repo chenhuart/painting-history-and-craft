@@ -75,7 +75,7 @@ classification: 开放许可策展
 credit_line: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 credit_line_en: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 dimensions_note: dimensions not stated (no. 5.075)
-image: https://20century.chenhua.net/paintings/1990s/heijnsbroek-horizontal-1993-f1085f7a.jpg
+image: https://paint20c.chenhua.net/paintings/1990s/heijnsbroek-horizontal-1993-f1085f7a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/04/%27Horizontal_landscape%27_-_abstract_painting_with_strong_contrast_on_canvas%2C_painted_in_1993_in_acrylic_paint_by_Dutch_artist_Fons_Heijnsbroek.tif
 image_sha256: f1085f7adc14c743e27fdcae4a8f6636071f6a848ee1137e3420cc34dd1c5da9
 image_width: 1600

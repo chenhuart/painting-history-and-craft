@@ -72,7 +72,7 @@ classification: 开放数据策展
 credit_line: Gift of Mrs. Henry White Cannon by exchange
 credit_line_en: Gift of Mrs. Henry White Cannon by exchange
 dimensions_note: 馆藏著录尺寸
-image: https://20century.chenhua.net/paintings/1940s/beckmann-perseus-last-duty-1949-df0e7216.jpg
+image: https://paint20c.chenhua.net/paintings/1940s/beckmann-perseus-last-duty-1949-df0e7216.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.7/2013.7_print.jpg
 image_sha256: df0e72166876482f0523450af74ddb9449ab11a97353311f9e835184aefe223f
 image_width: 1600

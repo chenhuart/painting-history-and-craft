@@ -75,7 +75,7 @@ classification: 开放许可策展
 credit_line: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 credit_line_en: Fons Heijnsbroek, CC0 1.0, via Wikimedia Commons
 dimensions_note: 按艺术家发布说明换算
-image: https://21century.chenhua.net/paintings/2000s/heijnsbroek-crosslings-3-2004-26186231.jpg
+image: https://paint21c.chenhua.net/paintings/2000s/heijnsbroek-crosslings-3-2004-26186231.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8f/%27Crosslings_3.%27_-_abstract_gouache_painting_on_paper%2C_made_by_Dutch_artist_Fons_Heijnsbroek_in_2004._Free_download_art_image_CC0%3B_photo_in_high_resolutions.jpg
 image_sha256: 26186231fd419e6813dc4937e04eb4b22554443bc639b89611dfcc205b15f4de
 image_width: 1600

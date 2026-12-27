@@ -75,7 +75,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_on_a_Stormy_Morning%2C_1895.jpg/960px-Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_on_a_Stormy_Morning%2C_1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 92c6e18b6c495337e29a3d0c35cd51a841b34fc9159fb354d6222d4fc2efa144
 image_width: 960
@@ -97,7 +97,7 @@ note: |-
   此件未著录馆藏与尺寸，观看以画面为准。在浪漫主义一路的海景传统里，沉船主题把自然的伟力与人的脆弱放在同一张画布上，是 19 世纪海洋画最动人的母题之一。
 ---
 
-![Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895](https://19century.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg)
+![Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895](https://paint19c.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg)
 
 一幅 1895 年的油画，原题 Shipwreck on a Stormy Morning（暴风雨早晨的沉船），作者是俄国艺术家伊凡·艾瓦佐夫斯基，归入浪漫主义，现藏信息未著录，图像属公有领域。
 

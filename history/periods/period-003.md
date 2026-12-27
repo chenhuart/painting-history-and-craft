@@ -38,6 +38,17 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: ajanta-padmapani-cave1-450ce
+works:
+- ajanta-padmapani-cave1-450ce
+- sinai-christ-pantocrator-550ce
+- theodora-san-vitale-mosaic-547ce
+- lindisfarne-gospels-st-matthew-715ce
+- gu-kaizhi-admonitions-scroll-400
+- buddha-in-the-preaching-attitude-618
+- shakyamuni-triad-buddha-attended-by-manjushri-and-samantabhadr-850
+hero_caption_zh: 阿旃陀第一窟莲花手菩萨壁画，约 5 世纪。
+hero_caption_en: Bodhisattva Padmapani, Ajanta Cave 1, c. 5th century CE.
 ---
 
 

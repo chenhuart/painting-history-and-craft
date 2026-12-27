@@ -38,6 +38,14 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: villa-of-livia-garden-fresco-20bce
+works:
+- mawangdui-silk-funeral-banner-168bce
+- villa-of-livia-garden-fresco-20bce
+- terentius-neo-portrait-50ce
+- fayum-mummy-portrait-young-woman-170ce
+hero_caption_zh: 利维娅别墅花园壁画，约前 30—前 20 年。
+hero_caption_en: Garden fresco from the Villa of Livia, c. 30–20 BCE.
 ---
 
 

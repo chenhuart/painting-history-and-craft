@@ -38,6 +38,14 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: lascaux-cave-painting-17000bce
+works:
+- lascaux-cave-painting-17000bce
+- nebamun-fowling-in-the-marshes-1350bce
+- minoan-bull-leaping-fresco-1450bce
+- exekias-achilles-ajax-amphora-540bce
+hero_caption_zh: 拉斯科洞窟壁画，约前 17000 年。
+hero_caption_en: Lascaux Cave paintings, c. 17000 BCE.
 ---
 
 

@@ -1,0 +1,87 @@
+---
+id: exekias-achilles-ajax-amphora-540bce
+collection: paintings
+content_type: painting
+type_evidence: 维基共享资源文件页与来源机构著录；近代以前绘画记录。
+review_status: clean
+title: 《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》
+title_en: 'Exekias: Achilles and Ajax Playing Dice'
+title_original: Attic black-figure amphora signed by Exekias
+title_note: 中文题名按通行译名；英文题名依馆藏与维基共享资源著录。
+year: -540
+date_label: 约前 540—前 530
+date_label_en: c. 540–530 BCE
+era: 古风时期
+period: period-001
+kind: 尘世
+theme: 尘世
+topic: 日常
+curation_theme: 人物与自我
+region: 欧洲
+place: 意大利·梵蒂冈（出土地：武尔奇）
+china: false
+medium: 黑绘陶瓶
+medium_en: Attic black-figure amphora
+medium_detail: 黑绘陶画（双耳瓶）
+creator: 埃克塞基亚斯
+creator_en: Exekias
+creator_status: named
+movement: 古希腊黑绘陶画
+movement_en: Attic black-figure vase painting
+dimensions: 高约 61 厘米
+dimensions_en: H. c. 61 cm
+holding: 梵蒂冈博物馆（格里高利世俗博物馆）
+holding_en: Vatican Museums (Museo Gregoriano Etrusco)
+source: Wikimedia Commons
+source_short: 维基共享资源
+source_url: https://commons.wikimedia.org/wiki/File%3AAkhilleus_Aias_MGEt_16757.jpg
+page_url: https://commons.wikimedia.org/wiki/File%3AAkhilleus_Aias_MGEt_16757.jpg
+page_url_basis: 维基共享资源文件页
+license: Public domain
+license_status: pd
+license_raw: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+tier: L0
+curation_tier: extension
+rights_status: PD
+commercial_ok: true
+image: https://pre19century.chenhua.net/paintings/prehistory/exekias-achilles-ajax-amphora-540bce-3a0cb8e7.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Akhilleus_Aias_MGEt_16757.jpg
+image_sha256: 3a0cb8e784fb85ec4e209f65bf0d6ec94d8e5370a05a361c6d1d5488d8b7b7aa
+image_width: 1600
+image_height: 1063
+image_bytes: 290920
+image_century: pre19century
+image_repo: pre19century
+image_original_sha256: 3df8003e35dd7d2c2903e1cd393f827ee140567ed0575b64de04b5c8b219f5b1
+image_processing: long-edge-1600-q82
+image_alt_zh: 埃克塞基亚斯黑绘双耳瓶：阿喀琉斯与埃阿斯俯身棋盘掷骰子
+image_alt_en: Exekias's black-figure amphora showing Achilles and Ajax bending over a board game
+image_credit: 维基共享资源，Public domain
+image_credit_en: Wikimedia Commons, Public domain
+year_basis: original
+object_year: null
+attribution_status: confirmed
+version_status: original
+provenance_note: ''
+description_zh: 埃克塞基亚斯签名的雅典黑绘双耳瓶，阿喀琉斯与埃阿斯掷骰子，约前 540—前 530 年。
+description_en: Attic black-figure amphora signed by Exekias, showing Achilles and Ajax playing dice, c. 540–530
+  BCE.
+note: '这只双耳瓶由雅典陶画家埃克塞基亚斯制作并签名，约作于公元前 540 至前 530 年。画面中，特洛伊战争的两位英雄阿喀琉斯与埃阿斯披着盔甲、俯身棋盘，专注地掷骰子；两人的长矛与盾牌在身后形成对称的轮廓。
+
+
+  黑绘技法的工序恰好相反于我们熟悉的“画在亮处”：陶胎保持赭红，人物剪影用黑色釉料涂出，再以刻刀刮出衣纹、胡须与骰子点数。埃克塞基亚斯把英雄从战场移到一场安静的游戏里，让紧张的对称与沉默成为叙事。
+
+
+  看这只瓶时，先注意两人视线交汇的棋盘，再看长矛与盾牌排出的几何线条：画面没有描绘胜负，却让观者知道，一场更大的战斗正在游戏之后等待他们。'
+---
+
+## 中文
+
+![《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》](https://pre19century.chenhua.net/paintings/prehistory/exekias-achilles-ajax-amphora-540bce-3a0cb8e7.jpg)
+
+这只双耳瓶由雅典陶画家埃克塞基亚斯制作并签名，约作于公元前 540 至前 530 年。画面中，特洛伊战争的两位英雄阿喀琉斯与埃阿斯披着盔甲、俯身棋盘，专注地掷骰子；两人的长矛与盾牌在身后形成对称的轮廓。
+
+黑绘技法的工序恰好相反于我们熟悉的“画在亮处”：陶胎保持赭红，人物剪影用黑色釉料涂出，再以刻刀刮出衣纹、胡须与骰子点数。埃克塞基亚斯把英雄从战场移到一场安静的游戏里，让紧张的对称与沉默成为叙事。
+
+看这只瓶时，先注意两人视线交汇的棋盘，再看长矛与盾牌排出的几何线条：画面没有描绘胜负，却让观者知道，一场更大的战斗正在游戏之后等待他们。

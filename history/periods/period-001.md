@@ -49,6 +49,37 @@ works:
 - tassili-najjer-cattle-4000bce
 - ubirr-rock-art-5000bce
 - ishtar-gate-babylon-575bce
+- wall-paint-beautiful-construction-good-looking
+- 2019-07-31-hermitage-3568-relief-representing-assyrian-war
+- blue-mountains-national-park-au-three-sisters-2019-1987-9
+- 20041229-olmec-head-museo-nacional-de-antropologia
+- 02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi
+- alabaster-relief-fragment-of-bull-hunting-from-palace-at-n
+- cape-bridgewater-au-blowholes-2019-0813
+- aztec-solar-or-mexica-calendar-04
+- 02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol
+- alabaster-relief-fragment-of-tribute-bearer-from-palace-at
+- cape-bridgewater-au-petrified-forest-2019-0755
+- cabeza-olmeca-6-de-san-lorenzo-veracruz-museo-nacional-de
+- affreschi-da-akrotiri-su-thera-santorini-1650-1500-ac-ca-v
+- alabaster-bas-relief-non-assyrian-mercenaries-part-of-the
+- cape-bridgewater-au-petrified-forest-2019-0757
+- cabeza-olmeca-6-de-san-lorenzo-veracruz-museo-nacional-de-2
+- affreschi-da-akrotiri-su-thera-santorini-1650-1500-ac-ca-v-2
+- an-auroch-symbol-of-adad-hadad-storm-and-rain-god-of-ancie
+- cape-bridgewater-au-petrified-forest-2019-0760
+- cabeza-olmeca-del-museo-nacional-de-antropologia
+- affreschi-da-akrotiri-su-thera-santorini-1650-1500-ac-ca-v-3
+- ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin
+- cape-bridgewater-au-petrified-forest-2019-0768
+- cabeza-olmeca-en-el-museo-de-antropologia-de-xalapa
+- affreschi-da-akrotiri-su-thera-santorini-1650-1500-ac-ca-v-4
+- ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin-2
+- cape-bridgewater-au-petrified-forest-2019-0771
+- cabeza-olmeca-en-patio-del-museo-01
+- akrotiri-spring-fresco
+- ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin-3
+- cape-bridgewater-au-petrified-forest-2019-0775
 hero_caption_zh: 拉斯科洞窟壁画，约前 17000 年。
 hero_caption_en: Lascaux Cave paintings, c. 17000 BCE.
 ---

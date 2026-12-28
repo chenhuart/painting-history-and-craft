@@ -49,6 +49,42 @@ works:
 - san-bartolo-mural-200bce
 - han-tomb-brick-henan-100ce
 - roman-fresco-london-goat-80ce
+- 182-persee-decapitant-la-gorgone
+- achaemenid-cylinder-seal-showing-2-scenes-an-achaemenid-ki
+- dahuting-eastern-han-tombs-door-mural
+- 11tonina-skeleton
+- amfora-with-perseus-nessos-painter-620-610-bc-191269
+- achaemenid-cylinder-seal-showing-2-scenes-an-achaemenid-ki-2
+- dahuting-eastern-han-tombs-mural-door-beast-image
+- 2019-02-24-museo-nacional-de-antropologia-228
+- ancient-roman-fresco-in-casa-di-ottavio-quartione-pompeii
+- achaemenid-king-killing-a-greek-hoplite
+- dahuting-eastern-han-tombs-mural-1
+- balamku-fresco-14179650470
+- ancient-roman-fresco-in-house-i-10-1-of-pompeii-4844286758
+- achaemenid-king-killing-enemy
+- dahuting-eastern-han-tombs-mural-10
+- chancay-vessel-walters-20092035
+- ancient-roman-fresco-in-pompeii
+- achaemenids-fighting-against-scythians
+- dahuting-eastern-han-tombs-mural-11
+- chancay-vessel-walters-20092035-back
+- ancient-roman-fresco-in-room-19-of-the-house-of-menander-p
+- conical-seal-met-vsz1999-325-116
+- dahuting-eastern-han-tombs-mural-12
+- chancay-vessel-walters-20092035-three-quarter
+- ancient-roman-fresco-in-the-house-of-menander-pompeii-4844
+- conical-seal-met-vsz1999-325-118
+- dahuting-eastern-han-tombs-mural-13
+- chancay-vessel-walters-20092035-three-quarter-cropped
+- ancient-roman-fresco-in-the-thermopolium-pompeii
+- conical-seal-met-vsz1999-325-120
+- dahuting-eastern-han-tombs-mural-14
+- detail-of-mayan-frieze-from-classic-era-palenque-archaeolo
+- ancient-roman-fresco-of-cyparissus-in-the-house-of-the-vet
+- crude-sketch-of-man-with-hadrian-style-hair-found-on-the-r
+- dahuting-eastern-han-tombs-mural-15
+- fachada-de-placeres-en-el-museo-nacional-de-antropologia
 hero_caption_zh: 利维娅别墅花园壁画，约前 30—前 20 年。
 hero_caption_en: Garden fresco from the Villa of Livia, c. 30–20 BCE.
 ---

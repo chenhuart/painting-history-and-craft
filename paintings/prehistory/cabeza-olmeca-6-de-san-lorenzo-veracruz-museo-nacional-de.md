@@ -128,6 +128,8 @@ stage: stage1c
 
 阅读时建议先看整体构图与主体位置，再检查线条、明暗、色彩与材料留下的痕迹；最后回到来源页核对作者、年代与馆藏。由于开放档案的元数据可能由不同上传者整理，本记录对作者与年代采用审慎的“约”与来源并存方式，后续可继续校正。
 
+此外，这件作品在美洲的石雕传统中，与同时代及跨区域的图像形成可对照的关系：从题材选择、构图安排到材料与观看方式，都能为理解“补入前500以前段、美洲区域的中美洲早期图像权力样本，服务于“洞窟、墓室与神殿：”提供更具体的线索。读者可将它与相关故事线、技法标签及同年代条目并读，继续追踪图像在不同语境中的流变。
+
 ## English
 
 ![Cabeza Olmeca 6 de San Lorenzo (Veracruz) - Museo Nacional de Antropología - Labios](https://pre19century.chenhua.net/paintings/prehistory/cabeza-olmeca-6-de-san-lorenzo-veracruz-museo-nacional-de-e98e5fdb.jpg)

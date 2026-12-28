@@ -69,7 +69,6 @@ works:
 - fregio-rosso-palazzo-di-varakhsha-camera-11-pareti-sud-ed-3
 - frontispiece-for-the-lotus-sutra-myobop-yonhwa-kyong-lacma
 - borobudur-relief-panel-0969
-- murals-in-bagh-rock-cut-caves
 - abbasid-koran-folio-from-egypt
 - museum-of-ancient-varakhsha-and-history-of-pottery-art-nad
 - frontispiece-for-the-lotus-sutra-myobop-yonhwa-kyong-lacma-2
@@ -112,11 +111,12 @@ works:
 - borobudur-temple-park-indonesia-reliefs-of-borobudur-02
 - ajanta-caves-from-cave-26
 - varahsha18
-- genji-emaki-yadorigi
 - elephant-bas-relief-in-borobudur-indonesia
 - ajanta-caves-panorama-2010
 - varahsha19
 - genji-emaki-yomogiu
+- kinnaras-with-cymbals-and-stick-zither-vina-from-kitlv-103
+- ajanta-caves-view
 hero_caption_zh: 阿旃陀第一窟莲花手菩萨壁画，约 5 世纪。
 hero_caption_en: Bodhisattva Padmapani, Ajanta Cave 1, c. 5th century CE.
 ---

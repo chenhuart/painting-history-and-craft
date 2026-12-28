@@ -108,7 +108,7 @@ sources_extra:
 related:
 - tomb-of-diver-470bce
 - villa-of-livia-garden-fresco-20bce
-- feast-chess-market
+- tomb-of-leopards-tarquinia-470bce
 fetched_at: '2026-12-27T22:40:00'
 upstream: commons
 stage: Stage 1 batch 1

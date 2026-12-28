@@ -112,7 +112,7 @@ sources_extra:
   url: https://www.smb.museum/en/museums-institutions/pergamonmuseum/
   note: 重建门体与馆藏
 related:
-- persepolis-apadana-relief-500bce
+- ishtar-gate-babylon-575bce
 - tassili-najjer-cattle-4000bce
 - justinian-mosaic-san-vitale-547ce
 fetched_at: '2026-12-27T22:40:00'

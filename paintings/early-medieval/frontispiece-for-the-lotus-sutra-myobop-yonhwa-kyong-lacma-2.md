@@ -127,6 +127,8 @@ stage: stage1c
 
 阅读时建议先看整体构图与主体位置，再检查线条、明暗、色彩与材料留下的痕迹；最后回到来源页核对作者、年代与馆藏。由于开放档案的元数据可能由不同上传者整理，本记录对作者与年代采用审慎的“约”与来源并存方式，后续可继续校正。
 
+此外，这件作品在东亚的手抄本传统中，与同时代及跨区域的图像形成可对照的关系：从题材选择、构图安排到材料与观看方式，都能为理解“补入400–999段、东亚区域的东亚佛经版画前身样本，服务于“湿壁画、镶嵌与手抄”提供更具体的线索。读者可将它与相关故事线、技法标签及同年代条目并读，继续追踪图像在不同语境中的流变。
+
 ## English
 
 ![Frontispiece for the Lotus Sutra (Myobop yonhwa-kyong) LACMA M.82.215.11 (2 of 5)](https://pre19century.chenhua.net/paintings/early-medieval/frontispiece-for-the-lotus-sutra-myobop-yonhwa-kyong-lacma-2-1ab5dbff.jpg)

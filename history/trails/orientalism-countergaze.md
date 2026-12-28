@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: a-military-officer-of-the-east-india-company
+hero: matisse-luxe-calme-volupte-1904
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `a-military-officer-of-the-east-india-company` — 以《《A military officer of the East India Company》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-2. `a-military-officer-of-the-east-india-company-cropped` — 以《《A military officer of the East India Company (cropped)》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-3. `a-mughal-infantryman` — 以《《A Mughal Infantryman》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-4. `a-priestly-figure-seated` — 以《《A Priestly Figure Seated》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-5. `a-tiger-hunt-at-jhajjar-rohtak-district-panjab` — 以《《A tiger hunt at Jhajjar, Rohtak District, Panjab》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-6. `a-two-tiered-carriage-drawn-by-four-elephants` — 以《《A two-tiered carriage drawn by four elephants》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-7. `an-elephant-with-a-red-saddle-cloth-and-a-mahout` — 以《《An elephant with a red saddle-cloth and a mahout.》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
-8. `ankara-silah-taciri-by-osman-hamdi-bey-0439` — 以《《Ankara Silah Taciri by Osman Hamdi Bey 0439》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+1. `matisse-luxe-calme-volupte-1904` — 以《《奢华、宁静与愉悦》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+2. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+3. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+4. `bagh-caves-rang-mahal-550ce` — 以《《巴格石窟壁画（Rang Mahal）》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+5. `bayeux-tapestry-halley-1070ce` — 以《《贝叶挂毯：哈雷彗星与哈罗德加冕》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+6. `bhimbetka-rock-painting-7000bce` — 以《《宾贝特卡岩画》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+7. `bonampak-mural-790ce` — 以《《博南帕克壁画》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
+8. `chauvet-cave-horses-31000bce` — 以《《肖维洞窟的马群壁画》》为入口，观察比较欧洲东方主义绘画与本地画家、外销画、殖民在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。比较欧洲东方主义绘画与本地画家、外销画、殖民地自我呈现之间的凝视关系。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。比较欧洲东方主义绘画与本地画家、外销画、殖民地自我呈现之间的凝视关系。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“东方主义与反凝视：谁在看“他者””沿着一条清晰的问题线展开：比较欧洲东方主义绘画与本地画家、外销画、殖民地自我呈现之间的凝视关系。 本路线选取 8 件作品，从《《A military officer of the East India Company》》（南亚，1850）、《《A military officer of the East India Company (cropped)》》（南亚，1850）、《《A Mughal Infantryman》》（南亚，1850）、《《A Priestly Figure Seated》》（南亚，1850）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“东方主义与反凝视：谁在看“他者””沿着一条清晰的问题线展开：比较欧洲东方主义绘画与本地画家、外销画、殖民地自我呈现之间的凝视关系。 本路线选取 8 件作品，从《《奢华、宁静与愉悦》》（欧洲，1904）、《《阿尔奇寺杜康殿壁画与彩塑》》（南亚，1100）、《《吴哥窟回廊浮雕》》（东南亚，1150）、《《巴格石窟壁画（Rang Mahal）》》（南亚，550）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“东方主义与反凝视：谁在看“他者””不是封闭的经典名单，而是一条可以继续生长的路线。它把《《A military officer of the East India Company》》（南亚，1850）、《《A military officer of the East India Company (cropped)》》（南亚，1850）、《《A Mughal Infantryman》》（南亚，1850）、《《A Priestly Figure Seated》》（南亚，1850）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“东方主义与反凝视：谁在看“他者””不是封闭的经典名单，而是一条可以继续生长的路线。它把《《奢华、宁静与愉悦》》（欧洲，1904）、《《阿尔奇寺杜康殿壁画与彩塑》》（南亚，1100）、《《吴哥窟回廊浮雕》》（东南亚，1150）、《《巴格石窟壁画（Rang Mahal）》》（南亚，550）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `a-military-officer-of-the-east-india-company` — Use A military officer of the East India Company as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `a-military-officer-of-the-east-india-company-cropped` — Use A military officer of the East India Company (cropped) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `a-mughal-infantryman` — Use A Mughal Infantryman as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `a-priestly-figure-seated` — Use A Priestly Figure Seated as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `a-tiger-hunt-at-jhajjar-rohtak-district-panjab` — Use A tiger hunt at Jhajjar, Rohtak District, Panjab as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `a-two-tiered-carriage-drawn-by-four-elephants` — Use A two-tiered carriage drawn by four elephants as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `an-elephant-with-a-red-saddle-cloth-and-a-mahout` — Use An elephant with a red saddle-cloth and a mahout. as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `ankara-silah-taciri-by-osman-hamdi-bey-0439` — Use Ankara Silah Taciri by Osman Hamdi Bey 0439 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `matisse-luxe-calme-volupte-1904` — Use Luxe, calme et volupté as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `bagh-caves-rang-mahal-550ce` — Use Murals in the Bagh Caves (Rang Mahal) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `bayeux-tapestry-halley-1070ce` — Use Bayeux Tapestry: Halley's Comet and Harold's Coronation as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `bhimbetka-rock-painting-7000bce` — Use Rock Paintings at Bhimbetka as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `bonampak-mural-790ce` — Use Bonampak Murals as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `chauvet-cave-horses-31000bce` — Use Horses in Chauvet Cave as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'Orientalism and the Counter-Gaze: Who Looks at the Other?' follows a clear question: 比较欧洲东方主义绘画与本地画家、外销画、殖民地自我呈现之间的凝视关系。 This route gathers 8 works, beginning with A military officer of the East India Company, A military officer of the East India Company (cropped), A Mughal Infantryman, A Priestly Figure Seated, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'Orientalism and the Counter-Gaze: Who Looks at the Other?' follows a clear question: 比较欧洲东方主义绘画与本地画家、外销画、殖民地自我呈现之间的凝视关系。 This route gathers 8 works, beginning with Luxe, calme et volupté, Alchi Monastery Mural and Sculpture, Relief at Angkor Wat, Murals in the Bagh Caves (Rang Mahal), and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'Orientalism and the Counter-Gaze: Who Looks at the Other?' is not a closed canon but a route that can keep growing. By placing A military officer of the East India Company, A military officer of the East India Company (cropped), A Mughal Infantryman, A Priestly Figure Seated in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'Orientalism and the Counter-Gaze: Who Looks at the Other?' is not a closed canon but a route that can keep growing. By placing Luxe, calme et volupté, Alchi Monastery Mural and Sculpture, Relief at Angkor Wat, Murals in the Bagh Caves (Rang Mahal) in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 

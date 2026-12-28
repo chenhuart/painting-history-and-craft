@@ -34,23 +34,23 @@ stage: Stage 7
 **路线**
 
 1. `chauvet-cave-horses-31000bce` — 以《《肖维洞窟的马群壁画》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-2. `20041229-olmec-head-museo-nacional-de-antropologia` — 以《《20041229-Olmec Head (Museo Nacional de Antropología)》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-3. `2019-07-31-hermitage-3568-relief-representing-assyrian-war` — 以《《2019-07-31-Hermitage-3568-Relief representing Assyrian Warriors》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-4. `alabaster-bas-relief-non-assyrian-mercenaries-part-of-the` — 以《《Alabaster-bas relief, non-Assyrian mercenaries part of the Assyrian army, holding spears and shields. From the South-Wes》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-5. `alabaster-relief-fragment-of-bull-hunting-from-palace-at-n` — 以《《Alabaster Relief Fragment of Bull-Hunting from Palace at Nimrud, 883-859 BC》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-6. `alabaster-relief-fragment-of-tribute-bearer-from-palace-at` — 以《《Alabaster Relief Fragment of Tribute-Bearer from Palace at Nimrud, 883-859 BC》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-7. `ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin` — 以《《Ancient Assyria Bas-Relief of Armed Soldiers, Palace of King Sennacherib (704-689 BC)》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
-8. `ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin-2` — 以《《Ancient Assyria Bas-Relief of Armed Soldiers, Palace of King Sennacherib (704-689 BC) (a)》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+2. `bhimbetka-rock-painting-7000bce` — 以《《宾贝特卡岩画》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+3. `guo-xi-early-spring-1072ce` — 以《《早春图》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+4. `han-tomb-brick-henan-100ce` — 以《《汉画像砖（河南博物院藏）》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+5. `ishtar-gate-babylon-575bce` — 以《《巴比伦伊什塔尔门》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+6. `san-bartolo-mural-200bce` — 以《《圣巴托洛壁画（Sub-1）》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+7. `tassili-najjer-cattle-4000bce` — 以《《塔西利·恩·阿杰尔岩画：舞蹈与牛群》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
+8. `tomb-of-diver-470bce` — 以《《帕埃斯图姆潜水者之墓壁画》》为入口，观察从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，追问图像在“绘画”成为独立门类之前承担的仪式、记忆与权力功能。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，追问图像在“绘画”成为独立门类之前承担的仪式、记忆与权力功能。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“洞窟、墓室与神殿：图像之前的“画””沿着一条清晰的问题线展开：从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，追问图像在“绘画”成为独立门类之前承担的仪式、记忆与权力功能。 本路线选取 8 件作品，从《《肖维洞窟的马群壁画》》（欧洲，-31000）、《《20041229-Olmec Head (Museo Nacional de Antropología)》》（美洲，-800）、《《2019-07-31-Hermitage-3568-Relief representing Assyrian Warriors》》（西亚·北非，-800）、《《Alabaster-bas relief, non-Assyrian mercenaries part of the Assyrian army, holding spears and shields. From the South-Wes》》（西亚·北非，-800）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“洞窟、墓室与神殿：图像之前的“画””沿着一条清晰的问题线展开：从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，追问图像在“绘画”成为独立门类之前承担的仪式、记忆与权力功能。 本路线选取 8 件作品，从《《肖维洞窟的马群壁画》》（欧洲，-31000）、《《宾贝特卡岩画》》（南亚，-7000）、《《早春图》》（东亚，1072）、《《汉画像砖（河南博物院藏）》》（东亚，100）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“洞窟、墓室与神殿：图像之前的“画””不是封闭的经典名单，而是一条可以继续生长的路线。它把《《肖维洞窟的马群壁画》》（欧洲，-31000）、《《20041229-Olmec Head (Museo Nacional de Antropología)》》（美洲，-800）、《《2019-07-31-Hermitage-3568-Relief representing Assyrian Warriors》》（西亚·北非，-800）、《《Alabaster-bas relief, non-Assyrian mercenaries part of the Assyrian army, holding spears and shields. From the South-Wes》》（西亚·北非，-800）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“洞窟、墓室与神殿：图像之前的“画””不是封闭的经典名单，而是一条可以继续生长的路线。它把《《肖维洞窟的马群壁画》》（欧洲，-31000）、《《宾贝特卡岩画》》（南亚，-7000）、《《早春图》》（东亚，1072）、《《汉画像砖（河南博物院藏）》》（东亚，100）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -69,23 +69,23 @@ stage: Stage 7
 **Route**
 
 1. `chauvet-cave-horses-31000bce` — Use Horses in Chauvet Cave as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `20041229-olmec-head-museo-nacional-de-antropologia` — Use 20041229-Olmec Head (Museo Nacional de Antropología) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `2019-07-31-hermitage-3568-relief-representing-assyrian-war` — Use 2019-07-31-Hermitage-3568-Relief representing Assyrian Warriors as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `alabaster-bas-relief-non-assyrian-mercenaries-part-of-the` — Use Alabaster-bas relief, non-Assyrian mercenaries part of the Assyrian army, holding spears and shields. From the South-Wes as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `alabaster-relief-fragment-of-bull-hunting-from-palace-at-n` — Use Alabaster Relief Fragment of Bull-Hunting from Palace at Nimrud, 883-859 BC as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `alabaster-relief-fragment-of-tribute-bearer-from-palace-at` — Use Alabaster Relief Fragment of Tribute-Bearer from Palace at Nimrud, 883-859 BC as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin` — Use Ancient Assyria Bas-Relief of Armed Soldiers, Palace of King Sennacherib (704-689 BC) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin-2` — Use Ancient Assyria Bas-Relief of Armed Soldiers, Palace of King Sennacherib (704-689 BC) (a) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `bhimbetka-rock-painting-7000bce` — Use Rock Paintings at Bhimbetka as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `guo-xi-early-spring-1072ce` — Use Early Spring as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `han-tomb-brick-henan-100ce` — Use Han Tomb Brick in the Henan Museum as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `ishtar-gate-babylon-575bce` — Use The Ishtar Gate of Babylon as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `san-bartolo-mural-200bce` — Use San Bartolo Murals (Pinturas Sub-1) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `tassili-najjer-cattle-4000bce` — Use Dance Scene with Cattle, Tassili n'Ajjer as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `tomb-of-diver-470bce` — Use Fresco from the Tomb of the Diver, Paestum as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'Caves, Tombs and Temples: Image Before Painting' follows a clear question: 从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，追问图像在“绘画”成为独立门类之前承担的仪式、记忆与权力功能。 This route gathers 8 works, beginning with Horses in Chauvet Cave, 20041229-Olmec Head (Museo Nacional de Antropología), 2019-07-31-Hermitage-3568-Relief representing Assyrian Warriors, Alabaster-bas relief, non-Assyrian mercenaries part of the Assyrian army, holding spears and shields. From the South-Wes, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'Caves, Tombs and Temples: Image Before Painting' follows a clear question: 从史前洞窟到埃及墓室、爱琴海壁画与早期岩画，追问图像在“绘画”成为独立门类之前承担的仪式、记忆与权力功能。 This route gathers 8 works, beginning with Horses in Chauvet Cave, Rock Paintings at Bhimbetka, Early Spring, Han Tomb Brick in the Henan Museum, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'Caves, Tombs and Temples: Image Before Painting' is not a closed canon but a route that can keep growing. By placing Horses in Chauvet Cave, 20041229-Olmec Head (Museo Nacional de Antropología), 2019-07-31-Hermitage-3568-Relief representing Assyrian Warriors, Alabaster-bas relief, non-Assyrian mercenaries part of the Assyrian army, holding spears and shields. From the South-Wes in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'Caves, Tombs and Temples: Image Before Painting' is not a closed canon but a route that can keep growing. By placing Horses in Chauvet Cave, Rock Paintings at Bhimbetka, Early Spring, Han Tomb Brick in the Henan Museum in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 

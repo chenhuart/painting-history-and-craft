@@ -37,16 +37,16 @@ stage: Stage 7
 2. `han-tomb-brick-henan-100ce` — 以《《汉画像砖（河南博物院藏）》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
 3. `ishtar-gate-babylon-575bce` — 以《《巴比伦伊什塔尔门》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
 4. `san-bartolo-mural-200bce` — 以《《圣巴托洛壁画（Sub-1）》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
-5. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — 以《《03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
-6. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — 以《《02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
-7. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
-8. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — 以《《02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
+5. `exekias-achilles-ajax-amphora-540bce` — 以《《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
+6. `tomb-of-diver-470bce` — 以《《帕埃斯图姆潜水者之墓壁画》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
+7. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
+8. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察比较四大帝国的视觉语法：雅典瓶画、罗马壁画、在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。比较四大帝国的视觉语法：雅典瓶画、罗马壁画、波斯波利斯浮雕与汉墓画像如何把身体、朝贡与秩序组织成可读的图像。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。比较四大帝国的视觉语法：雅典瓶画、罗马壁画、波斯波利斯浮雕与汉墓画像如何把身体、朝贡与秩序组织成可读的图像。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `han-tomb-brick-henan-100ce` — Use Han Tomb Brick in the Henan Museum as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `ishtar-gate-babylon-575bce` — Use The Ishtar Gate of Babylon as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `san-bartolo-mural-200bce` — Use San Bartolo Murals (Pinturas Sub-1) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — Use 03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — Use 02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — Use 02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `exekias-achilles-ajax-amphora-540bce` — Use Exekias: Achilles and Ajax Playing Dice as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `tomb-of-diver-470bce` — Use Fresco from the Tomb of the Diver, Paestum as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 

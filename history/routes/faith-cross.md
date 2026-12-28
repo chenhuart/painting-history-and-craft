@@ -37,16 +37,16 @@ stage: Stage 7
 2. `ubirr-rock-art-5000bce` — 以《《乌比尔岩画》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
 3. `water-moon-avalokiteshvara-1323ce` — 以《《高丽水月观音图》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
 4. `ajanta-padmapani-cave1-450ce` — 以《《阿旃陀第一窟：莲花手菩萨》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
-5. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
-6. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — 以《《03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
-7. `0581ha-simone-martini-madonna-from-the-annunciation-scene` — 以《《0581Ha. Simone Martini. Madonna from the Annunciation Scene》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
-8. `06-04-11-25-damascus-umayyad-mosque-4883607849` — 以《《06-04-11 25 Damascus Umayyad Mosque (4883607849)》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
+5. `justinian-mosaic-san-vitale-547ce` — 以《《拉文纳圣维塔莱教堂：查士丁尼与随从》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
+6. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
+7. `bagh-caves-rang-mahal-550ce` — 以《《巴格石窟壁画（Rang Mahal）》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
+8. `dunhuang-cave272-devas-430ce` — 以《《莫高窟第272窟诸天壁画》》为入口，观察新增跨站线：宗教绘画、圣像、佛教壁画与摄影对在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。新增跨站线：宗教绘画、圣像、佛教壁画与摄影对朝圣、仪式和宗教空间的记录。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。新增跨站线：宗教绘画、圣像、佛教壁画与摄影对朝圣、仪式和宗教空间的记录。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `ubirr-rock-art-5000bce` — Use Rock Art at Ubirr, Kakadu as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `water-moon-avalokiteshvara-1323ce` — Use Water-Moon Avalokiteshvara as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `ajanta-padmapani-cave1-450ce` — Use Bodhisattva Padmapani, Ajanta Cave 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — Use 03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `0581ha-simone-martini-madonna-from-the-annunciation-scene` — Use 0581Ha. Simone Martini. Madonna from the Annunciation Scene as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `06-04-11-25-damascus-umayyad-mosque-4883607849` — Use 06-04-11 25 Damascus Umayyad Mosque (4883607849) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `justinian-mosaic-san-vitale-547ce` — Use Emperor Justinian and His Entourage, San Vitale as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `bagh-caves-rang-mahal-550ce` — Use Murals in the Bagh Caves (Rang Mahal) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `dunhuang-cave272-devas-430ce` — Use Devas, Mogao Cave 272 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -96,5 +96,9 @@ Three layers can guide the route. First, form: how does the image organise sight
 'Faith: Icons, Temples and Documentary' is not a closed canon but a route that can keep growing. By placing Rabula Gospels: Crucifixion Page, Rock Art at Ubirr, Kakadu, Water-Moon Avalokiteshvara, Bodhisattva Padmapani, Ajanta Cave 1 in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
+
+**Further note**
+
+This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (大英图书馆；Met；敦煌研究院；Getty Museum) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: 1848-taras-shevchenko-kazakh-on-horseback
+hero: bonampak-mural-790ce
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `1848-taras-shevchenko-kazakh-on-horseback` — 以《《1848 - Taras Shevchenko - Kazakh on horseback -》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-2. `a-fisherman-ca-1884-by-georges-seurat-original-from-yale-u` — 以《《A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by rawpixel. (50》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-3. `along-the-river-7-119-3` — 以《《Along the River 7-119-3》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-4. `along-the-river-during-the-qingming-festival-by-shen-yuan` — 以《《Along the River During the Qingming Festival (by Shen Yuan)》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-5. `along-the-river-during-the-qingming-festival-qing-court-ve` — 以《《Along the River During the Qingming Festival (Qing Court Version)》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-6. `along-the-river-during-the-qingming-festival-qing-court-ve-2` — 以《《Along the River During the Qingming Festival (Qing Court Version) 01》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-7. `americo-avai` — 以《《Americo-avaí》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
-8. `americo-chaco-mhn` — 以《《Americo-chaco-MHN》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+1. `bonampak-mural-790ce` — 以《《博南帕克壁画》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+2. `bayeux-tapestry-halley-1070ce` — 以《《贝叶挂毯：哈雷彗星与哈罗德加冕》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+3. `zhang-zeduan-qingming-scroll-1100` — 以《《清明上河图》》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+4. `today-10-07-img1` — 以《艾德加·愛倫·坡 · 影像 1》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+5. `today-10-07-img2` — 以《艾德加·愛倫·坡 · 影像 2》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+6. `today-10-07-img3` — 以《艾德加·愛倫·坡 · 影像 3》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+7. `today-10-07-img4` — 以《艾德加·愛倫·坡 · 影像 4》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
+8. `today-10-07-img5` — 以《艾德加·愛倫·坡 · 影像 5》为入口，观察以长卷、城市全景、街景绘画与 19 世纪都市在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。以长卷、城市全景、街景绘画与 19 世纪都市绘画为线，比较城市如何被观看、被规划、被商品化。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。以长卷、城市全景、街景绘画与 19 世纪都市绘画为线，比较城市如何被观看、被规划、被商品化。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“城市与街道：从《清明上河图》到现代都市”沿着一条清晰的问题线展开：以长卷、城市全景、街景绘画与 19 世纪都市绘画为线，比较城市如何被观看、被规划、被商品化。 本路线选取 8 件作品，从《《1848 - Taras Shevchenko - Kazakh on horseback -》》（中亚，1848）、《《A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by rawpixel. (50》》（欧洲，1850）、《《Along the River 7-119-3》》（东亚，1200）、《《Along the River During the Qingming Festival (by Shen Yuan)》》（东亚，1500）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“城市与街道：从《清明上河图》到现代都市”沿着一条清晰的问题线展开：以长卷、城市全景、街景绘画与 19 世纪都市绘画为线，比较城市如何被观看、被规划、被商品化。 本路线选取 8 件作品，从《《博南帕克壁画》》（美洲，790）、《《贝叶挂毯：哈雷彗星与哈罗德加冕》》（欧洲，1070）、《《清明上河图》》（中国，1100）、《艾德加·愛倫·坡 · 影像 1》（世界，1849）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“城市与街道：从《清明上河图》到现代都市”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《1848 - Taras Shevchenko - Kazakh on horseback -》》（中亚，1848）、《《A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by rawpixel. (50》》（欧洲，1850）、《《Along the River 7-119-3》》（东亚，1200）、《《Along the River During the Qingming Festival (by Shen Yuan)》》（东亚，1500）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“城市与街道：从《清明上河图》到现代都市”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《博南帕克壁画》》（美洲，790）、《《贝叶挂毯：哈雷彗星与哈罗德加冕》》（欧洲，1070）、《《清明上河图》》（中国，1100）、《艾德加·愛倫·坡 · 影像 1》（世界，1849）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `1848-taras-shevchenko-kazakh-on-horseback` — Use 1848 - Taras Shevchenko - Kazakh on horseback - as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `a-fisherman-ca-1884-by-georges-seurat-original-from-yale-u` — Use A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by rawpixel. (50 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `along-the-river-7-119-3` — Use Along the River 7-119-3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `along-the-river-during-the-qingming-festival-by-shen-yuan` — Use Along the River During the Qingming Festival (by Shen Yuan) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `along-the-river-during-the-qingming-festival-qing-court-ve` — Use Along the River During the Qingming Festival (Qing Court Version) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `along-the-river-during-the-qingming-festival-qing-court-ve-2` — Use Along the River During the Qingming Festival (Qing Court Version) 01 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `americo-avai` — Use Americo-avaí as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `americo-chaco-mhn` — Use Americo-chaco-MHN as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `bonampak-mural-790ce` — Use Bonampak Murals as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `bayeux-tapestry-halley-1070ce` — Use Bayeux Tapestry: Halley's Comet and Harold's Coronation as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `zhang-zeduan-qingming-scroll-1100` — Use Along the River During the Qingming Festival as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `today-10-07-img1` — Use 艾德加·愛倫·坡 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `today-10-07-img2` — Use 艾德加·愛倫·坡 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `today-10-07-img3` — Use 艾德加·愛倫·坡 · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `today-10-07-img4` — Use 艾德加·愛倫·坡 · 影像 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `today-10-07-img5` — Use 艾德加·愛倫·坡 · 影像 5 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'City and Street: From Qingming Scroll to the Modern Metropolis' follows a clear question: 以长卷、城市全景、街景绘画与 19 世纪都市绘画为线，比较城市如何被观看、被规划、被商品化。 This route gathers 8 works, beginning with 1848 - Taras Shevchenko - Kazakh on horseback -, A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by rawpixel. (50, Along the River 7-119-3, Along the River During the Qingming Festival (by Shen Yuan), and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'City and Street: From Qingming Scroll to the Modern Metropolis' follows a clear question: 以长卷、城市全景、街景绘画与 19 世纪都市绘画为线，比较城市如何被观看、被规划、被商品化。 This route gathers 8 works, beginning with Bonampak Murals, Bayeux Tapestry: Halley's Comet and Harold's Coronation, Along the River During the Qingming Festival, 艾德加·愛倫·坡 · 影像 1, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'City and Street: From Qingming Scroll to the Modern Metropolis' is not a closed canon but a route that can keep growing. By placing 1848 - Taras Shevchenko - Kazakh on horseback -, A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by rawpixel. (50, Along the River 7-119-3, Along the River During the Qingming Festival (by Shen Yuan) in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'City and Street: From Qingming Scroll to the Modern Metropolis' is not a closed canon but a route that can keep growing. By placing Bonampak Murals, Bayeux Tapestry: Halley's Comet and Harold's Coronation, Along the River During the Qingming Festival, 艾德加·愛倫·坡 · 影像 1 in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 

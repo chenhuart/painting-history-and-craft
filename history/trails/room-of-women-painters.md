@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: 2013-par-03545-0078-elisabeth-louise-vigee-le-brun-portrai
+hero: artemisia-judith-1620
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `2013-par-03545-0078-elisabeth-louise-vigee-le-brun-portrai` — 以《《2013 PAR 03545 0078 elisabeth-louise vigee-le brun portrait de jeune fille)》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-2. `2016-nyr-11932-0018-elisabeth-louise-vigee-le-brun-portrai` — 以《《2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the count siemontkowsky bys)》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-3. `2016-nyr-11932-0018-elisabeth-louise-vigee-le-brun-portrai-2` — 以《《2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the countess siemontkowsky》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-4. `2016-nyr-11932-0024-elisabeth-louise-vigee-le-brun-portrai` — 以《《2016 NYR 11932 0024 elisabeth-louise vigee le brun portrait of marie antoinette bust-lengt)》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-5. `2017-nyr-14277-0032-elisabeth-louise-vigee-le-brun-portrai` — 以《《2017 NYR 14277 0032 elisabeth-louise vigee le brun portrait of the artist bust-length)》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-6. `2018-cks-14772-0054-elisabeth-louise-vigee-le-brun-portrai` — 以《《2018 CKS 14772 0054 elisabeth-louise vigee le brun portrait of la marechale-comtesse de ma)》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-7. `20191025-121220-pat-and-debbie-wiley-donating-a-original-f` — 以《《20191025 121220 Pat and Debbie Wiley donating a original Frida Kahlo painting in Playa de Carmen》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
-8. `a-jerusalem-type-by-henry-ossawa-tanner` — 以《《A Jerusalem Type, by Henry Ossawa Tanner》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+1. `artemisia-judith-1620` — 以《《朱迪斯斩首荷罗孚尼》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+2. `caravaggio-judith-1599` — 以《《朱迪斯斩首荷罗孚尼》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+3. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+4. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+5. `bagh-caves-rang-mahal-550ce` — 以《《巴格石窟壁画（Rang Mahal）》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+6. `bayeux-tapestry-halley-1070ce` — 以《《贝叶挂毯：哈雷彗星与哈罗德加冕》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+7. `bhimbetka-rock-painting-7000bce` — 以《《宾贝特卡岩画》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
+8. `bonampak-mural-790ce` — 以《《博南帕克壁画》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“女性画家的房间”沿着一条清晰的问题线展开：从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 本路线选取 8 件作品，从《《2013 PAR 03545 0078 elisabeth-louise vigee-le brun portrait de jeune fille)》》（欧洲，1700）、《《2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the count siemontkowsky bys)》》（欧洲，1793）、《《2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the countess siemontkowsky》》（欧洲，1793）、《《2016 NYR 11932 0024 elisabeth-louise vigee le brun portrait of marie antoinette bust-lengt)》》（欧洲，1700）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“女性画家的房间”沿着一条清晰的问题线展开：从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 本路线选取 8 件作品，从《《朱迪斯斩首荷罗孚尼》》（欧洲，1620）、《《朱迪斯斩首荷罗孚尼》》（欧洲，1599）、《《阿尔奇寺杜康殿壁画与彩塑》》（南亚，1100）、《《吴哥窟回廊浮雕》》（东南亚，1150）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“女性画家的房间”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《2013 PAR 03545 0078 elisabeth-louise vigee-le brun portrait de jeune fille)》》（欧洲，1700）、《《2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the count siemontkowsky bys)》》（欧洲，1793）、《《2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the countess siemontkowsky》》（欧洲，1793）、《《2016 NYR 11932 0024 elisabeth-louise vigee le brun portrait of marie antoinette bust-lengt)》》（欧洲，1700）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“女性画家的房间”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《朱迪斯斩首荷罗孚尼》》（欧洲，1620）、《《朱迪斯斩首荷罗孚尼》》（欧洲，1599）、《《阿尔奇寺杜康殿壁画与彩塑》》（南亚，1100）、《《吴哥窟回廊浮雕》》（东南亚，1150）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `2013-par-03545-0078-elisabeth-louise-vigee-le-brun-portrai` — Use 2013 PAR 03545 0078 elisabeth-louise vigee-le brun portrait de jeune fille) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `2016-nyr-11932-0018-elisabeth-louise-vigee-le-brun-portrai` — Use 2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the count siemontkowsky bys) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `2016-nyr-11932-0018-elisabeth-louise-vigee-le-brun-portrai-2` — Use 2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the countess siemontkowsky as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `2016-nyr-11932-0024-elisabeth-louise-vigee-le-brun-portrai` — Use 2016 NYR 11932 0024 elisabeth-louise vigee le brun portrait of marie antoinette bust-lengt) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `2017-nyr-14277-0032-elisabeth-louise-vigee-le-brun-portrai` — Use 2017 NYR 14277 0032 elisabeth-louise vigee le brun portrait of the artist bust-length) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `2018-cks-14772-0054-elisabeth-louise-vigee-le-brun-portrai` — Use 2018 CKS 14772 0054 elisabeth-louise vigee le brun portrait of la marechale-comtesse de ma) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `20191025-121220-pat-and-debbie-wiley-donating-a-original-f` — Use 20191025 121220 Pat and Debbie Wiley donating a original Frida Kahlo painting in Playa de Carmen as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `a-jerusalem-type-by-henry-ossawa-tanner` — Use A Jerusalem Type, by Henry Ossawa Tanner as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `artemisia-judith-1620` — Use Judith Slaying Holofernes as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `caravaggio-judith-1599` — Use Judith Beheading Holofernes as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `bagh-caves-rang-mahal-550ce` — Use Murals in the Bagh Caves (Rang Mahal) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `bayeux-tapestry-halley-1070ce` — Use Bayeux Tapestry: Halley's Comet and Harold's Coronation as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `bhimbetka-rock-painting-7000bce` — Use Rock Paintings at Bhimbetka as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `bonampak-mural-790ce` — Use Bonampak Murals as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'A Room of Women Painters' follows a clear question: 从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 This route gathers 8 works, beginning with 2013 PAR 03545 0078 elisabeth-louise vigee-le brun portrait de jeune fille), 2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the count siemontkowsky bys), 2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the countess siemontkowsky, 2016 NYR 11932 0024 elisabeth-louise vigee le brun portrait of marie antoinette bust-lengt), and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'A Room of Women Painters' follows a clear question: 从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 This route gathers 8 works, beginning with Judith Slaying Holofernes, Judith Beheading Holofernes, Alchi Monastery Mural and Sculpture, Relief at Angkor Wat, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,8 +93,12 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'A Room of Women Painters' is not a closed canon but a route that can keep growing. By placing 2013 PAR 03545 0078 elisabeth-louise vigee-le brun portrait de jeune fille), 2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the count siemontkowsky bys), 2016 NYR 11932 0018 elisabeth-louise vigee le brun portrait of the countess siemontkowsky, 2016 NYR 11932 0024 elisabeth-louise vigee le brun portrait of marie antoinette bust-lengt) in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'A Room of Women Painters' is not a closed canon but a route that can keep growing. By placing Judith Slaying Holofernes, Judith Beheading Holofernes, Alchi Monastery Mural and Sculpture, Relief at Angkor Wat in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
+
+**Further note**
+
+This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (National Gallery Women Artists；Met Heilbrunn: Artemisia；《Women, Art, and Society》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

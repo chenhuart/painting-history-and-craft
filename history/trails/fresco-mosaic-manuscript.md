@@ -34,23 +34,23 @@ stage: Stage 7
 **路线**
 
 1. `justinian-mosaic-san-vitale-547ce` — 以《《拉文纳圣维塔莱教堂：查士丁尼与随从》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-2. `10th-century-manuscript-of-2nd-3rd-century-prajnaparamita` — 以《《10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali 》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-3. `11th-century-buddhist-pancaraksa-manuscript-of-8th-century` — 以《《11th-century Buddhist Pancaraksa manuscript of 8th-century original, Pali script, text on spells, benefits and goddess r》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-4. `1509-ce-kalpasutra-manuscript-copy-8th-century-jain-text-s` — 以《《1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-5. `3-master-of-the-devasano-pado-a-monk-is-greeted-at-the-gat` — 以《《3 Master of the Devasano Pado. A Monk is Greeted at the Gate of the Coronation Hall Folio from a Kalpasutra Manuscript. 》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-6. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-7. `angelico-pala-di-fiesole-pilastruini-attr-a-lorenzo-monaco` — 以《《Angelico, pala di fiesole, pilastruini attr. a lorenzo monaco o bottega 01》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
-8. `angelico-pala-di-fiesole-pilastruini-attr-a-lorenzo-monaco-2` — 以《《Angelico, pala di fiesole, pilastruini attr. a lorenzo monaco o bottega 02》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+2. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+3. `bagh-caves-rang-mahal-550ce` — 以《《巴格石窟壁画（Rang Mahal）》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+4. `grolier-codex-page4-1250ce` — 以《《格罗利尔抄本（第4页）》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+5. `rabula-gospels-crucifixion-586ce` — 以《《拉布拉福音书受难图页》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+6. `utrecht-psalter-folio173-825ce` — 以《《乌得勒支诗篇（第173叶）》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+7. `ajanta-padmapani-cave1-450ce` — 以《《阿旃陀第一窟：莲花手菩萨》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
+8. `giotto-lamentation-1305ce` — 以《《乔托〈哀悼基督〉》》为入口，观察比较三种把图像固定在建筑与书籍中的技术：湿壁在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。比较三种把图像固定在建筑与书籍中的技术：湿壁画与空间、镶嵌与光、手抄本与阅读。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。比较三种把图像固定在建筑与书籍中的技术：湿壁画与空间、镶嵌与光、手抄本与阅读。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“湿壁画、镶嵌与手抄本”沿着一条清晰的问题线展开：比较三种把图像固定在建筑与书籍中的技术：湿壁画与空间、镶嵌与光、手抄本与阅读。 本路线选取 8 件作品，从《《拉文纳圣维塔莱教堂：查士丁尼与随从》》（欧洲，547）、《《10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali 》》（南亚，1200）、《《11th-century Buddhist Pancaraksa manuscript of 8th-century original, Pali script, text on spells, benefits and goddess r》》（南亚，1200）、《《1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway》》（南亚，1200）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“湿壁画、镶嵌与手抄本”沿着一条清晰的问题线展开：比较三种把图像固定在建筑与书籍中的技术：湿壁画与空间、镶嵌与光、手抄本与阅读。 本路线选取 8 件作品，从《《拉文纳圣维塔莱教堂：查士丁尼与随从》》（欧洲，547）、《《阿尔奇寺杜康殿壁画与彩塑》》（南亚，1100）、《《巴格石窟壁画（Rang Mahal）》》（南亚，550）、《《格罗利尔抄本（第4页）》》（美洲，1250）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“湿壁画、镶嵌与手抄本”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《拉文纳圣维塔莱教堂：查士丁尼与随从》》（欧洲，547）、《《10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali 》》（南亚，1200）、《《11th-century Buddhist Pancaraksa manuscript of 8th-century original, Pali script, text on spells, benefits and goddess r》》（南亚，1200）、《《1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway》》（南亚，1200）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“湿壁画、镶嵌与手抄本”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《拉文纳圣维塔莱教堂：查士丁尼与随从》》（欧洲，547）、《《阿尔奇寺杜康殿壁画与彩塑》》（南亚，1100）、《《巴格石窟壁画（Rang Mahal）》》（南亚，550）、《《格罗利尔抄本（第4页）》》（美洲，1250）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -69,23 +69,23 @@ stage: Stage 7
 **Route**
 
 1. `justinian-mosaic-san-vitale-547ce` — Use Emperor Justinian and His Entourage, San Vitale as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `10th-century-manuscript-of-2nd-3rd-century-prajnaparamita` — Use 10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali  as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `11th-century-buddhist-pancaraksa-manuscript-of-8th-century` — Use 11th-century Buddhist Pancaraksa manuscript of 8th-century original, Pali script, text on spells, benefits and goddess r as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `1509-ce-kalpasutra-manuscript-copy-8th-century-jain-text-s` — Use 1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `3-master-of-the-devasano-pado-a-monk-is-greeted-at-the-gat` — Use 3 Master of the Devasano Pado. A Monk is Greeted at the Gate of the Coronation Hall Folio from a Kalpasutra Manuscript.  as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `angelico-pala-di-fiesole-pilastruini-attr-a-lorenzo-monaco` — Use Angelico, pala di fiesole, pilastruini attr. a lorenzo monaco o bottega 01 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `angelico-pala-di-fiesole-pilastruini-attr-a-lorenzo-monaco-2` — Use Angelico, pala di fiesole, pilastruini attr. a lorenzo monaco o bottega 02 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `bagh-caves-rang-mahal-550ce` — Use Murals in the Bagh Caves (Rang Mahal) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `grolier-codex-page4-1250ce` — Use Grolier Codex, page 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `rabula-gospels-crucifixion-586ce` — Use Rabula Gospels: Crucifixion Page as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `utrecht-psalter-folio173-825ce` — Use Utrecht Psalter, folio 173 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `ajanta-padmapani-cave1-450ce` — Use Bodhisattva Padmapani, Ajanta Cave 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `giotto-lamentation-1305ce` — Use Giotto, Lamentation of Christ as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'Fresco, Mosaic and Manuscript' follows a clear question: 比较三种把图像固定在建筑与书籍中的技术：湿壁画与空间、镶嵌与光、手抄本与阅读。 This route gathers 8 works, beginning with Emperor Justinian and His Entourage, San Vitale, 10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali , 11th-century Buddhist Pancaraksa manuscript of 8th-century original, Pali script, text on spells, benefits and goddess r, 1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'Fresco, Mosaic and Manuscript' follows a clear question: 比较三种把图像固定在建筑与书籍中的技术：湿壁画与空间、镶嵌与光、手抄本与阅读。 This route gathers 8 works, beginning with Emperor Justinian and His Entourage, San Vitale, Alchi Monastery Mural and Sculpture, Murals in the Bagh Caves (Rang Mahal), Grolier Codex, page 4, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'Fresco, Mosaic and Manuscript' is not a closed canon but a route that can keep growing. By placing Emperor Justinian and His Entourage, San Vitale, 10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali , 11th-century Buddhist Pancaraksa manuscript of 8th-century original, Pali script, text on spells, benefits and goddess r, 1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'Fresco, Mosaic and Manuscript' is not a closed canon but a route that can keep growing. By placing Emperor Justinian and His Entourage, San Vitale, Alchi Monastery Mural and Sculpture, Murals in the Bagh Caves (Rang Mahal), Grolier Codex, page 4 in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 

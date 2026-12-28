@@ -37,16 +37,16 @@ stage: Stage 7
 2. `today-10-07-img1` — 以《艾德加·愛倫·坡 · 影像 1》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
 3. `today-10-07-img2` — 以《艾德加·愛倫·坡 · 影像 2》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
 4. `today-10-07-img3` — 以《艾德加·愛倫·坡 · 影像 3》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
-5. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — 以《《03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf》》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
-6. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — 以《《02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi》》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
-7. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — 以《《02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi》》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
-8. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
+5. `today-10-07-img4` — 以《艾德加·愛倫·坡 · 影像 4》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
+6. `today-10-07-img5` — 以《艾德加·愛倫·坡 · 影像 5》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
+7. `today-10-07-img6` — 以《艾德加·愛倫·坡 · 影像 6》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
+8. `courbet-alps-dents-midi-1877` — 以《《阿尔卑斯全景：南齿峰》》为入口，观察19 世纪绘画如何回应革命、工业化、城市膨胀在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。19 世纪绘画如何回应革命、工业化、城市膨胀与全球展览：从戈雅到印象派、从现实主义到海报与日本主义。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。19 世纪绘画如何回应革命、工业化、城市膨胀与全球展览：从戈雅到印象派、从现实主义到海报与日本主义。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `today-10-07-img1` — Use 艾德加·愛倫·坡 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `today-10-07-img2` — Use 艾德加·愛倫·坡 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `today-10-07-img3` — Use 艾德加·愛倫·坡 · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — Use 03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — Use 02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — Use 02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `today-10-07-img4` — Use 艾德加·愛倫·坡 · 影像 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `today-10-07-img5` — Use 艾德加·愛倫·坡 · 影像 5 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `today-10-07-img6` — Use 艾德加·愛倫·坡 · 影像 6 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `courbet-alps-dents-midi-1877` — Use Panoramic View of the Alps, Les Dents du Midi as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 

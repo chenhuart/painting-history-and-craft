@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: crude-sketch-of-man-with-hadrian-style-hair-found-on-the-r
+hero: 1840s-priest
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `crude-sketch-of-man-with-hadrian-style-hair-found-on-the-r` — 以《《Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum 117-138 CE》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-2. `1840s-priest` — 以《一位神父的银版肖像》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-3. `rembrandt-anatomy-lesson-1632` — 以《《尼古拉斯·杜尔普医生的解剖课》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-4. `rembrandt-jewish-bride-1665` — 以《《犹太新娘》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-5. `rembrandt-night-watch-1642` — 以《《夜巡》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-6. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — 以《《001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-7. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
-8. `3-jaguars-killing-a-caiman-parque-estadual-encontro-das-ag` — 以《《3 Jaguars killing a Caiman, Parque Estadual Encontro das Águas Thomas-Fuhrmann》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+1. `1840s-priest` — 以《一位神父的银版肖像》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+2. `rembrandt-anatomy-lesson-1632` — 以《《尼古拉斯·杜尔普医生的解剖课》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+3. `rembrandt-jewish-bride-1665` — 以《《犹太新娘》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+4. `rembrandt-night-watch-1642` — 以《《夜巡》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+5. `rembrandt-self-portrait-1669` — 以《《双圆自画像》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+6. `rembrandt-syndics-1662` — 以《《呢绒商行会的理事们》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+7. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
+8. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察升级现有路线：法尤姆肖像、文艺复兴肖像、银版在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。升级现有路线：法尤姆肖像、文艺复兴肖像、银版肖像、照相馆肖像与现代肖像摄影对照。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。升级现有路线：法尤姆肖像、文艺复兴肖像、银版肖像、照相馆肖像与现代肖像摄影对照。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“面孔：肖像的两种路径”沿着一条清晰的问题线展开：升级现有路线：法尤姆肖像、文艺复兴肖像、银版肖像、照相馆肖像与现代肖像摄影对照。 本路线选取 8 件作品，从《《Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum 117-138 CE》》（西亚·北非，-250）、《一位神父的银版肖像》（欧洲，1845）、《《尼古拉斯·杜尔普医生的解剖课》》（欧洲，1632）、《《犹太新娘》》（欧洲，1665）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“面孔：肖像的两种路径”沿着一条清晰的问题线展开：升级现有路线：法尤姆肖像、文艺复兴肖像、银版肖像、照相馆肖像与现代肖像摄影对照。 本路线选取 8 件作品，从《一位神父的银版肖像》（欧洲，1845）、《《尼古拉斯·杜尔普医生的解剖课》》（欧洲，1632）、《《犹太新娘》》（欧洲，1665）、《《夜巡》》（欧洲，1642）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“面孔：肖像的两种路径”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum 117-138 CE》》（西亚·北非，-250）、《一位神父的银版肖像》（欧洲，1845）、《《尼古拉斯·杜尔普医生的解剖课》》（欧洲，1632）、《《犹太新娘》》（欧洲，1665）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“面孔：肖像的两种路径”不是封闭的经典名单，而是一条可以继续生长的路线。它把《一位神父的银版肖像》（欧洲，1845）、《《尼古拉斯·杜尔普医生的解剖课》》（欧洲，1632）、《《犹太新娘》》（欧洲，1665）、《《夜巡》》（欧洲，1642）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `crude-sketch-of-man-with-hadrian-style-hair-found-on-the-r` — Use Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum 117-138 CE as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `1840s-priest` — Use 一位神父的银版肖像 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `rembrandt-anatomy-lesson-1632` — Use The Anatomy Lesson of Dr Nicolaes Tulp as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `rembrandt-jewish-bride-1665` — Use The Jewish Bride as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `rembrandt-night-watch-1642` — Use The Night Watch as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — Use 001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `3-jaguars-killing-a-caiman-parque-estadual-encontro-das-ag` — Use 3 Jaguars killing a Caiman, Parque Estadual Encontro das Águas Thomas-Fuhrmann as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `1840s-priest` — Use 一位神父的银版肖像 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `rembrandt-anatomy-lesson-1632` — Use The Anatomy Lesson of Dr Nicolaes Tulp as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `rembrandt-jewish-bride-1665` — Use The Jewish Bride as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `rembrandt-night-watch-1642` — Use The Night Watch as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `rembrandt-self-portrait-1669` — Use Self-Portrait with Two Circles as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `rembrandt-syndics-1662` — Use The Syndics of the Drapers' Guild as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'Faces: Two Paths of Portraiture' follows a clear question: 升级现有路线：法尤姆肖像、文艺复兴肖像、银版肖像、照相馆肖像与现代肖像摄影对照。 This route gathers 8 works, beginning with Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum 117-138 CE, 一位神父的银版肖像, The Anatomy Lesson of Dr Nicolaes Tulp, The Jewish Bride, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'Faces: Two Paths of Portraiture' follows a clear question: 升级现有路线：法尤姆肖像、文艺复兴肖像、银版肖像、照相馆肖像与现代肖像摄影对照。 This route gathers 8 works, beginning with 一位神父的银版肖像, The Anatomy Lesson of Dr Nicolaes Tulp, The Jewish Bride, The Night Watch, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,8 +93,12 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'Faces: Two Paths of Portraiture' is not a closed canon but a route that can keep growing. By placing Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum 117-138 CE, 一位神父的银版肖像, The Anatomy Lesson of Dr Nicolaes Tulp, The Jewish Bride in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'Faces: Two Paths of Portraiture' is not a closed canon but a route that can keep growing. By placing 一位神父的银版肖像, The Anatomy Lesson of Dr Nicolaes Tulp, The Jewish Bride, The Night Watch in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
+
+**Further note**
+
+This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (National Portrait Gallery；Met Heilbrunn: Portraiture；Getty Museum；《Face: A Visual Odyssey》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

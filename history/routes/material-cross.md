@@ -37,16 +37,16 @@ stage: Stage 7
 2. `chauvet-cave-horses-31000bce` — 以《《肖维洞窟的马群壁画》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
 3. `dunhuang-cave272-devas-430ce` — 以《《莫高窟第272窟诸天壁画》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
 4. `grolier-codex-page4-1250ce` — 以《《格罗利尔抄本（第4页）》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
-5. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — 以《《02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
-6. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
-7. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — 以《《001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
-8. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — 以《《02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
+5. `roman-fresco-london-goat-80ce` — 以《《罗马伦敦壁画残片：山羊》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
+6. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
+7. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
+8. `bayeux-tapestry-halley-1070ce` — 以《《贝叶挂毯：哈雷彗星与哈罗德加冕》》为入口，观察新增跨站线：矿物颜料、油画、版画、摄影工艺与在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。新增跨站线：矿物颜料、油画、版画、摄影工艺与数字输出/屏幕，讨论材料寿命与图像真实。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。新增跨站线：矿物颜料、油画、版画、摄影工艺与数字输出/屏幕，讨论材料寿命与图像真实。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `chauvet-cave-horses-31000bce` — Use Horses in Chauvet Cave as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `dunhuang-cave272-devas-430ce` — Use Devas, Mogao Cave 272 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `grolier-codex-page4-1250ce` — Use Grolier Codex, page 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — Use 02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — Use 001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — Use 02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `roman-fresco-london-goat-80ce` — Use Roman Fresco Fragment from London: Goat as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `bayeux-tapestry-halley-1070ce` — Use Bayeux Tapestry: Halley's Comet and Harold's Coronation as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 

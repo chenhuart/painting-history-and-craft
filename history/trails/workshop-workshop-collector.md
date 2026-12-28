@@ -37,16 +37,16 @@ stage: Stage 7
 2. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
 3. `bagh-caves-rang-mahal-550ce` — 以《《巴格石窟壁画（Rang Mahal）》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
 4. `bhimbetka-rock-painting-7000bce` — 以《《宾贝特卡岩画》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
-5. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — 以《《03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
-6. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — 以《《02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
-7. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — 以《《02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
-8. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
+5. `bonampak-mural-790ce` — 以《《博南帕克壁画》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
+6. `chauvet-cave-horses-31000bce` — 以《《肖维洞窟的马群壁画》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
+7. `genji-emaki-yadorigi-1120ce` — 以《《源氏物语绘卷·宿木》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
+8. `grolier-codex-page4-1250ce` — 以《《格罗利尔抄本（第4页）》》为入口，观察看绘画如何在作坊分工、材料采购、赞助人与收藏在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。看绘画如何在作坊分工、材料采购、赞助人与收藏室中生产与流通，并理解“作者”与“真迹”概念的历史。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。看绘画如何在作坊分工、材料采购、赞助人与收藏室中生产与流通，并理解“作者”与“真迹”概念的历史。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `bagh-caves-rang-mahal-550ce` — Use Murals in the Bagh Caves (Rang Mahal) as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `bhimbetka-rock-painting-7000bce` — Use Rock Paintings at Bhimbetka as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `03-2015-annunciazione-tra-i-santi-ansano-e-margherita-mano` — Use 03 2015 Annunciazione tra i santi Ansano e Margherita-mano trono e stoffe della Vergine-Simone Martini-Galleria degli Uf as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — Use 02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — Use 02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `bonampak-mural-790ce` — Use Bonampak Murals as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `chauvet-cave-horses-31000bce` — Use Horses in Chauvet Cave as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `genji-emaki-yadorigi-1120ce` — Use Illustrated Tale of Genji: Yadorigi Chapter as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `grolier-codex-page4-1250ce` — Use Grolier Codex, page 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -96,5 +96,9 @@ Three layers can guide the route. First, form: how does the image organise sight
 'Workshop, Studio and Collector' is not a closed canon but a route that can keep growing. By placing Utrecht Psalter, folio 173, Alchi Monastery Mural and Sculpture, Murals in the Bagh Caves (Rang Mahal), Rock Paintings at Bhimbetka in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
+
+**Further note**
+
+This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (Met Heilbrunn: Patronage；Rijksmuseum 收藏室绘画；大英博物馆 Prints and Drawings；《The Art of the Workshop》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

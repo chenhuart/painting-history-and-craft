@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: 1-yue-minjun-event-13th-june-cognac-xo-2
+hero: gris-portrait-of-picasso-1912
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `1-yue-minjun-event-13th-june-cognac-xo-2` — 以《《1-Yue Minjun Event 13th June - COGNAC XO (2)》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-2. `a-maze-ing-laughter-001-bmk` — 以《《A-maze-ing-Laughter-001 BMK》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-3. `a-maze-ing-laughter-002-bmk` — 以《《A-maze-ing-Laughter-002 BMK》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-4. `a-maze-ing-laughter-29334174325` — 以《《A-maze-ing Laughter (29334174325)》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-5. `a-maze-ing-laughter-4-8069359452` — 以《《A-Maze ing -Laughter 4 (8069359452)》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-6. `a-maze-ing-laughter-5-8069361783` — 以《《A-Maze ing -Laughter 5 (8069361783)》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-7. `a-maze-ing-laughter-5-8069367263` — 以《《A-Maze ing -Laughter (5) (8069367263)》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
-8. `a-maze-ing-laughter-8069369680` — 以《《A-maze-ing Laughter (8069369680)》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+1. `gris-portrait-of-picasso-1912` — 以《《毕加索肖像》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+2. `kandinsky-composition-vii-1913` — 以《《构成第七号》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+3. `kandinsky-composition-viii-1923` — 以《《构成第八号》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+4. `kandinsky-on-white-ii-1923` — 以《《在白之上 II》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+5. `kandinsky-yellow-red-blue-1925` — 以《《黄·红·蓝》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+6. `xu-beihong-tianheng-five-hundred-1930` — 以《《田横五百士》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+7. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
+8. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察现代主义不是欧美单线：从立体主义、表现主义到在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。现代主义不是欧美单线：从立体主义、表现主义到墨西哥壁画、哈莱姆文艺复兴、亚洲现代画派、非洲与当代全球艺术。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。现代主义不是欧美单线：从立体主义、表现主义到墨西哥壁画、哈莱姆文艺复兴、亚洲现代画派、非洲与当代全球艺术。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“裂变与全球现代：1900—今”沿着一条清晰的问题线展开：现代主义不是欧美单线：从立体主义、表现主义到墨西哥壁画、哈莱姆文艺复兴、亚洲现代画派、非洲与当代全球艺术。 本路线选取 8 件作品，从《《1-Yue Minjun Event 13th June - COGNAC XO (2)》》（跨地域，2014）、《《A-maze-ing-Laughter-001 BMK》》（跨地域，2014）、《《A-maze-ing-Laughter-002 BMK》》（跨地域，2014）、《《A-maze-ing Laughter (29334174325)》》（跨地域，2016）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“裂变与全球现代：1900—今”沿着一条清晰的问题线展开：现代主义不是欧美单线：从立体主义、表现主义到墨西哥壁画、哈莱姆文艺复兴、亚洲现代画派、非洲与当代全球艺术。 本路线选取 8 件作品，从《《毕加索肖像》》（欧洲，1912）、《《构成第七号》》（欧洲，1913）、《《构成第八号》》（欧洲，1923）、《《在白之上 II》》（欧洲，1923）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“裂变与全球现代：1900—今”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《1-Yue Minjun Event 13th June - COGNAC XO (2)》》（跨地域，2014）、《《A-maze-ing-Laughter-001 BMK》》（跨地域，2014）、《《A-maze-ing-Laughter-002 BMK》》（跨地域，2014）、《《A-maze-ing Laughter (29334174325)》》（跨地域，2016）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“裂变与全球现代：1900—今”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《毕加索肖像》》（欧洲，1912）、《《构成第七号》》（欧洲，1913）、《《构成第八号》》（欧洲，1923）、《《在白之上 II》》（欧洲，1923）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `1-yue-minjun-event-13th-june-cognac-xo-2` — Use 1-Yue Minjun Event 13th June - COGNAC XO (2) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `a-maze-ing-laughter-001-bmk` — Use A-maze-ing-Laughter-001 BMK as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `a-maze-ing-laughter-002-bmk` — Use A-maze-ing-Laughter-002 BMK as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `a-maze-ing-laughter-29334174325` — Use A-maze-ing Laughter (29334174325) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `a-maze-ing-laughter-4-8069359452` — Use A-Maze ing -Laughter 4 (8069359452) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `a-maze-ing-laughter-5-8069361783` — Use A-Maze ing -Laughter 5 (8069361783) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `a-maze-ing-laughter-5-8069367263` — Use A-Maze ing -Laughter (5) (8069367263) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `a-maze-ing-laughter-8069369680` — Use A-maze-ing Laughter (8069369680) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `gris-portrait-of-picasso-1912` — Use 《毕加索肖像》 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `kandinsky-composition-vii-1913` — Use 《构成第七号》 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `kandinsky-composition-viii-1923` — Use Composition 8 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `kandinsky-on-white-ii-1923` — Use On White II as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `kandinsky-yellow-red-blue-1925` — Use Yellow-Red-Blue as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `xu-beihong-tianheng-five-hundred-1930` — Use Tianheng and His Five Hundred Followers as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'Fracture and Global Modern: 1900 to Now' follows a clear question: 现代主义不是欧美单线：从立体主义、表现主义到墨西哥壁画、哈莱姆文艺复兴、亚洲现代画派、非洲与当代全球艺术。 This route gathers 8 works, beginning with 1-Yue Minjun Event 13th June - COGNAC XO (2), A-maze-ing-Laughter-001 BMK, A-maze-ing-Laughter-002 BMK, A-maze-ing Laughter (29334174325), and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'Fracture and Global Modern: 1900 to Now' follows a clear question: 现代主义不是欧美单线：从立体主义、表现主义到墨西哥壁画、哈莱姆文艺复兴、亚洲现代画派、非洲与当代全球艺术。 This route gathers 8 works, beginning with 《毕加索肖像》, 《构成第七号》, Composition 8, On White II, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'Fracture and Global Modern: 1900 to Now' is not a closed canon but a route that can keep growing. By placing 1-Yue Minjun Event 13th June - COGNAC XO (2), A-maze-ing-Laughter-001 BMK, A-maze-ing-Laughter-002 BMK, A-maze-ing Laughter (29334174325) in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'Fracture and Global Modern: 1900 to Now' is not a closed canon but a route that can keep growing. By placing 《毕加索肖像》, 《构成第七号》, Composition 8, On White II in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 

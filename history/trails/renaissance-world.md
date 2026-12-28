@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: arnolfini-portrait
+hero: duccio-raising-of-lazarus-1309ce
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `arnolfini-portrait` — 以《《Arnolfini Portrait》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-2. `arnolfini-portrait-1434` — 以《《Arnolfini Portrait (1434)》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-3. `art-ancien-roger-van-der-weyden-deposition-de-jesus-au-sep` — 以《《Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-4. `art-ancien-roger-van-der-weyden-deposition-de-jesus-au-sep-2` — 以《《Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 (2)》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-5. `bearing-of-the-cross-duccio-di-buoninsegna` — 以《《Bearing of the Cross (Duccio di Buoninsegna)》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-6. `capella-degli-scrovegni-padova-jm56685` — 以《《Capella degli Scrovegni (Padova) jm56685》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-7. `capella-degli-scrovegni-padova-jm56690` — 以《《Capella degli Scrovegni (Padova) jm56690》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
-8. `capella-degli-scrovegni-padova-jm56695` — 以《《Capella degli Scrovegni (Padova) jm56695》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+1. `duccio-raising-of-lazarus-1309ce` — 以《《杜乔〈宝座上的圣母〉背面：拉撒路复活》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+2. `giotto-lamentation-1305ce` — 以《《乔托〈哀悼基督〉》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+3. `botticelli-birth-of-venus-1485` — 以《《维纳斯的诞生》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+4. `botticelli-primavera-1480` — 以《《春》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+5. `michelangelo-creation-of-adam-1511` — 以《《创造亚当》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+6. `raphael-school-of-athens-1511` — 以《《雅典学院》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+7. `alchi-monastery-mural-1100ce` — 以《《阿尔奇寺杜康殿壁画与彩塑》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
+8. `angkor-wat-relief-1150ce` — 以《《吴哥窟回廊浮雕》》为入口，观察把文艺复兴放回欧亚与全球交流中：线性透视、油在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。把文艺复兴放回欧亚与全球交流中：线性透视、油画细密观察、版画复制与收藏制度如何共同塑造“杰作”的观念。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。把文艺复兴放回欧亚与全球交流中：线性透视、油画细密观察、版画复制与收藏制度如何共同塑造“杰作”的观念。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“文艺复兴与它的世界：透视、印刷与收藏”沿着一条清晰的问题线展开：把文艺复兴放回欧亚与全球交流中：线性透视、油画细密观察、版画复制与收藏制度如何共同塑造“杰作”的观念。 本路线选取 8 件作品，从《《Arnolfini Portrait》》（欧洲，1434）、《《Arnolfini Portrait (1434)》》（欧洲，1500）、《《Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095》》（欧洲，1500）、《《Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 (2)》》（欧洲，1500）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“文艺复兴与它的世界：透视、印刷与收藏”沿着一条清晰的问题线展开：把文艺复兴放回欧亚与全球交流中：线性透视、油画细密观察、版画复制与收藏制度如何共同塑造“杰作”的观念。 本路线选取 8 件作品，从《《杜乔〈宝座上的圣母〉背面：拉撒路复活》》（欧洲，1309）、《《乔托〈哀悼基督〉》》（欧洲，1305）、《《维纳斯的诞生》》（欧洲，1485）、《《春》》（欧洲，1480）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“文艺复兴与它的世界：透视、印刷与收藏”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《Arnolfini Portrait》》（欧洲，1434）、《《Arnolfini Portrait (1434)》》（欧洲，1500）、《《Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095》》（欧洲，1500）、《《Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 (2)》》（欧洲，1500）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“文艺复兴与它的世界：透视、印刷与收藏”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《杜乔〈宝座上的圣母〉背面：拉撒路复活》》（欧洲，1309）、《《乔托〈哀悼基督〉》》（欧洲，1305）、《《维纳斯的诞生》》（欧洲，1485）、《《春》》（欧洲，1480）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `arnolfini-portrait` — Use Arnolfini Portrait as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `arnolfini-portrait-1434` — Use Arnolfini Portrait (1434) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `art-ancien-roger-van-der-weyden-deposition-de-jesus-au-sep` — Use Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `art-ancien-roger-van-der-weyden-deposition-de-jesus-au-sep-2` — Use Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 (2) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `bearing-of-the-cross-duccio-di-buoninsegna` — Use Bearing of the Cross (Duccio di Buoninsegna) as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `capella-degli-scrovegni-padova-jm56685` — Use Capella degli Scrovegni (Padova) jm56685 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `capella-degli-scrovegni-padova-jm56690` — Use Capella degli Scrovegni (Padova) jm56690 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `capella-degli-scrovegni-padova-jm56695` — Use Capella degli Scrovegni (Padova) jm56695 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `duccio-raising-of-lazarus-1309ce` — Use Duccio, Raising of Lazarus (back of the Maestà) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `giotto-lamentation-1305ce` — Use Giotto, Lamentation of Christ as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `botticelli-birth-of-venus-1485` — Use The Birth of Venus as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `botticelli-primavera-1480` — Use Primavera as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `michelangelo-creation-of-adam-1511` — Use The Creation of Adam as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `raphael-school-of-athens-1511` — Use The School of Athens as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `alchi-monastery-mural-1100ce` — Use Alchi Monastery Mural and Sculpture as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `angkor-wat-relief-1150ce` — Use Relief at Angkor Wat as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'The Renaissance and Its World: Perspective, Print and Collecting' follows a clear question: 把文艺复兴放回欧亚与全球交流中：线性透视、油画细密观察、版画复制与收藏制度如何共同塑造“杰作”的观念。 This route gathers 8 works, beginning with Arnolfini Portrait, Arnolfini Portrait (1434), Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095, Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 (2), and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'The Renaissance and Its World: Perspective, Print and Collecting' follows a clear question: 把文艺复兴放回欧亚与全球交流中：线性透视、油画细密观察、版画复制与收藏制度如何共同塑造“杰作”的观念。 This route gathers 8 works, beginning with Duccio, Raising of Lazarus (back of the Maestà), Giotto, Lamentation of Christ, The Birth of Venus, Primavera, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'The Renaissance and Its World: Perspective, Print and Collecting' is not a closed canon but a route that can keep growing. By placing Arnolfini Portrait, Arnolfini Portrait (1434), Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095, Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095 (2) in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'The Renaissance and Its World: Perspective, Print and Collecting' is not a closed canon but a route that can keep growing. By placing Duccio, Raising of Lazarus (back of the Maestà), Giotto, Lamentation of Christ, The Birth of Venus, Primavera in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 

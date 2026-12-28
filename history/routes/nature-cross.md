@@ -37,16 +37,16 @@ stage: Stage 7
 2. `bhimbetka-rock-painting-7000bce` — 以《《宾贝特卡岩画》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
 3. `chauvet-cave-horses-31000bce` — 以《《肖维洞窟的马群壁画》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
 4. `roman-fresco-london-goat-80ce` — 以《《罗马伦敦壁画残片：山羊》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
-5. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — 以《《02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
-6. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — 以《《02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
-7. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — 以《《001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
-8. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — 以《《0 'La Vocation de saint Matthieu' de Le Caravage - fr2》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
+5. `ubirr-rock-art-5000bce` — 以《《乌比尔岩画》》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
+6. `craft-bw-conversion-01` — 以《特顿山与蛇河（亚当斯）》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
+7. `craft-bw-conversion-02` — 以《亚当斯：农工与威廉姆森山》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
+8. `today-01-08-img1` — 以《格奥尔格·弗里德里希·亨德尔 · 影像 1》为入口，观察新增跨站线：中国山水、欧洲理想风景、浪漫主义在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。新增跨站线：中国山水、欧洲理想风景、浪漫主义自然观与 19 世纪地质/地理摄影测量并置。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。新增跨站线：中国山水、欧洲理想风景、浪漫主义自然观与 19 世纪地质/地理摄影测量并置。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `bhimbetka-rock-painting-7000bce` — Use Rock Paintings at Bhimbetka as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `chauvet-cave-horses-31000bce` — Use Horses in Chauvet Cave as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `roman-fresco-london-goat-80ce` — Use Roman Fresco Fragment from London: Goat as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `02-2020-grecia-photo-paolo-villa-fo190102bis-museo-archeol` — Use 02 2020 Grecia photo Paolo Villa FO190102bis (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Mi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `02-2020-grecia-photo-paolo-villa-fo190102-museo-archeologi` — Use 02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoi as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — Use 001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `0-la-vocation-de-saint-matthieu-de-le-caravage-fr2` — Use 0 'La Vocation de saint Matthieu' de Le Caravage - fr2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `ubirr-rock-art-5000bce` — Use Rock Art at Ubirr, Kakadu as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `craft-bw-conversion-01` — Use Adams The Tetons and the Snake River.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `craft-bw-conversion-02` — Use Ansel Adams - Farm workers and Mt. Williamson.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `today-01-08-img1` — Use 格奥尔格·弗里德里希·亨德尔 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -96,5 +96,9 @@ Three layers can guide the route. First, form: how does the image organise sight
 'Nature: Landscape Painting and Photographic Survey' is not a closed canon but a route that can keep growing. By placing Early Spring, Rock Paintings at Bhimbetka, Horses in Chauvet Cave, Roman Fresco Fragment from London: Goat in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
+
+**Further note**
+
+This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (故宫名画记；National Gallery；Library of Congress；《Landscape and Power》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

@@ -132,9 +132,9 @@ figures:
     Diogenes sprawls on the steps, Euclid bends to draw a circle.
   credit: 维基共享资源 · Public domain
   credit_en: Wikimedia Commons · Public domain
-- id: titian-adoration-magi-1520
+- id: adoration-of-the-magi-1500
   kind: record
-  record: titian-adoration-magi-1520
+  record: adoration-of-the-magi-1500
   caption_zh: 提香（及工作室）《三王来朝》，1500 年代，克利夫兰。深色马厩里挤满马匹和人，前景一匹白马低下头；馆方著录还特意提到梁上撒尿的小狗。
   caption_en: Titian and workshop, Adoration of the Magi, 1500s, Cleveland. Horses and people crowd the dark stable; a white
     horse lowers its head, and the museum note mentions the small dog urinating on a beam.
@@ -343,7 +343,7 @@ updated: 2026-11-28
 
 提香的《三王来朝》就是一块颜色。画面左边，玛利亚穿着蓝斗篷，抱着孩子；最年长的东方王跪在地上，穿着闪光的盔甲；另一个王戴着缠头，捧着金器；右边挤满马匹和人，前景一匹白马低下头，几乎要走出画外。天上有一颗星，光落在马厩的木梁上。馆方的著录特意提到一只小狗在梁上撒尿——在一幅宗教画里，这个细节比任何神学都更接近生活。
 
-{{figure:titian-adoration-magi-1520}}
+{{figure:adoration-of-the-magi-1500}}
 
 提香的颜色不是平涂的。他先用底色铺出大块明暗，再用半透明的红、褐、白一层层罩上去；边缘不画死，让颜色自己融进阴影。你凑近看，会看到笔触和色层；退开看，人物有了温度和重量。他的工作室像一间公司，订单太多，名字成了一个品牌；这幅画就写着“提香及工作室”。这不是丑闻，这是文艺复兴的生产方式。
 
@@ -517,7 +517,7 @@ Venice floats on water. The damp air softens distant edges; canal reflections th
 
 Titian's Adoration of the Magi is a block of colour. On the left, Mary in a blue mantle holds the child; the oldest king kneels in glittering armour; another king in a turban holds a golden vessel; on the right, horses and people crowd together, and a white horse in the foreground lowers its head, almost walking out of the picture. A star burns above; its light falls on the wooden beams of the stable. The museum's catalogue note mentions a small dog urinating on a beam. In a religious painting, that detail is closer to life than any theology.
 
-{{figure:titian-adoration-magi-1520}}
+{{figure:adoration-of-the-magi-1500}}
 
 Titian's colour is not flat. He lays in the darks and lights, then glazes with translucent reds, browns and whites; edges are left soft, so colour dissolves into shadow. Up close you see brushmarks and layers of colour; step back and the figures have warmth and weight. His workshop was a company; there were too many orders, and the name became a brand. This painting is catalogued as 'Titian and workshop'. That is not a scandal. It is how the Renaissance was produced.
 

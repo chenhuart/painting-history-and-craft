@@ -37,8 +37,8 @@ stage: Stage 7
 2. `sigiriya-frescoes-480ce` — 以《《锡吉里耶壁画：云中仕女》》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
 3. `craft-bw-conversion-01` — 以《特顿山与蛇河（亚当斯）》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
 4. `craft-bw-conversion-02` — 以《亚当斯：农工与威廉姆森山》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
-5. `today-10-22-img1` — 以《约翰·库利奇·亚当斯 · 影像 1》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
-6. `today-10-22-img2` — 以《约翰·库利奇·亚当斯 · 影像 2》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
+5. `today-10-02-img1` — 以《约翰·库利奇·亚当斯 · 影像 1》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
+6. `today-10-02-img2` — 以《约翰·库利奇·亚当斯 · 影像 2》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
 7. `today-10-22-img3` — 以《约翰·库利奇·亚当斯 · 影像 3》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
 8. `today-10-22-img4` — 以《约翰·库利奇·亚当斯 · 影像 4》为入口，观察升级现有绘画/摄影路线：比较明暗对照、印象派在不同材料与制度中的具体形态。
 
@@ -72,8 +72,8 @@ stage: Stage 7
 2. `sigiriya-frescoes-480ce` — Use Sigiriya Frescoes: Ladies in the Clouds as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `craft-bw-conversion-01` — Use Adams The Tetons and the Snake River.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `craft-bw-conversion-02` — Use Ansel Adams - Farm workers and Mt. Williamson.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `today-10-22-img1` — Use 约翰·库利奇·亚当斯 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `today-10-22-img2` — Use 约翰·库利奇·亚当斯 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `today-10-02-img1` — Use 约翰·库利奇·亚当斯 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `today-10-02-img2` — Use 约翰·库利奇·亚当斯 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 7. `today-10-22-img3` — Use 约翰·库利奇·亚当斯 · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 8. `today-10-22-img4` — Use 约翰·库利奇·亚当斯 · 影像 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 

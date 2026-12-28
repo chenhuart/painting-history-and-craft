@@ -20,28 +20,23 @@ figures:
   kind: record
   record: auto-c6739d13
   caption_zh: 同期图版（非作者作品）：John Hamilton Glass，“Kirkcaldy fishing boat in harbour”，1925，未著录。
-  caption_en: 'Period reference (not by the subject): John Hamilton Glass, Kirkcaldy Fishing Boat in Harbour, 1925, Not recorded.'
+  caption_en: 'Period reference (not by the subject): John Hamilton Glass, Kirkcaldy Fishing Boat in Harbour, 1925,
+    Not recorded.'
   credit: 未著录 · Public domain
 - id: kandinsky-yellow-red-blue-1925
   kind: record
   record: kandinsky-yellow-red-blue-1925
   caption_zh: 同期图版（非作者作品）：瓦西里·康定斯基，《黄·红·蓝》，1925，巴黎·蓬皮杜中心。
-  caption_en: 'Period reference (not by the subject): Vasily Kandinsky, Yellow-Red-Blue, 1925, Centre Pompidou, Paris.'
+  caption_en: 'Period reference (not by the subject): Vasily Kandinsky, Yellow-Red-Blue, 1925, Centre Pompidou,
+    Paris.'
   credit: 巴黎·蓬皮杜中心 · Public domain
 - id: mondrian-composition-red-yellow-blue-1927
   kind: record
   record: mondrian-composition-red-yellow-blue-1927
   caption_zh: 同期图版（非作者作品）：皮特·蒙德里安，《红、黄、蓝构成》，1927，克利夫兰艺术博物馆。
-  caption_en: 'Period reference (not by the subject): Piet Mondrian, Composition with Red, Yellow, and Blue, 1927, The Cleveland
-    Museum of Art.'
+  caption_en: 'Period reference (not by the subject): Piet Mondrian, Composition with Red, Yellow, and Blue, 1927,
+    The Cleveland Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
-- id: mondrian-composition-ii-1930
-  kind: record
-  record: mondrian-composition-ii-1930
-  caption_zh: 同期图版（非作者作品）：皮特·蒙德里安，《红、蓝、黄构成 II》，1930，苏黎世·苏黎世美术馆。
-  caption_en: 'Period reference (not by the subject): Piet Mondrian, Composition II in Red, Blue, and Yellow, 1930, Kunsthaus
-    Zürich.'
-  credit: 苏黎世·苏黎世美术馆 · Public domain
 - id: mondrian-composition-red-blue-yellow-1930
   kind: record
   record: mondrian-composition-red-blue-yellow-1930
@@ -109,7 +104,6 @@ updated: '2026-12-01'
 
 {{figure:mondrian-composition-red-yellow-blue-1927}}
 
-{{figure:mondrian-composition-ii-1930}}
 
 {{figure:mondrian-composition-red-blue-yellow-1930}}
 
@@ -187,7 +181,6 @@ Read the body: a broken spine, bleeding wounds, veins joining her to her husband
 
 {{figure:mondrian-composition-red-yellow-blue-1927}}
 
-{{figure:mondrian-composition-ii-1930}}
 
 {{figure:mondrian-composition-red-blue-yellow-1930}}
 

@@ -29,8 +29,8 @@ holding: 巴黎·奥赛博物馆
 holding_en: Musée d'Orsay, Paris
 source: Wikimedia Commons
 source_short: 维基共享资源
-source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
-page_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+source_url: https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg
 page_url_basis: 维基共享资源文件页
 license: Public domain
 license_status: pd
@@ -67,9 +67,9 @@ audit:
   reason: 公版名作；为修正旧记录图像与著录不一致，按奥赛博物馆与源站重新入库
   checks_passed: 6
   checks_applicable: 6
-image: https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-over-rhone-1888-5d2ee4bf.jpg
 source_image: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
-image_sha256: 1b0c759e519cc136a467630290918c07bb858c14e27fb7b2158f219e298c1169
+image_sha256: d71a599bf2adc6ad31f91b13c4cc89e4f9c3635a0ca9e0bfad274903facdfe67
 image_width: 1600
 image_height: 1236
 image_bytes: 665454

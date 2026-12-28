@@ -79,9 +79,9 @@ figures:
     her thighs, looking out; a small dog at her feet, a maid searching a chest behind her.
   credit: 维基共享资源 · Public domain
   credit_en: Wikimedia Commons · Public domain
-- id: titian-adoration-magi-1520
+- id: adoration-of-the-magi-1500
   kind: record
-  record: titian-adoration-magi-1520
+  record: adoration-of-the-magi-1500
   caption_zh: 提香《三王来朝》，约 1520，布面油画，克利夫兰艺术博物馆。圣母坐在右边，三王从左边进来；人群被画成一条斜线，远处的天空刚刚亮起来。
   caption_en: Titian, The Adoration of the Magi, c. 1520, oil on canvas, Cleveland Museum of Art. The Virgin sits at the right
     as the Magi enter from the left; the crowd forms a diagonal and the sky is just beginning to brighten.
@@ -212,7 +212,7 @@ updated: 2026-11-29
 
 提香把神话里的维纳斯放进了卧室：裸体不再遥远，而是就在你面前，带着一只狗和一个家务的下午。颜色是威尼斯的颜色：暖、厚、会发光。
 
-{{figure:titian-adoration-magi-1520}}
+{{figure:adoration-of-the-magi-1500}}
 
 《三王来朝》约 1520 年，克利夫兰艺术博物馆。圣母坐在右边，三王从左边进来；人群被画成一条斜线，远处的天空刚刚亮起来。提香晚年越画越松，颜色越用越少，但光更亮。
 
@@ -290,7 +290,7 @@ Titian's Venus of Urbino, 1538, 119 by 165 centimetres. A woman lies on a bed, o
 
 Titian brings the mythological Venus into a bedroom: the nude is no longer distant but in front of you, with a dog and an afternoon of housework. The colour is Venetian: warm, thick, luminous.
 
-{{figure:titian-adoration-magi-1520}}
+{{figure:adoration-of-the-magi-1500}}
 
 The Adoration of the Magi, c. 1520, Cleveland Museum of Art. The Virgin sits at the right as the Magi enter from the left; the crowd forms a diagonal and the sky is just beginning to brighten. Titian's late work grows looser, uses fewer colours, and shines more.
 

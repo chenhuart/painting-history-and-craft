@@ -28,9 +28,9 @@ figures:
     symmetrical geometry.
   credit: 维基共享资源 · Public domain
   credit_en: Wikimedia Commons · Public domain
-- id: meynier-apollo-urania-1798
+- id: cle-2003-6-3-1798
   kind: record
-  record: meynier-apollo-urania-1798
+  record: cle-2003-6-3-1798
   caption_zh: 梅尼耶《阿波罗与乌拉尼亚》，1798，克利夫兰。阿波罗举着桂冠，身旁是竖琴和箭袋；乌拉尼亚坐在云上，手托下巴，脚下是地球仪；左下角有两只天鹅。
   caption_en: Meynier, Apollo, God of Light, with Urania, Muse of Astronomy, 1798, Cleveland. Apollo raises a laurel wreath,
     a lyre and quiver beside him; Urania sits on a cloud, chin on hand, a globe beneath her; two swans at the lower left.
@@ -215,7 +215,7 @@ updated: 2026-11-28
 
 这不是一幅“讲故事”的画。大卫把故事压成三个动作：兄弟举手，父亲递剑，女人低头。三个动作对应三个拱门，三个身体对应三把剑。你几乎可以用尺子量它：直线、直角、对称、清楚的轮廓。新古典主义的“理性”就在这里：不是没有感情，而是把感情放进一个可以读的结构里。
 
-{{figure:meynier-apollo-urania-1798}}
+{{figure:cle-2003-6-3-1798}}
 
 同一年代，梅尼耶画了《阿波罗与乌拉尼亚》。阿波罗举着桂冠，身旁是竖琴和箭袋；乌拉尼亚坐在云上，手托下巴，脚下是地球仪；左下角有两只天鹅。画面光滑得像瓷，颜色很淡，人物像雕像。这是新古典主义的另一面：不是公民的誓言，而是艺术与科学的寓言。阿波罗代表光、诗和雄辩，乌拉尼亚代表天文；两个人物站在一起，就是启蒙时代的自我画像。
 
@@ -358,7 +358,7 @@ There are three groups. At the left, three brothers in Roman short tunics stand 
 
 This is not a picture that "tells a story." David compresses the story into three actions: the brothers raise their arms, the father offers the swords, the women lower their heads. Three actions answer three arches; three bodies answer three swords. You could almost measure it: straight lines, right angles, symmetry, clear contours. The "reason" of Neoclassicism is here: not a lack of feeling, but feeling placed inside a structure you can read.
 
-{{figure:meynier-apollo-urania-1798}}
+{{figure:cle-2003-6-3-1798}}
 
 In the same years Meynier painted Apollo and Urania. Apollo raises a laurel wreath, a lyre and quiver beside him; Urania sits on a cloud, chin on hand, a globe beneath her; two swans at the lower left. The surface is smooth as porcelain, the colours pale, the figures like statues. This is the other face of Neoclassicism: not a civic oath but an allegory of art and science. Apollo stands for light, poetry and eloquence; Urania for astronomy; together they are a self-portrait of the Enlightenment.
 

@@ -1,0 +1,154 @@
+---
+id: aic-winter-scene-1780
+collection: paintings
+content_type: painting
+type_evidence: 芝加哥艺术博物馆 API 公开记录（public domain / Open Access）；馆藏号、作者、年代与材质逐项核验
+review_status: clean
+title: 《Winter Scene》
+title_en: Winter Scene
+title_original: Winter Scene
+title_note: 中文页面保留馆方英文原题，以免误译；英文题名依芝加哥艺术博物馆记录。
+year: 1780
+date_label: c. 1786
+date_label_en: c. 1786
+era: 19世纪前
+period: 1780s
+kind: 尘世
+theme: 天地
+topic: 痕迹
+curation_theme: 馆藏精选
+region: 欧洲
+place: 欧洲（Spain）
+china: false
+medium: 布面油画
+medium_en: Oil on canvas
+medium_detail: Oil on canvas
+creator: Francisco José de Goya y Lucientes
+creator_en: Francisco José de Goya y Lucientes (Spanish, 1746–1828)
+creator_status: named
+movement: 欧洲绘画
+movement_en: Painting and Sculpture of Europe
+dimensions: '34.3 × 35.6 cm (13 1/2 × 14 in.); Framed: 49.6 × 50.8 × 7.7 cm (19 1/2 × 20 × 3 in.)'
+dimensions_en: '34.3 × 35.6 cm (13 1/2 × 14 in.); Framed: 49.6 × 50.8 × 7.7 cm (19 1/2 × 20 × 3 in.)'
+holding: 美国·芝加哥艺术博物馆
+holding_en: Art Institute of Chicago, USA
+source: Art Institute of Chicago (Open Access)
+source_short: 芝加哥艺术博物馆
+source_url: https://www.artic.edu/artworks/93450
+page_url: https://www.artic.edu/artworks/93450
+page_url_basis: 芝加哥艺术博物馆馆藏记录（Open Access API）
+license: CC0
+license_status: cc0
+license_raw: CC0 1.0 Universal
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+tier: L0
+curation_tier: aic_curated
+rights_status: CC0
+commercial_ok: true
+image: https://pre19century.chenhua.net/paintings/1780s/aic-winter-scene-1780-dd8911a8.jpg
+source_image: https://www.artic.edu/iiif/2/61c3e72f-b453-1ada-62a5-9539afbe0641/full/1686,/0/default.jpg
+image_sha256: dd8911a8fc04d27806d94d3186167f4f83040e52d19e9944bb8ea4c212696e8b
+image_width: 1600
+image_height: 1554
+image_bytes: 372442
+image_century: pre19century
+image_repo: pre19century
+image_original_sha256: e7c123c4b334102294b4850e8433c35c0c0a08a59ac7da2a259e3cd57fd6a112
+image_processing: long-edge-1600-q82
+image_alt_zh: 《Winter Scene》（Francisco José de Goya y Lucientes，c. 1786）
+image_alt_en: Winter Scene (Francisco José de Goya y Lucientes (Spanish, 1746–1828), c. 1786)
+image_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Francisco José de Goya y Lucientes；馆藏号 1990.558
+image_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Francisco José de Goya y Lucientes (Spanish,
+  1746–1828); accession 1990.558'
+year_basis: museum_record
+object_year: null
+attribution_status: confirmed
+version_status: original
+provenance_note: 芝加哥艺术博物馆 Open Access API 对象 93450；馆藏号 1990.558；CC0。
+description_zh: 《Winter Scene》，Francisco José de Goya y Lucientes，c. 1786，布面油画，欧洲，芝加哥艺术博物馆藏（1990.558）。
+description_en: Winter Scene, Francisco José de Goya y Lucientes (Spanish, 1746–1828), c. 1786, Oil on canvas, Europe;
+  Art Institute of Chicago, 1990.558.
+note: '《Winter Scene》（Winter Scene）由Francisco José de Goya y Lucientes创作于c. 1786，为布面油画，现藏美国芝加哥艺术博物馆（馆藏号 1990.558）。馆方著录的创作地域为
+  Spain；本条目依据芝加哥艺术博物馆开放访问记录整理，图像与基础元数据以 CC0 开放。
+
+
+  作品媒材与技法著录为 Oil on canvas（布面油画），尺寸为 34.3 × 35.6 cm (13 1/2 × 14 in.); Framed: 49.6 × 50.8 × 7.7 cm (19 1/2 × 20
+  × 3 in.)。在欧洲的前现代图像传统中，宗教叙事、礼仪空间、宫廷赞助与手抄本/壁画/祭坛画共同构成观看秩序；材料（木板、绢、纸、矿物颜料与金箔）与工坊协作决定了画面的尺度与光泽。
+
+
+  在馆藏与图像脉络中，本作以“痕迹”为线索，与“巴洛克的全球流通”等主题路线相连；它既回应欧洲19世纪前的赞助、信仰、市场与工艺条件，也为今天讨论图像如何组织记忆、身份与观看提供具体入口。馆藏号 1990.558 与馆方对象记录为核对递藏、展览与研究文献提供稳定依据。
+
+
+  观看时先看整体构图与主体位置，再检查线条、明暗、色彩、笔触与材料留下的痕迹，最后回到馆藏记录核对作者、年代、尺寸与递藏信息。 年代表述采用馆方推荐格式（c. 1786），个别作品断代与作者归属在学界仍可能存在讨论空间；所有图像与著录信息以芝加哥艺术博物馆记录为准。
+
+
+  芝加哥艺术博物馆开放访问项目将公共领域藏品的高质量图像与元数据以 CC0 发布，便于教学、研究与再利用；本条目保留馆藏号、来源页与许可说明，方便读者继续追索相关材料。'
+purpose_zh: 补入欧洲19世纪前的布面油画馆藏样本：以芝加哥艺术博物馆开放访问记录逐项核验的题名、作者、年代、材质与馆藏号，呈现Francisco José de Goya y Lucientes《Winter Scene》的痕迹线索与布面油画实践。
+purpose_en: Adds a museum-verified oil on canvas work from Europe (pre-19th century) by Francisco José de Goya y
+  Lucientes (Spanish, 1746–1828), 'Winter Scene', documenting trace and material practice with accession 1990.558.
+why_here_zh: 原库在欧洲19世纪前段已有若干条目，但Francisco José de Goya y Lucientes的《Winter Scene》此前未收；该件由芝加哥艺术博物馆开放访问记录逐项核验并附馆藏号
+  1990.558，补强“巴洛克的全球流通”与“痕迹”线索。
+why_here_en: This oil on canvas work by Francisco José de Goya y Lucientes (Spanish, 1746–1828) (c. 1786) was not
+  previously represented in the archive; it is documented from the Art Institute of Chicago Open Access record (accession
+  1990.558) and anchors the 'Baroque Circulations' route and trace theme.
+story_routes:
+- baroque-global
+- garden-still-life-seasons
+- city-streets
+technique_tags:
+- oil_on_canvas
+collection_tier: core
+record_class: painting
+key_facts_zh:
+- 作者/地域：Francisco José de Goya y Lucientes（Spain）
+- 年代：c. 1786；媒材：布面油画（Oil on canvas）
+- 馆藏：芝加哥艺术博物馆，馆藏号 1990.558
+- 主题线索：痕迹；许可：CC0
+key_facts_en:
+- 'Creator/context: Francisco José de Goya y Lucientes (Spanish, 1746–1828) (Spain)'
+- 'Date: c. 1786; medium: Oil on canvas (Oil on canvas)'
+- 'Holding: Art Institute of Chicago, accession 1990.558'
+- 'Theme: trace; licence: CC0'
+sources_extra:
+- name: Art Institute of Chicago — API artwork record
+  publisher: Art Institute of Chicago
+  url: https://api.artic.edu/api/v1/artworks/93450
+  note: 馆方 API 对象记录（题名、作者、年代、材质、馆藏号、公版状态）
+- name: Art Institute of Chicago — Open Access
+  publisher: Art Institute of Chicago
+  url: https://www.artic.edu/open-access
+  note: 开放访问与图像使用说明
+related:
+- villa-of-livia-garden-fresco-20bce
+- terentius-neo-portrait-50ce
+- roman-fresco-london-goat-80ce
+fetched_at: '2026-12-28T23:55:00'
+upstream: artic
+stage: AIC curated 2026-12-28
+---
+
+## 中文
+
+![《Winter Scene》](https://pre19century.chenhua.net/paintings/1780s/aic-winter-scene-1780-dd8911a8.jpg)
+
+《Winter Scene》（Winter Scene）由Francisco José de Goya y Lucientes创作于c. 1786，为布面油画，现藏美国芝加哥艺术博物馆（馆藏号 1990.558）。馆方著录的创作地域为 Spain；本条目依据芝加哥艺术博物馆开放访问记录整理，图像与基础元数据以 CC0 开放。
+
+作品媒材与技法著录为 Oil on canvas（布面油画），尺寸为 34.3 × 35.6 cm (13 1/2 × 14 in.); Framed: 49.6 × 50.8 × 7.7 cm (19 1/2 × 20 × 3 in.)。在欧洲的前现代图像传统中，宗教叙事、礼仪空间、宫廷赞助与手抄本/壁画/祭坛画共同构成观看秩序；材料（木板、绢、纸、矿物颜料与金箔）与工坊协作决定了画面的尺度与光泽。
+
+在馆藏与图像脉络中，本作以“痕迹”为线索，与“巴洛克的全球流通”等主题路线相连；它既回应欧洲19世纪前的赞助、信仰、市场与工艺条件，也为今天讨论图像如何组织记忆、身份与观看提供具体入口。馆藏号 1990.558 与馆方对象记录为核对递藏、展览与研究文献提供稳定依据。
+
+观看时先看整体构图与主体位置，再检查线条、明暗、色彩、笔触与材料留下的痕迹，最后回到馆藏记录核对作者、年代、尺寸与递藏信息。 年代表述采用馆方推荐格式（c. 1786），个别作品断代与作者归属在学界仍可能存在讨论空间；所有图像与著录信息以芝加哥艺术博物馆记录为准。
+
+芝加哥艺术博物馆开放访问项目将公共领域藏品的高质量图像与元数据以 CC0 发布，便于教学、研究与再利用；本条目保留馆藏号、来源页与许可说明，方便读者继续追索相关材料。
+
+## English
+
+![Winter Scene](https://pre19century.chenhua.net/paintings/1780s/aic-winter-scene-1780-dd8911a8.jpg)
+
+'Winter Scene' by Francisco José de Goya y Lucientes (Spanish, 1746–1828) is dated c. 1786 and held by the Art Institute of Chicago (accession 1990.558). The museum records its place of origin as Spain; the oil on canvas is documented as Oil on canvas. This bilingual record is compiled from the museum's Open Access API and object page; image and catalog metadata are released under CC0.
+
+Museum description (Art Institute of Chicago): Two groups of working-class travelers, one with a slaughtered pig in tow, converge on an icy road during a snowstorm. Francisco de Goya captured the scene’s wintry atmosphere with barren trees, large swaths of cool grays and whites, and diagonal brushstrokes that convey rapid snowfall. This small painting is one of a series of studies Goya created for monumental tapestries depicting the four seasons, commissioned for a dining hall at the Royal Palace of El Pardo in Spain. The image would have been scaled up to life-size and then manufactured by weavers in Spain’s Royal Tapestry Factory.
+
+Adds a museum-verified oil on canvas work from Europe (pre-19th century) by Francisco José de Goya y Lucientes (Spanish, 1746–1828), 'Winter Scene', documenting trace and material practice with accession 1990.558. It connects the trace thread to the 'Baroque Circulations' thematic route and can be read alongside works from the same region, period and medium.
+
+Viewing guide: Read the overall composition and placement of the subject first, then examine line, light, colour, brushwork and material traces, and finally check attribution, date, dimensions and provenance against the museum record. Dating follows the museum's recorded format (c. 1786); attribution or dating of individual works may remain subject to scholarly discussion. Image and catalog data follow the Art Institute of Chicago record.

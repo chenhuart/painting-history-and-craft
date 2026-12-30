@@ -11,9 +11,9 @@ title_en: Wooden cover from the manuscript containing Prajñāpāramitāstotra, 
 title_original: Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
   (Camb. Univ. Lib. MS Add.1643
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1050
-date_label: '1050'
-date_label_en: '1050'
+year: 1015
+date_label: '1015'
+date_label_en: '1015'
 era: 19世纪前
 period: 400-1300
 kind: 尘世
@@ -59,30 +59,30 @@ image_repo: pre19century
 image_original_sha256: 59829d3350b6033aef1dbc7999a659977de5da4636ced5155c40897183471834
 image_processing: long-edge-1600-q82
 image_alt_zh: 《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
-  (Camb. Univ. Lib. MS Add.1643》（Sujātabhadra (scribe)，1050）
+  (Camb. Univ. Lib. MS Add.1643》（Sujātabhadra (scribe)，1015）
 image_alt_en: Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
-  (Camb. Univ. Lib. MS Add.1643 (Sujātabhadra (scribe), 1050)
+  (Camb. Univ. Lib. MS Add.1643 (Sujātabhadra (scribe), 1015)
 image_credit: 维基共享资源，Public domain；原作：Sujātabhadra (scribe)；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Sujātabhadra (scribe); file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā
   and Vajradhvajapariṇāmanā (Camb. Univ. Lib. MS Add.1643).jpg；Public domain；数字复制件。
 description_zh: 《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra》由Sujātabhadra
-  (scribe)创作于约1050年，出自欧洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
+  (scribe)创作于约1015年，出自欧洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
 description_en: Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra (Sujātabhadra (scribe),
-  c. 1050) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape.
+  c. 1015) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape.
   Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
   and collection details.
-note: 《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra》由Sujātabhadra (scribe)创作于约1050年，出自欧洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1050年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1050 and supporting
+note: 《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra》由Sujātabhadra (scribe)创作于约1015年，出自欧洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1015年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1015 and supporting
   comparison with related works.
-why_here_zh: 《Wooden cover from the manuscript containing Prajñāpāramitāst》（Sujātabhadra (scribe)，约1050年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_zh: 《Wooden cover from the manuscript containing Prajñāpāramitāst》（Sujātabhadra (scribe)，约1015年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
 why_here_en: In the Europe sequence, Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā  (Sujātabhadra
-  (scribe), 1050) serves as a Oil painting example of landscape imagery and a point of comparison with related works from
+  (scribe), 1015) serves as a Oil painting example of landscape imagery and a point of comparison with related works from
   the same region and across regions.
 story_routes:
 - mountains-landscape
@@ -94,12 +94,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Sujātabhadra (scribe)（欧洲）
-- 年代：1050；媒材：油画
+- 年代：1015；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Sujātabhadra (scribe) (欧洲)'
-- 'Date: 1050; medium: Oil painting'
+- 'Date: 1015; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -129,14 +129,14 @@ license_snapshot:
   description: Painted wooden cover from the manuscript containing Prajñāpāramitāstotra , Aṣṭasāhasrikā Prajñāpāramitā and
     Vajradhvajapariṇāmanā . Palm-leaf, 5.5 x 54.5-55 cm. Written by scribe Sujātabhadra, dated 31 March 1015 in Hlāṃ vihāra,
     Nepal. Cambridge University Library MS Add.1643
-  date_original: '1050'
+  date_original: '1015'
   source_ref: File:Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
     (Camb. Univ. Lib. MS Add.1643).jpg
   file_or_record: File:Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and
     Vajradhvajapariṇāmanā (Camb. Univ. Lib. MS Add.1643).jpg
 evidence:
   claim: 'Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
-    (Camb. Univ. Lib. MS Add.1643 (1050), Sujātabhadra (scribe); Source collection (see Wikimedia Commons file page); source:
+    (Camb. Univ. Lib. MS Add.1643 (1015), Sujātabhadra (scribe); Source collection (see Wikimedia Commons file page); source:
     Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
@@ -166,25 +166,32 @@ commons_verification:
   description: Painted wooden cover from the manuscript containing Prajñāpāramitāstotra , Aṣṭasāhasrikā Prajñāpāramitā and
     Vajradhvajapariṇāmanā . Palm-leaf, 5.5 x 54.5-55 cm. Written by scribe Sujātabhadra, dated 31 March 1015 in Hlāṃ vihāra,
     Nepal. Camb
+year_previous: 1050
+year_revision:
+  date: '2026-12-30'
+  from: 1050
+  to: 1015
+  basis: Wikimedia Commons DateTimeOriginal / QS:P571
+  source_date_original: 31 March 1015 date QS:P571,+1015-03-31T00:00:00Z/11
 ---
 
 ## 中文
 
 ![《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā (Camb. Univ. Lib. MS Add.1643》](https://pre19century.chenhua.net/paintings/1050s/curated-eur-1050-wooden-cover-from-the-manuscript-383495-f76ff0b1.jpg)
 
-《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra》由Sujātabhadra (scribe)创作于约1050年，出自欧洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
+《Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra》由Sujātabhadra (scribe)创作于约1015年，出自欧洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1050年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1015年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā (Camb. Univ. Lib. MS Add.1643](https://pre19century.chenhua.net/paintings/1050s/curated-eur-1050-wooden-cover-from-the-manuscript-383495-f76ff0b1.jpg)
 
-Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra (Sujātabhadra (scribe), c. 1050) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāra (Sujātabhadra (scribe), c. 1015) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

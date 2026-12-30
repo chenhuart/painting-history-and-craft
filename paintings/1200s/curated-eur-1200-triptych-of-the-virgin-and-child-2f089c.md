@@ -8,9 +8,9 @@ title: 《Triptych of the Virgin and Child with Saints》
 title_en: Triptych of the Virgin and Child with Saints
 title_original: Triptych of the Virgin and Child with Saints
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1200
-date_label: '1200'
-date_label_en: '1200'
+year: 1510
+date_label: '1510'
+date_label_en: '1510'
 era: 19世纪前
 period: 400-1300
 kind: 尘世
@@ -55,25 +55,25 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 7c203a8857d43f32031cc90b810235004e6f8698c3c3bbf1b46f0155a9d990f3
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Triptych of the Virgin and Child with Saints》（Cologne School，1200）
-image_alt_en: Triptych of the Virgin and Child with Saints (Cologne School, 1200)
+image_alt_zh: 《Triptych of the Virgin and Child with Saints》（Cologne School，1510）
+image_alt_en: Triptych of the Virgin and Child with Saints (Cologne School, 1510)
 image_credit: 维基共享资源，Public domain；原作：Cologne School；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Cologne School; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Triptych of the Virgin and Child with Saints.jpg；Public domain；数字复制件。
-description_zh: 《Triptych of the Virgin and Child with Saints》（Cologne School，约1200年）以油画创作，属于欧洲的面孔题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Triptych of the Virgin and Child with Saints (Cologne School, c. 1200) is a Oil painting work from Europe,
+description_zh: 《Triptych of the Virgin and Child with Saints》（Cologne School，约1510年）以油画创作，属于欧洲的面孔题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Triptych of the Virgin and Child with Saints (Cologne School, c. 1510) is a Oil painting work from Europe,
   placed within Traditional painting of Europe and centred on the theme of selected themes. Look first at the organisation
   of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-note: 《Triptych of the Virgin and Child with Saints》（Cologne School，约1200年）以油画创作，属于欧洲的面孔题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1200年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1200 and supporting
+note: 《Triptych of the Virgin and Child with Saints》（Cologne School，约1510年）以油画创作，属于欧洲的面孔题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1510年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1510 and supporting
   comparison with related works.
-why_here_zh: 《Triptych of the Virgin and Child with Saints》（Cologne School，约1200年）纳入欧洲图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Triptych of the Virgin and Child with Saints (Cologne School, 1200) serves as a Oil painting
+why_here_zh: 《Triptych of the Virgin and Child with Saints》（Cologne School，约1510年）纳入欧洲图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, Triptych of the Virgin and Child with Saints (Cologne School, 1510) serves as a Oil painting
   example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - who-paints-anonymous-women
@@ -85,12 +85,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Cologne School（欧洲）
-- 年代：1200；媒材：油画
+- 年代：1510；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Cologne School (欧洲)'
-- 'Date: 1200; medium: Oil painting'
+- 'Date: 1510; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -119,11 +119,11 @@ license_snapshot:
   credit: Self-photographed ,  Fir0002
   description: 'Central panel: Madonna and Child with saints and angel musicians within a hortus conclusus; Left shutter:
     Emperor Charlemagne, St Helena and donor; Right shutter: St Peter and St Margaret.'
-  date_original: '1200'
+  date_original: '1510'
   source_ref: File:Triptych of the Virgin and Child with Saints.jpg
   file_or_record: File:Triptych of the Virgin and Child with Saints.jpg
 evidence:
-  claim: 'Triptych of the Virgin and Child with Saints (1200), Cologne School; Source collection (see Wikimedia Commons file
+  claim: 'Triptych of the Virgin and Child with Saints (1510), Cologne School; Source collection (see Wikimedia Commons file
     page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Triptych of the Virgin and Child with Saints.jpg
@@ -151,25 +151,32 @@ commons_verification:
     avec saints" label QS:Lpl,"Madonna z Dzieciątkiem i ś
   description: 'Central panel: Madonna and Child with saints and angel musicians within a hortus conclusus; Left shutter:
     Emperor Charlemagne, St Helena and donor; Right shutter: St Peter and St Margaret.'
+year_previous: 1200
+year_revision:
+  date: '2026-12-30'
+  from: 1200
+  to: 1510
+  basis: Wikimedia Commons DateTimeOriginal / QS:P571
+  source_date_original: between circa 1510 and circa 1520 date QS:P571,+1550-00-00T00:00:00Z/7,P1319,+1510-00-00T00:00:00Z/9,P1326,+1520-00-00T0
 ---
 
 ## 中文
 
 ![《Triptych of the Virgin and Child with Saints》](https://pre19century.chenhua.net/paintings/1200s/curated-eur-1200-triptych-of-the-virgin-and-child-2f089c-aa272d93.jpg)
 
-《Triptych of the Virgin and Child with Saints》（Cologne School，约1200年）以油画创作，属于欧洲的面孔题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Triptych of the Virgin and Child with Saints》（Cologne School，约1510年）以油画创作，属于欧洲的面孔题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1200年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1510年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Triptych of the Virgin and Child with Saints](https://pre19century.chenhua.net/paintings/1200s/curated-eur-1200-triptych-of-the-virgin-and-child-2f089c-aa272d93.jpg)
 
-Triptych of the Virgin and Child with Saints (Cologne School, c. 1200) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Triptych of the Virgin and Child with Saints (Cologne School, c. 1510) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -8,9 +8,9 @@ title: 《Sveta Anezka》
 title_en: Sveta Anezka
 title_original: Sveta Anezka
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1300
-date_label: '1300'
-date_label_en: '1300'
+year: 1482
+date_label: '1482'
+date_label_en: '1482'
 era: 19世纪前
 period: 400-1300
 kind: 尘世
@@ -55,25 +55,25 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: b07c7ef099f9e5cbbdc0eace0b7a577372f9eb9e0f068cc2ff176fecb53df1b9
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Sveta Anezka》（Bohemian Master of the year 1482，1300）
-image_alt_en: Sveta Anezka (Bohemian Master of the year 1482, 1300)
+image_alt_zh: 《Sveta Anezka》（Bohemian Master of the year 1482，1482）
+image_alt_en: Sveta Anezka (Bohemian Master of the year 1482, 1482)
 image_credit: 维基共享资源，Public domain；原作：Bohemian Master of the year 1482；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Bohemian Master of the year 1482; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Sveta Anezka.jpg；Public domain；数字复制件。
-description_zh: 在欧洲的欧洲传统绘画脉络里，《Sveta Anezka》（Bohemian Master of the year 1482，约1300年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Dated around 1300 and attributed to Bohemian Master of the year 1482, Sveta Anezka uses Oil painting to address
+description_zh: 在欧洲的欧洲传统绘画脉络里，《Sveta Anezka》（Bohemian Master of the year 1482，约1482年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: Dated around 1482 and attributed to Bohemian Master of the year 1482, Sveta Anezka uses Oil painting to address
   landscape imagery in the visual culture of Europe. Read it as part of Traditional painting of Europe, comparing its composition
   and surface with related works from the same region and period.
-note: 在欧洲的欧洲传统绘画脉络里，《Sveta Anezka》（Bohemian Master of the year 1482，约1300年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1300年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1300 and supporting
+note: 在欧洲的欧洲传统绘画脉络里，《Sveta Anezka》（Bohemian Master of the year 1482，约1482年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1482年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1482 and supporting
   comparison with related works.
-why_here_zh: 《Sveta Anezka》（Bohemian Master of the year 14，约1300年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Sveta Anezka (Bohemian Master of the year 1482, 1300) serves as a Oil painting example
+why_here_zh: 《Sveta Anezka》（Bohemian Master of the year 14，约1482年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, Sveta Anezka (Bohemian Master of the year 1482, 1482) serves as a Oil painting example
   of landscape imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - mountains-landscape
@@ -85,12 +85,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Bohemian Master of the year 1482（欧洲）
-- 年代：1300；媒材：油画
+- 年代：1482；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Bohemian Master of the year 1482 (欧洲)'
-- 'Date: 1300; medium: Oil painting'
+- 'Date: 1482; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -117,12 +117,12 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: http://almanach.historyczny.org/wiki/Plik:Almanach-Sw._Agnieszka_opiekuje_sie_chorym.jpeg
-  description: Sveta Anezka is a oil painting from Europe, dated around 1300; see the Wikimedia Commons file page for cataloguing.
-  date_original: '1300'
+  description: Sveta Anezka is a oil painting from Europe, dated around 1482; see the Wikimedia Commons file page for cataloguing.
+  date_original: '1482'
   source_ref: File:Sveta Anezka.jpg
   file_or_record: File:Sveta Anezka.jpg
 evidence:
-  claim: 'Sveta Anezka (1300), Bohemian Master of the year 1482; Source collection (see Wikimedia Commons file page); source:
+  claim: 'Sveta Anezka (1482), Bohemian Master of the year 1482; Source collection (see Wikimedia Commons file page); source:
     Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Sveta Anezka.jpg
@@ -148,25 +148,32 @@ commons_verification:
   license: Public domain
   object_name: Saint Agnes of Bohemia tending the sick
   description: ''
+year_previous: 1300
+year_revision:
+  date: '2026-12-30'
+  from: 1300
+  to: 1482
+  basis: Wikimedia Commons DateTimeOriginal / QS:P571
+  source_date_original: 1482 date QS:P571,+1482-00-00T00:00:00Z/9
 ---
 
 ## 中文
 
 ![《Sveta Anezka》](https://pre19century.chenhua.net/paintings/1300s/curated-eur-1300-sveta-anezka-b0bab8-01964c95.jpg)
 
-在欧洲的欧洲传统绘画脉络里，《Sveta Anezka》（Bohemian Master of the year 1482，约1300年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+在欧洲的欧洲传统绘画脉络里，《Sveta Anezka》（Bohemian Master of the year 1482，约1482年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1300年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1482年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Sveta Anezka](https://pre19century.chenhua.net/paintings/1300s/curated-eur-1300-sveta-anezka-b0bab8-01964c95.jpg)
 
-Dated around 1300 and attributed to Bohemian Master of the year 1482, Sveta Anezka uses Oil painting to address landscape imagery in the visual culture of Europe. Read it as part of Traditional painting of Europe, comparing its composition and surface with related works from the same region and period.
+Dated around 1482 and attributed to Bohemian Master of the year 1482, Sveta Anezka uses Oil painting to address landscape imagery in the visual culture of Europe. Read it as part of Traditional painting of Europe, comparing its composition and surface with related works from the same region and period.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

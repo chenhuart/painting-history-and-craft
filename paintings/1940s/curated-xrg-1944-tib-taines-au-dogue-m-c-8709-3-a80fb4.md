@@ -141,6 +141,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zhang, Daqian 張大千 (en 1899 - en 1983), peintre
+  date_original: En 1944
+  source_year: 1944
+  license: CC0
+  object_name: Tibétaines au dogue, M.C. 8709(3)
+  description: 'Auteur(s): Zhang, Daqian 張大千 (en 1899 - en 1983), peintre Date de production: En 1944 Datation en siècle:
+    20e siècle Type(s) d''objet(s): Chine, Arts graphiques Dénomination(s): Peinture Matériaux et techniques: Encre, Papier
+    Dimensions - Oe'
 ---
 
 ## 中文

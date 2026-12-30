@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: '1383'
+  source_year: 1383
+  license: Public domain
+  object_name: The Story of a Needy Abbasid Scribe, from Nizami Aruzi’s Chahar Maqala
+  description: Folio of a copy of the Chahar Maqala ("Four Discourses") by Nizami Aruzi. Signed by a certain Awad ibn Muhammad
+    ibn Ardashir. Dated 1383, likely made in Jalayirid-era Tabriz. The Four Discourses, Persian manuscript on paper, 49ff.
+    plus thre
 ---
 
 ## 中文

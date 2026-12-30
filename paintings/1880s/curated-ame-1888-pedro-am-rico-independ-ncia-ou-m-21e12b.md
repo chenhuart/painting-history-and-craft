@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pedro Américo
+  date_original: '1888'
+  source_year: 1888
+  license: Public domain
+  object_name: 'Portuguese: Independência ou Morte Independence or Death title QS:P1476,pt:"Independência ou Morte " label
+    QS:Lpt,"Independência ou Morte " label QS:Les,"Indepe'
+  description: Independence or Death , by Pedro Américo , oil on canvas, 1888. Displayed in the Museu Paulista .
 ---
 
 ## 中文

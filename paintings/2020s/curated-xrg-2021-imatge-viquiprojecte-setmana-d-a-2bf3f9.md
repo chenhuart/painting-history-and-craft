@@ -142,6 +142,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Cataleirxs
+  date_original: '2021-10-25 11:44:20'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Imatge viquiprojecte Setmana d'Art Modern
+  description: Imatge pel Viquiprojecte Setmana d'Art Modern, inspirat en les obres de Tarsila do Amaral "Abaporu", "O lago"
+    i "Sol Poente". El títol, "Abàviquinhé" és una paraula tupi-catalana de la meva invenció, que s'interpretaria com "Persona
+    que par
 ---
 
 ## 中文

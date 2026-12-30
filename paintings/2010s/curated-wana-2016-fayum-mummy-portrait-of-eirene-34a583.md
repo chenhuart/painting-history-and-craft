@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: RudolfSimon
+  date_original: '2016-06-04 10:11:59'
+  source_year: 2016
+  license: CC BY-SA 3.0
+  object_name: Fayum mummy portrait of Eirene
+  description: Mumienporträt der Eirene, römisch, um 40/50 nach Christus, Herkunft unbekannt, Enkaustik auf Lindenholz, Höhe
+    37, maximale Breite 16 cm, Dicke 0,1 cm. Landesmuseum Württemberg, Inventarnummer 7.2, Sammlung Sieglin in der Antikensammlung,
+    ni
 ---
 
 ## 中文

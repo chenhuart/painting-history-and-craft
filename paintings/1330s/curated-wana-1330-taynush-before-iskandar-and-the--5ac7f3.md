@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: Circa 1330-1340
+  source_year: 1330
+  license: Public domain
+  object_name: Taynush before Iskandar and the Visit to the Brahmans
+  description: Taynush before Iskandar and the Visit to the Brahmans, Folio from a Great Mongol Shahnama. Tabriz, c. 1330-1340.
+    Arthur M. Sackler Gallery S1986.105.1
 ---
 
 ## 中文

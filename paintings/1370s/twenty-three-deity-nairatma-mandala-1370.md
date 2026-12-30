@@ -80,16 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 曼荼罗是觉悟众生世界的图示。这幅曼荼罗描绘的是无我（Nairatma）的宫殿，无我在中央起舞。
-description_en: A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances in the center.
-note: |-
-  一幅约 1375 年的曼荼罗：二十三尊本性空曼荼罗——觉悟众生世界的图示，无我在中央起舞，环绕其宫殿。整体 82.5×72.4 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+description_en: 'A mandala from circa 1375: Mandala of the Twenty-Three Essential Empties - a representation of the world
+  of enlightened beings, with no-self dancing in the center and surrounding its palace. Overall 82.5 × 72.4 cm, unknown author
+  (original site not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund,
+  open under CC0.
+
+  The mandala is a spatial map of Tantric practice: the central deity, the four gates in the four directions, and the seven-fold
+  wheel. Each grid is a level of enlightenment. Selflessness (emptiness in nature) dances in the center, whic'
+note: '一幅约 1375 年的曼荼罗：二十三尊本性空曼荼罗——觉悟众生世界的图示，无我在中央起舞，环绕其宫殿。整体 82.5×72.4 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以
+  CC0 开放。
+
   曼荼罗是密教修行的空间地图：中央本尊、四方四门、七重圆轮，每一格都是一层觉悟。无我（本性空）在中央起舞，等于把「空」画成了有情节的场景——这是图像对教义最直接的翻译。这类曼荼罗在灌顶仪式中被展开、观看、再收起，图像本身即是仪轨。
+
   看这幅曼荼罗先看中心：无我的舞姿是全图唯一「动」的元素，其余诸尊都在各自的格子里静止——动与静的分配就是教义的分配。
-  补充：画面为二十三尊本性空曼荼罗，宫殿与尊神构成主体；观看时先找中央的无我，再看宫殿的布局。
-note_en: 'A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances in the center.
+
+  补充：画面为二十三尊本性空曼荼罗，宫殿与尊神构成主体；观看时先找中央的无我，再看宫殿的布局。'
+note_en: 'A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances
+  in the center.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1375，Twenty-three Deity Nairatma Mandala，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +128,37 @@ images:
   width: 1411
   height: 1600
   sha256: 0aadd51be61c3d2b465bf233b3489b716e248c1e50e15602dfbb67e947141744
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：二十三尊本性空曼荼罗，作者不详（源站未著录）
+- 年代/地区：c. 1375，跨地域
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Twenty-three Deity Nairatma Mandala — 作者不详（源站未著录）'
+- 'Date/region: c. 1375 — 跨地域'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1993.4
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《二十三尊本性空曼荼罗》（作者不详（源站未著录），c. 1375）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Twenty-three Deity Nairatma Mandala (作者不详（源站未著录）, c. 1375) adds a Gum tempera, ink, and gold on  sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on cloth sample to the 跨地域 sequence, dated c. 1375, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1375，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![二十三尊本性空曼荼罗，蛋彩，c. 1375](https://pre19century.chenhua.net/paintings/1370s/twenty-three-deity-nairatma-mandala-1370-b0787cd2.jpg)
@@ -127,3 +169,10 @@ images:
 
 看这幅曼荼罗先看中心：无我的舞姿是全图唯一「动」的元素，其余诸尊都在各自的格子里静止——动与静的分配就是教义的分配。
 补充：画面为二十三尊本性空曼荼罗，宫殿与尊神构成主体；观看时先找中央的无我，再看宫殿的布局。
+
+## English
+
+A mandala from circa 1375: Mandala of the Twenty-Three Essential Empties - a representation of the world of enlightened beings, with no-self dancing in the center and surrounding its palace. Overall 82.5 × 72.4 cm, unknown author (original site not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, open under CC0.
+The mandala is a spatial map of Tantric practice: the central deity, the four gates in the four directions, and the seven-fold wheel. Each grid is a level of enlightenment. Selflessness (emptiness in nature) dances in the center, which is equivalent to painting "emptiness" into a plotted scene - this is the most direct translation of the image to the teaching. This type of mandala is unfolded, viewed, and retracted during the initiation ceremony, and the image itself becomes the ritual.
+When looking at this mandala, first look at the center: the dancing posture of selflessness is the only "moving" element in the whole picture. The other deities are still in their respective grids - the distribution of movement and stillness is the distribution of teachings.
+Supplement: The picture is of twenty-three empty mandalas with the palace and the god forming the main body. When viewing, first look for the selflessness in the center, and then look at the layout of the palace.

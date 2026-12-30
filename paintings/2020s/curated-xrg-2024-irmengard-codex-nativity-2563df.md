@@ -140,6 +140,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Getty Museum
+  date_original: '2024-01-09'
+  source_year: 2024
+  license: CC0
+  object_name: Irmengard Codex - Nativity
+  description: 'Nativity Scene in the Irmengard Codex (11th c.): Los Angeles, J. Paul Getty Museum, Ms. 125, fol. 6v'
 ---
 
 ## 中文

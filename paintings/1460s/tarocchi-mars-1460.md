@@ -112,14 +112,47 @@ note: '玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为�
 
   补充：牌面以铜版排线刻出战神与战车，盔甲与剑的对比是画面最显眼的元素；观看时先找玛尔斯的姿态，再看狼的位置。'
 description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《玛尔斯（火星），天球系列第45号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) by Master of the E-Series Tarocchi (c.
-  before 1467) is a engraving work in the regional visual tradition tradition of Europe. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Europe sequence, Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) (Master of the E-Series
-  Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.'
+description_en: 'Mars sits on a chariot-like throne, armor, sword, and wolf anchoring Mars as the personification of war and
+  conflict.
+
+  In the "Space" clue of "Landscape and Nature", Mars is a warrior wearing armor, holding a sword, and carrying a wolf, and
+  the planet is written as a character.
+
+  A pre-1467 etching: Mars, Celestial Sphere Series No. 45. Record Signed E Series Talocchi Master, now in the collection
+  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
+  museum''s collection.
+
+  Mars is the god of war in Roman mythology, corresponding to'
+why_here_zh: 《玛尔斯（火星），天球系列第45号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) (Master of the E-Series Tarocchi, before
+  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- light
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：玛尔斯（火星），天球系列第45号，E 系列塔罗奇大师
+- 年代/地区：before 1467，欧洲
+- 媒介/来源：铜版画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Mars (from the Tarocchi, series A: Firmaments of t — Master of the E-Series Tarocchi'
+- 'Date/region: before 1467 — 欧洲'
+- 'Medium/source: engraving — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1924.432.45
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
 
@@ -134,6 +167,9 @@ why_here_en: 'In the Europe sequence, Mars (from the Tarocchi, series A: Firmame
 
 ## English
 
-Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) by Master of the E-Series Tarocchi (c. before 1467) is a engraving work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Mars sits on a chariot-like throne, armor, sword, and wolf anchoring Mars as the personification of war and conflict.
+In the "Space" clue of "Landscape and Nature", Mars is a warrior wearing armor, holding a sword, and carrying a wolf, and the planet is written as a character.
+A pre-1467 etching: Mars, Celestial Sphere Series No. 45. Record Signed E Series Talocchi Master, now in the collection of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the museum's collection.
+Mars is the god of war in Roman mythology, corresponding to courage, conflict and energy in the astrological tradition; the celestial sphere series depicts planetary gods as complete characters with symbols - the god of war usually holds a spear, wears a helmet, or is framed with animal symbols. The etchings of Master Talocchi of the E series allowed this set of astrological images to circulate in fifteenth-century Italy: the playing cards were both game props and portable textbooks on cosmology.
+When looking at this card, first look for weapons and posture: the tension of the God of War card is all in the "preparatory movements" - the angle of the spear and the forward lean of the body. The light and shade of copper engravings depend on the density of lines. Look at the densest parts first, and then see how the white space brings out the subject.
+Supplement: The card is engraved with the God of War and the chariot using copper plate lines. The contrast between the armor and the sword is the most conspicuous element of the picture. When viewing, first look for the posture of Mars, and then the position of the wolf.

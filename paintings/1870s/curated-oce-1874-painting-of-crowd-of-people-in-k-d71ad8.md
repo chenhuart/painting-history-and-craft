@@ -149,6 +149,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: State Government Photographer
+  date_original: circa 1874 date QS:P571,+1874-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1874
+  license: CC0
+  object_name: Painting of crowd of people in King William Street, Adelaide - painted by Alfred Clint - c. 1874
+  description: Painting of crowd on people in King William Street, Adelaide, by Alfred Clint, c. 1874. The people include
+    gentlemen, a lady in a horse-drawn open carriage, mounted soldiers and a black-and-white dog. Alfred Clint was a photographer,
+    a Colo
 ---
 
 ## 中文

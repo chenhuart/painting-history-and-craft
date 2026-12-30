@@ -139,6 +139,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rosa Bonheur
+  date_original: between 1852 and 1855 date QS:P,+1852-00-00T00:00:00Z/8,P1319,+1852-00-00T00:00:00Z/9,P1326,+1855-00-00T00:00:00Z/9
+  source_year: 1852
+  license: Public domain
+  object_name: The Horse Fair title QS:P1476,en:"The Horse Fair " label QS:Len,"The Horse Fair " label QS:Les,"La feria de
+    caballos" label QS:Lfr,"Le Marché aux chevaux" label
+  description: The scene is the horse market in Paris, and the dome of La Salpêtrière is visible in the background.
 ---
 
 ## 中文

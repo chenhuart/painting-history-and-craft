@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Henry Ossawa Tanner
+  date_original: '1893'
+  source_year: 1893
+  license: Public domain
+  object_name: SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink
+  description: 'Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink. Smithsonian, SAAM-1983.95.49 1 From Smithsonian:
+    Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink on paper mounted on paperboard, sheet: 10 3⁄8 x 8 3⁄8
+    in. (2'
 ---
 
 ## 中文

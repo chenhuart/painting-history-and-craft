@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wu Chang-shuo
+  date_original: Taken in 2011
+  source_year: 2011
+  license: Public domain
+  object_name: '''Peaches'', ink and color painting on paper by Wu Changshuo (1844-1927)'
+  description: '''Peaches'', ink and color painting on paper by Wu Changshuo (1844-1927).jpg.JPG'
 ---
 
 ## 中文

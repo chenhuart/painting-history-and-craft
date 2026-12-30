@@ -35,7 +35,8 @@ creator_status: named
 movement: 明代绘画
 movement_en: Ming painting
 dimensions: 'Painting: 170.5 x 103.4 cm (67 1/8 x 40 11/16 in.); Overall with knobs: 279.6 x 134.3 cm (110 1/16 x 52 7/8 in.)'
-dimensions_en: 'Painting: 170.5 x 103.4 cm (67 1/8 x 40 11/16 in.); Overall with knobs: 279.6 x 134.3 cm (110 1/16 x 52 7/8 in.)'
+dimensions_en: 'Painting: 170.5 x 103.4 cm (67 1/8 x 40 11/16 in.); Overall with knobs: 279.6 x 134.3 cm (110 1/16 x 52 7/8
+  in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,16 +81,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在这个场景中，狂风暴雨肆虐村庄，巧妙的构图捕捉到了大自然的力量。
-description_en: In this scene, windswept rain pelting a village captures the power of nature in a masterful composition.
-note: |-
-  一幅约 1480–1507 年间的绢本设色：《暴雨中的河畔村庄》。源注著录：狂风暴雨肆虐村庄，巧妙的构图捕捉到了大自然的力量。画心 170.5×103.4 厘米，连同轴头通高 279.6×134.3 厘米，记录署名呂文英，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
+description_en: 'A color on silk, circa 1480–1507: "Riverside Village in Heavy Rain." Source Note: A violent storm ravages
+  the village, and the clever composition captures the power of nature. The center of the painting is 170.5 × 103.4 cm, and
+  the total height including the axis head is 279.6 × 134.3 cm. It is recorded and signed by Lu Wenying. It is now in the
+  collection of the Cleveland Museum of Art, acquired by the John L. Severance Fund, and is open under CC0.
+
+  The theme of heavy rain belongs to the branch of "meteorological landscape" in Chinese painting: what is painted is not
+  a landscape but a "weather'
+note: '一幅约 1480–1507 年间的绢本设色：《暴雨中的河畔村庄》。源注著录：狂风暴雨肆虐村庄，巧妙的构图捕捉到了大自然的力量。画心 170.5×103.4 厘米，连同轴头通高 279.6×134.3 厘米，记录署名呂文英，现藏克利夫兰艺术博物馆，经
+  John L. Severance Fund 入藏，以 CC0 开放。
+
   暴雨题材在中国画里属于「气象山水」的分支：画的不是风景而是「天气事件」——风的方向、雨的密度、树的俯仰共同构成一场可以被观看的暴风雨。这件作品把风雨画成构图：树与屋的倾斜方向一致，等于用物象画出了风的路径。
+
   看这幅画先找雨的线：绢本上的雨脚以淡墨斜线铺出，线的角度就是风向。再看人与物的「抗」——暴雨里的人与物都在倾斜，但倾斜的方向是否一致，决定了画面的秩序感。
-  补充：画面为暴雨中的河畔村庄，绢本设色的风雨与村庄构成主体；观看时先找风雨的动势，再看村庄的布局。
+
+  补充：画面为暴雨中的河畔村庄，绢本设色的风雨与村庄构成主体；观看时先找风雨的动势，再看村庄的布局。'
 note_en: 'In this scene, windswept rain pelting a village captures the power of nature in a masterful composition.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: c. 1480–1507，River Village in a Rainstorm，呂文英，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +128,37 @@ images:
   width: 748
   height: 1600
   sha256: ca64682f382ff64623b2b410c69c93071ad641c98afaf24bc932d918cf5efb67
+story_routes:
+- war-disaster-witness
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：暴雨中的河畔村庄，呂文英
+- 年代/地区：c. 1480–1507，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: River Village in a Rainstorm — Lu Wenying'
+- 'Date/region: c. 1480–1507 — 中国'
+- 'Medium/source: Hanging scroll; ink and s — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1970.76
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《暴雨中的河畔村庄》（呂文英，c. 1480–1507）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: River Village in a Rainstorm (Lu Wenying, c. 1480–1507) adds a Hanging scroll; ink and slight sample to the 中国
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink and slight color on silk sample to the 中国 sequence, dated c. 1480–1507, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1480–1507，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![暴雨中的河畔村庄，绢本设色，c. 1480–1507](https://pre19century.chenhua.net/paintings/1470s/river-village-in-a-rainstorm-1475-875cbfc1.jpg)
@@ -127,3 +169,10 @@ images:
 
 看这幅画先找雨的线：绢本上的雨脚以淡墨斜线铺出，线的角度就是风向。再看人与物的「抗」——暴雨里的人与物都在倾斜，但倾斜的方向是否一致，决定了画面的秩序感。
 补充：画面为暴雨中的河畔村庄，绢本设色的风雨与村庄构成主体；观看时先找风雨的动势，再看村庄的布局。
+
+## English
+
+A color on silk, circa 1480–1507: "Riverside Village in Heavy Rain." Source Note: A violent storm ravages the village, and the clever composition captures the power of nature. The center of the painting is 170.5 × 103.4 cm, and the total height including the axis head is 279.6 × 134.3 cm. It is recorded and signed by Lu Wenying. It is now in the collection of the Cleveland Museum of Art, acquired by the John L. Severance Fund, and is open under CC0.
+The theme of heavy rain belongs to the branch of "meteorological landscape" in Chinese painting: what is painted is not a landscape but a "weather event" - the direction of the wind, the density of the rain, and the pitch of the trees together constitute a storm that can be watched. This work depicts wind and rain as a composition: the trees and the house tilt in the same direction, which is equivalent to using an object to draw the path of the wind.
+When looking at this painting, first look for the line of rain: the rain tracks on the silk are laid out with diagonal lines of light ink, and the angle of the line is the direction of the wind. Let’s look at the “resistance” between people and objects—people and objects in the rainstorm are all tilting, but whether the tilting directions are consistent determines the sense of order in the picture.
+Supplement: The picture shows a riverside village in a heavy rain. The wind and rain painted on silk and the village form the main body. When viewing, first look for the momentum of the wind and rain, and then look at the layout of the village.

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Paul Bissegger
+  date_original: '2017-10-18 11:51:26'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Spiez, église du château. Peintures romanes (2)
+  description: Spiez, castle church. Romanesque paintings (2)
 ---
 
 ## 中文

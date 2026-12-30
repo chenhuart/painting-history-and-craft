@@ -149,6 +149,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: United Kingdom Hydrographic Office
+  date_original: '1881-11-30'
+  source_year: 1881
+  license: Public domain
+  object_name: Admiralty Chart No 1059 Doubtful Island Bay to the head of the Great Australian Bight, Published 1881
+  description: Nautical chart of Doubtful Island Bay to the head of the Great Australian Bight, Australia, south coast. The
+    coast line from surveys made by Staff Commanders W.E. Archdeacon and F. Howard, Royal Navy and Colonial Government Officers
+    1879-80
 ---
 
 ## 中文

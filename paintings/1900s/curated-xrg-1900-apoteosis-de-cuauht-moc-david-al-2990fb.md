@@ -142,6 +142,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Luisalvaz
+  date_original: '2025-05-21 15:34:14'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Apoteosis de Cuauhtémoc (David Alfaro Siqueiros) en el Palacio de Bellas Artes 05
+  description: Apoteosis de Cuauhtémoc (David Alfaro Siqueiros) en el Palacio de Bellas Artes
 ---
 
 ## 中文

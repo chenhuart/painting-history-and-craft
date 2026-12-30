@@ -106,12 +106,46 @@ note: '詹姆斯·麦克尼尔·惠斯勒 1896 年的石版画，题为《查令
 
   在“城市与日常”的铁路线索里，惠斯勒没有画桥的工程细节，而是画桥作为一种新风景的诞生。铁路桥与河、船、城市共用同一种灰，工业与诗意在这张画里互相妥协。'
 description_zh: 本页是一件收录于欧洲图像序列的石版画文献《查令十字铁路桥》，作者或署名为詹姆斯·麦克尼尔·惠斯勒，年代著录为1896。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Charing Cross Railway Bridge (James McNeill Whistler, c. 1896) is a lithograph work from Europe, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件石版画样本，年代著录为1896，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Charing Cross Railway Bridge (James McNeill Whistler, 1896) serves as a lithograph example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Whistler''s lithograph compresses the Charing Cross railway bridge into a dark horizontal line on the river,
+  thus bringing the railway into the urban landscape.
+
+  In the "Railway" clue of "City and Everyday Life", the railway bridge is regarded as a black silhouette on the Thames River,
+  and the engineering structure is also the urban landscape.
+
+  James McNeill Whistler''s 1896 lithograph entitled "Charing Cross Railway Bridge" is in the collection of the Cleveland
+  Museum of Art, donated by Mr. and Mrs. Ralph King, and is open under CC0.
+
+  Whistler''s lithograph compresses the Charing Cross railway brid'
+why_here_zh: 《查令十字铁路桥》（詹姆斯·麦克尼尔·惠斯勒，1896）为欧洲序列提供一件石版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Charing Cross Railway Bridge (James McNeill Whistler, 1896) adds a lithograph sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：查令十字铁路桥，詹姆斯·麦克尼尔·惠斯勒
+- 年代/地区：1896，欧洲
+- 媒介/来源：石版画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Charing Cross Railway Bridge — James McNeill Whistler'
+- 'Date/region: 1896 — 欧洲'
+- 'Medium/source: lithograph — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1924.5
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a lithograph sample to the 欧洲 sequence, dated 1896, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件石版画样本，年代著录为1896，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -129,6 +163,9 @@ why_here_en: In the Europe sequence, Charing Cross Railway Bridge (James McNeill
 
 ## English
 
-Charing Cross Railway Bridge (James McNeill Whistler, c. 1896) is a lithograph work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Charing Cross Railway Bridge (James McNeill Whistler, 1896) serves as a lithograph example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Whistler's lithograph compresses the Charing Cross railway bridge into a dark horizontal line on the river, thus bringing the railway into the urban landscape.
+In the "Railway" clue of "City and Everyday Life", the railway bridge is regarded as a black silhouette on the Thames River, and the engineering structure is also the urban landscape.
+James McNeill Whistler's 1896 lithograph entitled "Charing Cross Railway Bridge" is in the collection of the Cleveland Museum of Art, donated by Mr. and Mrs. Ralph King, and is open under CC0.
+Whistler's lithograph compresses the Charing Cross railway bridge into a dark horizontal line on the river, thus bringing the railway into the urban landscape. He painted the bridge as a black silhouette on the Thames River, and the engineering structure was at the same time an urban landscape: the bridge opening, steel frame and smoke merged into one in the gray tone.
+When looking at this painting, first look for the horizontal lines: the river surface, the bridge body and the distant skyline are pressed into several parallel horizontal strips, and only the outline of the bridge's steel remains; then look at the fog: the fog of the Thames River mixes the far and near, the deepest black is concentrated on the bridge body, and the lightest gray remains in the sky.
+In the railway thread of "City and Everyday Life", Whistler did not paint the engineering details of the bridge, but the birth of the bridge as a new landscape. The railway bridge shares the same gray color as the river, ship, and city. Industry and poetry compromise each other in this painting.

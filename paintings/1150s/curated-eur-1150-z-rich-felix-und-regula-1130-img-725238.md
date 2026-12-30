@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Stuttgarter Passionale, upload by Roland zh on 22. Oktober 2008
+  date_original: 1130 date QS:P571,+1130-00-00T00:00:00Z/9
+  source_year: 1130
+  license: Public domain
+  object_name: Zürich - Felix und Regula 1130 IMG 1191
+  description: 'Zürich , Wasserkirche : Felix and Regula , in ''Stuttgarter Passionale'' (1130 a.D.), Württembergische Landesbibliothek
+    , Stuttgart'
 ---
 
 ## 中文

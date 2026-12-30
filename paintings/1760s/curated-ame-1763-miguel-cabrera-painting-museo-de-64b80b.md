@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Miguel Cabrera
+  date_original: 1763 date QS:P571,+1763-00-00T00:00:00Z/9
+  source_year: 1763
+  license: CC BY-SA 3.0
+  object_name: Miguel Cabrera painting, Museo de América
+  description: Casta Painting , "14. De Castizo y Mestiza, Chamizo"
 ---
 
 ## 中文

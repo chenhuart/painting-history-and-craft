@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frida Kahlo
+  date_original: '1938'
+  source_year: 1938
+  license: Public domain
+  object_name: Le Suicide de Dorothy Hale by Frida Kahlo 1600px
+  description: Ce tableau montre la fin tragique de la socialite américaine Dorothy Hale, qui s’est jetée du bâtiment Hampshire
+    House à New York City. Commandé par Clare Boothe Luce, une amie proche de Hale, le tableau sert à la fois de mémorial
+    et de com
 ---
 
 ## 中文

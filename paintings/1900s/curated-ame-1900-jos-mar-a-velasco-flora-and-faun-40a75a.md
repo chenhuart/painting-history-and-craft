@@ -156,6 +156,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: José María Velasco (1840 - 1912) – Painter (Mexican) Born in State of Mexico. Details on Google Art Project
+  date_original: '2012-10-01 06:23:08'
+  source_year: 2012
+  license: Public domain
+  object_name: Flora y Fauna del periodo Cenozoico Mioceno. Evolución de la vida continental en el globo terrestre
+  description: ''
 ---
 
 ## 中文

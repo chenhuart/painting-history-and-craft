@@ -149,6 +149,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hiart
+  date_original: Taken in 2011
+  source_year: 2011
+  license: CC0
+  object_name: Jain manuscript page with Mahavira teaching to all creatures, western India, c. 1500-1600, gouache on paper,
+    HAA
+  description: Jain manuscript page with Mahavira teaching to all creatures, western India, c. 1500-1600, gouache on paper,
+    Honolulu Academy of Arts
 ---
 
 ## 中文

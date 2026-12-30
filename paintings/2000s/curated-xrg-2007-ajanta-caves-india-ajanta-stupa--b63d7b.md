@@ -143,6 +143,16 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Vyacheslav Argenberg
+  date_original: '2007-10-16 12:59:56'
+  source_year: 2007
+  license: CC BY 4.0
+  object_name: Ajanta Caves, India, Ajanta stupa worship hall
+  description: Symmetrical row of pillars, with stupa in the apse. The stupa is surrounded by pillars and a concentric walking
+    space for circumambulation. Ajanta, Maharashtra, India. A UNESCO World Heritage Site.
 ---
 
 ## 中文

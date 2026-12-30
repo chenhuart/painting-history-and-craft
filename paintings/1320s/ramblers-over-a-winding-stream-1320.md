@@ -80,16 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅册页是罗钦顺为数不多的存世画作之一。
-description_en: This album leaf is one of few surviving paintings by Luo Zichuan.
-note: |-
-  一幅约 1330 年前的绢本水墨册页：漫步者穿过蜿蜒溪谷。记录署名羅稚川（源注又作罗钦顺），画心仅 24.5×25.2 厘米，现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠入藏，以 CC0 开放。
+description_en: 'An ink-on-silk album from around 1330 shows a wanderer walking through a winding valley. Recorded and signed
+  by Luo Zhichuan (also known as Luo Qinshun in the source note), the painting is only 24.5×25.2 cm in diameter. It is now
+  in the collection of the Cleveland Museum of Art, donated by the John Huntington Art and Polytechnic Trust, and is open
+  under CC0.
+
+  The source note points out its weight: it is one of the few surviving paintings by the artist. The album page is the smallest
+  unit for mounting calligraphy and painting - one scene per page, which is easy to play with and collect. Since th'
+note: '一幅约 1330 年前的绢本水墨册页：漫步者穿过蜿蜒溪谷。记录署名羅稚川（源注又作罗钦顺），画心仅 24.5×25.2 厘米，现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust
+  捐赠入藏，以 CC0 开放。
+
   源注点出它的分量：这是画家为数不多的存世画作之一。册页是书画装裱的最小单位——一页一景，便于把玩与收藏；宋元以来文人以册页题咏往来，画面小而信息密。溪谷、行旅与水墨的干湿浓淡在这类小画里被压缩到极致，一笔一墨都没有回旋余地。
+
   看这类册页先凑近看笔触的起止：绢本的墨色边缘比纸本更锐利，干湿之间的过渡也更果断——这是材质给观看方式的第一个提示。
-  补充：画面为漫步者穿过蜿蜒溪谷，绢本水墨册页的构图构成主体；观看时先找人物的位置，再看溪谷的走向。
+
+  补充：画面为漫步者穿过蜿蜒溪谷，绢本水墨册页的构图构成主体；观看时先找人物的位置，再看溪谷的走向。'
 note_en: 'This album leaf is one of few surviving paintings by Luo Zichuan.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: before 1330，Ramblers over a Winding Stream，羅稚川，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +127,37 @@ images:
   width: 1600
   height: 1409
   sha256: eadea92e94494ed6e604ad0a1a3ea24c98d1a77d72f79eaef8a172828ac884ff
+story_routes:
+- city-architecture
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：漫步者穿过蜿蜒的小溪，羅稚川
+- 年代/地区：before 1330，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Ramblers over a Winding Stream — Luo Zhichuan'
+- 'Date/region: before 1330 — 中国'
+- 'Medium/source: Album leaf; ink on silk — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1915.536
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《漫步者穿过蜿蜒的小溪》（羅稚川，before 1330）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ramblers over a Winding Stream (Luo Zhichuan, before 1330) adds a Album leaf; ink on silk sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink on silk sample to the 中国 sequence, dated before 1330, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为before 1330，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![漫步者穿过蜿蜒的小溪，绢本水墨，before 1330](https://pre19century.chenhua.net/paintings/1320s/ramblers-over-a-winding-stream-1320-1f97ceb3.jpg)
@@ -127,3 +168,10 @@ images:
 
 看这类册页先凑近看笔触的起止：绢本的墨色边缘比纸本更锐利，干湿之间的过渡也更果断——这是材质给观看方式的第一个提示。
 补充：画面为漫步者穿过蜿蜒溪谷，绢本水墨册页的构图构成主体；观看时先找人物的位置，再看溪谷的走向。
+
+## English
+
+An ink-on-silk album from around 1330 shows a wanderer walking through a winding valley. Recorded and signed by Luo Zhichuan (also known as Luo Qinshun in the source note), the painting is only 24.5×25.2 cm in diameter. It is now in the collection of the Cleveland Museum of Art, donated by the John Huntington Art and Polytechnic Trust, and is open under CC0.
+The source note points out its weight: it is one of the few surviving paintings by the artist. The album page is the smallest unit for mounting calligraphy and painting - one scene per page, which is easy to play with and collect. Since the Song and Yuan Dynasties, literati have used album pages to commemorate and exchange poems. The pictures are small and the information is dense. Valleys, travel, and the wet and dry shades of ink are compressed to the extreme in these small paintings, leaving no room for maneuver in every stroke.
+When looking at this type of album, first look closely at the beginning and end of the brush strokes: the ink edges of the silk are sharper than those of the paper, and the transition between dry and wet is more decisive - this is the first clue to the way of viewing that the material gives.
+Supplement: The picture shows a stroller walking through a winding valley, and the composition of the ink-on-silk album forms the main body; when viewing, first find the position of the characters, and then look at the direction of the valley.

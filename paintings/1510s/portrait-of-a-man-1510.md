@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这位年轻人可能是斯福尔扎家族的一员，该家族是文艺复兴时期米兰的统治家族。他的帽子上佩戴着一块小饰牌，表明了他的贵族身份。
-description_en: This young man is possibly a member of the Sforza household, the ruling family of Milan during the Renaissance. He wears a plaquette on his hat indicating his nobility and status.
-note: |-
-  一幅约 1510 年代的木板油画：男子肖像。画心 39.4×29.2 厘米（含框 74.9×57.8 厘米），记录署名威尼斯画家 Bartolomeo Veneto，现藏克利夫兰艺术博物馆，经 James Parmelee 遗赠入藏，CC0 开放。
-  
-  源注著录：画中的年轻人可能是斯福尔扎家族的一员——该家族是文艺复兴时期米兰的统治家族；他帽子上佩戴的小饰牌，表明了他的贵族身份。斯福尔扎治下的米兰是十五世纪末意大利的艺术中心之一，贵族肖像常以帽饰、链饰与手部姿态标定身份。Bartolomeo Veneto 是威尼斯肖像画家，笔下的服饰以织物质感与细部装饰见长——衣料画的功夫，就是身份画的功夫。
-  
-  看这幅画先找帽上那块小饰牌：它是全画的身份密码；再看手与袖口——威尼斯画家最会在「多余的细节」里藏讲究：织纹、缝线、毛边，都是钱与品味的证据。
-note_en: 'This young man is possibly a member of the Sforza household, the ruling family of Milan during the Renaissance. He wears a plaquette on his hat indicating his nobility and status.
+description_en: 'An oil on wood panel circa 1510s: Portrait of a Man. Center 39.4 × 29.2 cm (with frame 74.9 × 57.8 cm), signed
+  by the Venetian painter Bartolomeo Veneto, now in the collection of the Cleveland Museum of Art, acquired through the bequest
+  of James Parmelee, open to CC0.
+
+  Source notes: The young man in the painting may be a member of the Sforza family, the ruling family of Milan during the
+  Renaissance; the small plaque on his hat indicates his aristocratic status. Milan under Sforza was one of the artistic centers
+  of Italy at the end of the 15th century. Portraits of nobles often used hats, chains'
+note: '一幅约 1510 年代的木板油画：男子肖像。画心 39.4×29.2 厘米（含框 74.9×57.8 厘米），记录署名威尼斯画家 Bartolomeo Veneto，现藏克利夫兰艺术博物馆，经 James Parmelee 遗赠入藏，CC0
+  开放。
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  源注著录：画中的年轻人可能是斯福尔扎家族的一员——该家族是文艺复兴时期米兰的统治家族；他帽子上佩戴的小饰牌，表明了他的贵族身份。斯福尔扎治下的米兰是十五世纪末意大利的艺术中心之一，贵族肖像常以帽饰、链饰与手部姿态标定身份。Bartolomeo
+  Veneto 是威尼斯肖像画家，笔下的服饰以织物质感与细部装饰见长——衣料画的功夫，就是身份画的功夫。
+
+
+  看这幅画先找帽上那块小饰牌：它是全画的身份密码；再看手与袖口——威尼斯画家最会在「多余的细节」里藏讲究：织纹、缝线、毛边，都是钱与品味的证据。'
+note_en: 'This young man is possibly a member of the Sforza household, the ruling family of Milan during the Renaissance.
+  He wears a plaquette on his hat indicating his nobility and status.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1510s，Portrait of a Man，Bartolomeo Veneto，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1203
   height: 1600
   sha256: e5010fb6f91946e8495e9e7a3df838f63cb7456bf18dfe1384b5e3fa96ce3cbc
+story_routes:
+- nature
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：男子肖像，Bartolomeo Veneto
+- 年代/地区：c. 1510s，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Man — Bartolomeo Veneto'
+- 'Date/region: c. 1510s — 欧洲'
+- 'Medium/source: oil on wood, transferred  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1940.539
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《男子肖像》（Bartolomeo Veneto，c. 1510s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Man (Bartolomeo Veneto, c. 1510s) adds a oil on wood, transferred to wo sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood, transferred to wood sample to the 欧洲 sequence, dated c. 1510s, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1510s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![男子肖像，木板油画，c. 1510s](https://pre19century.chenhua.net/paintings/1510s/portrait-of-a-man-1510-b43c0724.jpg)
@@ -127,3 +169,9 @@ images:
 源注著录：画中的年轻人可能是斯福尔扎家族的一员——该家族是文艺复兴时期米兰的统治家族；他帽子上佩戴的小饰牌，表明了他的贵族身份。斯福尔扎治下的米兰是十五世纪末意大利的艺术中心之一，贵族肖像常以帽饰、链饰与手部姿态标定身份。Bartolomeo Veneto 是威尼斯肖像画家，笔下的服饰以织物质感与细部装饰见长——衣料画的功夫，就是身份画的功夫。
 
 看这幅画先找帽上那块小饰牌：它是全画的身份密码；再看手与袖口——威尼斯画家最会在「多余的细节」里藏讲究：织纹、缝线、毛边，都是钱与品味的证据。
+
+## English
+
+An oil on wood panel circa 1510s: Portrait of a Man. Center 39.4 × 29.2 cm (with frame 74.9 × 57.8 cm), signed by the Venetian painter Bartolomeo Veneto, now in the collection of the Cleveland Museum of Art, acquired through the bequest of James Parmelee, open to CC0.
+Source notes: The young man in the painting may be a member of the Sforza family, the ruling family of Milan during the Renaissance; the small plaque on his hat indicates his aristocratic status. Milan under Sforza was one of the artistic centers of Italy at the end of the 15th century. Portraits of nobles often used hats, chains and hand gestures to identify their identities. Bartolomeo Veneto is a Venetian portrait painter. The clothes he paints are famous for their fabric texture and detailed decoration - the skill of painting clothes is the same as the skill of identity painting.
+When looking at this painting, first look for the small plaque on the hat: it is the identity code of the entire painting; then look at the hands and cuffs - Venetian painters are best at hiding their exquisiteness in "superfluous details": textures, stitching, and raw edges are all evidence of money and taste.

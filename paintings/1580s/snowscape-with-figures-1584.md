@@ -80,19 +80,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅挂轴是早期朝鲜王朝绘画中罕见的存世作品。画家金狮（1481–1537）是贵族阶层的一员，即高官显贵。
-description_en: This hanging scroll is a rare surviving example of early Joseon period painting. The painter Kim Si (1481–1537) was a member of the aristocracy, or high-ranking men.
-note: |-
-  一幅 1584 年的绢本水墨挂轴：《雪景与人物》，画心 53×67.3 厘米，整轴 148.6×90.2 厘米。记录署名金狮（Kim Si，1481–1537）——源注著录：画家为贵族阶层的一员，即高官显贵；现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金入藏，以 CC0 开放。
-  
+description_en: 'A 1584 ink-on-silk hanging scroll: "Snow Scenery and Figures", the center of the painting is 53×67.3 cm,
+  and the entire scroll is 148.6×90.2 cm. Record Signed Golden Lion (Kim Si, 1481–1537) - Source Note: The painter was a member
+  of the aristocracy, that is, a high-ranking official; now in the collection of the Cleveland Museum of Art, through the
+  Mr. and Mrs. William H. Marlatt Fund, open under CC0.
+
+  Note from the source: This hanging scroll is a rare surviving work of early Joseon Dynasty painting. Figures in snow scenes
+  are the subject matter of Korean landscape paintings: cold forests, sno'
+note: '一幅 1584 年的绢本水墨挂轴：《雪景与人物》，画心 53×67.3 厘米，整轴 148.6×90.2 厘米。记录署名金狮（Kim Si，1481–1537）——源注著录：画家为贵族阶层的一员，即高官显贵；现藏克利夫兰艺术博物馆，经
+  Mr. and Mrs. William H. Marlatt 基金入藏，以 CC0 开放。
+
+
   源注著录：这幅挂轴是早期朝鲜王朝绘画中罕见的存世作品。雪景人物是朝鲜山水画的题材：寒林、雪径与行旅构成冷寂的画面秩序。金狮身为贵族，其画传世极少，此件因此格外珍贵——记录著录年代与画家生卒的错位（1584 年 vs 1481–1537），或为托名与后世装裱之故。
-  
+
+
   看这幅挂轴先找雪径：路径是视线的引导，也是叙事的骨架。再看人物比例：人在雪景中的大小决定荒寒感——挂轴与画心的尺寸差，则提示了装裱的年代。
-  
-  读这幅挂轴先数雪径的转折：路径每转一次，画面就多一层纵深；再看人物在雪中的位置——荒寒感就藏在人与雪的比例里。
-note_en: 'This hanging scroll is a rare surviving example of early Joseon period painting. The painter Kim Si (1481–1537) was a member of the aristocracy, or high-ranking men.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  读这幅挂轴先数雪径的转折：路径每转一次，画面就多一层纵深；再看人物在雪中的位置——荒寒感就藏在人与雪的比例里。'
+note_en: 'This hanging scroll is a rare surviving example of early Joseon period painting. The painter Kim Si (1481–1537)
+  was a member of the aristocracy, or high-ranking men.
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1584，Snowscape with Figures，Kim Si，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +131,37 @@ images:
   width: 983
   height: 1600
   sha256: 37703b12af26d8296e00f239e931ec1f005b6bcf36931de194a374ecba5243ad
+story_routes:
+- feast-chess-market
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：雪景与人物，Kim Si
+- 年代/地区：1584，东亚
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Snowscape with Figures — Kim Si'
+- 'Date/region: 1584 — 东亚'
+- 'Medium/source: hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1987.187
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《雪景与人物》（Kim Si，1584）为东亚序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Snowscape with Figures (Kim Si, 1584) adds a hanging scroll; ink on silk sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink on silk sample to the 东亚 sequence, dated 1584, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件绢本水墨样本，年代著录为1584，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![雪景与人物，绢本水墨，1584](https://pre19century.chenhua.net/paintings/1580s/snowscape-with-figures-1584-c4a967a6.jpg)
@@ -131,3 +173,10 @@ images:
 看这幅挂轴先找雪径：路径是视线的引导，也是叙事的骨架。再看人物比例：人在雪景中的大小决定荒寒感——挂轴与画心的尺寸差，则提示了装裱的年代。
 
 读这幅挂轴先数雪径的转折：路径每转一次，画面就多一层纵深；再看人物在雪中的位置——荒寒感就藏在人与雪的比例里。
+
+## English
+
+A 1584 ink-on-silk hanging scroll: "Snow Scenery and Figures", the center of the painting is 53×67.3 cm, and the entire scroll is 148.6×90.2 cm. Record Signed Golden Lion (Kim Si, 1481–1537) - Source Note: The painter was a member of the aristocracy, that is, a high-ranking official; now in the collection of the Cleveland Museum of Art, through the Mr. and Mrs. William H. Marlatt Fund, open under CC0.
+Note from the source: This hanging scroll is a rare surviving work of early Joseon Dynasty painting. Figures in snow scenes are the subject matter of Korean landscape paintings: cold forests, snowy paths and travel constitute a lonely picture order. As a nobleman, few of his paintings have survived, which makes this piece particularly valuable - recording the discrepancy between the recording date and the artist's birth and death (1584 vs 1481–1537), or perhaps because it was framed by a later posterity.
+When looking at this hanging scroll, first look for the snow path: the path is the guide for sight and the skeleton of the narrative. Let’s look at the proportions of the characters: the size of the people in the snowy scene determines the feeling of desolation and coldness - the size difference between the hanging scroll and the center of the painting hints at the age of the framing.
+When reading this hanging scroll, first count the turns of the snow path: every time the path turns, the picture will gain a layer of depth; then look at the position of the characters in the snow - the sense of desolation and coldness is hidden in the ratio of people to snow.

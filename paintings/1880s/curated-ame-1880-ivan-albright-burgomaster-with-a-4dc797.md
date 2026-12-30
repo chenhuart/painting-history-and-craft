@@ -145,6 +145,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ivan Albright
+  date_original: '1926-01-01'
+  source_year: 1926
+  license: Public domain
+  object_name: Ivan Albright Burgomaster With a Key 1926 oil on canvas 30 x 24.25 Detroit Institute of Arts
+  description: Ivan Albright Burgomaster With a Key 1926 oil on canvas 30 x 24.25 Detroit Institute of Arts
 ---
 
 ## 中文

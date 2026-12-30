@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist
+  date_original: circa 1915 date QS:P571,+1915-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1915
+  license: Public domain
+  object_name: Kangaroo totemic ancestor
+  description: 'Kangaroo totemic ancestor - Bark painting - Kunwinjku. Provenance : Alligator River, Arnhem Land, Noni, Australia.'
 ---
 
 ## 中文

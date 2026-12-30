@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: early 17th century
+  source_year: null
+  license: Public domain
+  object_name: The serpent bearer constellation (al-Hawwa), Safavid Iran, early 17th century
+  description: THE SERPENT BEARER CONSTELLATION (AL-HAWWA) SAFAVID IRAN, EARLY 17TH CENTURY Opaque pigments heightened with
+    gold and silver on paper, faded annotations in black and red ink, the painting breaking through gold and black inner rules
+    and with
 ---
 
 ## 中文

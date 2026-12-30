@@ -155,6 +155,17 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Carole Raddato from FRANKFURT, Germany
+  date_original: 2014-04-18 15:02
+  source_year: 2014
+  license: CC BY-SA 2.0
+  object_name: The Spring Fresco, from Akrotiri, Thera (Santorini), Minoan Civilization, 16th Century BC, National Archaeological
+    Museum of Athens (14135156393)
+  description: The Spring Fresco, from Akrotiri, Thera (Santorini), Minoan Civilization, 16th Century BC, National Archaeological
+    Museum of Athens
 ---
 
 ## 中文

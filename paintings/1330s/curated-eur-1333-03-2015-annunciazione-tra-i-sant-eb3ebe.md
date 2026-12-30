@@ -154,6 +154,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Simone Martini
+  date_original: '1333'
+  source_year: 1333
+  license: CC BY-SA 4.0
+  object_name: Annunciation with St. Maxima and St. Ansanus label QS:Lit,"Annunciazione tra i santi Ansano e Margherita" label
+    QS:Len,"Annunciation with St. Margaret and St. A
+  description: hand throne and fabrics of the Virgin
 ---
 
 ## 中文

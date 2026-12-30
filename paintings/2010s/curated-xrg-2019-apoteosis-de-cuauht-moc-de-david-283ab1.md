@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Luis Alvaz
+  date_original: '2019-11-01 16:31:27'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Apoteosis de Cuauhtémoc de David Alfaro Siqueiros en el Palacio de Bellas Artes 02
+  description: Apoteosis de Cuauhtémoc de David Alfaro Siqueiros en el Palacio de Bellas Artes. Es parte del díptico Monumento
+    a Cuauhtémoc .
 ---
 
 ## 中文

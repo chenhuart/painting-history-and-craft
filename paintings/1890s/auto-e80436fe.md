@@ -95,13 +95,45 @@ note: '一幅 1895 年的油画，原题 Shipwreck on a Stormy Morning（暴风�
 
   此件未著录馆藏与尺寸，观看以画面为准。在浪漫主义一路的海景传统里，沉船主题把自然的伟力与人的脆弱放在同一张画布上，是 19 世纪海洋画最动人的母题之一。'
 description_zh: 本页是一件收录于跨地域图像序列的油画文献《暴风雨早晨的沉船》，作者或署名为Ivan Aivazovsky，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Shipwreck on a Stormy Morning (Ivan Aivazovsky, c. 1895) is a oil painting work from transregional contexts,
-  placed within Romanticism and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) serves as a oil
-  painting example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'An 1895 oil painting, originally titled Shipwreck on a Stormy Morning (Shipwreck on a Stormy Morning), by
+  the Russian artist Ivan Aivazovsky, classified as Romantic, the current collection of information is unrecorded, and the
+  image is in the public domain.
+
+  Aivazovsky painted his home with seascapes and left thousands of ocean-related works throughout his life. The Black Sea
+  was a body of water he repeatedly painted. The purpose of the romantic sea is not the scenery, but the human situation:
+  storms, shipwrecks and survival are all marks left by fate on people.
+
+  When looking at this kind of sea'
+why_here_zh: 《暴风雨早晨的沉船》（Ivan Aivazovsky，1895）为跨地域序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) adds a 油画 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：暴风雨早晨的沉船，Ivan Aivazovsky
+- 年代/地区：1895，跨地域
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Shipwreck on a Stormy Morning — Ivan Aivazovsky'
+- 'Date/region: 1895 — 跨地域'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_on_a_Stormy_Morning,_1895.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件油画样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895](https://paint19c.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg)
@@ -116,6 +148,7 @@ why_here_en: In the transregional contexts sequence, Shipwreck on a Stormy Morni
 
 ## English
 
-Shipwreck on a Stormy Morning (Ivan Aivazovsky, c. 1895) is a oil painting work from transregional contexts, placed within Romanticism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1895 oil painting, originally titled Shipwreck on a Stormy Morning (Shipwreck on a Stormy Morning), by the Russian artist Ivan Aivazovsky, classified as Romantic, the current collection of information is unrecorded, and the image is in the public domain.
+Aivazovsky painted his home with seascapes and left thousands of ocean-related works throughout his life. The Black Sea was a body of water he repeatedly painted. The purpose of the romantic sea is not the scenery, but the human situation: storms, shipwrecks and survival are all marks left by fate on people.
+When looking at this kind of seascape, first look for the light: the skylight on a stormy morning is low and cold, the crests of the waves are illuminated, and the troughs of the waves sink into darkness; then look for the ship: the hull is tilted, the mast is broken or half-sunken, and the small dots of people contrast with the volume of the waves. The tension in the picture comes from this disparity in proportions: the bigger the sea, the smaller the people.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. In the tradition of seascapes dating back to Romanticism, the theme of shipwrecks puts the power of nature and the fragility of man on the same canvas, and is one of the most moving motifs in 19th-century marine painting.

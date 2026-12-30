@@ -144,6 +144,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: Dated 1794
+  source_year: 1794
+  license: Public domain
+  object_name: Frontispiece for the Lotus Sutra (Myobop yonhwa-kyong) (image 1 of 5)
+  description: Korea, Korean, Joseon dynasty (1392-1910), dated 1794 Prints; woodcuts Woodblock print book, ink on paper 12
+    7/8 x 8 1/2 in. (32.7 x 21.59 cm) Gift of Hong Seok Kim (M.82.215.11) Korean Art
 ---
 
 ## 中文

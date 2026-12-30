@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Berthe Morisot
+  date_original: 1879 date QS:P571,+1879-00-00T00:00:00Z/9
+  source_year: 1879
+  license: Public domain
+  object_name: 'French: Jour d''été Summer-day title QS:P1476,fr:"Jour d''été" label QS:Lfr,"Jour d''été" label QS:Lde,"Sommertag"
+    label QS:Lnl,"Zomerdag" label QS:Len,"Summer-day'
+  description: ''
 ---
 
 ## 中文

@@ -150,6 +150,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ito Jakuchu (1716 - 1800) – Painter (Japan) Born in Kyoto. Died in Kyoto. Details on Google Art Project
+  date_original: Edo period (18th century)
+  source_year: null
+  license: Public domain
+  object_name: 墨梅図(『棲鸞園画帖』のうち）
+  description: ''
 ---
 
 ## 中文

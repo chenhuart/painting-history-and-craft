@@ -26,9 +26,11 @@ subtheme_en: Fresco
 themes_secondary:
 - 壁画
 why_included: 补足「欧洲」区域页：《苏切维察修道院：德行之梯（局部）》以1586年入列，给出一条可核对的时段与材料。
-why_included_en: 'Builds the regional page for Europe: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) enters at 1586 with a verifiable date and medium.'
+why_included_en: 'Builds the regional page for Europe: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) enters at
+  1586 with a verifiable date and medium.'
 summary: 《苏切维察修道院：德行之梯（局部）》，1586年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-summary_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu), 1586. Europe. fresco (exterior wall); in situ wall painting; see image record for pixel dimensions.
+summary_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu), 1586. Europe. fresco (exterior wall); in situ wall
+  painting; see image record for pixel dimensions.
 visual_motifs:
 - 湿壁画
 - 欧洲
@@ -93,19 +95,35 @@ attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
 description_zh: 《苏切维察修道院：德行之梯（局部）》，1586年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol al dăinuirii în timp.".'
-note: |-
-  一幅 1586 年的湿壁画（局部）：苏切维察修道院外墙的《德行之梯》。记录署名「作者不详」，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放；源站注明为壁画现场照片，像素见图像著录。
-  
+description_en: 'A 1586 fresco (detail): The Ladder of Virtue on the facade of the Sucevica Monastery. The record is signed
+  "Author unknown", the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0; the
+  source site indicates that it is a photo of the mural on site, and the pixels can be found in the image description.
+
+  Source Note (Romanian): The history of the Sucevica Monastery is closely linked to the Movilă family - the monastery began
+  as a small wooden hermitage of the monk Pahome, and the masonry church was built by Gheorghe Movilă at the end of the sixteenth
+  cen'
+note: '一幅 1586 年的湿壁画（局部）：苏切维察修道院外墙的《德行之梯》。记录署名「作者不详」，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放；源站注明为壁画现场照片，像素见图像著录。
+
+
   源注著录（罗马尼亚文）：苏切维察修道院的历史与 Movilă 家族紧密相连——修道院始于僧侣 Pahome 的木屋小隐修所，十六世纪末由 Gheorghe Movilă 建起砖石教堂。修道院以建筑、绘画、雕塑与装饰艺术的和谐结合著称，是十五、十六世纪本土传统延续的象征。
-  
+
+
   看这幅壁画先找分层：德行之梯的题材靠人物沿梯排列成立。再看壁画与墙体的关系：外墙湿壁画的风化与色彩，是年代最直接的证据——剥落处即是历史。
-  
-  苏切维察的外墙壁画是罗马尼亚北部彩绘修道院群的一部分：建筑、绘画与装饰艺术和谐结合。看这幅壁画先找阶梯的排列，再看壁画的色彩层——外墙湿壁画经数百年风雨，剥落处即是历史的刻度。
-note_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol al dăinuirii în timp.".
 
 
-  Builds the regional page for Europe: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) enters at 1586 with a verifiable date and medium.'
+  苏切维察的外墙壁画是罗马尼亚北部彩绘修道院群的一部分：建筑、绘画与装饰艺术和谐结合。看这幅壁画先找阶梯的排列，再看壁画的色彩层——外墙湿壁画经数百年风雨，剥落处即是历史的刻度。'
+note_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată
+  de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea
+  monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea
+  de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând
+  mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă
+  dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative
+  religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol
+  al dăinuirii în timp.".
+
+
+  Builds the regional page for Europe: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) enters at 1586 with a verifiable
+  date and medium.'
 evidence:
   claim: 1586，Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu)，佚名，罗马尼亚遗产研究院（CIMEC）；Europeana 开放数据著录。
   basis: Europeana 聚合记录（题名、年代、馆藏与权利逐项核对）
@@ -123,6 +141,37 @@ audit:
   reason: Europeana 开放数据；题名、年代、馆藏、权利与图像逐项核对
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：苏切维察修道院：德行之梯（局部），作者不详（源站未著录）
+- 年代/地区：1586，欧洲
+- 媒介/来源：湿壁画，National Heritage Institu
+key_facts_en:
+- 'Title/creator: Mânăstirea Sucevița (sec. XVI). Scara Virtuților ( — 作者不详（源站未著录）'
+- 'Date/region: 1586 — 欧洲'
+- 'Medium/source: fresco (exterior wall) — National Heritage Institu'
+sources_extra:
+- title: National Heritage Institute, Bucharest (CIMEC), Europeana source page
+  url: https://www.europeana.eu/item/1190/INP_postcards_6033
+- title: License / rights reference
+  url: http://cartipostale.cimec.ro/Detaliu.php?id=6033
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《苏切维察修道院：德行之梯（局部）》（作者不详（源站未著录），1586）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) (作者不详（源站未著录）, 1586) adds a fresco (exterior wall)
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a fresco (exterior wall) sample to the 欧洲 sequence, dated 1586, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1586，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![苏切维察修道院：德行之梯（局部），湿壁画（外墙），1586年](https://pre19century.chenhua.net/paintings/1580s/inp-sucevita-1586-a3bf8a25.jpg)
 
@@ -133,3 +182,10 @@ audit:
 看这幅壁画先找分层：德行之梯的题材靠人物沿梯排列成立。再看壁画与墙体的关系：外墙湿壁画的风化与色彩，是年代最直接的证据——剥落处即是历史。
 
 苏切维察的外墙壁画是罗马尼亚北部彩绘修道院群的一部分：建筑、绘画与装饰艺术和谐结合。看这幅壁画先找阶梯的排列，再看壁画的色彩层——外墙湿壁画经数百年风雨，剥落处即是历史的刻度。
+
+## English
+
+A 1586 fresco (detail): The Ladder of Virtue on the facade of the Sucevica Monastery. The record is signed "Author unknown", the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0; the source site indicates that it is a photo of the mural on site, and the pixels can be found in the image description.
+Source Note (Romanian): The history of the Sucevica Monastery is closely linked to the Movilă family - the monastery began as a small wooden hermitage of the monk Pahome, and the masonry church was built by Gheorghe Movilă at the end of the sixteenth century. The monastery is known for its harmonious combination of architecture, painting, sculpture and decorative arts, and is a symbol of the continuation of native traditions in the fifteenth and sixteenth centuries.
+When looking at this mural, first look for the layers: the theme of the Ladder of Virtue is based on the arrangement of characters along the ladder. Let’s look at the relationship between murals and walls: the weathering and color of the frescoes on the exterior walls are the most direct evidence of age—the peeling off is history.
+The exterior paintings of Sucevica are part of a group of painted monasteries in northern Romania: a harmonious combination of architecture, painting and decorative arts. When looking at this mural, first look for the arrangement of the stairs, and then look at the color layers of the mural - the frescoes on the exterior wall have experienced hundreds of years of wind and rain, and the peeling off is the scale of history.

@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7 ), Lai Fong
+  date_original: circa 1868 date QS:P571,+1868-00-00T00:00:00Z/9,P1480,Q5727902 [sic!]
+  source_year: 1868
+  license: Public domain
+  object_name: Portait of Full-Rigged Ship ‚BENGAL‘
+  description: The clipper ship Bengal was built in Liverpool in 1868. At 1838 gross tons, she was a fast and able vessel
+    and is known to have sailed under several different house flags over the years. Her background includes service in both
+    the tea trade
 ---
 
 ## 中文

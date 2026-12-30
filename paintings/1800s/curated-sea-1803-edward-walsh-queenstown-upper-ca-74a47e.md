@@ -147,6 +147,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edward Walsh (1756-1832)
+  date_original: between 1803 and 1807 date QS:P,+1803-00-00T00:00:00Z/8,P1319,+1803-00-00T00:00:00Z/9,P1326,+1807-00-00T00:00:00Z/9
+  source_year: 1803
+  license: Public domain
+  object_name: Edward Walsh - Queenstown, Upper Canada on the Niagara (a.k.a. Queenston, Ontario)
+  description: '"Queenstown, Upper Canada on the Niagara" [Now known as Queenston, Ontario] by Edward Walsh. Image dates from
+    between 1803 and 1807.'
 ---
 
 ## 中文

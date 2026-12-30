@@ -35,7 +35,8 @@ creator_status: named
 movement: 明代绘画
 movement_en: Ming painting
 dimensions: 'Painting: 164.6 x 94.6 cm (64 13/16 x 37 1/4 in.); Overall with knobs: 260.6 x 126.3 cm (102 5/8 x 49 3/4 in.)'
-dimensions_en: 'Painting: 164.6 x 94.6 cm (64 13/16 x 37 1/4 in.); Overall with knobs: 260.6 x 126.3 cm (102 5/8 x 49 3/4 in.)'
+dimensions_en: 'Painting: 164.6 x 94.6 cm (64 13/16 x 37 1/4 in.); Overall with knobs: 260.6 x 126.3 cm (102 5/8 x 49 3/4
+  in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +81,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 梅花在南方温暖的气候中盛开，直到六朝时期（公元220–589年），这一主题才开始受到南方艺术家的青睐。
-description_en: The plum flourishes in the mild climate of the south, and it was not before the Six Dynasties period (220– 589 CE) that the motif began to be appreciated by southern artists, many
-note: |-
-  一幅约作于十四世纪的绢本水墨立轴：《月光下的梅花》——月夜梅枝，墨色横斜。画心164.6×94.6厘米，连同轴端整体260.6×126.3厘米。记录署名王冕——元代以墨梅著称的画家诗人，隐居不仕、以梅自况，世称「王冕梅花」。现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
-  
-  源著录给出题材史：梅花在南方温暖的气候中盛开，直到六朝时期（公元220–589年），这一主题才开始受到南方艺术家的青睐——梅从「诗」入「画」，至宋人手中已成「清骨」的代名词；王冕承宋遗逸而自出机杼，以密枝繁花、水墨晕染写梅之「野」，开「千花万蕊」的新格。墨梅的难点在于没有退路：色可以掩笔病，墨不能；月下题材又加一层考验——水与墨的分界要画出夜气的朦胧而不脏。CC0 使大轴可自由高清使用。
-  
-  看这幅画，先找最浓的那枝——墨的层次就是整幅画的呼吸；再看月色如何以留白呈现，王冕画梅，夜气全在空白与淡墨之间。
-note_en: 'The plum flourishes in the mild climate of the south, and it was not before the Six Dynasties period (220– 589 CE) that the motif began to be appreciated by southern artists, many
+description_en: 'A vertical scroll of ink on silk painted around the 14th century: "Plum Blossoms under the Moonlight" - plum
+  blossom branches on a moonlit night, ink painted horizontally. The center of the painting is 164.6 × 94.6 cm, and the entire
+  shaft end is 260.6 × 126.3 cm. The record is signed by Wang Mian - a painter and poet in the Yuan Dynasty who was famous
+  for his plum blossoms. He lived in seclusion and took pride in his plum blossoms. He was known as "Wang Mian Plum Blossom"
+  in the world. Currently in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund,'
+note: '一幅约作于十四世纪的绢本水墨立轴：《月光下的梅花》——月夜梅枝，墨色横斜。画心164.6×94.6厘米，连同轴端整体260.6×126.3厘米。记录署名王冕——元代以墨梅著称的画家诗人，隐居不仕、以梅自况，世称「王冕梅花」。现藏克利夫兰艺术博物馆，经
+  Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  源著录给出题材史：梅花在南方温暖的气候中盛开，直到六朝时期（公元220–589年），这一主题才开始受到南方艺术家的青睐——梅从「诗」入「画」，至宋人手中已成「清骨」的代名词；王冕承宋遗逸而自出机杼，以密枝繁花、水墨晕染写梅之「野」，开「千花万蕊」的新格。墨梅的难点在于没有退路：色可以掩笔病，墨不能；月下题材又加一层考验——水与墨的分界要画出夜气的朦胧而不脏。CC0
+  使大轴可自由高清使用。
+
+
+  看这幅画，先找最浓的那枝——墨的层次就是整幅画的呼吸；再看月色如何以留白呈现，王冕画梅，夜气全在空白与淡墨之间。'
+note_en: 'The plum flourishes in the mild climate of the south, and it was not before the Six Dynasties period (220– 589 CE)
+  that the motif began to be appreciated by southern artists, many
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1300s，A Prunus in the Moonlight，王冕，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 1131
   sha256: 3f7d1afb594a0b703063b048937b28354046b044096b0d0193db6666f8b793ad
+story_routes:
+- light
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：月光下的梅花，王冕
+- 年代/地区：1300s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: A Prunus in the Moonlight — Wang Mian'
+- 'Date/region: 1300s — 中国'
+- 'Medium/source: Hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1974.26
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《月光下的梅花》（王冕，1300s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: A Prunus in the Moonlight (Wang Mian, 1300s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 1300s, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![月光下的梅花，绢本水墨，1300s](https://pre19century.chenhua.net/paintings/1300s/a-prunus-in-the-moonlight-1300-eed20e15.jpg)
@@ -127,3 +168,9 @@ images:
 源著录给出题材史：梅花在南方温暖的气候中盛开，直到六朝时期（公元220–589年），这一主题才开始受到南方艺术家的青睐——梅从「诗」入「画」，至宋人手中已成「清骨」的代名词；王冕承宋遗逸而自出机杼，以密枝繁花、水墨晕染写梅之「野」，开「千花万蕊」的新格。墨梅的难点在于没有退路：色可以掩笔病，墨不能；月下题材又加一层考验——水与墨的分界要画出夜气的朦胧而不脏。CC0 使大轴可自由高清使用。
 
 看这幅画，先找最浓的那枝——墨的层次就是整幅画的呼吸；再看月色如何以留白呈现，王冕画梅，夜气全在空白与淡墨之间。
+
+## English
+
+A vertical scroll of ink on silk painted around the 14th century: "Plum Blossoms under the Moonlight" - plum blossom branches on a moonlit night, ink painted horizontally. The center of the painting is 164.6 × 94.6 cm, and the entire shaft end is 260.6 × 126.3 cm. The record is signed by Wang Mian - a painter and poet in the Yuan Dynasty who was famous for his plum blossoms. He lived in seclusion and took pride in his plum blossoms. He was known as "Wang Mian Plum Blossom" in the world. Currently in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and released under CC0.
+The source description gives a history of the subject: plum blossoms bloomed in the warm climate of the south. It was not until the Six Dynasties period (AD 220-589) that this theme began to be favored by southern artists. Plum blossoms were transferred from "poetry" to "painting" and became synonymous with "clearing bones" in the hands of Song Dynasty people. Wang Mian inherited the legacy of the Song Dynasty and came up with his own ideas. He used dense branches and blooms and ink to describe the "wildness" of plum blossoms, creating a new style of "thousands of flowers and ten thousand stamens". The difficulty with Mo Mei is that there is no retreat: color can cover up the flaws of the pen, but ink cannot; the subject of the moonlight adds another level of challenge - the boundary between water and ink must be drawn to make the night air hazy but not dirty. CC0 makes the big axis free for HD use.
+When looking at this painting, first look for the thickest branch - the level of ink is the breath of the whole painting; then look at how the moonlight is presented in white space. When Wang Mian paints plum blossoms, the night air is all between the blank space and light ink.

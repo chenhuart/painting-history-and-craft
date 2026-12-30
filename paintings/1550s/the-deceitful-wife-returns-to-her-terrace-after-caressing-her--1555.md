@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上》
-title_en: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night'
-title_original: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night'
+title_en: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot): Eighth
+  Night'
+title_original: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot):
+  Eighth Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: ffc74bef63a311b15ec888b4fa4c6a9925f7f8dd0552630d6d50d6ced5b6a310
 image_processing: long-edge-1600-q82
 image_alt_zh: 鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上，蛋彩，c. 1560
-image_alt_en: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot):
+  Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +83,33 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。
-description_en: In order to convince the king that he should not have the prince executed solely on the basis of the handmaiden's accusation, the king's seven viziers each tell a story about the a
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 8.9×10 厘米，整页 20.3×14 厘米。记录署名 Shrivana（施拉瓦纳）；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 8.9 x 10 cm, full page 20.3 x
+  14 cm. Signed Shrivana; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: In order to persuade the king not to execute the prince just because of the maid''s accusation, each of the
+  king''s seven ministers told a story. This page belongs to the Eighth Night - the treacherous wife returns to the terrace
+  after caressing her lover. The terrace and the characters form the main body of the picture. The story framework of the
+  Seven Mini'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 8.9×10 厘米，整页 20.3×14 厘米。记录署名 Shrivana（施拉瓦纳）；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以
+  CC0 开放。
+
+
   源注著录：为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。此页属第八夜——背信弃义的妻子在抚摸情人后回到露台，露台与人物构成画面的主体。七大臣的故事框架是《鹦鹉故事》的骨架，情节的推进靠「讲述」本身。
-  
+
+
   看这页先找露台：它是人物与画面边缘的界线，也是叙事的舞台；再看人物朝向——离开或归来，视线方向就是情节。
-  
-  露台是这页的舞台：它划分了内外、明暗与安全与危险。妻子抚摸情人后回到露台，画面里的界线就是道德的界线——细密画的构图从不只是空间安排，也是情节安排；七大臣的故事框架则让每一页都成了「讲述」的插图。
-note_en: 'In order to convince the king that he should not have the prince executed solely on the basis of the handmaiden''s accusation, the king''s seven viziers each tell a story about the a
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  露台是这页的舞台：它划分了内外、明暗与安全与危险。妻子抚摸情人后回到露台，画面里的界线就是道德的界线——细密画的构图从不只是空间安排，也是情节安排；七大臣的故事框架则让每一页都成了「讲述」的插图。'
+note_en: 'In order to convince the king that he should not have the prince executed solely on the basis of the handmaiden''s
+  accusation, the king''s seven viziers each tell a story about the a
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
-  claim: 'c. 1560，The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night，Shravana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot):
+    Eighth Night，Shravana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.67.a
   reference_url: https://clevelandart.org/art/1962.279.67.a
@@ -110,6 +125,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- rock-to-canvas
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上，Shravana
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The deceitful wife returns to her terrace after ca — Shravana'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.67.a
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上》（Shravana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The deceitful wife returns to her terrace after caressing her lover, f (Shravana, c. 1560) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-deceitful-wife-returns-to-her-terrace-after-caressing-her--1555-086ae188.jpg)
@@ -121,3 +167,10 @@ audit:
 看这页先找露台：它是人物与画面边缘的界线，也是叙事的舞台；再看人物朝向——离开或归来，视线方向就是情节。
 
 露台是这页的舞台：它划分了内外、明暗与安全与危险。妻子抚摸情人后回到露台，画面里的界线就是道德的界线——细密画的构图从不只是空间安排，也是情节安排；七大臣的故事框架则让每一页都成了「讲述」的插图。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 8.9 x 10 cm, full page 20.3 x 14 cm. Signed Shrivana; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+Source Note: In order to persuade the king not to execute the prince just because of the maid's accusation, each of the king's seven ministers told a story. This page belongs to the Eighth Night - the treacherous wife returns to the terrace after caressing her lover. The terrace and the characters form the main body of the picture. The story framework of the Seven Ministers is the skeleton of "The Parrot Story", and the advancement of the plot relies on "telling" itself.
+When looking at this page, first look for the balcony: it is the boundary between the characters and the edge of the picture, and it is also the stage for the narrative; then look at the direction of the characters - leaving or returning, the direction of sight is the plot.
+The terrace is the stage of this page: it divides inside and outside, light and dark, safety and danger. The wife returns to the terrace after caressing her lover. The boundaries in the painting are moral boundaries - the composition of the miniature painting is not just a spatial arrangement, but also a plot arrangement; the story frame of the Seven Ministers makes each page a "telling" illustration.

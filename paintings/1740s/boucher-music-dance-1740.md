@@ -95,13 +95,43 @@ note: '一幅约1740年代欧洲的油画：《音乐、舞蹈与丘比特的密
 
   补充：画面以丘比特为中心，音乐、舞蹈人物环绕，洛可可式的轻盈笔触与粉彩色调；观看时先找丘比特的动作，再看人物群的关系。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《音乐、舞蹈与丘比特的密谋》，作者或署名为弗朗索瓦·布歇，年代著录为1740s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1745 by the attributed maker, Music and Dance and Cupids in Conspiracy belongs to the visual
-  tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Rococo: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1740s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Music and Dance and Cupids in Conspiracy (the attributed maker, 1745) serves as a oil
-  painting example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A European oil painting from around the 1740s: "Music, Dance and Cupid''s Conspiracy", approximately 77.5
+  x 131.5 cm in the frame. Attributed to François Boucher, a representative of the Rococo School and a favorite painter at
+  the court of Louis XV; Collection of the Cleveland Museum of Art, open to CC0.
+
+  Boucher''s paintings are the standard features of Rococo: fauns, cupids, dance and music, and the picture is an imagination
+  of a pastoral feast. This opening juxtaposes music, dance and Cupid''s plot - the presence of the little cupid stamps the
+  theme of love; music and dance are never separated'
+why_here_zh: 《音乐、舞蹈与丘比特的密谋》（弗朗索瓦·布歇，1740s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Music and Dance and Cupids in Conspiracy (弗朗索瓦·布歇, 1740s) adds a 油画 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：音乐、舞蹈与丘比特的密谋，弗朗索瓦·布歇
+- 年代/地区：1740s，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Music and Dance and Cupids in Conspiracy — 弗朗索瓦·布歇'
+- 'Date/region: 1740s — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1948.181
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1740s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1740s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《音乐、舞蹈与丘比特的密谋》](https://pre19century.chenhua.net/paintings/1740s/boucher-music-dance-1740-8a25b980.jpg)
 
@@ -114,6 +144,7 @@ why_here_en: In the Europe sequence, Music and Dance and Cupids in Conspiracy (t
 
 ## English
 
-Created around 1745 by the attributed maker, Music and Dance and Cupids in Conspiracy belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Rococo: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Music and Dance and Cupids in Conspiracy (the attributed maker, 1745) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A European oil painting from around the 1740s: "Music, Dance and Cupid's Conspiracy", approximately 77.5 x 131.5 cm in the frame. Attributed to François Boucher, a representative of the Rococo School and a favorite painter at the court of Louis XV; Collection of the Cleveland Museum of Art, open to CC0.
+Boucher's paintings are the standard features of Rococo: fauns, cupids, dance and music, and the picture is an imagination of a pastoral feast. This opening juxtaposes music, dance and Cupid's plot - the presence of the little cupid stamps the theme of love; music and dance are never separated in Rococo images, they are both aliases for sensual pleasure. Boucher uses pink blue and rose colors to create a sweet light, with brisk brushstrokes. Picture details are subject to description.
+When looking at this painting, first look for where Cupid is and what he is doing: the appearance of the little cupid is often the key to the plot; then look at the color ratio - Boucher's pink tone is not the background but the protagonist, and the sweetness of Rococo is here.
+Supplement: The picture is centered on Cupid, surrounded by music and dancing figures, with rococo light brushstrokes and pastel colors; when viewing, look for Cupid's movements first, and then look at the relationship between the characters.

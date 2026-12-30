@@ -141,6 +141,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jorge Elías from Miami, Florida
+  date_original: 2015-09-30 13:48
+  source_year: 2015
+  license: CC BY 2.0
+  object_name: Museo Nacional de Arte, José María Velasco (21953881540)
+  description: Museo Nacional de Arte, José María Velasco
 ---
 
 ## 中文

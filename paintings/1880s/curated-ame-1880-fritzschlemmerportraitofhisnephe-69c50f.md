@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ferdinand Louis Schlemmer
+  date_original: 2009-06
+  source_year: 2009
+  license: Public domain
+  object_name: FritzSchlemmerPortraitOfHisNephewPhilipWeidling
+  description: This is a portrait painted by the artist Ferdinand Louis 'Fritz' Schlemmer of his sister Caroline Schlemmer
+    Weidling's son, Carl Philip Weidling, Jr, usually known as Philip Weidling. Philip Weidling (1905-1995) was a Florida
+    writer and his
 ---
 
 ## 中文

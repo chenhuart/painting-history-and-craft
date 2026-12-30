@@ -139,6 +139,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gretchen Andrew
+  date_original: 21 July 2017, 03:48:57
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Malignant epithelial ovarian cancer label QS:Len,"Malignant epithelial ovarian cancer" label QS:Lpt-br,"Malignant
+    epithelial ovarian cancer" label QS:Lpt,"Malig
+  description: Painting about the personal experience of Malignant epithelial ovarian cancer
 ---
 
 ## 中文

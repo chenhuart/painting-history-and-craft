@@ -140,6 +140,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: Ming dynasty (1368–1644)
+  source_year: 1368
+  license: Public domain
+  object_name: Qingming in Ease and Simplicity Qingming in Brief 清明易簡圖
+  description: At the left side of the painting is a columnar rock upon which is a signature that reads "Submitted by Your
+    Servant, Zhang Zeduan, Painter of the Hanlin [Academy]" (翰林畫史臣張擇端進呈). Even though the painting was traditionally attributed
+    to Zhang
 ---
 
 ## 中文

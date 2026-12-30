@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zara Molinar
+  date_original: '2018-09-25 12:29:16'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Living Room at Robert Brady Museum (cropped)
+  description: Living Room at Robert Brady Museum in Cuernavaca City, Morelos. Crop without Frida Kahlo painting
 ---
 
 ## 中文

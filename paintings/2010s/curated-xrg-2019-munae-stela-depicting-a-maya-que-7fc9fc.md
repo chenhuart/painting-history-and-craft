@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ymblanter
+  date_original: 11 August 2019, 22:23:05 −09:00
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: MUNAE Stela depicting a maya queen trampling a captive
+  description: Stela depicting a maya queen trampling a captive, Quirigua, Guatemala. Late classic period (ca 653 CE). MUNAE,
+    photo taken at the Maya exhibition at the Royal British Columbia Museum, Victoria, British Columbia, Canada
 ---
 
 ## 中文

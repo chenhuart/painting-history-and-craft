@@ -110,12 +110,44 @@ note: '丰斯·海恩斯布鲁克 1993 年的布面丙烯，编号 5.075，题�
 
   横向的笔触把画面切成一条一条，风景只剩下方向。它把“看风景”变成“看颜料怎样在布上移动”，是 1990 年代绘画回到媒介自身的证据。编号 5.075 说明海恩斯布鲁克给自己的作品编了号，这张画因此也是他作品目录中的一条记录。'
 description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《水平风景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1993。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1993 by Fons Heijnsbroek, Horizontal Landscape belongs to the visual tradition of Europe and
-  is rendered in acrylic on canvas. It can be read as a selected themes image within Abstract art: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件布面丙烯样本，年代著录为1993，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Horizontal Landscape (Fons Heijnsbroek, 1993) serves as a acrylic on canvas example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Acrylic on canvas, 1993, No. 5.075. The horizontal brushstrokes with strong contrast compress the painting
+  into several strips; there are no mountains or roads, only the horizontal direction left by the movement of paint.
+
+  In the "Open License" clue of "Materials and Techniques", horizontal brushstrokes cut the picture into strips, leaving only
+  the direction of the landscape. It turns "looking at the landscape" into "seeing how the paint moves on the cloth" and is
+  evidence of the return of painting to the medium itself in the 1990s.
+
+  Fons Hainsbrouck’s 1993 acrylic on canvas, No. 5.075, entitled'
+why_here_zh: 《水平风景》（丰斯·海恩斯布鲁克，1993）为欧洲序列提供一件布面丙烯样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Horizontal Landscape (Fons Heijnsbroek, 1993) adds a acrylic on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：水平风景，丰斯·海恩斯布鲁克
+- 年代/地区：1993，欧洲
+- 媒介/来源：布面丙烯，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Horizontal Landscape — Fons Heijnsbroek'
+- 'Date/region: 1993 — 欧洲'
+- 'Medium/source: acrylic on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:%27Horizontal_landscape%27_-_abstract_painting_with_strong_contrast_on_canvas,_painted_in_1993_in_acrylic_paint_by_Dutch_artist_Fons_Heijnsbroek.tif
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a acrylic on canvas sample to the 欧洲 sequence, dated 1993, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件布面丙烯样本，年代著录为1993，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -133,6 +165,9 @@ why_here_en: In the Europe sequence, Horizontal Landscape (Fons Heijnsbroek, 199
 
 ## English
 
-Created around 1993 by Fons Heijnsbroek, Horizontal Landscape belongs to the visual tradition of Europe and is rendered in acrylic on canvas. It can be read as a selected themes image within Abstract art: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Horizontal Landscape (Fons Heijnsbroek, 1993) serves as a acrylic on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Acrylic on canvas, 1993, No. 5.075. The horizontal brushstrokes with strong contrast compress the painting into several strips; there are no mountains or roads, only the horizontal direction left by the movement of paint.
+In the "Open License" clue of "Materials and Techniques", horizontal brushstrokes cut the picture into strips, leaving only the direction of the landscape. It turns "looking at the landscape" into "seeing how the paint moves on the cloth" and is evidence of the return of painting to the medium itself in the 1990s.
+Fons Hainsbrouck’s 1993 acrylic on canvas, No. 5.075, entitled Horizontal Landscape, self-published by the artist and open under CC0. The horizontal brushstrokes with strong contrast compress the painting into several strips; there are no mountains or roads, only the horizontal direction left by the movement of paint.
+This 1993 work marks Hainesbrook's move from landscape to abstraction: horizontal brushstrokes slice the picture into strips, leaving the landscape with only direction. The mountains, roads, and trees are all gone, leaving only the horizontal evidence of the movement of paint on the cloth.
+When looking at this painting, first look for the strips: several horizontal strips of color interlock with each other, and the boundaries are erased by dry brush; then look at the contrast: dark strips and light strips are juxtaposed, and the difference in intensity makes the picture tremble.
+Horizontal brushstrokes cut the picture into strips, leaving only the direction of the landscape. It turns "looking at the landscape" into "seeing how the paint moves on the cloth" and is evidence of the return of painting to the medium itself in the 1990s. Number 5.075 indicates that Haynesbrook numbered his works, and the painting is therefore a record in his catalogue.

@@ -144,6 +144,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Allan Gluck
+  date_original: 138-160 CE
+  source_year: null
+  license: CC BY-SA 4.0
+  object_name: Mummy portrait woman with Antonine hairstyle wood Manchester Museum 138-160 CE Hawara AN 11307
+  description: Mummy portrait woman with Antonine hairstyle wood Manchester Museum 138-160 CE Hawara AN 11307
 ---
 
 ## 中文

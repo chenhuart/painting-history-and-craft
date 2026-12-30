@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 李松云被认为是于1424年20岁时移居日本的朝鲜画家。这对屏风是艺术家在这方面最重要的作品。
-description_en: Yi Sumun is believed to have been a Korean painter who migrated to Japan in 1424 at the age of 20. This pair of screens is the artist’s most important composition in this format.
-note: |-
-  一幅十五世纪晚期的纸本设色屏风：四季风景。源注著录：李松云被认为是于 1424 年（20 岁）移居日本的朝鲜画家，这对屏风是艺术家在这方面最重要的作品。画心每幅 93×57.1 厘米，整堂 92.7×348.7 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
-  
+description_en: 'A late fifteenth-century color screen on paper: Landscape of the Four Seasons. Source note: Yi Songyun is
+  believed to be a Korean painter who immigrated to Japan in 1424 (at the age of 20). This pair of screens is the artist''s
+  most important work in this regard. Each painting measures 93 × 57.1 cm, and the entire painting measures 92.7 × 348.7 cm.
+  It is now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, and is open under
+  CC0.
+
+  "Four Seasons Landscape" is a classic theme of East Asian painting: spring mountains, summer mountains, autumn mountains,'
+note: '一幅十五世纪晚期的纸本设色屏风：四季风景。源注著录：李松云被认为是于 1424 年（20 岁）移居日本的朝鲜画家，这对屏风是艺术家在这方面最重要的作品。画心每幅 93×57.1 厘米，整堂 92.7×348.7 厘米，现藏克利夫兰艺术博物馆，经
+  John L. Severance Fund 入藏，以 CC0 开放。
+
+
   「四季山水」是东亚绘画的经典题材：春山、夏山、秋山、冬山各成一格，等于把一年的气候与情绪画成可悬挂的时间。李松云作为移居日本的朝鲜画家，把朝鲜山水传统带进室町时代的日本——屏风的格式本身就是「可移动的墙」，四扇连屏，观者站在画前即站在一年的中央。
-  
-  看这堂屏风先看四扇的顺序：春生、夏长、秋收、冬藏——四季的排列就是时间的轴。再看每扇的留白：朝鲜水墨的空白比日本屏风更克制，空气就是画面的一部分。
-note_en: 'Yi Sumun is believed to have been a Korean painter who migrated to Japan in 1424 at the age of 20. This pair of screens is the artist’s most important composition in this format.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  看这堂屏风先看四扇的顺序：春生、夏长、秋收、冬藏——四季的排列就是时间的轴。再看每扇的留白：朝鲜水墨的空白比日本屏风更克制，空气就是画面的一部分。'
+note_en: 'Yi Sumun is believed to have been a Korean painter who migrated to Japan in 1424 at the age of 20. This pair of
+  screens is the artist’s most important composition in this format.
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: late 1400s，Landscape of the Four Seasons，Yi Sumun，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 471
   sha256: e769cebd13da62817fb09678a206278747bf8d0836b916128b9b01baebcbdd74
+story_routes:
+- light
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：四季风景，Yi Sumun
+- 年代/地区：late 1400s，东亚
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Landscape of the Four Seasons — Yi Sumun'
+- 'Date/region: late 1400s — 东亚'
+- 'Medium/source: Pair of six-panel screens — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1976.92
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《四季风景》（Yi Sumun，late 1400s）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Landscape of the Four Seasons (Yi Sumun, late 1400s) adds a Pair of six-panel screens; ink sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Pair of six-panel screens; ink and slight color on paper sample to the 东亚 sequence, dated late 1400s, for
+  comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![四季风景，纸本设色，late 1400s](https://pre19century.chenhua.net/paintings/1450s/landscape-of-the-four-seasons-1450-d3d48973.jpg)
@@ -127,3 +168,9 @@ images:
 「四季山水」是东亚绘画的经典题材：春山、夏山、秋山、冬山各成一格，等于把一年的气候与情绪画成可悬挂的时间。李松云作为移居日本的朝鲜画家，把朝鲜山水传统带进室町时代的日本——屏风的格式本身就是「可移动的墙」，四扇连屏，观者站在画前即站在一年的中央。
 
 看这堂屏风先看四扇的顺序：春生、夏长、秋收、冬藏——四季的排列就是时间的轴。再看每扇的留白：朝鲜水墨的空白比日本屏风更克制，空气就是画面的一部分。
+
+## English
+
+A late fifteenth-century color screen on paper: Landscape of the Four Seasons. Source note: Yi Songyun is believed to be a Korean painter who immigrated to Japan in 1424 (at the age of 20). This pair of screens is the artist's most important work in this regard. Each painting measures 93 × 57.1 cm, and the entire painting measures 92.7 × 348.7 cm. It is now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, and is open under CC0.
+"Four Seasons Landscape" is a classic theme of East Asian painting: spring mountains, summer mountains, autumn mountains, and winter mountains each form a unique pattern, which is equivalent to painting the climate and emotions of a year into a time that can be hung. As a Korean painter who immigrated to Japan, Lee Song-woon brought the Korean landscape tradition to Japan in the Muromachi period - the format of the screen itself is a "movable wall", with four screens connected, and the viewer standing in front of the painting is standing in the middle of the year.
+When looking at this screen, first look at the order of the four leaves: spring growth, summer growth, autumn harvest, and winter storage—the arrangement of the four seasons is the axis of time. Look at the blank space on each panel: the blank space in Korean ink painting is more restrained than that in Japanese screens, and the air is part of the picture.

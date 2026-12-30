@@ -150,6 +150,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Charles Rolando
+  date_original: '2024-12-10 09:29:45'
+  source_year: 2024
+  license: Public domain
+  object_name: Charles Rolando - Fine large Australian Colonial oil painting on canvas board signed lower right 60cm x 29cm
+  description: Fine large Australian Colonial oil painting on canvas board signed lower right 60cm x 29cm
 ---
 
 ## 中文

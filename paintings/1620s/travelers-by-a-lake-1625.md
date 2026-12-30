@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在17世纪初之前，荷兰艺术家通常将风景画成理想化或人为的背景，以装饰更重要的宗教或神话叙事。
-description_en: Prior to the early 1600s, Dutch artists typically painted landscapes as idealized or artificial backdrops to decorate the more important religious or mythological narratives they i
-note: |-
-  一幅巴洛克早期的小型圆形木板油画：《湖畔的旅人》，直径一七.七厘米，装框后三三点.五厘米见方。记录署名 Esaias van de Velde（以赛亚·范·德·维尔德），年代标为 1625 年，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购置，以 CC0 开放。
-  
+description_en: 'A small early Baroque round oil painting on wood: "Traveler by the Lake", 17.7 centimeters in diameter, 33.5
+  centimeters square when framed. Record signed Esaias van de Velde, dated 1625, now in the collection of the Cleveland Museum
+  of Art, purchased from the John L. Severance Fund, and released under CC0.
+
+  Source descriptions give a delineation of landscape history: before the beginning of the seventeenth century, Dutch artists
+  usually painted landscapes as idealized or artificial backgrounds to decorate more important religious or mythological narratives.
+  This small round painting is at the'
+note: '一幅巴洛克早期的小型圆形木板油画：《湖畔的旅人》，直径一七.七厘米，装框后三三点.五厘米见方。记录署名 Esaias van de Velde（以赛亚·范·德·维尔德），年代标为 1625 年，现藏克利夫兰艺术博物馆，经 John
+  L. Severance 基金购置，以 CC0 开放。
+
+
   源著录给出一条风景史的分界：在十七世纪初之前，荷兰艺术家通常把风景画成理想化或人为的背景，用来装饰更重要的宗教或神话叙事。这幅小圆画正处在那条线的末端——旅人与湖是主体，风景不再是别人的布景。范·德·维尔德是荷兰风景画的奠基者之一，笔法松动、色调整体偏灰绿，几笔就立起树与云。直径十七厘米的圆木板在十七世纪多是私人观玩的物件，放在书桌上近看，而不是挂在墙上远观。
-  
-  看这幅小圆画先估比例：旅人在整个圆里占多大？荷兰早期风景的胆量就在这里——人缩小了，天与地占据了画面，这是风景第一次成为主角。
-note_en: 'Prior to the early 1600s, Dutch artists typically painted landscapes as idealized or artificial backdrops to decorate the more important religious or mythological narratives they i
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  看这幅小圆画先估比例：旅人在整个圆里占多大？荷兰早期风景的胆量就在这里——人缩小了，天与地占据了画面，这是风景第一次成为主角。'
+note_en: 'Prior to the early 1600s, Dutch artists typically painted landscapes as idealized or artificial backdrops to decorate
+  the more important religious or mythological narratives they i
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1625，Travelers by a Lake，Esaias van de Velde，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1596
   height: 1600
   sha256: 91e225c0fcd50861d4ca47d0d9890c809e9bfe9abe5e20f9976dc1ae232eb650
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：湖畔的旅人，Esaias van de Velde
+- 年代/地区：1625，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Travelers by a Lake — Esaias van de Velde'
+- 'Date/region: 1625 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.128
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《湖畔的旅人》（Esaias van de Velde，1625）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Travelers by a Lake (Esaias van de Velde, 1625) adds a oil on wood sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1625, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1625，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![湖畔的旅人，木板油画，1625](https://pre19century.chenhua.net/paintings/1620s/travelers-by-a-lake-1625-04701e19.jpg)
@@ -127,3 +167,9 @@ images:
 源著录给出一条风景史的分界：在十七世纪初之前，荷兰艺术家通常把风景画成理想化或人为的背景，用来装饰更重要的宗教或神话叙事。这幅小圆画正处在那条线的末端——旅人与湖是主体，风景不再是别人的布景。范·德·维尔德是荷兰风景画的奠基者之一，笔法松动、色调整体偏灰绿，几笔就立起树与云。直径十七厘米的圆木板在十七世纪多是私人观玩的物件，放在书桌上近看，而不是挂在墙上远观。
 
 看这幅小圆画先估比例：旅人在整个圆里占多大？荷兰早期风景的胆量就在这里——人缩小了，天与地占据了画面，这是风景第一次成为主角。
+
+## English
+
+A small early Baroque round oil painting on wood: "Traveler by the Lake", 17.7 centimeters in diameter, 33.5 centimeters square when framed. Record signed Esaias van de Velde, dated 1625, now in the collection of the Cleveland Museum of Art, purchased from the John L. Severance Fund, and released under CC0.
+Source descriptions give a delineation of landscape history: before the beginning of the seventeenth century, Dutch artists usually painted landscapes as idealized or artificial backgrounds to decorate more important religious or mythological narratives. This small round painting is at the end of that line - travelers and the lake are the main subjects, and the scenery is no longer someone else's scenery. Van de Velde is one of the founders of Dutch landscape painting. His brushwork is loose and the overall tone is gray-green. Trees and clouds stand up with just a few strokes. A round wooden board with a diameter of 17 centimeters was mostly an object for private viewing in the 17th century. It was placed on the desk for close viewing rather than hanging on the wall for viewing from a distance.
+Looking at this small circle painting, first estimate the proportions: How big does the traveler occupy in the entire circle? This is the boldness of early Dutch landscapes - people shrink, sky and earth occupy the picture, and this is the first time that landscape becomes the protagonist.

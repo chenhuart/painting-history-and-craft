@@ -150,6 +150,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: '''Abdallah ibn Ahmad ibn Fadlallah ibn ''Abd al-Hamid al-Qadi al-Qazvini'
+  date_original: 1338 date QS:P571,+1338-00-00T00:00:00Z/9
+  source_year: 1338
+  license: Public domain
+  object_name: Illuminated page with colophon from the juz' 13 of Ilkhanid Qur'an
+  description: 'Illuminated page with colophon from the juz'' 13 of Ilkhanid Qur''an. Colophon: made in the month of Safar
+    in 739; made in Maraghah. Copied by ''Abdallah ibn Ahmad ibn Fadlallah ibn ''Abd al-Hamid al-Qadi al-Qazvini. Maraghah,
+    1338. Museum of F'
 ---
 
 ## 中文

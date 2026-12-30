@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Benjamin Haydon
+  date_original: 1841 date QS:P571,+1841-00-00T00:00:00Z/9
+  source_year: 1841
+  license: Public domain
+  object_name: The Anti-Slavery Society Convention, 1840 label QS:Len,"The Anti-Slavery Society Convention, 1840"
+  description: The Anti-Slavery Society Convention, 1840 , by Benjamin Robert Haydon (died 1846), given to the National Portrait
+    Gallery, London in 1880 by the British and Foreign Anti-Slavery Society . Oil on canvas, 1841. 117 in. x 151 in. (2972
+    mm x 38
 ---
 
 ## 中文

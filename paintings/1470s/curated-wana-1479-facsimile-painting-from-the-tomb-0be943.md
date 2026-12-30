@@ -142,6 +142,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Nina M. Davies
+  date_original: 'circa 1479 date QS:P571,+1479-00-00T00:00:00Z/9,P1480,Q5727902 –1425 B.C. Period: New Kingdom Dynasty: Dynasty
+    18 Reign:'
+  source_year: 1479
+  license: CC0
+  object_name: Facsimile painting from the tomb of Rekhmire
+  description: Facsimile, Rekhmire (TT 100), Nubians, baboon, leopard
 ---
 
 ## 中文

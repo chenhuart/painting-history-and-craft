@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Thompson, James (British stipple engraver and draughtsman, 1790-1850) (artist) (graphic artist)
+  date_original: '1825'
+  source_year: 1825
+  license: Public domain
+  object_name: Elizabeth Belgrave, PA06725
+  description: Title Elizabeth Belgrave Contributor Belgrave, Elizabeth, Lady (Elizabeth Mary (Leveson-Gower), Marchioness
+    of Westminster, 1797-1891) (depicted) Thompson, James (British stipple engraver and draughtsman, 1790-1850) (artist) (graphic
+    artist
 ---
 
 ## 中文

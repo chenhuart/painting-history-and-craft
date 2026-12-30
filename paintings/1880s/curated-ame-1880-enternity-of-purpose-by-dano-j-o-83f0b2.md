@@ -139,6 +139,15 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Danojocon
+  date_original: '2019-02-15'
+  source_year: 2019
+  license: CC BY 3.0
+  object_name: '"Enternity of Purpose" by Dano J Ocon 2015'
+  description: Abstract expressionist landscape painting of Greek Roman ancient ruins by Dano J Ocon 2015
 ---
 
 ## 中文

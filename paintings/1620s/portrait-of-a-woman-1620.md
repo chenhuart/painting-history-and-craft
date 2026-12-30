@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 当画作有部分缺失时，该如何进行修复？
-description_en: How do you conserve a painting when portions are missing?
-note: |-
-  一幅巴洛克早期的木板油画肖像：《妇女肖像》，画心五三点.二×四五厘米，装框后八六点.五×七七.五厘米。记录署名 Jan Anthonisz. van Ravesteyn（扬·安东尼松·凡·拉韦斯特恩），年代标为 1620 年代，现藏克利夫兰艺术博物馆，由 Mr. and Mrs. J. H. Wade 捐赠，以 CC0 开放。
-  
+description_en: 'An early Baroque oil painting portrait on wood: "Portrait of a Woman", the center of the painting is 53.2
+  × 45 cm, and the frame is 86.5 × 77.5 cm. Record signed Jan Anthonisz. van Ravesteyn, dated 1620s, now in the collection
+  of the Cleveland Museum of Art, gifted by Mr. and Mrs. J. H. Wade, open under CC0.
+
+  The original description left a restoration problem: how to restore a painting when part of it is missing? This sentence
+  just hints at the current state of the painting - it entered the exhibition hall today with defects. Oil paintings on wooden
+  boards are a common portrait carrier in Dutc'
+note: '一幅巴洛克早期的木板油画肖像：《妇女肖像》，画心五三点.二×四五厘米，装框后八六点.五×七七.五厘米。记录署名 Jan Anthonisz. van Ravesteyn（扬·安东尼松·凡·拉韦斯特恩），年代标为 1620 年代，现藏克利夫兰艺术博物馆，由
+  Mr. and Mrs. J. H. Wade 捐赠，以 CC0 开放。
+
+
   源著录留下了一个修复问题：当画作有部分缺失时，该如何进行修复？这句话恰好提示了这幅画的当前状态——它带着缺损进入今天的展厅。木板油画在荷兰家庭中是常见的肖像载体，半米以下的尺寸适合私人纪念；拉韦斯特ijn 是海牙的肖像画家，为市民与王室留下大量作品，画面里的白领、袖口与手套被画得格外具体，因为那是十七世纪荷兰肖像里身份最集中的地方。
-  
-  看这幅肖像先找修补的区域：补画与原作在颜色与光泽上通常有细微差异，侧光下更容易分辨。缺损不是画的失败，而是它活过时间的证据——先承认这一点，再看脸。
+
+
+  看这幅肖像先找修补的区域：补画与原作在颜色与光泽上通常有细微差异，侧光下更容易分辨。缺损不是画的失败，而是它活过时间的证据——先承认这一点，再看脸。'
 note_en: 'How do you conserve a painting when portions are missing?
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: 1620s，Portrait of a Woman，Jan Anthonisz. van Ravesteyn，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1350
   height: 1600
   sha256: 3e9b432a2af25f399da1a4a868174ddc5a01c6cd44701a58b1eebc69a9851c6c
+story_routes:
+- rock-to-canvas
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：妇女肖像，Jan Anthonisz. van Ravesteyn
+- 年代/地区：1620s，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Woman — Jan Anthonisz. van Ravesteyn'
+- 'Date/region: 1620s — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.1055
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《妇女肖像》（Jan Anthonisz. van Ravesteyn，1620s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman (Jan Anthonisz. van Ravesteyn, 1620s) adds a oil on wood sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1620s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1620s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![妇女肖像，木板油画，1620s](https://pre19century.chenhua.net/paintings/1620s/portrait-of-a-woman-1620-3e9b432a.jpg)
@@ -127,3 +166,9 @@ images:
 源著录留下了一个修复问题：当画作有部分缺失时，该如何进行修复？这句话恰好提示了这幅画的当前状态——它带着缺损进入今天的展厅。木板油画在荷兰家庭中是常见的肖像载体，半米以下的尺寸适合私人纪念；拉韦斯特ijn 是海牙的肖像画家，为市民与王室留下大量作品，画面里的白领、袖口与手套被画得格外具体，因为那是十七世纪荷兰肖像里身份最集中的地方。
 
 看这幅肖像先找修补的区域：补画与原作在颜色与光泽上通常有细微差异，侧光下更容易分辨。缺损不是画的失败，而是它活过时间的证据——先承认这一点，再看脸。
+
+## English
+
+An early Baroque oil painting portrait on wood: "Portrait of a Woman", the center of the painting is 53.2 × 45 cm, and the frame is 86.5 × 77.5 cm. Record signed Jan Anthonisz. van Ravesteyn, dated 1620s, now in the collection of the Cleveland Museum of Art, gifted by Mr. and Mrs. J. H. Wade, open under CC0.
+The original description left a restoration problem: how to restore a painting when part of it is missing? This sentence just hints at the current state of the painting - it entered the exhibition hall today with defects. Oil paintings on wooden boards are a common portrait carrier in Dutch families, and the size of less than half a meter is suitable for private commemorations; Rave Westijn is a portrait painter in The Hague who left a large number of works for citizens and the royal family. The white collar, cuffs and gloves in the painting are particularly detailed because they are the places where identities are most concentrated in Dutch portraits in the seventeenth century.
+When looking at this portrait, start by looking for the repaired areas: there are often subtle differences in color and gloss between the repairs and the original, which are easier to distinguish under side lighting. Defects are not a failure of the painting, but evidence that it has survived time—acknowledge that first, then look at the face.

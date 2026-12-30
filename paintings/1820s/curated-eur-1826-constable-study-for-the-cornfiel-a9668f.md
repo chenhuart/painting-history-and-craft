@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: John Constable
+  date_original: 1826 date QS:P571,+1826-00-00T00:00:00Z/9
+  source_year: 1826
+  license: Public domain
+  object_name: Study for The Cornfield label QS:Len,"Study for The Cornfield"
+  description: ''
 ---
 
 ## 中文

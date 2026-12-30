@@ -141,6 +141,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ismoon ( talk ) 22:29, 25 February 2012 (UTC)
+  date_original: '2012-01-20'
+  source_year: 2012
+  license: CC0
+  object_name: Yogi with Sitar.Company school. 19th cent. BKB 1848
+  description: Yogi with Sitar. Company school. 19th cent. Watercolor on paper. Bharat Kala Bhavan, BKB 1848. Varanasi.
 ---
 
 ## 中文

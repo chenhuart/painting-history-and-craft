@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Francisco Goya
+  date_original: '2024-02-12 07:47:12'
+  source_year: 2024
+  license: Public domain
+  object_name: 'Danish: Hvorfor dog? (32) title QS:P1476,da:"Hvorfor dog? (32)" label QS:Lda,"Hvorfor dog? (32)"'
+  description: Hvorfor dog? (32)
 ---
 
 ## 中文

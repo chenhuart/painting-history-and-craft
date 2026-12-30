@@ -146,6 +146,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Diego Delso
+  date_original: '2022-04-03 09:33:32'
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Tumba de Ramsés V y de Ramsés VI, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 48
+  description: Ceiling of the tomb KV9 of the pharaohs Ramesses V and Ramses VI , Valley of the Kings , Luxor , Egypt. The
+    tomb was originally constructed by Pharaoh Ramesses V (who reigned between 1149–1145 BC). He was interred here, but his
+    uncle, Rames
 ---
 
 ## 中文

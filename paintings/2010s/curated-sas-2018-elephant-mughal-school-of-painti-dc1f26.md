@@ -149,6 +149,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ismoon ( talk ) 16:42, 13 December 2018 (UTC)
+  date_original: '2018-12-13'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Elephant. Mughal school of painting. 17th-18th c. Drawing. Musée Guimet MA 12291
+  description: Elephant and people. Mughal school of painting. 17th -18th century. Drawing with heightened colors on paper.
+    Musée Guimet. Purchase, 2010, MA 12291.
 ---
 
 ## 中文

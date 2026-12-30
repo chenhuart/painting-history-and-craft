@@ -154,6 +154,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: '1890'
+  source_year: 1890
+  license: Public domain
+  object_name: Yangbanschildering, minhwa met voorstelling van verschillende vogels in een natuurlandschap met bloemen en
+    planten, asset Qdmg6UYiWcP5qkSGYl3jq94Y
+  description: 'Title: Yangbanschildering, minhwa met voorstelling van verschillende vogels in een natuurlandschap met bloemen
+    en planten Dating: 1890 - 1910 Format original: hoogte 63 cm (geheel) breedte 93 cm (geheel) diepte 1.5 cm (geheel) Type:
+    schilde'
 ---
 
 ## 中文

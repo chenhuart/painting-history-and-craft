@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Kristina D.C. Hoeppner from Wellington, New Zealand
+  date_original: 2016-08-20 08:22
+  source_year: 2016
+  license: CC BY-SA 2.0
+  object_name: A-maze-ing Laughter (29334174325)
+  description: A-maze-ing Laughter by Yue Minjun of China. The sculpture was installed in 2009 as part of the Vancouver Biennale
+    Open Air Museum
 ---
 
 ## 中文

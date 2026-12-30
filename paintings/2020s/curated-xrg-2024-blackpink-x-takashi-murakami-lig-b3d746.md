@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Beulagpinkeu
+  date_original: '2024-04-18'
+  source_year: 2024
+  license: CC BY-SA 3.0
+  object_name: Blackpink x Takashi Murakami lightstick box
+  description: Box of the limited edition lightstick for a collaboration between South Korean girl group Blackpink and Japanese
+    artist Takashi Murakami.
 ---
 
 ## 中文

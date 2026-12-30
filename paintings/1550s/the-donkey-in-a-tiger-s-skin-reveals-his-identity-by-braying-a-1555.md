@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜》
-title_en: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first Night'
-title_original: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first Night'
+title_en: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first
+  Night'
+title_original: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot):
+  Thirty-first Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 56951baff303ff3cc66109b781909d7d771c410c234719b8d52d477bb537c865
 image_processing: long-edge-1600-q82
 image_alt_zh: 披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜，蛋彩，c. 1560
-image_alt_en: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot):
+  Thirty-first Night, gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +83,32 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画讲述了一位商人拥有一头驴，但没有足够的钱来喂养它的故事。
-description_en: This painting illustrates a story about a merchant who owned a donkey but did not have enough money to feed him.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 13.8×10 厘米，整页 20.3×14 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 13.8 x 10 cm, full page 20.3 x
+  14 cm. Record signed Basavana - one of the painters of the "Parrot Story" album; now in the collection of the Cleveland
+  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: This painting tells the story of a businessman who owned a donkey but did not have enough money to feed it.
+  This page depicts the moment when a donkey covered in tiger skin neighs loudly and reveals his identity - the parable of
+  the Thirty-first Night is about disguise and seeing through it: the ti'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 13.8×10 厘米，整页 20.3×14 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
+  捐赠入藏，以 CC0 开放。
+
+
   源注著录：这幅画讲述了一位商人拥有一头驴，但没有足够的钱来喂养它的故事。此页画披着虎皮的驴子大声嘶鸣、暴露身份的一刻——第三十一夜的寓言讲的是伪装与识破：虎皮是伪装，叫声是真相。
-  
+
+
   读这开先找虎皮下的驴：伪装与真实同框，喜剧感就来自这层反差；再听「叫声」——细密画里听不见声音，但张口的姿态就是声音。商人的吝啬是这则寓言的底：驴因缺草料而饿，饿极了才叫——故事的因果就藏在人物与驴的关系里。
-  
-  披着虎皮的驴子暴露身份的喜剧，靠的是「形」与「声」的矛盾：虎皮是形，叫声是声，形声不合就是笑点。商人缺钱喂驴的背景让寓言有了现实的底色——伪装的破绽往往藏在最日常的饥饱里。
+
+
+  披着虎皮的驴子暴露身份的喜剧，靠的是「形」与「声」的矛盾：虎皮是形，叫声是声，形声不合就是笑点。商人缺钱喂驴的背景让寓言有了现实的底色——伪装的破绽往往藏在最日常的饥饱里。'
 note_en: 'This painting illustrates a story about a merchant who owned a donkey but did not have enough money to feed him.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
-  claim: 'c. 1560，The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first Night，Basavana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot):
+    Thirty-first Night，Basavana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.207.a
   reference_url: https://clevelandart.org/art/1962.279.207.a
@@ -114,12 +128,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1550s/the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555-c01d15f8-detail.jpg
   alt_zh: 披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜，局部
-  alt_en: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first Night, detail'
+  alt_en: 'The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first
+    Night, detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1200
   height: 1600
   sha256: c01d15f87e31ad2cc1ff126223a9596da3a155df4ac2ab304cc10066f7d26369
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜，Basavana
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The donkey, in a tiger’s skin, reveals his identit — Basavana'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.207.a
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜》（Basavana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The donkey, in a tiger’s skin, reveals his identity by braying aloud,  (Basavana, c. 1560) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555-50e596f7.jpg)
@@ -131,3 +177,10 @@ images:
 读这开先找虎皮下的驴：伪装与真实同框，喜剧感就来自这层反差；再听「叫声」——细密画里听不见声音，但张口的姿态就是声音。商人的吝啬是这则寓言的底：驴因缺草料而饿，饿极了才叫——故事的因果就藏在人物与驴的关系里。
 
 披着虎皮的驴子暴露身份的喜剧，靠的是「形」与「声」的矛盾：虎皮是形，叫声是声，形声不合就是笑点。商人缺钱喂驴的背景让寓言有了现实的底色——伪装的破绽往往藏在最日常的饥饱里。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 13.8 x 10 cm, full page 20.3 x 14 cm. Record signed Basavana - one of the painters of the "Parrot Story" album; now in the collection of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+Source Note: This painting tells the story of a businessman who owned a donkey but did not have enough money to feed it. This page depicts the moment when a donkey covered in tiger skin neighs loudly and reveals his identity - the parable of the Thirty-first Night is about disguise and seeing through it: the tiger skin is disguise, and the cry is the truth.
+When reading this, first look for the donkey under the tiger's skin: disguise and reality are in the same frame, and the sense of comedy comes from this contrast; then listen to the "sound" - there is no sound in the miniature painting, but the gesture of opening the mouth is the sound. The stinginess of the businessman is the basis of this fable: the donkey is hungry because of lack of fodder, and only brays when it is extremely hungry - the cause and effect of the story is hidden in the relationship between the characters and the donkey.
+The comedy of a donkey wearing tiger skin revealing his identity relies on the contradiction between "shape" and "sound": the tiger skin is the shape, the bark is the sound, and the mismatch between the shape and sound is the point of laughter. The background of the businessman being short of money to feed the donkey gives the fable a realistic background - the flaws in disguise are often hidden in the most daily hunger and satiety.

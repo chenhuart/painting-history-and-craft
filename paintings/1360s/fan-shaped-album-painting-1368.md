@@ -80,16 +80,27 @@ attribution_status: copy
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 扇形册页画，1368–1644年。范宽（中国，活跃于约990–约 1030年左右）。绢本水墨设色；整体尺寸：27.9 x 23厘米（11 x 9 1/16英寸）。
-description_en: 'Fan-shaped Album Painting, 1368–1644. Copy after Fan Kuan (Chinese, active c. 990–c. 1030). Ink and slight color on silk; overall: 27.9 x 23 cm (11 x 9 1/16 in.).'
-note: |-
-  一幅扇形册页：绢本水墨设色的山水小景。记录署名范寬——源注著录其活跃于约 990–1030 年的北宋山水大师——作品被归入 1368–1644 年（明代）名下，整体 27.9×23 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
+description_en: 'A fan-shaped album: a small landscape scene in ink and color on silk. Recorded signed by Fan Kuan, a Northern
+  Song landscape master whose activity in the source notes is attributed to circa 990–1030, the work is attributed to 1368–1644
+  (Ming Dynasty). Overall, 27.9 x 23 centimeters, is in the collection of the Cleveland Museum of Art, acquired through the
+  John L. Severance Fund, and is available under CC0.
+
+  There is a layer of attribution worth noting here: Fan Kuan was born in the early Northern Song Dynasty, and together with
+  Li Cheng and Guan Tong, he was known as one of the "Three Northern'
+note: '一幅扇形册页：绢本水墨设色的山水小景。记录署名范寬——源注著录其活跃于约 990–1030 年的北宋山水大师——作品被归入 1368–1644 年（明代）名下，整体 27.9×23 厘米，现藏克利夫兰艺术博物馆，经 John L.
+  Severance Fund 入藏，以 CC0 开放。
+
   这里有一个值得注意的归属层叠：范寬是北宋初人，与李成、关同并称「北宋三家」，以关陕山水的雄强著称；此件却系于明代名下，说明它是后世托名或风格摹本——书画史上的「范宽」既是一个画家，也是一个被不断仿写的符号。扇形册页是宋元明以来最便携的山水载体，一扇一景。
+
   看这幅画先找「仿」的痕迹：明代画家学范寬，学的是他的山形与皴意，但笔性终究不同——看画先看笔的迟速，时代藏在手腕里。
-  补充：画面为扇形册页山水小景，绢本水墨的扇形构图构成主体；观看时先找扇形的边界，再看山水的布局。
-note_en: 'Fan-shaped Album Painting, 1368–1644. Copy after Fan Kuan (Chinese, active c. 990–c. 1030). Ink and slight color on silk; overall: 27.9 x 23 cm (11 x 9 1/16 in.).
+
+  补充：画面为扇形册页山水小景，绢本水墨的扇形构图构成主体；观看时先找扇形的边界，再看山水的布局。'
+note_en: 'Fan-shaped Album Painting, 1368–1644. Copy after Fan Kuan (Chinese, active c. 990–c. 1030). Ink and slight color
+  on silk; overall: 27.9 x 23 cm (11 x 9 1/16 in.).
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: 1368–1644，Fan-shaped Album Painting，范寬，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -107,6 +118,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：扇形册页画，范寬
+- 年代/地区：1368–1644，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Fan-shaped Album Painting — Fan Kuan'
+- 'Date/region: 1368–1644 — 中国'
+- 'Medium/source: ink and slight color on s — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1952.284
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《扇形册页画》（范寬，1368–1644）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Fan-shaped Album Painting (Fan Kuan, 1368–1644) adds a ink and slight color on silk sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a ink and slight color on silk sample to the 中国 sequence, dated 1368–1644, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![扇形册页画，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/fan-shaped-album-painting-1368-e3ab36e6.jpg)
@@ -117,3 +159,10 @@ audit:
 
 看这幅画先找「仿」的痕迹：明代画家学范寬，学的是他的山形与皴意，但笔性终究不同——看画先看笔的迟速，时代藏在手腕里。
 补充：画面为扇形册页山水小景，绢本水墨的扇形构图构成主体；观看时先找扇形的边界，再看山水的布局。
+
+## English
+
+A fan-shaped album: a small landscape scene in ink and color on silk. Recorded signed by Fan Kuan, a Northern Song landscape master whose activity in the source notes is attributed to circa 990–1030, the work is attributed to 1368–1644 (Ming Dynasty). Overall, 27.9 x 23 centimeters, is in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, and is available under CC0.
+There is a layer of attribution worth noting here: Fan Kuan was born in the early Northern Song Dynasty, and together with Li Cheng and Guan Tong, he was known as one of the "Three Northern Song Dynasties" and was famous for his majestic Guan-Shaanxi landscape. However, this piece is under the name of the Ming Dynasty, indicating that it is a later generation's name or style copy - "Fan Kuan" in the history of calligraphy and painting is not only a painter, but also a symbol that is constantly imitated. The fan-shaped album is the most portable landscape carrier since the Song, Yuan and Ming dynasties, with each page representing a scene.
+When looking at this painting, first look for traces of "imitation": Ming Dynasty painters learned from Fan Kuan, and what they learned was his mountain shape and texture, but the style of writing is different after all - before looking at the painting, first look at the speed of the brush, as time is hidden in the wrist.
+Supplement: The picture is a small landscape scene on a fan-shaped album, and the fan-shaped composition of ink on silk constitutes the main body; when viewing, first look for the boundary of the fan shape, and then look at the layout of the landscape.

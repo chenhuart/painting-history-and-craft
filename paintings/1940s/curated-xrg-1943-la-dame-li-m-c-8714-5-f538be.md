@@ -140,6 +140,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zhang, Daqian 張大千 (en 1899 - en 1983), peintre
+  date_original: En 1943
+  source_year: 1943
+  license: CC0
+  object_name: La Dame Li, M.C. 8714(5)
+  description: 'Auteur(s): Zhang, Daqian 張大千 (en 1899 - en 1983), peintre Date de production: En 1943 Datation en siècle:
+    20e siècle Type(s) d''objet(s): Chine, Arts graphiques Dénomination(s): Peinture Matériaux et techniques: Encre, Couleurs
+    - Pigments, S'
 ---
 
 ## 中文

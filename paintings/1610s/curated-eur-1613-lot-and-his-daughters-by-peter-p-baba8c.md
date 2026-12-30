@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Peter Paul Rubens
+  date_original: between circa 1613 and circa 1614 date QS:P571,+1613-00-00T00:00:00Z/8,P1319,+1613-00-00T00:00:00Z/9,P1326,+1614-00-00T0
+  source_year: 1613
+  license: Public domain
+  object_name: Lot made drunk by his daughters (Genesis 19:33-34) title QS:P1476,en:"Lot made drunk by his daughters (Genesis
+    19:33-34) " label QS:Len,"Lot made drunk by his d
+  description: Lot and his Daughters by Peter Paul Rubens, circa 1613-1614, oil on canvas, 74 x 88 ½ in. (190 x 225 cm.)
 ---
 
 ## 中文

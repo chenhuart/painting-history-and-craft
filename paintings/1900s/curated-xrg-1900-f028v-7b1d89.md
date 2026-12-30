@@ -141,6 +141,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Leiden University Library Digital Collections: Codicies Vossiani Latini Folio 004'
+  date_original: British Isles; England; 8th century, first half
+  source_year: null
+  license: CC0
+  object_name: F028v
+  description: Naturalis Historia Book 4 chapter 30 by Pliny the Elder
 ---
 
 ## 中文

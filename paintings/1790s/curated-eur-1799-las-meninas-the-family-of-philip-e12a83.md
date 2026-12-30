@@ -156,6 +156,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pierre Audouin / Diego Velázquez
+  date_original: 1799 date QS:P571,+1799-00-00T00:00:00Z/9
+  source_year: 1799
+  license: CC0
+  object_name: 'Las Meninas: the family of Philip IV in the foreground with the Infanta Margarita in the centre, Velázquez
+    standing painting at left, the King and Queen reflect'
+  description: Print; Prints
 ---
 
 ## 中文

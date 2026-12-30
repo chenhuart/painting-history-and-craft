@@ -146,6 +146,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lorenzo Monaco / Fra Angelico
+  date_original: 16 September 2013, 12:02:38
+  source_year: 2013
+  license: Public domain
+  object_name: Deposition of Christ label QS:Lit,"Deposizione" label QS:Lja,"キリストの十字架降下 (フラ・アンジェリコ)" label QS:Lfr,"La Descente
+    de Croix" label QS:Lth,"การอัญเชิญพระศพลงจากกางเ
+  description: Descent from the Cross
 ---
 
 ## 中文

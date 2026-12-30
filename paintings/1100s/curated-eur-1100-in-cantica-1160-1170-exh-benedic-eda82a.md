@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zde
+  date_original: '2015-02-13 16:08:04'
+  source_year: 2015
+  license: CC BY-SA 4.0
+  object_name: In Cantica, 1160-1170, exh. Benedictines NG Prague, 150626
+  description: 'Rupertus Abbas Tuitiensis: Explanatio in Cantica Canticorum. Göttweig, 1160-1170, parchment. Göttweig, Stiftsbibliothek,
+    Cod. 49 (rot), 43 (schwarz).'
 ---
 
 ## 中文

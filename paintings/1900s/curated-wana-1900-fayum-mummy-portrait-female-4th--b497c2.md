@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: circa 1st Half of the 4th Century A.D.
+  source_year: null
+  license: Public domain
+  object_name: Fayum mummy portrait, female (4th century), Sotheby's
+  description: 'An Egyptian Tempera Mummy Portrait of a Woman, Roman Period, circa 1st Half of the 4th Century A.D., with
+    modern repainting painted on wood, wearing a pink chiton with black clavi, white fringed shawl or mantle over the shoulders,
+    necklace '
 ---
 
 ## 中文

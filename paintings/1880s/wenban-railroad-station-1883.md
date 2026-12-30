@@ -106,12 +106,45 @@ note: '一幅 1883 年的蚀刻版画，题为《火车站》，作者是北美�
 
   车站是 19 世纪下半叶新技术的门户，也是身份交错的公共空间：旅客、搬运工、送行的人在同一屋顶下。温班没有画任何一场具体的出发，他画的是“出发”这件事本身。'
 description_zh: 本页是一件收录于北美图像序列的蚀刻版画文献《火车站》，作者或署名为西昂·朗利·温班，年代著录为1883。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Railroad Station by Sion Longley Wenban (c. 1883) is a etching work in the regional visual tradition tradition
-  of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件蚀刻版画样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Railroad Station (Sion Longley Wenban, 1883) serves as a etching example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Wenbaan used etchings to record the interior of the train station: steam, luggage, waiting people and architectural
+  structures together formed the entrance to the industrial era.
+
+  In the "railway" clue of "city and daily life", platforms, rooftops and crowds make "departure" an urban space that can
+  be viewed repeatedly.
+
+  An 1883 etching titled "The Railway Station" by the North American artist Sion Longley Wimbain, classified in the Realist
+  tradition, is in the collection of the Cleveland Museum of Art, donated by George P. Bradley and is open under CC0. The
+  picture records the interior of the t'
+why_here_zh: 《火车站》（西昂·朗利·温班，1883）为北美序列提供一件蚀刻版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Railroad Station (Sion Longley Wenban, 1883) adds a etching sample to the 北美 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：火车站，西昂·朗利·温班
+- 年代/地区：1883，北美
+- 媒介/来源：蚀刻版画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Railroad Station — Sion Longley Wenban'
+- 'Date/region: 1883 — 北美'
+- 'Medium/source: etching — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1920.154
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a etching sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件蚀刻版画样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -129,6 +162,9 @@ why_here_en: In the North America sequence, Railroad Station (Sion Longley Wenba
 
 ## English
 
-Railroad Station by Sion Longley Wenban (c. 1883) is a etching work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Railroad Station (Sion Longley Wenban, 1883) serves as a etching example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Wenbaan used etchings to record the interior of the train station: steam, luggage, waiting people and architectural structures together formed the entrance to the industrial era.
+In the "railway" clue of "city and daily life", platforms, rooftops and crowds make "departure" an urban space that can be viewed repeatedly.
+An 1883 etching titled "The Railway Station" by the North American artist Sion Longley Wimbain, classified in the Realist tradition, is in the collection of the Cleveland Museum of Art, donated by George P. Bradley and is open under CC0. The picture records the interior of the train station: steam, luggage, waiting people and architectural structures together form the entrance to the industrial era.
+Wenban's prints are mostly related to railway themes: platforms, rooftops and crowds, turning "departure" into an urban space that can be viewed repeatedly. Among the railway clues of "City and Everyday Life", this painting is among the earliest works that treat stations as independent subjects.
+When looking at this painting, first look for steam: In the large space of the station, light comes in from the roof, doors and windows, and is softened by the fog, turning the crowd into masses of different shades. Let’s look at the structural lines: roof trusses, pillars and overpasses use straight lines to hold down the picture, allowing movement and stillness to find their place. The etched lines leave a uniform ink color on the paper, becoming denser and darker.
+Stations were gateways to new technologies in the second half of the 19th century and public spaces where identities intertwined: travelers, porters, and people seeing them off all under the same roof. Wenban did not paint any specific departure, he painted the "departure" itself.

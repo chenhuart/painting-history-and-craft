@@ -147,6 +147,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hiart
+  date_original: photo 2019
+  source_year: 2019
+  license: CC0
+  object_name: Commemorative medal with portrait of Frans Hals by Cornelis Willem Begeer, 1937, Indianapolis Museum of Art
+  description: Commemorative medal with portrait of Frans Hals by Cornelis Willem Begeer, 1937, bronze, Indianapolis Museum
+    of Art
 ---
 
 ## 中文

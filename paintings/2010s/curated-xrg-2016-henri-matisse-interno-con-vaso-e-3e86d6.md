@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Francesco Bini
+  date_original: '2016-11-06 18:11:09'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Henri matisse, interno con vaso etrusco, 1940, 01
+  description: Media uploaded for Public Domain Day 2025 (Henri Matisse)
 ---
 
 ## 中文

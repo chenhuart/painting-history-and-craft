@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Limbourg brothers and others
+  date_original: 01.12.2008, derivated work - all used images are from XV century
+  source_year: 2008
+  license: Public domain
+  object_name: Labors of the months in Tres Riches Heures du Duc de Berry1
+  description: Labors of the months in Tres Riches Heures du Duc de Berry
 ---
 
 ## 中文

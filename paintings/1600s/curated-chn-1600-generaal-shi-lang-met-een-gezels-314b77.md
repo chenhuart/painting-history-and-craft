@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: between 1700 and 1800 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1700-00-00T00:00:00Z/9,P1326,+1800-00-00T00:00:00Z/9
+  source_year: 1700
+  license: Public domain
+  object_name: Generaal Shi Lang met een gezelschap hoogwaardigheidsbekleders bij een waterput aan zee (Dutch name as stated
+    by the Rijksmuseum)
+  description: ''
 ---
 
 ## 中文

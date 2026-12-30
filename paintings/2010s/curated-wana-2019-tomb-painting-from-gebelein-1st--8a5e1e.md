@@ -146,6 +146,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Richard Mortel
+  date_original: Taken on 17 July 2019, 10:43:13
+  source_year: 2019
+  license: CC BY 2.0
+  object_name: Tomb painting from Gebelein, 1st Intermediate Period, 2118-1980 BCE; Egyptian Museum, Turin (3)
+  description: Museo Egizio (Turin)
 ---
 
 ## 中文

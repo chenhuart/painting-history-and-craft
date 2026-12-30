@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 17th century or later
+  source_year: null
+  license: Public domain
+  object_name: Miniature Depicting Prophet
+  description: Iran, 17th century or later Books Ink, colors and gold on paper 6 3/4 x 4 7/8 in. (17.16 x 12.38 cm) The Madina
+    Collection of Islamic Art, gift of Camilla Chandler Frost (M.2002.1.659) Islamic Art
 ---
 
 ## 中文

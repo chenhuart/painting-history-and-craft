@@ -57,8 +57,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1600s/isfandiyar-slays-arjasp-the-king-of-turan-from-a-shah-nama-boo-1600-2155a5f6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.314/2013.314_print.jpg
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 8942c9d216622a7b47a697c5beda75ae48eb740987811164ccf1ddf215e7b77d
 image_processing: long-edge-1600-q82
 image_alt_zh: 菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景，蛋彩，1600–1605
-image_alt_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020), Gum tempera, ink, and gold on paper, 1600–1605
+image_alt_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020),
+  Gum tempera, ink, and gold on paper, 1600–1605
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +83,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅插图描绘的场景发生在伊斯凡迪亚尔故事的早期，他注定要成为波斯国王，而鲁斯塔姆则是他的勇士。
-description_en: This illustrated scene occurs early in the narrative of Isfandiyar, who is destined to serve as king of Iran with Rustam as his champion.
-note: |-
-  一幅十七世纪初的印度细密画：菲尔多西《列王纪》中伊斯凡迪亚尔杀死图兰国王阿尔贾斯普的场面，蛋彩绘于纸页，画心 36.7×24.4 厘米。记录署名 Haidar Kashmiri，年代标为 1600 至 1605 年，现藏克利夫兰艺术博物馆，经藏家捐赠、交换与遗赠多项基金入藏，以 CC0 开放。
-  
+description_en: 'An Indian miniature from the early seventeenth century: the scene in Ferdowsi''s Shahnameh in which Isfandiyar
+  kills Arjaspur, King of Turan, tempera on paper, center 36.7 x 24.4 cm. Record signed Haidar Kashmiri, dated 1600-1605,
+  now in the collection of the Cleveland Museum of Art, acquired through various donations, exchanges and bequests from the
+  collector, and is open under CC0.
+
+  The source account clarifies the scene''s place in the narrative: this occurs early in the story of Isfandiyar - he is destined
+  to become the king of Persia, and Rustam is his rival warrior. "Kings" is a national ep'
+note: '一幅十七世纪初的印度细密画：菲尔多西《列王纪》中伊斯凡迪亚尔杀死图兰国王阿尔贾斯普的场面，蛋彩绘于纸页，画心 36.7×24.4 厘米。记录署名 Haidar Kashmiri，年代标为 1600 至 1605 年，现藏克利夫兰艺术博物馆，经藏家捐赠、交换与遗赠多项基金入藏，以
+  CC0 开放。
+
+
   源著录点明了场景在叙事中的位置：这发生在伊斯凡迪亚尔故事的早期——他注定要成为波斯国王，而鲁斯塔姆则是与他对手的勇士。《列王纪》是菲尔多西（约 934–1020）以波斯语写成的民族史诗，波斯与南亚的画坊世代为它配画，同一场战斗在不同世纪被反复重绘，画面细节可变，人物关系与胜负骨架不动。
-  
-  看这一页先退半步：让书法、边框与留白一起进入视野，再找画心。细密画的阅读顺序既是文字的也是图像的，正文围住画面，画面又反过来解释正文；先读哪一边，看到的其实是同一场战斗的两种节奏。
-note_en: 'This illustrated scene occurs early in the narrative of Isfandiyar, who is destined to serve as king of Iran with Rustam as his champion.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这一页先退半步：让书法、边框与留白一起进入视野，再找画心。细密画的阅读顺序既是文字的也是图像的，正文围住画面，画面又反过来解释正文；先读哪一边，看到的其实是同一场战斗的两种节奏。'
+note_en: 'This illustrated scene occurs early in the narrative of Isfandiyar, who is destined to serve as king of Iran with
+  Rustam as his champion.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: 1600–1605，Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020)，Haidar Kashmiri，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
+  claim: 1600–1605，Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about
+    934–1020)，Haidar Kashmiri，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: '2013.314'
   reference_url: https://clevelandart.org/art/2013.314
@@ -112,12 +126,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1600s/isfandiyar-slays-arjasp-the-king-of-turan-from-a-shah-nama-boo-1600-1ef501e4-detail.jpg
   alt_zh: 菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景，局部
-  alt_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020), detail
+  alt_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020),
+    detail
   caption_zh: 局部
   caption_en: Detail
   width: 921
   height: 1600
   sha256: 1ef501e495ab7d5113c308a10175ab0802e226bca81fc1ee42032b9d5c5d3391
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡，Haidar Kashmiri
+- 年代/地区：1600–1605，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Isfandiyar slays Arjasp, the king of Turan, from a — Haidar Kashmiri'
+- 'Date/region: 1600–1605 — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.314
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfand》（Haidar Kashmiri，1600–1605）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of  (Haidar Kashmiri, 1600–1605) adds a Gum
+  tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1600–1605, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1600–1605，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景，蛋彩，1600–1605](https://pre19century.chenhua.net/paintings/1600s/isfandiyar-slays-arjasp-the-king-of-turan-from-a-shah-nama-boo-1600-2155a5f6.jpg)
@@ -127,3 +173,9 @@ images:
 源著录点明了场景在叙事中的位置：这发生在伊斯凡迪亚尔故事的早期——他注定要成为波斯国王，而鲁斯塔姆则是与他对手的勇士。《列王纪》是菲尔多西（约 934–1020）以波斯语写成的民族史诗，波斯与南亚的画坊世代为它配画，同一场战斗在不同世纪被反复重绘，画面细节可变，人物关系与胜负骨架不动。
 
 看这一页先退半步：让书法、边框与留白一起进入视野，再找画心。细密画的阅读顺序既是文字的也是图像的，正文围住画面，画面又反过来解释正文；先读哪一边，看到的其实是同一场战斗的两种节奏。
+
+## English
+
+An Indian miniature from the early seventeenth century: the scene in Ferdowsi's Shahnameh in which Isfandiyar kills Arjaspur, King of Turan, tempera on paper, center 36.7 x 24.4 cm. Record signed Haidar Kashmiri, dated 1600-1605, now in the collection of the Cleveland Museum of Art, acquired through various donations, exchanges and bequests from the collector, and is open under CC0.
+The source account clarifies the scene's place in the narrative: this occurs early in the story of Isfandiyar - he is destined to become the king of Persia, and Rustam is his rival warrior. "Kings" is a national epic written in Persian by Ferdowsi (ca. 934–1020). Painting workshops in Persia and South Asia have illustrated it for generations. The same battle has been repainted repeatedly in different centuries. The details of the painting are variable, but the relationship between the characters and the victory or defeat remain unchanged.
+When looking at this page, take a half step back: let the calligraphy, borders and white space come into view, and then look for the heart of the painting. The reading order of miniature paintings is both textual and visual. The main text surrounds the picture, and the picture in turn explains the main text; whichever side you read first, you will actually see two rhythms of the same battle.

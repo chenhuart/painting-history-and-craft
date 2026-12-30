@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 1870 date QS:P571,+1870-00-00T00:00:00Z/9
+  source_year: 1870
+  license: Public domain
+  object_name: Raden Saleh (1814-1880), Painter in Batavia
+  description: This photograph depicts Raden Saleh (1807-80), regarded by many scholars as the first modern artist from the
+    Dutch East Indies. Saleh was born into a noble Javanese family and studied with a Belgian artist in the West Javan city
+    of Bogor be
 ---
 
 ## 中文

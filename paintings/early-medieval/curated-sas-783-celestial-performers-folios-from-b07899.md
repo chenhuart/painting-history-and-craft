@@ -154,6 +154,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2026-07-06 16:13:50'
+  source_year: 2026
+  license: Public domain
+  object_name: 'Celestial Performers: Folios from a Kalpasutra Manuscript'
+  description: In Jain cosmology, Shakra's heaven is a blissful place where the jinas reside for eternity. It is populated
+    by celestial dancers, seen here as beautiful maidens sensuously poised in the text margins. On the lower folio a male
+    dancer accompa
 ---
 
 ## 中文

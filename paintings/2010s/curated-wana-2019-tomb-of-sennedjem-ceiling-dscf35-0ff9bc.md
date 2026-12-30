@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: R Prazeres
+  date_original: '2019-06-22 15:25:34'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Tomb of Sennedjem (ceiling) DSCF3579
+  description: Tomb of Sennedjem in Deir el-Medina, Theban Necropolis. Detail of ceiling.
 ---
 
 ## 中文

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Man77
+  date_original: '2024-08-28 11:45:25'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Hoehle Kosharishte 02
+  description: 'This is a photo of a monument in Albania, number:'
 ---
 
 ## 中文

@@ -147,6 +147,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sahifa Banu
+  date_original: Early 17th-century
+  source_year: null
+  license: CC BY-SA 4.0
+  object_name: Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)
+  description: Painting, opaque watercolour and gold on paper, depicting Shah Tahmasp of Iran in solitary meditation, by Sahifa
+    Banu. Mughal, early 17th century This Mughal portrait of the Iranian ruler Shah Tahmasp (r. 1524-1576) is a rare example
+    of a w
 ---
 
 ## 中文

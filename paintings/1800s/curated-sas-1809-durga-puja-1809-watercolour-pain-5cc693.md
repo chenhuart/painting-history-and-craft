@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sevak Ram (c.1770-c.1830)
+  date_original: '1809'
+  source_year: 1809
+  license: Public domain
+  object_name: Durga Puja, 1809 watercolour painting in Patna Style
+  description: Durga Puja , 1809 watercolour painting in Patna Style.
 ---
 
 ## 中文

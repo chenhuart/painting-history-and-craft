@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Simone Martini, Lippo Memmi
+  date_original: Unknown date
+  source_year: null
+  license: Public domain
+  object_name: Madona by Simone Martini & Lippo Memmi
+  description: Madonna von Simone Martini (1283 -1349) und Lippo Memmi (bis 1356); Uffizien Florenz
 ---
 
 ## 中文

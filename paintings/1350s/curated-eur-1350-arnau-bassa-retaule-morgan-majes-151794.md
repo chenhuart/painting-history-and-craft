@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Arnau Bassa
+  date_original: between 1338 and 1340 date QS:P571,+1350-00-00T00:00:00Z/7,P1319,+1338-00-00T00:00:00Z/9,P1326,+1340-00-00T00:00:00Z/9
+  source_year: 1338
+  license: Public domain
+  object_name: Políptic Morgan
+  description: Detall de l'escena Maiestas Domini
 ---
 
 ## 中文

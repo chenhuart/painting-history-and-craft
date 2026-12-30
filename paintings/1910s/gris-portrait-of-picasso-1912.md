@@ -87,12 +87,45 @@ note: '胡安·格里斯 1912 年的布面油画，93.5 × 74.3 厘米，题为�
 
   背景中的对角线与衣领的三角形相互交错，把肖像变成了建筑。这标志着分析立体主义从拆解物体转向构建画面，同时格里斯也不再仅仅是追随者。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《毕加索肖像》，作者或署名为胡安·格里斯，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 毕加索肖像 (the attributed maker, c. 1912) is a painting work from Europe, placed within Cubism and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 毕加索肖像 (the attributed maker, 1912) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Juan Gris'' 1912 oil on canvas, 93.5 × 74.3 cm, entitled Portrait of Picasso, Art Institute of Chicago, public
+  domain.
+
+  In 1912, Gris painted the most famous portrait among his circle of friends: Picasso. The face is cut into different facets,
+  presented simultaneously from the front, side and top; grey-blue, ocher and cold white are pressed into an almost monochromatic
+  chord. Gris wasn''t just "breaking" Picasso, he was reconstructing expressions geometrically - the eyes were like two slopes,
+  the nose was a folded line, the hands were like a piece of paper.
+
+  When looking at this painting, first lo'
+why_here_zh: 《毕加索肖像》（胡安·格里斯，1912）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 毕加索肖像 (胡安·格里斯, 1912) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：毕加索肖像，胡安·格里斯
+- 年代/地区：1912，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 毕加索肖像 — 胡安·格里斯'
+- 'Date/region: 1912 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《毕加索肖像》](https://paint20c.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg)
@@ -107,6 +140,7 @@ why_here_en: In the Europe sequence, 毕加索肖像 (the attributed maker, 1912
 
 ## English
 
-毕加索肖像 (the attributed maker, c. 1912) is a painting work from Europe, placed within Cubism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 毕加索肖像 (the attributed maker, 1912) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Juan Gris' 1912 oil on canvas, 93.5 × 74.3 cm, entitled Portrait of Picasso, Art Institute of Chicago, public domain.
+In 1912, Gris painted the most famous portrait among his circle of friends: Picasso. The face is cut into different facets, presented simultaneously from the front, side and top; grey-blue, ocher and cold white are pressed into an almost monochromatic chord. Gris wasn't just "breaking" Picasso, he was reconstructing expressions geometrically - the eyes were like two slopes, the nose was a folded line, the hands were like a piece of paper.
+When looking at this painting, first look for the face: Picasso’s face is made up of several inclined planes, each giving an angle; then look at the color: grey-blue, ocher and cold white have almost no chroma, with only a little warm color brightening the hands and collar.
+The diagonal lines in the background intersect with the triangle of the collar, turning the portrait into architecture. This marked a shift in Analytical Cubism from dismantling objects to constructing pictures, and Gris was no longer just a follower.

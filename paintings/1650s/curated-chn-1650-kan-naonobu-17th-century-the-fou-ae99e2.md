@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Kanō Naonobu
+  date_original: early 17 th century date QS:P,+1650-00-00T00:00:00Z/7,P4241,Q40719727
+  source_year: 1650
+  license: Public domain
+  object_name: Kanō Naonobu (17th century) The Four Sages of Mount Shang
+  description: One of a pair of byōbu folding screen painting by the Japanese painter Kanō Naonobu (1607–1650) of the Kanō
+    school of painting. It depicts the The Four Sages of Mount Shang (商山四皓). Ink on paper.
 ---
 
 ## 中文

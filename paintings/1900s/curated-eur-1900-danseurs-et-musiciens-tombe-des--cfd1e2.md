@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 475 BCE
+  source_year: null
+  license: Public domain
+  object_name: Danseurs et musiciens, tombe des léopards
+  description: 'Dancers and musicians, tomb of the leopards, Monterozzi necropolis, Tarquinia, Italy. UNESCO World Heritage
+    Site. Fresco a secco . Height (of the wall): 1.70 m.'
 ---
 
 ## 中文

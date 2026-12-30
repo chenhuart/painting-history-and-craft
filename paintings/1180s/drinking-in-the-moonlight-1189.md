@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 待到月上中天，酒尽杯空，或许这位微醺的躺卧君子会回到石桌旁，那里摆着墨、纸和毛笔。
-description_en: Once the moon rises and the wine is finished, perhaps the reclined tipsy gentleman will return to the stone table, where ink, paper, and brush can be seen.
-note: |-
-  一幅约作于十二世纪末至十三世纪初的绢本水墨挂轴：《月光下小酌》——一位微醺的君子躺卧于月色之下，源著录续道：待到月上中天、酒尽杯空，或许这位躺卧者会回到石桌旁，那里摆着墨、纸和毛笔。画心24.5×25厘米。记录署名馬遠——南宋画院待诏，山水人物兼精，与夏圭并称「马夏」。现藏克利夫兰艺术博物馆，为 A. Dean Perry 夫人遗赠，以 CC0 开放。
-  
-  「月下独酌」是文人画的经典情境：李白「举杯邀明月」的诗传统入画，士人于月下饮酒、卧看月色，是对「独与天地精神往来」的图像化。马远一派把这类题材画得极简：人物、石桌、酒器各占一角，其余让给夜色与空白——月夜山水的「空」不是空无，而是给饮酒者留出的天地。CC0 使挂轴可自由下载与引用。
-  
-  看这幅画，先找那张石桌——墨、纸、笔摆在那里，说明卧者不是醉汉而是文人；再看月色如何以留白呈现，宋人画夜，全靠空白说话。
-note_en: 'Once the moon rises and the wine is finished, perhaps the reclined tipsy gentleman will return to the stone table, where ink, paper, and brush can be seen.
+description_en: 'An ink-and-wash hanging scroll on silk painted around the end of the twelfth century to the beginning of
+  the thirteenth century: "Drinking in the Moonlight" - a slightly tipsy gentleman lies under the moonlight. The source record
+  continues: When the moon reaches the zenith and the wine is gone and the cup is empty, perhaps the lying man will return
+  to the stone table where ink, paper and brushes are placed. The painting center is 24.5 x 25 cm. The record is signed by
+  Ma Yuan - the Southern Song Dynasty Painting Academy is waiting for the imperial edict. He is an expert in landscapes and
+  figure'
+note: '一幅约作于十二世纪末至十三世纪初的绢本水墨挂轴：《月光下小酌》——一位微醺的君子躺卧于月色之下，源著录续道：待到月上中天、酒尽杯空，或许这位躺卧者会回到石桌旁，那里摆着墨、纸和毛笔。画心24.5×25厘米。记录署名馬遠——南宋画院待诏，山水人物兼精，与夏圭并称「马夏」。现藏克利夫兰艺术博物馆，为
+  A. Dean Perry 夫人遗赠，以 CC0 开放。
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  「月下独酌」是文人画的经典情境：李白「举杯邀明月」的诗传统入画，士人于月下饮酒、卧看月色，是对「独与天地精神往来」的图像化。马远一派把这类题材画得极简：人物、石桌、酒器各占一角，其余让给夜色与空白——月夜山水的「空」不是空无，而是给饮酒者留出的天地。CC0
+  使挂轴可自由下载与引用。
+
+
+  看这幅画，先找那张石桌——墨、纸、笔摆在那里，说明卧者不是醉汉而是文人；再看月色如何以留白呈现，宋人画夜，全靠空白说话。'
+note_en: 'Once the moon rises and the wine is finished, perhaps the reclined tipsy gentleman will return to the stone table,
+  where ink, paper, and brush can be seen.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: late 1100s–early 1200s，Drinking in the Moonlight，馬遠，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 948
   height: 1600
   sha256: e0cbab560beafdba0eafbf1963cf167aea97cd533f65a6d963805bf436ed6204
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：月光下小酌，馬遠
+- 年代/地区：late 1100s–early 1200s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Drinking in the Moonlight — Ma Yuan'
+- 'Date/region: late 1100s–early 1200s — 中国'
+- 'Medium/source: Album leaf; ink on silk — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1997.89
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《月光下小酌》（馬遠，late 1100s–early 1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Drinking in the Moonlight (Ma Yuan, late 1100s–early 1200s) adds a Album leaf; ink on silk sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink on silk sample to the 中国 sequence, dated late 1100s–early 1200s, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为late 1100s–early 1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![月光下小酌，绢本水墨，late 1100s–early 1200s](https://pre19century.chenhua.net/paintings/1180s/drinking-in-the-moonlight-1189-6c80ef34.jpg)
@@ -127,3 +168,9 @@ images:
 「月下独酌」是文人画的经典情境：李白「举杯邀明月」的诗传统入画，士人于月下饮酒、卧看月色，是对「独与天地精神往来」的图像化。马远一派把这类题材画得极简：人物、石桌、酒器各占一角，其余让给夜色与空白——月夜山水的「空」不是空无，而是给饮酒者留出的天地。CC0 使挂轴可自由下载与引用。
 
 看这幅画，先找那张石桌——墨、纸、笔摆在那里，说明卧者不是醉汉而是文人；再看月色如何以留白呈现，宋人画夜，全靠空白说话。
+
+## English
+
+An ink-and-wash hanging scroll on silk painted around the end of the twelfth century to the beginning of the thirteenth century: "Drinking in the Moonlight" - a slightly tipsy gentleman lies under the moonlight. The source record continues: When the moon reaches the zenith and the wine is gone and the cup is empty, perhaps the lying man will return to the stone table where ink, paper and brushes are placed. The painting center is 24.5 x 25 cm. The record is signed by Ma Yuan - the Southern Song Dynasty Painting Academy is waiting for the imperial edict. He is an expert in landscapes and figures. Together with Xia Gui, he is called "Ma Xia". Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
+"Drinking alone under the moon" is a classic scene in literati paintings: Li Bai's poetic tradition of "raising a glass to invite the bright moon" is incorporated into the painting. The scholar drinks wine under the moon and lies down to watch the moonlight, which is a visual representation of "alone and spiritual communication with heaven and earth". Ma Yuan's group painted such subjects in a very simple way: figures, stone tables, and wine vessels each occupied a corner, leaving the rest to the night and blankness - the "emptiness" of moonlit landscapes is not nothingness, but the world left for drinkers. CC0 makes hanging scrolls freely downloadable and referenceable.
+When looking at this painting, first look for the stone table - where the ink, paper, and pens are placed, indicating that the person lying on the bed is not a drunkard but a scholar; then look at how the moonlight is presented with white space. People in the Song Dynasty painted nights, all relying on the white space to speak.

@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Levni
+  date_original: '1720'
+  source_year: 1720
+  license: Public domain
+  object_name: Detail of Turkish musicians from Surname 17b
+  description: 'Female musical players . Ottoman miniature painting from the Surname-i Vehbi . العربية: عازفات موسيقيات من
+    العصر العثماني. Kept at the Topkapi Museum. Hazine. 2164, folio 17b also identified as Topkapi Palace Library, Hazine,
+    MS 1793'
 ---
 
 ## 中文

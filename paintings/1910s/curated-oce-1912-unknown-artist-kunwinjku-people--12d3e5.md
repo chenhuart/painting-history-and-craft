@@ -149,6 +149,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown ARTIST - Kunwinjku people (unknown - unknown) Born in Australia. Died in Australia.
+  date_original: circa 1912 date QS:P571,+1912-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1912
+  license: Public domain
+  object_name: Wambiddyer anteater title QS:P1476,en:"Wambiddyer anteater" label QS:Len,"Wambiddyer anteater"
+  description: ''
 ---
 
 ## 中文

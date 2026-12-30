@@ -140,6 +140,16 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ca:User:Amadalvarez
+  date_original: '2011'
+  source_year: 2011
+  license: CC BY 3.0
+  object_name: LluisDalmau-arcosoli-SançaXimenis-006r-sh
+  description: Sepulcre de Sança Ximenis de Cabrera, a la Catedral de Barcelona; pintura de Lluís Dalmau (s XV); representació
+    de l' elevatio animae (o sigui, l'ascensió de l'ànima de la difunta al Judici Final).
 ---
 
 ## 中文

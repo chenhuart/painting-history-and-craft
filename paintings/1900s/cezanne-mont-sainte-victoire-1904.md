@@ -88,12 +88,45 @@ note: '塞尚 1902 至 1904 年的布面油画，65.4 × 81.3 厘米，题为《
 
   塞尚同一个景色画了几十次，不是为了记录风景，而是为了找到结构。他把绘画从“看到的东西”转向“视觉如何被组织”，这是立体主义将要采纳的一步。圣维克多山因此不是一座山，而是塞尚反复校准的坐标系。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《圣维克多山》，作者或署名为保罗·塞尚，年代著录为1902–1904。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1904 and attributed to the attributed maker, 圣维克多山 uses painting to address landscape imagery
-  in the visual culture of Europe. Read it as part of Post-Impressionism, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1902–1904，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 圣维克多山 (the attributed maker, 1904) serves as a painting example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Oil on canvas by Cézanne, 1902-1904, 65.4 × 81.3 cm, entitled Mont Sainte-Victoire, Philadelphia Museum of
+  Art, public domain.
+
+  Mont Sainte-Victoire was a subject that Cézanne painted repeatedly in his later years. The mountain could be seen from his
+  studio, and he painted dozens of them. The mountains are broken down into parallel strokes—ochre, grey-green, light blue—like
+  stones, but also like breathing; the trees and fields in the foreground have no clear boundaries, only advancing and receding
+  patches of color.
+
+  When looking at this painting, first look for the direction of the brush strokes'
+why_here_zh: 《圣维克多山》（保罗·塞尚，1902–1904）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 圣维克多山 (保罗·塞尚, 1902–1904) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣维克多山，保罗·塞尚
+- 年代/地区：1902–1904，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 圣维克多山 — 保罗·塞尚'
+- 'Date/region: 1902–1904 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AMontagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1902–1904, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1902–1904，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《圣维克多山》](https://paint20c.chenhua.net/paintings/1900s/cezanne-mont-sainte-victoire-1904-0629aae6.jpg)
@@ -108,6 +141,7 @@ why_here_en: In the Europe sequence, 圣维克多山 (the attributed maker, 1904
 
 ## English
 
-Dated around 1904 and attributed to the attributed maker, 圣维克多山 uses painting to address landscape imagery in the visual culture of Europe. Read it as part of Post-Impressionism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 圣维克多山 (the attributed maker, 1904) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Oil on canvas by Cézanne, 1902-1904, 65.4 × 81.3 cm, entitled Mont Sainte-Victoire, Philadelphia Museum of Art, public domain.
+Mont Sainte-Victoire was a subject that Cézanne painted repeatedly in his later years. The mountain could be seen from his studio, and he painted dozens of them. The mountains are broken down into parallel strokes—ochre, grey-green, light blue—like stones, but also like breathing; the trees and fields in the foreground have no clear boundaries, only advancing and receding patches of color.
+When looking at this painting, first look for the direction of the brush strokes: the color blocks on the mountain and the color blocks on the sky share the same scale, both are short parallel lines; look at the space again: perspective is not in the composition, but in the temperature of the colors - warm colors go forward, cold colors go backwards.
+Cézanne painted the same scene dozens of times, not to record the scenery, but to find the structure. He shifted painting from "what is seen" to "how vision is organized," a step that Cubism would adopt. Mont Sainte-Victoire is therefore not a mountain but a coordinate system that Cézanne repeatedly calibrated.

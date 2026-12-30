@@ -95,12 +95,43 @@ note: '一幅 1511–1512 年的湿壁画：《创造亚当》，画心 280×570
 
   看这幅画先盯住那双手：间隙多大、角度如何——所有的情绪都压在这几厘米里；再退远看天顶的整体：单幕的力量来自它与周围组画的呼应。'
 description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《创造亚当》，作者或署名为米开朗基罗，年代著录为1511–1512。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1511 and attributed to the attributed maker, The Creation of Adam uses fresco to address selected
-  themes imagery in the visual culture of Europe. Read it as part of High Renaissance, comparing its composition and surface
-  with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为1511–1512，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Creation of Adam (the attributed maker, 1511) serves as a fresco example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A fresco from 1511–1512: The Creation of Adam, center 280 x 570 cm - a central scene in the "Creation" series
+  on the ceiling of the Sistine Chapel. Record signed Michelangelo, now in the original site of the Sistine Chapel in the
+  Vatican, open to the public domain. The source site does not provide a description of the picture. Here is an overview based
+  on generally accepted art history knowledge.
+
+  The title of the picture is taken from the moment in the Book of Genesis when God breathed life into Adam''s nostrils: on
+  the left, the images of God and the angels are flying from the air wrapped in c'
+why_here_zh: 《创造亚当》（米开朗基罗，1511–1512）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Creation of Adam (米开朗基罗, 1511–1512) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：创造亚当，米开朗基罗
+- 年代/地区：1511–1512，欧洲
+- 媒介/来源：湿壁画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Creation of Adam — 米开朗基罗'
+- 'Date/region: 1511–1512 — 欧洲'
+- 'Medium/source: 湿壁画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AMichelangelo_Buonarroti_-_The_Creation_of_Adam%2C_ceiling_%28unrestored%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 1511–1512, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1511–1512，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《创造亚当》](https://pre19century.chenhua.net/paintings/1510s/michelangelo-creation-of-adam-1511-52d393f2.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, The Creation of Adam (the attributed maker,
 
 ## English
 
-Dated around 1511 and attributed to the attributed maker, The Creation of Adam uses fresco to address selected themes imagery in the visual culture of Europe. Read it as part of High Renaissance, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, The Creation of Adam (the attributed maker, 1511) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A fresco from 1511–1512: The Creation of Adam, center 280 x 570 cm - a central scene in the "Creation" series on the ceiling of the Sistine Chapel. Record signed Michelangelo, now in the original site of the Sistine Chapel in the Vatican, open to the public domain. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+The title of the picture is taken from the moment in the Book of Genesis when God breathed life into Adam's nostrils: on the left, the images of God and the angels are flying from the air wrapped in cloaks, while on the right, Adam is leaning on the hillside, with his fingers slightly hanging. There is a gap between the two images - a distance that cannot be touched by the fingertips, which has become one of the most famous "blank spaces" in Western art. Michelangelo painted the human body like a sculptor: the torsion and weight of the muscles make the characters appear to be walking out of stone; it is said that most of his human models were drawn with real people in poses, giving the images an anatomical level of credibility.
+When looking at this painting, first stare at the hands: how big the gap is, what the angle is - all the emotions are compressed in these few centimeters; then step back and look at the entire zenith: the power of the single scene comes from its echo with the surrounding group of paintings.

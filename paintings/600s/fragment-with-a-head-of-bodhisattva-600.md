@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 菩萨头像残片，600–650年。中亚，克孜尔。壁画；图像：16.8 x 15.5厘米（6 5/8 x 6 1/8英寸）；整体：23.2 x 20.6厘米（9 1/8 x 8 1/8英寸）。
-description_en: 'Fragment with a Head of Bodhisattva, 600–650. Central Asia, Kizil. Fresco; image: 16.8 x 15.5 cm (6 5/8 x 6 1/8 in.); overall: 23.2 x 20.6 cm (9 1/8 x 8 1/8 in.).'
-note: |-
-  一幅约作于七世纪初的壁画残片：仅存菩萨头像，图像部分16.8×15.5厘米，连同边缘整体23.2×20.6厘米。出自西域克孜尔石窟，年代约600–650年。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance 基金入藏，以 CC0 开放。
-  
-  克孜尔石窟位于今天新疆拜城县，是龟兹佛教艺术的中心，兴盛于约三至八世纪；其壁画以凹凸晕染法（天竺遗法）著称——面部与肢体以颜色层层烘染出立体感，与中原线的艺术分途。此残片虽只存头部，仍可看到这一西传晕染的痕迹。七世纪初正当唐代经营西域之前，龟兹画风东传与新译佛经并行，此类残片是丝路佛教图像交流的实物。CC0 使其可自由用于研究与出版。
-  
-  观此残片，先看面部晕染的层次——克孜尔壁画的立体感来自层层烘染而非线描；再想它从窟壁到博物馆的经历：一尊头像的流离，本身就是一部丝路史。
-note_en: 'Fragment with a Head of Bodhisattva, 600–650. Central Asia, Kizil. Fresco; image: 16.8 x 15.5 cm (6 5/8 x 6 1/8 in.); overall: 23.2 x 20.6 cm (9 1/8 x 8 1/8 in.).
+description_en: 'A fragment of a mural painted around the beginning of the seventh century: only the head of the Bodhisattva
+  remains. The image part is 16.8 × 15.5 cm, and the entire edge is 23.2 × 20.6 cm. It comes from the Kizil Grottoes in the
+  Western Regions and dates from about 600-650. Documented by unnamed author, now in the collection of the Cleveland Museum
+  of Art, through the John L. Severance Fund, open under CC0.
+
+  The Kizil Grottoes, located in Baicheng County, Xinjiang today, are the center of Qiuci Buddhist art, which flourished from
+  about the third to the eighth century. Its murals are famous for'
+note: '一幅约作于七世纪初的壁画残片：仅存菩萨头像，图像部分16.8×15.5厘米，连同边缘整体23.2×20.6厘米。出自西域克孜尔石窟，年代约600–650年。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance
+  基金入藏，以 CC0 开放。
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  克孜尔石窟位于今天新疆拜城县，是龟兹佛教艺术的中心，兴盛于约三至八世纪；其壁画以凹凸晕染法（天竺遗法）著称——面部与肢体以颜色层层烘染出立体感，与中原线的艺术分途。此残片虽只存头部，仍可看到这一西传晕染的痕迹。七世纪初正当唐代经营西域之前，龟兹画风东传与新译佛经并行，此类残片是丝路佛教图像交流的实物。CC0
+  使其可自由用于研究与出版。
+
+
+  观此残片，先看面部晕染的层次——克孜尔壁画的立体感来自层层烘染而非线描；再想它从窟壁到博物馆的经历：一尊头像的流离，本身就是一部丝路史。'
+note_en: 'Fragment with a Head of Bodhisattva, 600–650. Central Asia, Kizil. Fresco; image: 16.8 x 15.5 cm (6 5/8 x 6 1/8
+  in.); overall: 23.2 x 20.6 cm (9 1/8 x 8 1/8 in.).
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: 600–650，Fragment with a Head of Bodhisattva，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -114,7 +125,38 @@ themes_secondary:
 - 壁画
 - 佛与菩萨
 why_included: 补足「材料与技法 / 壁画」子线索：《菩萨头像残片》以壁画残片进入材料与墙面尺度的讨论。
-why_included_en: 'Fills the “Material and Technique / Mural” thread: Fragment with a Head of Bodhisattva enters through a wall-painting fragment and the scale of the wall.'
+why_included_en: 'Fills the “Material and Technique / Mural” thread: Fragment with a Head of Bodhisattva enters through a
+  wall-painting fragment and the scale of the wall.'
+story_routes:
+- material
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：菩萨头像残片，作者不详（源站未著录）
+- 年代/地区：600–650，中国
+- 媒介/来源：壁画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Fragment with a Head of Bodhisattva — 作者不详（源站未著录）'
+- 'Date/region: 600–650 — 中国'
+- 'Medium/source: fresco — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1985.15
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《菩萨头像残片》（作者不详（源站未著录），600–650）为中国序列提供一件壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Fragment with a Head of Bodhisattva (作者不详（源站未著录）, 600–650) adds a fresco sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a fresco sample to the 中国 sequence, dated 600–650, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件壁画样本，年代著录为600–650，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![菩萨头像残片，壁画，600–650](https://pre19century.chenhua.net/paintings/600s/fragment-with-a-head-of-bodhisattva-600-5d1df031.jpg)
@@ -124,3 +166,9 @@ why_included_en: 'Fills the “Material and Technique / Mural” thread: Fragmen
 克孜尔石窟位于今天新疆拜城县，是龟兹佛教艺术的中心，兴盛于约三至八世纪；其壁画以凹凸晕染法（天竺遗法）著称——面部与肢体以颜色层层烘染出立体感，与中原线的艺术分途。此残片虽只存头部，仍可看到这一西传晕染的痕迹。七世纪初正当唐代经营西域之前，龟兹画风东传与新译佛经并行，此类残片是丝路佛教图像交流的实物。CC0 使其可自由用于研究与出版。
 
 观此残片，先看面部晕染的层次——克孜尔壁画的立体感来自层层烘染而非线描；再想它从窟壁到博物馆的经历：一尊头像的流离，本身就是一部丝路史。
+
+## English
+
+A fragment of a mural painted around the beginning of the seventh century: only the head of the Bodhisattva remains. The image part is 16.8 × 15.5 cm, and the entire edge is 23.2 × 20.6 cm. It comes from the Kizil Grottoes in the Western Regions and dates from about 600-650. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, through the John L. Severance Fund, open under CC0.
+The Kizil Grottoes, located in Baicheng County, Xinjiang today, are the center of Qiuci Buddhist art, which flourished from about the third to the eighth century. Its murals are famous for their concave and convex halo dyeing method (Tianzhu legacy method) - the face and body are dyed with colors layer by layer to create a three-dimensional effect, which is different from the art of the Central Plains Line. Although only the head remains in this fragment, traces of the halo dyeing spread from the west can still be seen. At the beginning of the seventh century, just before the Tang Dynasty took control of the Western Regions, Kucha painting style spread eastward in parallel with the new translation of Buddhist scriptures. Such fragments are the physical objects of the exchange of Buddhist images along the Silk Road. CC0 makes it freely available for research and publication.
+When looking at this fragment, first look at the layers of facial dyeing - the three-dimensional effect of Kizil murals comes from layers of dyeing rather than line drawings; then think about its journey from the cave wall to the museum: the displacement of a head is itself a history of the Silk Road.

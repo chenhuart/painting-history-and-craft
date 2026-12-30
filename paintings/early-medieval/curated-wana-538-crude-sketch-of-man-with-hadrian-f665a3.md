@@ -155,6 +155,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Allan Gluck
+  date_original: 117-138 CE
+  source_year: null
+  license: CC BY-SA 4.0
+  object_name: Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum
+    117-138 CE Hawara AN 5381
+  description: Crude sketch of man with Hadrian style hair found on the reverse of his mummy portrait wood Manchester Museum
+    117-138 CE Hawara AN 5381
 ---
 
 ## 中文

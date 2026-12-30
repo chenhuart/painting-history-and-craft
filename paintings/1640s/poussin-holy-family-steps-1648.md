@@ -95,12 +95,42 @@ note: '一幅巴洛克中期的油画：《台阶上的圣家族》，装框后�
 
   看这幅画先做一件事：把视线沿台阶走一遍。普桑的台阶从来不是背景，而是构图的主梁——每一级都在替你安排人物的落脚与目光的落点。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《台阶上的圣家族》，作者或署名为尼古拉·普桑，年代著录为1648。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Holy Family on the Steps (the attributed maker, c. 1648) is a oil painting work from Europe, placed within
-  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1648，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Holy Family on the Steps (the attributed maker, 1648) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from the mid-Baroque period: "Holy Family on the Steps", framed, 103.5 centimeters high and
+  135.3 centimeters wide. This 1648 work by Nicolas Poussin is in the collection of the Cleveland Museum of Art, open as CC0.
+
+  The subject matter is a warm scene outside the Gospels: the Virgin Mary, Joseph and the Holy Child resting on the steps.
+  There is no dramatic conflict in the picture, only an extremely quiet family scene. Poussin was the founder of French classicism
+  in the 17th century. He spent most of his creative career in Rome. His paintings are famous for their clear compositio'
+why_here_zh: 《台阶上的圣家族》（尼古拉·普桑，1648）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Holy Family on the Steps (尼古拉·普桑, 1648) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：台阶上的圣家族，尼古拉·普桑
+- 年代/地区：1648，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: The Holy Family on the Steps — 尼古拉·普桑'
+- 'Date/region: 1648 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1981.18
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1648, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1648，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《台阶上的圣家族》](https://pre19century.chenhua.net/paintings/1640s/poussin-holy-family-steps-1648-4d3e8109.jpg)
 
@@ -112,6 +142,6 @@ why_here_en: In the Europe sequence, The Holy Family on the Steps (the attribute
 
 ## English
 
-The Holy Family on the Steps (the attributed maker, c. 1648) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The Holy Family on the Steps (the attributed maker, 1648) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from the mid-Baroque period: "Holy Family on the Steps", framed, 103.5 centimeters high and 135.3 centimeters wide. This 1648 work by Nicolas Poussin is in the collection of the Cleveland Museum of Art, open as CC0.
+The subject matter is a warm scene outside the Gospels: the Virgin Mary, Joseph and the Holy Child resting on the steps. There is no dramatic conflict in the picture, only an extremely quiet family scene. Poussin was the founder of French classicism in the 17th century. He spent most of his creative career in Rome. His paintings are famous for their clear composition and rational order. The steps are a classic device for this type of family icon - it raises the figures a little higher and gives the viewer the foreground. The light comes in from the side and stabilizes the positions of the three figures.
+Do one thing first when looking at this painting: walk your eyes along the steps. Poussin's steps are never the background, but the main beam of the composition - each step arranges the character's footing and gaze point for you.

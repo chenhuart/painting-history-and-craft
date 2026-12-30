@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lu Tanwei
+  date_original: 5 th century date QS:P571,+450-00-00T00:00:00Z/7
+  source_year: null
+  license: Public domain
+  object_name: Homecoming Ode label QS:Lzh,"六朝宋陸探微歸去來辭圖 卷" label QS:Len,"Homecoming Ode"
+  description: Returning_Home.Yuan_or_Ming_copy._National_mus._Taipei
 ---
 
 ## 中文

@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Tsukioka Yoshitoshi
+  date_original: '1891'
+  source_year: 1891
+  license: Public domain
+  object_name: Poet-Basho-and-Moon Festival-Tsukioka-Yoshitoshi-1891
+  description: 'Poet Matsuo Bashō meets two farmers celebrating the mid-autumn moon festival in a print from Yoshitoshi''s
+    Hundred Aspects of the Moon. The haiku reads: "Since the crescent moon, I have been waiting for tonight."'
 ---
 
 ## 中文

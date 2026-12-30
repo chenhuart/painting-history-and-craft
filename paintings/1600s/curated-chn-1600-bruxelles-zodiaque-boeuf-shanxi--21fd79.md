@@ -140,6 +140,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Vassil
+  date_original: '2011-10-02'
+  source_year: 2011
+  license: CC0
+  object_name: Bruxelles Zodiaque Boeuf Shanxi 02 10 2011
+  description: The Ox, a figure of the Chinese Zodiac, wall painting from a temple, North China (Shanxi-Hebei), 17th century.
+    Royal Museums of Art and History (MRAH), Jubilee Park, Brussels.
 ---
 
 ## 中文

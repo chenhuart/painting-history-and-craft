@@ -49,15 +49,22 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 盛期文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Giorgione%2C_The_tempest.jpg/1280px-Giorgione%2C_The_tempest.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Giorgione%2C_The_tempest.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Giorgione%2C_The_tempest.jpg/1280px-Giorgione%2C_The_tempest.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/f/fa/Giorgione%2C_The_tempest.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 乔尔乔内约 1508 年的油画，82 × 73 厘米，威尼斯美术学院美术馆藏。天空压着乌云，一道闪电落在远处城市；左边一个男人拄杖站着，右边一个女人坐着给婴儿喂奶。
-description_en: Giorgione's oil of c. 1508, 82 × 73 cm, Gallerie dell'Accademia, Venice. Storm clouds press down, lightning strikes near a distant city; a man leans on a staff at the left, a woman sits nursing a child at the right.
+description_en: 'For the first time, the scenery does not depend on people''s expressions: it is going to rain, the city is
+  far away, and the two people are doing their own things. Giorgione turned "the weather" into the protagonist of the painting.
+
+  An oil painting circa 1508: Landscape and Figures in a Storm. Centerpiece 82 x 73 cm, signed Giorgione, now in the Accademia
+  della Fine Arts Museum in Venice, open to the public domain.
+
+  Yuan Zhu recorded the scene: the sky is covered with dark clouds, and a bolt of lightning falls on the city in the distance;
+  a man on the left is standing with a stick, and a woman o'
 evidence:
   claim: 约 1508，The Tempest，乔尔乔内，威尼斯美术学院美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -74,13 +81,42 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  一幅约 1508 年的油画：暴风雨中的风景与人物。画心 82×73 厘米，记录署名乔尔乔内，现藏威尼斯美术学院美术馆，公有领域开放。
-  
+note: '一幅约 1508 年的油画：暴风雨中的风景与人物。画心 82×73 厘米，记录署名乔尔乔内，现藏威尼斯美术学院美术馆，公有领域开放。
+
+
   源注著录了画面：天空压着乌云，一道闪电落在远处城市；左边一个男人拄杖站着，右边一个女人坐着给婴儿喂奶。此画数百年来没有公认的解释——画中人与「暴风雨」的主题关系至今众说纷纭，这正是它的魅力：乔尔乔内是第一个把风景当作主角的威尼斯画家，人物退为风景中的标点，光线与气氛成了真正的叙事者。油画在威尼斯的湿润气候里发展出多层罩染技法，天空的银灰与地面的暖褐形成冷暖对位。
-  
-  看这幅画先别看人物：先看天——乌云、闪电、将雨未雨的光线变化；再找前景的哺乳母子与远处的城：乔尔乔内的「无主题」正是现代风景画的起点。
+
+
+  看这幅画先别看人物：先看天——乌云、闪电、将雨未雨的光线变化；再找前景的哺乳母子与远处的城：乔尔乔内的「无主题」正是现代风景画的起点。'
 image_sha256: 6c8fa21c798d0cdbb8fbff424b1f705e5d4342e7b5b8fd6f7afe7702dd825d86
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：暴风雨，乔尔乔内
+- 年代/地区：约1508，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Tempest — Giorgione'
+- 'Date/region: 约1508 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Giorgione,_The_tempest.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《暴风雨》（乔尔乔内，约1508）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Tempest (Giorgione, 约1508) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 约1508, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 风景第一次不看人脸色：天要下雨，城在远处，两个人各做各的事。乔尔乔内把“天气”变成了画的主角。
@@ -90,3 +126,10 @@ image_sha256: 6c8fa21c798d0cdbb8fbff424b1f705e5d4342e7b5b8fd6f7afe7702dd825d86
 源注著录了画面：天空压着乌云，一道闪电落在远处城市；左边一个男人拄杖站着，右边一个女人坐着给婴儿喂奶。此画数百年来没有公认的解释——画中人与「暴风雨」的主题关系至今众说纷纭，这正是它的魅力：乔尔乔内是第一个把风景当作主角的威尼斯画家，人物退为风景中的标点，光线与气氛成了真正的叙事者。油画在威尼斯的湿润气候里发展出多层罩染技法，天空的银灰与地面的暖褐形成冷暖对位。
 
 看这幅画先别看人物：先看天——乌云、闪电、将雨未雨的光线变化；再找前景的哺乳母子与远处的城：乔尔乔内的「无主题」正是现代风景画的起点。
+
+## English
+
+For the first time, the scenery does not depend on people's expressions: it is going to rain, the city is far away, and the two people are doing their own things. Giorgione turned "the weather" into the protagonist of the painting.
+An oil painting circa 1508: Landscape and Figures in a Storm. Centerpiece 82 x 73 cm, signed Giorgione, now in the Accademia della Fine Arts Museum in Venice, open to the public domain.
+Yuan Zhu recorded the scene: the sky is covered with dark clouds, and a bolt of lightning falls on the city in the distance; a man on the left is standing with a stick, and a woman on the right is sitting and breastfeeding a baby. There has been no generally accepted interpretation of this painting for hundreds of years - the relationship between the figures in the painting and the theme of "The Tempest" remains controversial. This is exactly its charm: Giorgione was the first Venetian painter to treat the landscape as the protagonist, with the characters relegated to punctuation points in the landscape, and light and atmosphere becoming the real narrators. The oil painting developed a multi-layer over-dyeing technique in the humid climate of Venice. The silvery gray of the sky and the warm brown of the ground create a contrast between cold and warm.
+When looking at this painting, don’t look at the characters first: first look at the sky—dark clouds, lightning, and the changes in light when it is about to rain but not rain; then look for the nursing mother and child in the foreground and the city in the distance: Giorgione’s “no subject” is the starting point of modern landscape painting.

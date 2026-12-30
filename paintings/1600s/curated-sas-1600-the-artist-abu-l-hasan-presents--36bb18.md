@@ -147,6 +147,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Abu al-Hasan
+  date_original: circa 1600 date QS:P,+1600-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1600
+  license: Public domain
+  object_name: '''The Artist Abu’l Hasan Presents a Painting to Prince Salim'', by Abu''l-Hasan, Mughal, ca.1600'
+  description: '''The Artist Abu’l Hasan Presents a Painting to Prince Salim'' [Jahangir], by Abu''l-Hasan, Mughal, ca.1600.
+    This painting contains a self-portrait by Abu''l-Hasan. Abu’l Hasan, The Artist Abu’l Hasan Presents a Painting to Prince
+    Salim , ca.16'
 ---
 
 ## 中文

@@ -85,12 +85,43 @@ note: '一幅1850年的布面油画：《九级浪》——风暴海面上，倾
 
   看这幅画先分清浪：浪峰、浪谷与船的位置各有光——他的海面光来自天与水的反射；再看幸存者抓住什么，那块漂浮的船板就是全画的支点。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《九级浪》，作者或署名为伊凡·艾瓦佐夫斯基，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '九级浪 by the attributed maker (c. 1850) is a painting work in the Romanticism tradition of Europe. The image
-  opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 九级浪 (the attributed maker, 1850) serves as a painting example of landscape imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1850: "Nine Waves" - On a stormy sea, a capsized ship hull and floating survivors
+  rise and fall in the waves. The record is signed by Ivan Aivazovsky (1817–1900)—a Russian-Armenian seascape painter who
+  left more than 6,000 seascapes in his lifetime—now in the Russian Museum in St. Petersburg. The painting is 221 × 332 cm.
+  It is in the public domain.
+
+  "Wave Level 9" is taken from the highest level of Beaufort''s wind scale, and is the romantic theme of "a ship fighting
+  against wind and waves"; Aivazovsky echoes Turner across the sea - he can draw the transparency of'
+why_here_zh: 《九级浪》（伊凡·艾瓦佐夫斯基，1850）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 九级浪 (伊凡·艾瓦佐夫斯基, 1850) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：九级浪，伊凡·艾瓦佐夫斯基
+- 年代/地区：1850，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 九级浪 — 伊凡·艾瓦佐夫斯基'
+- 'Date/region: 1850 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AAivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1850, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《九级浪》](https://paint19c.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 九级浪 (the attributed maker, 1850) serv
 
 ## English
 
-九级浪 by the attributed maker (c. 1850) is a painting work in the Romanticism tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 九级浪 (the attributed maker, 1850) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1850: "Nine Waves" - On a stormy sea, a capsized ship hull and floating survivors rise and fall in the waves. The record is signed by Ivan Aivazovsky (1817–1900)—a Russian-Armenian seascape painter who left more than 6,000 seascapes in his lifetime—now in the Russian Museum in St. Petersburg. The painting is 221 × 332 cm. It is in the public domain.
+"Wave Level 9" is taken from the highest level of Beaufort's wind scale, and is the romantic theme of "a ship fighting against wind and waves"; Aivazovsky echoes Turner across the sea - he can draw the transparency of the sea under the moonlight, and he can also draw the mechanics of the storm as a swell. The angle at which the hull is lifted on the wave crest is the direction of the wind. This painting, nearly three meters in size, is one of the grand seascapes he created for academic taste in his later years. It is also a textbook-level work of Russian seascape painting.
+When looking at this painting, first distinguish the waves: there are lights at the wave crests, wave troughs and the position of the boat - the light on the sea surface comes from the reflection of the sky and water; then look at what the survivors grabbed, the floating boat plank is the fulcrum of the whole painting.

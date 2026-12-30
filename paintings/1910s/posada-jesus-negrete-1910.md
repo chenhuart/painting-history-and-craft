@@ -96,14 +96,44 @@ note: '何塞·瓜达卢佩·波萨达约 1910 年的版画，题为《赫苏斯
 
   波萨达把一桩刑事案件画成大众印刷品：人物、动作和标题一起制造“轰动”。在墨西哥版画的传统里，新闻与图像没有分界，这张画就是证据。'
 description_zh: 本页是一件收录于中南美图像序列的版画文献《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》，作者或署名为何塞·瓜达卢佩·波萨达，年代著录为c. 1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by José Guadalupe Posada, The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger
-  of Santa Julia belongs to the visual tradition of transregional contexts and is rendered in print. It can be read as a selected
-  themes image within Mexican Printmaking: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为中南美序列补充一件版画样本，年代著录为c. 1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa
-  Julia (José Guadalupe Posada, 1910) serves as a print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'Posada depicts a criminal case as a mass print: characters, actions and titles work together to create a
+  "sensation", where there is no distinction between news and images.
+
+  José Guadalupe Posadayo''s 1910 engraving entitled The Sensational Plot of Jesús Negrete ("Tiger of Santa Julia") is in
+  the public domain via the Google Art Project. Posada depicts a criminal case as a mass print: characters, actions and titles
+  work together to create a "sensation", where there is no distinction between news and images.
+
+  Jesús Negrete was a criminal in turn-of-the-century Mexico who became famous for his nick'
+why_here_zh: 《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》（何塞·瓜达卢佩·波萨达，c. 1910）为中南美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa  (José Guadalupe Posada, c. 1910) adds
+  a 版画 sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋，何塞·瓜达卢佩·波萨达
+- 年代/地区：c. 1910，中南美
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Very Sensational Plot of Jesús Negrete, a.k.a. — José Guadalupe Posada'
+- 'Date/region: c. 1910 — 中南美'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Guadalupe_Posada_-_The_very_Sensational_Plot_of_Jes%C3%BAs_Negrete,_a.k.a.,_The_Tiger_of_Santa_Julia_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 版画 sample to the 中南美 sequence, dated c. 1910, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为c. 1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 波萨达把一桩刑事案件画成大众印刷品：人物、动作和标题一起制造“轰动”，新闻与图像在这里没有分界。
@@ -118,6 +148,8 @@ why_here_en: In the transregional contexts sequence, The Very Sensational Plot o
 
 ## English
 
-Created around 1910 by José Guadalupe Posada, The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia belongs to the visual tradition of transregional contexts and is rendered in print. It can be read as a selected themes image within Mexican Printmaking: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia (José Guadalupe Posada, 1910) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Posada depicts a criminal case as a mass print: characters, actions and titles work together to create a "sensation", where there is no distinction between news and images.
+José Guadalupe Posadayo's 1910 engraving entitled The Sensational Plot of Jesús Negrete ("Tiger of Santa Julia") is in the public domain via the Google Art Project. Posada depicts a criminal case as a mass print: characters, actions and titles work together to create a "sensation", where there is no distinction between news and images.
+Jesús Negrete was a criminal in turn-of-the-century Mexico who became famous for his nickname and case, the "Tiger of Santa Julia." Posada painted him as a mass print: characters, actions and titles work together to create a "sensation", which is typical of the Mexican gasta graphic (gasta poster) tradition: image and news feed each other.
+When looking at this painting, first look for the title: the text usually occupies a prominent position, serving as both an explanation and a compositional element; then look at the action: the characters' gestures are magnified, like freeze frames on the stage.
+Posada painted a criminal case into mass print: the characters, actions and title all worked together to create a "sensation". In the tradition of Mexican printmaking, there is no distinction between news and images, and this painting is proof of that.

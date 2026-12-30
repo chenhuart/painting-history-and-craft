@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Tsukioka Yoshitoshi (1839-1892), made in 1890.
+  date_original: '1890-01-10'
+  source_year: 1890
+  license: Public domain
+  object_name: Kiyohime-Serpent-1890-Tsukioka-Yoshitoshi
+  description: Kiyohime emerging from the Hidakagawa (River) after transforming herself into a (fire-breathing) serpent in
+    order to cross the river to follow her crush, a monk named Anchin. She emerges from the water here, wringing out her hair,
+    partially
 ---
 
 ## 中文

@@ -152,6 +152,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jacob Lawrence
+  date_original: 17 August 1802 date QS:P571,+1802-08-17T00:00:00Z/11
+  source_year: 1802
+  license: Public domain
+  object_name: '"Toussaint is taken to Paris and imprisoned in the dungeon of the Castle Joux, August 17, 1802 "'
+  description: 'General notes: Painting.'
 ---
 
 ## 中文

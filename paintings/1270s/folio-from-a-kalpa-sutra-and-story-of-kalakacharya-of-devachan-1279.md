@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 951649bd2a9ee0e767bda8d1c115dc407d45bcb273d2ecaae81b7a839e89422e
 image_processing: long-edge-1600-q82
 image_alt_zh: 劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面），蛋彩，1279
-image_alt_en: 'Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Text (recto); Brahmanshanti Yaksha (verso), gum tempera and ink on palm leaf, 1279'
+image_alt_en: 'Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Text (recto); Brahmanshanti Yaksha (verso),
+  gum tempera and ink on palm leaf, 1279'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死。
-description_en: This page is from the end of the Story of Kalakacharya, when Kalaka dies by fasting.
-note: |-
-  一叶作于1279年的棕榈叶手稿：《劫经》与《德瓦钱德拉的卡拉卡查雅故事》书页——正面为文字，背面为布拉曼尚蒂夜叉像。整体5.1×34.8厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出情节背景：本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死——迦拉迦（Kalakacharya）是耆那教传统中因信仰而绝食殉道的典型，其故事与《劫经》合抄成册，是十二至十三世纪印度西部的常见配置。背面图像「布拉曼尚蒂夜叉」（Brahmanachandrayakshri 一类守护夜叉）在耆那教图像里是护法者，立于台座、手持标志物。CC0 使这页贝叶可自由高清使用。
-  
-  看这页贝叶，先翻背面找夜叉——护法像的姿态与持物是其身份记号；再看正面文字的刻写，贝叶上的字口与彩饰如何共用一套节奏。
+description_en: 'A palm-leaf manuscript from 1279: Pages of the Kalpa Sutra and Devachandra''s Kalakacharya Story - text on
+  the front, Brahman Shanti Yaksha on the back. Overall 5.1×34.8 cm. Documented by unnamed author, now in the collection of
+  the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+
+  The source description gives the background of the plot: This page comes from the end of "The Story of Kalakacharya" and
+  tells the story of Kalakacharya''s death due to a hunger strike. Kalakacharya is a typical example of martyrdom on hunger
+  strike due to his faith in the Jai'
+note: '一叶作于1279年的棕榈叶手稿：《劫经》与《德瓦钱德拉的卡拉卡查雅故事》书页——正面为文字，背面为布拉曼尚蒂夜叉像。整体5.1×34.8厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0
+  开放。
+
+
+  源著录给出情节背景：本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死——迦拉迦（Kalakacharya）是耆那教传统中因信仰而绝食殉道的典型，其故事与《劫经》合抄成册，是十二至十三世纪印度西部的常见配置。背面图像「布拉曼尚蒂夜叉」（Brahmanachandrayakshri
+  一类守护夜叉）在耆那教图像里是护法者，立于台座、手持标志物。CC0 使这页贝叶可自由高清使用。
+
+
+  看这页贝叶，先翻背面找夜叉——护法像的姿态与持物是其身份记号；再看正面文字的刻写，贝叶上的字口与彩饰如何共用一套节奏。'
 note_en: 'This page is from the end of the Story of Kalakacharya, when Kalaka dies by fasting.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: '1279，Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Text (recto); Brahmanshanti Yaksha (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +119,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- faith-visualized
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面），作者不详（源站未著录）
+- 年代/地区：1279，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Folio from a Kalpa-sutra and Story of Kalakacharya — 作者不详（源站未著录）'
+- 'Date/region: 1279 — 南亚'
+- 'Medium/source: gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.122
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面）》（作者不详（源站未著录），1279）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Tex (作者不详（源站未著录）, 1279) adds a gum tempera
+  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1279, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1279，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devachan-1279-4bd85494.jpg)
@@ -117,3 +159,9 @@ audit:
 源著录给出情节背景：本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死——迦拉迦（Kalakacharya）是耆那教传统中因信仰而绝食殉道的典型，其故事与《劫经》合抄成册，是十二至十三世纪印度西部的常见配置。背面图像「布拉曼尚蒂夜叉」（Brahmanachandrayakshri 一类守护夜叉）在耆那教图像里是护法者，立于台座、手持标志物。CC0 使这页贝叶可自由高清使用。
 
 看这页贝叶，先翻背面找夜叉——护法像的姿态与持物是其身份记号；再看正面文字的刻写，贝叶上的字口与彩饰如何共用一套节奏。
+
+## English
+
+A palm-leaf manuscript from 1279: Pages of the Kalpa Sutra and Devachandra's Kalakacharya Story - text on the front, Brahman Shanti Yaksha on the back. Overall 5.1×34.8 cm. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+The source description gives the background of the plot: This page comes from the end of "The Story of Kalakacharya" and tells the story of Kalakacharya's death due to a hunger strike. Kalakacharya is a typical example of martyrdom on hunger strike due to his faith in the Jain tradition. His story was compiled into a volume with the Kalakacharya, which was a common setting in western India from the 12th to 13th centuries. The image on the back is "Brahmanachandrayakshri" (a kind of guardian yaksha). In Jain images, he is a protector, standing on a pedestal and holding a symbol. CC0 makes this page Bayeux freely available in high definition.
+Looking at this page of bay leaves, first turn to the back to look for the yaksha - the posture and holding of the protector statue are signs of its identity; then look at the inscriptions on the front, how the words and decorations on the bay leaves share a set of rhythms.

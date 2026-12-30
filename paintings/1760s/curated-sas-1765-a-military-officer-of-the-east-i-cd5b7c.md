@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown (production)
+  date_original: between circa 1765 and circa 1770 date QS:P,+1750-00-00T00:00:00Z/7,P1319,+1765-00-00T00:00:00Z/9,P1326,+1770-00-00T00:0
+  source_year: 1765
+  license: Public domain
+  object_name: A military officer of the East India Company (cropped)
+  description: The pictures made by Indian artists for the British in India are called Company paintings. This one shows a
+    military officer of the East India Company. The Indian artist has used the native technique and the style of the late
+    Mughal Murshid
 ---
 
 ## 中文

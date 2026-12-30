@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: John F. Francis
+  date_original: 1857 date QS:P571,+1857-00-00T00:00:00Z/9
+  source_year: 1857
+  license: Public domain
+  object_name: Still-life with white compote label QS:Len,"Still-life with white compote"
+  description: ''
 ---
 
 ## 中文

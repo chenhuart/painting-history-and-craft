@@ -93,13 +93,45 @@ note: '何塞·瓜达卢佩·波萨达约 1910 年的版画，34.5 × 23 厘米�
 
   死亡在这里被化装成社会身份。在墨西哥版画的传统里，卡特里娜不是恐怖的象征，而是一面镜子：人人最终都是卡特里娜。'
 description_zh: 本页是一件收录于中南美图像序列的版画文献《卡特里娜骷髅头》，作者或署名为何塞·瓜达卢佩·波萨达，年代著录为c. 1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, c. 1910) is a print work from transregional
-  contexts, placed within Mexican Printmaking and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件版画样本，年代著录为c. 1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada,
-  1910) serves as a print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'Katrina wears an exaggerated hat, and the skull''s face is painted as that of a woman in costume; death here
+  is disguised as a social identity.
+
+  Engraving by José Guadalupe Posada, circa 1910, 34.5 × 23 cm, titled Skull of Catrina, included in the Google Art Project
+  and in the public domain. Katrina wears an exaggerated hat, and the skull''s face is painted as that of a woman in costume;
+  death here is disguised as a social identity.
+
+  The Catalina Skull is the Mexican version of a classic image: a woman in costume with a skull on her face. Posada was a
+  printmaker around the time of the Mexican Revo'
+why_here_zh: 《卡特里娜骷髅头》（何塞·瓜达卢佩·波萨达，c. 1910）为中南美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, c. 1910) adds a 版画 sample to the 中南美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：卡特里娜骷髅头，何塞·瓜达卢佩·波萨达
+- 年代/地区：c. 1910，中南美
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Calavera de la Catrina (Skull of the Female Dandy) — José Guadalupe Posada'
+- 'Date/region: c. 1910 — 中南美'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Posada2.Catrina.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 版画 sample to the 中南美 sequence, dated c. 1910, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为c. 1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 卡特里娜戴着一顶夸张的帽子，骷髅的脸被画成盛装女子的脸；死亡在这里被化装成社会身份。
@@ -114,6 +146,8 @@ why_here_en: In the transregional contexts sequence, Calavera de la Catrina (Sku
 
 ## English
 
-Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, c. 1910) is a print work from transregional contexts, placed within Mexican Printmaking and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, 1910) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Katrina wears an exaggerated hat, and the skull's face is painted as that of a woman in costume; death here is disguised as a social identity.
+Engraving by José Guadalupe Posada, circa 1910, 34.5 × 23 cm, titled Skull of Catrina, included in the Google Art Project and in the public domain. Katrina wears an exaggerated hat, and the skull's face is painted as that of a woman in costume; death here is disguised as a social identity.
+The Catalina Skull is the Mexican version of a classic image: a woman in costume with a skull on her face. Posada was a printmaker around the time of the Mexican Revolution. His woodcuts and stone tablets engraved skulls, revolution and popular interest together, making Catrina one of the most important images in Mexican visual culture.
+When looking at this painting, first look for the hat: the exaggerated hat occupies the upper part of the picture and is a mark of status; then look at the face: the skull's eye sockets and smile are painted softly, like a woman attending a banquet. The black and white woodcut makes the skeleton both cute and alert.
+Here death is disguised as social identity. In the tradition of Mexican printmaking, Catrina is not a symbol of terror but a mirror: everyone is ultimately Catrina.

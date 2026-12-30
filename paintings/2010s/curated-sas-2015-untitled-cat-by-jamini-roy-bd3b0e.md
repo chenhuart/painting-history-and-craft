@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: THL India
+  date_original: '2015-03-21'
+  source_year: 2015
+  license: CC BY-SA 2.0
+  object_name: Untitled (Cat) by Jamini Roy
+  description: Jamini Roy Tempera on boxboard, c. 1920s-50s 11.2 x 16.0 in.
 ---
 
 ## 中文

@@ -145,6 +145,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist, Yar-khoto , Turpan (ninth century A.D.)
+  date_original: 9th century A.D.
+  source_year: null
+  license: Public domain
+  object_name: Shidurghū or huobosi or komuz, 9th century AD
+  description: Shidurghū or huobosi or qopuz. From a 9th century A.D. painted banner found at Buddhist temple. Banner from
+    Yar-khoto , Turfan, Xinjiang Uyghur Autonomous Region, China
 ---
 
 ## 中文

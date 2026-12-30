@@ -154,6 +154,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bian Shoumin
+  date_original: '1730'
+  source_year: 1730
+  license: Public domain
+  object_name: Bian Shoumin (Chinese), Wild Geese Descending on a Sandbank (1730), scroll; ink and color on paper, 132.1 ×
+    70.2 cm., MFA, Houston
+  description: Bian Shoumin ((Chinese, 1683–1752)), Wild Geese Descending on a Sandbank (1730), Hanging scroll; ink and color
+    on paper, Image size, 132.1 × 70.2 cm. [Overall, scroll with roller, 256.5 × 95.3 × 3.8 cm.], Museum of Fine Arts, Houston
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mrwildeson
+  date_original: '2018-10-31'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Manifesto Antropófago
+  description: Original publication of "Manifesto Antropófago" in Revista de Antropofagia by Oswald de Andrade in 1928. Image
+    at center is a contour line drawing by Brazilian artist Tarsila do Amaral of her 1928 painting "Abaporu."
 ---
 
 ## 中文

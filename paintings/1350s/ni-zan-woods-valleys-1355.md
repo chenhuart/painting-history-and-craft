@@ -95,12 +95,43 @@ note: '一幅 1355 年的纸本水墨：《渔庄秋霁图》——倪瓒晚年�
 
   补充：画面为渔庄秋霁图，倪瓒晚年的一河两岸构图构成主体；观看时先找两岸的树，再看水面的留白。'
 description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《渔庄秋霁图》，作者或署名为倪瓒，年代著录为1355。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1355 by the attributed maker, Woods and Valleys of Mount Yu belongs to the visual tradition
-  of China and is rendered in painting. It can be read as a landscape image within Yuan literati landscape: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件纸本水墨样本，年代著录为1355，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Woods and Valleys of Mount Yu (the attributed maker, 1355) serves as a painting example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An ink on paper from 1355: "Picture of Autumn at the Fishing Village" - Ni Zan''s masterpiece in his later
+  years. The center of the painting is 96.1×46.9 cm. It is now in the Shanghai Museum and is open to the public domain.
+
+  The composition of this painting is Ni Zan''s standard: a river on both sides, sparse trees on the near slope, a large blank
+  space of water in the middle ground, and flat mountains on the other side - the space in the middle is not a single stroke,
+  but it is the breath of the whole painting. Ni Zan (1301–1374) was born into a wealthy family in Wuxi. At the end of the
+  Yuan Dy'
+why_here_zh: 《渔庄秋霁图》（倪瓒，1355）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Woods and Valleys of Mount Yu (倪瓒, 1355) adds a 纸本水墨 sample to the 中国 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：渔庄秋霁图，倪瓒
+- 年代/地区：1355，中国
+- 媒介/来源：纸本水墨，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Woods and Valleys of Mount Yu — 倪瓒'
+- 'Date/region: 1355 — 中国'
+- 'Medium/source: 纸本水墨 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ni_Zan_-_Woods_and_Valleys_of_Mount_Yu_-_1973.120.8_-_Metropolitan_Museum_of_Art.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 纸本水墨 sample to the 中国 sequence, dated 1355, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1355，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《渔庄秋霁图》](https://pre19century.chenhua.net/paintings/1350s/ni-zan-woods-valleys-1355-55ad7cb4.jpg)
@@ -114,6 +145,7 @@ why_here_en: In the China sequence, Woods and Valleys of Mount Yu (the attribute
 
 ## English
 
-Created around 1355 by the attributed maker, Woods and Valleys of Mount Yu belongs to the visual tradition of China and is rendered in painting. It can be read as a landscape image within Yuan literati landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Woods and Valleys of Mount Yu (the attributed maker, 1355) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An ink on paper from 1355: "Picture of Autumn at the Fishing Village" - Ni Zan's masterpiece in his later years. The center of the painting is 96.1×46.9 cm. It is now in the Shanghai Museum and is open to the public domain.
+The composition of this painting is Ni Zan's standard: a river on both sides, sparse trees on the near slope, a large blank space of water in the middle ground, and flat mountains on the other side - the space in the middle is not a single stroke, but it is the breath of the whole painting. Ni Zan (1301–1374) was born into a wealthy family in Wuxi. At the end of the Yuan Dynasty, he dissipated all his wealth and sailed to Taihu Lake. In his later years, he settled on the banks of Dianshan Lake. His paintings are called "innocent and quiet", which means that his character is directly integrated into the composition. The inscriptions and postscripts on the paintings often state that this scene was seen from afar on a sunny day in autumn - the title and the painting method are integrated here.
+When looking at this painting, first look for the blank space in the middle: it is not nothing, but water, air, and the skylight after autumn. Ni Zan's blank space is really empty - only when you understand the empty space can you understand him.
+Supplement: The picture is a picture of Autumn at a Fishing Village, with Ni Zan’s composition of two banks of a river in his later years forming the main body; when viewing, first look for the trees on both banks, and then look at the blank space on the water surface.

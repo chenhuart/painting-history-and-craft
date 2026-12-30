@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Luisalvaz
+  date_original: '2026-05-29 13:49:23'
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Mural Del Porfirismo a la Revolución de David Alfaro Siqueiros 08
+  description: Mural Del Porfirismo a la Revolución de David Alfaro Siqueiros en el Castillo de Chapultepec.
 ---
 
 ## 中文

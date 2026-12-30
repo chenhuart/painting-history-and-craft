@@ -95,13 +95,43 @@ note: '一幅作于1308–1311年的巨幅蛋彩祭坛画：《圣母登宝座�
 
   看这幅巨作，先找圣母宝座的透视——中世纪的「假透视」以台阶与顶篷制造深度；再看天使衣纹的弧线，杜乔的线已开始「包裹」身体，这是哥特式的优雅先于乔托的体积。'
 description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《圣母登宝座》（《马埃斯塔》）》，作者或署名为杜乔·迪·博宁塞尼亚，年代著录为1308–1311。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1308 by the attributed maker, Maestà (Madonna Enthroned with Saints and Angels) belongs to
-  the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Early Renaissance
-  / Sienese Gothic: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件蛋彩样本，年代著录为1308–1311，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Maestà (Madonna Enthroned with Saints and Angels) (the attributed maker, 1308) serves
-  as a painting example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A large tempera altarpiece painted between 1308 and 1311: "The Enthronement of the Virgin" ("Maesta") - the
+  jewel of the Siena Cathedral, with the Virgin and Child enthroned, surrounded by angels and saints. The painting is 214
+  x 412 centimeters - more than two meters high and four meters wide. It is one of the largest altarpieces in medieval Italy.
+  The record is signed by Duccio di Buoninsegna (c. 1255–1319) - founder of the Sienese school of painting and the bridge
+  between Gothic and Renaissance. Now in the Opera Museum of Siena Cathedral, public domain.
+
+  "Maestà" (meaning "Supreme") is a vot'
+why_here_zh: 《圣母登宝座》（《马埃斯塔》）》（杜乔·迪·博宁塞尼亚，1308–1311）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maestà (Madonna Enthroned with Saints and Angels) (杜乔·迪·博宁塞尼亚, 1308–1311) adds a 蛋彩 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：圣母登宝座》（《马埃斯塔》），杜乔·迪·博宁塞尼亚
+- 年代/地区：1308–1311，欧洲
+- 媒介/来源：蛋彩，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Maestà (Madonna Enthroned with Saints and Angels) — 杜乔·迪·博宁塞尼亚'
+- 'Date/region: 1308–1311 — 欧洲'
+- 'Medium/source: 蛋彩 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Duccio_Maest%C3%A0.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 蛋彩 sample to the 欧洲 sequence, dated 1308–1311, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为1308–1311，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《圣母登宝座》（《马埃斯塔》）](https://pre19century.chenhua.net/paintings/1300s/duccio-maesta-1308-3658b927.jpg)
@@ -114,6 +144,6 @@ why_here_en: In the Europe sequence, Maestà (Madonna Enthroned with Saints and 
 
 ## English
 
-Created around 1308 by the attributed maker, Maestà (Madonna Enthroned with Saints and Angels) belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Early Renaissance / Sienese Gothic: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Maestà (Madonna Enthroned with Saints and Angels) (the attributed maker, 1308) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A large tempera altarpiece painted between 1308 and 1311: "The Enthronement of the Virgin" ("Maesta") - the jewel of the Siena Cathedral, with the Virgin and Child enthroned, surrounded by angels and saints. The painting is 214 x 412 centimeters - more than two meters high and four meters wide. It is one of the largest altarpieces in medieval Italy. The record is signed by Duccio di Buoninsegna (c. 1255–1319) - founder of the Sienese school of painting and the bridge between Gothic and Renaissance. Now in the Opera Museum of Siena Cathedral, public domain.
+"Maestà" (meaning "Supreme") is a votive altarpiece commissioned by the Siena Cathedral to celebrate the victory over Florence (1260). It was paraded through the streets in 1311 and has since become a symbol of the city's faith. Duccio uses the Byzantine "chrismon" tradition as his bones and Siena's local pastel colors and gold details as his flesh. The characters' clothing patterns begin to have a sense of volume - this is a key part of "from Byzantium to Giotto". Public domain makes the full image freely available for high-resolution downloading and citation.
+When looking at this masterpiece, first look for the perspective of the Madonna's throne - the "false perspective" of the Middle Ages using steps and canopies to create depth; then look at the arc of the angel's clothing pattern, Duccio's lines have begun to "wrap" the body. This is Gothic elegance before Giotto's volume.

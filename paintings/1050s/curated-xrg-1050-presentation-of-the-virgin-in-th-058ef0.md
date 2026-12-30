@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 1050 date QS:P571,+1050-00-00T00:00:00Z/9
+  source_year: 1050
+  license: Public domain
+  object_name: The Presentation of the Virgin Mary in the Temple of Jerusalem label QS:Lit,"Presentazione di Maria al Tempio
+    di Gerusalemme" label QS:Lhu,"Mária templomba mene
+  description: ''
 ---
 
 ## 中文

@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown Company artist
+  date_original: ca.1885
+  source_year: 1885
+  license: Public domain
+  object_name: Painting of 'A Family of Tartars', Lahore, Punjabi Company School, ca.1885
+  description: 'Painting of ''A Family of Tartars'', Lahore, Punjabi Company School, ca.1885. India, Punjab, probably Lahore,
+    Company School, 19th century. Gum tempera, ink, and gold on paper. Overall: 25.3 x 33.8 cm (9 15/16 x 13 5/16 in.). Gift
+    of Maxeen a'
 ---
 
 ## 中文

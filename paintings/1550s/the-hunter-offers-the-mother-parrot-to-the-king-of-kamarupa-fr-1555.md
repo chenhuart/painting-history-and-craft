@@ -6,7 +6,8 @@ type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年�
 review_status: clean
 title: 《猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜》
 title_en: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night'
-title_original: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night'
+title_original: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth
+  Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +72,8 @@ image_repo: pre19century
 image_original_sha256: 1d25a7fc757427fdf01a12b0df0d436ad41d6eff5f93a8c71dc2c65085235a1d
 image_processing: long-edge-1600-q82
 image_alt_zh: 猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜，蛋彩，c. 1560
-image_alt_en: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night,
+  gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +82,33 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 卡马拉帕国王患有麻风病，而“卡马拉帕”的字面意思讽刺地是“情欲之躯”。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。
-description_en: The king of Kamarupa, which ironically means “body of erotic love,” had leprosy. The hunter brought the captured mother parrot to the king, assuring him that the bird knew a cure.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.7 厘米，整页 20×14.3 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.2 x 10.7 cm, full page 20 x
+  14.3 cm. Record signed Basavana - one of the painters of the "Parrot Story" album; now in the collection of the Cleveland
+  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+
+  Source notes record that King Kamalapa suffered from leprosy, and the literal meaning of "Kamalapa" is ironically "the body
+  of lust." The hunter brought the captured female parrot to the king, assuring him that the bird knew how to cure his illness.
+  The Fifth Night revolves around the loyalty and deception of'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.7 厘米，整页 20×14.3 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
+  Perry 捐赠入藏，以 CC0 开放。
+
+
   源注著录：卡马拉帕国王患有麻风病，而「卡马拉帕」的字面意思讽刺地是「情欲之躯」。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。第五夜围绕鹦鹉的忠诚与骗局展开，猎人与国王、鹦鹉与药方构成画面的三方关系。
-  
+
+
   读这开先找鹦鹉：它停在画面哪个位置、朝谁说话；再看国王与猎人——三方视线交汇的点，就是叙事的中心。
-  
-  国王的病与「情欲之躯」的讽刺名字构成这夜寓言的张力：治愈的许诺与真实的病情在画面里对视。猎人、国王与鹦鹉的三方关系由视线连接——鹦鹉朝国王说话，国王朝猎人发问，猎人朝鹦鹉保证。
-note_en: 'The king of Kamarupa, which ironically means “body of erotic love,” had leprosy. The hunter brought the captured mother parrot to the king, assuring him that the bird knew a cure.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  国王的病与「情欲之躯」的讽刺名字构成这夜寓言的张力：治愈的许诺与真实的病情在画面里对视。猎人、国王与鹦鹉的三方关系由视线连接——鹦鹉朝国王说话，国王朝猎人发问，猎人朝鹦鹉保证。'
+note_en: 'The king of Kamarupa, which ironically means “body of erotic love,” had leprosy. The hunter brought the captured
+  mother parrot to the king, assuring him that the bird knew a cure.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
-  claim: 'c. 1560，The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night，Basavana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth
+    Night，Basavana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.36.b
   reference_url: https://clevelandart.org/art/1962.279.36.b
@@ -114,12 +128,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1550s/the-hunter-offers-the-mother-parrot-to-the-king-of-kamarupa-fr-1555-2743ef69-detail.jpg
   alt_zh: 猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜，局部
-  alt_en: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night, detail'
+  alt_en: 'The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night,
+    detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1117
   height: 1600
   sha256: 2743ef691e453adf6f3a09a004ef4c37519198efd57a3edc123e9339655ff4f6
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜，Basavana
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The hunter offers the mother parrot to the king of — Basavana'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.36.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜》（Basavana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The hunter offers the mother parrot to the king of Kamarupa, from a Tu (Basavana, c. 1560) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-hunter-offers-the-mother-parrot-to-the-king-of-kamarupa-fr-1555-fde9fec6.jpg)
@@ -131,3 +177,10 @@ images:
 读这开先找鹦鹉：它停在画面哪个位置、朝谁说话；再看国王与猎人——三方视线交汇的点，就是叙事的中心。
 
 国王的病与「情欲之躯」的讽刺名字构成这夜寓言的张力：治愈的许诺与真实的病情在画面里对视。猎人、国王与鹦鹉的三方关系由视线连接——鹦鹉朝国王说话，国王朝猎人发问，猎人朝鹦鹉保证。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.2 x 10.7 cm, full page 20 x 14.3 cm. Record signed Basavana - one of the painters of the "Parrot Story" album; now in the collection of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+Source notes record that King Kamalapa suffered from leprosy, and the literal meaning of "Kamalapa" is ironically "the body of lust." The hunter brought the captured female parrot to the king, assuring him that the bird knew how to cure his illness. The Fifth Night revolves around the loyalty and deception of the parrot. The hunter and the king, the parrot and the medicine form the three-way relationship in the picture.
+When reading this, first look for the parrot: where in the picture is it parked and who is it talking to? Then look at the king and the hunter - the point where the three parties' eyes meet is the center of the narrative.
+The king's illness and the ironic name of "the body of passion" constitute the tension of this night's allegory: the promise of cure and the reality of the illness confront each other in the painting. The tripartite relationship between the hunter, the king and the parrot is connected by sight - the parrot speaks to the king, the king asks questions to the hunter, and the hunter reassures the parrot.

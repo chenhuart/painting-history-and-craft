@@ -65,8 +65,13 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 description_zh: 埃克塞基亚斯签名的雅典黑绘双耳瓶，阿喀琉斯与埃阿斯掷骰子，约前 540—前 530 年。
-description_en: Attic black-figure amphora signed by Exekias, showing Achilles and Ajax playing dice, c. 540–530
-  BCE.
+description_en: 'This amphorae was made and signed by the Athenian potter Exekias, around 540-530 BC. In the picture, the
+  two heroes of the Trojan War, Achilles and Ajax, are wearing armor, leaning over a chessboard, and concentrating on rolling
+  dice; their spears and shields form symmetrical silhouettes behind them.
+
+  The process of the black painting technique is exactly the opposite of the familiar "painting in the light": the pottery
+  body remains ocher red, the silhouette of the figure is painted with black glaze, and then the clothing lines, beard and
+  dice points are scraped out with a carving knife. Exekia'
 note: '这只双耳瓶由雅典陶画家埃克塞基亚斯制作并签名，约作于公元前 540 至前 530 年。画面中，特洛伊战争的两位英雄阿喀琉斯与埃阿斯披着盔甲、俯身棋盘，专注地掷骰子；两人的长矛与盾牌在身后形成对称的轮廓。
 
 
@@ -74,6 +79,37 @@ note: '这只双耳瓶由雅典陶画家埃克塞基亚斯制作并签名，约�
 
 
   看这只瓶时，先注意两人视线交汇的棋盘，再看长矛与盾牌排出的几何线条：画面没有描绘胜负，却让观者知道，一场更大的战斗正在游戏之后等待他们。'
+story_routes:
+- mountains-landscape
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子，埃克塞基亚斯
+- 年代/地区：约前 540—前 530，欧洲
+- 媒介/来源：黑绘陶瓶，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Exekias: Achilles and Ajax Playing Dice — Exekias'
+- 'Date/region: 约前 540—前 530 — 欧洲'
+- 'Medium/source: Attic black-figure amphor — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AAkhilleus_Aias_MGEt_16757.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》（埃克塞基亚斯，约前 540—前 530）为欧洲序列提供一件黑绘陶瓶样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Exekias: Achilles and Ajax Playing Dice (Exekias, 约前 540—前 530) adds a Attic black-figure amphora sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Attic black-figure amphora sample to the 欧洲 sequence, dated 约前 540—前 530, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件黑绘陶瓶样本，年代著录为约前 540—前 530，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ## 中文
@@ -85,3 +121,9 @@ note: '这只双耳瓶由雅典陶画家埃克塞基亚斯制作并签名，约�
 黑绘技法的工序恰好相反于我们熟悉的“画在亮处”：陶胎保持赭红，人物剪影用黑色釉料涂出，再以刻刀刮出衣纹、胡须与骰子点数。埃克塞基亚斯把英雄从战场移到一场安静的游戏里，让紧张的对称与沉默成为叙事。
 
 看这只瓶时，先注意两人视线交汇的棋盘，再看长矛与盾牌排出的几何线条：画面没有描绘胜负，却让观者知道，一场更大的战斗正在游戏之后等待他们。
+
+## English
+
+This amphorae was made and signed by the Athenian potter Exekias, around 540-530 BC. In the picture, the two heroes of the Trojan War, Achilles and Ajax, are wearing armor, leaning over a chessboard, and concentrating on rolling dice; their spears and shields form symmetrical silhouettes behind them.
+The process of the black painting technique is exactly the opposite of the familiar "painting in the light": the pottery body remains ocher red, the silhouette of the figure is painted with black glaze, and then the clothing lines, beard and dice points are scraped out with a carving knife. Exekias moves the hero from the battlefield into a quiet game, allowing tense symmetry and silence to become the narrative.
+When looking at this vase, first pay attention to the chessboard where the two people's eyes meet, and then look at the geometric lines formed by the spears and shields: the picture does not depict victory or defeat, but it lets the viewer know that a bigger battle is waiting for them after the game.

@@ -85,12 +85,42 @@ note: '一幅1872年的布面油画：《摇篮》——婴儿睡在摇篮里，
 
   看这幅画先压低声音看：摇篮题材的小尺度要求安静的注视，画幅越小，观看越要放轻；再看母亲的手离摇篮边缘尚有距离——触碰被暗示而不被画出，温柔就留在这段空隙里；最后看婴儿的睡颜如何用几笔白与粉铺出来——印象派的温柔，是笔触的温柔。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《摇篮》，作者或署名为贝尔特·莫里索，年代著录为1872。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1872 and attributed to the attributed maker, 摇篮 uses painting to address selected themes imagery
-  in the visual culture of Europe. Read it as part of Impressionism, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1872，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 摇篮 (the attributed maker, 1872) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1872: "Cradle" - a baby sleeps in a cradle, with his mother watching over
+  him, the scene is quiet. The record is signed by Berte Morisot (1841–1895)—a French Impressionist female painter known for
+  her intimate domestic scenes and the only female founding member of the Impressionist group—now in the Musée d''Orsay, Paris.
+  The painting is 56 × 46 cm. It is in the public domain.
+
+  Morisot participated in many Impressionist exhibitions, and the female perspective and indoor themes are her signatures;
+  the cradle scene belongs to the motif tradition - the quiet moment of'
+why_here_zh: 《摇篮》（贝尔特·莫里索，1872）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 摇篮 (贝尔特·莫里索, 1872) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：摇篮，贝尔特·莫里索
+- 年代/地区：1872，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 摇篮 — 贝尔特·莫里索'
+- 'Date/region: 1872 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ABerthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1872, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1872，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《摇篮》](https://paint19c.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the Europe sequence, 摇篮 (the attributed maker, 1872) serves 
 
 ## English
 
-Dated around 1872 and attributed to the attributed maker, 摇篮 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Impressionism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 摇篮 (the attributed maker, 1872) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1872: "Cradle" - a baby sleeps in a cradle, with his mother watching over him, the scene is quiet. The record is signed by Berte Morisot (1841–1895)—a French Impressionist female painter known for her intimate domestic scenes and the only female founding member of the Impressionist group—now in the Musée d'Orsay, Paris. The painting is 56 × 46 cm. It is in the public domain.
+Morisot participated in many Impressionist exhibitions, and the female perspective and indoor themes are her signatures; the cradle scene belongs to the motif tradition - the quiet moment of the mother gazing at the baby is painted as an indoor poem. This painting was painted shortly after her marriage and when she returned to the art world. It is less than half a meter in size, and its intimate scale is suitable for quiet viewing.
+When looking at this painting, first lower your voice and look at it: the small scale of the cradle subject requires quiet attention. The smaller the picture, the more relaxed you need to look at it; secondly, look at the distance between the mother's hands and the edge of the cradle - the touch is hinted but not drawn, and the tenderness remains in this gap; finally, look at how the baby's sleeping face is laid out with a few strokes of white and powder - the gentleness of impressionism is the gentleness of the brushstrokes.

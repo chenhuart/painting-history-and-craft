@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: Circa 1850
+  source_year: 1850
+  license: Public domain
+  object_name: A Priestly Figure Seated
+  description: A Priestly Figure Seated, from a sheaf of portraits of individuals. 16,5 x 13 cm. South India, possibly Tanjore,
+    'Company' style; c. 1850. Private collection
 ---
 
 ## 中文

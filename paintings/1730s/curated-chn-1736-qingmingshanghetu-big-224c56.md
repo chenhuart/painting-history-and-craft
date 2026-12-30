@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: This is a collaborative effort of 5 Qing court artists-Chen Mei (陳枚), Sun Hu (孫祜), Jin Kun (金昆), Dai Hong (戴洪),
+    and Cheng Zhidao (程志道)-and was completed in 1736
+  date_original: 1736 date QS:P571,+1736-00-00T00:00:00Z/9
+  source_year: 1736
+  license: Public domain
+  object_name: Along the River During the Qingming Festival Season (Qing Court Version)
+  description: ''
 ---
 
 ## 中文

@@ -142,6 +142,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ivan Šprajc
+  date_original: '2020'
+  source_year: 2020
+  license: CC BY 4.0
+  object_name: Candzibaantun Stela 3 (Estela 3 de Candzibaantún)
+  description: Maya Stela 3, Candzibaantun, Campeche, Mexico
 ---
 
 ## 中文

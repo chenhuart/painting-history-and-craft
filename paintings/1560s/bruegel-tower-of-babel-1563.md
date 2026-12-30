@@ -98,12 +98,43 @@ note: '一幅 1563 年的木板油画：《巴别塔》，114×155 厘米。记�
 
   把视线交给脚手架：石材的堆放、人力的分工与拱门的层叠，让「未完工」有了社会学的意味。一座塔的倒塌，先从语言的断裂开始——画面里那些看不清面孔的工人，就是变乱之后的众生。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《巴别塔》，作者或署名为老彼得·勃鲁盖尔，年代著录为1563。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Tower of Babel by the attributed maker (c. 1563) is a oil painting work in the Northern Renaissance tradition
-  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1563，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Tower of Babel (the attributed maker, 1563) serves as a oil painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Oil on panel from 1563: Tower of Babel, 114 x 155 cm. Recorded and signed by Pieter Bruegel the Elder; now
+  in the Kunsthistorisches Museum, Vienna, open to the public domain. The source site does not provide a description of the
+  scene. Here is an overview based on the subject matter tradition and Bruegel''s recognized style.
+
+  The Tower of Babel is taken from the Book of Genesis: Human beings joined forces to build a tower reaching the sky, but
+  God confused the language and the project was stopped. Bruegel painted this unfinished tower as a large-scale construction
+  site - arches, scaffolding, sto'
+why_here_zh: 《巴别塔》（老彼得·勃鲁盖尔，1563）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Tower of Babel (老彼得·勃鲁盖尔, 1563) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：巴别塔，老彼得·勃鲁盖尔
+- 年代/地区：1563，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Tower of Babel — 老彼得·勃鲁盖尔'
+- 'Date/region: 1563 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3APieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1563, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1563，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《巴别塔》](https://pre19century.chenhua.net/paintings/1560s/bruegel-tower-of-babel-1563-8d7238dc.jpg)
@@ -118,6 +149,7 @@ why_here_en: In the Europe sequence, The Tower of Babel (the attributed maker, 1
 
 ## English
 
-The Tower of Babel by the attributed maker (c. 1563) is a oil painting work in the Northern Renaissance tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, The Tower of Babel (the attributed maker, 1563) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Oil on panel from 1563: Tower of Babel, 114 x 155 cm. Recorded and signed by Pieter Bruegel the Elder; now in the Kunsthistorisches Museum, Vienna, open to the public domain. The source site does not provide a description of the scene. Here is an overview based on the subject matter tradition and Bruegel's recognized style.
+The Tower of Babel is taken from the Book of Genesis: Human beings joined forces to build a tower reaching the sky, but God confused the language and the project was stopped. Bruegel painted this unfinished tower as a large-scale construction site - arches, scaffolding, stone and manpower are stacked in layers. The higher the tower, the more crowded the picture is and the more obvious the disorder. Antwerp in the 16th century was a period of expansion of construction and trade, and construction site themes were no stranger to Dutch paintings; painting biblical stories into contemporary construction sites was Bruegel's usual technique.
+When looking at this painting, first look for the construction site: the distribution of scaffolding and stones is evidence of "unfinished work"; then look at the division of labor among the people - the story of building the tower is ultimately about the failure of communication.
+Turn your attention to the scaffolding: the stacking of stones, the division of labor, and the stacking of arches give "unfinished" a sociological meaning. The collapse of a tower begins with the rupture of language - the workers whose faces cannot be seen clearly in the picture are the sentient beings after the chaos.

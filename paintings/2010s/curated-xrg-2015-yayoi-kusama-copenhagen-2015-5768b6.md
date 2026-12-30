@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Susanne Nilsson
+  date_original: '2015-11-13'
+  source_year: 2015
+  license: CC BY-SA 2.0
+  object_name: Yayoi Kusama, Copenhagen 2015
+  description: “Artwork by Yayoi Kusama” by Susanne Nilsson
 ---
 
 ## 中文

@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: early 14 th century date QS:P571,+1350-00-00T00:00:00Z/7,P4241,Q40719727
+  source_year: 1350
+  license: Public domain
+  object_name: Buddha Ratnasambhava with Wealth Deities title QS:P1476,en:"Buddha Ratnasambhava with Wealth Deities" label
+    QS:Len,"Buddha Ratnasambhava with Wealth Deities"
+  description: ''
 ---
 
 ## 中文

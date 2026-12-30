@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画》
-title_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602)
-title_original: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602)
+title_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar)
+  of Abu’l Fazl (Indian 1551–1602)
+title_original: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of
+  Akbar) of Abu’l Fazl (Indian 1551–1602)
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1596
 date_label: c. 1602–3; borders added c. 1700s
@@ -27,8 +29,10 @@ place: 南亚
 place_en: South Asia
 china: false
 medium: 纸本设色
-medium_en: ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff and blue paper (recto); calligraphy by Faqir Ali (verso)
-medium_detail: ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff and blue paper (recto); calligraphy by Faqir Ali (verso)
+medium_en: ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff and blue
+  paper (recto); calligraphy by Faqir Ali (verso)
+medium_detail: ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff and
+  blue paper (recto); calligraphy by Faqir Ali (verso)
 creator: Farukh Chela、Govardhan、Dhanraj
 creator_en: Farukh Chela、Govardhan、Dhanraj
 creator_status: named
@@ -57,8 +61,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1590s/akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596-47f27edc.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.309/2013.309_print.jpg
@@ -71,7 +77,9 @@ image_repo: pre19century
 image_original_sha256: 0e30bf79826941759c504f75eca4c54cfc3f3c369b4919c9f78cf9e427496c67
 image_processing: long-edge-1600-q82
 image_alt_zh: 阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画，纸本设色，c. 1602–3; borders added c. 1700s
-image_alt_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602), ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff and blue paper (recto); calligraphy by Faqir Ali (verso), c. 1602–3; borders added c. 1700s
+image_alt_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar)
+  of Abu’l Fazl (Indian 1551–1602), ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated
+  buff and blue paper (recto); calligraphy by Faqir Ali (verso), c. 1602–3; borders added c. 1700s
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +88,29 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画出自阿克巴去世前不久创作的一部传记。
-description_en: This painting is from a biography of Akbar made shortly before his death.
-note: |-
-  一页莫卧儿细密画，纸本设色，整页 37.5×25.4 厘米：阿克巴大帝在马尔瓦监督捕捉野生大象——画面取题于 1564 年的事件，出自《阿克巴纪事》（Akbar-nama）第 90 幅插图。记录署名三位画家：Farukh Chela、Govardhan 与 Dhanraj；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；背面书法出自 Faqir Ali 之手，边框约 1700 年代补绘。
-  
+description_en: 'One page of Mughal miniature painting, color on paper, full page 37.5 x 25.4 cm: Emperor Akbar supervising
+  the capture of wild elephants in Malwa - an event from 1564, illustration 90 of the Akbar-nama. It records the signatures
+  of three painters: Farukh Chela, Govardhan and Dhanraj; it is now in the Cleveland Museum of Art and has been donated to
+  the collection by many collectors. It is open under CC0; the calligraphy on the back is by Faqir Ali, and the border was
+  repainted in about the 1700s.
+
+  Source Note: This painting comes from a biography of Akbar written shortly before his death. "Akbar'
+note: '一页莫卧儿细密画，纸本设色，整页 37.5×25.4 厘米：阿克巴大帝在马尔瓦监督捕捉野生大象——画面取题于 1564 年的事件，出自《阿克巴纪事》（Akbar-nama）第 90 幅插图。记录署名三位画家：Farukh Chela、Govardhan
+  与 Dhanraj；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；背面书法出自 Faqir Ali 之手，边框约 1700 年代补绘。
+
+
   源注著录：这幅画出自阿克巴去世前不久创作的一部传记。《阿克巴纪事》由阿克巴下诏、宠臣阿布·法兹尔撰写，是帝国全盛的图像记录；本页画的大象捕捉以陷阱与围堵进行，画面里的工程感正是帝国动员力的呈现——一页之上，插图、书法与边框各自成篇又互相挤压。
-  
-  看这页先数象群与骑手：陷阱与围堵的布局就是叙事。再退一步看书法如何围住画面——细密画的「乱」是设计出来的秩序，框各自成篇又互相挤压。
+
+
+  看这页先数象群与骑手：陷阱与围堵的布局就是叙事。再退一步看书法如何围住画面——细密画的「乱」是设计出来的秩序，框各自成篇又互相挤压。'
 note_en: 'This painting is from a biography of Akbar made shortly before his death.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: c. 1602–3; borders added c. 1700s，Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602)，Farukh Chela、Govardhan、Dhanraj，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
+  claim: c. 1602–3; borders added c. 1700s，Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from
+    an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602)，Farukh Chela、Govardhan、Dhanraj，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: '2013.309'
   reference_url: https://clevelandart.org/art/2013.309
@@ -112,12 +130,47 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1590s/akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596-05f596f0-detail.jpg
   alt_zh: 阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画，局部
-  alt_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602), detail
+  alt_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar)
+    of Abu’l Fazl (Indian 1551–1602), detail
   caption_zh: 局部
   caption_en: Detail
   width: 1070
   height: 1600
   sha256: 05f596f0ca63145966df132d87a667465ee1a6017cd413a92e80f30dca51b6c8
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，155，Farukh Chela、Govardhan、Dhanraj
+- 年代/地区：c. 1602–3; borders added c. 1700s，南亚
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Akbar supervising the capture of wild elephants at — Farukh Chela、Govardhan、Dhanraj'
+- 'Date/region: c. 1602–3; borders added c. 1700s — 南亚'
+- 'Medium/source: ink with use of colors an — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.309
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿》（Farukh Chela、Govardhan、Dhanr，c. 1602–3; borders added c.
+  1700s）为南亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Akbar supervising the capture of wild elephants at Malwa in 1564, pain (Farukh Chela、Govardhan、Dhanraj, c. 1602–3;
+  borders added c. 1700s) adds a ink with use of colors and gol sample to the 南亚 sequence for comparison across periods, media
+  and visual conventions.
+purpose_en: Adds a ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff
+  and blue paper (recto); calligraphy by Faqir Ali (verso) sample to the 南亚 sequence, dated c. 1602–3; borders added c. 1700s,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纸本设色样本，年代著录为c. 1602–3; borders added c. 1700s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画，纸本设色，c. 1602–3; borders added c. 1700s](https://pre19century.chenhua.net/paintings/1590s/akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596-47f27edc.jpg)
@@ -127,3 +180,9 @@ images:
 源注著录：这幅画出自阿克巴去世前不久创作的一部传记。《阿克巴纪事》由阿克巴下诏、宠臣阿布·法兹尔撰写，是帝国全盛的图像记录；本页画的大象捕捉以陷阱与围堵进行，画面里的工程感正是帝国动员力的呈现——一页之上，插图、书法与边框各自成篇又互相挤压。
 
 看这页先数象群与骑手：陷阱与围堵的布局就是叙事。再退一步看书法如何围住画面——细密画的「乱」是设计出来的秩序，框各自成篇又互相挤压。
+
+## English
+
+One page of Mughal miniature painting, color on paper, full page 37.5 x 25.4 cm: Emperor Akbar supervising the capture of wild elephants in Malwa - an event from 1564, illustration 90 of the Akbar-nama. It records the signatures of three painters: Farukh Chela, Govardhan and Dhanraj; it is now in the Cleveland Museum of Art and has been donated to the collection by many collectors. It is open under CC0; the calligraphy on the back is by Faqir Ali, and the border was repainted in about the 1700s.
+Source Note: This painting comes from a biography of Akbar written shortly before his death. "Akbar's Chronicle" was written by Akbar's edict and favorite, Abu Fazl, and is a visual record of the empire's heyday; the elephant captured on this page is carried out with traps and containment, and the sense of engineering in the picture is a manifestation of the empire's mobilization power - on the page, illustrations, calligraphy and borders are separate and squeezed into each other.
+When reading this page, first count the elephants and riders: the layout of traps and containment is the narrative. Take a step back and look at how calligraphy surrounds the picture - the "chaos" of miniature painting is the designed order, with the frames forming separate pieces and squeezing each other.

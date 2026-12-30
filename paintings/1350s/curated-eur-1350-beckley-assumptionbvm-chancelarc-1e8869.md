@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Motacilla
+  date_original: '2011-05-03'
+  source_year: 2011
+  license: CC BY-SA 3.0
+  object_name: Beckley AssumptionBVM ChancelArch
+  description: Chancel arch of the Church of England parish church of the Blessed Virgin Mary, Beckley, Oxfordshire , showing
+    wall paintings.
 ---
 
 ## 中文

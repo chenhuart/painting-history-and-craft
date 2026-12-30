@@ -157,6 +157,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Darwish Mahmud b. Abdullah nakkash, Istanbul, ca. 1495
+  date_original: '1495'
+  source_year: 1495
+  license: Public domain
+  object_name: 'Painting depicting an “Assembly of Sultan bayezid II,” Shāhnāma-i Malik-i Āhī, calligrapher and painter Darwish
+    Mahmud b. Abdullah nakkash, Istanbul, ca. 1495, '
+  description: Painting depicting an “Assembly of Sultan bayezid II,” Shāhnāma-i Malik-i Āhī, calligrapher and painter Darwish
+    Mahmud b. Abdullah nakkash, Istanbul, ca. 1495, tSMK, H. 1123, fol. 14a. [ 1 ] "Figure 9 Bāyezid II enthroned (Malekzāda
+    Āhi, Sh
 ---
 
 ## 中文

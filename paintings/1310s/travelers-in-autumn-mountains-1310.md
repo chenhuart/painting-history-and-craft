@@ -80,16 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 画家的款识大多已被刮掉，因此只有“盛”字清晰可辨。
-description_en: Most of the signature of the artist has been scraped away, so that only the character "Sheng" is legible.
-note: |-
-  一幅约 1300–1350 年间的绢本设色山水：秋山之中行旅往来。记录署名盛懋——元末活跃于嘉兴一带的职业画家——画心仅 24.4×26.5 厘米，现藏克利夫兰艺术博物馆，经 Severance A. Millikin 夫妇捐赠入藏，以 CC0 开放。
+description_en: 'A landscape painting on silk, circa 1300–1350: a journey through the autumn mountains. It is recorded that
+  it is signed by Sheng Mao, a professional painter active in Jiaxing in the late Yuan Dynasty. The painting is only 24.4×26.5
+  cm in diameter. It is now in the collection of the Cleveland Museum of Art. It was donated by Mr. and Mrs. Severance A.
+  Millikin and is open to the public under CC0.
+
+  The source note leaves behind an intriguing detail: most of the artist''s inscriptions have been scratched off, and now
+  only the word "SHENG" is clearly legible. It is not uncommon for signatures to be s'
+note: '一幅约 1300–1350 年间的绢本设色山水：秋山之中行旅往来。记录署名盛懋——元末活跃于嘉兴一带的职业画家——画心仅 24.4×26.5 厘米，现藏克利夫兰艺术博物馆，经 Severance A. Millikin 夫妇捐赠入藏，以
+  CC0 开放。
+
   源注留下一个耐人寻味的细节：画家的款识大多已被刮掉，如今只有「盛」字清晰可辨。款识被刮在传世书画里并不罕见——或是重装时裁损，或是后人意图改变归属，无论哪种，都让今天的署名只能靠残字与画风推定。盛懋传世作品不多，这件小画因此更显珍贵。
+
   秋山行旅是宋代以来最成熟的山水母题：山脚路径、溪桥、行人与驮夫构成可游可居的空间。看这幅画先顺着被刮掉款识的位置找——残存的「盛」字与画面一起，构成这件作品身份的两层证据。
-  补充：画面为秋山行旅，绢本设色的行旅与秋山构成主体；观看时先找行旅的位置，再看山势的层叠。
+
+  补充：画面为秋山行旅，绢本设色的行旅与秋山构成主体；观看时先找行旅的位置，再看山势的层叠。'
 note_en: 'Most of the signature of the artist has been scraped away, so that only the character "Sheng" is legible.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1300–50，Travelers in Autumn Mountains，盛懋，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +127,37 @@ images:
   width: 1600
   height: 1517
   sha256: db74ed7fe05bce8d64449d3d54e520ab8281c901369157c2214ec0adc6c398e1
+story_routes:
+- nature
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：秋山行旅图，盛懋
+- 年代/地区：1300–50，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Travelers in Autumn Mountains — Sheng Mou'
+- 'Date/region: 1300–50 — 中国'
+- 'Medium/source: album leaf; ink and sligh — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1963.589
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《秋山行旅图》（盛懋，1300–50）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Travelers in Autumn Mountains (Sheng Mou, 1300–50) adds a album leaf; ink and slight col sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a album leaf; ink and slight color on silk sample to the 中国 sequence, dated 1300–50, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1300–50，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![秋山行旅图，绢本设色，1300–50](https://pre19century.chenhua.net/paintings/1310s/travelers-in-autumn-mountains-1310-565ca752.jpg)
@@ -127,3 +168,10 @@ images:
 
 秋山行旅是宋代以来最成熟的山水母题：山脚路径、溪桥、行人与驮夫构成可游可居的空间。看这幅画先顺着被刮掉款识的位置找——残存的「盛」字与画面一起，构成这件作品身份的两层证据。
 补充：画面为秋山行旅，绢本设色的行旅与秋山构成主体；观看时先找行旅的位置，再看山势的层叠。
+
+## English
+
+A landscape painting on silk, circa 1300–1350: a journey through the autumn mountains. It is recorded that it is signed by Sheng Mao, a professional painter active in Jiaxing in the late Yuan Dynasty. The painting is only 24.4×26.5 cm in diameter. It is now in the collection of the Cleveland Museum of Art. It was donated by Mr. and Mrs. Severance A. Millikin and is open to the public under CC0.
+The source note leaves behind an intriguing detail: most of the artist's inscriptions have been scratched off, and now only the word "SHENG" is clearly legible. It is not uncommon for signatures to be scraped off in handed down calligraphy and paintings—either because they were cut and damaged during reinstallation, or because later generations intended to change the ownership. Either way, today’s signatures can only be estimated based on the residual characters and painting style. Not many of Sheng Mao's works have been handed down from generation to generation, which makes this small painting all the more precious.
+Traveling in autumn mountains is the most mature landscape motif since the Song Dynasty: paths at the foot of mountains, stream bridges, pedestrians and packers constitute a space that can be traveled and lived in. To look at this painting, first look for the location where the inscription was scratched off - the remaining character "SHENG", together with the picture, constitute two layers of evidence of the identity of this work.
+Supplement: The picture is of a journey in the autumn mountains, and the journey and the autumn mountains composed of colors on silk form the main body; when viewing, first look for the location of the journey, and then look at the stacking of the mountains.

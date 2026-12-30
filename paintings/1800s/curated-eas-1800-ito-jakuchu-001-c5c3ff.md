@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ito Jakuchu
+  date_original: before 1800 date QS:P,+1800-00-00T00:00:00Z/7,P1326,+1800-00-00T00:00:00Z/9
+  source_year: 1800
+  license: Public domain
+  object_name: Ito Jakuchu 001
+  description: Ito Jakuchu's "White Phoenix on Old Pine from the Colourful Realm of Living Beings" (Edo Period).
 ---
 
 ## 中文

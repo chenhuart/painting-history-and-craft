@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pompeian painter around 70 AD
+  date_original: between 63 and 79
+  source_year: null
+  license: Public domain
+  object_name: 'Still life with glass bowl of fruit and vases label QS:Len,"Still life with glass bowl of fruit and vases"
+    label QS:Lde,"Stilleben mit gläserner Obstschale und '
+  description: ''
 ---
 
 ## 中文

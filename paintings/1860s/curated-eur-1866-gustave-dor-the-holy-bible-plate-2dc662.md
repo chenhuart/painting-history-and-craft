@@ -144,6 +144,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré / Adam Cuerden
+  date_original: The first edition was 1866. This edition is probably from about that time - may well be a first edition -
+    but in any cas
+  source_year: 1866
+  license: Public domain
+  object_name: Gustave Doré - The Holy Bible - Plate I, The Deluge
+  description: '"The Deluge", Frontispiece to Doré''s illustrated edition of the Bible. Based on the story of Noah''s Ark,
+    this shows humans and a tiger doomed by the flood futilely attempting to save their children and cubs. label QS:Len,""The
+    Deluge", Fron'
 ---
 
 ## 中文

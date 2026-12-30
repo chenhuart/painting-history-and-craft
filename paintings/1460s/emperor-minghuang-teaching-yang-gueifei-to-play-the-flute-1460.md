@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 58d867e5de0d1c0ae7e567599747874629396d40cfe4bc44af51435e7d590a17
 image_processing: long-edge-1600-q82
 image_alt_zh: 明皇授杨贵妃吹笛图，纸本设色，late 1400s–early 1500s
-image_alt_en: Emperor Minghuang Teaching Yang Gueifei to Play the Flute, hanging scroll; ink and color on paper, late 1400s–early 1500s
+image_alt_en: Emperor Minghuang Teaching Yang Gueifei to Play the Flute, hanging scroll; ink and color on paper, late 1400s–early
+  1500s
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 唐朝（618-906）的著名皇帝明皇及其妃子杨贵妃，在中国后来的文化中激发了许多传奇、绘画和诗歌。
-description_en: Minghuang, a prominent emperor of Tang (618-906) China and his consort, Yang Gueifei, have inspired many legends, paintings, and poetry in later Chinese culture.
-note: |-
-  一幅十五世纪末至十六世纪初的纸本设色：《明皇授杨贵妃吹笛图》。源注著录：唐朝（618–906）的著名皇帝明皇及其妃子杨贵妃，在中国后来的文化中激发了许多传奇、绘画和诗歌。画心 91×45.2 厘米，连同裱件 188×63.5 厘米，记录署名 Choryusai（日本花鸟画家铃木茅柴，活跃于十八世纪）——源站著录的年代与画家年代存在张力，此件的归属与断代仍待考。
-  
+description_en: 'A color on paper from the late 15th to early 16th century: "The Ming Emperor Teaching Yang Guifei to Play
+  the Flute". Source Note: The famous emperor Minghuang of the Tang Dynasty (618–906) and his concubine Yang Guifei inspired
+  many legends, paintings, and poems in later Chinese culture. The center of the painting is 91 x 45.2 cm, and the frame is
+  188 x 63.5 cm. It is signed Choryusai (Japanese flower and bird painter Suzuki Chiashiba, active in the 18th century) -
+  there is a tension between the era recorded in the source station and the artist''s era, and the attribution and dating
+  of this pi'
+note: '一幅十五世纪末至十六世纪初的纸本设色：《明皇授杨贵妃吹笛图》。源注著录：唐朝（618–906）的著名皇帝明皇及其妃子杨贵妃，在中国后来的文化中激发了许多传奇、绘画和诗歌。画心 91×45.2 厘米，连同裱件 188×63.5 厘米，记录署名
+  Choryusai（日本花鸟画家铃木茅柴，活跃于十八世纪）——源站著录的年代与画家年代存在张力，此件的归属与断代仍待考。
+
+
   唐明皇与杨贵妃的故事是中国文艺的经典母题：明皇与妃子吹笛、《霓裳羽衣曲》、马嵬坡之变——一段从盛唐繁华到乱世悲剧的完整叙事。日本画家以中国历史人物为题，等于把唐故事转译成和风图像；跨文化的转译本身，就是这类作品最值得看的部分。
-  
-  看这幅画先找人物身份标识：帝王与妃子的服饰、乐器（笛）与姿态——图像如何「翻译」一个陌生朝代的故事。
-note_en: 'Minghuang, a prominent emperor of Tang (618-906) China and his consort, Yang Gueifei, have inspired many legends, paintings, and poetry in later Chinese culture.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅画先找人物身份标识：帝王与妃子的服饰、乐器（笛）与姿态——图像如何「翻译」一个陌生朝代的故事。'
+note_en: 'Minghuang, a prominent emperor of Tang (618-906) China and his consort, Yang Gueifei, have inspired many legends,
+  paintings, and poetry in later Chinese culture.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: late 1400s–early 1500s，Emperor Minghuang Teaching Yang Gueifei to Play the Flute，Choryusai，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 545
   height: 1600
   sha256: 6ffae276a9e9e854d98191d79db5c78c4eb4bc2d45524fe40e89ad8829a39c81
+story_routes:
+- baroque-global
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：明皇授杨贵妃吹笛图，Choryusai
+- 年代/地区：late 1400s–early 1500s，东亚
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Emperor Minghuang Teaching Yang Gueifei to Play th — Choryusai'
+- 'Date/region: late 1400s–early 1500s — 东亚'
+- 'Medium/source: hanging scroll; ink and c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1987.36
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《明皇授杨贵妃吹笛图》（Choryusai，late 1400s–early 1500s）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Emperor Minghuang Teaching Yang Gueifei to Play the Flute (Choryusai, late 1400s–early 1500s) adds a hanging
+  scroll; ink and color  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink and color on paper sample to the 东亚 sequence, dated late 1400s–early 1500s, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为late 1400s–early 1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![明皇授杨贵妃吹笛图，纸本设色，late 1400s–early 1500s](https://pre19century.chenhua.net/paintings/1460s/emperor-minghuang-teaching-yang-gueifei-to-play-the-flute-1460-cf34490f.jpg)
@@ -127,3 +168,9 @@ images:
 唐明皇与杨贵妃的故事是中国文艺的经典母题：明皇与妃子吹笛、《霓裳羽衣曲》、马嵬坡之变——一段从盛唐繁华到乱世悲剧的完整叙事。日本画家以中国历史人物为题，等于把唐故事转译成和风图像；跨文化的转译本身，就是这类作品最值得看的部分。
 
 看这幅画先找人物身份标识：帝王与妃子的服饰、乐器（笛）与姿态——图像如何「翻译」一个陌生朝代的故事。
+
+## English
+
+A color on paper from the late 15th to early 16th century: "The Ming Emperor Teaching Yang Guifei to Play the Flute". Source Note: The famous emperor Minghuang of the Tang Dynasty (618–906) and his concubine Yang Guifei inspired many legends, paintings, and poems in later Chinese culture. The center of the painting is 91 x 45.2 cm, and the frame is 188 x 63.5 cm. It is signed Choryusai (Japanese flower and bird painter Suzuki Chiashiba, active in the 18th century) - there is a tension between the era recorded in the source station and the artist's era, and the attribution and dating of this piece are still unknown.
+The story of Emperor Ming of the Tang Dynasty and Concubine Yang is a classic motif in Chinese literature and art: Emperor Ming and his concubine playing the flute, "The Song of Colorful Feather Clothes", and the Maweipo Incident - a complete narrative from the prosperity of the Tang Dynasty to the tragedy of troubled times. Japanese painters use Chinese historical figures as themes, which is equivalent to translating Tang stories into Japanese-style images; the cross-cultural translation itself is the most worth-seeing part of this type of work.
+When looking at this painting, first look for the identity of the characters: the clothing, musical instruments (flutes) and postures of the emperor and concubines - how the image "translates" the story of a strange dynasty.

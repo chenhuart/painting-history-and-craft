@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 研究表明，这幅肖像画可能描绘的是伊丽莎白·布思比（Elizabeth Boothby，1590–1658），一位伦敦知名商人的女儿。
-description_en: Research suggests that this portrait may depict Elizabeth Boothby (1590–1658), daughter of a prominent London merchant.
-note: |-
-  一幅巴洛克早期的木板油画肖像：《一位女士的肖像，可能是伊丽莎白·布思比》，画心六五.七×五六厘米，装框后九三点.五×七十八厘米。记录署名 Cornelis Jonson，年代标为 1619 年，现藏克利夫兰艺术博物馆，由 Mr. and Mrs. Noah L. Butkin 捐赠，以 CC0 开放。
-  
+description_en: 'An early Baroque oil on wood portrait: "Portrait of a Lady, Possibly Elizabeth Boothby", 65.7 x 56 cm center,
+  93.5 x 78 cm framed. Record signed Cornelis Jonson, dated 1619, now in the collection of the Cleveland Museum of Art, gifted
+  by Mr. and Mrs. Noah L. Butkin, open under CC0.
+
+  Source descriptions reserve a cautious judgement: research suggests that the portrait may depict Elizabeth Boothby (1590–1658),
+  the daughter of a prominent London merchant. Portraits of daughters of merchant families were an emerging demand in seventeenth-century
+  England—wealth was no longer solely proven by title,'
+note: '一幅巴洛克早期的木板油画肖像：《一位女士的肖像，可能是伊丽莎白·布思比》，画心六五.七×五六厘米，装框后九三点.五×七十八厘米。记录署名 Cornelis Jonson，年代标为 1619 年，现藏克利夫兰艺术博物馆，由 Mr.
+  and Mrs. Noah L. Butkin 捐赠，以 CC0 开放。
+
+
   源著录保留了一个谨慎的判断：研究表明这幅像可能描绘伊丽莎白·布思比（1590–1658），一位伦敦知名商人的女儿。以商人家庭女儿为对象的肖像在十七世纪的英格兰属于新兴需求——财富不再只靠爵位证明，婚姻与门第也需要图像；木板油画在英格兰比油画布更常见，木板轻薄、便于存放与赠送，适合家族内部的纪念性肖像。画名里的「可能」二字应保留：这类归属通常由服饰、年代与画风推定，而非由签名或文献坐实。
-  
-  看这幅木板肖像先注意尺寸与地画的组合：半米见方的木板，边缘常有木纹与地画层的痕迹。木板肖像的细腻来自底料的平滑，而不是笔的频繁覆盖——找一找画面里几乎没有修改过的地方。
+
+
+  看这幅木板肖像先注意尺寸与地画的组合：半米见方的木板，边缘常有木纹与地画层的痕迹。木板肖像的细腻来自底料的平滑，而不是笔的频繁覆盖——找一找画面里几乎没有修改过的地方。'
 note_en: 'Research suggests that this portrait may depict Elizabeth Boothby (1590–1658), daughter of a prominent London merchant.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: 1619，Portrait of a Woman, possibly Elizabeth Boothby，Cornelis Jonson，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +117,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：一位女士的肖像，可能是伊丽莎白·布思比，Cornelis Jonson
+- 年代/地区：1619，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Woman, possibly Elizabeth Boothby — Cornelis Jonson'
+- 'Date/region: 1619 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1973.185
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《一位女士的肖像，可能是伊丽莎白·布思比》（Cornelis Jonson，1619）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman, possibly Elizabeth Boothby (Cornelis Jonson, 1619) adds a oil on wood sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1619, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1619，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一位女士的肖像，可能是伊丽莎白·布思比，木板油画，1619](https://pre19century.chenhua.net/paintings/1610s/portrait-of-a-woman-possibly-elizabeth-boothby-1619-43fab19f.jpg)
@@ -117,3 +156,9 @@ audit:
 源著录保留了一个谨慎的判断：研究表明这幅像可能描绘伊丽莎白·布思比（1590–1658），一位伦敦知名商人的女儿。以商人家庭女儿为对象的肖像在十七世纪的英格兰属于新兴需求——财富不再只靠爵位证明，婚姻与门第也需要图像；木板油画在英格兰比油画布更常见，木板轻薄、便于存放与赠送，适合家族内部的纪念性肖像。画名里的「可能」二字应保留：这类归属通常由服饰、年代与画风推定，而非由签名或文献坐实。
 
 看这幅木板肖像先注意尺寸与地画的组合：半米见方的木板，边缘常有木纹与地画层的痕迹。木板肖像的细腻来自底料的平滑，而不是笔的频繁覆盖——找一找画面里几乎没有修改过的地方。
+
+## English
+
+An early Baroque oil on wood portrait: "Portrait of a Lady, Possibly Elizabeth Boothby", 65.7 x 56 cm center, 93.5 x 78 cm framed. Record signed Cornelis Jonson, dated 1619, now in the collection of the Cleveland Museum of Art, gifted by Mr. and Mrs. Noah L. Butkin, open under CC0.
+Source descriptions reserve a cautious judgement: research suggests that the portrait may depict Elizabeth Boothby (1590–1658), the daughter of a prominent London merchant. Portraits of daughters of merchant families were an emerging demand in seventeenth-century England—wealth was no longer solely proven by title, marriage and family status also required images; oil paintings on wood panels were more common than canvases in England, and wood panels were thin and easy to store and give away, making them suitable for commemorative portraits within the family. The word "possible" in the painting title should be retained: this kind of attribution is usually inferred from clothing, age and painting style, rather than confirmed by signatures or documents.
+When looking at this wooden board portrait, first pay attention to the combination of size and ground painting: a half-meter square wooden board often has traces of wood grain and ground painting on its edges. The delicacy of the wood-panel portrait comes from the smoothness of the base material, rather than frequent coverage by the pen—look for areas in the painting that have barely been modified.

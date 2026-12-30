@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Yoshitoshi
+  date_original: '2021-01-04 08:18:33'
+  source_year: 2021
+  license: Public domain
+  object_name: 源平壇之浦大合戰之圖
+  description: Woodblock print by Utagawa Family.
 ---
 
 ## 中文

@@ -146,6 +146,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ms Sarah Welch
+  date_original: '2019-12-15'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: 1509 CE Kalpasutra manuscript copy, 8th century Jain text, Schoyen Collection Norway
+  description: The Kalpasutra is a Jain text. It recites the lives of the 24 Jaina Tirthankaras. The manuscripts of this text
+    are found in Jain monasteries and typically illustrated with miniature paintings. It is recited during Paryusan. Kalpasutra
+    is be
 ---
 
 ## 中文

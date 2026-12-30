@@ -139,6 +139,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bernard Gagnon
+  date_original: '2022-04-24'
+  source_year: 2022
+  license: CC BY 4.0
+  object_name: House of Menander (Pompeii) 04
+  description: Fresco of theater masks in the atrium of House of Menander, Pompeii, Italy
 ---
 
 ## 中文

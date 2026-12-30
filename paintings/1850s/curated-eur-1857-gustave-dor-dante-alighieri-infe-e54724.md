@@ -144,6 +144,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré (1832 – 1883)
+  date_original: Originally 1857
+  source_year: 1857
+  license: Public domain
+  object_name: Gustave Doré - Dante Alighieri - Inferno - Plate 65 (Canto XXXI - The Titans)
+  description: 'Gustave Doré''s illustrations to Dante''s Inferno, Plate LXV: Canto XXXI: The titans and giants. "This proud
+    one wished to make experiment / Of his own power against the Supreme Jove" (Longfellow).'
 ---
 
 ## 中文

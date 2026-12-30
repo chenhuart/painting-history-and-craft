@@ -96,12 +96,44 @@ note: '伊万·卡扎科夫约 1900 年的作品，题为《列夫·托尔斯泰
 
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，托尔斯泰肖像的记录价值大于美学价值：它保存的是一位作家在世纪之交的面貌，也是一代画家的观看方式。'
 description_zh: 本页是一件收录于欧洲图像序列的绘画文献《列夫·托尔斯泰肖像》，作者或署名为Ivan Kazakov，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Leo Tolstoy (Ivan Kazakov, c. 1900) is a painting work from Europe, placed within Realism and centred on the
-  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件绘画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Leo Tolstoy (Ivan Kazakov, 1900) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Ivan Kazakov''s circa 1900 work, titled "Portrait of Leo Tolstoy", recorded as being painted in Odessa in
+  1900, falls within the realist tradition, is currently unrecorded, and the image is in the public domain.
+
+  Leo Tolstoy is the banner of Russian literature. The image of him with a long beard and coarse clothes in his later years
+  has become a public memory. Around 1900, painters from all over the world began to create portraits of the writer, and Tolstoy''s
+  portrait became an important subject in Russian painting at the turn of the century.
+
+  When looking at this kind of portrait, first look for'
+why_here_zh: 《列夫·托尔斯泰肖像》（Ivan Kazakov，1900）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Leo Tolstoy (Ivan Kazakov, 1900) adds a 绘画 sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：列夫·托尔斯泰肖像，Ivan Kazakov
+- 年代/地区：1900，欧洲
+- 媒介/来源：绘画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Leo Tolstoy — Ivan Kazakov'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 绘画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_by_I.S.Kazakov_(1900,_Odessa).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 绘画 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Leo Tolstoy by I.S. Kazakov (1900, Odessa)](https://paint20c.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg)
@@ -116,6 +148,7 @@ why_here_en: In the Europe sequence, Leo Tolstoy (Ivan Kazakov, 1900) serves as 
 
 ## English
 
-Leo Tolstoy (Ivan Kazakov, c. 1900) is a painting work from Europe, placed within Realism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Leo Tolstoy (Ivan Kazakov, 1900) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Ivan Kazakov's circa 1900 work, titled "Portrait of Leo Tolstoy", recorded as being painted in Odessa in 1900, falls within the realist tradition, is currently unrecorded, and the image is in the public domain.
+Leo Tolstoy is the banner of Russian literature. The image of him with a long beard and coarse clothes in his later years has become a public memory. Around 1900, painters from all over the world began to create portraits of the writer, and Tolstoy's portrait became an important subject in Russian painting at the turn of the century.
+When looking at this kind of portrait, first look for the face: the long beard and forehead are the center of gravity of the picture, and the eye sockets are usually sunken in shadow; then look at the clothes: the contrast between the dark robe and the white shirt pushes the head out of the background. Realistic portraits are not beautified, and wrinkles and skin color are faithfully recorded.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. In the tradition of realism, the documentary value of Tolstoy's portrait is greater than its aesthetic value: it preserves the face of a writer at the turn of the century and the way of seeing of a generation of painters.

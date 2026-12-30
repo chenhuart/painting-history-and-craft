@@ -87,13 +87,43 @@ note: '一幅1830年代初的彩色木版画：《南风晴空》（赤富士）
 
   看这幅画先找云带：山腰那几抹横向的云如何把山体切出层次；再看山顶的留白——赤富士的「赤」全靠山顶的雪与高光反衬，红是「画」出来的雪线。'
 description_zh: 本页是一件收录于东亚图像序列的版画（彩色木刻）文献《南风晴空》（赤富士）》，作者或署名为葛饰北斋，年代著录为early 1830s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1831 by the attributed maker, South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji belongs
-  to the visual tradition of East Asia and is rendered in painting. It can be read as a landscape image within Ukiyo-e: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件版画（彩色木刻）样本，年代著录为early 1830s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (the attributed maker,
-  1831) serves as a painting example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'Early 1830s, Edo, Japan. Print by Katsushika Hokusai, now in the collection of the Cleveland Museum of Art.
+  This is a printmaking work, with lines and impressions recording the path along which the image was copied.
+
+  A color woodblock print from the early 1830s: "Southern Clear Sky" (Red Fuji) - Mount Fuji is reddish-brown on a sunny day,
+  with clouds growing at the foot of the mountain. The record is signed by Katsushika Hokusai - a late Edo ukiyo-e artist
+  and author of "Thirty-six Views of Mount Fuji" - now in the collection of the Cleveland Museum of Art. The painting is 25.6
+  × 37.5 cm. It is'
+why_here_zh: 《南风晴空》（赤富士）》（葛饰北斋，early 1830s）为东亚序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (葛饰北斋, early 1830s) adds a 版画（彩色木刻） sample to the
+  东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：南风晴空》（赤富士），葛饰北斋
+- 年代/地区：early 1830s，东亚
+- 媒介/来源：版画（彩色木刻），Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: South Wind, Clear Sky, from Thirty-Six Views of Mo — 葛饰北斋'
+- 'Date/region: early 1830s — 东亚'
+- 'Medium/source: 版画（彩色木刻） — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1930.189
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+purpose_en: Adds a 版画（彩色木刻） sample to the 东亚 sequence, dated early 1830s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件版画（彩色木刻）样本，年代著录为early 1830s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 early 1830s，日本 江户。葛饰北斋的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。
@@ -106,6 +136,7 @@ early 1830s，日本 江户。葛饰北斋的版画，今藏克利夫兰艺术�
 
 ## English
 
-Created around 1831 by the attributed maker, South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji belongs to the visual tradition of East Asia and is rendered in painting. It can be read as a landscape image within Ukiyo-e: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (the attributed maker, 1831) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Early 1830s, Edo, Japan. Print by Katsushika Hokusai, now in the collection of the Cleveland Museum of Art. This is a printmaking work, with lines and impressions recording the path along which the image was copied.
+A color woodblock print from the early 1830s: "Southern Clear Sky" (Red Fuji) - Mount Fuji is reddish-brown on a sunny day, with clouds growing at the foot of the mountain. The record is signed by Katsushika Hokusai - a late Edo ukiyo-e artist and author of "Thirty-six Views of Mount Fuji" - now in the collection of the Cleveland Museum of Art. The painting is 25.6 × 37.5 cm. It is open to CC0 1.0. The source station description does not include detailed descriptions of the scenes, and the scenes are described in a condensed manner according to the series convention.
+"Red Fuji" is a classic motif in Fuji paintings: it is said that the mountains will be dyed red when the sun rises or when the south wind blows. It was repeatedly depicted in the late Edo period. "South Wind Clear Sky" is a variation of Red Fuji - clear sun, south wind, and cloud shadow. The three elements are superimposed to form "Fuji in good weather". In "Thirty-Six Views of Mount Fuji", Hokusai used to blend out the gradient of the sky, while the mountains were layered with flat reddish brown and white highlights. The use of Prussian blue at this time gave the "clear sky" unprecedented saturation.
+When looking at this painting, first look for the cloud belts: how the few horizontal clouds on the mountainside cut the mountain into layers; then look at the white space on the top of the mountain - the "red" of Akafushi comes from the contrast between the snow on the top of the mountain and the high light, and the red is the "drawn" snow line.

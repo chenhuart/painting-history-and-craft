@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面）》
-title_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri
-title_original: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri
+title_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories
+  of Lord Parshva) of Bhavadeva-suri
+title_original: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories
+  of Lord Parshva) of Bhavadeva-suri
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1270
 date_label: c. 1275–1300
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: ad48ea0bc8d0347499cb6801ded9f8d5f44393a2a230a0d1c327aab690ea905e
 image_processing: long-edge-1600-q82
 image_alt_zh: 僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面），蛋彩，c. 1275–1300
-image_alt_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri, Gum tempera and ink on palm leaf, c. 1275–1300
+image_alt_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories
+  of Lord Parshva) of Bhavadeva-suri, Gum tempera and ink on palm leaf, c. 1275–1300
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +83,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 一位年长的僧侣正在教导他的弟子，这一场景强调了口头传承故事和知识的重要性。
-description_en: The scene of a senior monk teaching his disciple emphasizes the importance of oral transmission of stories and knowledge.
-note: |-
-  一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（正面）——一位年长的僧侣正在教导他的弟子，俗家听众在场。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录点出图像的用意：一位年长的僧侣正在教导他的弟子，这一场景强调了口头传承故事和知识的重要性——在棕榈叶手稿传统里，「讲」与「写」互为表里：文本抄写于叶，讲习传之于人；此页与同馆另两件同题材手稿（含背面文本页）构成完整的「讲—写」组合，是研究印度西部耆那教教育场景的现成图像。CC0 使全图可自由下载。
-  
-  看这页画，先找年长僧侣与弟子的相对位置——师徒之间常有一物相隔（经卷、水瓶），那是「传承」的道具；再看俗众的朝向，所有听众面向讲者，秩序即构图。
+description_en: 'A palm-leaf manuscript dating from the late 13th to early 14th century (c. 1275–1300): Parshwanatha Charitra,
+  page 2 (front) - An elderly monk teaches his disciples in the presence of a lay audience. Overall 6.7×32.4 cm. Documented
+  by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available
+  under CC0.
+
+  The original description points out the purpose of the image: an elderly monk is teaching his disciples. This scene emphasizes
+  the importance of oral transmission of stories and knowledge. In the tradition of palm leaf manuscrip'
+note: '一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（正面）——一位年长的僧侣正在教导他的弟子，俗家听众在场。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经
+  J. H. Wade 基金购藏，以 CC0 开放。
+
+
+  源著录点出图像的用意：一位年长的僧侣正在教导他的弟子，这一场景强调了口头传承故事和知识的重要性——在棕榈叶手稿传统里，「讲」与「写」互为表里：文本抄写于叶，讲习传之于人；此页与同馆另两件同题材手稿（含背面文本页）构成完整的「讲—写」组合，是研究印度西部耆那教教育场景的现成图像。CC0
+  使全图可自由下载。
+
+
+  看这页画，先找年长僧侣与弟子的相对位置——师徒之间常有一物相隔（经卷、水瓶），那是「传承」的道具；再看俗众的朝向，所有听众面向讲者，秩序即构图。'
 note_en: 'The scene of a senior monk teaching his disciple emphasizes the importance of oral transmission of stories and knowledge.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: c. 1275–1300，Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
+  claim: c. 1275–1300，Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life
+    and Stories of Lord Parshva) of Bhavadeva-suri，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1971.125.a
   reference_url: https://clevelandart.org/art/1971.125.a
@@ -112,12 +126,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1270s/monk-preaching-to-a-disciple-with-a-lay-audience-folio-2-recto-1270-75cf3dec-detail.jpg
   alt_zh: 僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面），局部
-  alt_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri, detail
+  alt_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories
+    of Lord Parshva) of Bhavadeva-suri, detail
   caption_zh: 局部
   caption_en: Detail
   width: 1600
   height: 386
   sha256: 75cf3decd41726f86a79c2b31d0cc672d2fd26a1dd09b82bd755697b8e00faeb
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri，作者不详（源站未著录）
+- 年代/地区：c. 1275–1300，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Monk preaching to a disciple with a lay audience,  — 作者不详（源站未著录）'
+- 'Date/region: c. 1275–1300 — 南亚'
+- 'Medium/source: Gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.125.a
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里》（作者不详（源站未著录），c. 1275–1300）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from (作者不详（源站未著录）, c. 1275–1300) adds a Gum
+  tempera and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275–1300, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/monk-preaching-to-a-disciple-with-a-lay-audience-folio-2-recto-1270-1d73421f.jpg)
@@ -127,3 +173,9 @@ images:
 源著录点出图像的用意：一位年长的僧侣正在教导他的弟子，这一场景强调了口头传承故事和知识的重要性——在棕榈叶手稿传统里，「讲」与「写」互为表里：文本抄写于叶，讲习传之于人；此页与同馆另两件同题材手稿（含背面文本页）构成完整的「讲—写」组合，是研究印度西部耆那教教育场景的现成图像。CC0 使全图可自由下载。
 
 看这页画，先找年长僧侣与弟子的相对位置——师徒之间常有一物相隔（经卷、水瓶），那是「传承」的道具；再看俗众的朝向，所有听众面向讲者，秩序即构图。
+
+## English
+
+A palm-leaf manuscript dating from the late 13th to early 14th century (c. 1275–1300): Parshwanatha Charitra, page 2 (front) - An elderly monk teaches his disciples in the presence of a lay audience. Overall 6.7×32.4 cm. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+The original description points out the purpose of the image: an elderly monk is teaching his disciples. This scene emphasizes the importance of oral transmission of stories and knowledge. In the tradition of palm leaf manuscripts, "telling" and "writing" are mutually exclusive: texts are copied on the leaves, and teachings are passed on to people. This page and two other manuscripts of the same subject in the same library (including the text page on the back) form a complete "speaking-writing" combination, which is a ready-made image for studying the Jain education scene in western India. CC0 makes the full image freely downloadable.
+Looking at this picture, first look for the relative positions of the older monks and disciples - there is always something separating the master and disciples (scripture scrolls, water bottles), which are props of "inheritance"; then look at the orientation of the lay people, all the listeners face the speaker, and the order is the composition.

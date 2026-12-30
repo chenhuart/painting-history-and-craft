@@ -151,6 +151,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Atelier_of_Wang_Kui_(12_century)
+  date_original: '1167'
+  source_year: 1167
+  license: Public domain
+  object_name: Atelier of Wang Kui (12 century). The Defeat of Mara (detail of The Life of Shakyamuni). 1167. Mural. West
+    wall, Manjushri Hall, Yanshansi, Fanshixian, Shanxi P
+  description: Atelier_of_Wang_Kui_(12_century)._The_Defeat_of_Mara_(detail_of_The_Life_of_Shakyamuni)._1167._Mural._West_wall,_Manjushri_Hall,_Yanshansi,_Fanshixian,_Shanxi_Province.
 ---
 
 ## 中文

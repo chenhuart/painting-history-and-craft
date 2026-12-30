@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Élisabeth Louise Vigée Le Brun
+  date_original: 1787 date QS:P571,+1787-00-00T00:00:00Z/9
+  source_year: 1787
+  license: Public domain
+  object_name: 'French: Marie-Antoinette de Lorraine-Habsbourg, reine de France et ses enfants Marie-Antoinette de Lorraine-Habsbourg,
+    Queen of France, and her children title Q'
+  description: 'Depicted people: Marie-Antoinette , Marie-Thérèse , Louis-Charles and Louis-Joseph . Dans ce tableau de propagande
+    exposé au Salon de 1787 au Louvre, Vigée-Lebrun prend comme modèle la Madonna della Gatta de Giulio Romano et commence
+    la toi'
 ---
 
 ## 中文

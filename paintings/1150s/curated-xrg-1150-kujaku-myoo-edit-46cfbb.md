@@ -141,6 +141,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: anonymous
+  date_original: 12 th century date QS:P571,+1150-00-00T00:00:00Z/7
+  source_year: 1150
+  license: Public domain
+  object_name: Kujaku Myoo (Mahamayuri) title QS:P1476,en:"Kujaku Myoo (Mahamayuri) " label QS:Len,"Kujaku Myoo (Mahamayuri)
+    " label QS:Lja,"絹本著色孔雀明王像" label QS:Ltr,"Kujaku My
+  description: Kujaku Myoo ( Mahamayuri ) (絹本著色孔雀明王像, kenpon choshoku kujaku myōōzō) from the 12th century ( Heian period
+    ). Hanging scroll, 147.9 cm × 98.9 cm. Color on silk. Located at the Tokyo National Museum , Tokyo .
 ---
 
 ## 中文

@@ -35,7 +35,8 @@ creator_status: named
 movement: 巴洛克
 movement_en: Baroque
 dimensions: 'Framed: 233.5 x 184 x 12 cm (91 15/16 x 72 7/16 x 4 3/4 in.); Unframed: 202.5 x 152.7 cm (79 3/4 x 60 1/8 in.)'
-dimensions_en: 'Framed: 233.5 x 184 x 12 cm (91 15/16 x 72 7/16 x 4 3/4 in.); Unframed: 202.5 x 152.7 cm (79 3/4 x 60 1/8 in.)'
+dimensions_en: 'Framed: 233.5 x 184 x 12 cm (91 15/16 x 72 7/16 x 4 3/4 in.); Unframed: 202.5 x 152.7 cm (79 3/4 x 60 1/8
+  in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +81,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 公元一世纪，圣安德烈传播基督教至希腊的努力遭到了当地当局的敌视。
-description_en: Saint Andrew’s efforts to introduce Christianity to Greece in the first century CE were met with hostility from local authorities.
-note: |-
-  一幅巴洛克早期的巨幅油画：《圣安德烈的钉十字架》，画心二〇二.五×一五二.七厘米，装框后二三三点.五×一八四厘米。记录署名卡拉瓦乔（Caravaggio），年代标为 1606 至 1607 年，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金购置，以 CC0 开放。
-  
-  源著录交代了题材的来历：公元一世纪，圣安德烈在希腊传播基督教的努力招致当地当局的敌视，他最终以倒钉十字架殉道——传统上这一姿态被视为他自认不配如基督般正钉。卡拉瓦乔在 1600 年前后以极强的明暗对照法震动罗马，这幅祭坛画级的尺寸说明它 commissioned 于教堂或兄弟会一类场合：两米高的画面里，人物必须以真人大小出现，观者才站在戏剧之内而不是之外。
-  
-  看这幅画先只做一件事：找光源。整幅的亮部集中在哪一侧、影子往哪里倒，决定了你读这场死刑的角度；卡拉瓦乔的光不是照明，而是调度——它替你选定该看谁。
-note_en: 'Saint Andrew’s efforts to introduce Christianity to Greece in the first century CE were met with hostility from local authorities.
+description_en: 'A large early Baroque oil painting: "The Crucifixion of Saint Andrew", with a center of 202.5 x 152.7 cm
+  and a frame of 233.5 x 184 cm. Record signed Caravaggio, dated 1606-1607, now in the collection of the Cleveland Museum
+  of Art, acquired through the Leonard C. Hanna Jr. Fund, and open under CC0.
+
+  The source account explains the origin of the subject: in the first century AD, St. Andrew''s efforts to spread Christianity
+  in Greece aroused the hostility of the local authorities, and he was eventually crucified upside down as a martyrdom - a
+  gesture that is traditionally seen as his belief that'
+note: '一幅巴洛克早期的巨幅油画：《圣安德烈的钉十字架》，画心二〇二.五×一五二.七厘米，装框后二三三点.五×一八四厘米。记录署名卡拉瓦乔（Caravaggio），年代标为 1606 至 1607 年，现藏克利夫兰艺术博物馆，经 Leonard
+  C. Hanna Jr. 基金购置，以 CC0 开放。
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  源著录交代了题材的来历：公元一世纪，圣安德烈在希腊传播基督教的努力招致当地当局的敌视，他最终以倒钉十字架殉道——传统上这一姿态被视为他自认不配如基督般正钉。卡拉瓦乔在 1600 年前后以极强的明暗对照法震动罗马，这幅祭坛画级的尺寸说明它 commissioned
+  于教堂或兄弟会一类场合：两米高的画面里，人物必须以真人大小出现，观者才站在戏剧之内而不是之外。
+
+
+  看这幅画先只做一件事：找光源。整幅的亮部集中在哪一侧、影子往哪里倒，决定了你读这场死刑的角度；卡拉瓦乔的光不是照明，而是调度——它替你选定该看谁。'
+note_en: 'Saint Andrew’s efforts to introduce Christianity to Greece in the first century CE were met with hostility from
+  local authorities.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: 1606–7，The Crucifixion of Saint Andrew，Caravaggio，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +130,36 @@ images:
   width: 1290
   height: 1600
   sha256: 06ffe27234f40b6fee0eb542e6174b5a3eb049a056847e1694c4ae6595d3316c
+story_routes:
+- faces
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣安德烈的钉十字架，Caravaggio
+- 年代/地区：1606–7，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Crucifixion of Saint Andrew — Caravaggio'
+- 'Date/region: 1606–7 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1976.2
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣安德烈的钉十字架》（Caravaggio，1606–7）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Crucifixion of Saint Andrew (Caravaggio, 1606–7) adds a oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1606–7, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1606–7，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣安德烈的钉十字架，油画，1606–7](https://pre19century.chenhua.net/paintings/1600s/the-crucifixion-of-saint-andrew-1606-a399d1de.jpg)
@@ -127,3 +169,9 @@ images:
 源著录交代了题材的来历：公元一世纪，圣安德烈在希腊传播基督教的努力招致当地当局的敌视，他最终以倒钉十字架殉道——传统上这一姿态被视为他自认不配如基督般正钉。卡拉瓦乔在 1600 年前后以极强的明暗对照法震动罗马，这幅祭坛画级的尺寸说明它 commissioned 于教堂或兄弟会一类场合：两米高的画面里，人物必须以真人大小出现，观者才站在戏剧之内而不是之外。
 
 看这幅画先只做一件事：找光源。整幅的亮部集中在哪一侧、影子往哪里倒，决定了你读这场死刑的角度；卡拉瓦乔的光不是照明，而是调度——它替你选定该看谁。
+
+## English
+
+A large early Baroque oil painting: "The Crucifixion of Saint Andrew", with a center of 202.5 x 152.7 cm and a frame of 233.5 x 184 cm. Record signed Caravaggio, dated 1606-1607, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open under CC0.
+The source account explains the origin of the subject: in the first century AD, St. Andrew's efforts to spread Christianity in Greece aroused the hostility of the local authorities, and he was eventually crucified upside down as a martyrdom - a gesture that is traditionally seen as his belief that he was not worthy of being crucified like Christ. Caravaggio shocked Rome around 1600 with his strong chiaroscuro. The size of this altarpiece indicates that it was commissioned for an occasion such as a church or a fraternity: in the two-meter-high painting, the characters must appear life-size so that the viewer stands within the drama rather than outside it.
+Just do one thing first when looking at this painting: find the light source. Which side of the entire painting is concentrated and where the shadow falls determines the angle from which you read this execution; Caravaggio's light is not illumination, but scheduling - it chooses who to look at for you.

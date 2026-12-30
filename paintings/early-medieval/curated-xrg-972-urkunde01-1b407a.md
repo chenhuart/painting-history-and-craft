@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Kanzlei Kaiser Ottos II.
+  date_original: '0972-04-14'
+  source_year: null
+  license: Public domain
+  object_name: Urkunde01
+  description: 'Heiratsurkunde von Otto und Theophanu (Niedersächsisches Staatsarchiv 6 Urk. 11). Die ersten Zeilen des lat.
+    Textes lauten: IN NOMINE SCE ET INDIUIDUE TRINITATIS OTTO DIUINA FAUENTE CLEMENTIA IMPERATOR AUGUSTUS Creator et institutor
+    omnium '
 ---
 
 ## 中文

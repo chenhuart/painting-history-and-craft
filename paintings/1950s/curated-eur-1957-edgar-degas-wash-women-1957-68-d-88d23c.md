@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edgar Degas
+  date_original: '2019-12-20 11:17:00'
+  source_year: 2019
+  license: Public domain
+  object_name: Wash Women title QS:P1476,en:"Wash Women " label QS:Len,"Wash Women "
+  description: ''
 ---
 
 ## 中文

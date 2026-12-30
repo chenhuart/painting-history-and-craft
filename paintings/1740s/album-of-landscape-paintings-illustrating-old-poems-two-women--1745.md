@@ -34,8 +34,10 @@ creator_en: Hua Yan
 creator_status: named
 movement: 清代绘画
 movement_en: Qing painting
-dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
-dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
+dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5
+  3/16 in.)'
+dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x
+  5 3/16 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 9a4da3bc08e33ba41ce4d47ebfb1aadec1ece0eb24addc04097e010e280bfa56
 image_processing: long-edge-1600-q82
 image_alt_zh: 仿古诗意册页：园中刺绣仕女图，纸本设色，1745
-image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, Album leaf; ink and light color on paper, 1745'
+image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, Album leaf; ink
+  and light color on paper, 1745'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +83,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 两名正在做针线活的妇女被关在一个室内空间里。这本《华岩册页》中的另外11幅画作描绘了身处大自然的男子。
-description_en: Two women doing needlework are confined in an interior space. The other 11 paintings in this Hua Yan album show men in nature.
-note: |-
-  一册1745年的中国纸本设色册页：《仿古诗意册页：园中刺绣仕女图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：两名正在做针线活的妇女被关在一个室内空间里；这本《华喦册页》中的另外11幅画作描绘了身处大自然的男子。克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
+description_en: 'An album of Chinese paper coloring from 1745: "Anti-Antique Poetic Album: Pictures of Embroidered Ladies
+  in the Garden", each opening is 11.2 × 13.1 cm, and the album closed is 15.4 × 18.5 cm. Source station description: Two
+  women doing needlework are locked in an indoor space; the other 11 paintings in this "Huayan Album" depict men in nature.
+  From the collection of the Cleveland Museum of Art to the Perkins Memorial Fund, open CC0.
+
+  The source site’s description points out the structural secret of this album: among the twelve pages, only this one depicts
+  a woman indoors, while the other eleve'
+note: '一册1745年的中国纸本设色册页：《仿古诗意册页：园中刺绣仕女图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：两名正在做针线活的妇女被关在一个室内空间里；这本《华喦册页》中的另外11幅画作描绘了身处大自然的男子。克利夫兰艺术博物馆以
+  Perkins 纪念基金入藏，CC0 开放。
+
+
   源站的著录点出了这本册页的结构秘密：十二开中唯有此开画室内女子，其余十一开都是身处大自然的男子——刺绣仕女被单独关在室内空间，性别与空间的分工被画进了册页的编辑方式里。华喦的人物画以细笔立形，刺绣场景的针线与绣绷是画面细节。画面细节以著录为准。
-  
-  看这开先注意门与窗的位置：室内空间如何被框住，「关」字就落在这里；再看绣绷与手的姿态——女红在画上是身份也是时间的度量。
-note_en: 'Two women doing needlework are confined in an interior space. The other 11 paintings in this Hua Yan album show men in nature.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这开先注意门与窗的位置：室内空间如何被框住，「关」字就落在这里；再看绣绷与手的姿态——女红在画上是身份也是时间的度量。'
+note_en: 'Two women doing needlework are confined in an interior space. The other 11 paintings in this Hua Yan album show
+  men in nature.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: '1745，Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden，華喦，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +131,37 @@ images:
   width: 1600
   height: 1357
   sha256: 8acb5267fd8e1aa321ed973216dad6b894a37e404270e39c6a057066f5235903
+story_routes:
+- faith
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：仿古诗意册页：园中刺绣仕女图，華喦
+- 年代/地区：1745，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Album of Landscape Paintings Illustrating Old Poem — Hua Yan'
+- 'Date/region: 1745 — 中国'
+- 'Medium/source: Album leaf; ink and light — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.68.6
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《仿古诗意册页：园中刺绣仕女图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Two Women with Ne (Hua Yan, 1745) adds a Album leaf; ink
+  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![仿古诗意册页：园中刺绣仕女图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-two-women--1745-8c574558.jpg)
@@ -127,3 +171,9 @@ images:
 源站的著录点出了这本册页的结构秘密：十二开中唯有此开画室内女子，其余十一开都是身处大自然的男子——刺绣仕女被单独关在室内空间，性别与空间的分工被画进了册页的编辑方式里。华喦的人物画以细笔立形，刺绣场景的针线与绣绷是画面细节。画面细节以著录为准。
 
 看这开先注意门与窗的位置：室内空间如何被框住，「关」字就落在这里；再看绣绷与手的姿态——女红在画上是身份也是时间的度量。
+
+## English
+
+An album of Chinese paper coloring from 1745: "Anti-Antique Poetic Album: Pictures of Embroidered Ladies in the Garden", each opening is 11.2 × 13.1 cm, and the album closed is 15.4 × 18.5 cm. Source station description: Two women doing needlework are locked in an indoor space; the other 11 paintings in this "Huayan Album" depict men in nature. From the collection of the Cleveland Museum of Art to the Perkins Memorial Fund, open CC0.
+The source site’s description points out the structural secret of this album: among the twelve pages, only this one depicts a woman indoors, while the other eleven pages show men in nature—the embroidered lady is kept alone in an indoor space, and the division of labor between gender and space is drawn into the editing method of the album. Hua Yan's figure paintings use fine brushstrokes to create vertical shapes, and the stitches and stitches of the embroidered scenes are the details of the paintings. Picture details are subject to description.
+When looking at this opening, first pay attention to the position of the door and window: how the indoor space is framed, and the word "close" falls here; then look at the posture of the embroidered fabric and hands - the female red in the painting is both an identity and a measure of time.

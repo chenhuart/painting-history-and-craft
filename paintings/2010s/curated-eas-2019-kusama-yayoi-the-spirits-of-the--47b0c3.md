@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ncysea
+  date_original: '2019-12-22'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Kusama Yayoi The Spirits of the Pumpkins Descended into the Heavens
+  description: Yayoi Kusama's work "The Spirits of the Pumpkins Descended into the Heavens" (2015), exhibited at the National
+    Gallery of Australia in Canberra, ACT, Australia.
 ---
 
 ## 中文

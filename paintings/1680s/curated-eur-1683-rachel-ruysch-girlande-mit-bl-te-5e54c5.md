@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rachel Ruysch
+  date_original: 1683 date QS:P571,+1683-00-00T00:00:00Z/9
+  source_year: 1683
+  license: CC BY-SA 4.0
+  object_name: Garland title QS:P1476,en:"Garland " label QS:Len,"Garland " label QS:Lde,"Girlande mit Blüten" label QS:Lnl,"Guirlande"
+  description: 'German: Girlande mit Blüten Garland with blossoms title QS:P1476,de:"Girlande mit Blüten" label QS:Lde,"Girlande
+    mit Blüten" label QS:Len,"Garland with blossoms"'
 ---
 
 ## 中文

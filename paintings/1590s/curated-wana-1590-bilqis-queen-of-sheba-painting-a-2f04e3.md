@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 1590-1600
+  source_year: 1590
+  license: Public domain
+  object_name: Bilqis, Queen of Sheba, painting, album, Safavid dynasty, Iran
+  description: The Queen of Sheba (Bilqis) and the hoopoe, Solomon's messenger, a drawing Qazvin Style
 ---
 
 ## 中文

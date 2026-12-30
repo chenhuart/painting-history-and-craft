@@ -96,12 +96,42 @@ note: '一幅约作于十三世纪中后期（约1250–79年）的绢本水墨�
 
   看这幅龙，先找龙的首与爪——牧溪画龙，头爪最工、身躯最简，工处在神，简处在势；再看墨色浓淡与绢底的关系，龙身的隐现全在淡墨的层次里。'
 description_zh: 本页是一件收录于中国图像序列的绢本水墨文献《龙图》，作者或署名为牧溪（法常），年代著录为c. 1250–79。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1260 and attributed to the attributed maker, Dragon uses ink on silk to address landscape imagery
-  in the visual culture of China. Read it as part of Chan Painting, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为中国序列补充一件绢本水墨样本，年代著录为c. 1250–79，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Dragon (the attributed maker, 1260) serves as a ink on silk example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'A vertical ink scroll on silk painted in the mid-to-late 13th century (around 1250-79): "Dragon Picture"
+  - an ink painting of a dragon, causing clouds to rain on the silk. The heart of the painting is 125.2 x 57.2 cm. The record
+  is signed by Mu Xi (Fachang) - a Zen monk painter in the late Southern Song Dynasty. He is famous for his ink paintings
+  of dragons, tigers, apes and cranes. Several of the handed down "Dragon Pictures" and "Tiger" are collected in the United
+  States and Japan. He was a key figure in the spread of Zen painting eastward to Japan. Currently in the collection of the
+  Clevela'
+why_here_zh: 《龙图》（牧溪（法常），c. 1250–79）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Dragon (牧溪（法常）, c. 1250–79) adds a 绢本水墨 sample to the 中国 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：龙图，牧溪（法常）
+- 年代/地区：c. 1250–79，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Dragon — 牧溪（法常）'
+- 'Date/region: c. 1250–79 — 中国'
+- 'Medium/source: 绢本水墨 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1958.427.1
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 绢本水墨 sample to the 中国 sequence, dated c. 1250–79, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1250–79，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《龙图》](https://pre19century.chenhua.net/paintings/1260s/muqi-dragon-1260-62baf32e.jpg)
 
@@ -113,6 +143,6 @@ why_here_en: In the China sequence, Dragon (the attributed maker, 1260) serves a
 
 ## English
 
-Dated around 1260 and attributed to the attributed maker, Dragon uses ink on silk to address landscape imagery in the visual culture of China. Read it as part of Chan Painting, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Dragon (the attributed maker, 1260) serves as a ink on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A vertical ink scroll on silk painted in the mid-to-late 13th century (around 1250-79): "Dragon Picture" - an ink painting of a dragon, causing clouds to rain on the silk. The heart of the painting is 125.2 x 57.2 cm. The record is signed by Mu Xi (Fachang) - a Zen monk painter in the late Southern Song Dynasty. He is famous for his ink paintings of dragons, tigers, apes and cranes. Several of the handed down "Dragon Pictures" and "Tiger" are collected in the United States and Japan. He was a key figure in the spread of Zen painting eastward to Japan. Currently in the collection of the Cleveland Museum of Art, open under CC0.
+This painting and the "Dragon and Tiger" in the same gallery share the animal theme of Muxi ink painting: the dragon is a symbol of "change" in the Zen and Taoist traditions - it can be hidden or revealed, thin or thick. Zen sects use "dragon" to symbolize the "changing temperament" of scholars. The most important thing in painting a dragon is between the presence and absence of clouds. The dragon in Muxi uses thin lines to set up scales and light ink to cover the mist. CC0 makes the entire image freely downloadable and referenceable.
+When looking at this dragon, first look for the head and claws of the dragon - Mu Xi paints a dragon. The head and claws are the most sophisticated and the body is the simplest. The craftsmanship is spiritual and the simplicity is powerful. Then look at the relationship between the dark and light ink and the silk base. The appearance of the dragon's body is all in the light ink.

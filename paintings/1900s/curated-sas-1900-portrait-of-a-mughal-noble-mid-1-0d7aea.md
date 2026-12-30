@@ -143,6 +143,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: SpeakingArch
+  date_original: '2026-10-28'
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Portrait of a Mughal Noble, mid 17th century CE, mounted on an 18th century album, V&A Museum, London
+  description: Portrait of a Mughal Noble, mid 17th century CE, mounted on an 18th century album, V&A Museum, London
 ---
 
 ## 中文

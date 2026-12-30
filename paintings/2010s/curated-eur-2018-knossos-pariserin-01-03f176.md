@@ -140,6 +140,16 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Olaf Tausch
+  date_original: '2018-09-06'
+  source_year: 2018
+  license: CC BY 3.0
+  object_name: Knossos Pariserin 01
+  description: Fresko der sogenannten Pariserin des Palastes von Knossos (1450–1350/1300 v. Chr.), ausgestellt im Archäologischen
+    Museum Iraklio, Kreta, Griechenland
 ---
 
 ## 中文

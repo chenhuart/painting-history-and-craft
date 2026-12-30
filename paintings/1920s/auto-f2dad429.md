@@ -96,12 +96,45 @@ note: '莱塞·乌里约 1920 年的油画，原题 Nächtliche Strassenszene, B
 
   此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，乌里把柏林的夜画成光的河流：城市不是背景，而是被灯光照亮的主体。乌里一生画了大量夜景，这张 1920 年的柏林街景属于其中成熟的一批。电车灯与橱窗的暖黄在蓝黑的夜里是唯一的高光。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《柏林夜间街景》，作者或署名为Lesser Ury，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Night Street Scene, Berlin by Lesser Ury (c. 1920) is a oil painting work in the Impressionism tradition
-  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Night Street Scene, Berlin (Lesser Ury, 1920) serves as a oil painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1920 oil painting by Lese Uriot, originally titled Nächtliche Strassenszene, Berlin (Berlin Street Scene
+  at Night), which belongs to the Impressionist tradition. The current collection of information is undocumented and the image
+  is in the public domain.
+
+  Uri was an impressionist painter from Berlin, famous for his nighttime street scenes: tram lights, shop windows and wet
+  pavement glowing on rainy nights. This "Berlin Street Scene at Night" was painted around 1920. Postwar Berlin was recovering
+  from depression, and the lights of nightlife were evidence that the city was breathing again.
+
+  When'
+why_here_zh: 《柏林夜间街景》（Lesser Ury，1920）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Night Street Scene, Berlin (Lesser Ury, 1920) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：柏林夜间街景，Lesser Ury
+- 年代/地区：1920，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Night Street Scene, Berlin — Lesser Ury'
+- 'Date/region: 1920 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_N%C3%A4chtliche_Strassenszene,_Berlin_(1920).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1920, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lesser Ury - Nächtliche Strassenszene, Berlin (1920)](https://paint20c.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg)
@@ -116,6 +149,7 @@ why_here_en: In the Europe sequence, Night Street Scene, Berlin (Lesser Ury, 192
 
 ## English
 
-Night Street Scene, Berlin by Lesser Ury (c. 1920) is a oil painting work in the Impressionism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Night Street Scene, Berlin (Lesser Ury, 1920) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1920 oil painting by Lese Uriot, originally titled Nächtliche Strassenszene, Berlin (Berlin Street Scene at Night), which belongs to the Impressionist tradition. The current collection of information is undocumented and the image is in the public domain.
+Uri was an impressionist painter from Berlin, famous for his nighttime street scenes: tram lights, shop windows and wet pavement glowing on rainy nights. This "Berlin Street Scene at Night" was painted around 1920. Postwar Berlin was recovering from depression, and the lights of nightlife were evidence that the city was breathing again.
+When looking at this painting, first look for the light points: the tram lights and shop windows are the brightest parts of the picture, and the road pulls them into golden reflections; then look at the dark parts: the buildings and pedestrians sink into blue and black, leaving only their outlines.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. Along the way of Impressionism, Ury painted the Berlin night as a river of light: the city is not the background, but the subject illuminated by the light. Uri painted a large number of night scenes throughout his life, and this Berlin street scene from 1920 is among the mature ones. The warm yellow of the tram lights and shop windows were the only highlights in the blue-black night.

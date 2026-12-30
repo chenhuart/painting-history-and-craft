@@ -142,6 +142,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Berthe Morisot
+  date_original: '1886'
+  source_year: 1886
+  license: CC0
+  object_name: In the Dining Room title QS:P1476,en:"In the Dining Room " label QS:Len,"In the Dining Room " label QS:Lfr,"Dans
+    la salle à manger" label QS:Lko,"식당에서" label QS
+  description: ''
 ---
 
 ## 中文

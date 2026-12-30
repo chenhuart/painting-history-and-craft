@@ -85,12 +85,42 @@ note: '一幅1857年的木版画：《大桥骤雨》——江户大桥（今日
 
   看这幅画先找留白：雨丝处反而空出来，衬得云更黑、人更急；再看伞被风掀翻的角度与桥身的斜线——广重的雨不是画出来的，是感觉出来的，人物倾斜的方向就是风向。'
 description_zh: 本页是一件收录于东亚图像序列的木版画文献《大桥骤雨》，作者或署名为歌川广重，年代著录为1857。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '大桥骤雨 by the attributed maker (c. 1857) is a painting work in the Ukiyo-e tradition of East Asia. The image
-  opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件木版画样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, 大桥骤雨 (the attributed maker, 1857) serves as a painting example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1857 woodblock print: "Sudden Rain on the Bridge" - A sudden heavy rain broke out on Edo Bridge (today''s
+  Honbashi). Pedestrians ran and hid, and ships under the bridge turned sharply. The record is signed by Utagawa Hiroshige
+  (1797–1858) - an ukiyo-e artist in the late Edo period and the author of "One Hundred Famous Scenes of Edo" - there are
+  many prints and are collected by many museums. The frame is 36.6 × 24.4 cm. It is in the public domain.
+
+  Hiroshige never relies on lines when painting rain: he uses white space and gradient ink to press out the rain curtain,
+  and uses human postures and'
+why_here_zh: 《大桥骤雨》（歌川广重，1857）为东亚序列提供一件木版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 大桥骤雨 (歌川广重, 1857) adds a 木版画 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：大桥骤雨，歌川广重
+- 年代/地区：1857，东亚
+- 媒介/来源：木版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 大桥骤雨 — 歌川广重'
+- 'Date/region: 1857 — 东亚'
+- 'Medium/source: 木版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hiroshige,_Sudden_shower_over_Shin-%C5%8Chashi_bridge_and_Atake,_1857.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+purpose_en: Adds a 木版画 sample to the 东亚 sequence, dated 1857, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件木版画样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《大桥骤雨》](https://paint19c.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the East Asia sequence, 大桥骤雨 (the attributed maker, 1857
 
 ## English
 
-大桥骤雨 by the attributed maker (c. 1857) is a painting work in the Ukiyo-e tradition of East Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, 大桥骤雨 (the attributed maker, 1857) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1857 woodblock print: "Sudden Rain on the Bridge" - A sudden heavy rain broke out on Edo Bridge (today's Honbashi). Pedestrians ran and hid, and ships under the bridge turned sharply. The record is signed by Utagawa Hiroshige (1797–1858) - an ukiyo-e artist in the late Edo period and the author of "One Hundred Famous Scenes of Edo" - there are many prints and are collected by many museums. The frame is 36.6 × 24.4 cm. It is in the public domain.
+Hiroshige never relies on lines when painting rain: he uses white space and gradient ink to press out the rain curtain, and uses human postures and folded umbrellas to form a rhythm; the bridge is the hub of Edo water transportation, and showers are not only a daily occurrence of summer thunderstorms, but also a celestial drama. This painting, together with his earlier "Shoye Rainstorm", consists of a mountain and a bridge, and they perfectly form the "two faces of rain" - mountain rain comes from the sky, bridge rain comes from the river, and Hiroshige makes both types of rain become emotions.
+When looking at this painting, first look for the blank space: the rain streaks are empty, making the clouds darker and the people more anxious; then look at the angle of the umbrella being overturned by the wind and the diagonal line of the bridge - Hiroshige's rain is not painted, it is felt, and the direction in which the figure tilts is the direction of the wind.

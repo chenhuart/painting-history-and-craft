@@ -153,6 +153,18 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: '2011-11-04 21:13:10'
+  source_year: 2011
+  license: CC0
+  object_name: Fragments of Buddhist Wall Painting, Kyzil, Sinkiang, China, Central Asian art, 6th century - Nelson-Atkins
+    Museum of Art - DSC09161
+  description: Exhibit in the Nelson-Atkins Museum of Art, Kansas City, Missouri. This artwork is old enough so that it is
+    in the public domain, and the museum permitted photography without restriction. I took this photograph and release it
+    into the publi
 ---
 
 ## 中文

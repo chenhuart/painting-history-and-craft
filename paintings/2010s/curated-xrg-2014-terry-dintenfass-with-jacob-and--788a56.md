@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: CHILLYWILLY88
+  date_original: '2014-06-02 22:25:31'
+  source_year: 2014
+  license: CC BY-SA 3.0
+  object_name: Terry Dintenfass with Jacob and Gwendolyn Lawrence
+  description: Terry Dintenfass with Jacob and Gwendolyn Lawrence circa 1970
 ---
 
 ## 中文

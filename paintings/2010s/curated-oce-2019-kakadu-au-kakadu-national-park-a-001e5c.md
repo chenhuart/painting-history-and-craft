@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 31 October 2019, 12:00
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Kakadu (AU), Kakadu National Park, Anbangbang Rock Shelter -- 2019 -- 4103
+  description: Rock art at Anbangbang Rock Shelter in Kakadu National Park , Northern Territory , Australia As early as the
+    1930s, local communities and authorities were campaigning for environmental protection in the Northern Territory. In 1956,
+    the park
 ---
 
 ## 中文

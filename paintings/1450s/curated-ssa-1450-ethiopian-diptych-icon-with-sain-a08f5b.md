@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous ( Ethiopia ) Unknown author
+  date_original: early 15 th century date QS:P571,+1450-00-00T00:00:00Z/7
+  source_year: 1450
+  license: Public domain
+  object_name: Diptych Icon with Saint George, and Mary and the Infant Christ
+  description: This is an extremely well-preserved early example of a diptych (two-panel) icon designed for personal use.
+    The small size of the piece and its brightly painted interior would have enhanced the owner's sense of personal connection
+    to the sac
 ---
 
 ## 中文

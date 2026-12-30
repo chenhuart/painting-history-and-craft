@@ -145,6 +145,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ArchaiOptix
+  date_original: '2014-10-17 11:29:20'
+  source_year: 2014
+  license: CC BY-SA 4.0
+  object_name: Wall painting of spring landscape from Akrotiri (shrine D 2) – Athen NAM - 03
+  description: '- object type: wall painting (fresco) - description: landscape with rocks, lilies, swallows ... evoking springtime
+    - period / date: (Immerwahr 1990) late minoan IA (Hood 1978) possibly late minoan IA, ca. 1550 BC (traditional chronology)
+    - '
 ---
 
 ## 中文

@@ -95,13 +95,43 @@ note: '一幅约作于十一世纪末至十二世纪中叶（约1085–1145）�
 
   看这卷画，建议从虹桥看起：船桅与桥面形成的「交通阻塞」是全卷最戏剧的一幕；再看城门段的驴队与酒旗，市声的细节比情节更耐看。'
 description_zh: 本页是一件收录于中国图像序列的绢本设色文献《清明上河图》，作者或署名为张择端，年代著录为约1085–1145。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Along the River During the Qingming Festival (the attributed maker, c. 1100) is a colour on silk work from
-  China, placed within Northern Song genre painting and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为约1085–1145，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Along the River During the Qingming Festival (the attributed maker, 1100) serves as a
-  colour on silk example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: '"Along the River During the Qingming Festival" is a long scroll with colors on silk painted between the end
+  of the 11th century and the middle of the 12th century (approximately 1085-1145). It is 24.8 centimeters high and 528.7
+  centimeters long - nearly six meters long. It is the pinnacle of Chinese genre paintings. The record is signed by Zhang
+  Zeduan, and the history of painting in the Northern Song Dynasty records that he "especially worked on Zhouche, Shiqiao
+  and Guojing, forming a family of his own". Now in the collection of the Palace Museum, Beijing, public domain.
+
+  The whole volume can'
+why_here_zh: 《清明上河图》（张择端，约1085–1145）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Along the River During the Qingming Festival (张择端, 约1085–1145) adds a 绢本设色 sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：清明上河图，张择端
+- 年代/地区：约1085–1145，中国
+- 媒介/来源：绢本设色，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Along the River During the Qingming Festival — 张择端'
+- 'Date/region: 约1085–1145 — 中国'
+- 'Medium/source: 绢本设色 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_09.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 约1085–1145, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1085–1145，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《清明上河图》](https://pre19century.chenhua.net/paintings/1100s/zhang-zeduan-qingming-scroll-1100-9c843a38.jpg)
@@ -114,6 +144,6 @@ why_here_en: In the China sequence, Along the River During the Qingming Festival
 
 ## English
 
-Along the River During the Qingming Festival (the attributed maker, c. 1100) is a colour on silk work from China, placed within Northern Song genre painting and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, Along the River During the Qingming Festival (the attributed maker, 1100) serves as a colour on silk example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+"Along the River During the Qingming Festival" is a long scroll with colors on silk painted between the end of the 11th century and the middle of the 12th century (approximately 1085-1145). It is 24.8 centimeters high and 528.7 centimeters long - nearly six meters long. It is the pinnacle of Chinese genre paintings. The record is signed by Zhang Zeduan, and the history of painting in the Northern Song Dynasty records that he "especially worked on Zhouche, Shiqiao and Guojing, forming a family of his own". Now in the collection of the Palace Museum, Beijing, public domain.
+The whole volume can be divided into three sections: Spring atmosphere in the countryside, Hongqiao water transport, and Chengmen market. There are more than 800 characters, countless boats, vehicles, and livestock, from stalls to boatmen, all of whom have their own unique characteristics. Zhang Zeduan used the "boundary painting" technique to describe the architecture and the "line drawing" technique to describe the characters. There is no plot center in the whole volume, and the city itself is the protagonist - this is one of the earliest urban panoramic paintings in the history of world art. Later copies (such as the Qing Palace version and Qiu Ying's version) all have traces of their times, and the original is part of the collection of the "Chinese Painting" Museum of the Forbidden City. Public domain makes the full volume freely available for high-definition download.
+When looking at this painting, it is recommended to start from Hongqiao: the "traffic jam" formed by the ship's masts and the bridge deck is the most dramatic scene in the whole scroll; then look at the donkey team and wine flags at the city gate, the details of the city sounds are more interesting than the plot.

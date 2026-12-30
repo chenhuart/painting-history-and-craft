@@ -143,6 +143,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 'circa 1550 date QS:P571,+1550-00-00T00:00:00Z/9,P1480,Q5727902 –1295 B.C. Period: New Kingdom Dynasty: Dynasty
+    18 Reign:'
+  source_year: 1550
+  license: CC0
+  object_name: Fragment of wall painting from the Tomb of Sebekhotep
+  description: Wall painting, Tomb of Sebekhotep
 ---
 
 ## 中文

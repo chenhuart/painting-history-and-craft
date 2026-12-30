@@ -146,6 +146,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Master of Saint-Nicholas-des-Champs (fl. Venice, 1st half of 14th century)
+  date_original: 14 th century date QS:P571,+1350-00-00T00:00:00Z/7
+  source_year: 1350
+  license: Public domain
+  object_name: Master of Saint-Nicholas-des-Champs Christ before the Judges
+  description: Christ before the Judges. Oil on panel, gold ground, 15.4 by 15.7 cm.
 ---
 
 ## 中文

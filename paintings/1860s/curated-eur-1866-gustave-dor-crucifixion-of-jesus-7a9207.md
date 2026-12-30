@@ -145,6 +145,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Drawn by Gustave Doré , engraved by J. Gauchard Brunier . Scanned by Michael Gäbler with Epson Perfection 4490 Photo.
+  date_original: Sainte Bible 1866
+  source_year: 1866
+  license: Public domain
+  object_name: Gustave Doré - Crucifixion of Jesus
+  description: Wood engraving Crucifixion of Jesus 1866 by Gustave Doré .
 ---
 
 ## 中文

@@ -80,19 +80,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 到了 16 世纪，人们对长江下游三角洲历史名胜和风景名胜的游览，推动了图文并茂的游记书籍的出版。
-description_en: By the 1500s, visits to historic and scenic sites in the lower Yangzi delta stimulated an increase of printed illustrated travel books.
-note: |-
-  一套约 1588 年的绢本设色册页：《湖州十八景》，每开 26.4×28.4 厘米，共十八开。记录署名宋旭；现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin 购藏基金入藏，以 CC0 开放。
-  
+description_en: 'A set of circa 1588 silk album with color: "Eighteen Scenes of Huzhou", each page 26.4 x 28.4 cm, totaling
+  18 pages. Record signed Sung Xu; now in the collection of the Cleveland Museum of Art, acquired through the Severance and
+  Greta Millikin Acquisition Fund, open under CC0.
+
+  Source Note: By the 16th century, people''s visits to historical and scenic spots in the lower Yangtze River Delta promoted
+  the publication of illustrated travel books. The Eighteen Scenes of Huzhou is the product of this trend: eighteen sceneries
+  are collected in one volume, and each scene is made into a picture. This ty'
+note: '一套约 1588 年的绢本设色册页：《湖州十八景》，每开 26.4×28.4 厘米，共十八开。记录署名宋旭；现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin 购藏基金入藏，以 CC0 开放。
+
+
   源注著录：到了 16 世纪，人们对长江下游三角洲历史名胜和风景名胜的游览，推动了图文并茂的游记书籍的出版。湖州十八景正是这一风气的产物：一册收十八景，逐景成图，可观可游可题咏。此类图册把地理、文学与绘画合于一册，是晚明江南文化消费的典型。
-  
+
+
   看整套册页先数开数：十八景各有其图，图图独立又同属一册。再看绢地的设色——淡彩与墨线的配合是册页山水的常规；图册的观看方式与单开不同，它要求逐开翻阅，让景与景之间形成节奏。
-  
-  这类图册在十六世纪的江南多为定制或刊行：画家应藏家之请，把一处地方的名胜逐一收入册页。湖州十八景的每开尺寸一致，说明它是按统一规制绘制的成套作品——册页的规制感，本身就是「景」的秩序。
-note_en: 'By the 1500s, visits to historic and scenic sites in the lower Yangzi delta stimulated an increase of printed illustrated travel books.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  这类图册在十六世纪的江南多为定制或刊行：画家应藏家之请，把一处地方的名胜逐一收入册页。湖州十八景的每开尺寸一致，说明它是按统一规制绘制的成套作品——册页的规制感，本身就是「景」的秩序。'
+note_en: 'By the 1500s, visits to historic and scenic sites in the lower Yangzi delta stimulated an increase of printed illustrated
+  travel books.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1588，Eighteen Views of Huzhou，宋旭，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +130,37 @@ images:
   width: 1600
   height: 775
   sha256: e5ff4f6be38cdcb6d96c9c17f29d9a05ea155264f2cc122e812d98dd9d5d2b44
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：湖州十八景，宋旭
+- 年代/地区：c. 1588，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Eighteen Views of Huzhou — Song Xu'
+- 'Date/region: c. 1588 — 中国'
+- 'Medium/source: Album of eighteen leaves; — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1998.78
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《湖州十八景》（宋旭，c. 1588）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Eighteen Views of Huzhou (Song Xu, c. 1588) adds a Album of eighteen leaves; ink  sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Album of eighteen leaves; ink and color on silk sample to the 中国 sequence, dated c. 1588, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1588，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![湖州十八景，绢本设色，c. 1588](https://pre19century.chenhua.net/paintings/1580s/eighteen-views-of-huzhou-1583-7a01860d.jpg)
@@ -131,3 +172,10 @@ images:
 看整套册页先数开数：十八景各有其图，图图独立又同属一册。再看绢地的设色——淡彩与墨线的配合是册页山水的常规；图册的观看方式与单开不同，它要求逐开翻阅，让景与景之间形成节奏。
 
 这类图册在十六世纪的江南多为定制或刊行：画家应藏家之请，把一处地方的名胜逐一收入册页。湖州十八景的每开尺寸一致，说明它是按统一规制绘制的成套作品——册页的规制感，本身就是「景」的秩序。
+
+## English
+
+A set of circa 1588 silk album with color: "Eighteen Scenes of Huzhou", each page 26.4 x 28.4 cm, totaling 18 pages. Record signed Sung Xu; now in the collection of the Cleveland Museum of Art, acquired through the Severance and Greta Millikin Acquisition Fund, open under CC0.
+Source Note: By the 16th century, people's visits to historical and scenic spots in the lower Yangtze River Delta promoted the publication of illustrated travel books. The Eighteen Scenes of Huzhou is the product of this trend: eighteen sceneries are collected in one volume, and each scene is made into a picture. This type of album combines geography, literature and painting into one volume and is a typical example of cultural consumption in Jiangnan in the late Ming Dynasty.
+When looking at the entire set of album pages, start by counting them: each of the eighteen scenes has its own picture, and the pictures are independent but belong to the same volume. Let's look at the coloring of the silk ground - the combination of light colors and ink lines is the norm for landscapes in the album; the viewing method of the album is different from that of opening the album individually. It requires opening it one by one to create a rhythm between the scenes.
+This kind of album was mostly customized or published in Jiangnan in the 16th century: at the request of the collector, the painter included the scenic spots in a place one by one in the album. The size of each page of the Eighteen Scenes of Huzhou is the same, indicating that it is a complete set of works drawn according to unified regulations - the sense of regulation of the album itself is the order of "scenery".

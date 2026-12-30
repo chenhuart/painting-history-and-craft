@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 1753 date QS:P571,+1753-00-00T00:00:00Z/9
+  source_year: 1753
+  license: Public domain
+  object_name: Emperor Qianlong as a hermit
+  description: ''
 ---
 
 ## 中文

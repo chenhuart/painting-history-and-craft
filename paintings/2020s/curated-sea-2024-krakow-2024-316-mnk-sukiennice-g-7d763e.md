@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Scotch Mist
+  date_original: '2024-11-27 15:54:42'
+  source_year: 2024
+  license: Public domain
+  object_name: Krakow 2024 316 MNK Sukiennice Gallery - Evening Prayer
+  description: ''' Evening Prayer of a Farmer'' framed painting (1865) by Polish romantic artist Artur Grottger (1837–1867).
+    National Museum Sukiennice Gallery of 19th-Century Polish Art in Kraków. Kraków is the second-largest and one of the oldest
+    cities in'
 ---
 
 ## 中文

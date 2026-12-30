@@ -153,6 +153,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: '2015-10-06 12:28:56'
+  source_year: 2015
+  license: Public domain
+  object_name: Ottoman official, Turkey, Istanbul, c. 1650, ink, watercolour, gold on paper - Aga Khan Museum - Toronto, Canada
+    - DSC06822
+  description: Exhibit in the Aga Khan Museum - Toronto, Canada. This work is old enough so that it is in the public domain.
+    Photography was permitted in the museum without restriction.
 ---
 
 ## 中文

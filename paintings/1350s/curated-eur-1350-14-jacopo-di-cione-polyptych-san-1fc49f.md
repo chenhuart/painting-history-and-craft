@@ -146,6 +146,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jacopo di Cione
+  date_original: between circa 1370 and circa 1371 date QS:P571,+1370-00-00T00:00:00Z/8,P1319,+1370-00-00T00:00:00Z/9,P1326,+1371-00-00T0
+  source_year: 1370
+  license: Public domain
+  object_name: 14 Jacopo di Cione Polyptych San Pier Maggiore, detail of predella. 1370-71 Museum of Art, Rhode Island
+  description: ''
 ---
 
 ## 中文

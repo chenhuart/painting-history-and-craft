@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: J.ébey
+  date_original: '2017-12-25 13:59:53'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Pictogramas mosquera
+  description: Pictograms drawn by the Muisca people possibly between IV & XVI, despite being covered by black aerosol, you
+    can still see their shapes and symbols
 ---
 
 ## 中文

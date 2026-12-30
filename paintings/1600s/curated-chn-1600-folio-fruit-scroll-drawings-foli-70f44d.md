@@ -147,6 +147,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Auckland Museum Collections from Auckland, Aotearoa New Zealand
+  date_original: 2017-01-04 12:31
+  source_year: 2017
+  license: CC BY 2.0
+  object_name: Folio, Fruit (Scroll; Drawings; Folio) (48708705353)
+  description: 'Folio, oriental fruit red silk folio with green ties containing paintings of fruit; inscribed on inside cover
+    in black ink: Amy Clark / from Charles July 1889; some paintings are labelled on opposing page in pencil Part of the Applied
+    Arts '
 ---
 
 ## 中文

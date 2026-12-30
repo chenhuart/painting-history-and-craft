@@ -143,6 +143,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Patwiley56
+  date_original: '2019-10-25 12:12:20'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: 20191025 121220 Pat and Debbie Wiley donating a original Frida Kahlo painting in Playa de Carmen
+  description: Frida Kahlo Painting being donated by the Wiley family
 ---
 
 ## 中文

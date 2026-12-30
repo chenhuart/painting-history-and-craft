@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅佚名男子的肖像画中，细致地描绘了一把细剑，这种剑通常与便装搭配，用于决斗。
-description_en: This portrait of an unknown man includes a detailed representation of a rapier, a sword worn with civilian dress and used in duels.
-note: |-
-  一幅巴洛克早期的肖像油画：《男子肖像》，画心九七.八×七二.二厘米，装框后一二五×九十九点五厘米。记录署名 Tanzio da Varallo（丹齐奥·达·瓦拉洛），年代标为约 1620 年，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金购置，以 CC0 开放。
-  
+description_en: 'An early Baroque portrait oil painting: "Portrait of a Man", the center of the painting is 97.8 × 72.2 cm,
+  and the framed size is 125 × 99.5 cm. Record signed Tanzio da Varallo, dated circa 1620, now in the collection of the Cleveland
+  Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open under CC0.
+
+  The source description gives a key prop: a rapier, which is often worn with casual clothing and used in duels, is detailed
+  in the painting. In seventeenth-century portraits, the personal belongings almost always indicate status and position: casual
+  clothes and a rapier point to the'
+note: '一幅巴洛克早期的肖像油画：《男子肖像》，画心九七.八×七二.二厘米，装框后一二五×九十九点五厘米。记录署名 Tanzio da Varallo（丹齐奥·达·瓦拉洛），年代标为约 1620 年，现藏克利夫兰艺术博物馆，经 Leonard
+  C. Hanna Jr. 基金购置，以 CC0 开放。
+
+
   源著录给了一件关键道具：画中一把细剑被细致描绘，这种剑通常与便装搭配、用于决斗。十七世纪的肖像画里，随身之物几乎总是身份与立场的说明：便装加细剑，指向的是宫廷以外的绅士形象——骑马、佩剑、能赴约决斗。丹齐奥·达·瓦拉洛是伦巴第的画家，长期在瓦拉洛的圣山教堂工作，笔法粗豪、明暗对比强，与米兰与热那亚的肖像趣味并不同一路；这幅佚名男子的像因此带着北方山地的硬度。
-  
-  看这幅画先量一量那把剑在画面里的比例：它被画得比一般佩饰更清楚。肖像里被放大的物件，往往是画中人最想被记住的那一部分。
-note_en: 'This portrait of an unknown man includes a detailed representation of a rapier, a sword worn with civilian dress and used in duels.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅画先量一量那把剑在画面里的比例：它被画得比一般佩饰更清楚。肖像里被放大的物件，往往是画中人最想被记住的那一部分。'
+note_en: 'This portrait of an unknown man includes a detailed representation of a rapier, a sword worn with civilian dress
+  and used in duels.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1620，Portrait of a Man，Tanzio da Varallo，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1199
   height: 1600
   sha256: 87486fba9ae0b12c07d599a1e841dd0d75e03253e87acf5919de72a0ff4d61b2
+story_routes:
+- material
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：男子肖像，Tanzio da Varallo
+- 年代/地区：c. 1620，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Man — Tanzio da Varallo'
+- 'Date/region: c. 1620 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1985.143
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《男子肖像》（Tanzio da Varallo，c. 1620）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Man (Tanzio da Varallo, c. 1620) adds a oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1620, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1620，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![男子肖像，油画，c. 1620](https://pre19century.chenhua.net/paintings/1610s/portrait-of-a-man-1615-d6079e6b.jpg)
@@ -127,3 +167,9 @@ images:
 源著录给了一件关键道具：画中一把细剑被细致描绘，这种剑通常与便装搭配、用于决斗。十七世纪的肖像画里，随身之物几乎总是身份与立场的说明：便装加细剑，指向的是宫廷以外的绅士形象——骑马、佩剑、能赴约决斗。丹齐奥·达·瓦拉洛是伦巴第的画家，长期在瓦拉洛的圣山教堂工作，笔法粗豪、明暗对比强，与米兰与热那亚的肖像趣味并不同一路；这幅佚名男子的像因此带着北方山地的硬度。
 
 看这幅画先量一量那把剑在画面里的比例：它被画得比一般佩饰更清楚。肖像里被放大的物件，往往是画中人最想被记住的那一部分。
+
+## English
+
+An early Baroque portrait oil painting: "Portrait of a Man", the center of the painting is 97.8 × 72.2 cm, and the framed size is 125 × 99.5 cm. Record signed Tanzio da Varallo, dated circa 1620, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open under CC0.
+The source description gives a key prop: a rapier, which is often worn with casual clothing and used in duels, is detailed in the painting. In seventeenth-century portraits, the personal belongings almost always indicate status and position: casual clothes and a rapier point to the image of a gentleman outside the court - riding a horse, wearing a sword, and being able to attend duels. Danzio da Varallo was a Lombard painter who worked at the Church of the Holy Mountain in Varallo for a long time. His brushwork is rough and the contrast between light and dark is different from the portraits in Milan and Genoa. Therefore, this portrait of an unknown man has the hardness of the northern mountains.
+When looking at this painting, first measure the proportions of the sword in the painting: it is drawn more clearly than ordinary ornaments. The enlarged objects in the portrait are often the parts of the person in the painting that most want to be remembered.

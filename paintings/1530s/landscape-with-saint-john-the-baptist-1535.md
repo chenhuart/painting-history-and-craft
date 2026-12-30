@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画是所谓“世界风景画”的一个范例，这个术语由艺术史学家创造，用于描述一种具有广阔全景的北方风景画。
-description_en: This picture is an example of the so-called world landscape, a term coined by art historians to characterize a type of Northern landscape painting with a vast panorama and a narrat
-note: |-
-  一幅约 1540 年的木板油画：《风景与施洗约翰》。画心 30.5×42.3 厘米（含框 43.2×54.9 厘米），记录署名弗拉芒画家赫里·梅特·德·布雷斯（Herri met de Bles），现藏克利夫兰艺术博物馆，经 Andrew R. and Martha Holden Jennings 基金入藏，CC0 开放。
-  
+description_en: 'An oil on wood panel, circa 1540: Landscape with John the Baptist. Center 30.5 × 42.3 cm (with frame 43.2
+  × 54.9 cm), signed by the Flemish painter Herri met de Bles, now in the collection of the Cleveland Museum of Art, through
+  the Andrew R. and Martha Holden Jennings Fund, open to CC0.
+
+  Source Note: This painting is an example of so-called "world landscape painting" - a term coined by art historians to describe
+  northern landscapes with vast panoramas. Flemish painting in the 16th century liberated landscapes from the background:
+  Bresse was the representative of this type of panoramic landscap'
+note: '一幅约 1540 年的木板油画：《风景与施洗约翰》。画心 30.5×42.3 厘米（含框 43.2×54.9 厘米），记录署名弗拉芒画家赫里·梅特·德·布雷斯（Herri met de Bles），现藏克利夫兰艺术博物馆，经 Andrew
+  R. and Martha Holden Jennings 基金入藏，CC0 开放。
+
+
   源注著录：这幅画是所谓「世界风景画」的一个范例——这个术语由艺术史学家提出，用于描述具有广阔全景的北方风景画。十六世纪的弗拉芒画坛把风景从背景里解放出来：布雷斯是这类全景山水的代表，画面层层退远，人物极小，天空占去大半。施洗约翰在此不是主角：他持杖立于荒野或水边，是风景中的记号，人物与风景的比例说明画家真正的主题是大地的纵深。
-  
-  看这幅画先数景深：从近景到远山共几层——「世界风景」的层次就是一步一步退出去的；再找约翰的小小身影，他是你确认空间尺度的锚点。
-note_en: 'This picture is an example of the so-called world landscape, a term coined by art historians to characterize a type of Northern landscape painting with a vast panorama and a narrat
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这幅画先数景深：从近景到远山共几层——「世界风景」的层次就是一步一步退出去的；再找约翰的小小身影，他是你确认空间尺度的锚点。'
+note_en: 'This picture is an example of the so-called world landscape, a term coined by art historians to characterize a type
+  of Northern landscape painting with a vast panorama and a narrat
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1540，Landscape with Saint John the Baptist，Herri met de Bles，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1600
   height: 1307
   sha256: a4aa36170537bf57151fb732bfd0148e1b02be49245e652098cf85f3cfc8b37b
+story_routes:
+- continuous-narrative
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：风景与施洗约翰，Herri met de Bles
+- 年代/地区：c. 1540，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Landscape with Saint John the Baptist — Herri met de Bles'
+- 'Date/region: c. 1540 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1967.20
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《风景与施洗约翰》（Herri met de Bles，c. 1540）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Landscape with Saint John the Baptist (Herri met de Bles, c. 1540) adds a oil on wood sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1540, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![风景与施洗约翰，木板油画，c. 1540](https://pre19century.chenhua.net/paintings/1530s/landscape-with-saint-john-the-baptist-1535-747a748e.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录：这幅画是所谓「世界风景画」的一个范例——这个术语由艺术史学家提出，用于描述具有广阔全景的北方风景画。十六世纪的弗拉芒画坛把风景从背景里解放出来：布雷斯是这类全景山水的代表，画面层层退远，人物极小，天空占去大半。施洗约翰在此不是主角：他持杖立于荒野或水边，是风景中的记号，人物与风景的比例说明画家真正的主题是大地的纵深。
 
 看这幅画先数景深：从近景到远山共几层——「世界风景」的层次就是一步一步退出去的；再找约翰的小小身影，他是你确认空间尺度的锚点。
+
+## English
+
+An oil on wood panel, circa 1540: Landscape with John the Baptist. Center 30.5 × 42.3 cm (with frame 43.2 × 54.9 cm), signed by the Flemish painter Herri met de Bles, now in the collection of the Cleveland Museum of Art, through the Andrew R. and Martha Holden Jennings Fund, open to CC0.
+Source Note: This painting is an example of so-called "world landscape painting" - a term coined by art historians to describe northern landscapes with vast panoramas. Flemish painting in the 16th century liberated landscapes from the background: Bresse was the representative of this type of panoramic landscape, with the scenes receding layer by layer, the figures extremely small, and the sky taking up most of it. John the Baptist is not the protagonist here: he stands with a staff in the wilderness or by the water, and is a sign in the landscape. The proportions of the figure and the landscape indicate that the real subject of the painter is the depth of the earth.
+When looking at this painting, first count the depth of field: there are several levels from the close-up to the distant mountains - the levels of "world scenery" are exiting step by step; then look for John's small figure, he is your anchor point to confirm the spatial scale.

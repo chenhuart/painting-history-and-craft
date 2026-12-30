@@ -65,8 +65,13 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 description_zh: 古埃及底比斯内巴蒙墓室壁画残片《沼泽捕禽图》，约前 1350 年。
-description_en: Wall-painting fragment from the Tomb of Nebamun, Thebes, showing fowling in the marshes, c. 1350
-  BCE.
+description_en: 'This fragment comes from the tomb of Nebamun in Thebes and was painted around 1350 BC. The owner of the tomb,
+  Nebamun, stood on a small boat, holding a curved wooden staff, hunting water birds in the papyrus bushes; there were cats,
+  fish and lotus flowers beside the boat, and the surroundings were filled with images.
+
+  The murals in ancient Egyptian tombs do not pursue instant reality, but present an idealized swamp hunt to the viewer: the
+  bodies of the characters are spliced ​​according to the symbols on the front and side, the sizes are arranged according
+  to their identities, and the animals a'
 note: '这幅残片来自底比斯的内巴蒙墓室，约作于公元前 1350 年。墓主人内巴蒙站在小船上，举着弯曲的木杖，在纸莎草丛中捕猎水鸟；船边有猫、鱼与莲花，四周填满图像。
 
 
@@ -74,6 +79,37 @@ note: '这幅残片来自底比斯的内巴蒙墓室，约作于公元前 1350 �
 
 
   看这张画时，不妨先看伸出的手和飞起的鸟，再看密集的纸莎草与花纹：图像把动作、身份与来世愿望压在同一面墙上，成为古埃及绘画最成熟的样本之一。'
+story_routes:
+- mountains-landscape
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：内巴蒙沼泽捕禽图，古埃及新王国无名画师（摄影：SpeakingArch）
+- 年代/地区：约前 1350，西亚·北非
+- 媒介/来源：灰泥壁画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fowling in the Marshes — Anonymous New Kingdom Egyptian pain'
+- 'Date/region: 约前 1350 — 西亚·北非'
+- 'Medium/source: Wall painting on plaster — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AFowling_in_the_marshes%2C_fragment_of_wall_painting_from_the_Tomb_of_Nebamun%2C_1350_BCE%2C_18th_Dynasty._Thebes%2C_Upper_Egypt%2C_British_Museum%2C_London.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+related:
+- curated-wana-1130-mummy-portrait-man-with-balteus--22fe2b
+- curated-wana-1130-mummy-portrait-woman-with-antoni-aa839c
+- curated-wana-1163-karim-khan-zand-with-ottoman-amb-006396
+why_here_zh: 《内巴蒙沼泽捕禽图》（古埃及新王国无名画师（摄影：SpeakingArch），约前 1350）为西亚·北非序列提供一件灰泥壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fowling in the Marshes (Anonymous New Kingdom Egyptian pain, 约前 1350) adds a Wall painting on plaster sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Wall painting on plaster sample to the 西亚·北非 sequence, dated 约前 1350, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件灰泥壁画样本，年代著录为约前 1350，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ## 中文
@@ -85,3 +121,9 @@ note: '这幅残片来自底比斯的内巴蒙墓室，约作于公元前 1350 �
 古埃及墓室壁画不追求瞬间的真实，而把一场理想化的沼泽捕猎展示给观者：人物的身体按正面与侧面的符号拼接，大小按身份安排，动植物则被描绘得格外精确。沼泽在这里既是丰饶的庄园，也是重获新生的神圣场域。
 
 看这张画时，不妨先看伸出的手和飞起的鸟，再看密集的纸莎草与花纹：图像把动作、身份与来世愿望压在同一面墙上，成为古埃及绘画最成熟的样本之一。
+
+## English
+
+This fragment comes from the tomb of Nebamun in Thebes and was painted around 1350 BC. The owner of the tomb, Nebamun, stood on a small boat, holding a curved wooden staff, hunting water birds in the papyrus bushes; there were cats, fish and lotus flowers beside the boat, and the surroundings were filled with images.
+The murals in ancient Egyptian tombs do not pursue instant reality, but present an idealized swamp hunt to the viewer: the bodies of the characters are spliced ​​according to the symbols on the front and side, the sizes are arranged according to their identities, and the animals and plants are depicted with particular precision. Here the swamp is both a fertile estate and a sacred site of rebirth.
+When looking at this painting, you might as well look at the outstretched hands and flying birds first, and then look at the dense papyrus and patterns: the image presses action, identity and afterlife wishes on the same wall, becoming one of the most mature examples of ancient Egyptian painting.

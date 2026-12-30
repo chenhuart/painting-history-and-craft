@@ -85,12 +85,43 @@ note: '一幅1876年的布面油画：《煎饼磨坊的舞会》——蒙马特
 
   看这幅画先找光斑：太阳透过树叶滤成碎点，裙子、面孔与地面都被穿透；再看前景交谈的两人——对话被画成色彩的交换，声音不在画里，光的节奏就是节奏。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《煎饼磨坊的舞会》，作者或署名为皮埃尔-奥古斯特·雷诺阿，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 煎饼磨坊的舞会 (the attributed maker, c. 1876) is a painting work from Europe, placed within Impressionism and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 煎饼磨坊的舞会 (the attributed maker, 1876) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1876: "The Ball at the Moulin de la Pancake" - At an open-air dance in Montmartre,
+  the sun casts light through the leaves, and people danced and talked in the light. Recorded signed by Pierre-Auguste Renoir
+  (1841–1919) - French Impressionist painter, famous for his dance and bathing themes - now in the Musée d''Orsay, Paris,
+  131 x 175 cm, public domain.
+
+  Renoir painted this painting in 1876, which is the pinnacle of Impressionist social scene painting: the light spot is the
+  protagonist rather than the supporting role, and the characters are rubbed into the air by t'
+why_here_zh: 《煎饼磨坊的舞会》（皮埃尔-奥古斯特·雷诺阿，1876）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 煎饼磨坊的舞会 (皮埃尔-奥古斯特·雷诺阿, 1876) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：煎饼磨坊的舞会，皮埃尔-奥古斯特·雷诺阿
+- 年代/地区：1876，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 煎饼磨坊的舞会 — 皮埃尔-奥古斯特·雷诺阿'
+- 'Date/region: 1876 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ARenoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1876, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《煎饼磨坊的舞会》](https://paint19c.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 煎饼磨坊的舞会 (the attributed maker
 
 ## English
 
-煎饼磨坊的舞会 (the attributed maker, c. 1876) is a painting work from Europe, placed within Impressionism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 煎饼磨坊的舞会 (the attributed maker, 1876) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1876: "The Ball at the Moulin de la Pancake" - At an open-air dance in Montmartre, the sun casts light through the leaves, and people danced and talked in the light. Recorded signed by Pierre-Auguste Renoir (1841–1919) - French Impressionist painter, famous for his dance and bathing themes - now in the Musée d'Orsay, Paris, 131 x 175 cm, public domain.
+Renoir painted this painting in 1876, which is the pinnacle of Impressionist social scene painting: the light spot is the protagonist rather than the supporting role, and the characters are rubbed into the air by the light; the joy of the ball and the mottled tree shadows amplify each other, and even the skirt becomes a container of light. This painting and Monet's station series of the same year exactly constitute two faces of "modern life": on one side is the smoke of industry, on the other side is the light on the hills. The core urban experience of Impressionism is contained in it.
+When looking at this painting, first look for spots of light: the sun filters through the leaves into tiny dots, and the skirt, face and ground are all penetrated; then look at the two people talking in the foreground - the dialogue is painted as an exchange of colors, the sound is not in the painting, and the rhythm of light is the rhythm.

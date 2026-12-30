@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在这幅圣家像中，若瑟和玛利亚俯身欣赏圣婴，一位牧羊人倚在拐杖上注视着他们。
-description_en: In this image of the Holy Family, Joseph and Mary lean in to admire the Christ Child while a shepherd looks on, leaning on his staff.
-note: |-
-  一幅约 1520 年代早期的油画：《圣家与牧羊人》。未装裱 38.7×32 厘米，记录署名费拉腊画家巴蒂斯塔·多西（Battista Dossi），现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden 基金入藏，CC0 开放。
-  
+description_en: 'An oil painting from around the early 1520s: The Holy Family and the Shepherds. Unmounted, 38.7 × 32 cm.
+  Signed to the Ferrara painter Battista Dossi. Now in the collection of the Cleveland Museum of Art, through the Delia E.
+  Holden and L. E. Holden Fund, open to CC0.
+
+  The source notes record the scene: Joseph and Mary bent over to admire the Holy Child, while a shepherd leaned on his crutch
+  and watched them. The Holy Family portrait with "shepherds present" connects the sacred event to human life: the shepherds
+  were the first to hear the news when Jesus was born, and their presence in the pain'
+note: '一幅约 1520 年代早期的油画：《圣家与牧羊人》。未装裱 38.7×32 厘米，记录署名费拉腊画家巴蒂斯塔·多西（Battista Dossi），现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden
+  基金入藏，CC0 开放。
+
+
   源注著录了画面：若瑟和玛利亚俯身欣赏圣婴，一位牧羊人倚在拐杖上注视着他们。「牧羊人在场」的圣家像把神圣事件接上了人间生计：牧羊人是耶稣降生时最先听见消息的人，出现在画里等于替观者作证。多西是费拉拉画家里多维奇之弟，画面常带尼德兰油画的影响：光线柔和、远景开阔，田野与城镇的远景在圣家题材里承担「世界」的隐喻。此件尺幅不大，适合陈设而非祭坛。
-  
-  看这幅画先找牧羊人的视线：他与圣母的目光在圣婴身上交汇——三代人的视线交于一点，就是全家福的画法；再看远景，费拉拉的平原在画里占了多大。
-note_en: 'In this image of the Holy Family, Joseph and Mary lean in to admire the Christ Child while a shepherd looks on, leaning on his staff.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这幅画先找牧羊人的视线：他与圣母的目光在圣婴身上交汇——三代人的视线交于一点，就是全家福的画法；再看远景，费拉拉的平原在画里占了多大。'
+note_en: 'In this image of the Holy Family, Joseph and Mary lean in to admire the Christ Child while a shepherd looks on,
+  leaning on his staff.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: early 1520s，Holy Family with a Shepherd，Battista Dossi，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1352
   height: 1600
   sha256: ddee5fe113b8e8c514a397468f902614549d4a5f99014fc1609619aaf07067fb
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣家与牧羊人，Battista Dossi
+- 年代/地区：early 1520s，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Holy Family with a Shepherd — Battista Dossi'
+- 'Date/region: early 1520s — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1949.185
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣家与牧羊人》（Battista Dossi，early 1520s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Holy Family with a Shepherd (Battista Dossi, early 1520s) adds a oil on canvas sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated early 1520s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为early 1520s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣家与牧羊人，油画，early 1520s](https://pre19century.chenhua.net/paintings/1520s/holy-family-with-a-shepherd-1520-131aa1ce.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录了画面：若瑟和玛利亚俯身欣赏圣婴，一位牧羊人倚在拐杖上注视着他们。「牧羊人在场」的圣家像把神圣事件接上了人间生计：牧羊人是耶稣降生时最先听见消息的人，出现在画里等于替观者作证。多西是费拉拉画家里多维奇之弟，画面常带尼德兰油画的影响：光线柔和、远景开阔，田野与城镇的远景在圣家题材里承担「世界」的隐喻。此件尺幅不大，适合陈设而非祭坛。
 
 看这幅画先找牧羊人的视线：他与圣母的目光在圣婴身上交汇——三代人的视线交于一点，就是全家福的画法；再看远景，费拉拉的平原在画里占了多大。
+
+## English
+
+An oil painting from around the early 1520s: The Holy Family and the Shepherds. Unmounted, 38.7 × 32 cm. Signed to the Ferrara painter Battista Dossi. Now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden Fund, open to CC0.
+The source notes record the scene: Joseph and Mary bent over to admire the Holy Child, while a shepherd leaned on his crutch and watched them. The Holy Family portrait with "shepherds present" connects the sacred event to human life: the shepherds were the first to hear the news when Jesus was born, and their presence in the painting is equivalent to testifying for the viewer. Dosi is the brother of the Ferrara painter Ridovich. His paintings often bear the influence of Dutch oil paintings: the light is soft and the vistas are broad. The vistas of fields and towns serve as metaphors for the "world" in the Holy Family theme. The small size of this piece makes it suitable for display rather than for an altar.
+When looking at this painting, first look for the shepherd’s gaze: his and the Virgin’s gazes intersect on the Holy Child – the gazes of three generations meet at one point, which is how a family portrait is painted; then look at the distant view, how much the plain of Ferrara occupies the painting.

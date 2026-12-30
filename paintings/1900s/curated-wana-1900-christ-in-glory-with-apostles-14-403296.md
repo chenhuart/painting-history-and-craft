@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Constantinople master
+  date_original: mid 14th century
+  source_year: null
+  license: Public domain
+  object_name: Christ in glory with apostles (14th c., Constantinople)
+  description: 'Ο Χριστός εν δόξη και οι δώδεκα Απόστολοι μέσα 14ου αιώνα, 78x96εκ. άγνωστος ζωγράφος από την Κωνσταντινούπολη
+    "Εδόθη μοι πάσα εξουσία εν ουρανώ και επί της γης. Πορευθέντες μαθητεύσατε πάντα τα έθνη (Ματθ. 28, 18-19): κείμενο στο
+    ευαγγέλιο'
 ---
 
 ## 中文

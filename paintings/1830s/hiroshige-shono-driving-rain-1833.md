@@ -87,13 +87,43 @@ note: '一幅1833年的彩色木版画：《庄野骤雨》，东海道途中庄
 
   看这幅画先找雨：广重的雨是「画出来的空白」——雨丝处反而留白，衬得云更黑；再看旅人弯腰的方向，雨从哪边来，人物的动势就往哪边倒。'
 description_zh: 本页是一件收录于东亚图像序列的版画（彩色木刻）文献《庄野骤雨》，作者或署名为歌川广重，年代著录为1833。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1833 by the attributed maker, Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō
-  belongs to the visual tradition of East Asia and is rendered in painting. It can be read as a landscape image within Ukiyo-e:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件版画（彩色木刻）样本，年代著录为1833，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (the attributed maker,
-  1833) serves as a painting example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: '1833, Japan Tokaido. Prints by Utagawa Hiroshige, now in the collection of the Cleveland Museum of Art. This
+  is a printmaking work, with lines and impressions recording the path along which the image was copied.
+
+  A color woodblock print from 1833: "Shoye Shower", a sudden rain shower at Shono Station on the Tokaido Road. The record
+  is signed by Utagawa Hiroshige (1797–1858) - an ukiyo-e artist of the late Edo period, famous for his famous paintings and
+  rain scene series - now in the collection of the Cleveland Museum of Art, the painting is 38 × 25.4 cm, open to CC0 1.0.
+  The source station desc'
+why_here_zh: 《庄野骤雨》（歌川广重，1833）为东亚序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (歌川广重, 1833) adds a 版画（彩色木刻） sample to the 东亚
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：庄野骤雨，歌川广重
+- 年代/地区：1833，东亚
+- 媒介/来源：版画（彩色木刻），Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Driving Rain at Shōno, from Fifty-Three Stations o — 歌川广重'
+- 'Date/region: 1833 — 东亚'
+- 'Medium/source: 版画（彩色木刻） — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1948.306
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+purpose_en: Adds a 版画（彩色木刻） sample to the 东亚 sequence, dated 1833, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件版画（彩色木刻）样本，年代著录为1833，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 1833，日本 东海道。歌川广重的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。
@@ -106,6 +136,7 @@ why_here_en: In the East Asia sequence, Driving Rain at Shōno, from Fifty-Three
 
 ## English
 
-Created around 1833 by the attributed maker, Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō belongs to the visual tradition of East Asia and is rendered in painting. It can be read as a landscape image within Ukiyo-e: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (the attributed maker, 1833) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+1833, Japan Tokaido. Prints by Utagawa Hiroshige, now in the collection of the Cleveland Museum of Art. This is a printmaking work, with lines and impressions recording the path along which the image was copied.
+A color woodblock print from 1833: "Shoye Shower", a sudden rain shower at Shono Station on the Tokaido Road. The record is signed by Utagawa Hiroshige (1797–1858) - an ukiyo-e artist of the late Edo period, famous for his famous paintings and rain scene series - now in the collection of the Cleveland Museum of Art, the painting is 38 × 25.4 cm, open to CC0 1.0. The source station description does not include detailed descriptions of the scenes, and the scenes are described in a condensed manner according to the series convention.
+Hiroshige inherited Utagawa Toyokuni's studies, and the "Fifty-three Tokaido Road" series pushed him to the top: Shono was in Toe (today's Shizuoka Prefecture), which was the tenth station on the Tokaido Road. The mountainous road was rainy, and travelers often encountered showers in front of the station. When he painted rain, he did not use line drawings, but pressed out the "rain feet" with light ink and blank space. The tilted postures of pedestrians and loads and the low hanging clouds together constitute the atmosphere; this set of post road prints is the background of his "poetic landscape".
+When looking at this painting, first look for the rain: Hiroshige's rain is a "painted blank" - the rain streaks are left blank, making the clouds darker; then look at the direction in which the traveler is bending. Whichever way the rain comes from, the movement of the characters will fall in that direction.

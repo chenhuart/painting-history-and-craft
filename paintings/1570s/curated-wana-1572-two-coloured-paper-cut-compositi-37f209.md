@@ -144,6 +144,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: 1572-1573
+  source_year: 1572
+  license: Public domain
+  object_name: Two coloured paper-cut compositions with complementary paintings, page from the Sultan Murad III album
+  description: Two coloured paper-cut compositions with complementary paintings, page from the Sultan Murad III album. Possibly
+    by Fakhri Bursavi. Istanbul, 1572-73. Austrian National Library Cod. mixt, 313 f. 12b
 ---
 
 ## 中文

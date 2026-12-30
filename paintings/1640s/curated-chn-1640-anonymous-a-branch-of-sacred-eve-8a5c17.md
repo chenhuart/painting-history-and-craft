@@ -153,6 +153,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: anonymous
+  date_original: between 1640 and 1660 date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1640-00-00T00:00:00Z/9,P1326,+1660-00-00T00:00:00Z/9
+  source_year: 1640
+  license: Public domain
+  object_name: '“A Branch of Sacred Evergreen” (Sakaki), from the Phantom Genji Scrolls (Maboroshi no Genji monogatari emaki)
+    title QS:P1476,en:"“A Branch of Sacred Evergreen” '
+  description: ''
 ---
 
 ## 中文

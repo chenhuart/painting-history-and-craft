@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ed88
+  date_original: 3 May 2006 (according to Exif data)
+  source_year: 2006
+  license: CC BY-SA 3.0
+  object_name: Czerwinsk9
+  description: Romanesque church in Czerwińsk nad Wisłą.
 ---
 
 ## 中文

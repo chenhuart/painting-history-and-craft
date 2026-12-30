@@ -80,16 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在较低的斜坡上，三个人兴奋地看着瀑布下翻涌的波浪和飞溅的泡沫。
-description_en: Three figures on the lower slope excitedly watch the waves and foam rising beneath the waterfall.
-note: |-
-  一幅约1700年代的中国纸本水墨山水立轴：《仿荆浩、关仝山水图》，画心91×40.9厘米，装裱后通高约226.7厘米。记录署名李世倬，克利夫兰艺术博物馆以 John L. Severance 基金入藏，CC0 开放。
+description_en: 'A Chinese ink-on-paper landscape scroll from around the 1700s: "Imitation of Jing Hao and Guan Tong''s Landscapes",
+  with a center of 91 x 40.9 cm and a total height of approximately 226.7 cm after mounting. Record signed Li Shizhuo, acquired
+  by the Cleveland Museum of Art from the John L. Severance Fund, open to CC0.
+
+  Yuan stood and recorded a specific scene: on a lower slope, three people looked excitedly at the rolling waves and splashing
+  water under the waterfall. Imitation of Jing Hao and Guan Tong was a common practice in landscape painting in the early
+  Qing Dynasty. The two masters of the'
+note: '一幅约1700年代的中国纸本水墨山水立轴：《仿荆浩、关仝山水图》，画心91×40.9厘米，装裱后通高约226.7厘米。记录署名李世倬，克利夫兰艺术博物馆以 John L. Severance 基金入藏，CC0 开放。
+
   源站著录了一个具体场景：较低的斜坡上，三个人兴奋地看着瀑布下翻涌的波浪与飞溅的水沫。仿荆浩、关仝是清初山水的常见功课——两位北宋大家以北方大山构图、皴法雄强著称，后世画家借「仿」字临习其骨法。「仿」不是复制而是借古人的语法写自己的丘壑，李世倬此轴正属这一脉。画面细节以著录为准。
+
   看这幅画先找瀑布：水口是全景山水的焦点，白沫用留白与细线勾出，与山体皴擦形成动静对照；再看坡上三人——山水里的点景人物，是给自然标出尺度与体温的。
-  补充：画面为仿荆浩、关仝山水，纸本水墨的山体与构图构成主体；观看时先找主峰位置，再看山石的皴法。
+
+  补充：画面为仿荆浩、关仝山水，纸本水墨的山体与构图构成主体；观看时先找主峰位置，再看山石的皴法。'
 note_en: 'Three figures on the lower slope excitedly watch the waves and foam rising beneath the waterfall.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1700s，Landscape after Jing Hao and Guan Tong，李世倬，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +126,37 @@ images:
   width: 737
   height: 1600
   sha256: 7229a2409bd6cf176f7ac8c6a8e2dfe3e5d4bd74de054d81905c17df4a38296e
+story_routes:
+- mountains-landscape
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：仿荆浩、关仝山水图，李世倬
+- 年代/地区：1700s，中国
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Landscape after Jing Hao and Guan Tong — Li Shizhuo'
+- 'Date/region: 1700s — 中国'
+- 'Medium/source: hanging scroll; ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1952.588
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《仿荆浩、关仝山水图》（李世倬，1700s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Landscape after Jing Hao and Guan Tong (Li Shizhuo, 1700s) adds a hanging scroll; ink on paper sample to the
+  中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink on paper sample to the 中国 sequence, dated 1700s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1700s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![仿荆浩、关仝山水图，纸本水墨，1700s](https://pre19century.chenhua.net/paintings/1700s/landscape-after-jing-hao-and-guan-tong-1700-12ff376b.jpg)
@@ -127,3 +167,10 @@ images:
 
 看这幅画先找瀑布：水口是全景山水的焦点，白沫用留白与细线勾出，与山体皴擦形成动静对照；再看坡上三人——山水里的点景人物，是给自然标出尺度与体温的。
 补充：画面为仿荆浩、关仝山水，纸本水墨的山体与构图构成主体；观看时先找主峰位置，再看山石的皴法。
+
+## English
+
+A Chinese ink-on-paper landscape scroll from around the 1700s: "Imitation of Jing Hao and Guan Tong's Landscapes", with a center of 91 x 40.9 cm and a total height of approximately 226.7 cm after mounting. Record signed Li Shizhuo, acquired by the Cleveland Museum of Art from the John L. Severance Fund, open to CC0.
+Yuan stood and recorded a specific scene: on a lower slope, three people looked excitedly at the rolling waves and splashing water under the waterfall. Imitation of Jing Hao and Guan Tong was a common practice in landscape painting in the early Qing Dynasty. The two masters of the Northern Song Dynasty were famous for their compositions of northern mountains and their powerful carving techniques. Later painters used the word "imitation" to imitate their bone techniques. "Imitation" does not mean copying, but borrowing the grammar of the ancients to write one's own story. Li Shizhuo's scroll belongs to this vein. Picture details are subject to description.
+When looking at this painting, first look for the waterfall: the mouth of the water is the focus of the panoramic landscape. The white foam is outlined with white space and thin lines, forming a dynamic contrast with the roughness of the mountain. Then look at the three people on the slope - the dotted figures in the landscape, which mark the scale and body temperature of nature.
+Supplement: The picture imitates the landscapes of Jinghao and Guantong, with the mountains and composition of ink on paper forming the main body; when viewing, first look for the location of the main peak, and then look at the method of carving the rocks.

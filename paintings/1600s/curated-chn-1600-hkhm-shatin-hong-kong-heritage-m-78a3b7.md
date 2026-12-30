@@ -154,6 +154,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Shunfeng 2088 WEIA
+  date_original: '2024-10-09 17:14:33'
+  source_year: 2024
+  license: CC0
+  object_name: HKHM 沙田 Shatin 香港文化博物館 Hong Kong Heritage Museum 展覽 exhibition 趙少昂 Chao Shao-An Chinese painting n calligraphy
+    October 2024 R12S 21
+  description: HKHM 沙田 Shatin 香港文化博物館 Hong Kong Heritage Museum 展覽 exhibition 趙少昂 Chao Shao-An Chinese painting n calligraphy
+    in October 2024
 ---
 
 ## 中文

@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Naiaomdredom
+  date_original: '2013-04-04 18:51:04'
+  source_year: 2013
+  license: CC BY-SA 3.0
+  object_name: HK Wan Chai 君悅酒店 Grand Hyatt Hotel 保利集團 Poly Auction Exhibition sign 4-Apr-2013
+  description: en:China Poly Group Corporation , 保利集團 , Auction pre-view exhibition in Grand Hyatt Hotel, Wan Chai North,
+    Hong Kong
 ---
 
 ## 中文

@@ -88,12 +88,44 @@ note: '居斯塔夫·莫罗 1895 年的布面油画，213 × 233 厘米，巴黎
 
   莫罗美术馆由画家本人捐赠给巴黎，收藏他最完整的一批作品，此件即其中之一。在象征主义一路，莫罗证明神话可以不被复述，而能被重绘成一场关于欲望与恐惧的梦。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《朱庇特与塞墨勒》，作者或署名为居斯塔夫·莫罗，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 朱庇特与塞墨勒 (the attributed maker, c. 1895) is a painting work from Europe, placed within Symbolism and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 朱庇特与塞墨勒 (the attributed maker, 1895) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Gustave Moreau, 1895 oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris, public domain. The theme is
+  taken from Greek mythology: the moment when Jupiter, the king of the gods, meets the mortal woman Semele.
+
+  The original text of the myth can be found in Ovid''s "Metamorphoses": Jupiter approached Semele in mortal form, and fire
+  and thunder were his symbols. Moreau is a representative painter of Symbolism. Throughout his life, he constructed palace-like
+  light and fire in Jewish and Greek themes. The pictures are like stage settings and the characters are like priests in rituals.
+
+  When lookin'
+why_here_zh: 《朱庇特与塞墨勒》（居斯塔夫·莫罗，1895）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 朱庇特与塞墨勒 (居斯塔夫·莫罗, 1895) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：朱庇特与塞墨勒，居斯塔夫·莫罗
+- 年代/地区：1895，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 朱庇特与塞墨勒 — 居斯塔夫·莫罗'
+- 'Date/region: 1895 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AGustave_Moreau_Jupiter_et_Semele_MG-M.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1895, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《朱庇特与塞墨勒》](https://paint19c.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg)
@@ -108,6 +140,7 @@ why_here_en: In the Europe sequence, 朱庇特与塞墨勒 (the attributed maker
 
 ## English
 
-朱庇特与塞墨勒 (the attributed maker, c. 1895) is a painting work from Europe, placed within Symbolism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 朱庇特与塞墨勒 (the attributed maker, 1895) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Gustave Moreau, 1895 oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris, public domain. The theme is taken from Greek mythology: the moment when Jupiter, the king of the gods, meets the mortal woman Semele.
+The original text of the myth can be found in Ovid's "Metamorphoses": Jupiter approached Semele in mortal form, and fire and thunder were his symbols. Moreau is a representative painter of Symbolism. Throughout his life, he constructed palace-like light and fire in Jewish and Greek themes. The pictures are like stage settings and the characters are like priests in rituals.
+When looking at this painting, first look for the light: there is usually a bright spot in the center of the picture, the figures stand around the light, and the background sinks into deep blue or crimson; then look at the decoration: capitals, curtains and distant buildings are painted extremely finely, like a mixture of Byzantine mosaic and Persian fineness.
+The Moreau Museum was donated to Paris by the painter himself and houses the most complete collection of his works, of which this piece is one. Along the way to symbolism, Moreau demonstrates that myth can not be retold but redrawn into a dream of desire and fear.

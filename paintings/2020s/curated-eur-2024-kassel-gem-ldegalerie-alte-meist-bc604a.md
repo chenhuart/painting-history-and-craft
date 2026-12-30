@@ -142,6 +142,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dguendel
+  date_original: '2024-08-02 12:14:58'
+  source_year: 2024
+  license: CC BY 4.0
+  object_name: Kassel, Gemäldegalerie Alte Meister, Rachel Ruysch, Blumenstillleben am Waldboden
+  description: Kassel, Old Masters Picture Gallery, Rachel Ruysch, still-life of flowers on woodland ground
 ---
 
 ## 中文

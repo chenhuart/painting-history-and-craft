@@ -80,17 +80,27 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 一只燕子展开双翼翱翔，飞越一朵翠绿的莲花，莲花从两片宽大的叶子和草芽中亭亭玉立。
-description_en: A swallow with wings spread in flight soars above a lush lotus blossom, which rises above two broad leaves and grassy shoots.
-note: |-
-  一幅约作于十三世纪中叶的绢本水墨挂轴：《燕子和莲花》——一只燕子展翅翱翔，飞越翠绿的莲花，莲花从两片宽大荷叶与草芽中亭亭而立。画心91.8×47厘米，装裱后195.5×63.6厘米。记录署名法常（牧谿）——南宋末禅僧画家，水墨花鸟、山水、道释皆妙，简笔画影响日本画坛极深。现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录的画面描述清晰：燕飞、莲立、叶大、芽新，是「夏景」的凝缩——燕子候鸟，莲出淤泥，二者一动一静、一高一下，构成画面的对角线。牧谿的水墨在宋代不被重视（明清以后评价大涨），其「减笔」以少胜多：荷叶以泼墨写形，燕子以淡墨勾翅，莲以细线立骨。CC0 使挂轴可自由下载与引用。
-  
-  看这幅画，先找燕子的翅膀——它掠过莲花的角度，决定了画面的动势线；再看荷叶的泼墨，牧谿的墨色浓淡里藏着「水气」，这是禅画以墨为水的功夫。
-note_en: 'A swallow with wings spread in flight soars above a lush lotus blossom, which rises above two broad leaves and grassy shoots.
+description_en: 'A hanging scroll of ink on silk painted around the middle of the 13th century: "Swallow and Lotus" - a swallow
+  spreads its wings and soars over the green lotus, which stands out from two wide lotus leaves and grass buds. The heart
+  of the painting is 91.8 x 47 cm and 195.5 x 63.6 cm after mounting. The record is signed by Fa Chang (Muxi) - a Zen monk
+  painter in the late Southern Song Dynasty. He is excellent in ink paintings of flowers and birds, landscapes, and Taoism.
+  His simple paintings have a profound influence on the Japanese painting world. Currently in the collection of the Cleveland
+  Mu'
+note: '一幅约作于十三世纪中叶的绢本水墨挂轴：《燕子和莲花》——一只燕子展翅翱翔，飞越翠绿的莲花，莲花从两片宽大荷叶与草芽中亭亭而立。画心91.8×47厘米，装裱后195.5×63.6厘米。记录署名法常（牧谿）——南宋末禅僧画家，水墨花鸟、山水、道释皆妙，简笔画影响日本画坛极深。现藏克利夫兰艺术博物馆，经
+  J. H. Wade 基金购藏，以 CC0 开放。
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  源著录的画面描述清晰：燕飞、莲立、叶大、芽新，是「夏景」的凝缩——燕子候鸟，莲出淤泥，二者一动一静、一高一下，构成画面的对角线。牧谿的水墨在宋代不被重视（明清以后评价大涨），其「减笔」以少胜多：荷叶以泼墨写形，燕子以淡墨勾翅，莲以细线立骨。CC0
+  使挂轴可自由下载与引用。
+
+
+  看这幅画，先找燕子的翅膀——它掠过莲花的角度，决定了画面的动势线；再看荷叶的泼墨，牧谿的墨色浓淡里藏着「水气」，这是禅画以墨为水的功夫。'
+note_en: 'A swallow with wings spread in flight soars above a lush lotus blossom, which rises above two broad leaves and grassy
+  shoots.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: mid-1200s，Swallow and Lotus，法常 牧谿，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 817
   height: 1600
   sha256: c289b7dde60c035ce63271dbad444bc2bdd8c735bd3fe39ef2ef39b9fabf51a5
+story_routes:
+- rock-to-canvas
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：燕子和莲花，法常 牧谿
+- 年代/地区：mid-1200s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Swallow and Lotus — Fachang Muqi'
+- 'Date/region: mid-1200s — 中国'
+- 'Medium/source: Hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1981.34
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《燕子和莲花》（法常 牧谿，mid-1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Swallow and Lotus (Fachang Muqi, mid-1200s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated mid-1200s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为mid-1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![燕子和莲花，绢本水墨，mid-1200s](https://pre19century.chenhua.net/paintings/1220s/swallow-and-lotus-1225-57de1b2a.jpg)
@@ -127,3 +168,9 @@ images:
 源著录的画面描述清晰：燕飞、莲立、叶大、芽新，是「夏景」的凝缩——燕子候鸟，莲出淤泥，二者一动一静、一高一下，构成画面的对角线。牧谿的水墨在宋代不被重视（明清以后评价大涨），其「减笔」以少胜多：荷叶以泼墨写形，燕子以淡墨勾翅，莲以细线立骨。CC0 使挂轴可自由下载与引用。
 
 看这幅画，先找燕子的翅膀——它掠过莲花的角度，决定了画面的动势线；再看荷叶的泼墨，牧谿的墨色浓淡里藏着「水气」，这是禅画以墨为水的功夫。
+
+## English
+
+A hanging scroll of ink on silk painted around the middle of the 13th century: "Swallow and Lotus" - a swallow spreads its wings and soars over the green lotus, which stands out from two wide lotus leaves and grass buds. The heart of the painting is 91.8 x 47 cm and 195.5 x 63.6 cm after mounting. The record is signed by Fa Chang (Muxi) - a Zen monk painter in the late Southern Song Dynasty. He is excellent in ink paintings of flowers and birds, landscapes, and Taoism. His simple paintings have a profound influence on the Japanese painting world. Currently in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
+The picture described in Yuan's description is clearly described: swallows flying, lotus standing, leaves big, and buds new, which are the condensation of "summer scene" - swallows migratory birds, lotus sprouting from the mud, the two are moving, the other is still, and the other is high, forming the diagonal line of the picture. Muxi's ink painting was not taken seriously in the Song Dynasty (its evaluation increased sharply after the Ming and Qing Dynasties). His "reduced strokes" were used to win more with less: lotus leaves were painted with splashed ink, swallows were outlined with light ink, and lotus was framed with thin lines. CC0 makes hanging scrolls freely downloadable and referenceable.
+When looking at this painting, first look for the wings of the swallow - the angle at which it passes over the lotus determines the dynamic line of the painting; then look at the splash of ink on the lotus leaves. There is "water vapor" hidden in the shades of Muxi's ink. This is the technique of using ink as water in Zen painting.

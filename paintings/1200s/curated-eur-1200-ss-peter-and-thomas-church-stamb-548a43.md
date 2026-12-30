@@ -145,6 +145,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Acabashi
+  date_original: '2017-03-09 14:58:13'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Ss Peter and Thomas' Church, Stambourne, Essex - rood screen painted medieval panels
+  description: Painted medieval panels of saints in the chancel rood screen of the Church of St Peter and St Thomas Becket,
+    on Church Road in Stambourne , Essex , England. The far left panel, with a saint holding his severed head, depicts St
+    Denis (Dionys
 ---
 
 ## 中文

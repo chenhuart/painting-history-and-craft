@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《圣母子与天使》，16世纪初。霍尔登圆形画大师（意大利）。
-description_en: Virgin and Child with Angels, early 1500s. Master of the Holden Tondo (Italian).
-note: |-
-  一幅十六世纪初的木板油画：《圣母子与天使》。画心 86×83.5 厘米（含框 115×115 厘米），记录归于「霍尔登圆形画大师」（Master of the Holden Tondo，意大利），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。源站未提供画面描述，此处按题材传统概述。
-  
+description_en: 'An oil painting on wood from the early 16th century: "The Virgin and Child with Angels". The center of the
+  painting is 86 × 83.5 cm (including the frame 115 × 115 cm). It is recorded as "Master of the Holden Tondo" (Italy). It
+  is now in the Cleveland Museum of Art. It is collected by the Holden Collection and is open to CC0. The source site does
+  not provide a description of the scene, so here is a traditional summary of the subject matter.
+
+  The "master" in the record is an anonymous naming method used by art history to name unknown painters: they are named after
+  their representative works rathe'
+note: '一幅十六世纪初的木板油画：《圣母子与天使》。画心 86×83.5 厘米（含框 115×115 厘米），记录归于「霍尔登圆形画大师」（Master of the Holden Tondo，意大利），现藏克利夫兰艺术博物馆，经 Holden
+  收藏入藏，CC0 开放。源站未提供画面描述，此处按题材传统概述。
+
+
   记录中的「大师」（master）是艺术史对无名画家的匿名定名法：以代表性作品命名，而非确证其身份。「霍尔登圆形画大师」之名来自这批圆形画（tondo）收藏。圆形画是文艺复兴佛罗伦萨与中部地区的流行形制，圣母子与天使的组合在其中最常见：天使或环绕、或奏乐、或托框，圆框把人物收进一个无棱角的宇宙，适合家庭敬拜与婚嫁陈设。木板油画在此期以细底与透明罩染为主，肉色柔和。
-  
-  看这幅圆画先沿圆框走一圈：人物的肩线如何顺着弧度排开，再回到中心——圆形的力量就是把一切收拢到圣母子身上；再看天使的手：奏乐还是捧物，手势决定他们「做什么」。
+
+
+  看这幅圆画先沿圆框走一圈：人物的肩线如何顺着弧度排开，再回到中心——圆形的力量就是把一切收拢到圣母子身上；再看天使的手：奏乐还是捧物，手势决定他们「做什么」。'
 note_en: 'Virgin and Child with Angels, early 1500s. Master of the Holden Tondo (Italian).
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: early 1500s，Virgin and Child with Angels，Master of the Holden Tondo，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1600
   height: 1592
   sha256: 0e329b522bf3b37dbc04546ca4f82b20deb08c27e564dfaaca1a1854cb82182b
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣母子与天使，Master of the Holden Tondo
+- 年代/地区：early 1500s，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Virgin and Child with Angels — Master of the Holden Tondo'
+- 'Date/region: early 1500s — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.791
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣母子与天使》（Master of the Holden Tondo，early 1500s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Virgin and Child with Angels (Master of the Holden Tondo, early 1500s) adds a oil on wood sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated early 1500s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为early 1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣母子与天使，木板油画，early 1500s](https://pre19century.chenhua.net/paintings/1500s/virgin-and-child-with-angels-1500-ce7fd60f.jpg)
@@ -127,3 +166,9 @@ images:
 记录中的「大师」（master）是艺术史对无名画家的匿名定名法：以代表性作品命名，而非确证其身份。「霍尔登圆形画大师」之名来自这批圆形画（tondo）收藏。圆形画是文艺复兴佛罗伦萨与中部地区的流行形制，圣母子与天使的组合在其中最常见：天使或环绕、或奏乐、或托框，圆框把人物收进一个无棱角的宇宙，适合家庭敬拜与婚嫁陈设。木板油画在此期以细底与透明罩染为主，肉色柔和。
 
 看这幅圆画先沿圆框走一圈：人物的肩线如何顺着弧度排开，再回到中心——圆形的力量就是把一切收拢到圣母子身上；再看天使的手：奏乐还是捧物，手势决定他们「做什么」。
+
+## English
+
+An oil painting on wood from the early 16th century: "The Virgin and Child with Angels". The center of the painting is 86 × 83.5 cm (including the frame 115 × 115 cm). It is recorded as "Master of the Holden Tondo" (Italy). It is now in the Cleveland Museum of Art. It is collected by the Holden Collection and is open to CC0. The source site does not provide a description of the scene, so here is a traditional summary of the subject matter.
+The "master" in the record is an anonymous naming method used by art history to name unknown painters: they are named after their representative works rather than confirming their identity. The name "Holden Master of Round Painting" comes from this collection of round paintings (tondo). Circle paintings are a popular form in Renaissance Florence and the central region. The combination of the Virgin and Child with angels is the most common among them: angels may surround them, play music, or support the frame. The round frame puts the figures into an edgeless universe, which is suitable for family worship and wedding decorations. The oil paintings on wood panels in this period were mainly painted with thin backgrounds and transparent overlays, with soft flesh tones.
+To look at this circular painting, first walk around the circle frame: how the characters' shoulder lines follow the arc and then return to the center - the power of the circle is to gather everything into the Virgin and Child; then look at the hands of the angels: playing music or holding objects, gestures determine what they "do".

@@ -143,6 +143,17 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2014-10-11 09:48:40'
+  source_year: 2014
+  license: CC BY 4.0
+  object_name: Ge Guoluo (Ge Lolo) family carrying loads
+  description: 'Ge Guoluo (Ge Lolo) family carrying loads. The woman holds a spindle in her hand to indicate that the tribe
+    uses the fibres of the ge plant for spinning, from . Asian Collection Keywords: Tribe; Ethnography; Anthropology; China;
+    yun-nan yin'
 ---
 
 ## 中文

@@ -152,6 +152,18 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: SUAXINGPWOO Kaliu
+  date_original: '2022-11-27 13:56:18'
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: HK Admiralty 金鐘道 Queensway 太古廣場 One Pacific Place Bonhams Auction preview 古水墨畫 Chinese painting November 2022
+    Px3 A25 (cropped)
+  description: HK Admiralty 金鐘道 Queensway zh:太古廣場 One Pacific Place Bonhams Auction preview in November 2022 158 張大千 雙峰人家
+    潑彩紙本 鏡框 ZHANG DAQIAN (CHANG DAI-CHIEN, 1899-1983) Village under Twin Peak Splashed ink and colour on paper, horizontal,
+    framed, Inscr
 ---
 
 ## 中文

@@ -142,6 +142,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chabe01
+  date_original: '2024-02-15 17:27:35'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Place Intersection Rue Réaumur Rue Turbigo - Paris III (FR75) - 2024-02-15 - 5
+  description: Place à l'intersection de la rue Réaumur et de la rue de Turbigo, Paris.
 ---
 
 ## 中文

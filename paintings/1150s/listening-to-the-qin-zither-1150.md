@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《听琴图》再现了伯牙为钟子期鼓琴的故事。伯牙是一位喜欢弹琴（七弦琴）的琴师，而钟子期则是一位善于鉴赏的听众。
-description_en: Listening to the Qin recalls the story of Bo Ya, a musician who loved to play the qin (a seven-stringed zither) for Zhong Ziqi, who was a discerning listener.
-note: |-
-  一幅约作于十二世纪后期至十三世纪初（1150–1225年后）的绢本设色册页：《听琴图》——再现伯牙为钟子期鼓琴的典故。画芯23.8×24.6厘米，连同卡纸33.3×40.5厘米。记录署名劉松年——南宋画院待诏，师从张敦礼，山水人物俱精，人称「刘学士」。现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
-  
-  伯牙鼓琴、钟子期善听，「知音」一词由此而来：伯牙志在高山，子期曰峨峨兮若泰山；志在流水，曰洋洋兮若江河。这一典故在宋代成为文人画的高频题材——琴与听琴，画的是「士为知己」的理想关系。刘松年的人物以精工设色著称，琴案、屏风、侍者各占其位，听琴图的传统图式在南宋已趋成熟。CC0 使册页可自由高清使用。
-  
-  看这幅画，先找弹琴者与听者的目光——知音的故事不在琴上，在两人的眼神交接处；再看画面里的屏风与家具，刘松年的界画功夫让「听琴」有了可居的空间。
-note_en: 'Listening to the Qin recalls the story of Bo Ya, a musician who loved to play the qin (a seven-stringed zither) for Zhong Ziqi, who was a discerning listener.
+description_en: 'An album with colors on silk painted around the late 12th to early 13th century (1150-after 1225): "Listening
+  to the Qin" - reproduces the allusion of Boya playing the guqin during the Zhong Zi period. The painting core is 23.8×24.6
+  cm, and the cardboard is 33.3×40.5 cm. The record is signed by Liu Songnian - the Southern Song Dynasty Painting Academy,
+  where he studied under Zhang Dunli. He was an expert in landscapes and figures, and was known as "Liu Xueshi". Currently
+  in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and released under CC0.
+
+  Bo'
+note: '一幅约作于十二世纪后期至十三世纪初（1150–1225年后）的绢本设色册页：《听琴图》——再现伯牙为钟子期鼓琴的典故。画芯23.8×24.6厘米，连同卡纸33.3×40.5厘米。记录署名劉松年——南宋画院待诏，师从张敦礼，山水人物俱精，人称「刘学士」。现藏克利夫兰艺术博物馆，经
+  Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  伯牙鼓琴、钟子期善听，「知音」一词由此而来：伯牙志在高山，子期曰峨峨兮若泰山；志在流水，曰洋洋兮若江河。这一典故在宋代成为文人画的高频题材——琴与听琴，画的是「士为知己」的理想关系。刘松年的人物以精工设色著称，琴案、屏风、侍者各占其位，听琴图的传统图式在南宋已趋成熟。CC0
+  使册页可自由高清使用。
+
+
+  看这幅画，先找弹琴者与听者的目光——知音的故事不在琴上，在两人的眼神交接处；再看画面里的屏风与家具，刘松年的界画功夫让「听琴」有了可居的空间。'
+note_en: 'Listening to the Qin recalls the story of Bo Ya, a musician who loved to play the qin (a seven-stringed zither)
+  for Zhong Ziqi, who was a discerning listener.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1150–after 1225，Listening to the Qin (Zither)，劉松年，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1600
   height: 1544
   sha256: 06b3c79a4b0913dc9d2a55186027c46c8ecce826718c0cd11ec0816a1407ed11
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：听琴，劉松年
+- 年代/地区：1150–after 1225，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Listening to the Qin (Zither) — Liu Songnian'
+- 'Date/region: 1150–after 1225 — 中国'
+- 'Medium/source: Album leaf; ink and sligh — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1983.85
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《听琴》（劉松年，1150–after 1225）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Listening to the Qin (Zither) (Liu Songnian, 1150–after 1225) adds a Album leaf; ink and slight col sample to
+  the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and slight color on silk sample to the 中国 sequence, dated 1150–after 1225, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1150–after 1225，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![听琴，绢本设色，1150–after 1225](https://pre19century.chenhua.net/paintings/1150s/listening-to-the-qin-zither-1150-9b91308b.jpg)
@@ -127,3 +169,9 @@ images:
 伯牙鼓琴、钟子期善听，「知音」一词由此而来：伯牙志在高山，子期曰峨峨兮若泰山；志在流水，曰洋洋兮若江河。这一典故在宋代成为文人画的高频题材——琴与听琴，画的是「士为知己」的理想关系。刘松年的人物以精工设色著称，琴案、屏风、侍者各占其位，听琴图的传统图式在南宋已趋成熟。CC0 使册页可自由高清使用。
 
 看这幅画，先找弹琴者与听者的目光——知音的故事不在琴上，在两人的眼神交接处；再看画面里的屏风与家具，刘松年的界画功夫让「听琴」有了可居的空间。
+
+## English
+
+An album with colors on silk painted around the late 12th to early 13th century (1150-after 1225): "Listening to the Qin" - reproduces the allusion of Boya playing the guqin during the Zhong Zi period. The painting core is 23.8×24.6 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Liu Songnian - the Southern Song Dynasty Painting Academy, where he studied under Zhang Dunli. He was an expert in landscapes and figures, and was known as "Liu Xueshi". Currently in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and released under CC0.
+Boya was good at playing the drum and harp, and Zhong Ziqi was a good listener. This is where the word "bosom friend" comes from: Boya aspired to high mountains, Ziqi said E'e was as high as Mount Tai; he aspired to flowing water, and said oceans were like rivers. This allusion became a frequent subject of literati paintings in the Song Dynasty - the qin and listening to the qin, which depicts the ideal relationship of "a scholar becomes a bosom friend". Liu Songnian's figures are famous for their exquisite coloring. The piano table, screen, and waiters all occupy their own places. The traditional pattern of listening to the piano has matured in the Southern Song Dynasty. CC0 makes the album freely available for HD use.
+When looking at this painting, first look for the gazes of the piano player and the listener - the story of the soulmate is not on the piano, but at the intersection of the two people's eyes. Then look at the screen and furniture in the painting. Liu Songnian's boundary painting skills give "listening to the piano" a livable space.

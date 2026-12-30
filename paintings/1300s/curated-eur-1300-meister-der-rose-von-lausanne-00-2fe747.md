@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Meister der Rose von Lausanne
+  date_original: circa 1235 date QS:P571,+1235-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1235
+  license: Public domain
+  object_name: 'Glasfenster in Lausanne, Rose der Kathedrale, Szene: April und Mai, Monatsdarstellungen'
+  description: ''
 ---
 
 ## 中文

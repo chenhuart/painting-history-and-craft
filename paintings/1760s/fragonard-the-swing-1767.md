@@ -95,12 +95,43 @@ note: '一幅约1767至1768年的油画：《秋千》，81×64.2厘米。记录
 
   补充：画面为荡秋千的少女，裙摆与树影构成动势，洛可可的轻快笔触；观看时先找裙摆的位置，再看树影的呼应。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《秋千》，作者或署名为让-奥诺雷·弗拉戈纳尔，年代著录为约1767–1768。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1767 and attributed to the attributed maker, The Swing uses oil painting to address selected
-  themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1767–1768，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Swing (the attributed maker, 1767) serves as a oil painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from about 1767 to 1768: "Swing", 81 x 64.2 cm. Record signed as Jean-Honoré Fragonard -
+  a representative painter of the late Rococo; now in the Wallace Collection, London, open to the public domain.
+
+  "Swing" is one of the most famous images of the Rococo: deep in the garden, a young woman sits on a swing and kicks off
+  one of her shoes. In the shadows outside the picture, an old man pulls the rope; the Cupid statue "hisses" in the shadow
+  of the trees. The whole picture is a game - frivolous, sweet, a little provocative, the ultimate in joyful Rococo themes
+  after Watteau. Fragona'
+why_here_zh: 《秋千》（让-奥诺雷·弗拉戈纳尔，约1767–1768）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Swing (让-奥诺雷·弗拉戈纳尔, 约1767–1768) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：秋千，让-奥诺雷·弗拉戈纳尔
+- 年代/地区：约1767–1768，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Swing — 让-奥诺雷·弗拉戈纳尔'
+- 'Date/region: 约1767–1768 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AJean-Honor%C3%A9_Fragonard_-_The_Swing_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1767–1768, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1767–1768，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《秋千》](https://pre19century.chenhua.net/paintings/1760s/fragonard-the-swing-1767-29b54f65.jpg)
@@ -114,6 +145,7 @@ why_here_en: In the Europe sequence, The Swing (the attributed maker, 1767) serv
 
 ## English
 
-Dated around 1767 and attributed to the attributed maker, The Swing uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, The Swing (the attributed maker, 1767) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from about 1767 to 1768: "Swing", 81 x 64.2 cm. Record signed as Jean-Honoré Fragonard - a representative painter of the late Rococo; now in the Wallace Collection, London, open to the public domain.
+"Swing" is one of the most famous images of the Rococo: deep in the garden, a young woman sits on a swing and kicks off one of her shoes. In the shadows outside the picture, an old man pulls the rope; the Cupid statue "hisses" in the shadow of the trees. The whole picture is a game - frivolous, sweet, a little provocative, the ultimate in joyful Rococo themes after Watteau. Fragonard used rapid broken brushstrokes and pastels and greens to create the airy feel of the garden. The brushstrokes were faster and the colors were brighter than Watteau's. The details of the painting are based on generally accepted knowledge of art history.
+When looking at this painting, first look for the flying shoe: it leads the eye to the rope-wagger outside the painting - the plot is completed outside the painting frame; then look at the fingers of the Cupid statue, which is a "secret" gesture from the painter to the viewer.
+Supplement: The picture shows a girl on a swing. The skirt and the shadow of the tree form a dynamic movement, with brisk Rococo brushstrokes. When viewing, first look for the position of the skirt, and then look at the response of the tree shadow.

@@ -155,6 +155,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daniel Lysons
+  date_original: between 1796 and 1811 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1796-00-00T00:00:00Z/9,P1326,+1811-00-00T00:00:00Z/9
+  source_year: 1796
+  license: CC0
+  object_name: Memorial to William Thompson, and to Elizabeth and Samuel Wegg, and Sarah Leheup, from Acton Church title QS:P1476,en:"Memorial
+    to William Thompson, and to Eliz
+  description: ''
 ---
 
 ## 中文

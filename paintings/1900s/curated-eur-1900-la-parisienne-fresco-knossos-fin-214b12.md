@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zde
+  date_original: '2025-06-12 16:46:06'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: La Parisienne Fresco, Knossos, Final Palatial period, AMH, T27, 258454
+  description: Fresco fragment depicting a young woman in profile, probably a priestess, as she is wearing a "sacral knot"
+    on her back. The “sacral knot”, a long strip of cloth tied in a noose, appears in various religious scenes, often attached
+    to the ga
 ---
 
 ## 中文

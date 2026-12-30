@@ -80,17 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 苏东坡（1037–1101）是宋代杰出的诗人兼艺术家。
-description_en: Su Dongpo 蘇東坡 (1037–1101) was the leading Song dynasty poet and artist.
-note: |-
-  一幅约十六世纪末至十七世纪初的纸本水墨挂轴：《苏东坡骑驴》，72×37.2 厘米。记录署名茘閲（源站英文署名 Reietsu）；现藏克利夫兰艺术博物馆，经 George Gund III 收藏捐赠入藏，以 CC0 开放。
-  
+description_en: 'A hanging scroll of ink on paper from the late 16th to early 17th century: "Su Dongpo Riding a Donkey", 72
+  x 37.2 cm. Recorded and signed by 蘘月 (original site in English signed by Reietsu); now in the collection of the Cleveland
+  Museum of Art, donated to the collection of George Gund III, open under CC0.
+
+  Source Note: Su Dongpo (1037–1101) was an outstanding poet and artist in the Song Dynasty. Riding a donkey to visit friends
+  or walking in the snow in search of poetry are classic images of Dongpo''s stories - the relationship between the donkey
+  and the literati in the painting is a combination'
+note: '一幅约十六世纪末至十七世纪初的纸本水墨挂轴：《苏东坡骑驴》，72×37.2 厘米。记录署名茘閲（源站英文署名 Reietsu）；现藏克利夫兰艺术博物馆，经 George Gund III 收藏捐赠入藏，以 CC0 开放。
+
+
   源注著录：苏东坡（1037–1101）是宋代杰出的诗人兼艺术家。骑驴访友或踏雪寻诗是东坡故事的经典图像——驴与文人在画里的关系，是「诗意」与「行旅」的结合。日本桃山时代的画家常以中国宋人故事为题，此类题材在当时的画坛颇为流行：东坡故事经由禅林与画坛的传播，成为东亚共通的图像资源——题材的旅行，比人更远。
-  
-  看的时候先找驴与人的关系：驴的姿态决定行旅的节奏，文人的坐姿与目光决定故事的方向。再看笔墨：水墨人物画的衣纹与留白，是笔法最集中的地方，东坡故事的「诗意」就藏在这两处。
+
+
+  看的时候先找驴与人的关系：驴的姿态决定行旅的节奏，文人的坐姿与目光决定故事的方向。再看笔墨：水墨人物画的衣纹与留白，是笔法最集中的地方，东坡故事的「诗意」就藏在这两处。'
 note_en: 'Su Dongpo 蘇東坡 (1037–1101) was the leading Song dynasty poet and artist.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: late 1500s to early 1600s，Su Dongpo Riding a Donkey，茘閲，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 1120
   height: 1600
   sha256: 980c25d23cbb5420ded91840a5b66760c3e09ef09b291762d365f6be5afc7c8f
+story_routes:
+- rock-to-canvas
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：苏东坡骑驴，茘閲
+- 年代/地区：late 1500s to early 1600s，东亚
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Su Dongpo Riding a Donkey — Reietsu'
+- 'Date/region: late 1500s to early 1600s — 东亚'
+- 'Medium/source: hanging scroll; ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2015.479
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《苏东坡骑驴》（茘閲，late 1500s to early 1600s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Su Dongpo Riding a Donkey (Reietsu, late 1500s to early 1600s) adds a hanging scroll; ink on paper sample to
+  the 东亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink on paper sample to the 东亚 sequence, dated late 1500s to early 1600s, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1500s to early 1600s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![苏东坡骑驴，纸本水墨，late 1500s to early 1600s](https://pre19century.chenhua.net/paintings/1570s/su-dongpo-riding-a-donkey-1575-3974a928.jpg)
@@ -127,3 +166,9 @@ images:
 源注著录：苏东坡（1037–1101）是宋代杰出的诗人兼艺术家。骑驴访友或踏雪寻诗是东坡故事的经典图像——驴与文人在画里的关系，是「诗意」与「行旅」的结合。日本桃山时代的画家常以中国宋人故事为题，此类题材在当时的画坛颇为流行：东坡故事经由禅林与画坛的传播，成为东亚共通的图像资源——题材的旅行，比人更远。
 
 看的时候先找驴与人的关系：驴的姿态决定行旅的节奏，文人的坐姿与目光决定故事的方向。再看笔墨：水墨人物画的衣纹与留白，是笔法最集中的地方，东坡故事的「诗意」就藏在这两处。
+
+## English
+
+A hanging scroll of ink on paper from the late 16th to early 17th century: "Su Dongpo Riding a Donkey", 72 x 37.2 cm. Recorded and signed by 蘘月 (original site in English signed by Reietsu); now in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open under CC0.
+Source Note: Su Dongpo (1037–1101) was an outstanding poet and artist in the Song Dynasty. Riding a donkey to visit friends or walking in the snow in search of poetry are classic images of Dongpo's stories - the relationship between the donkey and the literati in the painting is a combination of "poetry" and "travel". Painters of the Momoyama period in Japan often used stories about people from the Song Dynasty in China as their themes. Such themes were quite popular in the painting world at that time: the story of Dongpo spread through the Zen forest and the painting world, becoming a common image resource in East Asia - the subject matter travels further than the person.
+When reading, first look for the relationship between the donkey and people: the donkey's posture determines the rhythm of the journey, and the scholar's sitting posture and gaze determine the direction of the story. Let’s look at the brush and ink: The clothing patterns and white space in ink figure paintings are where the brushwork is most concentrated. The “poetic” of Dongpo’s story is hidden in these two places.

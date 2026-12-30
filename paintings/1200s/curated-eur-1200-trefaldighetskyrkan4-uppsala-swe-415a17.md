@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sven Rosborn
+  date_original: '2011-10-04'
+  source_year: 2011
+  license: CC BY-SA 3.0
+  object_name: Trefaldighetskyrkan4 Uppsala Sweden
+  description: Wall paintings of Albertus Pictor about 1480, the church of Trefaldighet at Uppsala, Sweden.
 ---
 
 ## 中文

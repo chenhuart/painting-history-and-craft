@@ -95,12 +95,43 @@ note: '一幅巴洛克中期的巨型油画：《宫娥》，三二八×二七�
 
   看这幅画先做一件事：找到背景里那面镜子，再找画家自己站的位置。两个位置都不在正前方——它们的并置，就是这幅画几百年来被反复讨论的原因。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《宫娥》，作者或署名为迭戈·委拉斯开兹，年代著录为1656。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1656 and attributed to the attributed maker, Las Meninas uses oil painting to address selected
-  themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1656，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Las Meninas (the attributed maker, 1656) serves as a oil painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A large oil painting from the mid-Baroque period: "La Las Meninas", 328 x 276 centimeters, is a masterpiece
+  of Diego Velasquez in 1656. It is now in the Prado Museum in Madrid and is in the public domain.
+
+  The picture superimposes multiple layers of reality in the same space: the little princess Margaret stands in the center,
+  with the maids, dwarfs, puppies and people in the studio beside her. The king and queen are reflected in the mirror in the
+  background, and the painter himself stands in front of the large easel. The three-meter-two-meter-long painting shows that
+  this is a work for the main'
+why_here_zh: 《宫娥》（迭戈·委拉斯开兹，1656）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Las Meninas (迭戈·委拉斯开兹, 1656) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：宫娥，迭戈·委拉斯开兹
+- 年代/地区：1656，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Las Meninas — 迭戈·委拉斯开兹'
+- 'Date/region: 1656 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ALas_Meninas_01.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1656, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1656，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《宫娥》](https://pre19century.chenhua.net/paintings/1650s/velazquez-las-meninas-1656-572c42cf.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Las Meninas (the attributed maker, 1656) se
 
 ## English
 
-Dated around 1656 and attributed to the attributed maker, Las Meninas uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Las Meninas (the attributed maker, 1656) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A large oil painting from the mid-Baroque period: "La Las Meninas", 328 x 276 centimeters, is a masterpiece of Diego Velasquez in 1656. It is now in the Prado Museum in Madrid and is in the public domain.
+The picture superimposes multiple layers of reality in the same space: the little princess Margaret stands in the center, with the maids, dwarfs, puppies and people in the studio beside her. The king and queen are reflected in the mirror in the background, and the painter himself stands in front of the large easel. The three-meter-two-meter-long painting shows that this is a work for the main wall of a hall; Velasquez was nearly sixty years old in the 1650s, with brush strokes in front and shapes behind - when viewed up close, they are loose blocks of color, which are gathered into figures when they are retreated. The position of this painting in the history of Western painting largely comes from the fact that it turns "who is looking and who is looking" into the question of the picture itself.
+When looking at this painting, do one thing first: find the mirror in the background, and then find where the artist stands. Neither position is directly in front—their juxtaposition is why this painting has been discussed over and over again for hundreds of years.

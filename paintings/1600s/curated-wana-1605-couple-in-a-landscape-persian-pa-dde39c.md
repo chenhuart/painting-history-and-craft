@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown Persian painter
+  date_original: between circa 1605 and circa 1610 date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1605-00-00T00:00:00Z/9,P1326,+1610-00-00T00:0
+  source_year: 1605
+  license: Public domain
+  object_name: Couple in a landscape - Persian painting (c. 1605-1610)
+  description: Painting from Iran, c. 1605-1610, depicting a couple of lovers in a landscape, and animal motifs surrounding
+    it. The man offers wine to the woman
 ---
 
 ## 中文

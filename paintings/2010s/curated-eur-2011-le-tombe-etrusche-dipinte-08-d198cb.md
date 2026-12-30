@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Franck Schneider
+  date_original: '2011-10-27 15:09:52'
+  source_year: 2011
+  license: CC BY-SA 3.0
+  object_name: Le tombe etrusche dipinte 08
+  description: Tomba dei Leopardi - Nécropole de Monterozzi - Museo archeologico nazionale tarquiniense - MIBAC (La tombe
+    des Léopards)
 ---
 
 ## 中文

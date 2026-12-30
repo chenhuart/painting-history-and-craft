@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《花鸟》，14世纪上半叶。钱选（中国，1235–1307）的风格。册页；纸本水墨设色；画心：29.4 x 28.8厘米（11 9/16 x 11 5/16英寸）
-description_en: 'Flowers and Birds, first half of the 14th Century. Style of Qian Xuan (Chinese, 1235–1307). Album leaf; ink and color on paper; image: 29.4 x 28.8 cm (11 9/16 x 11 5/16 in.).'
-note: |-
-  一幅约作于十四世纪上半叶的纸本水墨设色册页：《花鸟》——花与鸟的折枝小景。画心29.4×28.8厘米。记录署名为钱选（1235–1307）风格——钱选为宋末元初画家，与赵孟頫友善，山水、花鸟、人物皆能，主张「作画贵有古意」，为文人花鸟画的先行者。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
-  钱选的花鸟以「折枝」与「小品」见长：不设背景，花自一枝、鸟自一羽，以「少」见「全」；他身历宋亡，画风取「古意」——追唐（如周昉）而避南宋院体的精能，以「士气」改造「画工气」。此页虽署「风格」而非真迹，仍是研究钱选一系花鸟的重要标本。CC0 使册页可自由高清使用。
-  
-  看这页画，先找花与鸟的「折枝」结构——一枝一羽，没有背景，全凭构图立形；再看设色的薄厚，钱选的色以「透」为贵，纸的本色即是底子的暖调。
-note_en: 'Flowers and Birds, first half of the 14th Century. Style of Qian Xuan (Chinese, 1235–1307). Album leaf; ink and color on paper; image: 29.4 x 28.8 cm (11 9/16 x 11 5/16 in.).
+description_en: 'An album of ink and color on paper made around the first half of the 14th century: "Flowers and Birds" -
+  a small scene of flowers and birds on a branch. The painting center is 29.4 x 28.8 cm. The record is signed as the style
+  of Qian Xuan (1235–1307) - Qian Xuan was a painter in the late Song Dynasty and early Yuan Dynasty. He was friendly with
+  Zhao Mengfu. He could do landscapes, flowers and birds, and figures. He advocated "paintings with ancient meanings" and
+  was a pioneer of literati flower and bird paintings. Currently in the collection of the Cleveland Museum of Art, acquired
+  through the'
+note: '一幅约作于十四世纪上半叶的纸本水墨设色册页：《花鸟》——花与鸟的折枝小景。画心29.4×28.8厘米。记录署名为钱选（1235–1307）风格——钱选为宋末元初画家，与赵孟頫友善，山水、花鸟、人物皆能，主张「作画贵有古意」，为文人花鸟画的先行者。现藏克利夫兰艺术博物馆，经
+  John L. Severance 基金购藏，以 CC0 开放。
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  钱选的花鸟以「折枝」与「小品」见长：不设背景，花自一枝、鸟自一羽，以「少」见「全」；他身历宋亡，画风取「古意」——追唐（如周昉）而避南宋院体的精能，以「士气」改造「画工气」。此页虽署「风格」而非真迹，仍是研究钱选一系花鸟的重要标本。CC0
+  使册页可自由高清使用。
+
+
+  看这页画，先找花与鸟的「折枝」结构——一枝一羽，没有背景，全凭构图立形；再看设色的薄厚，钱选的色以「透」为贵，纸的本色即是底子的暖调。'
+note_en: 'Flowers and Birds, first half of the 14th Century. Style of Qian Xuan (Chinese, 1235–1307). Album leaf; ink and
+  color on paper; image: 29.4 x 28.8 cm (11 9/16 x 11 5/16 in.).
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: first half of the 14th Century，Flowers and Birds，錢選，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1596
   height: 1600
   sha256: 6a246120f49c13ba2499822352d92a7fe94a573e692109f663e57d1cc8dc9286
+story_routes:
+- city-streets
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：花鸟，錢選
+- 年代/地区：first half of the 14th Century，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Flowers and Birds — Qian Xuan'
+- 'Date/region: first half of the 14th Century — 中国'
+- 'Medium/source: Album leaf; ink and color — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1970.70
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《花鸟》（錢選，first half of the 14th Century）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flowers and Birds (Qian Xuan, first half of the 14th Century) adds a Album leaf; ink and color on p sample to
+  the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and color on paper sample to the 中国 sequence, dated first half of the 14th Century, for
+  comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为first half of the 14th Century，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![花鸟，纸本设色，first half of the 14th Century](https://pre19century.chenhua.net/paintings/1300s/flowers-and-birds-1300-d72df94a.jpg)
@@ -127,3 +168,9 @@ images:
 钱选的花鸟以「折枝」与「小品」见长：不设背景，花自一枝、鸟自一羽，以「少」见「全」；他身历宋亡，画风取「古意」——追唐（如周昉）而避南宋院体的精能，以「士气」改造「画工气」。此页虽署「风格」而非真迹，仍是研究钱选一系花鸟的重要标本。CC0 使册页可自由高清使用。
 
 看这页画，先找花与鸟的「折枝」结构——一枝一羽，没有背景，全凭构图立形；再看设色的薄厚，钱选的色以「透」为贵，纸的本色即是底子的暖调。
+
+## English
+
+An album of ink and color on paper made around the first half of the 14th century: "Flowers and Birds" - a small scene of flowers and birds on a branch. The painting center is 29.4 x 28.8 cm. The record is signed as the style of Qian Xuan (1235–1307) - Qian Xuan was a painter in the late Song Dynasty and early Yuan Dynasty. He was friendly with Zhao Mengfu. He could do landscapes, flowers and birds, and figures. He advocated "paintings with ancient meanings" and was a pioneer of literati flower and bird paintings. Currently in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and released under CC0.
+Qian Xuan's flowers and birds are characterized by "broken branches" and "little sketches": no background is set, the flowers are from one branch, and the birds are from one feather, and the "few" is used to see the "complete"; he experienced the fall of the Song Dynasty, and his painting style adopts the "ancient meaning" - following the Tang Dynasty (such as Zhou Fang) and avoiding the spirit of the Southern Song Dynasty, using "morale" to transform the "painting spirit". Although this page is signed "Style" rather than authentic, it is still an important specimen for studying Qian Xuan's series of flowers and birds. CC0 makes the album freely available for HD use.
+When looking at the painting on this page, first look for the "broken branch" structure of the flowers and birds - one branch and one feather, no background, all based on the composition; then look at the thickness of the coloring, Qian chose the color to be "transparent", and the true color of the paper is the warm tone of the base.

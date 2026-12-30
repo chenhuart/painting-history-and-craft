@@ -142,6 +142,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Johann Moritz Rugendas
+  date_original: '2017-03-26 18:25:55'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Johann Moritz Rugendas (1802-1858) . Litografia aquarelada 1835
+  description: Hand-coloured lithograph by Johann Moritz Rugendas, 1835, depicting African women in Brazil. Itaú Cultural
+    collection.
 ---
 
 ## 中文

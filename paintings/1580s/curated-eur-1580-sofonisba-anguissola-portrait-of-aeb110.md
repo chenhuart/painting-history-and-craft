@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sofonisba Anguissola
+  date_original: '1580'
+  source_year: 1580
+  license: Public domain
+  object_name: Portrait of a Young Man label QS:Len,"Portrait of a Young Man" label QS:Les,"Retrato de un joven"
+  description: ''
 ---
 
 ## 中文

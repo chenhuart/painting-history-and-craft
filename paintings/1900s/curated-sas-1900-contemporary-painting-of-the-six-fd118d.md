@@ -154,6 +154,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: mid-17th century
+  source_year: null
+  license: Public domain
+  object_name: Contemporary painting of the sixth Sikh guru, Guru Hargobind. Provincial Mughal school, Deccan, mid-17th century
+  description: 'A contemporary painting of the sixth Sikh guru, Guru Hargobind. Provincial Mughal school, Deccan, mid-17th
+    century. Image: Seattle Art Museum. Published: ''Warrior Saints: Four Centuries of Sikh Military History'' by Amandeep
+    Singh Madra & Pa'
 ---
 
 ## 中文

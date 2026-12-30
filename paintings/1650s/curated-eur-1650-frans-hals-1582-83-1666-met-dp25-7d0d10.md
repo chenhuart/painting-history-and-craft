@@ -141,6 +141,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: After Frans Hals
+  date_original: 1650s date QS:P,+1650-00-00T00:00:00Z/8
+  source_year: 1650
+  license: Public domain
+  object_name: Frans Hals (1582/83–1666) title QS:P1476,en:"Frans Hals (1582/83–1666) " label QS:Len,"Frans Hals (1582/83–1666)
+    " label QS:Lde,"Frans Hals (1582/83–1666)" labe
+  description: This painting was thought to be a self-portrait until 1935. A better copy of the fifteen copies of the lost
+    Self-portrait is in the Indianapolis Museum of Art. The version in the MMA is less dark and the lips are slightly opened.
 ---
 
 ## 中文

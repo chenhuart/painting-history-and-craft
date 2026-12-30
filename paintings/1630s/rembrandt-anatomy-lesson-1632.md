@@ -49,15 +49,23 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 巴洛克核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg/1280px-Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg/1280px-Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/5/52/Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 伦勃朗 1632 年的油画，169.5 × 216.5 厘米，莫瑞泰斯皇家美术馆藏。杜尔普医生站在尸体旁，左手举起被剖开的前臂肌腱；七名同行围成半圈，有人前倾，有人抬头。
-description_en: Rembrandt's 1632 oil, 169.5 × 216.5 cm, Mauritshuis. Dr Tulp stands over the body, lifting the dissected tendons of the forearm with forceps; seven colleagues form a half-circle, some leaning in, one looking up.
+description_en: 'An anatomy lesson is transformed into a portrait session: everyone pays, everyone is recognized, but the
+  corpse is where the light falls.
+
+  A large early Baroque oil painting: "The Anatomy Lesson of Dr. Nicholas Dulp", 169.5 × 216.5 cm. This 1632 work by Rembrandt
+  is in the public domain at the Mauritshuis in The Hague.
+
+  The scene is very specific: Dr. Dulp stood next to the corpse, holding up the dissected forearm tendons with his left hand;
+  seven colleagues formed a half circle, some leaning forward and others raising their heads. This is a variation on the group
+  portrait commissioned by the Du'
 evidence:
   claim: 1632，The Anatomy Lesson of Dr Nicolaes Tulp，伦勃朗，莫瑞泰斯皇家美术馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -75,13 +83,42 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  一幅巴洛克早期的巨幅油画：《尼古拉斯·杜尔普医生的解剖课》，一六九.五×二一六.五厘米。这是伦勃朗 1632 年的作品，现藏海牙莫瑞泰斯皇家美术馆，属公有领域。
-  
+note: '一幅巴洛克早期的巨幅油画：《尼古拉斯·杜尔普医生的解剖课》，一六九.五×二一六.五厘米。这是伦勃朗 1632 年的作品，现藏海牙莫瑞泰斯皇家美术馆，属公有领域。
+
+
   画面记录得很具体：杜尔普医生站在尸体旁，左手举起被剖开的前臂肌腱；七名同行围成半圈，有人前倾，有人抬头。这是荷兰医学行会委托的团体肖像的一种变体——按惯例，这类画应把每位出资人画成可辨识的形象，伦勃朗的处理却是把七个人组织成一条从暗处走向光的弧线：他们不是站成一排领肖像，而是被一具尸体重新安排成一群求知的脸。医生居中，手举起肌腱，讲解的动作与光的方向一致。
-  
-  看这幅画先做一件事：从最亮的那只手开始，沿光线走一圈。伦勃朗把解剖课画成了光的课——七个人各占一个明暗位置，名单变成了构图。
+
+
+  看这幅画先做一件事：从最亮的那只手开始，沿光线走一圈。伦勃朗把解剖课画成了光的课——七个人各占一个明暗位置，名单变成了构图。'
 image_sha256: 309755321caf92944a4af10647b8277f2f649b87c7e3859a933a1f026482303d
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：尼古拉斯·杜尔普医生的解剖课，伦勃朗
+- 年代/地区：1632，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Anatomy Lesson of Dr Nicolaes Tulp — Rembrandt van Rijn'
+- 'Date/region: 1632 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg
+- title: License / rights reference
+  url: https://www.mauritshuis.nl/en/our-collection/artworks/146-the-anatomy-lesson-of-dr-nicolaes-tulp/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《尼古拉斯·杜尔普医生的解剖课》（伦勃朗，1632）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Anatomy Lesson of Dr Nicolaes Tulp (Rembrandt van Rijn, 1632) adds a Oil on canvas sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1632, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 一堂解剖课被画成一次肖像合影：每个人付了钱，每个人都要被认出来，但尸体才是光落下的地方。
@@ -91,3 +128,10 @@ image_sha256: 309755321caf92944a4af10647b8277f2f649b87c7e3859a933a1f026482303d
 画面记录得很具体：杜尔普医生站在尸体旁，左手举起被剖开的前臂肌腱；七名同行围成半圈，有人前倾，有人抬头。这是荷兰医学行会委托的团体肖像的一种变体——按惯例，这类画应把每位出资人画成可辨识的形象，伦勃朗的处理却是把七个人组织成一条从暗处走向光的弧线：他们不是站成一排领肖像，而是被一具尸体重新安排成一群求知的脸。医生居中，手举起肌腱，讲解的动作与光的方向一致。
 
 看这幅画先做一件事：从最亮的那只手开始，沿光线走一圈。伦勃朗把解剖课画成了光的课——七个人各占一个明暗位置，名单变成了构图。
+
+## English
+
+An anatomy lesson is transformed into a portrait session: everyone pays, everyone is recognized, but the corpse is where the light falls.
+A large early Baroque oil painting: "The Anatomy Lesson of Dr. Nicholas Dulp", 169.5 × 216.5 cm. This 1632 work by Rembrandt is in the public domain at the Mauritshuis in The Hague.
+The scene is very specific: Dr. Dulp stood next to the corpse, holding up the dissected forearm tendons with his left hand; seven colleagues formed a half circle, some leaning forward and others raising their heads. This is a variation on the group portrait commissioned by the Dutch Medical Guild - conventionally, this type of painting should depict each sponsor as a recognizable figure, but Rembrandt's treatment organized the seven people into an arc from darkness to light: instead of standing in a row for portraits, they were rearranged by a corpse into a group of faces seeking knowledge. The doctor is in the center, holding up the tendon with his hand, and the movements he explains are in the same direction as the light.
+Do one thing first when looking at this painting: starting from the brightest hand, follow the light in a circle. Rembrandt painted the anatomy lesson as a light lesson - seven people each occupy a light and dark position, and the list becomes a composition.

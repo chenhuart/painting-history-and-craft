@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raja Ravi Varma
+  date_original: 1898 date QS:P571,+1898-00-00T00:00:00Z/9
+  source_year: 1898
+  license: Public domain
+  object_name: '"Shakuntala looking back to glimpse Dushyanta"'
+  description: She looks back at her lover, pretending to remove a thorn from her foot.
 ---
 
 ## 中文

@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: circa 1580-1590
+  source_year: 1580
+  license: Public domain
+  object_name: A scene from the Battle of Karbala, Ottoman Baghdad, circa 1580-90
+  description: A SCENE FROM THE BATTLE OF KARBALA OTTOMAN BAGHDAD, CIRCA 1580-90 Opaque pigments heightened with gold on paper,
+    the reverse with 18ll. black nasta'liq with headings and key words in red, between gold and polychrome rules, pencil numbers
+    on
 ---
 
 ## 中文

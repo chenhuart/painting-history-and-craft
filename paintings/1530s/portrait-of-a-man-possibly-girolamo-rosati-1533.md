@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这位衣着优雅的男士的姿态令人费解。
-description_en: The gesture of the elegantly dressed man is a mystery.
-note: |-
-  一幅 1533–1534 年的油画：《男子肖像，可能是吉罗拉莫·罗萨蒂》。画心 108.2×100.5 厘米——近正方形的大幅（含框 135.9×128 厘米），记录署名洛伦佐·洛托（Lorenzo Lotto），现藏克利夫兰艺术博物馆，经 Hanna 基金捐赠入藏，CC0 开放。
-  
+description_en: 'An oil painting from 1533–1534: Portrait of a Man, Possibly Girolamo Rosati. Center 108.2 × 100.5 cm - large,
+  nearly square (framed 135.9 × 128 cm), signed Lorenzo Lotto, now in the collection of the Cleveland Museum of Art, donated
+  by the Hanna Foundation, open to CC0.
+
+  Note from the source: The posture of this elegantly dressed man is puzzling - there seems to be a misalignment between gestures
+  and body orientation. This is one of the hallmarks of Lotto''s portraits: the characters in his paintings often have a bit
+  of indescribable tension or alienation, and the gaze and posture are inconsiste'
+note: '一幅 1533–1534 年的油画：《男子肖像，可能是吉罗拉莫·罗萨蒂》。画心 108.2×100.5 厘米——近正方形的大幅（含框 135.9×128 厘米），记录署名洛伦佐·洛托（Lorenzo Lotto），现藏克利夫兰艺术博物馆，经
+  Hanna 基金捐赠入藏，CC0 开放。
+
+
   源注著录：这位衣着优雅的男士的姿态令人费解——手势与身体朝向之间似乎存在错位，这正是洛托肖像的标志之一：他笔下的人物常带着一点说不清的紧张或疏离，目光与姿态彼此不协调，观者被留在「读不懂」的位置上。洛托是威尼斯画派外的独立声音，长期在北部城市流动；画中人身份或为音乐家罗萨蒂，源注以「可能」著录，此处不展开。
-  
-  看这幅画先模仿那个「费解」的姿势：把手放到画中人的位置上，体会别扭从何而来——洛托故意让你别扭，这就是他的人物始终醒着的原因。
+
+
+  看这幅画先模仿那个「费解」的姿势：把手放到画中人的位置上，体会别扭从何而来——洛托故意让你别扭，这就是他的人物始终醒着的原因。'
 note_en: 'The gesture of the elegantly dressed man is a mystery.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: 1533–34，Portrait of a Man, Possibly Girolamo Rosati，Lorenzo Lotto，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1478
   height: 1600
   sha256: eb965455c4976c202874f1da7a5f520629d1fce9e490c00ac3a7509e3e597950
+story_routes:
+- continuous-narrative
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：男子肖像，可能是吉罗拉莫·罗萨蒂，Lorenzo Lotto
+- 年代/地区：1533–34，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Man, Possibly Girolamo Rosati — Lorenzo Lotto'
+- 'Date/region: 1533–34 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1950.250
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《男子肖像，可能是吉罗拉莫·罗萨蒂》（Lorenzo Lotto，1533–34）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Man, Possibly Girolamo Rosati (Lorenzo Lotto, 1533–34) adds a oil on canvas sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1533–34, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1533–34，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![男子肖像，可能是吉罗拉莫·罗萨蒂，油画，1533–34](https://pre19century.chenhua.net/paintings/1530s/portrait-of-a-man-possibly-girolamo-rosati-1533-8965384b.jpg)
@@ -127,3 +166,9 @@ images:
 源注著录：这位衣着优雅的男士的姿态令人费解——手势与身体朝向之间似乎存在错位，这正是洛托肖像的标志之一：他笔下的人物常带着一点说不清的紧张或疏离，目光与姿态彼此不协调，观者被留在「读不懂」的位置上。洛托是威尼斯画派外的独立声音，长期在北部城市流动；画中人身份或为音乐家罗萨蒂，源注以「可能」著录，此处不展开。
 
 看这幅画先模仿那个「费解」的姿势：把手放到画中人的位置上，体会别扭从何而来——洛托故意让你别扭，这就是他的人物始终醒着的原因。
+
+## English
+
+An oil painting from 1533–1534: Portrait of a Man, Possibly Girolamo Rosati. Center 108.2 × 100.5 cm - large, nearly square (framed 135.9 × 128 cm), signed Lorenzo Lotto, now in the collection of the Cleveland Museum of Art, donated by the Hanna Foundation, open to CC0.
+Note from the source: The posture of this elegantly dressed man is puzzling - there seems to be a misalignment between gestures and body orientation. This is one of the hallmarks of Lotto's portraits: the characters in his paintings often have a bit of indescribable tension or alienation, and the gaze and posture are inconsistent with each other, leaving the viewer in a position of "unreadability". Lotto was an independent voice outside the Venetian School, and had been circulating in the northern city for a long time. The identity of the person in the painting may be Rosati, a musician, and the source note records it as "possible", which will not be discussed here.
+When looking at this painting, first imitate the "puzzling" gesture: put your hand on the position of the person in the painting, and understand where the awkwardness comes from - Lotto deliberately makes you awkward, which is why his characters are always awake.

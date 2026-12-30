@@ -144,6 +144,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Formerly attributed to Zhang Gui (active mid-12th century)
+  date_original: 17th - 18th century
+  source_year: null
+  license: CC0
+  object_name: Courtesans with fan and flute
+  description: Qing Dynasty historical painting, hanging scroll (mounted on panel) 17th - 18th century. In the In the Ming
+    (1368-1644) and Qing (1644-1911) dynasties, visits to urban pleasure quarters were a regular occurrence in upper-class
+    life. For edu
 ---
 
 ## 中文

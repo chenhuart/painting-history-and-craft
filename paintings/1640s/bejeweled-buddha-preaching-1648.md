@@ -80,17 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 尼泊尔的布面宗教绘画在新瓦尔语中被称为“帕乌巴”（paubha）。
-description_en: Nepalese devotional paintings on cloth are called "paubha" in the Newari language.
-note: |-
-  一幅十七世纪中期的布面宗教绘画：《宝石佛陀说法像》，通幅一〇九.五×八二.五厘米，蛋彩绘于布面。作者未著录，年代标为 1648 年，现藏克利夫兰艺术博物馆，由 J. H. Wade 基金购置，以 CC0 开放。
-  
+description_en: 'A religious painting on canvas from the mid-17th century: "The Jeweled Buddha Sermon", 109.5 x 82.5 cm in
+  width, painted in egg tempera on canvas. Uncited author, dated 1648, now in the collection of the Cleveland Museum of Art,
+  purchased from the J. H. Wade Fund and open under CC0.
+
+  The source description gives the place of origin and name: Nepal''s religious paintings on canvas are called "paubha" in
+  the New Var language. Nepali painters have had long-term relationships with Tibetan painters. Paupa is famous for his rich
+  colors, gold lines and fine decorations. The composition of the sermon pi'
+note: '一幅十七世纪中期的布面宗教绘画：《宝石佛陀说法像》，通幅一〇九.五×八二.五厘米，蛋彩绘于布面。作者未著录，年代标为 1648 年，现藏克利夫兰艺术博物馆，由 J. H. Wade 基金购置，以 CC0 开放。
+
+
   源著录给了产地与名称：尼泊尔的布面宗教绘画在新瓦尔语中被称为「帕乌巴」（paubha）。尼泊尔的画工与西藏的画坊长期往来，帕乌巴以浓艳的设色、金线与细密的装饰著称，说法图的构图有固定法度：佛陀居中结跏趺坐，两侧胁侍与眷属分列，上方天部、下方供养与护法层层排开，每一层都按量度经的位置摆放。「宝石」之名指向画面里的装饰处理——冠饰、光环与台座上的金与宝石被逐一画出，说法的场景因此同时是一场装饰的展示。
-  
-  看这幅帕乌巴先分层：从上往下数一遍——天部、主尊、胁侍、台座、供养人。尼泊尔唐卡的每一层都是一套独立的小构图，先看清层，再看佛。
+
+
+  看这幅帕乌巴先分层：从上往下数一遍——天部、主尊、胁侍、台座、供养人。尼泊尔唐卡的每一层都是一套独立的小构图，先看清层，再看佛。'
 note_en: 'Nepalese devotional paintings on cloth are called "paubha" in the Newari language.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: 1648，Bejeweled Buddha Preaching，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 1213
   height: 1600
   sha256: b0ff31dfdf3b20f42f73468284b0f6676249c535e6c7c5bad1cafdb298ddbcd5
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：宝石佛陀说法像，作者不详（源站未著录）
+- 年代/地区：1648，跨地域
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Bejeweled Buddha Preaching — 作者不详（源站未著录）'
+- 'Date/region: 1648 — 跨地域'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1973.69
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《宝石佛陀说法像》（作者不详（源站未著录），1648）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Bejeweled Buddha Preaching (作者不详（源站未著录）, 1648) adds a Gum tempera, ink, and gold on  sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on cloth sample to the 跨地域 sequence, dated 1648, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为1648，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![宝石佛陀说法像，蛋彩，1648](https://pre19century.chenhua.net/paintings/1640s/bejeweled-buddha-preaching-1648-39ff885b.jpg)
@@ -127,3 +166,9 @@ images:
 源著录给了产地与名称：尼泊尔的布面宗教绘画在新瓦尔语中被称为「帕乌巴」（paubha）。尼泊尔的画工与西藏的画坊长期往来，帕乌巴以浓艳的设色、金线与细密的装饰著称，说法图的构图有固定法度：佛陀居中结跏趺坐，两侧胁侍与眷属分列，上方天部、下方供养与护法层层排开，每一层都按量度经的位置摆放。「宝石」之名指向画面里的装饰处理——冠饰、光环与台座上的金与宝石被逐一画出，说法的场景因此同时是一场装饰的展示。
 
 看这幅帕乌巴先分层：从上往下数一遍——天部、主尊、胁侍、台座、供养人。尼泊尔唐卡的每一层都是一套独立的小构图，先看清层，再看佛。
+
+## English
+
+A religious painting on canvas from the mid-17th century: "The Jeweled Buddha Sermon", 109.5 x 82.5 cm in width, painted in egg tempera on canvas. Uncited author, dated 1648, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Fund and open under CC0.
+The source description gives the place of origin and name: Nepal's religious paintings on canvas are called "paubha" in the New Var language. Nepali painters have had long-term relationships with Tibetan painters. Paupa is famous for his rich colors, gold lines and fine decorations. The composition of the sermon picture has a fixed standard: the Buddha sits in lotus position in the middle, with attendants and relatives on both sides. The name "Gemstone" refers to the decorative treatment in the painting - the gold and gemstones on the crown, halo and pedestal are drawn one by one. The scene of the sermon is therefore also a display of decoration.
+When looking at this painting of Paupa, first look at the layers: count them from top to bottom—the deity, the main deity, the attendants, the pedestal, and the donor. Each layer of a Nepali thangka is a set of independent small compositions. Look at the layers first, and then look at the Buddha.

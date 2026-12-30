@@ -155,6 +155,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: British Library
+  date_original: 16 th century date QS:P,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Timurids fighting Turkomans. Battle between the armies of Abu Bakr of Tabriz, son of Miranshah, and Qara Yusuf
+    Qaraqoyunlu (1407). A miniature painting from a s
+  description: Battle of Nakhchivan . Timurids fighting Turkomans. Battle between the armies of Abu Bakr of Tabriz, son of
+    Miran Shah , and Qara Yusuf Qaraqoyunlu (1407). A miniature painting from a sixteenth century manuscript of Mirkhvand's
+    Rawzat al-Sa
 ---
 
 ## 中文

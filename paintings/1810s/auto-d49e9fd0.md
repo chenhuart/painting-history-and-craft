@@ -92,12 +92,43 @@ note: '一幅1815年的静物画：《橙子与书》。记录署名 Raphaelle P
 
   看这幅画先找光源：橙子的高光落在哪一侧、书脊的暗面多深——皮尔的静物以「摸得着」的质感著称；再看橙子与书的位置关系：水果与书并置，是那个年代静物画惯用的「感官与理智」的对话。'
 description_zh: 本页是一件收录于跨地域图像序列的绘画文献《橙与书》静物》，作者或署名为Raphaelle Peale，年代著录为1815。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Still Life with Orange and Book by Raphaelle Peale (c. 1815) is a painting work in the American still life
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件绘画样本，年代著录为1815，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Still Life with Orange and Book (Raphaelle Peale, 1815) serves as a painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A still life from 1815: "Oranges and Books". Record signed by Raphaelle Peale (Raphaelle Peale, 1774–1825)—the
+  first professional still life painter in the United States and brother of Charles Wilson Peale—currently in the Los Angeles
+  County Museum of Art (LACMA 83.1.13), public domain; the source site does not record the size and painting details. This
+  article is condensed into the text of the file card according to the field and subject matter.
+
+  Peale started with miniature portraits in Philadelphia in his early years, and later specialized in still lifes after suffering
+  from alcoholism. He i'
+why_here_zh: 《橙与书》静物》（Raphaelle Peale，1815）为跨地域序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Still Life with Orange and Book (Raphaelle Peale, 1815) adds a 绘画 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：橙与书》静物，Raphaelle Peale
+- 年代/地区：1815，跨地域
+- 媒介/来源：绘画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Still Life with Orange and Book — Raphaelle Peale'
+- 'Date/region: 1815 — 跨地域'
+- 'Medium/source: 绘画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Still_life_with_orange_and_book-raphaelle_peale.JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 绘画 sample to the 跨地域 sequence, dated 1815, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1815，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Still life with orange and book](https://paint19c.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg)
@@ -110,6 +141,6 @@ why_here_en: In the transregional contexts sequence, Still Life with Orange and 
 
 ## English
 
-Still Life with Orange and Book by Raphaelle Peale (c. 1815) is a painting work in the American still life tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Still Life with Orange and Book (Raphaelle Peale, 1815) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A still life from 1815: "Oranges and Books". Record signed by Raphaelle Peale (Raphaelle Peale, 1774–1825)—the first professional still life painter in the United States and brother of Charles Wilson Peale—currently in the Los Angeles County Museum of Art (LACMA 83.1.13), public domain; the source site does not record the size and painting details. This article is condensed into the text of the file card according to the field and subject matter.
+Peale started with miniature portraits in Philadelphia in his early years, and later specialized in still lifes after suffering from alcoholism. He is known as the "Father of American Still Life Painting". His oranges, cakes and glassware are often juxtaposed with books and musical instruments. They are not only a modern variant of the "Voidist" still life, but also a self-portrait of "wealth and knowledge" by the citizens of the New Republic. In the United States at the turn of the 18th and 19th centuries, still life paintings were a respectable mirror on the walls of emerging middle-class families.
+When looking at this painting, first look for the light source: which side does the highlight of the orange fall on, and how deep is the dark side of the spine of the book - Peele's still lifes are famous for their "tangible" quality; then look at the positional relationship between the orange and the book: the juxtaposition of the fruit and the book is a common dialogue between the senses and reason in the still life paintings of that era.

@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: circa 1335 date QS:P571,+1335-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1335
+  license: Public domain
+  object_name: Rustam Shoots Isfandiyar in the Eyes, folio from the Great Ilkhanid Shahnama
+  description: Rustam Shoots Isfandiyar in the Eyes (painting, recto; text, verso), illustrated folio from a manuscript of
+    the Great Ilkhanid Shahnama (Book of Kings). Artist Unknown. Ink, colors, and gold on pape. 50 x 39.5 cm. Tabriz, c. 1335.
+    Harvard A
 ---
 
 ## 中文

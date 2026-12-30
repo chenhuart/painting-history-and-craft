@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Robert Koldewey
+  date_original: '1914'
+  source_year: 1914
+  license: Public domain
+  object_name: Eastern towers of Ishtar gates
+  description: '"The decoration of the walls of the Ishtar Gate consisted of alternated figures of bulls and dragons ( sirrush
+    ). They are placed in horizontal rows on the parts of the walls that are open to observation by those entering or passing
+    (Fig. 2'
 ---
 
 ## 中文

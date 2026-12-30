@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bonhams
+  date_original: between 1660 and 1661 date QS:P,+1660-00-00T00:00:00Z/8,P1319,+1660-00-00T00:00:00Z/9,P1326,+1661-00-00T00:00:00Z/9
+  source_year: 1660
+  license: Public domain
+  object_name: A Safavid nobleman standing in a landscape, signed by Shaykh 'Abbasi, Persia, dated 1660-61
+  description: A Safavid nobleman standing in a landscape, signed by Shaykh 'Abbasi Persia, dated AH 1071/AD 1660-61 pen and
+    ink with some gouache on paper laid down on an 18th Century album page with gilt-decorated floral borders, signature and
+    date at l
 ---
 
 ## 中文

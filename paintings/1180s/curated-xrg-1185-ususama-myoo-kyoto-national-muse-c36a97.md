@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Heian-period artist
+  date_original: Heian period (794-1185)
+  source_year: 1185
+  license: Public domain
+  object_name: Ususama Myoo (Kyoto National Museum)
+  description: Ususama Myoo, Kyoto National Museum, Japan
 ---
 
 ## 中文

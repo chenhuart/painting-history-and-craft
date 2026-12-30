@@ -110,13 +110,44 @@ note: '丰斯·海恩斯布鲁克 1984 年的作品，媒材未载，题为《�
 
   雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块。在“山水与自然”的开放许可线索里，这是海恩斯布鲁克早期少数直接面对地景的画：一张画记录了观看方式转变前的最后一眼。1984 年的东荷兰冬景因此是海恩斯布鲁克作品系谱里的分水岭：此后同一片地景被拆成抽象色块，这张画保留了地平线最后的形状。'
 description_zh: 本页是一件收录于欧洲图像序列的绘画（媒材未载）文献《荷兰东部冬景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1984。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Winter Landscape in the East of the Netherlands by Fons Heijnsbroek (c. 1984) is a painting (medium not stated)
-  work in the Abstract art tradition of Europe. The image opens a landscape theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件绘画（媒材未载）样本，年代著录为1984，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) serves as a
-  painting (medium not stated) example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'Landscape painted in the winter of 1984 in the area of ​​d''Achthoek. The artist would later break up the
+  same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction:
+  first remembering the horizon, then letting it disappear.
+
+  In the clue of "Open License" of "Landscape and Nature", the winter landscape of East Holland in 1984 is one of the few
+  paintings in Hainesbruck''s early period that directly faces the landscape. The snow, farmhouses, and low tree lines are
+  still discernible, but the brushstrokes have begun to push the landscape'
+why_here_zh: 《荷兰东部冬景》（丰斯·海恩斯布鲁克，1984）为欧洲序列提供一件绘画（媒材未载）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) adds a painting (medium not stated)
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：荷兰东部冬景，丰斯·海恩斯布鲁克
+- 年代/地区：1984，欧洲
+- 媒介/来源：绘画（媒材未载），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Winter Landscape in the East of the Netherlands — Fons Heijnsbroek'
+- 'Date/region: 1984 — 欧洲'
+- 'Medium/source: painting (medium not stat — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Winter_landscape_in_East_of_The_Netherlands,_painting_by_Dutch_artist_Fons_Heijnsbroek,_1984.png
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a painting (medium not stated) sample to the 欧洲 sequence, dated 1984, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件绘画（媒材未载）样本，年代著录为1984，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -134,6 +165,9 @@ why_here_en: In the Europe sequence, Winter Landscape in the East of the Netherl
 
 ## English
 
-Winter Landscape in the East of the Netherlands by Fons Heijnsbroek (c. 1984) is a painting (medium not stated) work in the Abstract art tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) serves as a painting (medium not stated) example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Landscape painted in the winter of 1984 in the area of ​​d'Achthoek. The artist would later break up the same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction: first remembering the horizon, then letting it disappear.
+In the clue of "Open License" of "Landscape and Nature", the winter landscape of East Holland in 1984 is one of the few paintings in Hainesbruck's early period that directly faces the landscape. The snow, farmhouses, and low tree lines are still discernible, but the brushstrokes have begun to push the landscape into flat patches of color.
+Fons Hainsbruck's 1984 work, medium not listed, titled "Winter Landscape in the East of the Netherlands", self-published by the artist and open under CC0.
+Landscape painted in the winter of 1984 in the area of ​​d'Achthoek. The artist would later break up the same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction: first remembering the horizon, then letting it disappear.
+When looking at this painting, first look for the horizon: the snow, farmhouses and low tree lines are still identifiable, but the brushstrokes have begun to push the landscape into flat color blocks; look at the color again: the gray, brown and light blue of the winter landscape are juxtaposed, and the boundaries between the sky and the snow are bitten open by the brushstrokes.
+The snow, farmhouses, and low tree lines are still discernible, but the brushstrokes have begun to push the landscape into flat patches of color. In the open license thread of "Landscape and Nature", this is one of the few early paintings by Haynes Brooke that directly faces the landscape: a painting that records the last look before the way of seeing changes. The winter landscape of East Holland of 1984 is therefore a watershed in the genealogy of Hainesbruck's work: since then the same landscape has been broken down into abstract blocks of color, and this painting retains the last shape of the horizon line.

@@ -143,6 +143,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bassel Khabbaz
+  date_original: '2016-06-29 22:27:37'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Great Mosque of the Umayyads - Intrance
+  description: This is a photo of a monument in Syria identified by the ID
 ---
 
 ## 中文

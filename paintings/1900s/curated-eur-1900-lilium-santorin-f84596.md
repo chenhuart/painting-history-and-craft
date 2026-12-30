@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: TAP-Service, Athens, Greece
+  date_original: '2007-03-20 00:15:30'
+  source_year: 2007
+  license: Public domain
+  object_name: Lilium santorin
+  description: Frescoes of Lilium sp. in Santorin from 1500 BC.
 ---
 
 ## 中文

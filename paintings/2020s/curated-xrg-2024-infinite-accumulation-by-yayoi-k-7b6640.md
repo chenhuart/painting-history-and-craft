@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: The wub
+  date_original: '2024-08-17 21:30:34'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Infinite Accumulation by Yayoi Kusama 2024-08-17 - 03
+  description: '"Infinite Accumulation" by Yayoi Kusama at Liverpool Street station, London'
 ---
 
 ## 中文

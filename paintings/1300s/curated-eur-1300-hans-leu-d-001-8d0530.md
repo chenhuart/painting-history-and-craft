@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hans Leu the Elder
+  date_original: between 1490 and 1495 date QS:P571,+1490-00-00T00:00:00Z/8,P1319,+1490-00-00T00:00:00Z/9,P1326,+1495-00-00T00:00:00Z/9
+  source_year: 1490
+  license: Public domain
+  object_name: Der Höllensturz, Erzengel Michael im Kampf mit Luzifer
+  description: ''
 ---
 
 ## 中文

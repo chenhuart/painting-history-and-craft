@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wassily Kandinsky
+  date_original: '2023-12-15 14:59:40'
+  source_year: 2023
+  license: Public domain
+  object_name: Wassily Kandinsky, 1920 - Red Oval
+  description: 'Artist: Vassily Kandinsky Title: Red Oval Date:1920 Photo taken at the Art Gallery of New South Wales.'
 ---
 
 ## 中文

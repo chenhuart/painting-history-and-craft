@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 6 th century date QS:P,+550-00-00T00:00:00Z/7 -5 th century date QS:P,+450-00-00T00:00:00Z/7 avant J.C.
+  source_year: null
+  license: Public domain
+  object_name: (cf. fig. 9) Boite laquée, tombe 2 de Baoshan, vue d'ensemble
+  description: '(cf. fig. 9) Détail de l''ensemble d''une Boite laquée, tombe 2 de Baoshan , Jingmen, province du Hubei ,
+    anonyme, Zhou orientaux, 316 av. J.C.-C ou ant. : Scène de procession et de congratulation, haut. 10,8 cm, diam. 27,9
+    cm. Au Musée provi'
 ---
 
 ## 中文

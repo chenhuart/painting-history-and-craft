@@ -112,14 +112,47 @@ note: '卢娜手持新月、驾双马战车越过地景；这是前望远镜时�
 
   补充：牌面以铜版排线刻出月亮女神与双马战车，新月的形状是画面最显眼的符号；观看时先找卢娜的手持物，再看战车的朝向。'
 description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《卢娜（月亮），天球系列第41号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Luna (from the Tarocchi, series
-  A: Firmaments of the Universe, #41) uses engraving to address selected themes imagery in the visual culture of Europe. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.'
-why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Europe sequence, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series
-  Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.'
+description_en: 'Luna holds the crescent moon and rides a chariot across the landscape; this is a pictorial understanding
+  of the moon in the pre-telescope era.
+
+  In the "space" clue of "landscape and nature", the moon is written as a goddess driving across the sky, and the night sky
+  has a narrative role.
+
+  A pre-1467 etching: Luna, Celestial Sphere Series No. 41. Record Signed E Series Talocchi Master, now in the collection
+  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
+  museum''s collection.
+
+  Luna is the moon goddess in Roman mythology and cor'
+why_here_zh: 《卢娜（月亮），天球系列第41号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series Tarocchi, before
+  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- material
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：卢娜（月亮），天球系列第41号，E 系列塔罗奇大师
+- 年代/地区：before 1467，欧洲
+- 媒介/来源：铜版画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Luna (from the Tarocchi, series A: Firmaments of t — Master of the E-Series Tarocchi'
+- 'Date/region: before 1467 — 欧洲'
+- 'Medium/source: engraving — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1924.432.41
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 卢娜手持新月、驾双马战车越过地景；这是前望远镜时代对月亮的图像化理解。
 
@@ -134,6 +167,9 @@ why_here_en: 'In the Europe sequence, Luna (from the Tarocchi, series A: Firmame
 
 ## English
 
-Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) uses engraving to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Luna holds the crescent moon and rides a chariot across the landscape; this is a pictorial understanding of the moon in the pre-telescope era.
+In the "space" clue of "landscape and nature", the moon is written as a goddess driving across the sky, and the night sky has a narrative role.
+A pre-1467 etching: Luna, Celestial Sphere Series No. 41. Record Signed E Series Talocchi Master, now in the collection of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the museum's collection.
+Luna is the moon goddess in Roman mythology and corresponds to change, emotion and night in the astrological tradition. Each card in the Celestial Sphere series is a "celestial personality": the moon card often depicts a female image of a new or full moon, combined with astrological symbols. Master E-series Talocchi made this set of images into copperplate engravings that could be printed in batches - playing cards were a standard social item for Renaissance aristocrats, and printing allowed the images to be circulated in sets for the first time.
+When looking at this card, first look at the moon phase: The identity of the Moon card lies in the shape of the "moon" - the new moon, the full moon or the female profile in the moon wheel. Look at the copper plate lines again: the difference between the uniform lines of printing and hand drawing is the signature of the print.
+Supplement: The face of the card is engraved with copperplate lines to depict the Moon Goddess and a two-horse chariot. The shape of the crescent moon is the most conspicuous symbol on the picture. When viewing, first look for Luna's hand, and then look at the direction of the chariot.

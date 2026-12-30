@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pierre-Émile Berthélemy
+  date_original: '1869'
+  source_year: 1869
+  license: Public domain
+  object_name: 'French: Attaque et prise de Canton, 29 décembre 1857 title QS:P1476,fr:"Attaque et prise de Canton, 29 décembre
+    1857 " label QS:Lfr,"Attaque et prise de Canton,'
+  description: Attaque et prise de Canton
 ---
 
 ## 中文

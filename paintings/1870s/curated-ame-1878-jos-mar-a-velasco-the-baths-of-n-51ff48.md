@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: José María Velasco
+  date_original: '1878'
+  source_year: 1878
+  license: Public domain
+  object_name: José María Velasco, The Baths of Nezahualcóyotl (1878)
+  description: José María Velasco, Mexican, 1840–1912. The Baths of Nezahualcóyotl, 1878. Oil on paper laid down on canvas.
+    Work owned by the Museo Nacional de Arte, INBAL, Mexico City. This work was photographed at the Minneapolis Institute
+    of Art. It de
 ---
 
 ## 中文

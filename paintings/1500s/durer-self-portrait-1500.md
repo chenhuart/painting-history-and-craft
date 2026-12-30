@@ -95,12 +95,43 @@ note: '一幅 1500 年的木板油画：丢勒的自画像，画心 67.1×48.9 �
 
   这是欧洲艺术史上第一幅以如此方式呈现的独立自画像之一：文艺复兴的人开始把「我」当作值得画的主题。看这幅画先看眼睛——视线直直落在观者身上，五百年不变；再看右手抬起的位置：它既像祝福的手势，也像宣誓。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《自画像（二十八岁）》，作者或署名为阿尔布雷希特·丢勒，年代著录为1500。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1500 by the attributed maker, Self-Portrait at the Age of 28 belongs to the visual tradition
-  of Europe and is rendered in oil painting. It can be read as a selected themes image within Northern Renaissance: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1500，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Self-Portrait at the Age of 28 (the attributed maker, 1500) serves as a oil painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil on panel from 1500: Dürer''s Self-Portrait, center 67.1 x 48.9 cm. Recorded signed Albrecht Dürer,
+  now in the Alte Pinakothek, Munich, open to the public domain.
+
+  This painting has a special status in the history of art: Dürer was twenty-eight years old, a frontal bust, with long hair
+  hanging down his shoulders, and a hand touching his chest. The composition and proportions are almost mathematically precise.
+  He later called this approach of facing the viewer directly and approaching a divine front as a divine image style. This
+  piece is often regarded as the beginning of his practice of th'
+why_here_zh: 《自画像（二十八岁）》（阿尔布雷希特·丢勒，1500）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Self-Portrait at the Age of 28 (阿尔布雷希特·丢勒, 1500) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：自画像（二十八岁），阿尔布雷希特·丢勒
+- 年代/地区：1500，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Self-Portrait at the Age of 28 — 阿尔布雷希特·丢勒'
+- 'Date/region: 1500 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AAlbrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1500, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1500，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《自画像（二十八岁）》](https://pre19century.chenhua.net/paintings/1500s/durer-self-portrait-1500-4067ccb1.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Self-Portrait at the Age of 28 (the attribu
 
 ## English
 
-Created around 1500 by the attributed maker, Self-Portrait at the Age of 28 belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Northern Renaissance: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Self-Portrait at the Age of 28 (the attributed maker, 1500) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil on panel from 1500: Dürer's Self-Portrait, center 67.1 x 48.9 cm. Recorded signed Albrecht Dürer, now in the Alte Pinakothek, Munich, open to the public domain.
+This painting has a special status in the history of art: Dürer was twenty-eight years old, a frontal bust, with long hair hanging down his shoulders, and a hand touching his chest. The composition and proportions are almost mathematically precise. He later called this approach of facing the viewer directly and approaching a divine front as a divine image style. This piece is often regarded as the beginning of his practice of this composition. The oil painting technique is based on the Dutch tradition, using transparent overdying to stack up the texture of skin and fabric. The background is dark, and the characters seem to emerge from the darkness. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+This is one of the first independent self-portraits in the history of European art to be presented in this way: Renaissance people began to regard "I" as a subject worthy of painting. When looking at this painting, first look at the eyes - the gaze falls directly on the viewer, unchanged for five hundred years; then look at the raised position of the right hand: it is both a blessing gesture and an oath.

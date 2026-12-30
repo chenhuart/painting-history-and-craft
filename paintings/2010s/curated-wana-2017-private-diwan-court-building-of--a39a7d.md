@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: '2017-03-17'
+  source_year: 2017
+  license: Public domain
+  object_name: Private Diwan (Court building) of Shah Safi I of Persia
+  description: This is an image from about 1625 - 1649, of Shah Safi's privat court in which he considerd public matters.
+    This monument doesn't exist anymore, it was destroyed many years ago. The painting is 220 mm × 333 mm (8.7 in × 13.1 in),
+    made in gou
 ---
 
 ## 中文

@@ -150,6 +150,17 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Woweamence
+  date_original: '2013-10-06 15:15:10'
+  source_year: 2013
+  license: CC BY-SA 3.0
+  object_name: HK HKCEC Wan Chai 蘇富比 Sotheby's Preview 拍賣 預展 Lot 1009 Warrior 6 - 徐敏君 Yue Minjun Exhibition hall interior
+    Oct-2013
+  description: Sold Lot 1009 CONTEMPORARY TERRACOTTA WARRIOR SERIES NO. 6 at zh:蘇富比 拍賣前 預展, Sotheby's Auction preview exhibition
+    in October, 2013 Hong Kong, China
 ---
 
 ## 中文

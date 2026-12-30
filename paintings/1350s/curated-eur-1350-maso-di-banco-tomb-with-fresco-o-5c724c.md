@@ -144,6 +144,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Maso di Banco
+  date_original: 1340s date QS:P571,+1340-00-00T00:00:00Z/8
+  source_year: 1340
+  license: Public domain
+  object_name: Tomb with fresco of the resurrection of a member of the Bardi family
+  description: ''
 ---
 
 ## 中文

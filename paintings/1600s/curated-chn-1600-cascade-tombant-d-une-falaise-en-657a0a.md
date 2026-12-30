@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mei Qing
+  date_original: between 1623 and 1697 date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1623-00-00T00:00:00Z/9,P1326,+1697-00-00T00:00:00Z/9
+  source_year: 1623
+  license: Public domain
+  object_name: Cascade tombant d'une falaise en surplomb par Mei Qing
+  description: 'Cascade tombant d''une falaise en surplomb par le peintre chinois Mei Qing (1623-1697). Rouleau en hauteur
+    - 298x55 centimètres - Encre sur papier. Musée Östasiatiska de Stockholm , inventaire: NMOK 540.'
 ---
 
 ## 中文

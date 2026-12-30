@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Thompson, Elizabeth Southerden (British painter, 1846-1933) (artist)
+  date_original: Unknown date
+  source_year: null
+  license: Public domain
+  object_name: Elizabeth Thompson. Scotland forever, GD019082
+  description: 'Title Elizabeth Thompson. Scotland forever! Contributor Thompson, Elizabeth Southerden (British painter, 1846-1933)
+    (artist) Series EuroPhot. Art history. 19th century. Paintings. History painting. History EuroPhot. Kunstgeschiedenis.
+    19de '
 ---
 
 ## 中文

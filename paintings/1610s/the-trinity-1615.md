@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅色彩鲜艳的祭坛画创作于安特卫普，这里是天主教佛兰德斯地区的宗教学习中心。
-description_en: This vividly colored altarpiece was made in Antwerp, the center of religious learning in Catholic Flanders.
-note: |-
-  一幅巴洛克早期的木板油画祭坛画：《三位一体》，画心一一四点.六×七三点.九厘米，装框后高一三四厘米、宽一〇七厘米。记录署名 Hendrik van Balen（亨德里克·范·巴伦），年代标为约 1620 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
-  
+description_en: 'An early Baroque oil-on-wood panel altarpiece: "Trinity", with a center of 114.6 x 73.9 cm. After being framed,
+  it is 134 cm high and 107 cm wide. Record signed Hendrik van Balen, dated circa 1620, now in the collection of the Cleveland
+  Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and released under CC0.
+
+  The source description gives context: this brightly colored altarpiece was painted in Antwerp, a center of religious learning
+  in the Catholic Flanders region. There are several fixed patterns of the Trinity in Catholic iconography - the Father, Son
+  and Holy Spi'
+note: '一幅巴洛克早期的木板油画祭坛画：《三位一体》，画心一一四点.六×七三点.九厘米，装框后高一三四厘米、宽一〇七厘米。记录署名 Hendrik van Balen（亨德里克·范·巴伦），年代标为约 1620 年，现藏克利夫兰艺术博物馆，经
+  Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+
+
   源著录给了产地语境：这幅色彩鲜艳的祭坛画创作于安特卫普，这里是天主教佛兰德斯地区的宗教学习中心。三位一体在天主教图像里有几种固定图式——圣父、圣子与圣灵以不同组合出现——木板油画在佛兰德斯传统里仍是主流载体，尺寸适合家庭小堂或修会的祈祷空间，而不是大厅。范·巴伦兼作花卉与静物画家，他的宗教画面里常出现花环与果饰，这既是装饰，也带着「尘世短暂」的隐喻。
-  
-  看这幅木板画先看边缘：祭坛画常被后加的框与拱形包住，木板的拼接纹与底料层在边缘处最容易露出来。宗教木板的年代感，一半在这些不显眼的位置。
+
+
+  看这幅木板画先看边缘：祭坛画常被后加的框与拱形包住，木板的拼接纹与底料层在边缘处最容易露出来。宗教木板的年代感，一半在这些不显眼的位置。'
 note_en: 'This vividly colored altarpiece was made in Antwerp, the center of religious learning in Catholic Flanders.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1620，The Trinity，Hendrik van Balen，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1268
   height: 1600
   sha256: 8ecd1b4c42c28c68debc242dac55636d97bc668a65ee6d1917b1a5c4b1c5641a
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：三位一体，Hendrik van Balen
+- 年代/地区：c. 1620，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Trinity — Hendrik van Balen'
+- 'Date/region: c. 1620 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1996.26
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《三位一体》（Hendrik van Balen，c. 1620）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Trinity (Hendrik van Balen, c. 1620) adds a oil on wood sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1620, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1620，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![三位一体，木板油画，c. 1620](https://pre19century.chenhua.net/paintings/1610s/the-trinity-1615-68cf8158.jpg)
@@ -127,3 +166,9 @@ images:
 源著录给了产地语境：这幅色彩鲜艳的祭坛画创作于安特卫普，这里是天主教佛兰德斯地区的宗教学习中心。三位一体在天主教图像里有几种固定图式——圣父、圣子与圣灵以不同组合出现——木板油画在佛兰德斯传统里仍是主流载体，尺寸适合家庭小堂或修会的祈祷空间，而不是大厅。范·巴伦兼作花卉与静物画家，他的宗教画面里常出现花环与果饰，这既是装饰，也带着「尘世短暂」的隐喻。
 
 看这幅木板画先看边缘：祭坛画常被后加的框与拱形包住，木板的拼接纹与底料层在边缘处最容易露出来。宗教木板的年代感，一半在这些不显眼的位置。
+
+## English
+
+An early Baroque oil-on-wood panel altarpiece: "Trinity", with a center of 114.6 x 73.9 cm. After being framed, it is 134 cm high and 107 cm wide. Record signed Hendrik van Balen, dated circa 1620, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and released under CC0.
+The source description gives context: this brightly colored altarpiece was painted in Antwerp, a center of religious learning in the Catholic Flanders region. There are several fixed patterns of the Trinity in Catholic iconography - the Father, Son and Holy Spirit appear in different combinations - and oil paintings on wood remain the mainstream vehicle in the Flemish tradition, with dimensions suitable for family chapels or religious prayer spaces, rather than halls. Van Baalen was both a flower and still life painter, and garlands and fruit ornaments often appeared in his religious paintings, which were both decorative and a metaphor for the "ephemerality of the earthly world."
+When looking at this wood panel painting, first look at the edges: altarpieces are often enclosed by frames and arches added later, and the splicing patterns and base layers of the panels are most easily exposed at the edges. Half of the sense of age of the religious wooden boards is found in these inconspicuous locations.

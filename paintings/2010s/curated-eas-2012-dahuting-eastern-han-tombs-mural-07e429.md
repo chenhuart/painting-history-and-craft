@@ -139,6 +139,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gary Todd
+  date_original: '2012-03-10 16:29:12'
+  source_year: 2012
+  license: CC0
+  object_name: Dahuting Eastern Han Tombs Mural - 21
+  description: Two painted Han tombs, Dahuting Village, near Xinmi, Henan Province. Complete indexed photo collection at WorldHistoryPics.com.
 ---
 
 ## 中文

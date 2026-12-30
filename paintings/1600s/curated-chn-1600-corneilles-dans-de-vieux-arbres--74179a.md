@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Luo Zhichuan
+  date_original: 14 th century date QS:P,+1350-00-00T00:00:00Z/7
+  source_year: 1350
+  license: Public domain
+  object_name: Corneilles dans de vieux arbres par Luo Zhichuan
+  description: 'Corneilles dans de vieux arbres par le peintre chinois Luo Zhichuan, XVe siècle. Rouleau mural, encre et couleur
+    sur soie, Dynastie des Yuan. Ses dimensions: 131,5x80 centimètres. Conservée à New York : ( Metropolitan Museum of Art
+    ), (Acqu'
 ---
 
 ## 中文

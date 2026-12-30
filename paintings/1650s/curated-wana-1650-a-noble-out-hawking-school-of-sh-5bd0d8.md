@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: third quarter 17th century (1650–1684)
+  source_year: 1650
+  license: Public domain
+  object_name: A noble out hawking, school of Shaykh 'Abbasi, Safavid Isfahan, third quarter 17th century
+  description: A NOBLE OUT HAWKING SCHOOL OF SHAYKH 'ABBASI, SAFAVID ISFAHAN, THIRD QUARTER 17TH CENTURY Gouache heightened
+    with gold on paper, an elegantly noble dressed is depicted out hawking on horseback, a hawk chases a crane in the top
+    right, around
 ---
 
 ## 中文

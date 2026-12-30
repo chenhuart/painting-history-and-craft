@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raja Ravi Varma
+  date_original: 1901 date QS:P571,+1901-00-00T00:00:00Z/9
+  source_year: 1901
+  license: Public domain
+  object_name: Shakuntala
+  description: Shakuntala seated under the palmyrah tree, lost in thoughts. Saturday, 23rd February 1901 finds a note in the
+    Diary of C. Raja Raja Varma which says "Towards evening we went out of our hut (at Ghatkopar) to finish the open scenery
+    in the pi
 ---
 
 ## 中文

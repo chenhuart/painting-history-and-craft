@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 伊莎贝拉·勃兰特是鲁本斯的元配。
-description_en: Isabella Brant was Rubens’s first wife.
-note: |-
-  一幅巴洛克早期的木板油画肖像：《伊莎贝拉·布兰特肖像》，画心五三×四六厘米，装框后八三×七三点.五厘米。记录署名彼得·保罗·鲁本斯，年代标为约 1620 至 1625 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
-  
+description_en: 'An early Baroque oil painting portrait on wood: "Portrait of Isabella Brant", 53 x 46 cm at center, 83 x
+  73.5 cm after framed. Record signed Peter Paul Rubens, dated circa 1620-1625, now in the collection of the Cleveland Museum
+  of Art, purchased from the Mr. and Mrs. William H. Marlatt Fund, and open under CC0.
+
+  The source of the work explains the relationship in one sentence: Isabella Brandt was Rubens’ first wife. The marriage lasted
+  from 1609 to her death in 1611, so any portrait of her attributed to Rubens faces the question of who exactly it was painted
+  and when. There are two common type'
+note: '一幅巴洛克早期的木板油画肖像：《伊莎贝拉·布兰特肖像》，画心五三×四六厘米，装框后八三×七三点.五厘米。记录署名彼得·保罗·鲁本斯，年代标为约 1620 至 1625 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William
+  H. Marlatt 基金购置，以 CC0 开放。
+
+
   源著录用一句话交代了关系：伊莎贝拉·勃兰特是鲁本斯的元配。这段婚姻始于 1609 年，止于 1611 年她的去世，因此任何归于鲁本斯名下的她的肖像，都要面对一个问题：它究竟画的是谁、在何时画。大师署名之下常见两类工作——由本人执笔的亲密肖像，与画室依记忆或粉本重绘的纪念性小像；木板的尺寸与光滑底料适合前一种，半米见方、笔触可细到衣料的织纹。
-  
-  看这幅小木板肖像先注意脸的画法与背景是否同一等级：背景若概括而脸极精细，说明画家的注意力全在人像上。这类肖像的价值从来不在完成度，而在被画的人是谁。
+
+
+  看这幅小木板肖像先注意脸的画法与背景是否同一等级：背景若概括而脸极精细，说明画家的注意力全在人像上。这类肖像的价值从来不在完成度，而在被画的人是谁。'
 note_en: 'Isabella Brant was Rubens’s first wife.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1620–25，Portrait of Isabella Brant，Peter Paul Rubens，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +117,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：伊莎贝拉·布兰特肖像，Peter Paul Rubens
+- 年代/地区：c. 1620–25，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of Isabella Brant — Peter Paul Rubens'
+- 'Date/region: c. 1620–25 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1947.207
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《伊莎贝拉·布兰特肖像》（Peter Paul Rubens，c. 1620–25）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of Isabella Brant (Peter Paul Rubens, c. 1620–25) adds a oil on wood sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1620–25, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1620–25，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![伊莎贝拉·布兰特肖像，木板油画，c. 1620–25](https://pre19century.chenhua.net/paintings/1620s/portrait-of-isabella-brant-1620-6d528f12.jpg)
@@ -117,3 +156,9 @@ audit:
 源著录用一句话交代了关系：伊莎贝拉·勃兰特是鲁本斯的元配。这段婚姻始于 1609 年，止于 1611 年她的去世，因此任何归于鲁本斯名下的她的肖像，都要面对一个问题：它究竟画的是谁、在何时画。大师署名之下常见两类工作——由本人执笔的亲密肖像，与画室依记忆或粉本重绘的纪念性小像；木板的尺寸与光滑底料适合前一种，半米见方、笔触可细到衣料的织纹。
 
 看这幅小木板肖像先注意脸的画法与背景是否同一等级：背景若概括而脸极精细，说明画家的注意力全在人像上。这类肖像的价值从来不在完成度，而在被画的人是谁。
+
+## English
+
+An early Baroque oil painting portrait on wood: "Portrait of Isabella Brant", 53 x 46 cm at center, 83 x 73.5 cm after framed. Record signed Peter Paul Rubens, dated circa 1620-1625, now in the collection of the Cleveland Museum of Art, purchased from the Mr. and Mrs. William H. Marlatt Fund, and open under CC0.
+The source of the work explains the relationship in one sentence: Isabella Brandt was Rubens’ first wife. The marriage lasted from 1609 to her death in 1611, so any portrait of her attributed to Rubens faces the question of who exactly it was painted and when. There are two common types of work under the signature of the master - intimate portraits written by the artist himself, and commemorative portraits repainted in the studio from memory or powder books. The size and smooth base of the wooden board are suitable for the former, half a meter square, and the brushstrokes can be as fine as the texture of the clothing.
+When looking at this small wooden portrait, first pay attention to whether the face is painted on the same level as the background: if the background is general and the face is extremely detailed, it means that the painter's attention is entirely on the portrait. The value of this type of portrait never lies in the degree of completion, but in who the person being painted is.

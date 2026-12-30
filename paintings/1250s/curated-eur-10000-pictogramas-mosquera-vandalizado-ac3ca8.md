@@ -141,6 +141,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: J.ébey
+  date_original: '2017-12-25 14:00:14'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Pictogramas mosquera vandalizados
+  description: Pictograms drawn by the Muisca people possibly between IV to XVI despite being covered by black aerosol you
+    can still appreciate their shapes and symbols <-- "apesar", triple spaces, not an accent & well, an expression typical
+    of an illiter
 ---
 
 ## 中文

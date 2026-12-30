@@ -141,6 +141,19 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frans Hals / Pieter Codde
+  date_original: between 1633 and 1637 date QS:P,+1633-00-00T00:00:00Z/8,P1319,+1633-00-00T00:00:00Z/9,P1326,+1637-00-00T00:00:00Z/9
+    / 16
+  source_year: 1633
+  license: Public domain
+  object_name: 'Dutch: Schutters van de compagnie van kapitein Reinier Reael en luitenant Cornelis Michielsz. Blaeuw, ''De
+    magere compagnie'' Militia Company of District XI under'
+  description: The company of Captain Reinier Reael and Lieutenant Cornelis Michielsz. Blaeuw, Amsterdam, 1637, known as the
+    'Meagre Company'. Militia painting with two sitting men. All other men are standing. Some carrying a banner, halberd and
+    lance .
 ---
 
 ## 中文

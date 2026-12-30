@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Creator:José María Velasco
+  date_original: '1885'
+  source_year: 1885
+  license: Public domain
+  object_name: José María Velasco - Ensayo ornitológico de la familia Trochilidae
+  description: José María Velasco Ensayo ornitológico de la familia Trochilidae [Ornithological Essay of the Trochilidae Family]
+    by Rafael Montes de Oca and Manuel María Villada Lithograph 28.9 x 19.7 cm (11 3/8 x 7 3/4 inches Colección Patricia Phelps
+    de
 ---
 
 ## 中文

@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Attributed to Gervasio Gatti / Attributed to Sofonisba Anguissola
+  date_original: circa 1586 date QS:P571,+1586-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1586
+  license: Public domain
+  object_name: Portrait of Giuliano II Cesarini (1572-1613), Duca di Civitanova Marche and Marchese di Civita Lavinia, aged
+    14, with his page label QS:Len,"Portrait Giuliano I
+  description: ''
 ---
 
 ## 中文

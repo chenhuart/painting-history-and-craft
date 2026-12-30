@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Original uploader was Cornischong at lb.wikipedia
+  date_original: 29 April 2007 (original upload date)
+  source_year: 2007
+  license: Public domain
+  object_name: ChinaScrollPN3 w
+  description: '*Sujet:Chineeseschen erotesche Rullo Source:ex-Commons Beijing, Qing dynasty, late 19th c.'
 ---
 
 ## 中文

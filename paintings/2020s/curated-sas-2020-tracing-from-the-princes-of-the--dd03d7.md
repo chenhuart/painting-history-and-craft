@@ -153,6 +153,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: '2020-05-20'
+  source_year: 2020
+  license: Public domain
+  object_name: Tracing from The Princes of the House of Timur Mirza Kamran Portrait of Kamran Mirza. A 17th century copy of
+    detail from a painting by Abd as-Samad from the Bri
+  description: Tracing from The Princes of the House of Timur Mirza Kamran Portrait of Kamran Mirza. A 17th century copy of
+    detail from a painting by Abd as-Samad from the British Museum. Boston, Museum of Fine Arts.
 ---
 
 ## 中文

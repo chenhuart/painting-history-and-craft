@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wassily Kandinsky
+  date_original: between 1910 and 1911 date QS:P,+1910-00-00T00:00:00Z/8,P1319,+1910-00-00T00:00:00Z/9,P1326,+1911-00-00T00:00:00Z/9
+  source_year: 1910
+  license: Public domain
+  object_name: 'German: Studie zu "Winter No. II" Winter No. II Study title QS:P1476,de:"Studie zu "Winter No. II" " label
+    QS:Lde,"Studie zu "Winter No. II" " label QS:Len,"Win'
+  description: ''
 ---
 
 ## 中文

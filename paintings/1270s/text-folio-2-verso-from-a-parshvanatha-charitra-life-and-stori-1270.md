@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 86e47aeb827d785d70ec85935bbe10bf2bfc7efa35344b06ae28794a0d2f9a8f
 image_processing: long-edge-1600-q82
 image_alt_zh: 巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面），蛋彩，c. 1275–1300
-image_alt_en: Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri, Gum tempera and ink on palm leaf, c. 1275–1300
+image_alt_en: Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri, Gum
+  tempera and ink on palm leaf, c. 1275–1300
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 本页上的九行文字以天成文书写。这些文字从左至右阅读，每行文字贯穿整页。
-description_en: The nine lines of text on this page are written in Devanagari script. They are read from left to right, with each line of text spanning the entire length of the page.
-note: |-
-  一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（背面）——九行天成文（Devanagari 前身之「Siddham」体），文字从左至右阅读，每行贯穿整页。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出文字学的关键信息：本页上的九行文字以天成文书写，从左至右阅读——「天成书」（Siddham）是八至十二世纪印度广泛使用的书体，后在印度本土渐退、却在东亚（日本真言宗）保留为「悉昙」；此页与同题材手稿的正面图像页配对，「正面图、背面文」是棕榈叶手稿的标准结构。CC0 使这页贝叶可自由高清使用。
-  
-  看这页字，先找天成书的「横画」——每行顶上的横线是书体骨架，九行如九条平行线；再想它从左至右的阅读方向，与正面图像的观看顺序如何配合。
-note_en: 'The nine lines of text on this page are written in Devanagari script. They are read from left to right, with each line of text spanning the entire length of the page.
+description_en: 'A palm-leaf manuscript dating from the late 13th to early 14th century (ca. 1275–1300): Page 2 (reverse)
+  of Parshwanatha Charitra - nine lines of heavenly script ("Siddham" script, the predecessor of Devanagari). The text is
+  read from left to right, with each line running across the entire page. Overall 6.7×32.4 cm. Documented by unnamed author,
+  now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+
+  The source description gives key philological information: The nine lines of text on this page are written in Tiancheng
+  script and'
+note: '一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（背面）——九行天成文（Devanagari 前身之「Siddham」体），文字从左至右阅读，每行贯穿整页。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经
+  J. H. Wade 基金购藏，以 CC0 开放。
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  源著录给出文字学的关键信息：本页上的九行文字以天成文书写，从左至右阅读——「天成书」（Siddham）是八至十二世纪印度广泛使用的书体，后在印度本土渐退、却在东亚（日本真言宗）保留为「悉昙」；此页与同题材手稿的正面图像页配对，「正面图、背面文」是棕榈叶手稿的标准结构。CC0
+  使这页贝叶可自由高清使用。
+
+
+  看这页字，先找天成书的「横画」——每行顶上的横线是书体骨架，九行如九条平行线；再想它从左至右的阅读方向，与正面图像的观看顺序如何配合。'
+note_en: 'The nine lines of text on this page are written in Devanagari script. They are read from left to right, with each
+  line of text spanning the entire length of the page.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1275–1300，Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +130,37 @@ images:
   width: 1600
   height: 396
   sha256: 81383b92fb14842f3bcb8bcf69da3236c935a3f039634e1db0fef4d52786666d
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（，作者不详（源站未著录）
+- 年代/地区：c. 1275–1300，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Text, folio 2 (verso) from a Parshvanatha Charitra — 作者不详（源站未著录）'
+- 'Date/region: c. 1275–1300 — 南亚'
+- 'Medium/source: Gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.125.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面）》（作者不详（源站未著录），c. 1275–1300）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories o (作者不详（源站未著录）, c. 1275–1300) adds a Gum
+  tempera and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275–1300, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/text-folio-2-verso-from-a-parshvanatha-charitra-life-and-stori-1270-6161f6eb.jpg)
@@ -127,3 +170,9 @@ images:
 源著录给出文字学的关键信息：本页上的九行文字以天成文书写，从左至右阅读——「天成书」（Siddham）是八至十二世纪印度广泛使用的书体，后在印度本土渐退、却在东亚（日本真言宗）保留为「悉昙」；此页与同题材手稿的正面图像页配对，「正面图、背面文」是棕榈叶手稿的标准结构。CC0 使这页贝叶可自由高清使用。
 
 看这页字，先找天成书的「横画」——每行顶上的横线是书体骨架，九行如九条平行线；再想它从左至右的阅读方向，与正面图像的观看顺序如何配合。
+
+## English
+
+A palm-leaf manuscript dating from the late 13th to early 14th century (ca. 1275–1300): Page 2 (reverse) of Parshwanatha Charitra - nine lines of heavenly script ("Siddham" script, the predecessor of Devanagari). The text is read from left to right, with each line running across the entire page. Overall 6.7×32.4 cm. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+The source description gives key philological information: The nine lines of text on this page are written in Tiancheng script and read from left to right - "Siddham" was a script widely used in India from the eighth to the twelfth century. It later gradually faded away in India, but was retained as "Siddham" in East Asia (Japanese Shingon Buddhism); this page is paired with the front image page of the manuscript of the same subject. "Front view, back text" is the standard structure of palm leaf manuscripts. CC0 makes this page Bayeux freely available in high definition.
+When looking at the words on this page, first look for the "horizontal paintings" of Tiancheng Shu - the horizontal lines at the top of each line are the skeleton of the book, and the nine lines are like nine parallel lines; then think about how its reading direction from left to right matches the viewing order of the front image.

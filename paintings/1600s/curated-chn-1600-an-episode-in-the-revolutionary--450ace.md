@@ -153,6 +153,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: T. Miyano
+  date_original: 1920s date QS:P,+1920-00-00T00:00:00Z/8
+  source_year: 1920
+  license: CC BY 2.0
+  object_name: An episode in the revolutionary war in China, 1911 - the battle at the Ta-ping gate at Nanking. Wellcome L0040002
+  description: ':L0040002 An episode in the revolutionary war in China, 1911: the battle at the Ta-ping gate at Nanking. Colour
+    Lithograph 1911 By: T. Miyano Printed: Japan 1920''s Collection: Iconographic Collections Library reference no.: Iconographic
+    Col'
 ---
 
 ## 中文

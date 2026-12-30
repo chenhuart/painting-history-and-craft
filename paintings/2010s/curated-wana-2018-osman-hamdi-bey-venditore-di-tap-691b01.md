@@ -142,6 +142,15 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sailko
+  date_original: '2018-02-03 12:58:10'
+  source_year: 2018
+  license: CC BY 3.0
+  object_name: Osman hamdi bey, venditore di tappeti persiani in strada, 1888, 01
+  description: ''
 ---
 
 ## 中文

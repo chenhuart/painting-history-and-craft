@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Philippe Costa 281280
+  date_original: '2020-03-28'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Manos en positiva (improntas), en el Área B, DStretch, filtro yrd
+  description: Photograph of cave paintings, two hands and concentric circles, filtered by DStretch, yrd filter
 ---
 
 ## 中文

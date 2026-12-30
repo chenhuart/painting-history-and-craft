@@ -150,6 +150,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ancient Chinese artists of the Eastern Han Dynasty (2-dimensional works of art from more than 1800 years ago are
+    public domain)
+  date_original: Late 2nd to early 3rd centuries AD
+  source_year: null
+  license: Public domain
+  object_name: Dahuting Tomb mural of two women dressed in Hanfu, displaying domestic wares, Eastern Han Dynasty (cropped)
+  description: 'The Dahuting Tomb (Chinese: 打虎亭汉墓, Pinyin: Dahuting Han mu ; Wade-Giles: Tahut''ing Han mu ) of the late Eastern
+    Han Dynasty (25-220 AD), located in Zhengzhou, Henan province, China, was excavated in 1960-1961 and contains vault-arched
+    buria'
 ---
 
 ## 中文

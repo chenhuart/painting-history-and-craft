@@ -151,6 +151,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Macquarie University
+  date_original: '2020-06-27 18:04:50'
+  source_year: 2020
+  license: Public domain
+  object_name: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos"
+    in hieroglyphs)
+  description: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (detail of "Abisha the Hyksos")
 ---
 
 ## 中文

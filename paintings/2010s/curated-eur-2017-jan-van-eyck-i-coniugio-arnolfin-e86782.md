@@ -140,6 +140,15 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sailko
+  date_original: '2017-03-01 14:43:37'
+  source_year: 2017
+  license: CC BY 3.0
+  object_name: Jan van eyck, i coniugio arnolfini, 1434, 05
+  description: ''
 ---
 
 ## 中文

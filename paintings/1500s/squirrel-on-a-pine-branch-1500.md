@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画捕捉到一只松鼠在行动中的样子，它在爬行时分了神，扭过头来看着右边的一只小虫子。
-description_en: This painting captures a squirrel in action, distracted and twisting its head while climbing and looking at a little bug to the right.
-note: |-
-  一幅十六世纪的水墨画：松枝上的一只松鼠。通幅 119.7×66.4 厘米，记录署名松田，现藏克利夫兰艺术博物馆，经 George Gund III 收藏捐赠入藏，CC0 开放。记录年代字段标为清代绘画而 year 著录为 1500 年，两处存在出入，此处以源注为准。
-  
+description_en: 'A sixteenth-century ink painting of a squirrel on a pine branch. Full width 119.7×66.4 cm, signed Matsuda,
+  now in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open to CC0. The record
+  year field is marked as a Qing Dynasty painting but the year is recorded as 1500. There are discrepancies between the two
+  places. The source note shall prevail here.
+
+  Yuan Zhu recorded the scene: the squirrel was distracted while crawling, and turned its head to look at a small insect on
+  the right. The inclusion of squirrels in the painting belongs to the "life sketch'
+note: '一幅十六世纪的水墨画：松枝上的一只松鼠。通幅 119.7×66.4 厘米，记录署名松田，现藏克利夫兰艺术博物馆，经 George Gund III 收藏捐赠入藏，CC0 开放。记录年代字段标为清代绘画而 year 著录为 1500
+  年，两处存在出入，此处以源注为准。
+
+
   源注著录了画面：松鼠在爬行时分了神，扭过头来看着右边的一只小虫。松鼠入画属花鸟走兽题材中的「写生」一路——捕捉动物一瞬的动态与警觉，比画松竹梅更考验观察力；松与松鼠的组合另有口实：松鼠以松为食，两者在自然中本是一对搭档，画面里因此有了生态的叙事。水墨的干湿浓淡用来表现松鼠绒毛的蓬松与松针的挺健，是全画的两处技术看点。
-  
-  看这幅画先找那只松鼠的眼睛：它的目光落向画面外的小虫——观者的视线跟着它一起转头，画就活了；再数松针的笔触，一笔一笔都在「写」而不是「描」。
-note_en: 'This painting captures a squirrel in action, distracted and twisting its head while climbing and looking at a little bug to the right.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先找那只松鼠的眼睛：它的目光落向画面外的小虫——观者的视线跟着它一起转头，画就活了；再数松针的笔触，一笔一笔都在「写」而不是「描」。'
+note_en: 'This painting captures a squirrel in action, distracted and twisting its head while climbing and looking at a little
+  bug to the right.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1500s，Squirrel on a Pine Branch，松田，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 970
   height: 1600
   sha256: 4d72b858dca65e2ccb2f9854e64ef9652ef8769450e84f069438d42f3e38e776
+story_routes:
+- light
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：松枝上的松鼠，松田
+- 年代/地区：1500s，中国
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Squirrel on a Pine Branch — Song Tian'
+- 'Date/region: 1500s — 中国'
+- 'Medium/source: hanging scroll, ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2015.498
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《松枝上的松鼠》（松田，1500s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Squirrel on a Pine Branch (Song Tian, 1500s) adds a hanging scroll, ink on paper sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll, ink on paper sample to the 中国 sequence, dated 1500s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![松枝上的松鼠，纸本水墨，1500s](https://pre19century.chenhua.net/paintings/1500s/squirrel-on-a-pine-branch-1500-86ad48b7.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录了画面：松鼠在爬行时分了神，扭过头来看着右边的一只小虫。松鼠入画属花鸟走兽题材中的「写生」一路——捕捉动物一瞬的动态与警觉，比画松竹梅更考验观察力；松与松鼠的组合另有口实：松鼠以松为食，两者在自然中本是一对搭档，画面里因此有了生态的叙事。水墨的干湿浓淡用来表现松鼠绒毛的蓬松与松针的挺健，是全画的两处技术看点。
 
 看这幅画先找那只松鼠的眼睛：它的目光落向画面外的小虫——观者的视线跟着它一起转头，画就活了；再数松针的笔触，一笔一笔都在「写」而不是「描」。
+
+## English
+
+A sixteenth-century ink painting of a squirrel on a pine branch. Full width 119.7×66.4 cm, signed Matsuda, now in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open to CC0. The record year field is marked as a Qing Dynasty painting but the year is recorded as 1500. There are discrepancies between the two places. The source note shall prevail here.
+Yuan Zhu recorded the scene: the squirrel was distracted while crawling, and turned its head to look at a small insect on the right. The inclusion of squirrels in the painting belongs to the "life sketching" category of flowers, birds and animals - capturing the momentary movement and alertness of animals is more demanding of observation than painting pine, bamboo and plum blossoms. The combination of pine and squirrel has another reason: squirrels feed on pine, and the two are partners in nature, thus creating an ecological narrative in the painting. The wet and dry shades of ink are used to express the fluffy squirrel fur and the firmness of pine needles, which are two technical highlights of the whole painting.
+When looking at this painting, first look for the eyes of the squirrel: its gaze falls on the small insect outside the painting - the viewer's eyes follow it and the painting comes alive; then count the brushstrokes of the pine needles, each stroke is "writing" rather than "drawing".

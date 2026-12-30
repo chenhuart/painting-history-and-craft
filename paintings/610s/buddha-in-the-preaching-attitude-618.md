@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 说法图佛像，618–1279年。中国，唐朝（618-907）-宋朝（960-1279）。壁画；整体尺寸：49 x 35厘米（19 5/16 x 13 3/4英寸）。
-description_en: 'Buddha in the Preaching Attitude, 618–1279. China, Tang dynasty (618-907) - Song dynasty (960-1279). Fresco; overall: 49 x 35 cm (19 5/16 x 13 3/4 in.).'
-note: |-
-  一幅约作于七至十三世纪之间的壁画残片：佛陀作说法姿态，整体49×35厘米。记录未著录作者与确切年代，断代为中国唐至宋（618–1279），现藏克利夫兰艺术博物馆，为 John L. Severance 捐赠，以 CC0 开放。
-  
+description_en: 'A fragment of a mural painted between the 7th and 13th centuries: Buddha in a sermon posture, overall 49
+  x 35 cm. Record of unrecorded author and exact date, dating from Tang to Song Dynasty in China (618–1279), now in the collection
+  of the Cleveland Museum of Art, donated by John L. Severance, open under CC0.
+
+  The "Dharma Picture" is one of the most basic motifs of Buddhist images: the Buddha is in the center and preaches, often
+  surrounded by disciples, Bodhisattvas and gods. The composition unfolds in a centripetal order. During the six hundred years
+  from the Tang Dynasty to the Song Dynasty,'
+note: '一幅约作于七至十三世纪之间的壁画残片：佛陀作说法姿态，整体49×35厘米。记录未著录作者与确切年代，断代为中国唐至宋（618–1279），现藏克利夫兰艺术博物馆，为 John L. Severance 捐赠，以 CC0 开放。
+
+
   「说法图」是佛教图像最基础的母题之一：佛陀居中说法，往往有弟子、菩萨与天人围绕，构图以向心秩序展开。唐至宋六百年间，说法图从敦煌石窟的壁面延续到绢素卷轴，功能也随时代变化——从窟内礼忏的依靠，转为供养人发愿与禅观的辅助。此残片仅存佛像一段，具体出自何窟、何寺已不可考，记录按断代范围如实著录。
-  
-  看这尊佛像，先找手印与面容：说法图中手指示教、面容低俯，都在「说」而不在「坐」；残片边缘的齐整或剥落，也能提示它曾经嵌入壁面的位置。
-note_en: 'Buddha in the Preaching Attitude, 618–1279. China, Tang dynasty (618-907) - Song dynasty (960-1279). Fresco; overall: 49 x 35 cm (19 5/16 x 13 3/4 in.).
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这尊佛像，先找手印与面容：说法图中手指示教、面容低俯，都在「说」而不在「坐」；残片边缘的齐整或剥落，也能提示它曾经嵌入壁面的位置。'
+note_en: 'Buddha in the Preaching Attitude, 618–1279. China, Tang dynasty (618-907) - Song dynasty (960-1279). Fresco; overall:
+  49 x 35 cm (19 5/16 x 13 3/4 in.).
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: 618–1279，Buddha in the Preaching Attitude，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -114,7 +123,38 @@ themes_secondary:
 - 壁画
 - 佛与菩萨
 why_included: 补足「材料与技法 / 壁画」子线索：《说法佛像》以壁画残片进入材料与墙面尺度的讨论。
-why_included_en: 'Fills the “Material and Technique / Mural” thread: Buddha in the Preaching Attitude enters through a wall-painting fragment and the scale of the wall.'
+why_included_en: 'Fills the “Material and Technique / Mural” thread: Buddha in the Preaching Attitude enters through a wall-painting
+  fragment and the scale of the wall.'
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：说法佛像，作者不详（源站未著录）
+- 年代/地区：618–1279，中国
+- 媒介/来源：壁画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Buddha in the Preaching Attitude — 作者不详（源站未著录）'
+- 'Date/region: 618–1279 — 中国'
+- 'Medium/source: Fresco — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1926.238
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《说法佛像》（作者不详（源站未著录），618–1279）为中国序列提供一件壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Buddha in the Preaching Attitude (作者不详（源站未著录）, 618–1279) adds a Fresco sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Fresco sample to the 中国 sequence, dated 618–1279, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件壁画样本，年代著录为618–1279，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![说法佛像，壁画，618–1279](https://pre19century.chenhua.net/paintings/610s/buddha-in-the-preaching-attitude-618-3822f45c.jpg)
@@ -124,3 +164,9 @@ why_included_en: 'Fills the “Material and Technique / Mural” thread: Buddha 
 「说法图」是佛教图像最基础的母题之一：佛陀居中说法，往往有弟子、菩萨与天人围绕，构图以向心秩序展开。唐至宋六百年间，说法图从敦煌石窟的壁面延续到绢素卷轴，功能也随时代变化——从窟内礼忏的依靠，转为供养人发愿与禅观的辅助。此残片仅存佛像一段，具体出自何窟、何寺已不可考，记录按断代范围如实著录。
 
 看这尊佛像，先找手印与面容：说法图中手指示教、面容低俯，都在「说」而不在「坐」；残片边缘的齐整或剥落，也能提示它曾经嵌入壁面的位置。
+
+## English
+
+A fragment of a mural painted between the 7th and 13th centuries: Buddha in a sermon posture, overall 49 x 35 cm. Record of unrecorded author and exact date, dating from Tang to Song Dynasty in China (618–1279), now in the collection of the Cleveland Museum of Art, donated by John L. Severance, open under CC0.
+The "Dharma Picture" is one of the most basic motifs of Buddhist images: the Buddha is in the center and preaches, often surrounded by disciples, Bodhisattvas and gods. The composition unfolds in a centripetal order. During the six hundred years from the Tang Dynasty to the Song Dynasty, the Dharma paintings continued from the walls of Dunhuang Grottoes to silk scrolls, and their functions also changed with the times - from being relied upon for ritual repentance in the caves to assisting donors in making vows and meditating. Only a section of the Buddha statue remains in this fragment. The exact location of the cave or temple cannot be determined. The records are faithfully recorded according to the dating range.
+When looking at this Buddha statue, first look for the handprints and face: in the image of the sermon, the hands are pointing and the face is bowed, indicating "speaking" rather than "sitting". The neatness or peeling of the edges of the fragments can also indicate where it was once embedded in the wall.

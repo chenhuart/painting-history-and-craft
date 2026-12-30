@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅唐卡包含一系列来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们为一座佛教寺庙赞助了这幅画。
-description_en: This thangka includes a series of donor portraits of Hindu laypeople from Rajasthan, who sponsored this painting for a Buddhist temple.
-note: |-
-  一幅十七世纪的唐卡：无量寿佛与一系列捐赠者肖像同绘一布，画心六八.六×六七.六厘米，装框后九九.一×八七.六厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Walter H. Drew 捐赠，以 CC0 开放。
-  
+description_en: 'A seventeenth-century thangka: Amitayus Buddha and a series of portraits of donors painted on the same cloth,
+  with a heart of 68.6 x 67.6 cm and a frame of 99.1 x 87.6 cm. No author cited. Cleveland Museum of Art. Gift of Walter H.
+  Drew. Open under CC0.
+
+  The source description gives an unusual piece of information: this thangka contains portraits of donors from a group of
+  Hindu lay followers from Rajasthan who sponsored the painting for a Buddhist temple. Cross-religious donations were not
+  isolated in the Himalayas - trade routes and pilgrimage routes connected Hindu donors to Buddhist studios,'
+note: '一幅十七世纪的唐卡：无量寿佛与一系列捐赠者肖像同绘一布，画心六八.六×六七.六厘米，装框后九九.一×八七.六厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Walter H. Drew 捐赠，以 CC0 开放。
+
+
   源著录给出一条不常见的信息：这幅唐卡包含一批来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们赞助了一座佛教寺庙绘制此画。跨宗教的捐资在喜马拉雅地区并不孤立——商路与朝圣路线把印度教的施主与佛教的画坊连在一起，画面上因此会出现非佛教的服饰与面容。无量寿佛是长寿与净土的佛，唐卡的中心永远按量度经排列：主尊居中、眷属分列、供养人与画工题名置于下方边缘，越靠边越接近人间。
-  
-  看这幅唐卡先别停在佛身上：把视线移到下缘与两侧，找那些穿俗家衣服的人。中心是教义，边上是出资者的名字——同一幅布上，两种时间。
-note_en: 'This thangka includes a series of donor portraits of Hindu laypeople from Rajasthan, who sponsored this painting for a Buddhist temple.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这幅唐卡先别停在佛身上：把视线移到下缘与两侧，找那些穿俗家衣服的人。中心是教义，边上是出资者的名字——同一幅布上，两种时间。'
+note_en: 'This thangka includes a series of donor portraits of Hindu laypeople from Rajasthan, who sponsored this painting
+  for a Buddhist temple.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: 1600s，Thangka with Amitayus，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1420
   height: 1600
   sha256: 46f5d2f1342f61efd396c1021ebc5758789148b22b98f8f8c961269beaddc0d7
+story_routes:
+- faces
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：无量寿佛唐卡，作者不详（源站未著录）
+- 年代/地区：1600s，跨地域
+- 媒介/来源：绘画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Thangka with Amitayus — 作者不详（源站未著录）'
+- 'Date/region: 1600s — 跨地域'
+- 'Medium/source: painting on fabric — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1991.1081
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《无量寿佛唐卡》（作者不详（源站未著录），1600s）为跨地域序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Thangka with Amitayus (作者不详（源站未著录）, 1600s) adds a painting on fabric sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a painting on fabric sample to the 跨地域 sequence, dated 1600s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![无量寿佛唐卡，绘画，1600s](https://pre19century.chenhua.net/paintings/1600s/thangka-with-amitayus-1600-af587e70.jpg)
@@ -127,3 +166,9 @@ images:
 源著录给出一条不常见的信息：这幅唐卡包含一批来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们赞助了一座佛教寺庙绘制此画。跨宗教的捐资在喜马拉雅地区并不孤立——商路与朝圣路线把印度教的施主与佛教的画坊连在一起，画面上因此会出现非佛教的服饰与面容。无量寿佛是长寿与净土的佛，唐卡的中心永远按量度经排列：主尊居中、眷属分列、供养人与画工题名置于下方边缘，越靠边越接近人间。
 
 看这幅唐卡先别停在佛身上：把视线移到下缘与两侧，找那些穿俗家衣服的人。中心是教义，边上是出资者的名字——同一幅布上，两种时间。
+
+## English
+
+A seventeenth-century thangka: Amitayus Buddha and a series of portraits of donors painted on the same cloth, with a heart of 68.6 x 67.6 cm and a frame of 99.1 x 87.6 cm. No author cited. Cleveland Museum of Art. Gift of Walter H. Drew. Open under CC0.
+The source description gives an unusual piece of information: this thangka contains portraits of donors from a group of Hindu lay followers from Rajasthan who sponsored the painting for a Buddhist temple. Cross-religious donations were not isolated in the Himalayas - trade routes and pilgrimage routes connected Hindu donors to Buddhist studios, resulting in the appearance of non-Buddhist clothing and faces. Infinite Life Buddha is the Buddha of longevity and pure land. The center of the thangka is always arranged according to the Sutra of Measurement: the main deity is in the middle, the dependents are arranged, and the names of donors and painters are placed on the lower edge. The closer to the edge, the closer to the human world.
+When looking at this thangka, don't stop at the Buddha: move your eyes to the lower edge and sides, and look for those wearing lay clothes. The center is the doctrine, and the names of the investors are on the side - the same canvas, two times.

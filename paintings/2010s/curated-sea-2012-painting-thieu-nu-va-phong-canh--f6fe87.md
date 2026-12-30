@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hoangkid
+  date_original: 2012-06
+  source_year: 2012
+  license: Public domain
+  object_name: Painting Thieu nu va phong canh of Nguyen Gia Tri (front side)
+  description: Lacquered folding screen named Thiếu nữ và phong cảnh (Young ladies and garden landscape). This is the "Young
+    ladies" side
 ---
 
 ## 中文

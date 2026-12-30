@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝）》
-title_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492)
-title_original: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492)
+title_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al-
+  Rahman Jami (Persian, 1414–1492)
+title_original: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd
+  al- Rahman Jami (Persian, 1414–1492)
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1603
 date_label: 1603–7
@@ -57,8 +59,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-elderly-woman-with-joseph-rec-1603-f907abe6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.315.1.a/2013.315.1.a_print.jpg
@@ -71,7 +75,8 @@ image_repo: pre19century
 image_original_sha256: 75195587fa707b5c5ccdc3c45ff51743f22bd60d80fd80dd8a691c5a897848e1
 image_processing: long-edge-1600-q82
 image_alt_zh: 祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），蛋彩，1603–7
-image_alt_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492), Gum tempera, ink, and gold on paper, 1603–7
+image_alt_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd
+  al- Rahman Jami (Persian, 1414–1492), Gum tempera, ink, and gold on paper, 1603–7
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +85,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 画作底部中央的金罐中盛放着白色水仙花，预示着左侧倚靠在拐杖上的祖莱卡即将恢复青春，
-description_en: The golden pot of white narcissus flowers at the bottom center of the painting signals that Zulaykha, leaning on her staff to the left, will imminently have her youth and beauty re
-note: |-
-  一页南亚细密画，出自阿卜杜勒-拉赫曼·贾米（1414–1492）的《潘吉·甘吉》（五宝）：祖莱卡在宫殿中，以及她年老时与约瑟夫同在的场面，蛋彩绘于纸页。文本区一七.八×九.五厘米，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为 1603 至 1607 年，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
-  
+description_en: 'Page of South Asian miniature from Panji Ganj (The Five Treasures) by Abdur-Rahman Jami (1414–1492): Zuleika
+  in the palace and with Joseph in her old age, tempera on page. The text area is 17.8 × 9.5 cm, and the full page is 31.6
+  × 20.4 cm. Record signed Mushfiq, dated 1603-1607, now in the collection of the Cleveland Museum of Art, acquired through
+  donations, bequests and various funds from the collector, and is open under CC0.
+
+  The source points out a symbolic device: white daffodils are blooming in the gold pot at the bottom center of the painting,
+  which indicates that Zuleika, who is leanin'
+note: '一页南亚细密画，出自阿卜杜勒-拉赫曼·贾米（1414–1492）的《潘吉·甘吉》（五宝）：祖莱卡在宫殿中，以及她年老时与约瑟夫同在的场面，蛋彩绘于纸页。文本区一七.八×九.五厘米，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为
+  1603 至 1607 年，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
+
+
   源著录点出一个象征装置：画作底部中央的金罐中盛放白色水仙花，预示着左侧倚靠拐杖的祖莱卡即将恢复青春。《优素福与祖莱卡》是波斯语诗歌里最常见的爱情题材之一，祖莱卡因爱成疾、年老色衰，又因约瑟的祈祷而复得青春——这一段情节在细密画里常被压缩进同一页，靠道具而不是靠情节说明转折。花与罐因此承担了叙事的接力：左边是衰老，下方是复愈的预告。
-  
-  看这一页按「左—下—右」的顺序走一遍：先找倚拐杖的老妇，再找金罐里的水仙，最后回到画面另一端。一页之内时间的走法，是靠这三步连起来的。
-note_en: 'The golden pot of white narcissus flowers at the bottom center of the painting signals that Zulaykha, leaning on her staff to the left, will imminently have her youth and beauty re
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这一页按「左—下—右」的顺序走一遍：先找倚拐杖的老妇，再找金罐里的水仙，最后回到画面另一端。一页之内时间的走法，是靠这三步连起来的。'
+note_en: 'The golden pot of white narcissus flowers at the bottom center of the painting signals that Zulaykha, leaning on
+  her staff to the left, will imminently have her youth and beauty re
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
-  claim: 1603–7，Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492)，Mushfiq，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
+  claim: 1603–7，Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd
+    al- Rahman Jami (Persian, 1414–1492)，Mushfiq，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 2013.315.1.a
   reference_url: https://clevelandart.org/art/2013.315.1.a
@@ -112,12 +128,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-elderly-woman-with-joseph-rec-1603-b67090a9-detail.jpg
   alt_zh: 祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），局部
-  alt_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492), detail
+  alt_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al-
+    Rahman Jami (Persian, 1414–1492), detail
   caption_zh: 局部
   caption_en: Detail
   width: 1024
   height: 1600
   sha256: b67090a9917b63e31f43bbdd419a0f62ae2a595ad60bebe1acca950607f9e494
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾，Mushfiq
+- 年代/地区：1603–7，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Zulaykha in her palace and as an elderly woman wit — Mushfiq'
+- 'Date/region: 1603–7 — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.315.1.a
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–》（Mushfiq，1603–7）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), fr (Mushfiq, 1603–7) adds a Gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1603–7, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1603–7，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），蛋彩，1603–7](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-elderly-woman-with-joseph-rec-1603-f907abe6.jpg)
@@ -127,3 +175,9 @@ images:
 源著录点出一个象征装置：画作底部中央的金罐中盛放白色水仙花，预示着左侧倚靠拐杖的祖莱卡即将恢复青春。《优素福与祖莱卡》是波斯语诗歌里最常见的爱情题材之一，祖莱卡因爱成疾、年老色衰，又因约瑟的祈祷而复得青春——这一段情节在细密画里常被压缩进同一页，靠道具而不是靠情节说明转折。花与罐因此承担了叙事的接力：左边是衰老，下方是复愈的预告。
 
 看这一页按「左—下—右」的顺序走一遍：先找倚拐杖的老妇，再找金罐里的水仙，最后回到画面另一端。一页之内时间的走法，是靠这三步连起来的。
+
+## English
+
+Page of South Asian miniature from Panji Ganj (The Five Treasures) by Abdur-Rahman Jami (1414–1492): Zuleika in the palace and with Joseph in her old age, tempera on page. The text area is 17.8 × 9.5 cm, and the full page is 31.6 × 20.4 cm. Record signed Mushfiq, dated 1603-1607, now in the collection of the Cleveland Museum of Art, acquired through donations, bequests and various funds from the collector, and is open under CC0.
+The source points out a symbolic device: white daffodils are blooming in the gold pot at the bottom center of the painting, which indicates that Zuleika, who is leaning on a cane on the left, is about to regain her youth. "Yusuf and Zuleika" is one of the most common love themes in Persian poetry. Zuleika became ill with love, aged and lost her beauty, and then regained her youth through Joseph's prayers. This plot is often compressed into the same page in miniature paintings, with props rather than plot explaining the turning points. Flowers and pots thus assume the narrative relay: aging is on the left, and a preview of recovery is below.
+Look at this page and walk through it in the order of "left-down-right": first look for the old woman leaning on a cane, then look for the narcissus in the gold pot, and finally return to the other end of the screen. The movement of time within a page is connected by these three steps.

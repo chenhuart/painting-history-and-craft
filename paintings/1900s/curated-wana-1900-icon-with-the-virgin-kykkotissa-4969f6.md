@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: late 13th–first half of the 14th century
+  source_year: null
+  license: Public domain
+  object_name: Icon with the Virgin Kykkotissa
+  description: 'Byzantine (Cyprus), late 13th–first half of the 14th century. Tempera on wood support, primed with cloth,
+    gesso, and bole. 109 x 72 x 4.5 cm. Provenance: The Monastery of Saint John Lampadistis, Kalopanagiotis, Holy Bishopric
+    of Morphou, Cy'
 ---
 
 ## 中文

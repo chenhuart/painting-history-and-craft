@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: GiselaOS
+  date_original: '2012-11-04 15:39:39'
+  source_year: 2012
+  license: CC BY-SA 3.0
+  object_name: Diego y Frida; juntos aún después de muertos.
+  description: Diego Rivera y Frida Kahlo siguen juntos aún después de muertos.
 ---
 
 ## 中文

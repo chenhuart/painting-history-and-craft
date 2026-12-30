@@ -95,12 +95,43 @@ note: '一幅 1565 年的木板油画：《雪中猎人》，117×162 厘米。�
 
   看这幅画先找画面下缘：猎人、猎犬与冰面的走向构成视线的路；再退一步看远山与天空——冬的冷与静，是整幅画的底色。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《雪中猎人》，作者或署名为老彼得·勃鲁盖尔，年代著录为1565。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hunters in the Snow (Winter) by the attributed maker (c. 1565) is a oil painting work in the Northern Renaissance
-  tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1565，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Hunters in the Snow (Winter) (the attributed maker, 1565) serves as a oil painting example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil on wood panel from 1565: Hunters in the Snow, 117 x 162 cm. Recorded and signed by Pieter Bruegel
+  the Elder; now in the Kunsthistorisches Museum, Vienna, open to the public domain. The source site does not provide a description
+  of the scene. Here is an overview based on the subject matter tradition and Bruegel''s recognized style.
+
+  "Hunter in the Snow" is usually regarded as the winter painting in the "Four Seasons" series: the hunter returns with his
+  hounds and falcon, with the frozen lake and village in the distance, and farming stopped in the snow. Bruegel put the characters
+  into the w'
+why_here_zh: 《雪中猎人》（老彼得·勃鲁盖尔，1565）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Hunters in the Snow (Winter) (老彼得·勃鲁盖尔, 1565) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：雪中猎人，老彼得·勃鲁盖尔
+- 年代/地区：1565，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hunters in the Snow (Winter) — 老彼得·勃鲁盖尔'
+- 'Date/region: 1565 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3APieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1565, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1565，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《雪中猎人》](https://pre19century.chenhua.net/paintings/1560s/bruegel-hunters-in-snow-1565-43b07116.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Hunters in the Snow (Winter) (the attribute
 
 ## English
 
-Hunters in the Snow (Winter) by the attributed maker (c. 1565) is a oil painting work in the Northern Renaissance tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Hunters in the Snow (Winter) (the attributed maker, 1565) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An oil on wood panel from 1565: Hunters in the Snow, 117 x 162 cm. Recorded and signed by Pieter Bruegel the Elder; now in the Kunsthistorisches Museum, Vienna, open to the public domain. The source site does not provide a description of the scene. Here is an overview based on the subject matter tradition and Bruegel's recognized style.
+"Hunter in the Snow" is usually regarded as the winter painting in the "Four Seasons" series: the hunter returns with his hounds and falcon, with the frozen lake and village in the distance, and farming stopped in the snow. Bruegel put the characters into the winter landscape, allowing labor and seasons to explain each other - the snow is not the background, but the rhythm; the small proportions of humans and animals on the snowfield reflect the emptiness of nature. In the Flemish countryside of the 16th century, winter hunting was a pastime for the nobles and a livelihood for farmers. This theme appeared repeatedly in the Dutch School of Painting.
+When looking at this painting, first look at the lower edge of the painting: the hunter, hounds and the direction of the ice constitute the path of sight; then step back and look at the distant mountains and sky - the coldness and calmness of winter are the background of the entire painting.

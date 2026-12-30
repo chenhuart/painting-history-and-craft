@@ -80,16 +80,26 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 左下方的悬岩下有一处极小的伪造款识。
-description_en: There is a tiny apocryphal signature under the overhanging rocks on the lower left side.
-note: |-
-  一幅明代（1368–1644）绢本设色山水：巨然风格——巨然是五代北宋初的南方山水大师，与董源并称「董巨」。整体 169.5×105.1 厘米，记录署名劉度，现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠入藏，以 CC0 开放。
+description_en: 'A Ming Dynasty (1368–1644) landscape with color on silk: Ju Ran style - Ju Ran was a southern landscape master
+  of the Five Dynasties and early Northern Song Dynasty, and was also known as "Dong Ju" together with Dong Yuan. Overall
+  169.5×105.1 cm, signed Liu Du, now in the collection of the Cleveland Museum of Art, donated by the John Huntington Art
+  and Polytechnic Trust, open under CC0.
+
+  The source note left an honest detail: there is a very small forged mark under the hanging rock on the lower left. Counterfeit
+  inscriptions on paintings and calligraphy do not mean fake works - it is a normal p'
+note: '一幅明代（1368–1644）绢本设色山水：巨然风格——巨然是五代北宋初的南方山水大师，与董源并称「董巨」。整体 169.5×105.1 厘米，记录署名劉度，现藏克利夫兰艺术博物馆，经 John Huntington Art and
+  Polytechnic Trust 捐赠入藏，以 CC0 开放。
+
   源注留下一个诚实的细节：左下方悬岩下有一处极小的伪造款识。书画上的伪款不等于伪作——后世藏家或画商为提升身价而添款，是书画史的常态；这件作品的价值不在「是不是巨然」，而在明代画家如何理解并转译巨然的矾头、长披麻皴与江南湿润的山气。
+
   看这幅画先找款识的位置——左下角悬岩之下，极小；再看整幅的山：巨然的「矾头」是山顶的一团团小石，那是辨认董巨一脉的指纹。
-  补充：画面为巨然风格山水，绢本设色的长披麻皴与矾头构成主体；观看时先找山体的结构，再看点苔的分布。
+
+  补充：画面为巨然风格山水，绢本设色的长披麻皴与矾头构成主体；观看时先找山体的结构，再看点苔的分布。'
 note_en: 'There is a tiny apocryphal signature under the overhanging rocks on the lower left side.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1368–1644，Landscape in the Style of Juran，劉度，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +127,37 @@ images:
   width: 1200
   height: 1600
   sha256: 386788dd14d24f53e0298463f4472142a5394f6990028b05abad8fd5ef3760a6
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：巨然风格的山水画，劉度
+- 年代/地区：1368–1644，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Landscape in the Style of Juran — Liu Du'
+- 'Date/region: 1368–1644 — 中国'
+- 'Medium/source: Hanging scroll mounted as — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1915.621
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《巨然风格的山水画》（劉度，1368–1644）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Landscape in the Style of Juran (Liu Du, 1368–1644) adds a Hanging scroll mounted as a pa sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll mounted as a panel; ink and slight color on silk sample to the 中国 sequence, dated 1368–1644,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![巨然风格的山水画，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/landscape-in-the-style-of-juran-1368-4f8092aa.jpg)
@@ -127,3 +168,10 @@ images:
 
 看这幅画先找款识的位置——左下角悬岩之下，极小；再看整幅的山：巨然的「矾头」是山顶的一团团小石，那是辨认董巨一脉的指纹。
 补充：画面为巨然风格山水，绢本设色的长披麻皴与矾头构成主体；观看时先找山体的结构，再看点苔的分布。
+
+## English
+
+A Ming Dynasty (1368–1644) landscape with color on silk: Ju Ran style - Ju Ran was a southern landscape master of the Five Dynasties and early Northern Song Dynasty, and was also known as "Dong Ju" together with Dong Yuan. Overall 169.5×105.1 cm, signed Liu Du, now in the collection of the Cleveland Museum of Art, donated by the John Huntington Art and Polytechnic Trust, open under CC0.
+The source note left an honest detail: there is a very small forged mark under the hanging rock on the lower left. Counterfeit inscriptions on paintings and calligraphy do not mean fake works - it is a normal phenomenon in the history of calligraphy and painting that collectors or art dealers in later generations add money to increase their value. The value of this work is not "whether it is Juran", but in how the Ming Dynasty painters understood and translated Juran's alum head, long hemp coat and humid mountain atmosphere in the south of the Yangtze River.
+When looking at this painting, first look for the location of the mark - it is very small under the overhanging rock in the lower left corner; then look at the entire mountain: Juran's "alum heads" are the clusters of small stones on the top of the mountain, which are the fingerprints for identifying Dong Ju's lineage.
+Supplement: The picture is a Juran-style landscape, with the main body composed of long mantles and alum heads painted on silk. When viewing, first look for the structure of the mountain, and then look at the distribution of moss.

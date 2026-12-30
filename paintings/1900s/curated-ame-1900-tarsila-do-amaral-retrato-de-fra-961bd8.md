@@ -145,6 +145,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Tarsila do Amaral
+  date_original: '2017-08-17 21:21:02'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Retrato de Francisco Aranha Barreto
+  description: Obra que integra o acervo do Museu Paulista da USP. Coleção Fundo Museu Paulista - FMP
 ---
 
 ## 中文

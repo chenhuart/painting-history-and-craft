@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: William Westall
+  date_original: '1803'
+  source_year: 1803
+  license: Public domain
+  object_name: Nla.obj-138890799-1
+  description: Westall, William. Chasm Island, native cave painting, 1803, watercolour. National Library of Australia
 ---
 
 ## 中文

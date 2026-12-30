@@ -49,19 +49,26 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg/1280px-Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg/1280px-Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 莫奈 1894 年的油画，100.1 × 65.8 厘米，华盛顿美国国家美术馆藏。教堂西立面几乎填满画面，石头的凹槽用蓝、粉、奶油白的小笔触堆出，签名与年份在下缘。
-description_en: Monet's 1894 oil, 100.1 × 65.8 cm, National Gallery of Art, Washington. The west façade fills almost the whole canvas; stone hollows are built from small touches of blue, pink and cream, the signature and date along the lower edge.
+description_en: 'The grooves in the stone are not drawn, but piled. Monet set up more than a dozen canvases in the same position,
+  changing one when the light changed the color; the church here is not a building, but the weather of the day.
+
+  Monet, 1894 oil on canvas, 100.1 × 65.8 cm, National Gallery of Art, Washington, public domain. The west facade of the church
+  almost fills the picture. The grooves of the stone are piled up with small strokes of blue, pink and cream white, and the
+  signature and year are on the lower edge.
+
+  This is a member of Monet''s "Cathedral" series. From 1892 to 1894, he rented a studio i'
 evidence:
   claim: 1894，Rouen Cathedral, West Façade, Sunlight，克劳德·莫奈，美国国家美术馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸、馆藏号）与共享资源文件页（许可、图像）
-  catalog_id: '1963.10.179'
+  catalog_id: 1963.10.179
   reference_url: https://www.nga.gov/collection/art-object-page.46654.html
   checked_at: '2026-11-28'
   status: 已核对源站著录
@@ -75,15 +82,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  莫奈 1894 年的油画，100.1 × 65.8 厘米，华盛顿美国国家美术馆藏，属公有领域。教堂西立面几乎填满画面，石头的凹槽用蓝、粉、奶油白的小笔触堆出，签名与年份在下缘。
-  
+note: '莫奈 1894 年的油画，100.1 × 65.8 厘米，华盛顿美国国家美术馆藏，属公有领域。教堂西立面几乎填满画面，石头的凹槽用蓝、粉、奶油白的小笔触堆出，签名与年份在下缘。
+
+
   这是莫奈“大教堂”系列的成员之一。1892 至 1894 年间，他在鲁昂租了一间面向教堂正面的工作室，同一座西立面他前后画了二十余幅：清晨、正午、薄雾与不同季候各成一卷。他要画的是光在石头上的样子，而不是建筑本身。
-  
+
+
   看这张画先退远：立面的拱门与塔楼退成色块的底稿，近看全是短促的点与短线，蓝、粉、奶油白并置，靠眼睛自己混合。再看边缘：石头的轮廓被光吃掉一半，建筑在空气里溶解。
-  
-  石头的凹槽不是画出来的，是堆出来的。莫奈在同一位置支起十几张画布，等光换一种颜色就换一张；教堂在这里不是建筑，是一天的天气。
+
+
+  石头的凹槽不是画出来的，是堆出来的。莫奈在同一位置支起十几张画布，等光换一种颜色就换一张；教堂在这里不是建筑，是一天的天气。'
 image_sha256: 3a126ca8bd9baaa8fe42225ab0ee130b8482a391c75c7f872b44f0679836604b
+story_routes:
+- material
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：鲁昂大教堂，西立面，阳光，克劳德·莫奈
+- 年代/地区：1894，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Rouen Cathedral, West Façade, Sunlight — Claude Monet'
+- 'Date/region: 1894 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Claude_Monet,_Rouen_Cathedral,_West_Fa%C3%A7ade,_Sunlight,_1894,_NGA_46654.jpg
+- title: License / rights reference
+  url: https://www.nga.gov/collection/art-object-page.46654.html
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《鲁昂大教堂，西立面，阳光》（克劳德·莫奈，1894）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Rouen Cathedral, West Façade, Sunlight (Claude Monet, 1894) adds a Oil on canvas sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1894, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 石头的凹槽不是画出来的，是堆出来的。莫奈在同一位置支起十几张画布，等光换一种颜色就换一张；教堂在这里不是建筑，是一天的天气。
@@ -95,3 +132,11 @@ image_sha256: 3a126ca8bd9baaa8fe42225ab0ee130b8482a391c75c7f872b44f0679836604b
 看这张画先退远：立面的拱门与塔楼退成色块的底稿，近看全是短促的点与短线，蓝、粉、奶油白并置，靠眼睛自己混合。再看边缘：石头的轮廓被光吃掉一半，建筑在空气里溶解。
 
 石头的凹槽不是画出来的，是堆出来的。莫奈在同一位置支起十几张画布，等光换一种颜色就换一张；教堂在这里不是建筑，是一天的天气。
+
+## English
+
+The grooves in the stone are not drawn, but piled. Monet set up more than a dozen canvases in the same position, changing one when the light changed the color; the church here is not a building, but the weather of the day.
+Monet, 1894 oil on canvas, 100.1 × 65.8 cm, National Gallery of Art, Washington, public domain. The west facade of the church almost fills the picture. The grooves of the stone are piled up with small strokes of blue, pink and cream white, and the signature and year are on the lower edge.
+This is a member of Monet's "Cathedral" series. From 1892 to 1894, he rented a studio in Rouen facing the front of the church. He painted more than twenty paintings on the same west facade: early morning, noon, mist and different seasons each formed a volume. What he wants to paint is the appearance of light on the stone, not the building itself.
+To look at this painting, step back for a moment: the arches and towers on the facade have faded into a rough sketch of color blocks. Up close, they are all short dots and short lines. Blue, pink, and creamy white are juxtaposed and mixed by the eye. Look at the edges again: the outline of the stone is half eaten by the light, and the building dissolves in the air.
+The grooves in the stone are not drawn, but piled. Monet set up more than a dozen canvases in the same position, changing one when the light changed the color; the church here is not a building, but the weather of the day.

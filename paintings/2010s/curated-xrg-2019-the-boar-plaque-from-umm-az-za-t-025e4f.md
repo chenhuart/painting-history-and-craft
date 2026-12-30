@@ -153,6 +153,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Osama Shukir Muhammed Amin FRCP(Glasg)
+  date_original: '2019-07-20 17:25:17'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: The Boar Plaque, from Umm az-Zaʿtir at Ctesiphon, Iraq. Sassanian, 3rd to 5th century CE. Pergamon Museum,
+    Berlin
+  description: The Boar Plaque from Umm az-Zaʿtir at Ctesiphon, Iraq. Sassanian, 3rd to 5th century CE. Pergamon Museum, Berlin.
+    The boar represents a supra-natural power and victory; and its hunt was a royal privilege.
 ---
 
 ## 中文

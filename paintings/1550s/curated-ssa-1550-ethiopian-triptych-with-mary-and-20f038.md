@@ -155,6 +155,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous ( Ethiopia ) Unknown author
+  date_original: early 16 th century date QS:P571,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Triptych with Mary and Her Son, Archangels, Scenes from Life of Christ and Saints
+  description: This triptych (three-paneled icon) is distinguished by its somber colors, linear patterns, and sense of quiet
+    melancholy. The combination of white and black bands on the wings, which is rare in Ethiopian art, creates a bold pattern
+    that ser
 ---
 
 ## 中文

@@ -141,6 +141,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daniel Capilla
+  date_original: '2023-11-29 12:01:52'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: La Goleta Mural (Dólera and Others)
+  description: Mural de Javier Dólera. Estiyo Crackiyo, Aintzane Cruceta y Lidia Lóuq en La Goleta, Málaga, España. El mural
+    se realizó entre los años 2017 y 2018. En el mural, aparecen representados Frida Kahlo, los personajes protagonistas de
+    Harry Pott
 ---
 
 ## 中文

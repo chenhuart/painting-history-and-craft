@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Takahashi Yuichi
+  date_original: between 1873 and 1876 date QS:P,+1873-00-00T00:00:00Z/8,P1319,+1873-00-00T00:00:00Z/9,P1326,+1876-00-00T00:00:00Z/9
+  source_year: 1873
+  license: Public domain
+  object_name: Mount Fuji seen from Tago by Takahashi Yuichi (Kotohira-gu)
+  description: Mount Fuji seen from Tago, by Takahashi Yuichi, Kotohira-gu, Kotohira, Kagawa, Japan
 ---
 
 ## 中文

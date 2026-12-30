@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 17 th century date QS:P,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: Public domain
+  object_name: A European holding a vase of flowers, Safavid Iran, 17th century
+  description: 'A European holding a vase of flowers, Safavid Iran, 17th century painting: 15.3 by 7.5cm. leaf: 32.1 by 20.2cm.
+    gouache heightened with gold on paper, laid down on an album page, the borders decorated with gold and polychrome floral
+    scrolls'
 ---
 
 ## 中文

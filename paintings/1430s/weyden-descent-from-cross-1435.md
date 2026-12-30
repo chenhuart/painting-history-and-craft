@@ -95,12 +95,43 @@ note: '一幅约 1435 年的油画：《下十字架》——基督的遗体被�
 
   补充：画面为下十字架，油画的人物群与十字架构成主体；观看时先找基督的位置，再看哀悼者的排布。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《下十字架》，作者或署名为罗希尔·凡·德·魏登，年代著录为约1435。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Descent from the Cross (the attributed maker, c. 1435) is a oil painting work from Europe, placed within
-  Northern Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the
-  handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1435，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Descent from the Cross (the attributed maker, 1435) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from about 1435: "Descending from the Cross" - Christ''s body is lowered from the cross and
+  surrounded by mourners. 220 × 262 cm, signed Rogier van der Weyden, now in the Prado Museum, Madrid, open to the public
+  domain.
+
+  Van der Weyden was one of the most important painters in the Netherlands in the fifteenth century. He was a contemporary
+  of Van Eyck and had complementary styles: Van Eyck was known for his light and detail, while Weyden was known for the pathos
+  of his characters and the dramatic tension of his compositions. "Descending from the Cross" paints the moment of "the V'
+why_here_zh: 《下十字架》（罗希尔·凡·德·魏登，约1435）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Descent from the Cross (罗希尔·凡·德·魏登, 约1435) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：下十字架，罗希尔·凡·德·魏登
+- 年代/地区：约1435，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Descent from the Cross — 罗希尔·凡·德·魏登'
+- 'Date/region: 约1435 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1435, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1435，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《下十字架》](https://pre19century.chenhua.net/paintings/1430s/weyden-descent-from-cross-1435-f125f605.jpg)
@@ -114,6 +145,7 @@ why_here_en: In the Europe sequence, The Descent from the Cross (the attributed 
 
 ## English
 
-The Descent from the Cross (the attributed maker, c. 1435) is a oil painting work from Europe, placed within Northern Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The Descent from the Cross (the attributed maker, 1435) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from about 1435: "Descending from the Cross" - Christ's body is lowered from the cross and surrounded by mourners. 220 × 262 cm, signed Rogier van der Weyden, now in the Prado Museum, Madrid, open to the public domain.
+Van der Weyden was one of the most important painters in the Netherlands in the fifteenth century. He was a contemporary of Van Eyck and had complementary styles: Van Eyck was known for his light and detail, while Weyden was known for the pathos of his characters and the dramatic tension of his compositions. "Descending from the Cross" paints the moment of "the Virgin receiving the body of her son" as the center of the entire picture - the body language of the mourners (open mouth, fainting, supporting) constitutes a chorus of group portraits.
+When looking at this painting, first look for the body of Christ: it is painted as the whitest and flattest line in the entire painting - death is treated as a "still life" in the painting. Look again at the faces of the mourners: each is an independent portrait of grief, Weiden's signature.
+Supplement: The picture shows the cross, and the group of figures in the oil painting and the cross form the main body; when viewing, first look for the position of Christ, and then look at the arrangement of the mourners.

@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 诗与画曾被装裱在一把扇子上，体现了皇室赞助者与宫廷画师之间的合作。
-description_en: Poem and painting, once mounted together as one fan, exemplify the collaboration between imperial patron and court painter.
-note: |-
-  一幅约作于十三世纪中期（约1256年）的绢本水墨册页：《终南山王维》——诗意取王维《终南山》，写文人卧观云起之意。画心25.1×25.3厘米，连同卡纸33.3×40.5厘米。记录署名馬麟——南宋画院画家，马远之子。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
-  源著录给出关键背景：诗与画曾被装裱在一把扇子上，体现了皇室赞助者与宫廷画师之间的合作——南宋宫廷常以「古人名句」命画，马麟此幅即据王维诗意绘图，诗书画同框是宫廷文化的典型形态。王维《终南山》「白云回望合，青霭入看无」的句法，被转译为云气与山体的水墨关系：卧观云起，是「以诗入画」的宋代标准动作。CC0 使册页可自由高清使用。
-  
-  看这幅画，先找云——王维诗的「白云回望合」在画里是墨的浓淡晕染；再看卧观者的位置与朝向，诗意的「望」需要一个身体来落实，画家用坐姿完成了这一点。
-note_en: 'Poem and painting, once mounted together as one fan, exemplify the collaboration between imperial patron and court painter.
+description_en: 'An ink-on-silk album made around the middle of the 13th century (about 1256): "Wang Wei of Zhongnan Mountain"
+  - a poetic take on Wang Wei''s "Zhongnan Mountain", depicting a scholar lying down to watch the rising clouds. The drawing
+  heart is 25.1×25.3 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Ma Lin - a painter from the Painting Academy
+  of the Southern Song Dynasty and the son of Ma Yuan. Currently in the collection of the Cleveland Museum of Art, acquired
+  through the John L. Severance Foundation, and released under CC0.
+
+  The source description gives the key background: the'
+note: '一幅约作于十三世纪中期（约1256年）的绢本水墨册页：《终南山王维》——诗意取王维《终南山》，写文人卧观云起之意。画心25.1×25.3厘米，连同卡纸33.3×40.5厘米。记录署名馬麟——南宋画院画家，马远之子。现藏克利夫兰艺术博物馆，经
+  John L. Severance 基金购藏，以 CC0 开放。
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  源著录给出关键背景：诗与画曾被装裱在一把扇子上，体现了皇室赞助者与宫廷画师之间的合作——南宋宫廷常以「古人名句」命画，马麟此幅即据王维诗意绘图，诗书画同框是宫廷文化的典型形态。王维《终南山》「白云回望合，青霭入看无」的句法，被转译为云气与山体的水墨关系：卧观云起，是「以诗入画」的宋代标准动作。CC0
+  使册页可自由高清使用。
+
+
+  看这幅画，先找云——王维诗的「白云回望合」在画里是墨的浓淡晕染；再看卧观者的位置与朝向，诗意的「望」需要一个身体来落实，画家用坐姿完成了这一点。'
+note_en: 'Poem and painting, once mounted together as one fan, exemplify the collaboration between imperial patron and court
+  painter.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1256，Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei，馬麟，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 991
   height: 1600
   sha256: e36353720dd2a4c0b1322eaa237500a2e4a8c2687895ec826e14265e2d70e3c1
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：终南山王维，馬麟
+- 年代/地区：c. 1256，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Scholar Reclining and Watching Rising Clouds, Poem — Ma Lin'
+- 'Date/region: c. 1256 — 中国'
+- 'Medium/source: Album leaf; ink on silk — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1961.421.1
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《终南山王维》（馬麟，c. 1256）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei (Ma Lin, c. 1256) adds a Album leaf; ink on silk
+  sample to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink on silk sample to the 中国 sequence, dated c. 1256, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1256，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![终南山王维，绢本水墨，c. 1256](https://pre19century.chenhua.net/paintings/1250s/scholar-reclining-and-watching-rising-clouds-poem-by-wang-wei-1251-9a4b4548.jpg)
@@ -127,3 +169,9 @@ images:
 源著录给出关键背景：诗与画曾被装裱在一把扇子上，体现了皇室赞助者与宫廷画师之间的合作——南宋宫廷常以「古人名句」命画，马麟此幅即据王维诗意绘图，诗书画同框是宫廷文化的典型形态。王维《终南山》「白云回望合，青霭入看无」的句法，被转译为云气与山体的水墨关系：卧观云起，是「以诗入画」的宋代标准动作。CC0 使册页可自由高清使用。
 
 看这幅画，先找云——王维诗的「白云回望合」在画里是墨的浓淡晕染；再看卧观者的位置与朝向，诗意的「望」需要一个身体来落实，画家用坐姿完成了这一点。
+
+## English
+
+An ink-on-silk album made around the middle of the 13th century (about 1256): "Wang Wei of Zhongnan Mountain" - a poetic take on Wang Wei's "Zhongnan Mountain", depicting a scholar lying down to watch the rising clouds. The drawing heart is 25.1×25.3 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Ma Lin - a painter from the Painting Academy of the Southern Song Dynasty and the son of Ma Yuan. Currently in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and released under CC0.
+The source description gives the key background: the poem and painting were once mounted on a fan, which reflects the cooperation between the royal patron and the court painter. The court of the Southern Song Dynasty often ordered paintings with "famous sayings from the ancients". Ma Lin's painting is based on Wang Wei's poetic painting. The same frame of poetry, calligraphy and painting is a typical form of court culture. The syntax of Wang Wei's "Zhongnan Mountain" "The white clouds look back and merge, and the green mist comes in to see nothingness" is translated into the ink relationship between the clouds and the mountain: lying down and watching the clouds rise is a standard move in the Song Dynasty of "incorporating poetry into painting". CC0 makes the album freely available for HD use.
+When looking at this painting, first look for the clouds - the "white clouds looking back" in Wang Wei's poem are the shades of ink in the painting; then look at the position and orientation of the lying viewer. The poetic "looking" requires a body to implement it, and the artist accomplished this with a sitting posture.

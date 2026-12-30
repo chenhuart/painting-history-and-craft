@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 塞巴斯蒂安是古罗马皇帝戴克里先的侍卫，因信仰基督教而被射箭，最终被淹死。
-description_en: Sebastian, a bodyguard for the ancient Roman emperor Diocletian, was shot with arrows and was eventually drowned for his commitment to Christianity.
-note: |-
-  一幅十五世纪末的木板油画：一位青年以圣塞巴斯蒂安的形象入画——这位圣人是古罗马皇帝戴克里先的侍卫，因信仰基督教而被乱箭射死，最终淹死。画心 30.5×24 厘米（含框 47.5×41 厘米），记录署名 Marco d＇Oggiono，现藏克利夫兰艺术博物馆，经 Severance 基金入藏，CC0 开放。
-  
-  「以圣者之名画青年肖像」是文艺复兴的常见做法：赞助人把自己或亲属放进圣徒图像，借圣者的德性与殉道来标定自己的信仰位置。圣塞巴斯蒂安因遭箭射而在图像传统里常以半裸、被缚于柱或树的姿态出现，是佛罗伦萨与威尼斯画室的热门题材。Marco d＇Oggiono 是达·芬奇作坊的学徒之一，笔法带有米兰地区的柔和阴影。
-  
-  看这幅画先找圣徒的标识物——箭或柱——再看青年本人的脸：肖像与圣像叠在一处，身份被讲了两次。
-note_en: 'Sebastian, a bodyguard for the ancient Roman emperor Diocletian, was shot with arrows and was eventually drowned for his commitment to Christianity.
+description_en: 'An oil painting on wood from the late 15th century: a young man painted in the image of Saint Sebastian -
+  this saint was a bodyguard of the ancient Roman emperor Diocletian. He was shot to death by random arrows and eventually
+  drowned because of his Christian faith. Center 30.5 × 24 cm (including frame 47.5 × 41 cm), signed Marco d''Oggiono, now
+  in the collection of the Cleveland Museum of Art, acquired by the Severance Fund, open to CC0.
+
+  "Painting portraits of young people in the name of saints" was a common practice in the Renaissance: patrons put themselves
+  or their relatives into images of'
+note: '一幅十五世纪末的木板油画：一位青年以圣塞巴斯蒂安的形象入画——这位圣人是古罗马皇帝戴克里先的侍卫，因信仰基督教而被乱箭射死，最终淹死。画心 30.5×24 厘米（含框 47.5×41 厘米），记录署名 Marco d＇Oggiono，现藏克利夫兰艺术博物馆，经
+  Severance 基金入藏，CC0 开放。
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  「以圣者之名画青年肖像」是文艺复兴的常见做法：赞助人把自己或亲属放进圣徒图像，借圣者的德性与殉道来标定自己的信仰位置。圣塞巴斯蒂安因遭箭射而在图像传统里常以半裸、被缚于柱或树的姿态出现，是佛罗伦萨与威尼斯画室的热门题材。Marco d＇Oggiono
+  是达·芬奇作坊的学徒之一，笔法带有米兰地区的柔和阴影。
+
+
+  看这幅画先找圣徒的标识物——箭或柱——再看青年本人的脸：肖像与圣像叠在一处，身份被讲了两次。'
+note_en: 'Sebastian, a bodyguard for the ancient Roman emperor Diocletian, was shot with arrows and was eventually drowned
+  for his commitment to Christianity.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: late 1480s，Portrait of a Youth as Saint Sebastian，Marco d'Oggiono，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1388
   height: 1600
   sha256: ae0b207ffedb93e1d398560e2b17b498a87334110aaea32628444e7103feaf66
+story_routes:
+- children-mothers-family
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣塞巴斯蒂安青年肖像，Marco d'Oggiono
+- 年代/地区：late 1480s，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Youth as Saint Sebastian — Marco d''Oggiono'
+- 'Date/region: late 1480s — 欧洲'
+- 'Medium/source: oil on wood, transferred  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1986.9
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣塞巴斯蒂安青年肖像》（Marco d'Oggiono，late 1480s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Youth as Saint Sebastian (Marco d'Oggiono, late 1480s) adds a oil on wood, transferred to pr sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood, transferred to pressed wood sample to the 欧洲 sequence, dated late 1480s, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为late 1480s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣塞巴斯蒂安青年肖像，木板油画，late 1480s](https://pre19century.chenhua.net/paintings/1480s/portrait-of-a-youth-as-saint-sebastian-1485-36cd8a05.jpg)
@@ -127,3 +169,9 @@ images:
 「以圣者之名画青年肖像」是文艺复兴的常见做法：赞助人把自己或亲属放进圣徒图像，借圣者的德性与殉道来标定自己的信仰位置。圣塞巴斯蒂安因遭箭射而在图像传统里常以半裸、被缚于柱或树的姿态出现，是佛罗伦萨与威尼斯画室的热门题材。Marco d＇Oggiono 是达·芬奇作坊的学徒之一，笔法带有米兰地区的柔和阴影。
 
 看这幅画先找圣徒的标识物——箭或柱——再看青年本人的脸：肖像与圣像叠在一处，身份被讲了两次。
+
+## English
+
+An oil painting on wood from the late 15th century: a young man painted in the image of Saint Sebastian - this saint was a bodyguard of the ancient Roman emperor Diocletian. He was shot to death by random arrows and eventually drowned because of his Christian faith. Center 30.5 × 24 cm (including frame 47.5 × 41 cm), signed Marco d'Oggiono, now in the collection of the Cleveland Museum of Art, acquired by the Severance Fund, open to CC0.
+"Painting portraits of young people in the name of saints" was a common practice in the Renaissance: patrons put themselves or their relatives into images of saints, and use the saint's virtues and martyrdom to mark their own religious position. St. Sebastian, shot by an arrow, often appears half-naked and tied to a pillar or tree in the iconographic tradition. It was a popular subject in Florentine and Venetian studios. Marco d'Oggiono was one of the apprentices in Leonardo da Vinci's workshop, and his brushwork has the soft shades of the Milan area.
+When looking at this painting, first look for the saint's identification - an arrow or a pillar - and then look at the face of the young man himself: the portrait and the icon are superimposed, and the identity is spoken twice.

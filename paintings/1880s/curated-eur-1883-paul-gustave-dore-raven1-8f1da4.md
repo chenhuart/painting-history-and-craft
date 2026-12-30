@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré
+  date_original: '1883'
+  source_year: 1883
+  license: Public domain
+  object_name: Paul Gustave Dore Raven1
+  description: 'Gustave Doré illustration to the 1884 edition of Edgar Allan Poe''s The Raven: Doubting, dreaming dreams no
+    mortal ever dared to dream before.'
 ---
 
 ## 中文

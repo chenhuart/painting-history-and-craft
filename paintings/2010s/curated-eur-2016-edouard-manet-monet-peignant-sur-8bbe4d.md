@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pierre André Leclercq
+  date_original: Taken on 27 April 2016, 16:28
+  source_year: 2016
+  license: Public domain
+  object_name: Edouard Manet.- Monet peignant sur son atelier-bâteau
+  description: Portrait of Claude Monet painting on his studio boat in Argenteuil by Éduard Manet
 ---
 
 ## 中文

@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2009-03-15 18:30:36'
+  source_year: 2009
+  license: Public domain
+  object_name: La familia de Felipe IV o Las Meninas (Velázquez, Museo del Prado de Madrid, 1656)
+  description: ''
 ---
 
 ## 中文

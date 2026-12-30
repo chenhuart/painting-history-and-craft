@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dosseman
+  date_original: '2009-04-04 11:19:06'
+  source_year: 2009
+  license: CC BY-SA 4.0
+  object_name: Damascus Western entrance to Umayyad Mosque 7985
+  description: The ceiling above the entrance area, with a mosaic above a window in coloured glass. More mosaics are to the
+    sides.
 ---
 
 ## 中文

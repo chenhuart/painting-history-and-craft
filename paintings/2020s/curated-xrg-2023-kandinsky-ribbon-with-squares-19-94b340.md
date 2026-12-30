@@ -140,6 +140,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Xyxyzyz
+  date_original: '2023-12-15 15:16:50'
+  source_year: 2023
+  license: CC0
+  object_name: Kandinsky - Ribbon with Squares, 1944 - 2
+  description: 'Artist: Vassily Kandinsky Date: January 1944 Title:Ribbon with Squares Photo taken at the Art Gallery of New
+    South Wales'
 ---
 
 ## 中文

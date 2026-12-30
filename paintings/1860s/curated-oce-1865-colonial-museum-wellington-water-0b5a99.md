@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'George O''Brien; artist; 1865; New Zealand Overview Architectural perspective This watercolour shows the Colonial
+    Museum, which was built in Wellington in 1865. '
+  date_original: '1865-01-01'
+  source_year: 1865
+  license: Public domain
+  object_name: Colonial Museum Wellington watercolour painting from architect's plans 1865
+  description: Colonial Museum Wellington watercolour painting from architect's plans 1865
 ---
 
 ## 中文

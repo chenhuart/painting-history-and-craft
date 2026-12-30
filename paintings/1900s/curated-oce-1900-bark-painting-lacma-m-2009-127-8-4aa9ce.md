@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Paddy Compass Namatbara
+  date_original: 1900 date QS:P571,+1900-00-00T00:00:00Z/9
+  source_year: 1900
+  license: Public domain
+  object_name: Bark Painting
+  description: Australia, Arnhem Land, Oenpelli Region, 1900 Paintings Bark and pigment Gift of the Masco Corporation (M.2009.127.8)
+    Art of the Pacific
 ---
 
 ## 中文

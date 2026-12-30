@@ -141,6 +141,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Izhar s. hafni
+  date_original: '2025-10-18'
+  source_year: 2025
+  license: CC0
+  object_name: Affandi Sculpture
+  description: The statue of Affandi in this photo is a monumental representation of Indonesia’s legendary painter, Affandi
+    Koesoema, renowned for his expressive and emotional painting style. The sculpture portrays Affandi in a relaxed seated
+    position.
 ---
 
 ## 中文

@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 牧牛男孩在蜿蜒小溪旁的田园风光中照看水牛。
-description_en: Herdboys tend their buffalo in a bucolic landscape by a winding stream.
-note: |-
-  一幅约作于十三世纪的绢本水墨挂轴：《风景中的牧童和水牛》——与同馆《牧童与水牛风景画》同题材、同藏品的姊妹作，画牧童于溪山间照看水牛。画心92.7×56.5厘米。记录署名郭敏。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
+description_en: 'A hanging scroll of ink on silk painted around the 13th century: "Shepherd Boy and Buffalo in Landscape"
+  - a sister work with the same theme and collection as "Landscape Painting of Shepherd Boy and Buffalo" in the same museum,
+  depicting a shepherd boy taking care of buffaloes in the mountains. The heart of the painting is 92.7 x 56.5 cm. The record
+  is signed Guo Min. Currently in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation,
+  and released under CC0.
+
+  Guo Min''s two paintings of herding cattle with the same title coexist in Cleveland, which is a'
+note: '一幅约作于十三世纪的绢本水墨挂轴：《风景中的牧童和水牛》——与同馆《牧童与水牛风景画》同题材、同藏品的姊妹作，画牧童于溪山间照看水牛。画心92.7×56.5厘米。记录署名郭敏。现藏克利夫兰艺术博物馆，经 John L. Severance
+  基金购藏，以 CC0 开放。
+
+
   郭敏两幅同题牧牛图并存于克利夫兰，是研究其画风的对子：牧牛题材在宋元之际的流行，与禅宗「牧牛」譬喻（十牛图）和士人归隐趣味双重相关——牛是心的象征，牧牛即修心。此幅与另一幅同以溪岸为空间骨架，构图或异或同，正是比较研究的现成材料。CC0 使两幅可同屏对照。
-  
-  看这幅画，先把它与同馆姊妹作并置——同一画家的同题，构图、笔路有何异同？再看牧童与水的比例，溪山是「境」，牧牛是「事」，境大则事小，事小则境愈远。
+
+
+  看这幅画，先把它与同馆姊妹作并置——同一画家的同题，构图、笔路有何异同？再看牧童与水的比例，溪山是「境」，牧牛是「事」，境大则事小，事小则境愈远。'
 note_en: 'Herdboys tend their buffalo in a bucolic landscape by a winding stream.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1200s，Herdboys and Buffalo in Landscapes，郭敏，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,37 @@ images:
   width: 959
   height: 1600
   sha256: ebb116fc8ffb6cfacb9a5af58486d9a02f1237bd94e24874b35f62dd4a3072c5
+story_routes:
+- faith
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：风景中的牧童和水牛，郭敏
+- 年代/地区：1200s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Herdboys and Buffalo in Landscapes — Guo Min'
+- 'Date/region: 1200s — 中国'
+- 'Medium/source: Pair of hanging scrolls;  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1999.216
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《风景中的牧童和水牛》（郭敏，1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Herdboys and Buffalo in Landscapes (Guo Min, 1200s) adds a Pair of hanging scrolls; ink o sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Pair of hanging scrolls; ink on silk sample to the 中国 sequence, dated 1200s, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![风景中的牧童和水牛，绢本水墨，1200s](https://pre19century.chenhua.net/paintings/1250s/herdboys-and-buffalo-in-landscapes-1250-e17bd7f1.jpg)
@@ -127,3 +167,9 @@ images:
 郭敏两幅同题牧牛图并存于克利夫兰，是研究其画风的对子：牧牛题材在宋元之际的流行，与禅宗「牧牛」譬喻（十牛图）和士人归隐趣味双重相关——牛是心的象征，牧牛即修心。此幅与另一幅同以溪岸为空间骨架，构图或异或同，正是比较研究的现成材料。CC0 使两幅可同屏对照。
 
 看这幅画，先把它与同馆姊妹作并置——同一画家的同题，构图、笔路有何异同？再看牧童与水的比例，溪山是「境」，牧牛是「事」，境大则事小，事小则境愈远。
+
+## English
+
+A hanging scroll of ink on silk painted around the 13th century: "Shepherd Boy and Buffalo in Landscape" - a sister work with the same theme and collection as "Landscape Painting of Shepherd Boy and Buffalo" in the same museum, depicting a shepherd boy taking care of buffaloes in the mountains. The heart of the painting is 92.7 x 56.5 cm. The record is signed Guo Min. Currently in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and released under CC0.
+Guo Min's two paintings of herding cattle with the same title coexist in Cleveland, which is a pairing to study his painting style: the popularity of cattle herding themes in the Song and Yuan Dynasties is related to the Zen metaphor of "herding cattle" (Ten Cows Picture) and the scholar's interest in retreating - cattle are symbols of the heart, and herding cattle means cultivating the mind. This painting and the other one both use the stream bank as the spatial framework, and their compositions may be different or similar, making them ready-made materials for comparative study. CC0 enables two images to be compared on the same screen.
+When looking at this painting, first juxtapose it with its sister paintings in the same museum - with the same title by the same artist, what are the similarities and differences in composition and brushwork? Let’s look at the ratio of shepherd boys to water. Xishan is the “environment” and cattle herding is the “thing”. If the environment is big, the things will be small, and if the things are small, the realm will be farther away.

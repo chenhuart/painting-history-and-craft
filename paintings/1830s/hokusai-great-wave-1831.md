@@ -89,12 +89,42 @@ note: '一幅约1831年的木版画：《神奈川冲浪里》——巨浪如爪
 
   看这幅画先找富士山：它在浪与船之后，小得几乎被忽略——北斋的「巨浪」其实是背景里的山；再看浪尖那几只「爪」，白色的飞沫被刻成鹰爪状，暴力被画出了形状。'
 description_zh: 本页是一件收录于东亚图像序列的木版画文献《神奈川冲浪里》，作者或署名为葛饰北斋，年代著录为约1831。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1831 and attributed to the attributed maker, 神奈川冲浪里 uses painting to address landscape imagery
-  in the visual culture of East Asia. Read it as part of Ukiyo-e, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为东亚序列补充一件木版画样本，年代著录为约1831，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, 神奈川冲浪里 (the attributed maker, 1831) serves as a painting example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'A woodblock print from about 1831: "The Great Wave off Kanagawa" - huge waves like claws, three escort ships
+  struggling in the wave trough, and Mount Fuji lying low in the distance. The record is signed by Katsushika Hokusai (1760-1849)
+  - an ukiyo-e artist and painting enthusiast in the late Edo period - from the series "Thirty-six Views of Mount Fuji". There
+  are multiple prints and are collected by many museums. The painting is 25.7 × 37.9 cm. It is in the public domain.
+
+  Hokusai used Fugaku as the title to paint Mount Fuji in various weather conditions and viewing angles. This painting was
+  pu'
+why_here_zh: 《神奈川冲浪里》（葛饰北斋，约1831）为东亚序列提供一件木版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 神奈川冲浪里 (葛饰北斋, 约1831) adds a 木版画 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：神奈川冲浪里，葛饰北斋
+- 年代/地区：约1831，东亚
+- 媒介/来源：木版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 神奈川冲浪里 — 葛饰北斋'
+- 'Date/region: 约1831 — 东亚'
+- 'Medium/source: 木版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+purpose_en: Adds a 木版画 sample to the 东亚 sequence, dated 约1831, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件木版画样本，年代著录为约1831，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《神奈川冲浪里》](https://paint19c.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg)
@@ -107,6 +137,6 @@ why_here_en: In the East Asia sequence, 神奈川冲浪里 (the attributed maker
 
 ## English
 
-Dated around 1831 and attributed to the attributed maker, 神奈川冲浪里 uses painting to address landscape imagery in the visual culture of East Asia. Read it as part of Ukiyo-e, comparing its composition and surface with related works from the same region and period.
-
-In the East Asia sequence, 神奈川冲浪里 (the attributed maker, 1831) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A woodblock print from about 1831: "The Great Wave off Kanagawa" - huge waves like claws, three escort ships struggling in the wave trough, and Mount Fuji lying low in the distance. The record is signed by Katsushika Hokusai (1760-1849) - an ukiyo-e artist and painting enthusiast in the late Edo period - from the series "Thirty-six Views of Mount Fuji". There are multiple prints and are collected by many museums. The painting is 25.7 × 37.9 cm. It is in the public domain.
+Hokusai used Fugaku as the title to paint Mount Fuji in various weather conditions and viewing angles. This painting was published around 1831 and belongs to the "Oki Kanagawa" series: The claws of the wave were made of Prussian blue, a synthetic pigment just imported from Europe at the time. The dark blue color does not fade and is extraordinarily bright, which is one of the reasons why this painting has spread all over the world. In the picture, the person is not in the center of the wave, but is pushed along by the wave. The tranquility of Mount Fuji contrasts with the violence of the wave.
+When looking at this painting, first look for Mount Fuji: it is behind the waves and the ship, so small that it is almost ignored - Hokusai's "big waves" are actually the mountains in the background; look at the "claws" on the top of the waves, the white droplets are carved into the shape of eagle claws, and violence is drawn into shape.

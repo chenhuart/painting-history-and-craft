@@ -139,6 +139,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Margaret Anne Clarke
+  date_original: '2009-03-10 16:34:58'
+  source_year: 2009
+  license: CC BY 2.0
+  object_name: Medieval painting in Canterbury Cathedral
+  description: Medieval painting in Canterbury Cathedral
 ---
 
 ## 中文

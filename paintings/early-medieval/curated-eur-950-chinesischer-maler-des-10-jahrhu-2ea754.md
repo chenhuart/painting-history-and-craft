@@ -145,6 +145,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chinesischer Maler des 10. Jahrhunderts (II)
+  date_original: 10th century
+  source_year: null
+  license: Public domain
+  object_name: Wild zwischen rotblättrigem Ahorn
+  description: ''
 ---
 
 ## 中文

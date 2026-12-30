@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hoàng Tích Chù
+  date_original: '1955'
+  source_year: 1955
+  license: Public domain
+  object_name: Vietnamese Landscape 1955, lacquer painting
+  description: Vietnamese Landscape , executed in 1955 lacquer on board, & pencil on paper
 ---
 
 ## 中文

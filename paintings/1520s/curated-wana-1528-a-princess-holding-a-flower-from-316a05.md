@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '1528'
+  source_year: 1528
+  license: Public domain
+  object_name: A princess holding a flower, from Safavid Iran, dated 1528
+  description: 'A princess holding a flower, from Safavid Iran, dated 1528 inscriptions below the miniature: "Who could have
+    painted this paragon of Chinese (sic) beauty, and imbued her face with such sweet life" This is an intriguing portrait,
+    depicting a'
 ---
 
 ## 中文

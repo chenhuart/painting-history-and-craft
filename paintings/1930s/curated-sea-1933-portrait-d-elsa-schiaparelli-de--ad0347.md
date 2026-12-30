@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jean Dunand
+  date_original: 1933 date QS:P571,+1933-00-00T00:00:00Z/9
+  source_year: 1933
+  license: Public domain
+  object_name: Portrait d'Elsa Schiaparelli
+  description: In 1933, Elsa Schiaparelli posed for the artist-decorator Jean Dunand. In this portrait, she is wearing the
+    "No. 102" model, one of those that achieved immense success during the presentation of the Autumn 1933 Haute Couture collection.
+    Thi
 ---
 
 ## 中文

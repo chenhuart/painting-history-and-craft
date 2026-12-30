@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Valentine Manchon Duchesne
+  date_original: 1886 date QS:P571,+1886-00-00T00:00:00Z/9
+  source_year: 1886
+  license: Public domain
+  object_name: Gustave Duchesne
+  description: 'Oval portrait miniature of Gustave Duchesne (1830-1887), oil painting by his daughter Valentine Manchon Duchesne
+    from France, in 1886. Dimensions: 95 x 120 mm (3.74 x 4.7 in). Signed. Oval golden metal and burgundy worn velvet frame.'
 ---
 
 ## 中文

@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: Late 8th century
+  source_year: null
+  license: Public domain
+  object_name: Page from a Manuscript of the Qur'an (9:100-110)
+  description: '''Abbasid Caliphate, late 8th century Manuscripts Ink and silver on parchment dyed deep orange Folio, overall:
+    6 1/2 x 8 13/16 in. (16.51 x 22.38 cm); Text block: 5 1/2 x 7 1/8 in. (13.97 x 18.1 cm) The Madina Collection of Islamic
+    Art, gift'
 ---
 
 ## 中文

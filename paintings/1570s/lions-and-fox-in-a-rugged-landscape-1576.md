@@ -80,19 +80,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《崎岖山景中的狮子和狐狸》，1576–1637年。罗兰·萨弗里（佛兰德斯，1576–1639）。
-description_en: Lions and Fox in a Rugged Landscape, 1576–1637. Roelant Savery (Flemish, 1576–1639).
-note: |-
-  一幅木板油画：《崎岖地貌中的狮子和狐狸》，画板 43.2×53.3 厘米。源注著录指向罗兰·萨弗里（佛兰德斯，1576–1639）；记录署名「作者不详」，现藏克利夫兰艺术博物馆，经 Kent State University Museum 的 Silverman/Rodgers Collection 捐赠入藏，以 CC0 开放。
-  
+description_en: 'An oil painting on wood: Lion and Fox in a Rugged Landscape, panel 43.2 x 53.3 cm. Source note points to
+  Roland Savery (Flanders, 1576–1639); record signed "Author unknown", now in the collection of the Cleveland Museum of Art,
+  donated by the Silverman/Rodgers Collection of Kent State University Museum, and open under CC0.
+
+  The lion and the fox are framed together in a rugged mountain landscape, which is a theme that combines fables and landscapes
+  in European paintings: the lion often symbolizes strength, and the fox often symbolizes cunning. The story of the encounter
+  between the two has its o'
+note: '一幅木板油画：《崎岖地貌中的狮子和狐狸》，画板 43.2×53.3 厘米。源注著录指向罗兰·萨弗里（佛兰德斯，1576–1639）；记录署名「作者不详」，现藏克利夫兰艺术博物馆，经 Kent State University Museum
+  的 Silverman/Rodgers Collection 捐赠入藏，以 CC0 开放。
+
+
   狮子与狐狸同框在崎岖山景里，是欧洲绘画中寓言与风景结合的题材：狮子常喻力量，狐狸常喻狡黠，两者相遇的故事自带道德训诫。萨弗里以动物与风景画闻名，其作品年代跨度 1576–1639 与画板著录一致。
-  
+
+
   看这幅画先找两种动物：狮与狐在画面里的位置关系就是寓言的立场；再看山岩的质感——崎岖的地貌不是背景，而是与动物共同承担叙事的角色。
-  
-  先别找故事，先看地形：山岩的起伏把画面切成几段，狮与狐各占哪一段，谁朝谁看——寓言的立场全在位置的分配里。再看两种动物身体的方向是否一致：方向相同是同行，方向相反是相遇。
+
+
+  先别找故事，先看地形：山岩的起伏把画面切成几段，狮与狐各占哪一段，谁朝谁看——寓言的立场全在位置的分配里。再看两种动物身体的方向是否一致：方向相同是同行，方向相反是相遇。'
 note_en: 'Lions and Fox in a Rugged Landscape, 1576–1637. Roelant Savery (Flemish, 1576–1639).
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1576–1637，Lions and Fox in a Rugged Landscape，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +130,36 @@ images:
   width: 1600
   height: 1394
   sha256: 2bab3e69099cb2666ff803ca4bf1f3a7568ef97105b074d5824d0c472442e4a9
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：崎岖地貌中的狮子和狐狸，作者不详（源站未著录）
+- 年代/地区：1576–1637，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Lions and Fox in a Rugged Landscape — 作者不详（源站未著录）'
+- 'Date/region: 1576–1637 — 欧洲'
+- 'Medium/source: Oil on panel — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2024.13
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《崎岖地貌中的狮子和狐狸》（作者不详（源站未著录），1576–1637）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lions and Fox in a Rugged Landscape (作者不详（源站未著录）, 1576–1637) adds a Oil on panel sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1576–1637, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1576–1637，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![崎岖地貌中的狮子和狐狸，木板油画，1576–1637](https://pre19century.chenhua.net/paintings/1570s/lions-and-fox-in-a-rugged-landscape-1576-5aa148bb.jpg)
@@ -131,3 +171,10 @@ images:
 看这幅画先找两种动物：狮与狐在画面里的位置关系就是寓言的立场；再看山岩的质感——崎岖的地貌不是背景，而是与动物共同承担叙事的角色。
 
 先别找故事，先看地形：山岩的起伏把画面切成几段，狮与狐各占哪一段，谁朝谁看——寓言的立场全在位置的分配里。再看两种动物身体的方向是否一致：方向相同是同行，方向相反是相遇。
+
+## English
+
+An oil painting on wood: Lion and Fox in a Rugged Landscape, panel 43.2 x 53.3 cm. Source note points to Roland Savery (Flanders, 1576–1639); record signed "Author unknown", now in the collection of the Cleveland Museum of Art, donated by the Silverman/Rodgers Collection of Kent State University Museum, and open under CC0.
+The lion and the fox are framed together in a rugged mountain landscape, which is a theme that combines fables and landscapes in European paintings: the lion often symbolizes strength, and the fox often symbolizes cunning. The story of the encounter between the two has its own moral lesson. Savery is best known for his paintings of animals and landscapes, and his works range from 1576–1639, consistent with the panel description.
+When looking at this painting, first look for two animals: the positional relationship between the lion and the fox in the picture is the allegorical stance; then look at the texture of the rocks - the rugged landscape is not the background, but plays a narrative role together with the animals.
+Don't look for the story first, look at the terrain first: the ups and downs of the mountains and rocks cut the picture into several sections, which section the lion and the fox occupy, and who looks towards whom - the position of the fable is all in the distribution of positions. Then look at whether the directions of the bodies of the two animals are the same: if they are in the same direction, they are traveling together, and if they are in opposite directions, they are meeting.

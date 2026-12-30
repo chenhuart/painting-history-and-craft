@@ -95,12 +95,43 @@ note: '一幅约1780年的油画：一位头戴头巾的年轻女子以肩像入
 
   看这幅画先别找背景：留意头巾的褶皱如何以几笔大色面概括，而面部边缘为何收得那样干净——新古典主义对轮廓的克制，在这类小幅肖像里最见功夫。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《戴头巾的年轻女子》，作者或署名为雅克-路易·大卫，年代著录为c. 1780。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Young Woman with a Turban (the attributed maker, c. 1780) is a oil painting work from Europe, placed within
-  Neoclassicism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1780，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Young Woman with a Turban (the attributed maker, 1780) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from around 1780: a young woman wearing a headscarf poses in the painting with her shoulders
+  turned toward the viewer. Recorded signed by Jacques-Louis David - the founder of French neoclassicism - now in the Cleveland
+  Museum of Art, frame size 76 x 66 cm, open under CC0 1.0. The source website description does not include a description
+  of the scene. This article is written as the main text of the file card based on the record fields and subject matter, and
+  no details are fictitious.
+
+  In the French painting world of the late 18th century, portraits and "ideal headdress" exercise'
+why_here_zh: 《戴头巾的年轻女子》（雅克-路易·大卫，c. 1780）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Young Woman with a Turban (雅克-路易·大卫, c. 1780) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：戴头巾的年轻女子，雅克-路易·大卫
+- 年代/地区：c. 1780，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Young Woman with a Turban — 雅克-路易·大卫'
+- 'Date/region: c. 1780 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1952.542
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1780, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1780，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《戴头巾的年轻女子》](https://pre19century.chenhua.net/paintings/1780s/david-young-woman-turban-1780-c183fbf8.jpg)
 
@@ -112,6 +143,6 @@ why_here_en: In the Europe sequence, Young Woman with a Turban (the attributed m
 
 ## English
 
-Young Woman with a Turban (the attributed maker, c. 1780) is a oil painting work from Europe, placed within Neoclassicism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Young Woman with a Turban (the attributed maker, 1780) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from around 1780: a young woman wearing a headscarf poses in the painting with her shoulders turned toward the viewer. Recorded signed by Jacques-Louis David - the founder of French neoclassicism - now in the Cleveland Museum of Art, frame size 76 x 66 cm, open under CC0 1.0. The source website description does not include a description of the scene. This article is written as the main text of the file card based on the record fields and subject matter, and no details are fictitious.
+In the French painting world of the late 18th century, portraits and "ideal headdress" exercises coexisted: turbans were an exotic symbol in Europe at that time, and "Turkish" themes were common in portraits and exercises. David is known for his sketch-like clear outlines and soft transitions of skin tones. This portrait of a woman belongs to the genre of his early portraits - which do not tell a story, but only focus on the light and shadow of a face and a piece of cloth.
+Don't look at the background when looking at this painting: notice how the folds of the turban are summarized in a few large strokes of color, and why the edges of the face are so cleanly collected - the neoclassical restraint of outlines is best seen in this type of small portrait.

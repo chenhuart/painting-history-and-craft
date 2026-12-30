@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sotheby's
+  date_original: Late 17th-century
+  source_year: null
+  license: Public domain
+  object_name: A portrait of a late Safavid ruler. Created in Isfahan, Iran, dated late 17th century
+  description: A portrait of a late Safavid ruler, Persia, Isfahan, late 17th century Pounced drawing, ink with use of colours
+    and gold on paper, mounted on an album page with later gilt-decorated orange borders This interesting pounced drawing
+    shows a ru
 ---
 
 ## 中文

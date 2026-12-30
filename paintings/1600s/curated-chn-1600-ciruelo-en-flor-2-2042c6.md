@@ -142,6 +142,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: No machine-readable author provided. JGM~commonswiki assumed (based on copyright claims).
+  date_original: 27 March 2008 (original upload date)
+  source_year: 2008
+  license: CC BY-SA 4.0
+  object_name: Ciruelo en flor 2
+  description: pintra estilo Xieyi
 ---
 
 ## 中文

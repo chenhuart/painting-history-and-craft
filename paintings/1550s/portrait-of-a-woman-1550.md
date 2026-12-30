@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 勃龙齐诺是佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家。虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。
-description_en: Bronzino was court painter to Cosimo I de’Medici, the Duke of Florence. Though the woman cannot be definitively identified, she was likely affiliated with the Medici court.
-note: |-
-  一幅约 1550 年的木板油画：《妇女肖像》，画心 60×48.8 厘米。记录署名阿尼奥洛·布龙齐诺——佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家，以冷冽精确的肖像著称；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
-  
+description_en: 'Oil on panel, circa 1550: Portrait of a Woman, center 60 x 48.8 cm. Record signed Agnolo Bronzino, court
+  painter to Cosimo I de’ Medici, Duke of Florence, known for his cool and precise portraits; now in the collection of the
+  Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, open under CC0.
+
+  Source Note: Although this woman cannot be identified with certainty, she was likely related to the Medici court. In Florence
+  in the mid-16th century, court portraits served the dual functions of recording and declaring: clothing, jewelry and gestures
+  jointly explained identity. Bronzino''s por'
+note: '一幅约 1550 年的木板油画：《妇女肖像》，画心 60×48.8 厘米。记录署名阿尼奥洛·布龙齐诺——佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家，以冷冽精确的肖像著称；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna
+  Jr. 基金入藏，以 CC0 开放。
+
+
   源注著录：虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。十六世纪中叶的佛罗伦萨，宫廷肖像承担记录与宣示的双重功能：服饰、首饰与姿态共同说明身份。布龙齐诺的肖像以大理石般的肤质与冷静眼神闻名——画像不只是记录长相，也在安排一个人如何被看见。
-  
-  看这幅肖像先读服饰：衣料、颜色与饰件是身份的清单；再看眼神——布龙齐诺笔下的人物总是直视观者，那种冷静本身就是一种宫廷语言。
-note_en: 'Bronzino was court painter to Cosimo I de’Medici, the Duke of Florence. Though the woman cannot be definitively identified, she was likely affiliated with the Medici court.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅肖像先读服饰：衣料、颜色与饰件是身份的清单；再看眼神——布龙齐诺笔下的人物总是直视观者，那种冷静本身就是一种宫廷语言。'
+note_en: 'Bronzino was court painter to Cosimo I de’Medici, the Duke of Florence. Though the woman cannot be definitively
+  identified, she was likely affiliated with the Medici court.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1550，Portrait of a Woman，Agnolo Bronzino，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1362
   height: 1600
   sha256: 681c8512469693bef8227492c19e6ec256013f2a326f98dd9703d4fee828af3a
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：妇女肖像，Agnolo Bronzino
+- 年代/地区：c. 1550，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Woman — Agnolo Bronzino'
+- 'Date/region: c. 1550 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1972.121
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《妇女肖像》（Agnolo Bronzino，c. 1550）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman (Agnolo Bronzino, c. 1550) adds a oil on wood sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1550, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1550，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![妇女肖像，木板油画，c. 1550](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-woman-1550-8efd16ba.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录：虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。十六世纪中叶的佛罗伦萨，宫廷肖像承担记录与宣示的双重功能：服饰、首饰与姿态共同说明身份。布龙齐诺的肖像以大理石般的肤质与冷静眼神闻名——画像不只是记录长相，也在安排一个人如何被看见。
 
 看这幅肖像先读服饰：衣料、颜色与饰件是身份的清单；再看眼神——布龙齐诺笔下的人物总是直视观者，那种冷静本身就是一种宫廷语言。
+
+## English
+
+Oil on panel, circa 1550: Portrait of a Woman, center 60 x 48.8 cm. Record signed Agnolo Bronzino, court painter to Cosimo I de’ Medici, Duke of Florence, known for his cool and precise portraits; now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, open under CC0.
+Source Note: Although this woman cannot be identified with certainty, she was likely related to the Medici court. In Florence in the mid-16th century, court portraits served the dual functions of recording and declaring: clothing, jewelry and gestures jointly explained identity. Bronzino's portraits are known for their marble skin and calm eyes—portraits not only record looks but also arrange how a person is seen.
+When looking at this portrait, first read the clothes: the material, color and accessories are a list of status; then look at the eyes - the characters in Bronzino's paintings always look directly at the viewer, and that calmness itself is a kind of court language.

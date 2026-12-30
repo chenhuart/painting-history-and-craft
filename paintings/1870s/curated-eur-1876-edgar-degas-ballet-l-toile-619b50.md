@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edgar Degas
+  date_original: circa 1876–1877
+  source_year: 1876
+  license: Public domain
+  object_name: 'Ballet / The Star / Dancer on the Stage , 1876–1877. Dancer: Rosita Mauri .'
+  description: ''
 ---
 
 ## 中文

@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '1890'
+  source_year: 1890
+  license: Public domain
+  object_name: Yangbanschildering, minhwa met voorstelling van drie herten in een rotsachtig berglandschap, asset X1VdBGJMTTZ8XWUVgoPvF4cA
+  description: 'Title: Yangbanschildering, minhwa met voorstelling van drie herten in een rotsachtig berglandschap Dating:
+    1890 - 1910 Format original: hoogte 54 cm (geheel) breedte 74 cm (geheel) diepte 1.5 cm (geheel) Type: schildering Category:
+    uit de m'
 ---
 
 ## 中文

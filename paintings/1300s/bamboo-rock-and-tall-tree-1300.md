@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《筠石乔柯》，约14世纪。倪瓒（中国，1301–1374）。
-description_en: Bamboo, Rock, and Tall Tree (筠石喬柯), c. 1300s. Ni Zan (Chinese, 1301–1374).
-note: |-
-  一幅约作于十四世纪的纸本水墨立轴：《竹子、岩石和高树》（《筠石乔柯》）——竹、石、高树并置的清景。画心67.3×36.8厘米，连同轴端整体231.4×64.2厘米。记录署名倪瓚——源著录记倪瓒（1301–1374），元末四大画家之一，山水以「逸笔草草」名世，写竹石尤简。现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
-  
-  倪瓒的画以「逸气」为骨：他自谓「仆之所谓画者，不过逸笔草草，不求形似，聊以自娱耳」；竹、石、乔柯是其「一河两岸」式构图的常用元素——竹喻节、石喻寿、树喻高，三者并置即「三友」的山水化。纸本水墨的「干笔皴擦」是倪氏签名：折带皴以侧锋横擦，干而不枯。CC0 使大轴可自由高清使用。
-  
-  看这幅画，先找倪瓒的「简」——画面元素少到不能再少，每一处都在「省」；再看竹石的笔墨干湿，干笔淡墨里的「逸气」，是元代文人画的最高趣味。
+description_en: 'A vertical ink scroll on paper made around the 14th century: "Bamboos, Rocks and Tall Trees" ("Junshi Qiao
+  Ke") - a clear scene of the juxtaposition of bamboo, rocks and tall trees. The center of the painting is 67.3 × 36.8 cm,
+  and the entire shaft end is 231.4 × 64.2 cm. The record is signed Ni Zan - the source of the record is Ni Zan (1301-1374),
+  one of the four great painters in the late Yuan Dynasty. He is famous for his "easy brushstrokes" in landscapes and his
+  paintings of bamboo and stone, especially on bamboo slips. Currently in the collection of the Cleveland Museum of Art, acquired
+  t'
+note: '一幅约作于十四世纪的纸本水墨立轴：《竹子、岩石和高树》（《筠石乔柯》）——竹、石、高树并置的清景。画心67.3×36.8厘米，连同轴端整体231.4×64.2厘米。记录署名倪瓚——源著录记倪瓒（1301–1374），元末四大画家之一，山水以「逸笔草草」名世，写竹石尤简。现藏克利夫兰艺术博物馆，经
+  Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
+
+
+  倪瓒的画以「逸气」为骨：他自谓「仆之所谓画者，不过逸笔草草，不求形似，聊以自娱耳」；竹、石、乔柯是其「一河两岸」式构图的常用元素——竹喻节、石喻寿、树喻高，三者并置即「三友」的山水化。纸本水墨的「干笔皴擦」是倪氏签名：折带皴以侧锋横擦，干而不枯。CC0
+  使大轴可自由高清使用。
+
+
+  看这幅画，先找倪瓒的「简」——画面元素少到不能再少，每一处都在「省」；再看竹石的笔墨干湿，干笔淡墨里的「逸气」，是元代文人画的最高趣味。'
 note_en: 'Bamboo, Rock, and Tall Tree (筠石喬柯), c. 1300s. Ni Zan (Chinese, 1301–1374).
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: c. 1300s，Bamboo, Rock, and Tall Tree，倪瓚，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,37 @@ images:
   width: 451
   height: 1600
   sha256: c8e6ea2ab1ab4f1bb635aae586980bde9ce17e1353afadd80a8a7da698ed3f72
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：竹子、岩石和高树，倪瓚
+- 年代/地区：c. 1300s，中国
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Bamboo, Rock, and Tall Tree — Ni Zan'
+- 'Date/region: c. 1300s — 中国'
+- 'Medium/source: hanging scroll; ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1978.65
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《竹子、岩石和高树》（倪瓚，c. 1300s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Bamboo, Rock, and Tall Tree (Ni Zan, c. 1300s) adds a hanging scroll; ink on paper sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink on paper sample to the 中国 sequence, dated c. 1300s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为c. 1300s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![竹子、岩石和高树，纸本水墨，c. 1300s](https://pre19century.chenhua.net/paintings/1300s/bamboo-rock-and-tall-tree-1300-bf8ef620.jpg)
@@ -127,3 +167,9 @@ images:
 倪瓒的画以「逸气」为骨：他自谓「仆之所谓画者，不过逸笔草草，不求形似，聊以自娱耳」；竹、石、乔柯是其「一河两岸」式构图的常用元素——竹喻节、石喻寿、树喻高，三者并置即「三友」的山水化。纸本水墨的「干笔皴擦」是倪氏签名：折带皴以侧锋横擦，干而不枯。CC0 使大轴可自由高清使用。
 
 看这幅画，先找倪瓒的「简」——画面元素少到不能再少，每一处都在「省」；再看竹石的笔墨干湿，干笔淡墨里的「逸气」，是元代文人画的最高趣味。
+
+## English
+
+A vertical ink scroll on paper made around the 14th century: "Bamboos, Rocks and Tall Trees" ("Junshi Qiao Ke") - a clear scene of the juxtaposition of bamboo, rocks and tall trees. The center of the painting is 67.3 × 36.8 cm, and the entire shaft end is 231.4 × 64.2 cm. The record is signed Ni Zan - the source of the record is Ni Zan (1301-1374), one of the four great painters in the late Yuan Dynasty. He is famous for his "easy brushstrokes" in landscapes and his paintings of bamboo and stone, especially on bamboo slips. Currently in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and released under CC0.
+Ni Zan's paintings are based on "elegance": he said that "I am a so-called painter who just paints carelessly and does not seek resemblance in form, just to amuse my ears." Bamboo, stone, and georgette are common elements in his "one river and two banks" composition - bamboo symbolizes festival, stone symbolizes longevity, and tree symbolizes height. The juxtaposition of the three is the landscape of "three friends". The "dry brush rubbing" of the ink on paper is Ni's signature: the folded belt is rubbed horizontally with a side edge, which is dry but not dry. CC0 makes the big axis free for HD use.
+When looking at this painting, first look for Ni Zan's "simplicity" - there are so few elements in the painting, and every part is "spared"; then look at the dry and wet brush and ink on bamboo and stone, and the "escape" in the dry brush and light ink is the highest interest of the literati paintings of the Yuan Dynasty.

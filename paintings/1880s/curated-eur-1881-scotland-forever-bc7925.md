@@ -141,6 +141,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Elizabeth Thompson
+  date_original: '1881'
+  source_year: 1881
+  license: Public domain
+  object_name: Scotland for Ever! title QS:P1476,en:"Scotland for Ever! " label QS:Len,"Scotland for Ever! " label QS:Lsco,"Scotland
+    Forever!" label QS:Lnn,"Scotland Forever!"
+  description: '" Scotland Forever! " is an 1881 painting by Lady Butler depicting the start of the cavalry charge of the
+    Royal Scots Greys who charged alongside the British heavy cavalry at the Battle of Waterloo in 1815 during the Napoleonic
+    wars."'
 ---
 
 ## 中文

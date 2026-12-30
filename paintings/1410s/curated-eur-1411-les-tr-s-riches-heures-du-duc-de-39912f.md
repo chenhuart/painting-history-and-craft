@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Limbourg brothers
+  date_original: from 1411 until 1416 date QS:P,+1411-00-00T00:00:00Z/8,P580,+1411-00-00T00:00:00Z/9,P582,+1416-00-00T00:00:00Z/9
+  source_year: 1411
+  license: Public domain
+  object_name: 'Très Riches Heures du duc de Berry Folio 1, verso : January'
+  description: 'Le duc de Berry, assis en bas à droite, dos au feu, est habillé de bleu et coiffé d''un bonnet de fourrure.
+    Il invite ses gens et ses proches à se présenter à lui. Derrière lui figure l''inscription « Approche Approche ». Plusieurs
+    familiers '
 ---
 
 ## 中文

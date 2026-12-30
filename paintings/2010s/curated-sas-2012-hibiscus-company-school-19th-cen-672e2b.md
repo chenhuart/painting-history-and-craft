@@ -143,6 +143,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ismoon ( talk ) 21:34, 25 February 2012 (UTC)
+  date_original: '2012-01-20'
+  source_year: 2012
+  license: CC0
+  object_name: Hibiscus. Company school, 19th cent. BKB 3(I) 12045
+  description: Hibiscus, study of a flower. Company school painting. Watercolor and drawing on paper. 19th cent. Bharat Kala
+    Bhavan, BKB 3(I) 12045. Varanasi.
 ---
 
 ## 中文

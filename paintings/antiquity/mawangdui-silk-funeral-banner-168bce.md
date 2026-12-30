@@ -65,7 +65,13 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 description_zh: 马王堆一号汉墓出土的 T 形帛画，约前 168 年，湖南博物院藏。
-description_en: T-shaped silk funeral banner from Mawangdui Tomb 1, c. 168 BCE, Hunan Museum.
+description_en: 'This T-shaped silk painting was unearthed from Han Tomb No. 1 in Mawangdui, Changsha. It was painted around
+  168 BC and is one of the most important extant Western Han paintings. The picture spreads out the three realms of heaven,
+  earth and underground from top to bottom: the sun, moon, toads and gods and monsters are at the top, the tomb owner Xin
+  Zhui and his attendants are walking in the middle, and the two dragons and underground creatures are holding up the entire
+  image.
+
+  The silk painting uses silk as the base, with ink lines and outlines, and is then painted with vermilion, azurite, garci'
 note: '这幅 T 形帛画出土于长沙马王堆一号汉墓，约作于公元前 168 年，是现存最重要的西汉绘画之一。画面自上而下铺开天界、人间与地下三界：日、月、蟾蜍与神怪在顶部，墓主人辛追与侍从行于中部，双龙与地下生灵托举着整幅图像。
 
 
@@ -73,6 +79,37 @@ note: '这幅 T 形帛画出土于长沙马王堆一号汉墓，约作于公元�
 
 
   看这幅画时，可以沿着中轴由下往上看：从地下托举的力士与双龙，到人间亭台中的辛追，再到日月环抱的天界。它不仅是一幅画，更是一套关于死亡、升天与永生的汉代图像方案。'
+story_routes:
+- city-streets
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：马王堆一号汉墓 T 形帛画，西汉无名画师
+- 年代/地区：约前 168，中国
+- 媒介/来源：帛画（设色绢本），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: T-shaped Silk Funeral Banner from Mawangdui Tomb 1 — Anonymous Western Han painter'
+- 'Date/region: 约前 168 — 中国'
+- 'Medium/source: Ink and colour on silk — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AMawangdui_painted_silk_funeral_banner.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《马王堆一号汉墓 T 形帛画》（西汉无名画师，约前 168）为中国序列提供一件帛画（设色绢本）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: T-shaped Silk Funeral Banner from Mawangdui Tomb 1 (Anonymous Western Han painter, 约前 168) adds a Ink and colour
+  on silk sample to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated 约前 168, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件帛画（设色绢本）样本，年代著录为约前 168，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ## 中文
@@ -84,3 +121,9 @@ note: '这幅 T 形帛画出土于长沙马王堆一号汉墓，约作于公元�
 帛画以绢为底，墨线勾形，再施朱红、石青、藤黄与白粉。画家并不依赖透视，而以大小、位置与重复的云气把不同空间串成一条上升的轴线；龙身、云气与衣袖的曲线互相呼应，使整幅画像一首连续的葬仪之歌。
 
 看这幅画时，可以沿着中轴由下往上看：从地下托举的力士与双龙，到人间亭台中的辛追，再到日月环抱的天界。它不仅是一幅画，更是一套关于死亡、升天与永生的汉代图像方案。
+
+## English
+
+This T-shaped silk painting was unearthed from Han Tomb No. 1 in Mawangdui, Changsha. It was painted around 168 BC and is one of the most important extant Western Han paintings. The picture spreads out the three realms of heaven, earth and underground from top to bottom: the sun, moon, toads and gods and monsters are at the top, the tomb owner Xin Zhui and his attendants are walking in the middle, and the two dragons and underground creatures are holding up the entire image.
+The silk painting uses silk as the base, with ink lines and outlines, and is then painted with vermilion, azurite, garcinia and white powder. The painter does not rely on perspective, but uses size, position, and repeated clouds to connect different spaces into a rising axis; the curves of the dragon's body, clouds, and sleeves echo each other, making the entire portrait a continuous funeral song.
+When looking at this painting, you can look from bottom to top along the central axis: from the strong man and the two dragons lifted underground, to Xin Zhui in the human pavilion, to the heaven surrounded by the sun and moon. It is not only a painting, but also a set of Han Dynasty iconographic schemes about death, ascension and eternal life.

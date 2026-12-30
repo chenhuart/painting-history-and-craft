@@ -99,12 +99,43 @@ note: '一幅约1793年的彩色木版画：《三位美人》，三位仕女并
 
   看这幅版画先比较三人的脸：歌麿画美人不画「全」脸，常取半侧与低眉，眼神低垂得像在想心事；再数衣纹的墨线——三线两线各有长短，美人绘的功夫全在线条的呼吸里。'
 description_zh: 本页是一件收录于东亚图像序列的版画文献《三位美人》，作者或署名为喜多川歌麿，年代著录为约1793。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Three Beauties of the Present Day by the attributed maker (c. 1793) is a print work in the Ukiyo-e tradition
-  of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件版画样本，年代著录为约1793，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Three Beauties of the Present Day (the attributed maker, 1793) serves as a print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A color woodblock print from about 1793: "Three Beauties", a work of the same title that juxtaposes three
+  ladies. The record is signed by Kitagawa Utamaro - an ukiyo-e artist in the late Edo period and a master of bijin-e - there
+  are many prints and are collected by many museums. The painting is 38×25 cm and is in the public domain.
+
+  Utamaro''s beauties include both narrow and long pillar-e style paintings, as well as single large paintings, and often
+  appear in groups of ladies; "Three Beauties" is a typical example of the latter - the juxtaposition of the ladies echoes
+  each other in posture and'
+why_here_zh: 《三位美人》（喜多川歌麿，约1793）为东亚序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Three Beauties of the Present Day (喜多川歌麿, 约1793) adds a 版画 sample to the 东亚 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：三位美人，喜多川歌麿
+- 年代/地区：约1793，东亚
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Three Beauties of the Present Day — 喜多川歌麿'
+- 'Date/region: 约1793 — 东亚'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kitagawa_Utamaro_-_Toji_san_bijin_(Three_Beauties_of_the_Present_Day)From_Bijin-ga_(Pictures_of_Beautiful_Women),_published_by_Tsutaya_Juzaburo_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+purpose_en: Adds a 版画 sample to the 东亚 sequence, dated 约1793, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件版画样本，年代著录为约1793，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《三位美人》](https://pre19century.chenhua.net/paintings/1790s/utamaro-three-beauties-1793-8238d0c4.jpg)
@@ -117,6 +148,6 @@ why_here_en: In the East Asia sequence, Three Beauties of the Present Day (the a
 
 ## English
 
-Three Beauties of the Present Day by the attributed maker (c. 1793) is a print work in the Ukiyo-e tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Three Beauties of the Present Day (the attributed maker, 1793) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color woodblock print from about 1793: "Three Beauties", a work of the same title that juxtaposes three ladies. The record is signed by Kitagawa Utamaro - an ukiyo-e artist in the late Edo period and a master of bijin-e - there are many prints and are collected by many museums. The painting is 38×25 cm and is in the public domain.
+Utamaro's beauties include both narrow and long pillar-e style paintings, as well as single large paintings, and often appear in groups of ladies; "Three Beauties" is a typical example of the latter - the juxtaposition of the ladies echoes each other in posture and clothing color, and the "thin noodles" with thin eyebrows, tapered shoulders, and long necks are unified handwriting. Around 1793 was the peak period of Utamaro bijin-e. The line of "clear figures" was mature. Publishers expanded the distribution with multiple editions, allowing beauties to enter the walls of ordinary machiya from Yoshiwara.
+When looking at this print, first compare the faces of the three people: Utamaro does not paint the "whole" face of a beauty, but often uses half of the face with low eyebrows, and his eyes are downcast as if he is thinking about something; then count the ink lines of the clothing pattern - three lines and two lines have their own lengths, and the effort of painting the beauty is all in the breathing of the lines.

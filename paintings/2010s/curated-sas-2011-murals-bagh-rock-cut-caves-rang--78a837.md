@@ -142,6 +142,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Prof Ranga Sai
+  date_original: '2011-04-04 12:43:45'
+  source_year: 2011
+  license: CC BY-SA 4.0
+  object_name: Murals Bagh Rock Cut Caves - Rang Mahal
+  description: 'Murals are found at the entrance of rock cut cave called as Rang Mahal at Bagh Caves. These are 5-6 century
+    paintings.The Bagh Caves are a group of nine rock-cut monuments, situated among the southern slopes of the Vindhyas in
+    Bagh town of '
 ---
 
 ## 中文

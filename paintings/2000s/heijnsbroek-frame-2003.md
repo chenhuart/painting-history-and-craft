@@ -110,12 +110,44 @@ note: '丰斯·海恩斯布鲁克 2003 年的纸本水粉，36.4 × 29.5 厘米�
 
   把颜色压进一个像窗框的缺口：抽象画仍然在处理“看出去”和“被围住”的空间。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克对“框”这一绘画最古老概念的当代回应。36.4 × 29.5 厘米的小幅让“框”的缺口显得更近，像一扇被推到眼前的窗。'
 description_zh: 本页是一件收录于欧洲图像序列的纸本水粉文献《Frame（框）》，作者或署名为丰斯·海恩斯布鲁克，年代著录为2003。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Frame (Fons Heijnsbroek, c. 2003) is a gouache on paper work from Europe, placed within Abstract art and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纸本水粉样本，年代著录为2003，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Frame (Fons Heijnsbroek, 2003) serves as a gouache on paper example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Gouache on paper 2003. Black, grey, green and yellow are organized into a slanted frame. The picture neither
+  points to the specific scenery nor is it completely divorced from the landscape.
+
+  In the "Open License" clue of "Materials and Techniques", color is pressed into a gap like a window frame: abstract painting
+  is still dealing with "seeing out" and "enclosed" space.
+
+  Fons Hainsbrouck’s 2003 gouache on paper, 36.4 × 29.5 cm, titled Frame, self-published by the artist and open under CC0.
+  Black, grey, green and yellow are organized into a slanted frame. The picture neither points to the specifi'
+why_here_zh: 《Frame（框）》（丰斯·海恩斯布鲁克，2003）为欧洲序列提供一件纸本水粉样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Frame (Fons Heijnsbroek, 2003) adds a gouache on paper sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：Frame（框），丰斯·海恩斯布鲁克
+- 年代/地区：2003，欧洲
+- 媒介/来源：纸本水粉，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Frame — Fons Heijnsbroek'
+- 'Date/region: 2003 — 欧洲'
+- 'Medium/source: gouache on paper — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Abstract_gouache_painting_%27Frame%27_-_watercolor_art_on_paper_in_red%2C_purple_and_black_shapes%2C_made_in_2003_by_Dutch_artist_Fons_Heijnsbroek.tif
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a gouache on paper sample to the 欧洲 sequence, dated 2003, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纸本水粉样本，年代著录为2003，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -133,6 +165,9 @@ why_here_en: In the Europe sequence, Frame (Fons Heijnsbroek, 2003) serves as a 
 
 ## English
 
-Frame (Fons Heijnsbroek, c. 2003) is a gouache on paper work from Europe, placed within Abstract art and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Frame (Fons Heijnsbroek, 2003) serves as a gouache on paper example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Gouache on paper 2003. Black, grey, green and yellow are organized into a slanted frame. The picture neither points to the specific scenery nor is it completely divorced from the landscape.
+In the "Open License" clue of "Materials and Techniques", color is pressed into a gap like a window frame: abstract painting is still dealing with "seeing out" and "enclosed" space.
+Fons Hainsbrouck’s 2003 gouache on paper, 36.4 × 29.5 cm, titled Frame, self-published by the artist and open under CC0. Black, grey, green and yellow are organized into a slanted frame. The picture neither points to the specific scenery nor is it completely divorced from the landscape.
+In this 2003 work, black, grey, green and yellow are organized into a tilted frame: the picture neither points to a specific landscape nor is it completely separated from the landscape, like a removed window or a folded color surface.
+When looking at this painting, first look for the frame: the sloping border surrounds the picture into an irregular gap; then look at the color: black, gray, green, and yellow infiltrate each other within the frame, and there is no outline at the edge.
+Pressing color into a gap like a window frame: abstract painting still deals with "looking out" and "enclosed" space. In the open-licensed thread "Materials and Techniques," this gouache on paper is Hainesbrook's contemporary response to painting's oldest concept, the "frame." The small size of 36.4 × 29.5 cm makes the gap in the “frame” appear closer, like a window pushed into the eye.

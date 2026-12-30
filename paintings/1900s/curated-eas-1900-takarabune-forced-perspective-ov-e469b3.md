@@ -153,6 +153,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: artist not (yet) identified), photograph by uploader
+  date_original: 18??; late Edo period, probably 1st 1/2 of the 19th century
+  source_year: null
+  license: Public domain
+  object_name: Takarabune - forced perspective overhead view.wittig collection, painting - 19.detail of ship.reference shot.02
+  description: Takarabune - forced perspective overhead view.wittig collection, painting - 19.detail of ship.reference shot.02.jpg
+    signed & sealed, artist not (yet) indentified; Kano school 18??; late Edo period, probably first half of the nineteenth
+    cent
 ---
 
 ## 中文

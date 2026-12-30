@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Attributed to Kanō Tan'yū
+  date_original: between 1615 and 1799 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1615-00-00T00:00:00Z/9,P1326,+1799-00-00T00:00:00Z/9
+  source_year: 1615
+  license: Public domain
+  object_name: Hotei title QS:P1476,en:"Hotei " label QS:Len,"Hotei "
+  description: ''
 ---
 
 ## 中文

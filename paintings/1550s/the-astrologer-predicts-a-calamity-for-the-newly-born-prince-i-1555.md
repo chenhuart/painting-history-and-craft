@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记）》
-title_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night'
-title_original: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night'
+title_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be
+  able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night'
+title_original: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would
+  be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 8ec69b803157dbd88b13c092c091590e645250ff2441b3fb7de9005a97d9b9fa
 image_processing: long-edge-1600-q82
 image_alt_zh: 占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记），蛋彩，c. 1560
-image_alt_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would
+  be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +83,32 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 鹦鹉第八夜的故事以一位印度国王为开端，这位国王在晚年终于有了一个儿子。
-description_en: The parrot’s tale on the eighth night begins with a king in India who finally had a son late in life.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心仅 6.3×9.9 厘米，整页 20.3×14 厘米。记录署名 Banavari 1——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page from about 1560: tempera, ink and gold on paper, center measuring only 6.3 x 9.9
+  cm, full page 20.3 x 14 cm. Record signature Banavari 1 - one of the painters of the album "Parrot Tale"; now in the collection
+  of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: The Eighth Night of the Parrot Story begins with an Indian king who finally had a son in his later years. What
+  this page depicts is the scene where the astrologer predicts disaster for the newborn prince - whether the prediction can
+  be fulfilled is the suspense of the story'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心仅 6.3×9.9 厘米，整页 20.3×14 厘米。记录署名 Banavari 1——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
+  Perry 捐赠入藏，以 CC0 开放。
+
+
   源注著录：鹦鹉故事第八夜以一位印度国王为开端，这位国王在晚年终于有了一个儿子。此页画的正是占星师为新生王子预言灾难的场面——预言能否应验，是整夜故事的悬念。约 1560 年，此类抄本插图在莫卧儿宫廷趋于精细。
-  
+
+
   看这页先找画面里的星象道具——占星术在细密画里靠星盘、图表与手势成立；再看人物围成的半圈：叙事的重心是预言者，还是听预言的人。
-  
-  占星题材在细密画里靠道具成立：星盘、图表与手指的方向共同构成「预言」的视觉语法。国王晚年得子的背景让预言有了双重重量——既是吉兆的铺垫，也是灾难的伏笔；画心虽小，叙事却横跨整夜故事。
+
+
+  占星题材在细密画里靠道具成立：星盘、图表与手指的方向共同构成「预言」的视觉语法。国王晚年得子的背景让预言有了双重重量——既是吉兆的铺垫，也是灾难的伏笔；画心虽小，叙事却横跨整夜故事。'
 note_en: 'The parrot’s tale on the eighth night begins with a king in India who finally had a son late in life.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
-  claim: 'c. 1560，The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night，Banavari 1，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would
+    be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night，Banavari 1，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.52.b
   reference_url: https://clevelandart.org/art/1962.279.52.b
@@ -114,12 +128,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1550s/the-astrologer-predicts-a-calamity-for-the-newly-born-prince-i-1555-0fd4e90e-detail.jpg
   alt_zh: 占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记），局部
-  alt_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night, detail'
+  alt_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be
+    able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night, detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1010
   height: 1600
   sha256: 0fd4e90ea9242a9b9bfcec6d2d3f6f20ed0f99a8e72c7146a306ca454d405ef5
+story_routes:
+- rock-to-canvas
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提，Banavari 1
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The astrologer predicts a calamity for the newly b — Banavari 1'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.52.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记）》（Banavari 1，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The astrologer predicts a calamity for the newly born prince in his th (Banavari 1, c. 1560) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记），蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-astrologer-predicts-a-calamity-for-the-newly-born-prince-i-1555-ff34ed10.jpg)
@@ -131,3 +177,10 @@ images:
 看这页先找画面里的星象道具——占星术在细密画里靠星盘、图表与手势成立；再看人物围成的半圈：叙事的重心是预言者，还是听预言的人。
 
 占星题材在细密画里靠道具成立：星盘、图表与手指的方向共同构成「预言」的视觉语法。国王晚年得子的背景让预言有了双重重量——既是吉兆的铺垫，也是灾难的伏笔；画心虽小，叙事却横跨整夜故事。
+
+## English
+
+A Mughal miniature page from about 1560: tempera, ink and gold on paper, center measuring only 6.3 x 9.9 cm, full page 20.3 x 14 cm. Record signature Banavari 1 - one of the painters of the album "Parrot Tale"; now in the collection of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+Source Note: The Eighth Night of the Parrot Story begins with an Indian king who finally had a son in his later years. What this page depicts is the scene where the astrologer predicts disaster for the newborn prince - whether the prediction can be fulfilled is the suspense of the story throughout the night. Such manuscript illustrations became more elaborate at the Mughal court around 1560.
+When looking at this page, first look for the astrological props in the picture - astrology is established in miniature paintings by astrologers, charts and gestures; then look at the half circle of characters: the focus of the narrative is the prophet or the person who listens to the prediction.
+The astrological theme is established in the miniature painting through props: astrolabe, chart and finger direction together constitute the visual grammar of "prophecy". The background of the king having a son in his later years gives the prophecy a double weight - it is both a foreshadowing of good omens and a foreshadowing of disaster; although the painting is small, the narrative spans the whole night of the story.

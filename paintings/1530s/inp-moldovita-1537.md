@@ -26,9 +26,11 @@ subtheme_en: Fresco
 themes_secondary:
 - 壁画
 why_included: 补足「欧洲」区域页：《摩尔多维察修道院南墙：君士坦丁堡之围》以1537年入列，给出一条可核对的时段与材料。
-why_included_en: 'Builds the regional page for Europe: Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului enters at 1537 with a verifiable date and medium.'
+why_included_en: 'Builds the regional page for Europe: Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului
+  enters at 1537 with a verifiable date and medium.'
 summary: 《摩尔多维察修道院南墙：君士坦丁堡之围》，1537年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-summary_en: 'Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului, 1537. Europe. fresco (exterior wall); in situ wall painting; see image record for pixel dimensions.'
+summary_en: 'Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului, 1537. Europe. fresco (exterior wall);
+  in situ wall painting; see image record for pixel dimensions.'
 visual_motifs:
 - 湿壁画
 - 欧洲
@@ -93,16 +95,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
 description_zh: 《摩尔多维察修道院南墙：君士坦丁堡之围》，1537年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești, un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ, bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. '
-note: |-
-  一幅 1537 年的湿壁画：摩尔多维察修道院南墙上的《君士坦丁堡之围》。壁画现场，画面尺度与构图详见图像著录；记录署名 Nicolae Ionescu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放。
-  
-  「君士坦丁堡之围」是摩尔多瓦壁画特有的题材：1453 年奥斯曼军队攻陷君士坦丁堡，此后这座城市的陷落在欧洲记忆中被反复讲述——对摩尔达维亚这样的基督教边缘公国而言，君堡的陷落既是遥远的历史灾难，也是「信仰世界」受压的寓言。修道院南墙把这一题材画在朝圣者必经之处，图像与警示并存。1537 年的题记让此件成为该修道院壁画中有明确纪年的段落，与旁的沃罗内茨同属摩尔达维亚彩绘修道院传统。
-  
-  看这类壁画先找城墙与围军的关系：攻守的态势如何在墙面铺开；再注意湿壁画颜料的哑光——壁画与灰泥同体，几百年不反光，图像因此永远像清晨的颜色。
-note_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești, un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ, bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. '
+description_en: 'A fresco from 1537: "The Siege of Constantinople" on the south wall of the Moldovica Monastery. Mural scene,
+  the scale and composition of the painting are detailed in the image description; the record is signed by Nicolae Ionescu,
+  the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0.
+
+  "The Siege of Constantinople" is a unique theme of Moldovan murals: the Ottoman army captured Constantinople in 1453, and
+  the city''s fall has been recounted repeatedly in European memory since then. For a Christian fringe principality like Moldavia,
+  the fall of Constan'
+note: '一幅 1537 年的湿壁画：摩尔多维察修道院南墙上的《君士坦丁堡之围》。壁画现场，画面尺度与构图详见图像著录；记录署名 Nicolae Ionescu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放。
+
+
+  「君士坦丁堡之围」是摩尔多瓦壁画特有的题材：1453 年奥斯曼军队攻陷君士坦丁堡，此后这座城市的陷落在欧洲记忆中被反复讲述——对摩尔达维亚这样的基督教边缘公国而言，君堡的陷落既是遥远的历史灾难，也是「信仰世界」受压的寓言。修道院南墙把这一题材画在朝圣者必经之处，图像与警示并存。1537
+  年的题记让此件成为该修道院壁画中有明确纪年的段落，与旁的沃罗内茨同属摩尔达维亚彩绘修道院传统。
+
+
+  看这类壁画先找城墙与围军的关系：攻守的态势如何在墙面铺开；再注意湿壁画颜料的哑光——壁画与灰泥同体，几百年不反光，图像因此永远像清晨的颜色。'
+note_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești,
+  un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a
+  fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ,
+  bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră
+  că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. '
 evidence:
-  claim: '1537，Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului，Nicolae Ionescu (fotograf)，罗马尼亚遗产研究院（CIMEC）；Europeana 开放数据著录。'
+  claim: '1537，Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului，Nicolae Ionescu (fotograf)，罗马尼亚遗产研究院（CIMEC）；Europeana
+    开放数据著录。'
   basis: Europeana 聚合记录（题名、年代、馆藏与权利逐项核对）
   catalog_id: 1190/INP_postcards_6011
   reference_url: https://www.europeana.eu/item/1190/INP_postcards_6011
@@ -118,6 +133,37 @@ audit:
   reason: Europeana 开放数据；题名、年代、馆藏、权利与图像逐项核对
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：摩尔多维察修道院南墙：君士坦丁堡之围，Nicolae Ionescu
+- 年代/地区：1537，欧洲
+- 媒介/来源：湿壁画，National Heritage Institu
+key_facts_en:
+- 'Title/creator: Mânăstirea Moldovița. Peretele din sud. Jos: Asedi — Nicolae Ionescu'
+- 'Date/region: 1537 — 欧洲'
+- 'Medium/source: fresco (exterior wall) — National Heritage Institu'
+sources_extra:
+- title: National Heritage Institute, Bucharest (CIMEC), Europeana source page
+  url: https://www.europeana.eu/item/1190/INP_postcards_6011
+- title: License / rights reference
+  url: http://cartipostale.cimec.ro/Detaliu.php?id=6011
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《摩尔多维察修道院南墙：君士坦丁堡之围》（Nicolae Ionescu，1537）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolulu (Nicolae Ionescu, 1537) adds a fresco
+  (exterior wall) sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a fresco (exterior wall) sample to the 欧洲 sequence, dated 1537, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1537，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![摩尔多维察修道院南墙：君士坦丁堡之围，湿壁画（外墙），1537年](https://pre19century.chenhua.net/paintings/1530s/inp-moldovita-1537-0c6195cb.jpg)
 
@@ -126,3 +172,9 @@ audit:
 「君士坦丁堡之围」是摩尔多瓦壁画特有的题材：1453 年奥斯曼军队攻陷君士坦丁堡，此后这座城市的陷落在欧洲记忆中被反复讲述——对摩尔达维亚这样的基督教边缘公国而言，君堡的陷落既是遥远的历史灾难，也是「信仰世界」受压的寓言。修道院南墙把这一题材画在朝圣者必经之处，图像与警示并存。1537 年的题记让此件成为该修道院壁画中有明确纪年的段落，与旁的沃罗内茨同属摩尔达维亚彩绘修道院传统。
 
 看这类壁画先找城墙与围军的关系：攻守的态势如何在墙面铺开；再注意湿壁画颜料的哑光——壁画与灰泥同体，几百年不反光，图像因此永远像清晨的颜色。
+
+## English
+
+A fresco from 1537: "The Siege of Constantinople" on the south wall of the Moldovica Monastery. Mural scene, the scale and composition of the painting are detailed in the image description; the record is signed by Nicolae Ionescu, the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0.
+"The Siege of Constantinople" is a unique theme of Moldovan murals: the Ottoman army captured Constantinople in 1453, and the city's fall has been recounted repeatedly in European memory since then. For a Christian fringe principality like Moldavia, the fall of Constantinople was both a distant historical disaster and an allegory for the oppression of the "world of faith." This theme is painted on the south wall of the monastery where pilgrims must pass, and the image and warning coexist. The inscription of 1537 makes this piece a clearly dated passage in the monastery's murals, and it belongs to the same Moldavian painted monastic tradition as the adjacent Voronets.
+When looking at this type of mural, first look for the relationship between the city wall and the besieging army: how the offensive and defensive postures are spread out on the wall; then pay attention to the matte color of the fresco paint - the mural and plaster are one body and will not reflect light for hundreds of years, so the image will always look like the color of morning.

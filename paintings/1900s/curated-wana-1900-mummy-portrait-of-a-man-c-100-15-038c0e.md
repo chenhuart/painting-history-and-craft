@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: SpeakingArch
+  date_original: '2026-04-08'
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Mummy portrait of a man, c. 100-150 CE, Fitzwilliam Museum, Cambridge
+  description: The man is bearded and wears the usual toga. The panel is painted using the encaustic technique. This portrait
+    was given to the museum by Petrie, rather than coming from one of his excavations. The provenance is uncertain.
 ---
 
 ## 中文

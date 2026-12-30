@@ -65,7 +65,13 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 description_zh: 克里特克诺索斯王宫米诺斯跳牛壁画，约前 1600—前 1450 年。
-description_en: Minoan bull-leaping fresco from the Palace of Knossos, Crete, c. 1600–1450 BCE.
+description_en: 'The Bull Leaping mural in the Palace of Knossos was painted around 1600 to 1450 BC and is the most famous
+  image in Minoan painting. In the center of the picture, a bull''s forward momentum is pulled into a nearly horizontal posture.
+  An acrobat somersaults on the back of the bull, and figures on both sides reach out to respond.
+
+  Minoan painters paid attention to curves, rhythm and the elasticity of the body: the waist of the figure was tightened,
+  the limbs were elongated, the eyes and nostrils of the bull were exaggerated, and the whole movement was like an intercepted
+  continuous movement. The pi'
 note: '克诺索斯王宫的跳牛壁画约作于公元前 1600 至前 1450 年，是米诺斯绘画最著名的图像。画面中央一头公牛向前的冲势被拉成近乎水平的姿态，一名杂技演员在牛背上空翻，两侧人物伸手接应。
 
 
@@ -73,6 +79,36 @@ note: '克诺索斯王宫的跳牛壁画约作于公元前 1600 至前 1450 年�
 
 
   这幅图很难被读成单纯的“运动照片”：它可能关联克里特岛的仪式、竞技与神话。看的时候先看三条弧线——牛背、杂技演员的身体与两侧人物的手臂——它们共同把画面托举成一个悬空的瞬间。'
+story_routes:
+- renaissance-world
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：克诺索斯跳牛壁画，米诺斯无名画师（摄影：Jebulon）
+- 年代/地区：约前 1600—前 1450，欧洲
+- 媒介/来源：湿壁画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bull-leaping Fresco, Knossos — Anonymous Minoan painter (photo: Je'
+- 'Date/region: 约前 1600—前 1450 — 欧洲'
+- 'Medium/source: Fresco — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ABull_leaping_minoan_fresco_archmus_Heraklion_%28cropped%29.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《克诺索斯跳牛壁画》（米诺斯无名画师（摄影：Jebulon），约前 1600—前 1450）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Bull-leaping Fresco, Knossos (Anonymous Minoan painter (photo: Je, 约前 1600—前 1450) adds a Fresco sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Fresco sample to the 欧洲 sequence, dated 约前 1600—前 1450, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约前 1600—前 1450，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ## 中文
@@ -84,3 +120,9 @@ note: '克诺索斯王宫的跳牛壁画约作于公元前 1600 至前 1450 年�
 米诺斯画家重视曲线、节奏与身体的弹性：人物腰部收紧、四肢拉长，公牛的眼睛与鼻孔被夸张，整个动作像一段被截取的连续运动。颜料以矿物色直接画在湿灰泥上，历经数千年仍保留朱红、赭黄与蓝绿。
 
 这幅图很难被读成单纯的“运动照片”：它可能关联克里特岛的仪式、竞技与神话。看的时候先看三条弧线——牛背、杂技演员的身体与两侧人物的手臂——它们共同把画面托举成一个悬空的瞬间。
+
+## English
+
+The Bull Leaping mural in the Palace of Knossos was painted around 1600 to 1450 BC and is the most famous image in Minoan painting. In the center of the picture, a bull's forward momentum is pulled into a nearly horizontal posture. An acrobat somersaults on the back of the bull, and figures on both sides reach out to respond.
+Minoan painters paid attention to curves, rhythm and the elasticity of the body: the waist of the figure was tightened, the limbs were elongated, the eyes and nostrils of the bull were exaggerated, and the whole movement was like an intercepted continuous movement. The pigments were applied directly to the wet plaster in mineral colors, retaining their vermilion, ocher, and blue-green color after thousands of years.
+This image can hardly be read as a mere "sports photo": it may be associated with Cretan rituals, athletics and mythology. When watching, first look at the three arcs - the cow's back, the acrobat's body and the arms of the figures on both sides - they together lift the picture into a suspended moment.

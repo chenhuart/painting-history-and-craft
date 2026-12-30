@@ -85,12 +85,42 @@ note: '一幅1888年的布面油画：《向日葵》——瓶插向日葵十余
 
   看这幅画先数花：十五朵花各有向背，有的朝阳、有的回头、有的已经谢了——一束花被画成一生；再看黄与黄的层叠——厚涂让花瓣有雕塑感；最后看背景：同样的黄让花不靠轮廓、靠明暗站住，这就是梵高的黄的交响乐；再想一想这束花的命运——它是为等待一个朋友而画的，而那次相遇只有短短一段日子。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《向日葵》，作者或署名为文森特·梵高，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 向日葵 (the attributed maker, c. 1888) is a painting work from Europe, placed within Post-Impressionism and centred
-  on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 向日葵 (the attributed maker, 1888) serves as a painting example of landscape imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'An 1888 oil painting on canvas: "Sunflowers" - more than ten sunflowers in a vase, with yellow layered in
+  yellow, and the background is also warm. Record signed Vincent Van Gogh - Dutch post-impressionist painter - now in the
+  National Gallery, London. The painting is 92.1 x 73 cm. It is in the public domain.
+
+  In 1888, Van Gogh painted and decorated the gallery in Arles to welcome Gauguin''s arrival; this painting is one of the
+  masterpieces in the series; yellow in his hands is a symbol of sunshine and friendship - he once said that he would use
+  a bouquet of sunflowers to match Gauguin''s room wit'
+why_here_zh: 《向日葵》（文森特·梵高，1888）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 向日葵 (文森特·梵高, 1888) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：向日葵，文森特·梵高
+- 年代/地区：1888，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 向日葵 — 文森特·梵高'
+- 'Date/region: 1888 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《向日葵》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the Europe sequence, 向日葵 (the attributed maker, 1888) serv
 
 ## English
 
-向日葵 (the attributed maker, c. 1888) is a painting work from Europe, placed within Post-Impressionism and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 向日葵 (the attributed maker, 1888) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1888 oil painting on canvas: "Sunflowers" - more than ten sunflowers in a vase, with yellow layered in yellow, and the background is also warm. Record signed Vincent Van Gogh - Dutch post-impressionist painter - now in the National Gallery, London. The painting is 92.1 x 73 cm. It is in the public domain.
+In 1888, Van Gogh painted and decorated the gallery in Arles to welcome Gauguin's arrival; this painting is one of the masterpieces in the series; yellow in his hands is a symbol of sunshine and friendship - he once said that he would use a bouquet of sunflowers to match Gauguin's room with a blue symbol, allowing yellow to dialogue with blue.
+When looking at this painting, first count the flowers: each of the fifteen flowers faces the sun, some are looking back, and some have withered - a bouquet of flowers has been painted for a lifetime; then look at the layering of yellow and yellow - the thick paint gives the petals a sense of sculpture; finally, look at the background: the same yellow allows the flowers to stand not by outline but by light and shade, this is Van Gogh's symphony of yellow; think again about the fate of this bouquet of flowers - it was painted to wait for a friend, and that encounter only lasted a short period of time.

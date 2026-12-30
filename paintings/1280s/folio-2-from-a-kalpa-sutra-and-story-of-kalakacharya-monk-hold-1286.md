@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 636b4129b03008b635ad1429fbbeb89100b3aaa85bde2bcb4886d35b48a5be61
 image_processing: long-edge-1600-q82
 image_alt_zh: 第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面），蛋彩，1287
-image_alt_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso), gum tempera and ink on palm leaf, 1287'
+image_alt_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso), gum tempera
+  and ink on palm leaf, 1287'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 该文本描述了摩诃毗罗从天上降临到婆罗门女子提婆南陀的子宫中。
-description_en: The text describes the descent of Mahavira from heaven into the womb of the Brahman woman Devananda.
-note: |-
-  一叶作于1287年的棕榈叶手稿：《劫经》与《迦拉迦查的故事》第2页——正面为手持鲜花的僧侣，背面为文字。整体5.3×17.1厘米，贝叶形制的细长条幅。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出文本内容：该文本描述了摩诃毗罗（大雄）从天上降临到婆罗门女子提婆南陀的子宫中——这是耆那教主降托的标准情节，「入胎」图像在耆那教写本里常以白象或天子下降为记号；此页与同馆数件《劫经》合抄本同属一个文本系统，正面图像、背面经文，图与文互为索引，是十二至十三世纪印度西部耆那教写本的传统配置。CC0 使这页贝叶可自由高清使用。
-  
-  看这页画，先找「降托」的记号——入胎情节的图像标志（白象、天子、光）是身份密码；再看手捧鲜花的僧侣，花在此既是供养也是「无常」的提示。
+description_en: 'A palm leaf manuscript written in 1287: Page 2 of the Kalpa Sutra and the Story of Kalakacha - a monk holding
+  flowers on the front and text on the back. The overall size is 5.3 x 17.1 cm, a slender banner in the shape of a bay leaf.
+  Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation,
+  and available under CC0.
+
+  The source description gives the content of the text: This text describes the descent of Mahavira (Mahavira) from the sky
+  into the womb of the Brahmin woman Devananda - this is the standard plot of the Jain Lord''s en'
+note: '一叶作于1287年的棕榈叶手稿：《劫经》与《迦拉迦查的故事》第2页——正面为手持鲜花的僧侣，背面为文字。整体5.3×17.1厘米，贝叶形制的细长条幅。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以
+  CC0 开放。
+
+
+  源著录给出文本内容：该文本描述了摩诃毗罗（大雄）从天上降临到婆罗门女子提婆南陀的子宫中——这是耆那教主降托的标准情节，「入胎」图像在耆那教写本里常以白象或天子下降为记号；此页与同馆数件《劫经》合抄本同属一个文本系统，正面图像、背面经文，图与文互为索引，是十二至十三世纪印度西部耆那教写本的传统配置。CC0
+  使这页贝叶可自由高清使用。
+
+
+  看这页画，先找「降托」的记号——入胎情节的图像标志（白象、天子、光）是身份密码；再看手捧鲜花的僧侣，花在此既是供养也是「无常」的提示。'
 note_en: 'The text describes the descent of Mahavira from heaven into the womb of the Brahman woman Devananda.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: '1287，Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +119,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- faith
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面），作者不详（源站未著录）
+- 年代/地区：1287，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Folio 2, from a Kalpa-sutra and Story of Kalakacha — 作者不详（源站未著录）'
+- 'Date/region: 1287 — 南亚'
+- 'Medium/source: gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.120
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面）》（作者不详（源站未著录），1287）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a  (作者不详（源站未著录）, 1287) adds a gum tempera
+  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1287, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1287，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面），蛋彩，1287](https://pre19century.chenhua.net/paintings/1280s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-monk-hold-1286-d03ba399.jpg)
@@ -117,3 +159,9 @@ audit:
 源著录给出文本内容：该文本描述了摩诃毗罗（大雄）从天上降临到婆罗门女子提婆南陀的子宫中——这是耆那教主降托的标准情节，「入胎」图像在耆那教写本里常以白象或天子下降为记号；此页与同馆数件《劫经》合抄本同属一个文本系统，正面图像、背面经文，图与文互为索引，是十二至十三世纪印度西部耆那教写本的传统配置。CC0 使这页贝叶可自由高清使用。
 
 看这页画，先找「降托」的记号——入胎情节的图像标志（白象、天子、光）是身份密码；再看手捧鲜花的僧侣，花在此既是供养也是「无常」的提示。
+
+## English
+
+A palm leaf manuscript written in 1287: Page 2 of the Kalpa Sutra and the Story of Kalakacha - a monk holding flowers on the front and text on the back. The overall size is 5.3 x 17.1 cm, a slender banner in the shape of a bay leaf. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+The source description gives the content of the text: This text describes the descent of Mahavira (Mahavira) from the sky into the womb of the Brahmin woman Devananda - this is the standard plot of the Jain Lord's entrustment. The image of "entering the womb" is often used in Jain manuscripts. The white elephant or the descent of the emperor is used as a symbol; this page and several copies of the Kalpa Sutra in the same library belong to the same text system, with images on the front and scriptures on the back, and the pictures and texts serve as indexes to each other. This is the traditional arrangement of Jain manuscripts in western India from the 12th to 13th century. CC0 makes this page Bayeux freely available in high definition.
+Looking at the painting on this page, first look for the sign of "surrender" - the image symbols of the stage of entering the womb (white elephant, emperor, light) are the identity password; then look at the monk holding flowers. The flowers here are both an offering and a reminder of "impermanence".

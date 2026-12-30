@@ -97,12 +97,45 @@ note: '伊万·扎博塔约 1920 年的油画，题为《老人肖像》，归�
 
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，这张老人肖像的记录价值大于美学价值：它保存的是一个普通老人在世纪之交的面貌。1920 年的中欧经历战争与动荡，老人脸上的皱纹因此不只属于一个人，也属于一个时代。扎博塔的肖像以暗色为底，脸部的亮部集中在额头与颧骨，是东欧现实主义常见的手法。'
 description_zh: 本页是一件收录于跨地域图像序列的油画文献《老人肖像》，作者或署名为Ivan Žabota，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait of an Old Man by Ivan Žabota (c. 1920) is a oil painting work in the Realism tradition of transregional
-  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of an Old Man (Ivan Žabota, 1920) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Ivan Zabota''s circa 1920 oil painting, titled Portrait of an Old Man, belongs to the realist tradition,
+  is currently unrecorded, and the image is in the public domain.
+
+  Zabota was a realist portrait painter in the first half of the 20th century. This "Portrait of an Old Man" was painted around
+  1920. Portraits of the elderly are the most challenging subjects for painters: wrinkles, skin color and eyes are all recorded
+  truthfully, leaving no room for modification.
+
+  When looking at this painting, first look for the face: the ravines on the old man''s face are highlighted with dark colors,
+  and the br'
+why_here_zh: 《老人肖像》（Ivan Žabota，1920）为跨地域序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Portrait of an Old Man (Ivan Žabota, 1920) adds a 油画 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：老人肖像，Ivan Žabota
+- 年代/地区：1920，跨地域
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait of an Old Man — Ivan Žabota'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ivan_%C5%BDabota_-_Portret_starca.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件油画样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ivan Žabota - Portret starca](https://paint20c.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg)
@@ -117,6 +150,7 @@ why_here_en: In the transregional contexts sequence, Portrait of an Old Man (Iva
 
 ## English
 
-Portrait of an Old Man by Ivan Žabota (c. 1920) is a oil painting work in the Realism tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Portrait of an Old Man (Ivan Žabota, 1920) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Ivan Zabota's circa 1920 oil painting, titled Portrait of an Old Man, belongs to the realist tradition, is currently unrecorded, and the image is in the public domain.
+Zabota was a realist portrait painter in the first half of the 20th century. This "Portrait of an Old Man" was painted around 1920. Portraits of the elderly are the most challenging subjects for painters: wrinkles, skin color and eyes are all recorded truthfully, leaving no room for modification.
+When looking at this painting, first look for the face: the ravines on the old man's face are highlighted with dark colors, and the bright parts are only on the forehead and cheekbones; then look at the eyes: the eyes are usually the most realistic and are the focus of the entire painting.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. In the realist tradition, the documentary value of this portrait of an old man is greater than its aesthetic value: it preserves the appearance of an ordinary old man at the turn of the century. In 1920, Central Europe experienced war and turmoil. The wrinkles on the old man's face therefore belong not only to one person, but also to an era. Zabota's portrait uses a dark background, with the bright parts of the face concentrated on the forehead and cheekbones, a common technique in Eastern European realism.

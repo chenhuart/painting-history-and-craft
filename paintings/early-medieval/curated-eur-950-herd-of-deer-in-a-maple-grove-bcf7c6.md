@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: circa 951 A.D.-968 A.D.
+  source_year: null
+  license: Public domain
+  object_name: Herd of Deer in a Maple Grove label QS:Lde,"Wild zwischen rotblättrigem Ahorn" label QS:Len,"Herd of Deer in
+    a Maple Grove" label QS:Lzh,"五代人丹楓呦鹿 軸" label QS:Lz
+  description: Herd of Deer in a Maple Grove
 ---
 
 ## 中文

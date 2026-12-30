@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Francisco Laso
+  date_original: 1855 date QS:P571,+1855-00-00T00:00:00Z/9
+  source_year: 1855
+  license: Public domain
+  object_name: 'Spanish: El indio Alfarero The Indian Potter title QS:P1476,es:"El indio Alfarero" label QS:Les,"El indio
+    Alfarero" label QS:Len,"The Indian Potter" Alternative'
+  description: ''
 ---
 
 ## 中文

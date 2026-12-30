@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: See description
+  date_original: ca.1817 (per Kapany Collection); ca.1850 (per British Museum)
+  source_year: 1817
+  license: Public domain
+  object_name: Painting of a party of Sikhs, Company School, ca.1817
+  description: Painting of a party of Sikhs, Company School, ca.1817. An assembly of Sikhs. The version of this painting in
+    the British Museum does not have Perso-Arabic identifying inscriptions for the depicted figures, however the version of
+    this painti
 ---
 
 ## 中文

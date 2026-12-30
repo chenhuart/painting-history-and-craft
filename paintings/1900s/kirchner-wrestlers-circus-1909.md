@@ -90,12 +90,45 @@ note: '恩斯特·路德维希·基尔希纳 1909 年的布面油画，题为《
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，基尔希纳把马戏团画成人体的力学：力量与羞耻同在，观看与被观看同在。这张画的著录尺寸为 107.5 × 121 厘米（含框），属于基尔希纳早期较大的 canvas。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《马戏团里的摔跤手》，作者或署名为恩斯特·路德维希·基尔希纳，年代著录为1909。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Wrestlers in a Circus (the attributed maker, c. 1909) is a painting work from Europe, placed within Expressionism
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Wrestlers in a Circus (the attributed maker, 1909) serves as a painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: '1909, Berlin, Germany. Painting by Ernst Ludwig Kirchner, now in the collection of the Cleveland Museum of
+  Art. The picture is based on the open data released by the museum, and the characters, clothing and light are all retained
+  within the scale of the work itself.
+
+  Ernst Ludwig Kirchner’s 1909 oil on canvas entitled Wrestlers at the Circus is in the collection of the Cleveland Museum
+  of Art, open as CC0.
+
+  In Berlin in 1909, Kirchner, Kokoschka and others formed the Bridge Society and began to paint cities and circuses using
+  expressionist language. The circus is a natural subject for expression'
+why_here_zh: 《马戏团里的摔跤手》（恩斯特·路德维希·基尔希纳，1909）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wrestlers in a Circus (恩斯特·路德维希·基尔希纳, 1909) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：马戏团里的摔跤手，恩斯特·路德维希·基尔希纳
+- 年代/地区：1909，欧洲
+- 媒介/来源：油画（布面），Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Wrestlers in a Circus — 恩斯特·路德维希·基尔希纳'
+- 'Date/region: 1909 — 欧洲'
+- 'Medium/source: 油画（布面） — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1966.49
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1909, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 1909，德国 柏林。恩斯特·路德维希·基尔希纳的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。
@@ -110,6 +143,8 @@ why_here_en: In the Europe sequence, Wrestlers in a Circus (the attributed maker
 
 ## English
 
-Wrestlers in a Circus (the attributed maker, c. 1909) is a painting work from Europe, placed within Expressionism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Wrestlers in a Circus (the attributed maker, 1909) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+1909, Berlin, Germany. Painting by Ernst Ludwig Kirchner, now in the collection of the Cleveland Museum of Art. The picture is based on the open data released by the museum, and the characters, clothing and light are all retained within the scale of the work itself.
+Ernst Ludwig Kirchner’s 1909 oil on canvas entitled Wrestlers at the Circus is in the collection of the Cleveland Museum of Art, open as CC0.
+In Berlin in 1909, Kirchner, Kokoschka and others formed the Bridge Society and began to paint cities and circuses using expressionist language. The circus is a natural subject for expressionism: lights, muscles, audiences and cross-dressing people can all gain tension in strong colors and thick lines.
+When looking at this painting, first look for the color: the body of the wrestler is usually painted in contrasting colors of red, ocher and green, and the outline of the face is suppressed with thick black lines; then look at the composition: the character occupies the center of the picture, and the heads of the audience form a row of dark colors below, like a machine being watched.
+The recorded dimensions of this painting are based on the museum's records. Along the lines of Expressionism, Kirchner painted the circus as the mechanics of the human body: power and shame, seeing and being seen. The painting's documented dimensions are 107.5 × 121 cm (framed) and is among Kirchner's earlier larger canvases.

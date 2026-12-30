@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Umrao Singh Sher-Gil
+  date_original: 1930s date QS:P,+1930-00-00T00:00:00Z/8 this is not a publication-date, which is unknown prior 2006
+  source_year: 1930
+  license: Public domain
+  object_name: Amrita Sher-Gil with 3 paintings
+  description: Amrita Sher-Gil with 3 paintings.
 ---
 
 ## 中文

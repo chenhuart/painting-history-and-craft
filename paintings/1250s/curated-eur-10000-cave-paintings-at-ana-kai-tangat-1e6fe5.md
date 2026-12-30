@@ -139,6 +139,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Docrgd
+  date_original: Taken on 28 January 2010, 08:12:08
+  source_year: 2010
+  license: CC BY 4.0
+  object_name: Cave paintings at Ana Kai Tangata
+  description: Cave paintings at Ana Kai Tangata, most of them depict the Sooty Tern
 ---
 
 ## 中文

@@ -153,6 +153,18 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: T. Miyano
+  date_original: '1911'
+  source_year: 1911
+  license: CC BY 2.0
+  object_name: An episode in the revolutionary war in China, 1911 - the revolutionary women's army attacks Nanking. Wellcome
+    V0047151
+  description: ':Physical description: 1 print : chromolithograph ; image 34.8 x 46.5 cm. Series: The Revolution War in China.
+    No. 19 Lettering: The revolutionary woman-ly army attack on Nanking Note: Continues the tradition of war prints issued
+    at the tim'
 ---
 
 ## 中文

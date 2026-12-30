@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Risorto Celebrano
+  date_original: '1352'
+  source_year: 1352
+  license: CC BY-SA 4.0
+  object_name: Nicolas de Fréauville, fresque, église San Nicolò à Trévise (détail)
+  description: 'Nicolas de Fréauville, fresque (1352), église San Nicolò à Trévise (détail) : moine utilisant un verre grossissant
+    pour la lecture'
 ---
 
 ## 中文

@@ -141,6 +141,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sächsische Weltchronik
+  date_original: spätes 13. Jahrhundert
+  source_year: null
+  license: Public domain
+  object_name: Angeblicher Fußfall Barbarossas
+  description: Angeblicher Fußfall Barbarossas vor Heinrich dem Löwen in Chiavenna 1176, Sächsische Weltchronik (spätes 13.
+    Jahrhundert). Ob es tatsächlich zu einem Fußfall des Kaiser kam, ist umstritten, da nur spätere Quellen, und diese z.
+    T. unterschie
 ---
 
 ## 中文

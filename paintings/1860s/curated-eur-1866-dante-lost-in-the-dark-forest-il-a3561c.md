@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré
+  date_original: '1866'
+  source_year: 1866
+  license: Public domain
+  object_name: Dante lost in the dark forest, illustration to Dante’s Inferno by Gustave Doré
+  description: Dante lost in the dark forest, opening scene of the Inferno. Illustration by Gustave Doré, from The Vision
+    of Hell. New Edition, London, 1866.
 ---
 
 ## 中文

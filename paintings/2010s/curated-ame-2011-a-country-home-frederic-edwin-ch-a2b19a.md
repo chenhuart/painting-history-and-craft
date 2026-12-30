@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frederic Edwin Church
+  date_original: 10 September 2011
+  source_year: 2011
+  license: Public domain
+  object_name: A Country Home title QS:P1476,en:"A Country Home " label QS:Len,"A Country Home " label QS:Lavk,"Tawadayafa
+    mona (trutca ke Church)" label QS:Larz,"منزل ريفى (ل
+  description: Oil on canvas 1854 161.61 x 115.89 cm (5' 3.63" x 3' 9.63") Seattle Art Museum (United States)
 ---
 
 ## 中文

@@ -139,6 +139,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: State Government Photographer
+  date_original: 1 January 1830 date QS:P571,+1830-01-01T00:00:00Z/11
+  source_year: 1830
+  license: CC0
+  object_name: Glenelg Oil Painting
+  description: Photography of an oil painting of colonial Gleneg in the 1830s. Artist is unknown.
 ---
 
 ## 中文

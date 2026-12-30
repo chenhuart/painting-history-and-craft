@@ -144,6 +144,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Formerly attributed to Qian Xuan 錢選 (late 13th century)
+  date_original: 17 th century date QS:P571,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: CC0
+  object_name: Emperor Minghuang and Consort Yang Playing Weiqi
+  description: Ming or Qing Dynsasty historical painting, 17th century, handscroll
 ---
 
 ## 中文

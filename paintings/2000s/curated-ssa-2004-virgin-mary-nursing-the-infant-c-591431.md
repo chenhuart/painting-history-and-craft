@@ -142,6 +142,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ethiopian Orthodox
+  date_original: '2004-07-01'
+  source_year: 2004
+  license: CC0
+  object_name: Virgin Mary nursing the infant Christ
+  description: An Ethiopian Orthodox painting on wood of the Virgin Mary nursing the infant Christ. The twelve Apostles are
+    depicted on the opposing side panels. Dating places this work in the middle or second half of the 15th century.
 ---
 
 ## 中文

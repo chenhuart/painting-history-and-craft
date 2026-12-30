@@ -147,6 +147,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zde (photograph); Émile Gilliéron pere (fresco reconstruction)
+  date_original: '2014-09-03 17:06:50'
+  source_year: 2014
+  license: Public domain
+  object_name: Blue Boy collect saffron, Minoan fresco from Knossos, AMH, 145375
+  description: The "Blue Boy" or the "Saffron-Gtherer". Minoan fresco from Knossos. The fresco restoration according to Evans,
+    where the blue figure was identified as a young boy. Above the rear of the body is visible tail.
 ---
 
 ## 中文

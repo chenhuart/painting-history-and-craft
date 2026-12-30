@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画中描绘了西藏佛教萨迦派的创始人和著名大师，他们是传承其知识的传承上师的一部分。
-description_en: Founders and prominent masters of the Sakya order of Buddhism in Tibet are featured in this painting as part of the lineage of teachers who transmitted knowledge of their fundament
-note: |-
-  一幅约 1450 年的蛋彩唐卡：四位大师就座——源注著录，画中描绘西藏佛教萨迦派的创始人与著名大师，他们是传承其知识的传承上师的一部分。整体 57.7×52 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
-  
+description_en: 'A tempera thangka from circa 1450: Four Masters Seated - Source Note depicts the founders and famous masters
+  of the Sakya school of Tibetan Buddhism, part of the lineage of masters who passed down their knowledge. Overall 57.7 ×
+  52 cm, unknown author (original site not listed), now in the collection of the Cleveland Museum of Art, acquired through
+  the J. H. Wade Fund, open under CC0.
+
+  The Sakya Sect is an important lineage of Tibetan Buddhism. Its "Tao-Fruit" teachings and guru correspondence constitute
+  the core function of thangka images: the guru image is the object of visualization and praye'
+note: '一幅约 1450 年的蛋彩唐卡：四位大师就座——源注著录，画中描绘西藏佛教萨迦派的创始人与著名大师，他们是传承其知识的传承上师的一部分。整体 57.7×52 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade
+  Fund 购藏入馆，以 CC0 开放。
+
+
   萨迦派是西藏佛教的重要传承，其「道果」教法与上师相应法构成了唐卡图像的核心功能：上师像是弟子观想与祈请的对象，画面里每一位大师的姿态、手印与座具都是可识别的「身份代码」。这类「传承上师」组合画在修行传统里不是纪念像，而是活着的法脉图谱。
-  
-  看这幅画先看每位上师的手印与持物：萨迦上师的图像识别度全在这些细节——不同手印对应不同教法。再看座具与背景：四位大师的并列方式说明他们同属一条传承线。
-note_en: 'Founders and prominent masters of the Sakya order of Buddhism in Tibet are featured in this painting as part of the lineage of teachers who transmitted knowledge of their fundament
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先看每位上师的手印与持物：萨迦上师的图像识别度全在这些细节——不同手印对应不同教法。再看座具与背景：四位大师的并列方式说明他们同属一条传承线。'
+note_en: 'Founders and prominent masters of the Sakya order of Buddhism in Tibet are featured in this painting as part of
+  the lineage of teachers who transmitted knowledge of their fundament
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1450，Four seated Masters，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1387
   height: 1600
   sha256: 37cba6893acf13153f2d650fcb7ef1c50b478e0235e47cef131f75faa68bc8bc
+story_routes:
+- mountains-landscape
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：四位大师就座，作者不详（源站未著录）
+- 年代/地区：c. 1450，跨地域
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Four seated Masters — 作者不详（源站未著录）'
+- 'Date/region: c. 1450 — 跨地域'
+- 'Medium/source: Gum tempera and gold on c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1960.209
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《四位大师就座》（作者不详（源站未著录），c. 1450）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Four seated Masters (作者不详（源站未著录）, c. 1450) adds a Gum tempera and gold on cotton sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and gold on cotton sample to the 跨地域 sequence, dated c. 1450, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1450，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![四位大师就座，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/four-seated-masters-1445-d6a135ee.jpg)
@@ -127,3 +168,9 @@ images:
 萨迦派是西藏佛教的重要传承，其「道果」教法与上师相应法构成了唐卡图像的核心功能：上师像是弟子观想与祈请的对象，画面里每一位大师的姿态、手印与座具都是可识别的「身份代码」。这类「传承上师」组合画在修行传统里不是纪念像，而是活着的法脉图谱。
 
 看这幅画先看每位上师的手印与持物：萨迦上师的图像识别度全在这些细节——不同手印对应不同教法。再看座具与背景：四位大师的并列方式说明他们同属一条传承线。
+
+## English
+
+A tempera thangka from circa 1450: Four Masters Seated - Source Note depicts the founders and famous masters of the Sakya school of Tibetan Buddhism, part of the lineage of masters who passed down their knowledge. Overall 57.7 × 52 cm, unknown author (original site not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, open under CC0.
+The Sakya Sect is an important lineage of Tibetan Buddhism. Its "Tao-Fruit" teachings and guru correspondence constitute the core function of thangka images: the guru image is the object of visualization and prayer by the disciples, and the posture, handprints and seats of each master in the picture are identifiable "identity codes." This type of "inherited master" group painting is not a memorial image in the spiritual practice tradition, but a living map of the dharma lineage.
+When looking at this painting, first look at the handprints and objects held by each master: The image recognition of Sakya masters lies in these details - different handprints correspond to different teachings. Look at the seats and background again: the juxtaposition of the four masters shows that they belong to the same line of inheritance.

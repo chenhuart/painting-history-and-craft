@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chatsam
+  date_original: '2022-04-13 13:56:58'
+  source_year: 2022
+  license: CC BY-SA 3.0
+  object_name: Chartres vigee le brun portrait de marie therese antoinette de cluzel 1779
+  description: Portrait de Marie Thérèse Antoinette du Cluzel (1763-1830), fille de François Pierre du Cluzel (1734-1783)
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: lumoplank
+  date_original: before 2 April 2025 date QS:P,+2025-04-02T00:00:00Z/7,P1326,+2025-04-02T00:00:00Z/11
+  source_year: 2025
+  license: CC0
+  object_name: Chiremba Balancing Rocks - Harare3514
+  description: Prehistoric rock paintings depicting human and animal figures on a sandstone surface at Chiremba Balancing
+    Rocks.
 ---
 
 ## 中文

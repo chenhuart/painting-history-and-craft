@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: circa 1450 date QS:P571,+1450-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1450
+  license: Public domain
+  object_name: Two Illustrated Pages from a "Kalpasutra" Manuscript
+  description: 'These two illustrated pages are from a manuscript of the "Kalpasutra," which is one of the most important
+    canonical works of the Shvetambara (white-clad) Jains. Of the three parts of the text, usually the first--known as the
+    "Jinacharita," '
 ---
 
 ## 中文

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Josepgesti
+  date_original: 7 September 2022 (according to Exif data)
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Mural a l'escola Montsagre (Horta de Sant Joan)
+  description: Mural a la façana de l'escola Montsagre (Horta de Sant Joan)
 ---
 
 ## 中文

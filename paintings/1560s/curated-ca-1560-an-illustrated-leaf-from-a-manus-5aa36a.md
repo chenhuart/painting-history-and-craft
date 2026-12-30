@@ -154,6 +154,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sotheby's
+  date_original: circa 1560-1580
+  source_year: 1560
+  license: Public domain
+  object_name: An illustrated leaf from a manuscript of Firdausi’s Shahnameh; Rustam killing the White Div, Persia, Shiraz,
+    Safavid, circa 1560-80
+  description: 'An illustrated leaf from a manuscript of Firdausi’s Shahnameh: Rustam killing the White Div, Persia, Shiraz,
+    Safavid, circa 1560-80 gouache with gold on paper, text above and below the miniature in five columns of nasta‘liq script
+    written h'
 ---
 
 ## 中文

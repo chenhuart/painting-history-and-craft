@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Berthe Morisot
+  date_original: '1874'
+  source_year: 1874
+  license: Public domain
+  object_name: In a Villa at the Seaside label QS:Lja,"海沿いのヴィラで" label QS:Lde,"In einer Villa an der See" label QS:Len,"In
+    a Villa at the Seaside" label QS:Lfr,"Dans une villa
+  description: ''
 ---
 
 ## 中文

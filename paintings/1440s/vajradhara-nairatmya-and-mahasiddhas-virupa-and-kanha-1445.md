@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始，
-description_en: The first in a series depicting the masters who transmitted the teachings on how to reach enlightenment, this painting begins at the upper left with the dark blue Vajradhara, who r
-note: |-
-  一幅约 1450 年的蛋彩唐卡：金刚手、那洛巴和两位大成就者毗卢巴与康巴。源注著录：这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始……画心 57.5×50.2 厘米，连同框 74.8×59.8 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
-  
+description_en: 'A tempera thangka from about 1450: Vajrapani, Naropa and the two great siddhas Virupa and Khampa. Source
+  note: This painting is the first in a series of paintings by the master depicting the teachings of the path to Buddhahood,
+  starting with the dark blue Vajrapani in the upper left corner... Center 57.5 x 50.2 cm, with frame 74.8 x 59.8 cm, unknown
+  author (source not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund,
+  open under CC0.
+
+  The function of the "Master Series" thangka is to present a complete dharma lineage: from the root holder (Vajra'
+note: '一幅约 1450 年的蛋彩唐卡：金刚手、那洛巴和两位大成就者毗卢巴与康巴。源注著录：这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始……画心 57.5×50.2 厘米，连同框 74.8×59.8 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经
+  J. H. Wade Fund 购藏入馆，以 CC0 开放。
+
+
   「大师系列」唐卡的功能是呈现一条完整的法脉：从根本持有者（金刚手）到印度大成就者（毗卢巴、康巴）再到西藏译师与上师（那洛巴），每一尊都是链条上的一环。这类组合画在灌顶与传承仪式里被展开，弟子通过观看确认自己接入了哪一条传承。
-  
-  看这幅画先找深蓝色的金刚手：他在左上角，是整幅画的「起点标记」。大师系列唐卡的读法是从起点顺着排列走——图像的空间顺序就是传承的时间顺序。
-note_en: 'The first in a series depicting the masters who transmitted the teachings on how to reach enlightenment, this painting begins at the upper left with the dark blue Vajradhara, who r
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先找深蓝色的金刚手：他在左上角，是整幅画的「起点标记」。大师系列唐卡的读法是从起点顺着排列走——图像的空间顺序就是传承的时间顺序。'
+note_en: 'The first in a series depicting the masters who transmitted the teachings on how to reach enlightenment, this painting
+  begins at the upper left with the dark blue Vajradhara, who r
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1450，Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1373
   height: 1600
   sha256: a76df26ee2377e8d7ae08c759be2fd6c655e5d565998c018b3813bf8bd3e8481
+story_routes:
+- faith-visualized
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：金刚手、那洛巴和两位大成就者毗卢巴和康巴，作者不详（源站未著录）
+- 年代/地区：c. 1450，跨地域
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Vajradhara, Nairatmya, and mahasiddhas Virupa and  — 作者不详（源站未著录）'
+- 'Date/region: c. 1450 — 跨地域'
+- 'Medium/source: Gum tempera and gold on c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1960.206
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《金刚手、那洛巴和两位大成就者毗卢巴和康巴》（作者不详（源站未著录），c. 1450）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha (作者不详（源站未著录）, c. 1450) adds a Gum tempera and gold on
+  cotton sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and gold on cotton sample to the 跨地域 sequence, dated c. 1450, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1450，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![金刚手、那洛巴和两位大成就者毗卢巴和康巴，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/vajradhara-nairatmya-and-mahasiddhas-virupa-and-kanha-1445-a19cf25c.jpg)
@@ -127,3 +168,9 @@ images:
 「大师系列」唐卡的功能是呈现一条完整的法脉：从根本持有者（金刚手）到印度大成就者（毗卢巴、康巴）再到西藏译师与上师（那洛巴），每一尊都是链条上的一环。这类组合画在灌顶与传承仪式里被展开，弟子通过观看确认自己接入了哪一条传承。
 
 看这幅画先找深蓝色的金刚手：他在左上角，是整幅画的「起点标记」。大师系列唐卡的读法是从起点顺着排列走——图像的空间顺序就是传承的时间顺序。
+
+## English
+
+A tempera thangka from about 1450: Vajrapani, Naropa and the two great siddhas Virupa and Khampa. Source note: This painting is the first in a series of paintings by the master depicting the teachings of the path to Buddhahood, starting with the dark blue Vajrapani in the upper left corner... Center 57.5 x 50.2 cm, with frame 74.8 x 59.8 cm, unknown author (source not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, open under CC0.
+The function of the "Master Series" thangka is to present a complete dharma lineage: from the root holder (Vajrapani) to the Indian great siddhas (Virupa, Kham) to the Tibetan translator and master (Naropa), each one is a link in the chain. This type of combination painting is unfolded during initiation and inheritance ceremonies, and disciples can confirm which lineage they have connected to by viewing it.
+When looking at this painting, first look for the dark blue Vajrapani: it is in the upper left corner and is the "starting mark" of the entire painting. The way to read the Master Series thangkas is to follow the arrangement from the starting point - the spatial order of the images is the chronological order of the inheritance.

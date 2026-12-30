@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rachel Ruysch
+  date_original: 1682 date QS:P571,+1682-00-00T00:00:00Z/9
+  source_year: 1682
+  license: Public domain
+  object_name: 'Dutch: Festoen van vruchten en bloemen Festoon of flowers hanging on a nail title QS:P1476,nl:"Festoen van
+    vruchten en bloemen" label QS:Lnl,"Festoen van vrucht'
+  description: ''
 ---
 
 ## 中文

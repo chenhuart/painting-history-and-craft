@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Amrita Sher-Gil
+  date_original: 1935 date QS:P571,+1935-00-00T00:00:00Z/9
+  source_year: 1935
+  license: Public domain
+  object_name: Group of Three Girls
+  description: Group of Three Girls , by Amrita Sher-Gil, won her a gold medal from the Bombay Art Society. National Gallery
+    of Modern Art (NGMA), New Delhi. Oil on Canvas, 73.5 X 99.5 cm.
 ---
 
 ## 中文

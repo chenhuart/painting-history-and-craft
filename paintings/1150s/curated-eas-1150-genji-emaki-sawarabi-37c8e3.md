@@ -141,6 +141,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Imperial court in Kyoto
+  date_original: 12 th century date QS:P,+1150-00-00T00:00:00Z/7
+  source_year: 1150
+  license: Public domain
+  object_name: Genji emaki SAWARABI
+  description: 'A scene of the Chapter "SAWARABI "(SPROUT) of Illustrated handscroll of Tale of Genji (written by MURASAKI
+    SHIKIBU(11th cent.). The handscroll was made in about ACE1130 and stored in TOKUGAWA Museum, Japan. The handscroll were
+    separated to '
 ---
 
 ## 中文

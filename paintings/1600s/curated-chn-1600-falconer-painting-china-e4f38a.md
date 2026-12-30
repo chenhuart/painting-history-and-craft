@@ -140,6 +140,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Philip Nalangan
+  date_original: '2007-11-28'
+  source_year: 2007
+  license: CC BY 4.0
+  object_name: Falconer Painting China
+  description: Chinese Painting with Falconers
 ---
 
 ## 中文

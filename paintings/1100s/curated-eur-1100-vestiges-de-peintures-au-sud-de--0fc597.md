@@ -150,6 +150,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Édouard Hue ( User:EdouardHue )
+  date_original: '2013-05-25 17:04:34'
+  source_year: 2013
+  license: CC BY-SA 3.0
+  object_name: Vestiges de peintures au sud de l'arc diaphragme de l'ancienne église Saint-André, Saint-André-des-Eaux, France
+  description: Vestiges de peintures au sud de l'arc diaphragme de l'ancienne église Saint-André de Saint-André-des-Eaux (France).
 ---
 
 ## 中文

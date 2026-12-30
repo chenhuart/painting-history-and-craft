@@ -95,12 +95,41 @@ note: '一幅约作于十一世纪二十年代的绢本设色巨轴：《溪山�
 
   看这幅画，先找右下角那队行旅——两米高的山，给人留的位置只有方寸，却走得坚定；再看主峰雨点皴的密与飞瀑的白，北宋山水的「雄」与「静」，在这两个细节里各占一半。'
 description_zh: 本页是一件收录于中国图像序列的绢本设色文献《溪山行旅图》，作者或署名为范宽，年代著录为约1025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Travelers Among Mountains and Streams by the attributed maker (c. 1025) is a colour on silk work in the Northern
-  Song landscape tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space
-  and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为约1025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Travelers Among Mountains and Streams (the attributed maker, 1025) serves as a colour
-  on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: A giant scroll in color and color on silk, "Traveling in Streams and Mountains", made around the 1120s, with
+  a center of 206.3 x 103.3 cm - a two-meter-high giant monument-like landscape with a majestic main peak, a line of waterfalls,
+  and a caravan of donkeys marching on the plank road at the foot of the mountain. The record is signed by Fan Kuan - together
+  with Guan Tong and Li Cheng, they are known as the three masters of the Northern Song Dynasty. They painted Huashan and
+  Zhongnan Danger, ranking first among the "Masters of the Northern Song Dynasty". Currently in the National Palace Museu
+why_here_zh: 《溪山行旅图》（范宽，约1025）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Travelers Among Mountains and Streams (范宽, 约1025) adds a 绢本设色 sample to the 中国 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：溪山行旅图，范宽
+- 年代/地区：约1025，中国
+- 媒介/来源：绢本设色，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Travelers Among Mountains and Streams — 范宽'
+- 'Date/region: 约1025 — 中国'
+- 'Medium/source: 绢本设色 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AFan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 约1025, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1025，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《溪山行旅图》](https://pre19century.chenhua.net/paintings/1020s/fan-kuan-travelers-1025-3ff62dc3.jpg)
@@ -113,6 +142,6 @@ why_here_en: In the China sequence, Travelers Among Mountains and Streams (the a
 
 ## English
 
-Travelers Among Mountains and Streams by the attributed maker (c. 1025) is a colour on silk work in the Northern Song landscape tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the China sequence, Travelers Among Mountains and Streams (the attributed maker, 1025) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A giant scroll in color and color on silk, "Traveling in Streams and Mountains", made around the 1120s, with a center of 206.3 x 103.3 cm - a two-meter-high giant monument-like landscape with a majestic main peak, a line of waterfalls, and a caravan of donkeys marching on the plank road at the foot of the mountain. The record is signed by Fan Kuan - together with Guan Tong and Li Cheng, they are known as the three masters of the Northern Song Dynasty. They painted Huashan and Zhongnan Danger, ranking first among the "Masters of the Northern Song Dynasty". Currently in the National Palace Museum, Taipei, public domain.
+This axis is the most famous "monument-style" composition in the history of Chinese landscape painting: the upper half is almost entirely dedicated to the main peak, and the mountain is hardened by raindrops, with waterfalls hanging down like boundary stones from the top of the mountain. When you reach the bottom of the painting, you can almost hear a group of travelers and their pack bells - the mountains and rivers are so big, the people are so small, but the road keeps going. The painting theory of the Song Dynasty said that landscapes can be "travelled and lived in", and this picture is the best footnote: the viewer is invited to enter the plank road. Public domain makes the full image freely available for high-resolution downloading and citation.
+Looking at this painting, first look for the group of travelers in the lower right corner - the two-meter-high mountain, leaving only a square inch for people, but walking firmly; then look at the denseness of the raindrops on the main peak and the whiteness of the waterfall. The "majestic" and "quiet" of the Northern Song Dynasty landscapes each account for half of these two details.

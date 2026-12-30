@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在17世纪之前，富裕客户的大型全身肖像通常最强调地位的象征，而非其他特质。
-description_en: Prior to the 1600s, large, full-length portraits of wealthy clients usually emphasized the trappings of status above any other qualities.
-note: |-
-  一幅巴洛克早期的大型肖像油画：《一位热那亚女士和她的孩子》，画心二一七.八×一四六厘米，装框后高二六六点.五厘米、宽一八四厘米。记录署名安东尼·凡·戴克，年代标为约 1623 至 1625 年，现藏克利夫兰艺术博物馆，为 Hanna 基金藏，以 CC0 开放。
-  
+description_en: 'A large early Baroque portrait oil painting: "A Genoese Lady and Her Child", with a center of 217.8 x 146
+  cm, a framed height of 266.5 cm and a width of 184 cm. Record signed Anthony van Dyck, dated circa 1623-1625, now in the
+  collection of the Cleveland Museum of Art, held by the Hanna Fund, open under CC0.
+
+  The source description gives a judgment on the history of portraiture: before the seventeenth century, large full-length
+  portraits of wealthy clients usually emphasized status symbols rather than other qualities. This painting happens to be
+  at a turning point - in the two-meter-high painti'
+note: '一幅巴洛克早期的大型肖像油画：《一位热那亚女士和她的孩子》，画心二一七.八×一四六厘米，装框后高二六六点.五厘米、宽一八四厘米。记录署名安东尼·凡·戴克，年代标为约 1623 至 1625 年，现藏克利夫兰艺术博物馆，为 Hanna
+  基金藏，以 CC0 开放。
+
+
   源著录给出一条肖像史的判断：在十七世纪之前，富裕客户的大型全身肖像通常最强调地位的象征，而非其他特质。这幅画恰好站在转折点上——两米多高的画面里，母子被画成同框的日常关系，衣料与珠宝仍然昂贵，但画面组织已经从「展示」转向「相处」。凡·戴克在热那亚时期为当地贵族绘制了大量肖像，随后前往安特卫普与英国；意大利的光线与佛兰德斯的织物画法在他这一时期的作品里同时在场。
-  
-  看这幅像先找两个人之间的空白：母亲与孩子之间留了多少距离、手放在哪里。肖像的亲密感不在姿势的靠近，而在两人之间那块被认真画下来的空气。
-note_en: 'Prior to the 1600s, large, full-length portraits of wealthy clients usually emphasized the trappings of status above any other qualities.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅像先找两个人之间的空白：母亲与孩子之间留了多少距离、手放在哪里。肖像的亲密感不在姿势的靠近，而在两人之间那块被认真画下来的空气。'
+note_en: 'Prior to the 1600s, large, full-length portraits of wealthy clients usually emphasized the trappings of status above
+  any other qualities.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1623–25，A Genoese Lady with Her Child，Anthony van Dyck，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1039
   height: 1600
   sha256: 5e0b74b3a0d064dd1954fad804cc68594bc2780f00334382e3449b017b4bfd56
+story_routes:
+- feast-chess-market
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：一位热那亚女士和她的孩子，Anthony van Dyck
+- 年代/地区：c. 1623–25，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: A Genoese Lady with Her Child — Anthony van Dyck'
+- 'Date/region: c. 1623–25 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1954.392
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《一位热那亚女士和她的孩子》（Anthony van Dyck，c. 1623–25）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Genoese Lady with Her Child (Anthony van Dyck, c. 1623–25) adds a oil on canvas sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1623–25, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1623–25，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一位热那亚女士和她的孩子，油画，c. 1623–25](https://pre19century.chenhua.net/paintings/1620s/a-genoese-lady-with-her-child-1623-dcee0454.jpg)
@@ -127,3 +167,9 @@ images:
 源著录给出一条肖像史的判断：在十七世纪之前，富裕客户的大型全身肖像通常最强调地位的象征，而非其他特质。这幅画恰好站在转折点上——两米多高的画面里，母子被画成同框的日常关系，衣料与珠宝仍然昂贵，但画面组织已经从「展示」转向「相处」。凡·戴克在热那亚时期为当地贵族绘制了大量肖像，随后前往安特卫普与英国；意大利的光线与佛兰德斯的织物画法在他这一时期的作品里同时在场。
 
 看这幅像先找两个人之间的空白：母亲与孩子之间留了多少距离、手放在哪里。肖像的亲密感不在姿势的靠近，而在两人之间那块被认真画下来的空气。
+
+## English
+
+A large early Baroque portrait oil painting: "A Genoese Lady and Her Child", with a center of 217.8 x 146 cm, a framed height of 266.5 cm and a width of 184 cm. Record signed Anthony van Dyck, dated circa 1623-1625, now in the collection of the Cleveland Museum of Art, held by the Hanna Fund, open under CC0.
+The source description gives a judgment on the history of portraiture: before the seventeenth century, large full-length portraits of wealthy clients usually emphasized status symbols rather than other qualities. This painting happens to be at a turning point - in the two-meter-high painting, mother and son are painted in a daily relationship in the same frame. Clothes and jewelry are still expensive, but the organization of the painting has shifted from "display" to "getting along with each other." Van Dyck painted a large number of portraits of local nobles during his time in Genoa, and then traveled to Antwerp and England; Italian light and Flemish fabric painting are both present in his works of this period.
+When looking at this image, first look for the white space between the two people: how much distance is left between the mother and the child, and where are the hands placed. The intimacy of the portrait lies not in the closeness of the poses, but in the carefully drawn air between the two.

@@ -152,6 +152,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sourabh.biswas003
+  date_original: '2023-12-18 15:21:29'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: PXL 20231218 142453396.MP Victoria and Albert Museum Artefacts 45 Jain manuscript, likely a copy of the Kalpasūtra
+    biographies of the Tirthankaras, notably Maha
+  description: Victoria and Albert Museum Artefacts Jain manuscript, likely a copy of the Kalpasūtra biographies of the Tirthankaras,
+    notably Mahavira.
 ---
 
 ## 中文

@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chien Shun-chü
+  date_original: published 1911
+  source_year: 1911
+  license: Public domain
+  object_name: EB1911 China - Chien Shun-chü - Emperor Huan-yeh
+  description: Black and white reproduction of “Portrait of Emperor Huan.”
 ---
 
 ## 中文

@@ -141,6 +141,17 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: bzo
+  date_original: '2005-05-25'
+  source_year: 2005
+  license: CC BY-SA 2.0
+  object_name: Korean.Folk.Village-Minsokchon-04
+  description: 'On a door in the Korean Folk Village in Yongin, Gyeonggi Province , S. Korea: A wood-printed minhwa (folk
+    painting) of a tiger. The calligraphy is a Spring Festival ( New Year ) poster (春貼). Written in hanja (Sino-Korean characters),
+    it rea'
 ---
 
 ## 中文

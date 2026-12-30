@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: circa 1400 date QS:P,+1400-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1400
+  license: Public domain
+  object_name: Amantes in Abadia Sto Domingo de Silos
+  description: '"Lovers" - detail, painting in the cloister ceiling of the Monastery of Santo Domingo de Silos, Spain.'
 ---
 
 ## 中文

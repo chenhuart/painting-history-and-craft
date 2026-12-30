@@ -80,17 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 杭州宫廷画家李嵩擅长细腻地描绘儿童、小贩及其各种商品。
-description_en: The court artist Li Song from Hangzhou excelled in meticulous depictions of children, peddlers, and their various goods.
-note: |-
-  一幅作于十三世纪初（1212年）的绢本设色册页：《小玩意儿贩子》——货担小贩与市井小民。画芯24.1×26厘米，连同卡纸33.3×40.5厘米。记录署名李嵩——源著录记其为杭州宫廷画家，擅长细腻地描绘儿童、小贩及其各种商品，出身画工而入画院，人称「李三郎」。现藏克利夫兰艺术博物馆，经 Andrew R. and Martha Holden Jennings Fund 购藏，以 CC0 开放。
-  
+description_en: 'An album with color on silk painted in the early 13th century (1212): "The Little Knick-knack Seller" - a
+  peddler with a load of goods and a common man. The painting core is 24.1×26 cm, and the cardboard is 33.3×40.5 cm. The record
+  is signed by Li Song - the source records record that he was a court painter in Hangzhou. He was good at delicately depicting
+  children, vendors and various products. He was a painter and entered the art academy, and was known as "Li Sanlang". Currently
+  in the collection of the Cleveland Museum of Art, purchased from the Andrew R. and Martha Holden Jennings Fund, and'
+note: '一幅作于十三世纪初（1212年）的绢本设色册页：《小玩意儿贩子》——货担小贩与市井小民。画芯24.1×26厘米，连同卡纸33.3×40.5厘米。记录署名李嵩——源著录记其为杭州宫廷画家，擅长细腻地描绘儿童、小贩及其各种商品，出身画工而入画院，人称「李三郎」。现藏克利夫兰艺术博物馆，经
+  Andrew R. and Martha Holden Jennings Fund 购藏，以 CC0 开放。
+
+
   李嵩的「货郎图」传统是宋代风俗画的巅峰之一：以小贩的货担为舞台，把整条街的市声收进一页——针线、糖果、玩具罗列担上，儿童围拢、妇人选购，商品之细令人叹服。这既是艺术，也是城市经济史：南宋杭州的市井繁荣，在货郎担上有了最具体的形状。CC0 使册页可自由高清使用。
-  
-  看这幅画，先数货担上的物件——每件小商品都是一段市井史；再看人物的围合关系，谁在买、谁在看、谁在走，一页纸上有一整条街的秩序。
-note_en: 'The court artist Li Song from Hangzhou excelled in meticulous depictions of children, peddlers, and their various goods.
 
 
-  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about the order of life than the anecdote does.'
+  看这幅画，先数货担上的物件——每件小商品都是一段市井史；再看人物的围合关系，谁在买、谁在看、谁在走，一页纸上有一整条街的秩序。'
+note_en: 'The court artist Li Song from Hangzhou excelled in meticulous depictions of children, peddlers, and their various
+  goods.
+
+
+  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about
+  the order of life than the anecdote does.'
 evidence:
   claim: 1212，The Knickknack Peddler，李嵩，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 1600
   height: 1515
   sha256: f4578b0b220d183d44eb41589687288ce3af447a8d9bfd2994e5bbff09e6d077
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：小玩意儿贩子，李嵩
+- 年代/地区：1212，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Knickknack Peddler — Li Song'
+- 'Date/region: 1212 — 中国'
+- 'Medium/source: Album leaf; ink and color — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1963.582
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《小玩意儿贩子》（李嵩，1212）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Knickknack Peddler (Li Song, 1212) adds a Album leaf; ink and color on s sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated 1212, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1212，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![小玩意儿贩子，绢本设色，1212](https://pre19century.chenhua.net/paintings/1210s/the-knickknack-peddler-1212-7213ba49.jpg)
@@ -127,3 +166,9 @@ images:
 李嵩的「货郎图」传统是宋代风俗画的巅峰之一：以小贩的货担为舞台，把整条街的市声收进一页——针线、糖果、玩具罗列担上，儿童围拢、妇人选购，商品之细令人叹服。这既是艺术，也是城市经济史：南宋杭州的市井繁荣，在货郎担上有了最具体的形状。CC0 使册页可自由高清使用。
 
 看这幅画，先数货担上的物件——每件小商品都是一段市井史；再看人物的围合关系，谁在买、谁在看、谁在走，一页纸上有一整条街的秩序。
+
+## English
+
+An album with color on silk painted in the early 13th century (1212): "The Little Knick-knack Seller" - a peddler with a load of goods and a common man. The painting core is 24.1×26 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Li Song - the source records record that he was a court painter in Hangzhou. He was good at delicately depicting children, vendors and various products. He was a painter and entered the art academy, and was known as "Li Sanlang". Currently in the collection of the Cleveland Museum of Art, purchased from the Andrew R. and Martha Holden Jennings Fund, and released under CC0.
+Li Song's "Vendor Picture" tradition is one of the pinnacles of genre paintings in the Song Dynasty: using the hawker's load as the stage, the sounds of the entire street are captured on one page - needlework, candy, and toys are arranged on the load, surrounded by children and women shopping. The details of the goods are impressive. This is both art and urban economic history: the prosperity of Hangzhou's market in the Southern Song Dynasty took its most concrete shape in the work of the salesman. CC0 makes the album freely available for HD use.
+When looking at this painting, first count the objects on the cargo pole - each small commodity is a piece of market history; then look at the surrounding relationship of the characters, who is buying, who is looking, who is walking, there is an entire street in order on one page.

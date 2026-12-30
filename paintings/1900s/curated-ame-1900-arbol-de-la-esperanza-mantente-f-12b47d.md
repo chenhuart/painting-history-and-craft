@@ -143,6 +143,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rebeccananonof
+  date_original: '2026-03-05'
+  source_year: 2026
+  license: CC0
+  object_name: Arbol de la Esperanza, Mantente Firme (Tree of Hope, Remain Strong) by Frida Kahlo, created in 1946
+  description: Arbol de la Esperanza, Mantente Firme (Tree of Hope, Remain Strong) by Frida Kahlo, created in 1946.
 ---
 
 ## 中文

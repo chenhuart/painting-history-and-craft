@@ -88,12 +88,44 @@ note: '瓦西里·康定斯基 1913 年的布面油画，200.5 × 302 厘米，�
 
   康定斯基把绘画比作音乐：不是描述世界，而是直接作用于感情。在抽象艺术的历史里，《构成第七号》常被当作第一张“纯音乐”的画。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《构成第七号》，作者或署名为瓦西里·康定斯基，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 构成第七号 (the attributed maker, c. 1913) is a painting work from Europe, placed within Abstract art / Der Blaue
-  Reiter and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 构成第七号 (the attributed maker, 1913) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Wassily Kandinsky’s 1913 oil on canvas, 200.5 × 302 cm, entitled Composition No. 7, Tretyakov Gallery, Moscow,
+  public domain.
+
+  "Composition No. 7" is the pinnacle of Kandinsky''s abstract painting. There are no identifiable objects in the painting,
+  just huge blocks of color, arcs, black lines and dense rotating brushstrokes; the center is like an explosion, and the edges
+  are like fragments being attracted in. Colors collide; red, blue, yellow and green argue and reconcile in the same space.
+
+  When looking at this painting, first look for the center: the middle of the painting is the area with the'
+why_here_zh: 《构成第七号》（瓦西里·康定斯基，1913）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 构成第七号 (瓦西里·康定斯基, 1913) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：构成第七号，瓦西里·康定斯基
+- 年代/地区：1913，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 构成第七号 — 瓦西里·康定斯基'
+- 'Date/region: 1913 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AComposition_VII_-_Wassily_Kandinsky%2C_GAC.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1913, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《构成第七号》](https://paint20c.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg)
@@ -108,6 +140,7 @@ why_here_en: In the Europe sequence, 构成第七号 (the attributed maker, 1913
 
 ## English
 
-构成第七号 (the attributed maker, c. 1913) is a painting work from Europe, placed within Abstract art / Der Blaue Reiter and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 构成第七号 (the attributed maker, 1913) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Wassily Kandinsky’s 1913 oil on canvas, 200.5 × 302 cm, entitled Composition No. 7, Tretyakov Gallery, Moscow, public domain.
+"Composition No. 7" is the pinnacle of Kandinsky's abstract painting. There are no identifiable objects in the painting, just huge blocks of color, arcs, black lines and dense rotating brushstrokes; the center is like an explosion, and the edges are like fragments being attracted in. Colors collide; red, blue, yellow and green argue and reconcile in the same space.
+When looking at this painting, first look for the center: the middle of the painting is the area with the densest brushstrokes and the strongest colors, like an ongoing conflict; then look at the edges: the lines radiate in all directions, bringing the line of sight back to the center. Kandinsky made dozens of studies for this painting, painting both apocalypse and rebirth into one canvas.
+Kandinsky compared painting to music: it does not describe the world, but directly affects emotions. In the history of abstract art, "Composition No. 7" is often regarded as the first "pure music" painting.

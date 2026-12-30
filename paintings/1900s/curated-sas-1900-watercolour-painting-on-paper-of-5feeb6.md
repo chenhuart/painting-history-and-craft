@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Company School
+  date_original: 19thC(early)
+  source_year: null
+  license: Public domain
+  object_name: Watercolour painting on paper of Gaṅgā, the personification of the sacred river Ganges
+  description: Gaṅgā, the personification of the sacred river Ganges. She is shown seated on a lotus flower which rests on
+    the back of a makara (mythical aquatic creature). The makara floats on a river, on the far banks of which can be seen
+    trees and hill
 ---
 
 ## 中文

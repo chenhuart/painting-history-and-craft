@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 乔瓦尼·弗朗切斯科·巴尔比耶里（人称“瓜尔奇诺”）创作了《逃往埃及途中的歇息》，这是一幅圆形画，在十六、十七世纪很少使用这种圆形画布。
-description_en: Giovanni Francesco Barbieri (called il Guercino) created Rest on the Flight to Egypt as a tondo, a circular canvas rarely used in the sixteenth and seventeenth centuries except in
-note: |-
-  一幅巴洛克早期的圆形油画：《逃往埃及途中歇息》，直径六八点.五厘米，装框后九五点.九×九六点.六厘米。记录署名 Guercino（乔瓦尼·弗朗切斯科·巴尔比耶里），年代标为 1624 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
-  
+description_en: 'An early Baroque round oil painting: "Resting on the way to Egypt", 68.5 cm in diameter, 95.9 × 96.6 cm when
+  framed. Record signed Guercino (Giovanni Francesco Barbieri), dated 1624, now in the collection of the Cleveland Museum
+  of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, open under CC0.
+
+  The source description points out the rarity of the medium: this is a circular painting, and such circular canvases were
+  rarely used in the sixteenth and seventeenth centuries. The subject matter is a traditional scene outside the Gospels -
+  the Holy Family resting on their way to Egy'
+note: '一幅巴洛克早期的圆形油画：《逃往埃及途中歇息》，直径六八点.五厘米，装框后九五点.九×九六点.六厘米。记录署名 Guercino（乔瓦尼·弗朗切斯科·巴尔比耶里），年代标为 1624 年，现藏克利夫兰艺术博物馆，经 Mr. and
+  Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+
+
   源著录点出了载体的稀有：这是一幅圆形画，而十六、十七世纪很少使用这种圆形画布。题材是福音书外的一则传统场景——圣家族逃往埃及途中在途中休息，画面因此天然适合圆形：没有起点与终点，一家人围坐着，视线在圆内循环。瓜尔多（Guercino 意为「斜视眼」）是艾米利亚的画家，画面带着强烈的光与粗豪的笔触，人物常被安排在靠近观者的高度上。
-  
-  看这幅圆画先沿着圆周走一圈：找出画面里最亮的那一块，再看它把视线引回圆心没有。圆形构图的秘密是——没有边角可以躲，所有重量都得压在内圈。
-note_en: 'Giovanni Francesco Barbieri (called il Guercino) created Rest on the Flight to Egypt as a tondo, a circular canvas rarely used in the sixteenth and seventeenth centuries except in
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅圆画先沿着圆周走一圈：找出画面里最亮的那一块，再看它把视线引回圆心没有。圆形构图的秘密是——没有边角可以躲，所有重量都得压在内圈。'
+note_en: 'Giovanni Francesco Barbieri (called il Guercino) created Rest on the Flight to Egypt as a tondo, a circular canvas
+  rarely used in the sixteenth and seventeenth centuries except in
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1624，Rest on the Flight into Egypt，Guercino，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +118,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- light
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：逃往埃及途中歇息，Guercino
+- 年代/地区：1624，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Rest on the Flight into Egypt — Guercino'
+- 'Date/region: 1624 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1967.123
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《逃往埃及途中歇息》（Guercino，1624）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Rest on the Flight into Egypt (Guercino, 1624) adds a oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1624, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1624，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![逃往埃及途中歇息，油画，1624](https://pre19century.chenhua.net/paintings/1620s/rest-on-the-flight-into-egypt-1624-722b6fd9.jpg)
@@ -117,3 +157,9 @@ audit:
 源著录点出了载体的稀有：这是一幅圆形画，而十六、十七世纪很少使用这种圆形画布。题材是福音书外的一则传统场景——圣家族逃往埃及途中在途中休息，画面因此天然适合圆形：没有起点与终点，一家人围坐着，视线在圆内循环。瓜尔多（Guercino 意为「斜视眼」）是艾米利亚的画家，画面带着强烈的光与粗豪的笔触，人物常被安排在靠近观者的高度上。
 
 看这幅圆画先沿着圆周走一圈：找出画面里最亮的那一块，再看它把视线引回圆心没有。圆形构图的秘密是——没有边角可以躲，所有重量都得压在内圈。
+
+## English
+
+An early Baroque round oil painting: "Resting on the way to Egypt", 68.5 cm in diameter, 95.9 × 96.6 cm when framed. Record signed Guercino (Giovanni Francesco Barbieri), dated 1624, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, open under CC0.
+The source description points out the rarity of the medium: this is a circular painting, and such circular canvases were rarely used in the sixteenth and seventeenth centuries. The subject matter is a traditional scene outside the Gospels - the Holy Family resting on their way to Egypt. Therefore, the picture is naturally suitable for the circle: there is no starting point and end point, the family is sitting around, and the line of sight circulates within the circle. Guercino (Guercino means "squinting eye") is an Emilia painter. His paintings are full of strong light and bold brushstrokes, and the characters are often arranged at a height close to the viewer.
+To look at this circle painting, first walk around the circle: find the brightest part in the picture, and then see if it leads the eye back to the center of the circle. The secret of a circular composition is – there are no corners to hide in, all the weight has to be placed on the inner circle.

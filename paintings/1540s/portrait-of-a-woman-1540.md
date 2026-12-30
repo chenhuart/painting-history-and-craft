@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 科尔内耶·德·里昂（Corneille de Lyon）曾为法国宫廷和富商创作肖像。
-description_en: Corneille de Lyon worked both for the French court and wealthy merchants.
-note: |-
-  一幅约 1540 年的木板油画：《妇女肖像》。画心 16.5×14.8 厘米——不足掌心大小（含框 39×26 厘米），记录署名科尔内耶·德·里昂（Corneille de Lyon），现藏克利夫兰艺术博物馆，经 Grace Rainey Rogers 纪念其父 William J. Rainey 的捐赠入藏，CC0 开放。
-  
+description_en: 'An oil on wood panel from about 1540: Portrait of a Woman. The center of the painting is 16.5 × 14.8 cm -
+  less than the size of the palm of your hand (framed 39 × 26 cm), signed by Corneille de Lyon, now in the collection of the
+  Cleveland Museum of Art, acquired through a donation from Grace Rainey Rogers in memory of her father, William J. Rainey,
+  open to CC0.
+
+  Source Note: Corneille de Lyon once created portraits for the French court and wealthy businessmen. His miniature portraits
+  are a unique category in France in the 16th century: the face is carved with extremely fine brushstrokes on a wo'
+note: '一幅约 1540 年的木板油画：《妇女肖像》。画心 16.5×14.8 厘米——不足掌心大小（含框 39×26 厘米），记录署名科尔内耶·德·里昂（Corneille de Lyon），现藏克利夫兰艺术博物馆，经 Grace Rainey
+  Rogers 纪念其父 William J. Rainey 的捐赠入藏，CC0 开放。
+
+
   源注著录：科尔内耶·德·里昂曾为法国宫廷和富商创作肖像。他的微型肖像（miniature portrait）是十六世纪法国的独特品类：木板底上以极细的笔触刻画面部，尺寸常不足十厘米，可随身佩戴或置于案头——「可以拿在手里的肖像」先要解决颜料与底板的细度，再以灰绿的底色统一调子。为宫廷与富商画小像，等于为权力与财富做「随身纪念物」。
-  
-  看这幅画先凑近找眼睛：十厘米里的目光全靠三五笔摆好，多看一遍就多一分像；再看底色——里昂的灰绿调子是他的签名，脸再小也罩着同一层空气。
+
+
+  看这幅画先凑近找眼睛：十厘米里的目光全靠三五笔摆好，多看一遍就多一分像；再看底色——里昂的灰绿调子是他的签名，脸再小也罩着同一层空气。'
 note_en: 'Corneille de Lyon worked both for the French court and wealthy merchants.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1540，Portrait of a Woman，Corneille de Lyon，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1394
   height: 1600
   sha256: 1490adac6b0f65d63b5c661a1d8eb44d77d944acc24c239f582603fa6c60d78f
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：妇女肖像，Corneille de Lyon
+- 年代/地区：c. 1540，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Woman — Corneille de Lyon'
+- 'Date/region: c. 1540 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1942.48
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《妇女肖像》（Corneille de Lyon，c. 1540）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman (Corneille de Lyon, c. 1540) adds a oil on wood sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1540, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![妇女肖像，木板油画，c. 1540](https://pre19century.chenhua.net/paintings/1540s/portrait-of-a-woman-1540-f038381c.jpg)
@@ -127,3 +166,9 @@ images:
 源注著录：科尔内耶·德·里昂曾为法国宫廷和富商创作肖像。他的微型肖像（miniature portrait）是十六世纪法国的独特品类：木板底上以极细的笔触刻画面部，尺寸常不足十厘米，可随身佩戴或置于案头——「可以拿在手里的肖像」先要解决颜料与底板的细度，再以灰绿的底色统一调子。为宫廷与富商画小像，等于为权力与财富做「随身纪念物」。
 
 看这幅画先凑近找眼睛：十厘米里的目光全靠三五笔摆好，多看一遍就多一分像；再看底色——里昂的灰绿调子是他的签名，脸再小也罩着同一层空气。
+
+## English
+
+An oil on wood panel from about 1540: Portrait of a Woman. The center of the painting is 16.5 × 14.8 cm - less than the size of the palm of your hand (framed 39 × 26 cm), signed by Corneille de Lyon, now in the collection of the Cleveland Museum of Art, acquired through a donation from Grace Rainey Rogers in memory of her father, William J. Rainey, open to CC0.
+Source Note: Corneille de Lyon once created portraits for the French court and wealthy businessmen. His miniature portraits are a unique category in France in the 16th century: the face is carved with extremely fine brushstrokes on a wooden base, often less than ten centimeters in size, and can be worn with you or placed on a desk - a "portrait that can be held in your hand" must first solve the fineness of the paint and the base, and then unify the tone with a gray-green background. Painting small portraits for the court and wealthy businessmen is tantamount to making "portable souvenirs" of power and wealth.
+When looking at this painting, first look closely for the eyes: the gaze within ten centimeters is determined by three or five strokes, and the more you look at it, the more similar it will be; look at the background color again - Lyon's gray and green tones are his signature, and the same layer of air covers the face no matter how small it is.

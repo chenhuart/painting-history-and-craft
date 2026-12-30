@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Abdallah al-Sayrafi (attribution)
+  date_original: First half of the 14th century
+  source_year: null
+  license: Public domain
+  object_name: Double-Page of the Qur'an manuscript attributed to Abdallah al-Sayrafi (TIEM 487, ff.201b - 202a)
+  description: Double-Page of the Qur'an manuscript attributed to Abdallah al-Sayrafi (d. after 1345-46). Probably Iraq, Ilkhanate,
+    first half of the 14th century. Museum of Turkish and Islamic Arts 487, ff.201b - 202a
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Immanuel Giel
+  date_original: '2006-11-08 10:57:45'
+  source_year: 2006
+  license: Public domain
+  object_name: Qingming shanghe tu 10
+  description: 'part of the Qingming Scroll (清明上河圖 Qīngmíng shàng hé tú) by the Song-Dynasty Chinese painter Zhang Zeduan
+    (張擇端; Simplified Chinese: 张择端; Hanyu Pinyin: Zhāng Zéduān)'
 ---
 
 ## 中文

@@ -143,6 +143,17 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: George Lodge
+  date_original: 21 July 2017, 12:19:33 (UTC)
+  source_year: 2017
+  license: CC BY 3.0
+  object_name: Tomb Of Nebamun Painting 1
+  description: '500px provided description: Tomb Of Nebamun Painting 1 [#people ,#religion ,#old ,#woman ,#adult ,#man ,#art
+    ,#wall ,#ancient ,#illustration ,#text ,#paper ,#print ,#fresco ,#aura ,#mosaic ,#painting ,#mural ,#egyptian ,#manuscript
+    ,#Gothic'
 ---
 
 ## 中文

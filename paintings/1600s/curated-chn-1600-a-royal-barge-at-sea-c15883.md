@@ -139,6 +139,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 16 th century or 17 th century
+  source_year: null
+  license: CC0
+  object_name: A Royal Barge at Sea
+  description: Ming or Qing Dynasty historical painting, 16th or 17th century, album leaf
 ---
 
 ## 中文

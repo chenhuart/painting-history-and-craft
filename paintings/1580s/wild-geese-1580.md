@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在日本，鹅的形象通常以水墨画的形式出现，始于13世纪。后来，它们出现在插图手卷的色彩斑斓的山水画中。
-description_en: Depictions of geese usually appear as ink paintings in Japan during the 1200s. They later show up in the colorful landscapes of illustrated handscrolls.
-note: |-
-  一幅约十六世纪末至十七世纪初的纸本水墨屏风：《野雁》，六曲屏风一对，通幅 170.2×371.8 厘米。记录署名狩野山楽（Kano Sanraku）——桃山时代狩野派画家；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
-  
+description_en: 'An ink-on-paper screen from the late 16th to early 17th century: "Wild Geese", a pair of six-curved screens,
+  with a total width of 170.2 × 371.8 cm. Recorded signed as Kano Sanraku - a Kano school painter of the Momoyama period;
+  now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Foundation, and open under CC0.
+
+  Source Note: In Japan, images of geese often appear in ink paintings, beginning in the 13th century. Later, they appeared
+  in colorful landscape paintings illustrated on hand scrolls. The theme of wild geese and geese is often associated with
+  letters, s'
+note: '一幅约十六世纪末至十七世纪初的纸本水墨屏风：《野雁》，六曲屏风一对，通幅 170.2×371.8 厘米。记录署名狩野山楽（Kano Sanraku）——桃山时代狩野派画家；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna
+  Jr. 基金入藏，以 CC0 开放。
+
+
   源注著录：在日本，鹅的形象通常以水墨画的形式出现，始于 13 世纪。后来，它们出现在插图手卷的色彩斑斓的山水画中。雁与鹅的题材在东亚绘画里常与书信、季节与隐逸相关——雁南飞北归，是时间的信使；狩野派在桃山时代以金碧山水与屏风著称，此件以水墨处理巨幅屏风，是狩野派传统里的墨戏。雁与鹅的题材在日本绘画里从水墨走向设色，这对手屏风正处在过渡中。
-  
-  看这对屏风先找雁：雁群的排列就是画面的节奏。再看金底与墨的对比——桃山屏风常以金箔为地，水墨雁群浮在金上，季节与光感同时成立。
-note_en: 'Depictions of geese usually appear as ink paintings in Japan during the 1200s. They later show up in the colorful landscapes of illustrated handscrolls.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  看这对屏风先找雁：雁群的排列就是画面的节奏。再看金底与墨的对比——桃山屏风常以金箔为地，水墨雁群浮在金上，季节与光感同时成立。'
+note_en: 'Depictions of geese usually appear as ink paintings in Japan during the 1200s. They later show up in the colorful
+  landscapes of illustrated handscrolls.
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: late 1500s-early 1600s，Wild Geese，狩野山楽，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 729
   sha256: a6c2bedf04646ec89803ed23935853b52f67cac8afc5ddf0c399ec0bfd84e456
+story_routes:
+- baroque-global
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：野雁，狩野山楽
+- 年代/地区：late 1500s-early 1600s，东亚
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Wild Geese — Kano Sanraku'
+- 'Date/region: late 1500s-early 1600s — 东亚'
+- 'Medium/source: pair of six-fold screens; — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1987.9
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《野雁》（狩野山楽，late 1500s-early 1600s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wild Geese (Kano Sanraku, late 1500s-early 1600s) adds a pair of six-fold screens; ink  sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a pair of six-fold screens; ink on paper sample to the 东亚 sequence, dated late 1500s-early 1600s, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1500s-early 1600s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![野雁，纸本水墨，late 1500s-early 1600s](https://pre19century.chenhua.net/paintings/1580s/wild-geese-1580-e143e869.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录：在日本，鹅的形象通常以水墨画的形式出现，始于 13 世纪。后来，它们出现在插图手卷的色彩斑斓的山水画中。雁与鹅的题材在东亚绘画里常与书信、季节与隐逸相关——雁南飞北归，是时间的信使；狩野派在桃山时代以金碧山水与屏风著称，此件以水墨处理巨幅屏风，是狩野派传统里的墨戏。雁与鹅的题材在日本绘画里从水墨走向设色，这对手屏风正处在过渡中。
 
 看这对屏风先找雁：雁群的排列就是画面的节奏。再看金底与墨的对比——桃山屏风常以金箔为地，水墨雁群浮在金上，季节与光感同时成立。
+
+## English
+
+An ink-on-paper screen from the late 16th to early 17th century: "Wild Geese", a pair of six-curved screens, with a total width of 170.2 × 371.8 cm. Recorded signed as Kano Sanraku - a Kano school painter of the Momoyama period; now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Foundation, and open under CC0.
+Source Note: In Japan, images of geese often appear in ink paintings, beginning in the 13th century. Later, they appeared in colorful landscape paintings illustrated on hand scrolls. The theme of wild geese and geese is often associated with letters, seasons and seclusion in East Asian paintings - geese flying south and returning north are messengers of time. The Kano school was famous for its magnificent landscapes and screens during the Momoyama period. This piece uses ink to process a huge screen, which is an ink play in the tradition of the Kano school. The theme of wild geese and geese has moved from ink to color in Japanese paintings, and this screen is in the process of transition.
+When looking at this pair of screens, look for the wild geese first: the arrangement of the wild geese is the rhythm of the picture. Let’s look at the contrast between gold base and ink – Momoyama screens often use gold foil as the ground, and ink geese float on the gold, creating a sense of season and light at the same time.

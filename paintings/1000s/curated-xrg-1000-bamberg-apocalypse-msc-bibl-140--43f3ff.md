@@ -150,6 +150,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'John the Apostle, scriptorium at Reichenau. Bamberg State Library, https://nbn-resolving.org/urn:nbn:de:bvb:22-dtl-0000087130
+    . Cropped and light adjusted from '
+  date_original: between circa 1000 and circa 1020 date QS:P,+1050-00-00T00:00:00Z/7,P1319,+1000-00-00T00:00:00Z/9,P1326,+1020-00-00T00:0
+  source_year: 1000
+  license: CC BY-SA 4.0
+  object_name: Bamberg Apocalypse Msc.Bibl.140 0068 31v The apocalyptic woman and the dragon miniature
+  description: Bamberg Apocalypse Msc.Bibl.140 0068 31v The apocalyptic woman and the dragon miniature Chapter 13
 ---
 
 ## 中文

@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré
+  date_original: Originally 1857
+  source_year: 1857
+  license: Public domain
+  object_name: Gustave Doré - Dante Alighieri - Inferno - Plate 9 (Canto III - Charon)
+  description: 'Gustave Doré ''s illustration to Dante''s Inferno . Plate IX: Canto III: Arrival of Charon. "And lo! towards
+    us coming in a boat / An old man, hoary with the hair of eld, / Crying: ''Woe unto you, ye souls depraved!''" (Longfellow''s
+    translation'
 ---
 
 ## 中文

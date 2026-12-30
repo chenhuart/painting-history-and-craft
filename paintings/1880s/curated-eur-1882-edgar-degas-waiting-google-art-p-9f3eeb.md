@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edgar Degas
+  date_original: '1882'
+  source_year: 1882
+  license: Public domain
+  object_name: Waiting label QS:Lit,"L'attesa" label QS:Luk,"Очікування" label QS:Lru,"Ожидание" label QS:Leo,"Atendado" label
+    QS:Lhe,"המתנה (אדגר דגה)" label QS:Lko,"기다림 (드가)
+  description: ''
 ---
 
 ## 中文

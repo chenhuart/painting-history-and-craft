@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 9318a7a3432283e388b3f9fb23a79ad614f711681e6d52aa27a3be97f5241c7d
 image_processing: long-edge-1600-q82
 image_alt_zh: 第五代祖师的第二次降临，纸本水墨，c. mid-1300s
-image_alt_en: The Second Coming of the Fifth Patriarch, section of a handscroll mounted as a hanging scroll, ink on paper, c. mid-1300s
+image_alt_en: The Second Coming of the Fifth Patriarch, section of a handscroll mounted as a hanging scroll, ink on paper,
+  c. mid-1300s
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,16 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 一个小男孩在母亲的陪同下，双手合十向一位老僧人行礼，老僧人身后站着一位年轻的侍者。
-description_en: A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant standing behind him.
-note: |-
-  一幅约十四世纪中叶的纸本水墨：一位老僧与侍者，接见一个由母亲陪同、双手合十行礼的小男孩。记录署名因陀羅，整体 117.3×56.6 厘米，画心 32.7×44.6 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+description_en: 'An ink on paper from about the mid-14th century: an old monk and his attendant receive a little boy who is
+  accompanied by his mother and salutes him with his hands clasped together. Record signed Indra, overall 117.3 × 56.6 cm,
+  center 32.7 × 44.6 cm, now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, open
+  under CC0.
+
+  The relationship between the scenes recorded in Yuanzhu is very clear: worshiping, accompanying and standing, the three
+  body postures constitute a "seeing". The narrative tradition of "The Return of the Patriarch" in the history of Zen Buddh'
+note: '一幅约十四世纪中叶的纸本水墨：一位老僧与侍者，接见一个由母亲陪同、双手合十行礼的小男孩。记录署名因陀羅，整体 117.3×56.6 厘米，画心 32.7×44.6 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund
+  购藏入馆，以 CC0 开放。
+
   源注著录的画面关系很清楚：礼拜、陪同与侍立，三种身体姿态构成一场「参见」。禅宗史上「祖师再来」的叙事传统，让这类高僧图像承担了法脉见证的功能。因陀羅是画史上少见的、带着异域音译的名字，这件作品因此在禅宗人物画之外多了一层身份悬念。
+
   看这幅画先读手势：小男孩合十的双手、老僧的坐姿、侍者的站位——三个人的身体语言构成一场无声的仪式，读图先读姿态。
-  补充：画面为老僧接见小男孩的场景，纸本水墨的人物构成主体；观看时先找人物的位置关系，再看衣纹。
-note_en: 'A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant standing behind him.
+
+  补充：画面为老僧接见小男孩的场景，纸本水墨的人物构成主体；观看时先找人物的位置关系，再看衣纹。'
+note_en: 'A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant
+  standing behind him.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. mid-1300s，The Second Coming of the Fifth Patriarch，因陀羅，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +129,37 @@ images:
   width: 838
   height: 1600
   sha256: 1aa5893eace6f754ca20e1e1f59369f0f8a25c73aa0726d8ec38f33364047f83
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：第五代祖师的第二次降临，因陀羅
+- 年代/地区：c. mid-1300s，中国
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Second Coming of the Fifth Patriarch — Yintuoluo'
+- 'Date/region: c. mid-1300s — 中国'
+- 'Medium/source: section of a handscroll m — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1967.211
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《第五代祖师的第二次降临》（因陀羅，c. mid-1300s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Second Coming of the Fifth Patriarch (Yintuoluo, c. mid-1300s) adds a section of a handscroll mounte sample
+  to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a section of a handscroll mounted as a hanging scroll, ink on paper sample to the 中国 sequence, dated c. mid-1300s,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为c. mid-1300s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![第五代祖师的第二次降临，纸本水墨，c. mid-1300s](https://pre19century.chenhua.net/paintings/1320s/the-second-coming-of-the-fifth-patriarch-1325-ec3dfc64.jpg)
@@ -127,3 +170,10 @@ images:
 
 看这幅画先读手势：小男孩合十的双手、老僧的坐姿、侍者的站位——三个人的身体语言构成一场无声的仪式，读图先读姿态。
 补充：画面为老僧接见小男孩的场景，纸本水墨的人物构成主体；观看时先找人物的位置关系，再看衣纹。
+
+## English
+
+An ink on paper from about the mid-14th century: an old monk and his attendant receive a little boy who is accompanied by his mother and salutes him with his hands clasped together. Record signed Indra, overall 117.3 × 56.6 cm, center 32.7 × 44.6 cm, now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, open under CC0.
+The relationship between the scenes recorded in Yuanzhu is very clear: worshiping, accompanying and standing, the three body postures constitute a "seeing". The narrative tradition of "The Return of the Patriarch" in the history of Zen Buddhism allows images of such eminent monks to assume the function of witnessing the lineage of the Dharma. Indra is a rare name in the history of painting with an exotic transliteration. Therefore, this work has an additional layer of identity suspense in addition to Zen figure painting.
+When looking at this painting, read the gestures first: the clasped hands of the little boy, the sitting posture of the old monk, and the stance of the waiter - the body language of the three people constitutes a silent ceremony. Read the gestures before reading the picture.
+Supplement: The picture is a scene of an old monk meeting a little boy. The characters in ink on paper form the main body. When viewing, first look for the position and relationship of the characters, and then look at the clothing lines.

@@ -95,12 +95,43 @@ note: '一幅巴洛克早期的巨型祭坛画：《下十字架》，画心四�
 
   看这幅画先退到能看清整体的距离：找出基督身体那条从右上落向左下的斜线，再看接住他的人的手臂角度。巨幅祭坛画的构图是给远处的人设计的——凑近看笔触，退远看结构，两者不能同时做到。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《下十字架》，作者或署名为彼得·保罗·鲁本斯，年代著录为1612–1614。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Descent from the Cross (the attributed maker, c. 1614) is a oil painting work from Europe, placed within
-  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1612–1614，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Descent from the Cross (the attributed maker, 1614) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A large early Baroque altarpiece: "Descending from the Cross", with a center of 421 × 311 cm, more than four
+  meters high and three meters wide. It is a large oil painting made by Rubens for the main altar of the Notre Dame Cathedral
+  in Antwerp. Dated from 1612 to 1614, it is now in the Cathedral of Our Lady in Antwerp and is in the public domain.
+
+  "Descending from the Cross" is taken from a classic moment in church art outside the gospel tradition: the body of Christ
+  is removed from the cross and received by Nicodemus and John, with the Virgin and Mary Magdalene by his side. Rubens'' triptych
+  of'
+why_here_zh: 《下十字架》（彼得·保罗·鲁本斯，1612–1614）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Descent from the Cross (彼得·保罗·鲁本斯, 1612–1614) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：下十字架，彼得·保罗·鲁本斯
+- 年代/地区：1612–1614，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Descent from the Cross — 彼得·保罗·鲁本斯'
+- 'Date/region: 1612–1614 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3APeter_Paul_Rubens_-_The_Descent_from_the_Cross_%281612%E2%80%931614%2C_Antwerp_Cathedral%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1612–1614, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1612–1614，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《下十字架》](https://pre19century.chenhua.net/paintings/1610s/rubens-descent-from-cross-1614-bedb9e27.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, The Descent from the Cross (the attributed 
 
 ## English
 
-The Descent from the Cross (the attributed maker, c. 1614) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The Descent from the Cross (the attributed maker, 1614) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A large early Baroque altarpiece: "Descending from the Cross", with a center of 421 × 311 cm, more than four meters high and three meters wide. It is a large oil painting made by Rubens for the main altar of the Notre Dame Cathedral in Antwerp. Dated from 1612 to 1614, it is now in the Cathedral of Our Lady in Antwerp and is in the public domain.
+"Descending from the Cross" is taken from a classic moment in church art outside the gospel tradition: the body of Christ is removed from the cross and received by Nicodemus and John, with the Virgin and Mary Magdalene by his side. Rubens' triptych of the main altar in the Cathedral of Our Lady in Antwerp is one of his most famous commissions. The four-meter-high picture must be designed according to the distance of the theater - the distribution of characters, momentum and light are all based on "whether it can be understood when standing in the nave." Here the painter's faith coincides with his patronage: Catholic Flanders was reaffirming its identity through religious images in the early seventeenth century, and church altarpieces were thus both objects of worship and statements of urban community.
+When looking at this painting, first step back to a distance where you can see the whole thing clearly: find the diagonal line of Christ's body that falls from the upper right to the lower left, and then look at the angle of the arm of the person catching him. The composition of a large altarpiece is designed for people from a distance—get closer to see the brushwork, step back to see the structure, but you cannot do both at the same time.

@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: Late 12th century .
+  source_year: null
+  license: Public domain
+  object_name: Buddhist Tabernacle
+  description: Buddhist tabernacle. Black lacquer over a wood core with hemp cloth covering, gold paint, cut gold leaf, ink,
+    mineral pigments, and attached metalwork. The Cleveland Museum of Art, Cleveland, Ohio, USA
 ---
 
 ## 中文

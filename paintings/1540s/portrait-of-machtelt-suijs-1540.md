@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 马尔滕·范·海姆斯克（Maerten van Heemskerck）在罗马生活了四年（1532–1536年），深受这座城市的艺术和古迹的影响。
-description_en: Maerten van Heemskerck lived in Rome for four years (1532–36) and was deeply affected by the city's art and antiquities.
-note: |-
-  一幅约 1540–1545 年的木板油画：《马赫泰尔特·苏伊斯肖像》。画心 85×74 厘米（含框 107×97 厘米），记录署名马尔滕·范·海姆斯克（Maerten van Heemskerck），现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0 开放。
-  
+description_en: 'An oil on wood panel, circa 1540–1545: Portrait of Machtelt Suys. Center 85 x 74 cm (with frame 107 x 97
+  cm), signed Maerten van Heemskerck, now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr.
+  Fund, open to CC0.
+
+  Source note: Heimske lived in Rome for four years (1532-1536) and was deeply influenced by the city''s art and monuments
+  - his portraits therefore have Italian lightness and solemnity. The characters often stand in front of dark backgrounds,
+  their clothes are mainly black cloth and fur, and their hand carvings are particularly vigorous. Dutch portraitu'
+note: '一幅约 1540–1545 年的木板油画：《马赫泰尔特·苏伊斯肖像》。画心 85×74 厘米（含框 107×97 厘米），记录署名马尔滕·范·海姆斯克（Maerten van Heemskerck），现藏克利夫兰艺术博物馆，经 Leonard
+  C. Hanna Jr. 基金入藏，CC0 开放。
+
+
   源注著录：海姆斯克在罗马生活了四年（1532–1536 年），深受这座城市艺术与古迹的影响——他的肖像因此带着意大利的明暗与庄重，人物常立于深色背景前，服饰以黑呢与毛皮为主，手部刻画尤其用力。十六世纪中叶的尼德兰肖像正处于传统与样式主义的交接点：德意志的细笔传统犹在，意大利的影响已经入场。
-  
-  看这幅画先找手：海姆斯克画手比画脸更起劲——指节、袖口与手的姿势里藏着人物「是谁」；再看背景的暗：尼德兰肖像的暗不是空，是把人从虚空里托出来——海姆斯克在罗马见过米开朗基罗与拉斐尔，这份庄重，是他把意大利的「gravitas」带回北方的证据。
+
+
+  看这幅画先找手：海姆斯克画手比画脸更起劲——指节、袖口与手的姿势里藏着人物「是谁」；再看背景的暗：尼德兰肖像的暗不是空，是把人从虚空里托出来——海姆斯克在罗马见过米开朗基罗与拉斐尔，这份庄重，是他把意大利的「gravitas」带回北方的证据。'
 note_en: 'Maerten van Heemskerck lived in Rome for four years (1532–36) and was deeply affected by the city''s art and antiquities.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1540–45，Portrait of Machtelt Suijs，Maerten van Heemskerck，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1456
   height: 1600
   sha256: be263a0eb8d10c547c7d28e748867a74c648f82ba449b79a9eb815c22aaa4f1f
+story_routes:
+- renaissance-world
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：马赫泰尔特·苏伊斯肖像，Maerten van Heemskerck
+- 年代/地区：c. 1540–45，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of Machtelt Suijs — Maerten van Heemskerck'
+- 'Date/region: c. 1540–45 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1987.136
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《马赫泰尔特·苏伊斯肖像》（Maerten van Heemskerck，c. 1540–45）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of Machtelt Suijs (Maerten van Heemskerck, c. 1540–45) adds a oil on wood sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1540–45, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540–45，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![马赫泰尔特·苏伊斯肖像，木板油画，c. 1540–45](https://pre19century.chenhua.net/paintings/1540s/portrait-of-machtelt-suijs-1540-a5133085.jpg)
@@ -127,3 +166,9 @@ images:
 源注著录：海姆斯克在罗马生活了四年（1532–1536 年），深受这座城市艺术与古迹的影响——他的肖像因此带着意大利的明暗与庄重，人物常立于深色背景前，服饰以黑呢与毛皮为主，手部刻画尤其用力。十六世纪中叶的尼德兰肖像正处于传统与样式主义的交接点：德意志的细笔传统犹在，意大利的影响已经入场。
 
 看这幅画先找手：海姆斯克画手比画脸更起劲——指节、袖口与手的姿势里藏着人物「是谁」；再看背景的暗：尼德兰肖像的暗不是空，是把人从虚空里托出来——海姆斯克在罗马见过米开朗基罗与拉斐尔，这份庄重，是他把意大利的「gravitas」带回北方的证据。
+
+## English
+
+An oil on wood panel, circa 1540–1545: Portrait of Machtelt Suys. Center 85 x 74 cm (with frame 107 x 97 cm), signed Maerten van Heemskerck, now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, open to CC0.
+Source note: Heimske lived in Rome for four years (1532-1536) and was deeply influenced by the city's art and monuments - his portraits therefore have Italian lightness and solemnity. The characters often stand in front of dark backgrounds, their clothes are mainly black cloth and fur, and their hand carvings are particularly vigorous. Dutch portraiture in the mid-16th century was at the intersection of tradition and mannerism: the German tradition of fine brushstrokes still existed, but Italian influence had already entered the scene.
+When looking at this painting, look for the hands first: Heimske painted the hands more diligently than the face - the knuckles, cuffs and hand gestures hide "who" the figure is; look at the darkness of the background: the darkness of the Netherland portrait is not empty, it lifts people out of the void - Heimske had seen Michelangelo and Raphael in Rome, and this solemnity is evidence that he brought Italian "gravitas" back to the north.

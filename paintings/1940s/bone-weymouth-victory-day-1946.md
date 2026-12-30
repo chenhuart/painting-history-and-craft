@@ -109,13 +109,47 @@ note: '缪尔黑德·博恩 1946 年的作品，用水彩、石墨、钢笔与�
 
   战争结束后的海滩人群，让“胜利”落地成具体的日常：泳装、彩旗与拥挤。在“城市与日常”的战后线索里，这张画记录的不是英雄，而是普通人重新学会松弛的那一刻。水彩、石墨、钢笔与墨水四种媒材同用，说明这张画在速写与完成稿之间的中间状态。'
 description_zh: 本页是一件收录于欧洲图像序列的水彩、石墨、钢笔与墨水文献《威茅斯湾，胜利日庆典》，作者或署名为缪尔黑德·博恩，年代著录为1946。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Weymouth Bay, Victory Day Celebrations (Muirhead Bone, c. 1946) is a watercolor, graphite, pen and ink work
-  from Europe, placed within regional visual tradition and centred on the theme of everyday life. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件水彩、石墨、钢笔与墨水样本，年代著录为1946，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) serves as a watercolor,
-  graphite, pen and  example of everyday life imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'Bowen, the official war artist of World War II, recorded the beach crowds at Weymouth Bay on the first anniversary
+  of Victory: bunting, swimsuits, crowding and relaxation.
+
+  In the "post-war" clue of "City and Everyday Life", the crowd on the beach after the war brings "victory" back to the day
+  of ordinary people.
+
+  Muirhead Bone''s 1946 watercolor, graphite, pen and ink painting, Weymouth Bay, VE Day Celebration, is in the collection
+  of the Cleveland Museum of Art, acquired with a grant from the John L. Severance Fund, and is available under CC0.
+
+  Bowen, the official war artist of World War II, rec'
+why_here_zh: 《威茅斯湾，胜利日庆典》（缪尔黑德·博恩，1946）为欧洲序列提供一件水彩、石墨、钢笔与墨水样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) adds a watercolor, graphite, pen and  sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- watercolour
+key_facts_zh:
+- 题名/署名：威茅斯湾，胜利日庆典，缪尔黑德·博恩
+- 年代/地区：1946，欧洲
+- 媒介/来源：水彩、石墨、钢笔与墨水，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Weymouth Bay, Victory Day Celebrations — Muirhead Bone'
+- 'Date/region: 1946 — 欧洲'
+- 'Medium/source: watercolor, graphite, pen — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1954.772
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a watercolor, graphite, pen and ink sample to the 欧洲 sequence, dated 1946, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件水彩、石墨、钢笔与墨水样本，年代著录为1946，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -133,6 +167,9 @@ why_here_en: In the Europe sequence, Weymouth Bay, Victory Day Celebrations (Mui
 
 ## English
 
-Weymouth Bay, Victory Day Celebrations (Muirhead Bone, c. 1946) is a watercolor, graphite, pen and ink work from Europe, placed within regional visual tradition and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) serves as a watercolor, graphite, pen and  example of everyday life imagery and a point of comparison with related works from the same region and across regions.
+Bowen, the official war artist of World War II, recorded the beach crowds at Weymouth Bay on the first anniversary of Victory: bunting, swimsuits, crowding and relaxation.
+In the "post-war" clue of "City and Everyday Life", the crowd on the beach after the war brings "victory" back to the day of ordinary people.
+Muirhead Bone's 1946 watercolor, graphite, pen and ink painting, Weymouth Bay, VE Day Celebration, is in the collection of the Cleveland Museum of Art, acquired with a grant from the John L. Severance Fund, and is available under CC0.
+Bowen, the official war artist of World War II, recorded the beach crowds at Weymouth Bay on the first anniversary of Victory: bunting, swimsuits, crowding and relaxation. Weymouth is a seaside town in Dorset. The VE Day celebration was a public event in Britain in 1946, and the beach was its most concentrated stage.
+When looking at this painting, first look for the crowd: the people on the beach are painted as colorful dots and lines, and the color blocks of swimsuits shine in the gray-blue sea; then look at the colorful flags: the diagonal lines of the flags cut the sky, like the sound of a celebration.
+The crowds on the beach after the war turned "victory" into concrete daily life: swimsuits, colorful flags and crowds. In the post-war thread of "City and Everyday Life," this painting records not the hero, but the moment when ordinary people learned to relax again. The four media of watercolor, graphite, pen and ink are used together, indicating that this painting is in an intermediate state between sketch and finished draft.

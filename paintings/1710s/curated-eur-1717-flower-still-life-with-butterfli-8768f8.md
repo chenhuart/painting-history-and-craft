@@ -142,6 +142,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hiart
+  date_original: '1717'
+  source_year: 1717
+  license: CC0
+  object_name: Flower Still Life with Butterflies and Insects by Rachel Ruysch, 1717, oil on canvas, private collection
+  description: Flower Still Life with Butterflies and Insects by Rachel Ruysch, 1717, oil on canvas, private collection
 ---
 
 ## 中文

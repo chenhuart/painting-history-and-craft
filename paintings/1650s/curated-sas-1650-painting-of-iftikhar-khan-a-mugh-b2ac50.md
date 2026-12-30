@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: ca.1650–1675
+  source_year: 1650
+  license: Public domain
+  object_name: Painting of Iftikhar Khan, a Mughal governor (subahdar) of Kashmir Subah (province) in the 1670's, ca.1650–1675
+  description: Painting of Iftikhar Khan (alt. spelt as 'Iftikar Khan'), a Mughal governor (subahdar) of Kashmir Subah (province)
+    in the 1670's (1671 to 1675 specifically), ca.1650–1675. The border of the painting contains of Perso-Arabic inscription
+    of h
 ---
 
 ## 中文

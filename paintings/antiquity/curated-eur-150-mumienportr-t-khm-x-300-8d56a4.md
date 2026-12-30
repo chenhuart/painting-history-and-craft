@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Photo: Andreas Praefcke'
+  date_original: circa 117–138 AD
+  source_year: null
+  license: Public domain
+  object_name: Mumienporträt KHM X 300
+  description: Antikensammlung, Mumienporträt Älterer Mann mit Vollbart; hadrianisch, aus Er-Rubayat (Ägypten)
 ---
 
 ## 中文

@@ -143,6 +143,17 @@ audit:
   reason: CC BY 2.5；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frederic Edwin Church
+  date_original: Taken in February 2009
+  source_year: 2009
+  license: CC BY 2.5
+  object_name: Our Flag label QS:Len,"Our Flag" label QS:Lfr,"Notre drapeau"
+  description: Our Flag Artist Church, Frederic Edwin nationality American birth-death 1826-1900 Creation date 1864 Materials
+    oil on canvas Dimensions 21 1/2 x 13 1/2 in. 26 1/2 x 19 5/8 in. (framed) Location Paine Turn of the Century American
+    Art Gallery
 ---
 
 ## 中文

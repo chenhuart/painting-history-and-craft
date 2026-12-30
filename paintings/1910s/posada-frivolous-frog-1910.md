@@ -93,12 +93,45 @@ note: '何塞·瓜达卢佩·波萨达约 1910 年的版画，题为《轻浮的
 
   波萨达把青蛙画成穿礼服的角色，是把社会讽刺藏进动物寓言。在墨西哥版画的传统里，这类作品让大众印刷品承担了漫画与童话的双重功能。'
 description_zh: 本页是一件收录于中南美图像序列的版画文献《轻浮的青蛙》，作者或署名为何塞·瓜达卢佩·波萨达，年代著录为before 1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1910 and attributed to José Guadalupe Posada, The Frivolous Frog uses print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of Mexican Printmaking, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为中南美序列补充一件版画样本，年代著录为before 1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Frivolous Frog (José Guadalupe Posada, 1910) serves as a print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Posada''s woodcut depicts the frog as a ceremonial figure; the animal, clothing, and human gestures are pressed
+  into the same black and white outline.
+
+  José Guadalupe Posadayo’s 1910 engraving entitled “The Flirty Frog” is in the collection of the Honolulu Museum of Art and
+  is available under CC0. Posada''s woodcut depicts the frog as a ceremonial figure; the animal, clothing, and human gestures
+  are pressed into the same black and white outline.
+
+  Posada is a representative of Mexican popular prints, with themes ranging from skeletons to revolution to bestiaries. In
+  "The Flirty Frog", the frog is p'
+why_here_zh: 《轻浮的青蛙》（何塞·瓜达卢佩·波萨达，before 1913）为中南美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Frivolous Frog (José Guadalupe Posada, before 1913) adds a 版画 sample to the 中南美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：轻浮的青蛙，何塞·瓜达卢佩·波萨达
+- 年代/地区：before 1913，中南美
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Frivolous Frog — José Guadalupe Posada'
+- 'Date/region: before 1913 — 中南美'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Frivolous_Frog_by_Jos%C3%A9_Guadalupe_Posada,_woodcut,_Honolulu_Museum_of_Art.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 版画 sample to the 中南美 sequence, dated before 1913, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为before 1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 波萨达的木刻把青蛙画成穿礼服的角色；动物、衣冠和人的姿态被压进同一条黑白轮廓。
@@ -113,6 +146,8 @@ why_here_en: In the transregional contexts sequence, The Frivolous Frog (José G
 
 ## English
 
-Dated around 1910 and attributed to José Guadalupe Posada, The Frivolous Frog uses print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of Mexican Printmaking, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, The Frivolous Frog (José Guadalupe Posada, 1910) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Posada's woodcut depicts the frog as a ceremonial figure; the animal, clothing, and human gestures are pressed into the same black and white outline.
+José Guadalupe Posadayo’s 1910 engraving entitled “The Flirty Frog” is in the collection of the Honolulu Museum of Art and is available under CC0. Posada's woodcut depicts the frog as a ceremonial figure; the animal, clothing, and human gestures are pressed into the same black and white outline.
+Posada is a representative of Mexican popular prints, with themes ranging from skeletons to revolution to bestiaries. In "The Flirty Frog", the frog is painted as a character wearing a dress: the frog's mouth, the lapel of the dress and the human posture are pressed into the same black and white outline, which is both fairy tale and satirical.
+When looking at this painting, first look for the outline: the entire painting is organized by thick black outer outlines, with only a few internal lines; then look at the personification: the frog's posture is like a gentleman in a social scene, and the lines of the dress are the thinnest part of the painting.
+Posada painted the frog as a character in a dress, hiding social satire in a bestiary. In the tradition of Mexican printmaking, such works allow popular print to assume the dual function of comics and fairy tales.

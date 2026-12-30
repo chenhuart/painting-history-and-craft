@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: After Rogier van der Weyden
+  date_original: 16 th century date QS:P571,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Descendimiento de la Cruz
+  description: La obra representa el momento en que el cadáver de Jesucristo fue bajado en la cruz en presencia de sus familiares
+    y discípulos, y es una copia anónima del siglo XVI del cuadro de Rogier van der Weyden conservado en el Museo del Prado
+    .
 ---
 
 ## 中文

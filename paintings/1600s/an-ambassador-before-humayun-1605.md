@@ -57,8 +57,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1600s/an-ambassador-before-humayun-1605-8ea05fa9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.320/2013.320_print.jpg
@@ -80,19 +82,29 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 印度第二任莫卧儿皇帝胡马雍是巴布尔之子、阿克巴之父，他正于户外皇家营地登基。
-description_en: Humayun, the second Mughal emperor of India, son of Babur and father of Akbar, is enthroned in an outdoor royal encampment.
-note: |-
-  一幅约 1610 年的莫卧儿细密画画页：《胡马雍面前的大使》，画心 20.9×11.7 厘米，蛋彩、墨与金施于纸上。记录署名 Miskin——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page from about 1610: The Ambassador before Humayun, center 20.9 x 11.7 cm, tempera, ink
+  and gold on paper. Record signed Miskin - Mughal court painter; now in the Cleveland Museum of Art, donated to the collection
+  by many collectors, open under CC0.
+
+  Source Note: Humayun, the second Mughal emperor of India, son of Babur and father of Akbar, was enthroning the throne outdoors
+  in the royal camp. Scenes of diplomatic envoys and imperial power are common themes in miniature paintings: the ambassador''s
+  clothing and the emperor''s ceremonial guard are in the same frame, and the ran'
+note: '一幅约 1610 年的莫卧儿细密画画页：《胡马雍面前的大使》，画心 20.9×11.7 厘米，蛋彩、墨与金施于纸上。记录署名 Miskin——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
+
+
   源注著录：印度第二任莫卧儿皇帝胡马雍是巴布尔之子、阿克巴之父，他正于户外皇家营地登基。外交使节与皇权场景是细密画的常见题材：大使的服饰与皇帝的仪仗同框，画面里的等级与礼仪由位置关系呈现。胡马雍在户外皇家营地登基的场景，让「朝廷」有了移动的背景——帐篷、地毯与队列共同构成仪式。
-  
+
+
   看这页先找等级：皇帝的位置高于大使，视觉秩序就是政治秩序。再看服饰——大使的装束是外来者的标志，也是画面的看点。
-  
-  读这页先找大使手中的贡品：外交题材里，贡品是画面的道具；再看皇帝与大使之间的空地——等级就藏在这段距离里。
-note_en: 'Humayun, the second Mughal emperor of India, son of Babur and father of Akbar, is enthroned in an outdoor royal encampment.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  读这页先找大使手中的贡品：外交题材里，贡品是画面的道具；再看皇帝与大使之间的空地——等级就藏在这段距离里。'
+note_en: 'Humayun, the second Mughal emperor of India, son of Babur and father of Akbar, is enthroned in an outdoor royal
+  encampment.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1610，An Ambassador before Humayun，Miskin，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +132,37 @@ images:
   width: 1600
   height: 1200
   sha256: cc78a92d8c29668582221b8bedaf29a2efe45bc318ef0255641891f2ce0a2965
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：胡马雍面前的大使，Miskin
+- 年代/地区：c. 1610，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: An Ambassador before Humayun — Miskin'
+- 'Date/region: c. 1610 — 南亚'
+- 'Medium/source: Gum tempera and gold on p — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.320
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《胡马雍面前的大使》（Miskin，c. 1610）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: An Ambassador before Humayun (Miskin, c. 1610) adds a Gum tempera and gold on paper sample to the 南亚 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and gold on paper sample to the 南亚 sequence, dated c. 1610, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1610，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![胡马雍面前的大使，蛋彩，c. 1610](https://pre19century.chenhua.net/paintings/1600s/an-ambassador-before-humayun-1605-8ea05fa9.jpg)
@@ -131,3 +174,10 @@ images:
 看这页先找等级：皇帝的位置高于大使，视觉秩序就是政治秩序。再看服饰——大使的装束是外来者的标志，也是画面的看点。
 
 读这页先找大使手中的贡品：外交题材里，贡品是画面的道具；再看皇帝与大使之间的空地——等级就藏在这段距离里。
+
+## English
+
+A Mughal miniature page from about 1610: The Ambassador before Humayun, center 20.9 x 11.7 cm, tempera, ink and gold on paper. Record signed Miskin - Mughal court painter; now in the Cleveland Museum of Art, donated to the collection by many collectors, open under CC0.
+Source Note: Humayun, the second Mughal emperor of India, son of Babur and father of Akbar, was enthroning the throne outdoors in the royal camp. Scenes of diplomatic envoys and imperial power are common themes in miniature paintings: the ambassador's clothing and the emperor's ceremonial guard are in the same frame, and the rank and etiquette in the picture are presented by positional relationships. The scene of Humayun's enthronement in the outdoor royal camp gave the "court" a moving backdrop - tents, carpets and processions all formed the ceremony.
+Looking at this page, first look for the hierarchy: the emperor's position is higher than that of the ambassador, and the visual order is the political order. Let's look at the clothes - the ambassador's attire is a sign of outsiderness and the highlight of the picture.
+When reading this page, first look for the tribute in the hands of the ambassador: in diplomatic themes, tributes are props in the picture; then look at the open space between the emperor and the ambassador—the hierarchy is hidden in this distance.

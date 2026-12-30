@@ -155,6 +155,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hortasing Faiemm 1806
+  date_original: '2024-04-06 12:37:19'
+  source_year: 2024
+  license: CC0
+  object_name: HK WCN 灣仔北 Wan Chai North 君悅酒店 Grand Hyatt Hotel 保利拍賣會 Poly Auction preview exhibition 中國書畫 Chinese painting
+    n calligraphy April 2024 R12S 201
+  description: HK WCN 灣仔北 Wan Chai North 君悅酒店 Grand Hyatt Hotel 保利拍賣會 Poly Auction preview exhibition 中國書畫 Chinese painting
+    n calligraphy in April 2024
 ---
 
 ## 中文

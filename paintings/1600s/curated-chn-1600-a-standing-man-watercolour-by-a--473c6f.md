@@ -141,6 +141,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2014-10-31 07:22:52'
+  source_year: 2014
+  license: CC BY 4.0
+  object_name: A standing man. Watercolour by a Chinese painter.
+  description: A standing man. Iconographic Collections
 ---
 
 ## 中文

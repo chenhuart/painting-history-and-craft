@@ -154,6 +154,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous ( Ethiopia ) Unknown author
+  date_original: late 17 th century date QS:P571,+1650-00-00T00:00:00Z/7 (Gondarine)
+  source_year: 1650
+  license: Public domain
+  object_name: Double-sided Diptych with Mary at Dabra Metmaq (Front); Saints (Back)
+  description: 'The small scale of this painting and its protective covers facilitated its use as a portable icon. The hollow
+    wooden cylinder attached to the body allowed the painting to be suspended from the owner''s neck. The practice of wearing
+    icons of '
 ---
 
 ## 中文

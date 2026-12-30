@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Planasregales
+  date_original: '2014-05-24 21:44:03'
+  source_year: 2014
+  license: CC BY-SA 3.0
+  object_name: Verge del Llibre
+  description: Llit
 ---
 
 ## 中文

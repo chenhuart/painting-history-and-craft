@@ -139,6 +139,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Diógenes el Filósofo
+  date_original: '2013-09-07 18:16:42'
+  source_year: 2013
+  license: CC0
+  object_name: Fridas
+  description: Joven Artista dibujando en la calle a Frida Kahlo
 ---
 
 ## 中文

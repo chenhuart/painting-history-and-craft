@@ -95,12 +95,43 @@ note: '一幅 1467 年的纸本设色巨轴：《庐山高图》——为老师�
 
   补充：画面为庐山高图，纸本设色的巨轴山水构成主体，为祝寿而作；观看时先找瀑布的位置，再看山体的层叠。'
 description_zh: 本页是一件收录于中国图像序列的纸本设色文献《庐山高图》，作者或署名为沈周，年代著录为1467。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1467 and attributed to the attributed maker, Lofty Mount Lu uses painting to address landscape
-  imagery in the visual culture of China. Read it as part of Ming dynasty Wu School, comparing its composition and surface
-  with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纸本设色样本，年代著录为1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Lofty Mount Lu (the attributed maker, 1467) serves as a painting example of landscape
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A giant scroll with color on paper from 1467: "The High Picture of Mount Lu" - a birthday celebration of
+  the teacher Chen Kuan on his 70th birthday. The painting is 193.8×98.1 cm, signed by Shen Zhou. It is now in the collection
+  of the National Palace Museum in Taipei and is in the public domain.
+
+  Shen Zhou (1427–1509) was the founder of the Wu School of Painting. This "High Picture of Mount Lu" was his masterpiece
+  when he was forty-one years old. It uses Wang Meng''s dense and dense texture to depict the five old peaks of Mount Lu,
+  with waterfalls falling straight down the mountain, and the com'
+why_here_zh: 《庐山高图》（沈周，1467）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Lofty Mount Lu (沈周, 1467) adds a 纸本设色 sample to the 中国 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：庐山高图，沈周
+- 年代/地区：1467，中国
+- 媒介/来源：纸本设色，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lofty Mount Lu — 沈周'
+- 'Date/region: 1467 — 中国'
+- 'Medium/source: 纸本设色 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 纸本设色 sample to the 中国 sequence, dated 1467, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1467，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《庐山高图》](https://pre19century.chenhua.net/paintings/1460s/shen-zhou-loft-mount-lu-1467-0aca33de.jpg)
@@ -114,6 +145,7 @@ why_here_en: In the China sequence, Lofty Mount Lu (the attributed maker, 1467) 
 
 ## English
 
-Dated around 1467 and attributed to the attributed maker, Lofty Mount Lu uses painting to address landscape imagery in the visual culture of China. Read it as part of Ming dynasty Wu School, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Lofty Mount Lu (the attributed maker, 1467) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A giant scroll with color on paper from 1467: "The High Picture of Mount Lu" - a birthday celebration of the teacher Chen Kuan on his 70th birthday. The painting is 193.8×98.1 cm, signed by Shen Zhou. It is now in the collection of the National Palace Museum in Taipei and is in the public domain.
+Shen Zhou (1427–1509) was the founder of the Wu School of Painting. This "High Picture of Mount Lu" was his masterpiece when he was forty-one years old. It uses Wang Meng's dense and dense texture to depict the five old peaks of Mount Lu, with waterfalls falling straight down the mountain, and the composition is full but not blocked. "Lushan Mountain is High" is taken from the ancient poetry tradition of "Lushan Mountain is high, and it is too high to be too high" - the mountain height in longevity poems is painted as the height of morality and knowledge. This scroll is one of Shen Zhou's most important works handed down from generation to generation, and is also a symbol of the establishment of Wumen School of Painting.
+When looking at this painting, first look for the waterfall: it is the only "moving line" in the whole painting, running from top to bottom, connecting the dense trees and houses all over the mountain. Let’s look at the position of the inscriptions and postscripts - Shen Zhou’s paintings often have poems occupying the upper half, and the poems and paintings explain each other. This is the complete format of literati paintings.
+Supplement: The picture is a high-altitude picture of Mount Lu, with a giant axis of landscape painted on paper as the main body, and was created for birthday celebrations; when viewing it, first look for the location of the waterfall, and then look at the cascading of the mountain.

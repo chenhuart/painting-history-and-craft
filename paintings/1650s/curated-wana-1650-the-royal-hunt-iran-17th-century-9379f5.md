@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: San Diego Museum of Art
+  date_original: 17 th century date QS:P,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: Public domain
+  object_name: The royal hunt, Iran, 17th century
+  description: 'The royal hunt, Iran, 17th century Type: Manuscript Painting Medium and Support: Opaque watercolor and gold
+    on paper Credit Line: Gift of Dr. and Mrs. Edwin Binney 3rd Accession Number: 1972.234 State/Province: Isfahan Province
+    Dimensions: '
 ---
 
 ## 中文

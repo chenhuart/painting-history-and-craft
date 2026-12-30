@@ -154,6 +154,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Élisabeth Louise Vigée Le Brun
+  date_original: 1784 date QS:P571,+1784-00-00T00:00:00Z/9
+  source_year: 1784
+  license: CC0
+  object_name: Portrait of Marie Gabrielle de Gramont, Duchesse de Caderousse
+  description: Exhibit in the Nelson-Atkins Museum of Art, Kansas City, Missouri, USA. Photography was permitted in the museum
+    without restriction; I took this photograph and release it into the public domain.
 ---
 
 ## 中文

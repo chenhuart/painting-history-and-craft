@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: GoldenArtists
+  date_original: '2023-08-05 14:50:42'
+  source_year: 2023
+  license: Public domain
+  object_name: Woman Ironing - Edgar Degas
+  description: Woman Ironing - Edgar Degas
 ---
 
 ## 中文

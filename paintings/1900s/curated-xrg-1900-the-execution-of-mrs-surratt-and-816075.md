@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gardner, Alexander, 1821-1882
+  date_original: '2025-01-25 07:36:54'
+  source_year: 2025
+  license: Public domain
+  object_name: The execution of Mrs. Surratt and the Lincoln assassination conspirators
+  description: 'Title from "War Memories" catalog.; "War Memories" catalog number: 800; "War memories, the war for the Union
+    1861-1865 : catalogue of original photographic war views : photographic history of the war for the Union." Taylor & Huntington,
+    189'
 ---
 
 ## 中文

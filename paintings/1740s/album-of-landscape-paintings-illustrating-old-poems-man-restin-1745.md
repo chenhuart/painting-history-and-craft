@@ -34,8 +34,10 @@ creator_en: Hua Yan
 creator_status: named
 movement: 清代绘画
 movement_en: Qing painting
-dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
-dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
+dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5
+  3/16 in.)'
+dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x
+  5 3/16 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 883142526d957fe7da72fc5120cc08917e3d06661244bad21705217a9e4861d9
 image_processing: long-edge-1600-q82
 image_alt_zh: 仿古诗意图册：竹下幽栖图，纸本设色，1745
-image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo, album leaf, ink and light color on paper, 1745'
+image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo, album leaf, ink and light color
+  on paper, 1745'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,16 +83,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《古诗意山水画册：竹下幽篁图》，1745年。华岩（中国，1682–约1765）。
-description_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo, 1745. Hua Yan (Chinese, 1682–c. 1765).'
-note: |-
-  一册1745年的中国纸本设色册页：《仿古诗意图册：竹下幽栖图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《古诗意山水画册：竹下幽篁图》；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
+description_en: 'An album of Chinese paper coloring from 1745: "Album of Antique Poetry: Seclusion Under the Bamboo", each
+  opening is 11.2 × 13.1 cm, and the album leaves are 15.4 × 18.5 cm when closed. Source site records: Hua Yan (Chinese, 1682-ca.
+  1765), "Ancient Poetic Landscape Painting Album: Under the Bamboo Bamboo"; acquired by the Cleveland Museum of Art through
+  the Perkins Memorial Fund, open to CC0.
+
+  The secluded place under the bamboo is a standard picture of the literati''s seclusion theme: sitting alone in a bamboo
+  forest, hiding from the world, and the origin can be traced back to the allusion of'
+note: '一册1745年的中国纸本设色册页：《仿古诗意图册：竹下幽栖图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《古诗意山水画册：竹下幽篁图》；克利夫兰艺术博物馆以 Perkins
+  纪念基金入藏，CC0 开放。
+
   竹下幽栖是文人隐逸题材的标准图式：独坐竹林、避世清居，源头可溯到《诗经》的竹与「竹林七贤」的典故。华喦此开以竹为骨架——竹在画上是「无叶不成竹」的功课，竿、枝、叶的次序错不得；人物在竹荫下小坐，画面因此有了叙事。册页以古诗意为本，此开即竹下幽栖的具体一景。画面细节以著录为准。
+
   看这开先读竹：几组竿、几丛叶、留白在哪里——竹的疏密就是画面的呼吸；再找人物坐处，竹下的小小空间是隐逸的全部布景。
-  补充：画面为竹下幽栖的士人与竹石，设色清雅；观看时先找竹的疏密，再看士人的姿态与石的皴法。
+
+  补充：画面为竹下幽栖的士人与竹石，设色清雅；观看时先找竹的疏密，再看士人的姿态与石的皴法。'
 note_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo, 1745. Hua Yan (Chinese, 1682–c. 1765).
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: '1745，Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo，華喦，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +130,37 @@ images:
   width: 1600
   height: 1368
   sha256: 06d16106ce233dfaef1be21b0866ee840b14dc57ff11bbcdba09ee71e6082013
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：仿古诗意图册：竹下幽栖图，華喦
+- 年代/地区：1745，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Album of Landscape Paintings Illustrating Old Poem — Hua Yan'
+- 'Date/region: 1745 — 中国'
+- 'Medium/source: album leaf, ink and light — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.68.5
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《仿古诗意图册：竹下幽栖图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under (Hua Yan, 1745) adds a album leaf, ink
+  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a album leaf, ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![仿古诗意图册：竹下幽栖图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-man-restin-1745-3af23206.jpg)
@@ -127,3 +171,10 @@ images:
 
 看这开先读竹：几组竿、几丛叶、留白在哪里——竹的疏密就是画面的呼吸；再找人物坐处，竹下的小小空间是隐逸的全部布景。
 补充：画面为竹下幽栖的士人与竹石，设色清雅；观看时先找竹的疏密，再看士人的姿态与石的皴法。
+
+## English
+
+An album of Chinese paper coloring from 1745: "Album of Antique Poetry: Seclusion Under the Bamboo", each opening is 11.2 × 13.1 cm, and the album leaves are 15.4 × 18.5 cm when closed. Source site records: Hua Yan (Chinese, 1682-ca. 1765), "Ancient Poetic Landscape Painting Album: Under the Bamboo Bamboo"; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
+The secluded place under the bamboo is a standard picture of the literati's seclusion theme: sitting alone in a bamboo forest, hiding from the world, and the origin can be traced back to the allusion of bamboo and the "Seven Sages of the Bamboo Grove" in the Book of Songs. This painting of Hua Yan uses bamboo as the skeleton - bamboo is a lesson in painting that "no bamboo can be made without leaves". The order of poles, branches and leaves cannot be wrong; the characters sit under the shade of bamboo, and the painting has a narrative. The pages of the album are based on ancient poetry, and this opening is a specific scene of a quiet place under the bamboo. Picture details are subject to description.
+Let’s read about bamboo first: several groups of poles, several clusters of leaves, and where is the blank space - the density of bamboo is the breath of the picture; then find the place where the characters sit, the small space under the bamboo is the entire setting for seclusion.
+Supplement: The picture shows a scholar and a bamboo stone residing under a bamboo, with elegant colors. When viewing, first look for the density of the bamboo, and then look at the posture of the scholar and the texture of the stone.

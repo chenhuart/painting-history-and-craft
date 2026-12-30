@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Heretiq
+  date_original: 7 August 2005 (according to Exif data)
+  source_year: 2005
+  license: CC BY-SA 3.0
+  object_name: Umayyad Mosque-Mosaics south
+  description: 'Damascus , Syria - Umayyad Mosque : golden mosaics at the central part of the southern side of the courtyard.'
 ---
 
 ## 中文

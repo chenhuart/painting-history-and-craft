@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《竹溪试浴》，1127–1279年。马远（中国，约1150年—1255年后）。挂轴；绢本水墨浅设色；整体尺寸：61 x 37厘米（24 x 14 9
-description_en: 'Bamboo and Ducks by a Rushing Stream (竹溪試浴), 1127–1279. Ma Yuan (Chinese, c. 1150–after 1255). Hanging scroll; ink and light color on silk; overall: 61 x 37 cm (24 x 14 9/16 in.).'
-note: |-
-  一幅约作于十三世纪的绢本水墨浅设色挂轴：《竹溪试浴》——竹、溪、鸭与浴者构成一段夏日溪景。整体61×37厘米。记录署名馬遠——南宋画院待诏，李唐之后，与夏圭并称「马夏」，山水「偏角半边」人称「马一角」。现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
+description_en: 'A hanging scroll with ink and light color on silk painted around the 13th century: "Testing Bath in Bamboo
+  Stream" - bamboos, streams, ducks and bathers form a summer stream scene. Overall 61 x 37 cm. The record is signed by Ma
+  Yuan - the Painting Academy of the Southern Song Dynasty was waiting for an edict. After Li and Tang Dynasties, he and Xia
+  Gui were called "Ma Xia", and the "half angle" of the landscape was called "Ma Yijiao". Currently in the collection of the
+  Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
+
+  The landscape of the courtyard in'
+note: '一幅约作于十三世纪的绢本水墨浅设色挂轴：《竹溪试浴》——竹、溪、鸭与浴者构成一段夏日溪景。整体61×37厘米。记录署名馬遠——南宋画院待诏，李唐之后，与夏圭并称「马夏」，山水「偏角半边」人称「马一角」。现藏克利夫兰艺术博物馆，经
+  J. H. Wade 基金购藏，以 CC0 开放。
+
+
   南宋院体山水一变北宋全景：取景半边、边角之景成为时代趣味，马远更以「一角」名世。此幅以竹溪为题，竹为岁寒三友之一，写君子之节；鸭戏水中、人物试浴，把山水小景拉回人间烟火。水墨浅设色的「浅」，是南宋院体用色克制而气韵足的表征。CC0 使挂轴可自由下载。
-  
-  看这幅画，先找竹的枝节——马远写竹，用笔如写书法，节节分明；再看水与鸭的动势，竹静水动，一角半边之间，南宋的「小」里藏着整条溪。
-note_en: 'Bamboo and Ducks by a Rushing Stream (竹溪試浴), 1127–1279. Ma Yuan (Chinese, c. 1150–after 1255). Hanging scroll; ink and light color on silk; overall: 61 x 37 cm (24 x 14 9/16 in.).
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  看这幅画，先找竹的枝节——马远写竹，用笔如写书法，节节分明；再看水与鸭的动势，竹静水动，一角半边之间，南宋的「小」里藏着整条溪。'
+note_en: 'Bamboo and Ducks by a Rushing Stream (竹溪試浴), 1127–1279. Ma Yuan (Chinese, c. 1150–after 1255). Hanging scroll; ink
+  and light color on silk; overall: 61 x 37 cm (24 x 14 9/16 in.).
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1127–1279，Bamboo and Ducks by a Rushing Stream，馬遠，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1150
   height: 1600
   sha256: a4dcb3cd25933dbf3d68419b112cc1eef5637c5244e37058cdce65bdd7a523f1
+story_routes:
+- children-mothers-family
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：湍流旁的竹子和鸭子，馬遠
+- 年代/地区：1127–1279，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Bamboo and Ducks by a Rushing Stream — Ma Yuan'
+- 'Date/region: 1127–1279 — 中国'
+- 'Medium/source: hanging scroll; ink and l — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1967.145
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《湍流旁的竹子和鸭子》（馬遠，1127–1279）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Bamboo and Ducks by a Rushing Stream (Ma Yuan, 1127–1279) adds a hanging scroll; ink and light  sample to the
+  中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink and light color on silk sample to the 中国 sequence, dated 1127–1279, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![湍流旁的竹子和鸭子，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/bamboo-and-ducks-by-a-rushing-stream-1127-b3b1ed4f.jpg)
@@ -127,3 +168,9 @@ images:
 南宋院体山水一变北宋全景：取景半边、边角之景成为时代趣味，马远更以「一角」名世。此幅以竹溪为题，竹为岁寒三友之一，写君子之节；鸭戏水中、人物试浴，把山水小景拉回人间烟火。水墨浅设色的「浅」，是南宋院体用色克制而气韵足的表征。CC0 使挂轴可自由下载。
 
 看这幅画，先找竹的枝节——马远写竹，用笔如写书法，节节分明；再看水与鸭的动势，竹静水动，一角半边之间，南宋的「小」里藏着整条溪。
+
+## English
+
+A hanging scroll with ink and light color on silk painted around the 13th century: "Testing Bath in Bamboo Stream" - bamboos, streams, ducks and bathers form a summer stream scene. Overall 61 x 37 cm. The record is signed by Ma Yuan - the Painting Academy of the Southern Song Dynasty was waiting for an edict. After Li and Tang Dynasties, he and Xia Gui were called "Ma Xia", and the "half angle" of the landscape was called "Ma Yijiao". Currently in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
+The landscape of the courtyard in the Southern Song Dynasty changed into the panoramic view of the Northern Song Dynasty: half and corner scenes became the interest of the times, and Ma Yuan became famous for his "corner". This painting takes Zhuxi as its theme. Bamboo is one of the three friends of Suihan. It depicts the integrity of a gentleman; ducks play in the water and figures take a bath, bringing the small landscape back to the fireworks of the human world. The "lightness" of the light colors of ink and wash is a symbol of the restraint and charm of the colors used in the courtyard style of the Southern Song Dynasty. CC0 makes hanging scrolls freely downloadable.
+When looking at this painting, first look for the branches of the bamboo - Ma Yuan writes about bamboo, using his pen as if writing calligraphy, with distinct branches; then look at the movement of water and ducks, the bamboo is still and the water is moving. Between a corner and a half, the "small" in the Southern Song Dynasty hides the entire stream.

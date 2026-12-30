@@ -139,6 +139,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dawson45
+  date_original: '2026-06-13 05:52:41'
+  source_year: 2026
+  license: CC0
+  object_name: Luggage Loading
+  description: Workers loading luggage into airplane at Chicago O'Hare airport.
 ---
 
 ## 中文

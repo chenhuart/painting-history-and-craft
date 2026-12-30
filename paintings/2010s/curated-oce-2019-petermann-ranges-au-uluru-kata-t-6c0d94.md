@@ -142,6 +142,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 28 October 2019, 15:46
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Petermann Ranges (AU), Uluru-Kata Tjuta National Park, Uluru -- 2019 -- 3602-6
+  description: Uluru (Ayers Rock) in Uluṟu-Kata Tjuṯa National Park at sunset, Petermann Ranges , Northern Territory , Australia
+    The photograph was taken at the Uluru Coach Sunset Viewing Area .
 ---
 
 ## 中文

@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Company School
+  date_original: 19thC(early)
+  source_year: null
+  license: Public domain
+  object_name: Watercolour painting on paper of Indradyumna seated in a carriage
+  description: Indradyumna seated in a carriage. He is shown with a golden crown on his head and seated with one knee raised
+    on the back of an ornate carriage, decorated with tassels and gold. He holds a string of beads in his right hand and rests
+    his lef
 ---
 
 ## 中文

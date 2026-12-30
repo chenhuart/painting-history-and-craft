@@ -147,6 +147,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: Heian period, 794-1185
+  source_year: 1185
+  license: Public domain
+  object_name: Painting of the Paradise of Amida Buddha (Sukhavati), Unknown Author, Heian period, 794-1185
+  description: Scroll painting of Sukhavati, the Pure Land of Buddha Amitabha (Amida Butsu). Unknown author.
 ---
 
 ## 中文

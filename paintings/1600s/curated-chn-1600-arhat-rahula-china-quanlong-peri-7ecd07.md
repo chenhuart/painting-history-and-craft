@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rubin Museum of Art
+  date_original: '2014-03-14 15:38:15'
+  source_year: 2014
+  license: Public domain
+  object_name: Arhat Rahula China; Quanlong period (1736 - 1795)
+  description: Arhat Rahula China; Quanlong period (1736 - 1795)
 ---
 
 ## 中文

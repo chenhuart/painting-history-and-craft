@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raden Saleh
+  date_original: probably between 1845 and 1850 date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1845-00-00T00:00:00Z/9,P1326,+1850-00-00T00:0
+  source_year: 1845
+  license: Public domain
+  object_name: A roebuck label QS:Len,"A roebuck"
+  description: ''
 ---
 
 ## 中文

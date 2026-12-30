@@ -49,15 +49,23 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 后印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/2/29/Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 塞尚 1893–1894 年的油画，65.4 × 81.6 厘米，盖蒂博物馆藏。绿色陶罐、藤编酒瓶、蓝白瓷糖罐和一盘苹果挤在蓝印花桌布上；白布堆起，像一片折起来的地形。
-description_en: Cézanne's 1893–94 oil, 65.4 × 81.6 cm, J. Paul Getty Museum. A green jar, wicker-wrapped bottles, a blue-and-white sugar bowl and a plate of apples crowd a printed blue cloth; white linen piles up like folded terrain.
+description_en: 'The apples did not roll, the jar did not fall; the edge of the table was not visible at all, and the white
+  cloth supported a terrain on its own. Cézanne replaced the stability seen with one eye with the instability seen with two
+  eyes at the same time.
+
+  Oil on canvas by Cézanne 1893-1894, 65.4 × 81.6 cm, Getty Museum, Los Angeles, public domain. Green clay pots, rattan wine
+  bottles, blue and white porcelain sugar bowls and a plate of apples are crowded on the blue printed tablecloth; the white
+  cloth is piled up like a folded terrain.
+
+  Cézanne''s still lifes never pursue a complete table setting: u'
 evidence:
   claim: 1893–94，Still Life with Apples，保罗·塞尚，盖蒂博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -74,15 +82,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  塞尚 1893 至 1894 年的油画，65.4 × 81.6 厘米，洛杉矶盖蒂博物馆藏，属公有领域。绿色陶罐、藤编酒瓶、蓝白瓷糖罐和一盘苹果挤在蓝印花桌布上；白布堆起，像一片折起来的地形。
-  
+note: '塞尚 1893 至 1894 年的油画，65.4 × 81.6 厘米，洛杉矶盖蒂博物馆藏，属公有领域。绿色陶罐、藤编酒瓶、蓝白瓷糖罐和一盘苹果挤在蓝印花桌布上；白布堆起，像一片折起来的地形。
+
+
   塞尚的静物从不追求摆台的完整：器物常被推到画面边缘，桌布没有垂下的边，果盘里的苹果永远摆不满。他要在一张静止的桌面上制造一种正在发生的感觉：物体在滑，布在堆，空间在合拢。
-  
+
+
   看这张画先找倾斜：蓝印花布上的折痕形成斜线，陶罐与酒瓶互相倚靠，没有一件东西真正稳定。再看色块：绿罐、藤黄、蓝白瓷与红苹果被并置成冷暖的对照，颜色既是描写也是结构。白布的高光与阴影层层翻起，像山脊一样起伏。
-  
-  苹果没有滚，罐子也没有倒；桌沿根本看不见，白布自己撑起了一片地形。塞尚把一只眼睛看到的稳定，换成了两只眼睛同时看到的不稳定，这是他区别于一切前人的地方。
+
+
+  苹果没有滚，罐子也没有倒；桌沿根本看不见，白布自己撑起了一片地形。塞尚把一只眼睛看到的稳定，换成了两只眼睛同时看到的不稳定，这是他区别于一切前人的地方。'
 image_sha256: 8a2cce64d5972e94fd4e03f248df63a8d6f391b423f025b06bedebfe160c7734
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：静物：苹果，保罗·塞尚
+- 年代/地区：1893–94，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Still Life with Apples — Paul Cézanne'
+- 'Date/region: 1893–94 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://www.getty.edu/art/collection/object/103QT5
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《静物：苹果》（保罗·塞尚，1893–94）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Still Life with Apples (Paul Cézanne, 1893–94) adds a Oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1893–94, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 苹果没有滚，罐子也没有倒；桌沿根本看不见，白布自己撑起了一片地形。塞尚把一只眼睛看到的稳定，换成了两只眼睛同时看到的不稳定。
@@ -94,3 +132,11 @@ image_sha256: 8a2cce64d5972e94fd4e03f248df63a8d6f391b423f025b06bedebfe160c7734
 看这张画先找倾斜：蓝印花布上的折痕形成斜线，陶罐与酒瓶互相倚靠，没有一件东西真正稳定。再看色块：绿罐、藤黄、蓝白瓷与红苹果被并置成冷暖的对照，颜色既是描写也是结构。白布的高光与阴影层层翻起，像山脊一样起伏。
 
 苹果没有滚，罐子也没有倒；桌沿根本看不见，白布自己撑起了一片地形。塞尚把一只眼睛看到的稳定，换成了两只眼睛同时看到的不稳定，这是他区别于一切前人的地方。
+
+## English
+
+The apples did not roll, the jar did not fall; the edge of the table was not visible at all, and the white cloth supported a terrain on its own. Cézanne replaced the stability seen with one eye with the instability seen with two eyes at the same time.
+Oil on canvas by Cézanne 1893-1894, 65.4 × 81.6 cm, Getty Museum, Los Angeles, public domain. Green clay pots, rattan wine bottles, blue and white porcelain sugar bowls and a plate of apples are crowded on the blue printed tablecloth; the white cloth is piled up like a folded terrain.
+Cézanne's still lifes never pursue a complete table setting: utensils are often pushed to the edge of the picture, the tablecloth has no hanging edges, and the fruit bowl is never full of apples. He wants to create a feeling of something happening on a static table: objects are sliding, cloth is stacking, and space is closing.
+When looking at this painting, first look for the tilt: the creases on the blue calico form diagonal lines, the clay pots and wine bottles lean against each other, and nothing is truly stable. Look at the color blocks again: green cans, garcinia, blue and white porcelain and red apples are juxtaposed to create a contrast between warm and cold. Color is both description and structure. The highlights and shadows of the white cloth rise and fall like mountain ridges.
+The apples did not roll, the jar did not fall; the edge of the table was not visible at all, and the white cloth supported a terrain on its own. Cézanne replaced the stability seen with one eye with the instability seen with two eyes at the same time. This is what distinguished him from all his predecessors.

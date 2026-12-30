@@ -144,6 +144,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: attributed to Kanō Ryōkei
+  date_original: Early 17th century
+  source_year: null
+  license: CC0
+  object_name: '''Maple Trees, Waterfall and Birds'', six fold screen attributed to Kanô Ryôkei'
+  description: '''Maple Trees, Waterfall and Birds'', six fold screen attributed to Kanō Ryōkei, Japanese, early 17th century,
+    ink, color and gold leaf on paper, Honolulu Museum of Art , accession 3700.1'
 ---
 
 ## 中文

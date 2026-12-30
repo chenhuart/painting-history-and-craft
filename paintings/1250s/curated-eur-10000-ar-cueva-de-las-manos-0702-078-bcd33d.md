@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Diego Tirira
+  date_original: '2015-04-20'
+  source_year: 2015
+  license: CC BY-SA 3.0
+  object_name: AR Cueva de las Manos 0702 078
+  description: Cave painting from Cueva de las Manos (cropped and colors altered from original)
 ---
 
 ## 中文

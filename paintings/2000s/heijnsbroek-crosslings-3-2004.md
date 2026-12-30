@@ -110,12 +110,44 @@ note: '丰斯·海恩斯布鲁克 2004 年的纸本水粉，54.9 × 42.5 厘米�
 
   标题里的“crosslings”指的不是图案，而是笔触之间的关系。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克把绘画还原为动作的样本：画不是画出来的，是画“出来”的。Crosslings 3 的编号说明它是系列中的一张，系列化让海恩斯布鲁克可以把同一组笔画关系反复变奏。'
 description_zh: 本页是一件收录于欧洲图像序列的纸本水粉文献《Crosslings 3（交错 3）》，作者或署名为丰斯·海恩斯布鲁克，年代著录为2004。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Crosslings 3 by Fons Heijnsbroek (c. 2004) is a gouache on paper work in the Abstract art tradition of Europe.
-  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
-  how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纸本水粉样本，年代著录为2004，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Crosslings 3 (Fons Heijnsbroek, 2004) serves as a gouache on paper example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Gouache on paper 2004. Thick brushstrokes cross, cover, and give way to the blank space. The "crosslings"
+  in the title refers not to the pattern, but to the relationship between the brushstrokes.
+
+  In the "open license" clue of "Materials and Techniques", red, blue, black and yellow strokes cross each other, like digital
+  layers being pressed back onto the paper.
+
+  Fons Hainsbrouck’s 2004 gouache on paper, 54.9 × 42.5 cm, titled Crosslings 3, self-published by the artist and available
+  under CC0. Thick brushstrokes cross, cover, and give way to the blank space. The "crosslings" in the title refers n'
+why_here_zh: 《Crosslings 3（交错 3）》（丰斯·海恩斯布鲁克，2004）为欧洲序列提供一件纸本水粉样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Crosslings 3 (Fons Heijnsbroek, 2004) adds a gouache on paper sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：Crosslings 3（交错 3），丰斯·海恩斯布鲁克
+- 年代/地区：2004，欧洲
+- 媒介/来源：纸本水粉，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Crosslings 3 — Fons Heijnsbroek'
+- 'Date/region: 2004 — 欧洲'
+- 'Medium/source: gouache on paper — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:%27Crosslings_3.%27_-_abstract_gouache_painting_on_paper%2C_made_by_Dutch_artist_Fons_Heijnsbroek_in_2004._Free_download_art_image_CC0%3B_photo_in_high_resolutions.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a gouache on paper sample to the 欧洲 sequence, dated 2004, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纸本水粉样本，年代著录为2004，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -133,6 +165,9 @@ Crosslings 是海恩斯布鲁克 2000 年代的系列：红、蓝、黑、黄的
 
 ## English
 
-Crosslings 3 by Fons Heijnsbroek (c. 2004) is a gouache on paper work in the Abstract art tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Crosslings 3 (Fons Heijnsbroek, 2004) serves as a gouache on paper example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Gouache on paper 2004. Thick brushstrokes cross, cover, and give way to the blank space. The "crosslings" in the title refers not to the pattern, but to the relationship between the brushstrokes.
+In the "open license" clue of "Materials and Techniques", red, blue, black and yellow strokes cross each other, like digital layers being pressed back onto the paper.
+Fons Hainsbrouck’s 2004 gouache on paper, 54.9 × 42.5 cm, titled Crosslings 3, self-published by the artist and available under CC0. Thick brushstrokes cross, cover, and give way to the blank space. The "crosslings" in the title refers not to the pattern, but to the relationship between the brushstrokes.
+Crosslings is Haynesbrook’s series from the 2000s: strokes of red, blue, black, and yellow cross each other like digital layers being pressed back onto the paper. In this work from 2004, thick brush strokes cross, cover, and give way to the blank space, each stroke carrying traces of the previous one.
+When looking at this painting, first look for time travel: which stroke is above which stroke determines the depth of the picture; then look at the blank space: white space is not empty, it is the breath between the strokes.
+The “crosslings” in the title refer not to patterns but to the relationships between brush strokes. In the open license thread of "Materials and Techniques", this gouache on paper is a sample of Hainesbrook's reduction of painting to action: painting is not painted, it is "made". The number of Crosslings 3 indicates that it is part of a series, and serialization allowed Haynesbrook to vary the same set of stroke relationships over and over again.

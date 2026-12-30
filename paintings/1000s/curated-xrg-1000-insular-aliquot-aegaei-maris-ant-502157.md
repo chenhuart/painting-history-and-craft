@@ -160,6 +160,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ortelius, Abraham, 1527-1598 Vrients, Jan Baptista Wierix, Jan
+  date_original: '2026-08-28 05:36:57'
+  source_year: 2026
+  license: Public domain
+  object_name: Insular. Aliquot Aegaei Maris Antiqua Descrip. Ex Conatibus geographicis Abrahami Ortelij Antverpiani. Rhenia.
+    Icaria. Euboea. Samus. Ceos. Rhodus. Chios. Cypru
+  description: 'Zoomable full resolution image available at davidrumsey.com . This image 10001.408 is a part of image group
+    10001.000 . Part of the Parergon. 10 maps on 1 plate. Koeman: "This the first edition ever printed with Italian text.
+    The heirs of A'
 ---
 
 ## 中文

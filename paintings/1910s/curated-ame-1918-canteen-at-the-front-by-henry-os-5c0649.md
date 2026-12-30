@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Henry Ossawa Tanner
+  date_original: '1918'
+  source_year: 1918
+  license: Public domain
+  object_name: Canteen at the Front, by Henry Ossawa Tanner
+  description: 'Canteen at the Front, by Henry Ossawa Tanner. From American Red Cross: "Canteen at the Front. (Shows an interior
+    of the Red Cross Canteen.) Oil on canvas 1918." https://redcrosschat.org/2016/07/21/from-the-archives-a-red-cross-artist-is-wor'
 ---
 
 ## 中文

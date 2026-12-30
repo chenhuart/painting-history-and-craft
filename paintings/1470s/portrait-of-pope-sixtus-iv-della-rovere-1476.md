@@ -79,18 +79,29 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 西班牙艺术家佩德罗·贝鲁盖特（Pedro Berruguete）在1470年代和1480年代在意大利度过了十年，其中有一段时间是在罗马度过的，他在这段时间里为教宗西斯笃四世·德拉·罗韦雷（Sixtus IV della Rovere）画了肖像。
-description_en: Spanish artist Pedro Berruguete spent a decade in Italy in the 1470s and 1480s, including a period in Rome during which he painted Pope Sixtus IV della Rovere from life.
-note: |-
-  一幅约 1476–1482 年的木板油画：《教宗西斯笃四世·德拉·罗韦雷肖像》。连同框 95.5×76 厘米，画心 70.2×51.4 厘米，记录署名佩德罗·贝鲁盖特，现藏克利夫兰艺术博物馆，经 Holden Collection 入藏，以 CC0 开放。
-  
+description_zh: 西班牙艺术家佩德罗·贝鲁盖特（Pedro Berruguete）在1470年代和1480年代在意大利度过了十年，其中有一段时间是在罗马度过的，他在这段时间里为教宗西斯笃四世·德拉·罗韦雷（Sixtus IV della
+  Rovere）画了肖像。
+description_en: 'An oil on wood panel, circa 1476–1482: Portrait of Pope Sixtus IV della Rovere. With frame 95.5 x 76 cm,
+  center 70.2 x 51.4 cm, signed Pedro Berruguete, now in the collection of the Cleveland Museum of Art, via the Holden Collection,
+  open under CC0.
+
+  The source notes the artist''s travels: Berruguete was a Spanish artist who spent ten years in Italy in the 1470s and 1480s,
+  including painting a portrait of Pope Sixtus IV in Rome. Sixtus IV (reigned 1471–1484) was a pope from the Rovere family
+  and was famous for building the Sistine Chapel and sponsoring the arts. Spanish painters painted the Pope'
+note: '一幅约 1476–1482 年的木板油画：《教宗西斯笃四世·德拉·罗韦雷肖像》。连同框 95.5×76 厘米，画心 70.2×51.4 厘米，记录署名佩德罗·贝鲁盖特，现藏克利夫兰艺术博物馆，经 Holden Collection
+  入藏，以 CC0 开放。
+
+
   源注点出画家的行旅：贝鲁盖特是西班牙艺术家，1470–1480 年代在意大利度过十年，其中在罗马为教宗西斯笃四世绘制肖像。西斯笃四世（1471–1484 在位）是罗韦雷家族出身的教宗，以兴建西斯廷礼拜堂与赞助艺术著称；西班牙画家在罗马为教宗画像，本身就是文艺复兴欧洲「人才流动」的例证——意大利是当时所有画家的「罗马」。
-  
-  看这幅肖像先找教宗的权柄符号：三重冠、权杖与手的位置——肖像的「权力语法」全在手的姿态。再看西班牙笔法与意大利目标的差异：贝鲁盖特的线条更硬，这是北欧与伊比利亚绘画给罗马的一点不同。
-note_en: 'Spanish artist Pedro Berruguete spent a decade in Italy in the 1470s and 1480s, including a period in Rome during which he painted Pope Sixtus IV della Rovere from life.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅肖像先找教宗的权柄符号：三重冠、权杖与手的位置——肖像的「权力语法」全在手的姿态。再看西班牙笔法与意大利目标的差异：贝鲁盖特的线条更硬，这是北欧与伊比利亚绘画给罗马的一点不同。'
+note_en: 'Spanish artist Pedro Berruguete spent a decade in Italy in the 1470s and 1480s, including a period in Rome during
+  which he painted Pope Sixtus IV della Rovere from life.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1476–82，Portrait of Pope Sixtus IV della Rovere，Pedro Berruguete，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1213
   height: 1600
   sha256: 1889dbf0d29a0444f101cc70fbc82a101d71941e0a4b522ee6c318800352edd9
+story_routes:
+- faith-visualized
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：教宗西斯笃四世·德拉·罗韦雷肖像，Pedro Berruguete
+- 年代/地区：c. 1476–82，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of Pope Sixtus IV della Rovere — Pedro Berruguete'
+- 'Date/region: c. 1476–82 — 欧洲'
+- 'Medium/source: oil on wood, transferred  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.815
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《教宗西斯笃四世·德拉·罗韦雷肖像》（Pedro Berruguete，c. 1476–82）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of Pope Sixtus IV della Rovere (Pedro Berruguete, c. 1476–82) adds a oil on wood, transferred to ca
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood, transferred to canvas sample to the 欧洲 sequence, dated c. 1476–82, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1476–82，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![教宗西斯笃四世·德拉·罗韦雷肖像，木板油画，c. 1476–82](https://pre19century.chenhua.net/paintings/1470s/portrait-of-pope-sixtus-iv-della-rovere-1476-4b910989.jpg)
@@ -127,3 +169,9 @@ images:
 源注点出画家的行旅：贝鲁盖特是西班牙艺术家，1470–1480 年代在意大利度过十年，其中在罗马为教宗西斯笃四世绘制肖像。西斯笃四世（1471–1484 在位）是罗韦雷家族出身的教宗，以兴建西斯廷礼拜堂与赞助艺术著称；西班牙画家在罗马为教宗画像，本身就是文艺复兴欧洲「人才流动」的例证——意大利是当时所有画家的「罗马」。
 
 看这幅肖像先找教宗的权柄符号：三重冠、权杖与手的位置——肖像的「权力语法」全在手的姿态。再看西班牙笔法与意大利目标的差异：贝鲁盖特的线条更硬，这是北欧与伊比利亚绘画给罗马的一点不同。
+
+## English
+
+An oil on wood panel, circa 1476–1482: Portrait of Pope Sixtus IV della Rovere. With frame 95.5 x 76 cm, center 70.2 x 51.4 cm, signed Pedro Berruguete, now in the collection of the Cleveland Museum of Art, via the Holden Collection, open under CC0.
+The source notes the artist's travels: Berruguete was a Spanish artist who spent ten years in Italy in the 1470s and 1480s, including painting a portrait of Pope Sixtus IV in Rome. Sixtus IV (reigned 1471–1484) was a pope from the Rovere family and was famous for building the Sistine Chapel and sponsoring the arts. Spanish painters painted the Pope in Rome, which itself is an example of the "flow of talents" in Renaissance Europe - Italy was the "Rome" of all painters at that time.
+When looking at this portrait, first look for the pope's symbols of authority: the triple crown, the scepter and the position of the hands - the "grammar of power" of the portrait is all in the gesture of the hands. Let’s look at the difference between Spanish brushwork and Italian goals: Berruguete’s lines are harder, which is a little different from Nordic and Iberian painting to Rome.

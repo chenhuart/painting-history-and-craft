@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Abolhassan Mostofi Ghaffari
+  date_original: 17 February 2017
+  source_year: 2017
+  license: Public domain
+  object_name: Miniature pasted on cardboard. “Karim Khan Zand with the Ottoman Ambassador Vehbi Effendi”. Attributed to Abu’l
+    Hasan Mustawfi Iran; 1775- Sahand Ace
+  description: 'Miniature pasted on cardboard. “Karim Khan Zand with the Ottoman Ambassador Vehbi Effendi”. Attributed to
+    Abu’l Hasan Mustawfi Iran; 1775 Leaf: 23.8 × 17.5 cm The founder of the Zand dynasty, Karim Khan (1751-1779), is portrayed
+    as a powerf'
 ---
 
 ## 中文

@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: circa 1560 date QS:P,+1560-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1560
+  license: Public domain
+  object_name: Azar Barzin killing a dragon, Safavid Qazvin, Iran, circa 1560
+  description: AZAR BARZIN KILLING A DRAGON SAFAVID QAZVIN, IRAN, CIRCA 1560 Folios from the Bahmannama, presumably interpolated
+    into a Shahnama manuscript, comprising one illustration in opaque pigments and 3 further folios of text, each with 25ll.
+    of st
 ---
 
 ## 中文

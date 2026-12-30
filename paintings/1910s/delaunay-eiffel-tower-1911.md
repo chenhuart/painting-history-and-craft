@@ -87,12 +87,45 @@ note: '罗贝尔·德劳内 1911 年的布面油画，202.6 × 138.4 厘米，�
 
   1911 年的巴黎是一个充满飞机、海报、地铁和电灯的城市。这幅画让“同时性”变成了视觉体验：你无法一次看到整座铁塔，只能同时感受到它的几个面。德劳内由此走向奥费主义。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《埃菲尔铁塔》，作者或署名为罗贝尔·德劳内，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 埃菲尔铁塔 (the attributed maker, c. 1911) is a painting work from Europe, placed within Orphism and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 埃菲尔铁塔 (the attributed maker, 1911) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Robert Delaunay''s 1911 oil on canvas, 202.6 × 138.4 cm, entitled Eiffel Tower, Guggenheim Museum, New York,
+  public domain.
+
+  Delaunay transformed the Eiffel Tower into a spinning column of color. The iron structure is broken into reddish-brown,
+  orange and grey-blue facets; clouds explode in rings and surrounding apartment buildings tilt towards the tower. He did
+  not use the monochromatic analysis of Cubism. The colors themselves created the space - the warm colors pushed forward,
+  the cold colors receded, and the iron grid loomed in it.
+
+  When looking at this painting, first look for the rings: the'
+why_here_zh: 《埃菲尔铁塔》（罗贝尔·德劳内，1911）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 埃菲尔铁塔 (罗贝尔·德劳内, 1911) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：埃菲尔铁塔，罗贝尔·德劳内
+- 年代/地区：1911，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 埃菲尔铁塔 — 罗贝尔·德劳内'
+- 'Date/region: 1911 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1911, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《埃菲尔铁塔》](https://paint20c.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg)
@@ -107,6 +140,7 @@ why_here_en: In the Europe sequence, 埃菲尔铁塔 (the attributed maker, 1911
 
 ## English
 
-埃菲尔铁塔 (the attributed maker, c. 1911) is a painting work from Europe, placed within Orphism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 埃菲尔铁塔 (the attributed maker, 1911) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Robert Delaunay's 1911 oil on canvas, 202.6 × 138.4 cm, entitled Eiffel Tower, Guggenheim Museum, New York, public domain.
+Delaunay transformed the Eiffel Tower into a spinning column of color. The iron structure is broken into reddish-brown, orange and grey-blue facets; clouds explode in rings and surrounding apartment buildings tilt towards the tower. He did not use the monochromatic analysis of Cubism. The colors themselves created the space - the warm colors pushed forward, the cold colors receded, and the iron grid loomed in it.
+When looking at this painting, first look for the rings: the clouds and the tower body are organized by concentric arcs, with red, blue, and yellow alternating on the arcs; then look at the edges: the boundaries between the tower and the sky, and the buildings and towers are gnawing at each other with colors, without a straight line.
+Paris in 1911 was a city of airplanes, posters, subways, and electric lights. This painting turns "simultaneity" into a visual experience: you cannot see the entire tower at once, you can only feel several of its sides at the same time. Delaunay thus moved towards Orphism.

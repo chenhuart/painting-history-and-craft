@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ted
+  date_original: 2013-10-16 16:45
+  source_year: 2013
+  license: CC BY-SA 2.0
+  object_name: Ethiopian Saints (10335517745)
+  description: 17th Century triptych
 ---
 
 ## 中文

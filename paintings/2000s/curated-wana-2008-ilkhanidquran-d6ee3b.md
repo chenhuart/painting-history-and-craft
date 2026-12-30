@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Danieliness
+  date_original: '2008-02-09'
+  source_year: 2008
+  license: CC BY-SA 3.0
+  object_name: IlkhanidQuran
+  description: A page of an Ilkhanid Koran, Il-Khanate (1256-1353 A.D.)
 ---
 
 ## 中文

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Palickap
+  date_original: '2022-09-30 16:44:26'
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Padova, Cappella degli Scrovegni, affrescchi (13)
+  description: Padua , Veneto, Italy. Scrovegni Chapel .
 ---
 
 ## 中文

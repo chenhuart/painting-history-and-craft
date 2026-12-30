@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pietro Lorenzetti
+  date_original: circa 1330 date QS:P571,+1330-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1330
+  license: Public domain
+  object_name: Madonna dei Tramonti label QS:Len,"Madonna dei Tramonti" label QS:Lit,"Madonna col Bambino tra i santi Francesco
+    a Giovanni Evangelista" label QS:Lml,"മഡോണ ഡീ ട
+  description: Madonna and Child
 ---
 
 ## 中文

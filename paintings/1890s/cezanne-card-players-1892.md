@@ -49,15 +49,22 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: met
 classification: 后印象主义核心作品（馆藏开放数据）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Card_Players_MET_DP231550.jpg/1280px-The_Card_Players_MET_DP231550.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Card_Players_MET_DP231550.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Card_Players_MET_DP231550.jpg/1280px-The_Card_Players_MET_DP231550.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/0/08/The_Card_Players_MET_DP231550.jpg
 image_credit: 大都会艺术博物馆，CC0
 image_credit_en: The Metropolitan Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 塞尚 1890–1892 年的油画，65.4 × 81.9 厘米，大都会艺术博物馆藏。三个男人围坐在白木桌旁打牌，另一个男人抱臂站在后面抽烟斗；桌上散着纸牌和一只陶烟斗，墙上挂着四只烟斗。
-description_en: Cézanne's 1890–92 oil, 65.4 × 81.9 cm, The Metropolitan Museum of Art. Three men sit at a white wooden table playing cards while a fourth stands behind them, arms crossed, smoking; cards and a clay pipe lie on the table, four pipes hang on the wall.
+description_en: 'The four of them didn''t talk, and the cards didn''t matter. Cézanne measured his back, shoulders, and arms
+  into geometry, and drew a game of cards into a quiet building.
+
+  Cézanne, oil on canvas 1890-1892, 65.4 × 81.9 cm, Metropolitan Museum of Art, New York, open under CC0. Three men sat around
+  the white wooden table playing cards, and another man stood behind with his arms folded and smoked a pipe; there were cards
+  and a clay pipe scattered on the table, and four pipes hung on the wall.
+
+  Cézanne painted five "Card Players" with the same theme, and this one is the smaller one. In his later years,'
 evidence:
   claim: 1890–92，The Card Players，保罗·塞尚，大都会艺术博物馆；馆藏页核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -75,15 +82,45 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、尺寸可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  塞尚 1890 至 1892 年的油画，65.4 × 81.9 厘米，纽约大都会艺术博物馆藏，以 CC0 开放。三个男人围坐在白木桌旁打牌，另一个男人抱臂站在后面抽烟斗；桌上散着纸牌和一只陶烟斗，墙上挂着四只烟斗。
-  
+note: '塞尚 1890 至 1892 年的油画，65.4 × 81.9 厘米，纽约大都会艺术博物馆藏，以 CC0 开放。三个男人围坐在白木桌旁打牌，另一个男人抱臂站在后面抽烟斗；桌上散着纸牌和一只陶烟斗，墙上挂着四只烟斗。
+
+
   塞尚画过五张同题材的《玩牌者》，这张属于其中较小的一幅。他晚年反复画普罗旺斯乡人，把农民与打牌者画成沉默的纪念碑：牌局不重要，重要的是身体、桌子与空间之间的构造关系。
-  
+
+
   看这张画先退一步看整体：白桌布是一条横贯画面的水平带，四个人的背与肩被量成近乎金字塔的稳定三角形。再看笔触：颜色一块一块砌上去，桌沿与墙面的倾斜都带着轻微的不一致，像是用眼睛直接测量过的结果。墙上的四只烟斗与桌上的陶烟斗呼应，把空间钉牢。
-  
-  四个人不说话，牌也不重要。塞尚把背、肩、手臂量成几何，把一局牌画成一座安静的建筑。这种把日常劳动画成结构的方式，直接启发了后来的立体主义。
+
+
+  四个人不说话，牌也不重要。塞尚把背、肩、手臂量成几何，把一局牌画成一座安静的建筑。这种把日常劳动画成结构的方式，直接启发了后来的立体主义。'
 image_sha256: b96140dd33b98d21e79b5734ab4e5ebdc59c63fe03824b73f68717d9d04bb820
+story_routes:
+- faith
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：玩牌者，保罗·塞尚
+- 年代/地区：1890–92，欧洲
+- 媒介/来源：油画，The Metropolitan Museum o
+key_facts_en:
+- 'Title/creator: The Card Players — Paul Cézanne'
+- 'Date/region: 1890–92 — 欧洲'
+- 'Medium/source: Oil on canvas — The Metropolitan Museum o'
+sources_extra:
+- title: The Metropolitan Museum of Art Open Access source page
+  url: https://www.metmuseum.org/art/collection/search/435868
+- title: License / rights reference
+  url: https://www.metmuseum.org/about-the-met/policies-and-documents/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《玩牌者》（保罗·塞尚，1890–92）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Card Players (Paul Cézanne, 1890–92) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1890–92, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 四个人不说话，牌也不重要。塞尚把背、肩、手臂量成几何，把一局牌画成一座安静的建筑。
@@ -95,3 +132,11 @@ image_sha256: b96140dd33b98d21e79b5734ab4e5ebdc59c63fe03824b73f68717d9d04bb820
 看这张画先退一步看整体：白桌布是一条横贯画面的水平带，四个人的背与肩被量成近乎金字塔的稳定三角形。再看笔触：颜色一块一块砌上去，桌沿与墙面的倾斜都带着轻微的不一致，像是用眼睛直接测量过的结果。墙上的四只烟斗与桌上的陶烟斗呼应，把空间钉牢。
 
 四个人不说话，牌也不重要。塞尚把背、肩、手臂量成几何，把一局牌画成一座安静的建筑。这种把日常劳动画成结构的方式，直接启发了后来的立体主义。
+
+## English
+
+The four of them didn't talk, and the cards didn't matter. Cézanne measured his back, shoulders, and arms into geometry, and drew a game of cards into a quiet building.
+Cézanne, oil on canvas 1890-1892, 65.4 × 81.9 cm, Metropolitan Museum of Art, New York, open under CC0. Three men sat around the white wooden table playing cards, and another man stood behind with his arms folded and smoked a pipe; there were cards and a clay pipe scattered on the table, and four pipes hung on the wall.
+Cézanne painted five "Card Players" with the same theme, and this one is the smaller one. In his later years, he repeatedly painted Provence villagers, painting farmers and card players as silent monuments: the card game is not important, what is important is the structural relationship between the body, the table and the space.
+When looking at this painting, first take a step back and look at the overall picture: the white tablecloth is a horizontal strip across the painting, and the backs and shoulders of the four people are measured into a stable triangle that is almost a pyramid. Look at the brushstrokes again: the colors are built up piece by piece, and the tilt of the table edge and the wall are slightly inconsistent, as if they were measured directly with the eyes. The four pipes on the wall echo the ceramic pipes on the table, nailing the space.
+The four of them didn't talk, and the cards didn't matter. Cézanne measured his back, shoulders, and arms into geometry, and drew a game of cards into a quiet building. This way of painting daily labor into structures directly inspired later Cubism.

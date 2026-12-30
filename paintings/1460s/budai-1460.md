@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 禅僧宗难悦哲被记载为京都东山的禅宗寺院的第183任住持，该寺是日本最早、最有影响力的禅宗寺院之一。
-description_en: The Zen monk Jonan Etetsu is recorded as the 183rd abbot of Tō fuku-ji temple in the eastern hills of Kyoto, one of the earliest and most influential Zen institutions in medieval J
-note: |-
-  一幅十五世纪晚期的纸本水墨：布袋和尚。源注著录：禅僧宗难悦哲被记载为京都东山禅宗寺院的第 183 任住持，该寺是日本最早、最有影响力的禅宗寺院之一。画心 51×24.8 厘米，连同轴头通高 132.1×41.7 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，以 CC0 开放。
-  
+description_en: 'A late fifteenth-century ink on paper: The Budai Monk. Source Note: Zen monk Sonan Etsutsu is recorded as
+  the 183rd abbot of Higashiyama Zen Temple in Kyoto, one of the earliest and most influential Zen temples in Japan. The center
+  of the painting is 51 × 24.8 cm, and the total height including the axis head is 132.1 × 41.7 cm. The author is unknown
+  (the source site is not listed). It is now in the collection of the Cleveland Museum of Art. It is collected by the William
+  H. Marlatt and his wife''s foundation and is open to the public under CC0.
+
+  The Budai monk is a semi-legendary image of a Zen'
+note: '一幅十五世纪晚期的纸本水墨：布袋和尚。源注著录：禅僧宗难悦哲被记载为京都东山禅宗寺院的第 183 任住持，该寺是日本最早、最有影响力的禅宗寺院之一。画心 51×24.8 厘米，连同轴头通高 132.1×41.7 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经
+  William H. Marlatt 夫妇基金入藏，以 CC0 开放。
+
+
   布袋和尚是半传奇的禅者形象：相传为五代时期的契此和尚，常携布袋乞食、大笑而坐，被奉为弥勒化身。禅宗绘画里的布袋像承担「开心地」的功能——形象本身即是法脉的幽默宣言。这件作品被系于东山禅寺的法脉语境里，说明它在日本禅林里的使用场景：寺院、方丈与茶室。
-  
-  看这幅画先找布袋和尚的笑与肚：那是全部图像记忆的入口。再看墨的浓淡——禅画以少胜多，一两笔之间，人物的性格已经站定。
-note_en: 'The Zen monk Jonan Etetsu is recorded as the 183rd abbot of Tō fuku-ji temple in the eastern hills of Kyoto, one of the earliest and most influential Zen institutions in medieval J
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这幅画先找布袋和尚的笑与肚：那是全部图像记忆的入口。再看墨的浓淡——禅画以少胜多，一两笔之间，人物的性格已经站定。'
+note_en: 'The Zen monk Jonan Etetsu is recorded as the 183rd abbot of Tō fuku-ji temple in the eastern hills of Kyoto, one
+  of the earliest and most influential Zen institutions in medieval J
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: late 1400s，Budai，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +118,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：布袋和尚，作者不详（源站未著录）
+- 年代/地区：late 1400s，东亚
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Budai — 作者不详（源站未著录）'
+- 'Date/region: late 1400s — 东亚'
+- 'Medium/source: hanging scroll; ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1988.17
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《布袋和尚》（作者不详（源站未著录），late 1400s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Budai (作者不详（源站未著录）, late 1400s) adds a hanging scroll; ink on paper sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink on paper sample to the 东亚 sequence, dated late 1400s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![布袋和尚，纸本水墨，late 1400s](https://pre19century.chenhua.net/paintings/1460s/budai-1460-09c1f0b8.jpg)
@@ -117,3 +158,9 @@ audit:
 布袋和尚是半传奇的禅者形象：相传为五代时期的契此和尚，常携布袋乞食、大笑而坐，被奉为弥勒化身。禅宗绘画里的布袋像承担「开心地」的功能——形象本身即是法脉的幽默宣言。这件作品被系于东山禅寺的法脉语境里，说明它在日本禅林里的使用场景：寺院、方丈与茶室。
 
 看这幅画先找布袋和尚的笑与肚：那是全部图像记忆的入口。再看墨的浓淡——禅画以少胜多，一两笔之间，人物的性格已经站定。
+
+## English
+
+A late fifteenth-century ink on paper: The Budai Monk. Source Note: Zen monk Sonan Etsutsu is recorded as the 183rd abbot of Higashiyama Zen Temple in Kyoto, one of the earliest and most influential Zen temples in Japan. The center of the painting is 51 × 24.8 cm, and the total height including the axis head is 132.1 × 41.7 cm. The author is unknown (the source site is not listed). It is now in the collection of the Cleveland Museum of Art. It is collected by the William H. Marlatt and his wife's foundation and is open to the public under CC0.
+The Budai monk is a semi-legendary image of a Zen monk: According to legend, he was a monk from the Five Dynasties period. He often carried a cloth bag to beg for food, laugh and sit there, and was regarded as the incarnation of Maitreya. The bag image in Zen paintings serves as a "happy place" - the image itself is a humorous statement of the Dharma. This work is tied to the context of Higashiyama Zen Temple, explaining its usage scenarios in Japanese Zen forests: temples, abbots and teahouses.
+When looking at this painting, first look for Budai Monk’s smile and belly: that is the entrance to all image memories. Look at the shade of ink again - in Zen painting, less is better than more. In one or two strokes, the character's character has been established.

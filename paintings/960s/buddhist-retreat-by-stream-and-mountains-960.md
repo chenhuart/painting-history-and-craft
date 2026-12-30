@@ -34,8 +34,10 @@ creator_en: Juran
 creator_status: named
 movement: 隋唐佛教绘画
 movement_en: Buddhist painting, Sui–Tang
-dimensions: 'Painting only: 184.5 x 56.1 cm (72 5/8 x 22 1/16 in.); Overall with knobs: 260.5 x 77.4 cm (102 9/16 x 30 1/2 in.)'
-dimensions_en: 'Painting only: 184.5 x 56.1 cm (72 5/8 x 22 1/16 in.); Overall with knobs: 260.5 x 77.4 cm (102 9/16 x 30 1/2 in.)'
+dimensions: 'Painting only: 184.5 x 56.1 cm (72 5/8 x 22 1/16 in.); Overall with knobs: 260.5 x 77.4 cm (102 9/16 x 30 1/2
+  in.)'
+dimensions_en: 'Painting only: 184.5 x 56.1 cm (72 5/8 x 22 1/16 in.); Overall with knobs: 260.5 x 77.4 cm (102 9/16 x 30
+  1/2 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +82,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 巨然僧曾在南京的南唐（937–975年）皇室任职，师从董源（活跃于930–960年代）。
-description_en: Monk Juran served the Southern Tang (937–75) imperial house in Nanjing, where he studied with Dong Yuan (active 930s–60s).
-note: |-
-  一幅约作于十世纪后期的绢本水墨立轴：溪山之间的佛教静修地（兰若）。画心184.5×56.1厘米，连同轴端整体260.5×77.4厘米。记录署名巨然——南唐旧臣、入宋僧画家，曾在南京为南唐皇室供奉，师事董源（活跃于十世纪九十年代），与董源并称「董巨」，为南方山水画派之祖。现藏克利夫兰艺术博物馆，为 Katharine Holden Thayer 捐赠，以 CC0 开放。
-  
-  巨然的山水以「头重轻轻」的矾头与长披麻皴著称，写江南土山草木茸茸；「兰若」即阿兰若，意译为寂静处，是僧侣坐禅的林泉之地。唐末五代乱世，士人与僧侣把山林当作精神庇护所，溪山兰若题材因此成为十世纪山水画的重要品类——画的是景，安顿的是心。CC0 使立轴可自由下载与研究。
-  
-  看这幅立轴，先找山头的矾头与小石——巨然标志性的圆浑山石；再顺着溪涧走一遍，静修地藏在哪个山口，画家的视线替你安排好了隐修的位置。
-note_en: 'Monk Juran served the Southern Tang (937–75) imperial house in Nanjing, where he studied with Dong Yuan (active 930s–60s).
+description_en: 'A vertical scroll of ink on silk, circa the late 10th century: a Buddhist retreat between mountains and rivers
+  (Lan Ruo). The center of the painting is 184.5 × 56.1 cm, and the entire shaft end is 260.5 × 77.4 cm. The record is signed
+  by Ju Ran - a former minister of the Southern Tang Dynasty and a monk painter who entered the Song Dynasty. He once served
+  the Southern Tang royal family in Nanjing and studied under Dong Yuan (active in the 1990s). Together with Dong Yuan, he
+  was called "Dong Ju" and was the ancestor of the Southern Landscape Painting School. Now in the collection of the Clevela'
+note: '一幅约作于十世纪后期的绢本水墨立轴：溪山之间的佛教静修地（兰若）。画心184.5×56.1厘米，连同轴端整体260.5×77.4厘米。记录署名巨然——南唐旧臣、入宋僧画家，曾在南京为南唐皇室供奉，师事董源（活跃于十世纪九十年代），与董源并称「董巨」，为南方山水画派之祖。现藏克利夫兰艺术博物馆，为
+  Katharine Holden Thayer 捐赠，以 CC0 开放。
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  巨然的山水以「头重轻轻」的矾头与长披麻皴著称，写江南土山草木茸茸；「兰若」即阿兰若，意译为寂静处，是僧侣坐禅的林泉之地。唐末五代乱世，士人与僧侣把山林当作精神庇护所，溪山兰若题材因此成为十世纪山水画的重要品类——画的是景，安顿的是心。CC0
+  使立轴可自由下载与研究。
+
+
+  看这幅立轴，先找山头的矾头与小石——巨然标志性的圆浑山石；再顺着溪涧走一遍，静修地藏在哪个山口，画家的视线替你安排好了隐修的位置。'
+note_en: 'Monk Juran served the Southern Tang (937–75) imperial house in Nanjing, where he studied with Dong Yuan (active
+  930s–60s).
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 960–85，Buddhist Retreat by Stream and Mountains，巨然，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1600
   height: 1284
   sha256: dabffbfa914586d609511830193fc1cd5a25ddd42d8bc1fe111e58e276bf5c08
+story_routes:
+- children-mothers-family
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：溪山旁的佛教静修地，巨然
+- 年代/地区：960–85，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Buddhist Retreat by Stream and Mountains — Juran'
+- 'Date/region: 960–85 — 中国'
+- 'Medium/source: Hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1959.348
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《溪山旁的佛教静修地》（巨然，960–85）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Buddhist Retreat by Stream and Mountains (Juran, 960–85) adds a Hanging scroll; ink on silk sample to the 中国
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 960–85, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为960–85，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![溪山旁的佛教静修地，绢本水墨，960–85](https://pre19century.chenhua.net/paintings/960s/buddhist-retreat-by-stream-and-mountains-960-6553f905.jpg)
@@ -127,3 +169,9 @@ images:
 巨然的山水以「头重轻轻」的矾头与长披麻皴著称，写江南土山草木茸茸；「兰若」即阿兰若，意译为寂静处，是僧侣坐禅的林泉之地。唐末五代乱世，士人与僧侣把山林当作精神庇护所，溪山兰若题材因此成为十世纪山水画的重要品类——画的是景，安顿的是心。CC0 使立轴可自由下载与研究。
 
 看这幅立轴，先找山头的矾头与小石——巨然标志性的圆浑山石；再顺着溪涧走一遍，静修地藏在哪个山口，画家的视线替你安排好了隐修的位置。
+
+## English
+
+A vertical scroll of ink on silk, circa the late 10th century: a Buddhist retreat between mountains and rivers (Lan Ruo). The center of the painting is 184.5 × 56.1 cm, and the entire shaft end is 260.5 × 77.4 cm. The record is signed by Ju Ran - a former minister of the Southern Tang Dynasty and a monk painter who entered the Song Dynasty. He once served the Southern Tang royal family in Nanjing and studied under Dong Yuan (active in the 1990s). Together with Dong Yuan, he was called "Dong Ju" and was the ancestor of the Southern Landscape Painting School. Now in the collection of the Cleveland Museum of Art, gift from Katharine Holden Thayer, open under CC0.
+Juran's landscape is famous for its "lightly heavy head" alum head and long hair covered with hemp. It describes the lush vegetation in the mountains in the south of the Yangtze River. "Lanruo" means Alanruo, which means a quiet place. It is a forest and spring place where monks sit and meditate. During the turbulent times of the late Tang Dynasty and the Five Dynasties, scholars and monks regarded mountains and forests as spiritual refuges. The theme of mountains and rivers and orchids therefore became an important category of landscape painting in the tenth century - what was painted was the scenery and what settled the heart. CC0 makes vertical axis freely downloadable and researchable.
+When looking at this vertical scroll, first look for the alum and small stones on the top of the mountain - Juran's iconic round rocks; then walk along the stream to find out which mountain pass the retreat is hidden in. The painter's vision has arranged the location for you.

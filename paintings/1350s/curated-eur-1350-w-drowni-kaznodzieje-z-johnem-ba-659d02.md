@@ -142,6 +142,16 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 28-09-2023
+  source_year: 2023
+  license: CC BY 4.0
+  object_name: Wędrowni kaznodzieje, z Johnem Ballem na czele
+  description: Ważną rolę podczas rebelii Wata Tylera odgrywali wędrowni kaznodzieje, z Johnem Ballem na czele, którzy wspierali
+    i zachęcali do walki rebeliantów. John Ball nazywany był „szalonym księdzem z Kentu” i prawdopodobnie był autorem powiedzenia,
 ---
 
 ## 中文

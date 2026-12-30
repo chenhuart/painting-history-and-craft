@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown, India, 17th Century (India)
+  date_original: (1600 - 1700)
+  source_year: 1600
+  license: Public domain
+  object_name: Sardonyx and Bloodstone Portait title QS:P1476,en:"Sardonyx and Bloodstone Portait" label QS:Len,"Sardonyx
+    and Bloodstone Portait"
+  description: ''
 ---
 
 ## 中文

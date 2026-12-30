@@ -95,12 +95,43 @@ note: '一幅巴洛克晚期的小型油画：《戴珍珠耳环的少女》，�
 
   看这幅小画先做一件事：只找那颗珍珠，再看它的反光。维米尔的珍珠被画成两三个光点——先看光点怎么排，再看它把视线引回眼睛的那条线。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《戴珍珠耳环的少女》，作者或署名为约翰内斯·维米尔，年代著录为约1665。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1665 by the attributed maker, Girl with a Pearl Earring belongs to the visual tradition of
-  Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1665，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Girl with a Pearl Earring (the attributed maker, 1665) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A small oil painting from the late Baroque period: "Girl with a Pearl Earring", 44.5 x 39 cm. This work by
+  Johannes Vermeer circa 1665 is in the public domain at the Mauritshuis, The Hague.
+
+  On the screen, which is less than half a meter long, a girl looking sideways and looking back occupies the entire space:
+  a dark blue headscarf, a yellow top, a hanging pearl, and the background is almost completely black. Only about thirty of
+  Vermeer''s works have survived, and this one has been repeatedly discussed due to its small size and soft lighting; the
+  identity of the "Girl" is uncertain, and it is c'
+why_here_zh: 《戴珍珠耳环的少女》（约翰内斯·维米尔，约1665）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Girl with a Pearl Earring (约翰内斯·维米尔, 约1665) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：戴珍珠耳环的少女，约翰内斯·维米尔
+- 年代/地区：约1665，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Girl with a Pearl Earring — 约翰内斯·维米尔'
+- 'Date/region: 约1665 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AMeisje_met_de_parel.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1665, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1665，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《戴珍珠耳环的少女》](https://pre19century.chenhua.net/paintings/1660s/vermeer-girl-pearl-earring-1665-c77be6fc.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Girl with a Pearl Earring (the attributed m
 
 ## English
 
-Created around 1665 by the attributed maker, Girl with a Pearl Earring belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Girl with a Pearl Earring (the attributed maker, 1665) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A small oil painting from the late Baroque period: "Girl with a Pearl Earring", 44.5 x 39 cm. This work by Johannes Vermeer circa 1665 is in the public domain at the Mauritshuis, The Hague.
+On the screen, which is less than half a meter long, a girl looking sideways and looking back occupies the entire space: a dark blue headscarf, a yellow top, a hanging pearl, and the background is almost completely black. Only about thirty of Vermeer's works have survived, and this one has been repeatedly discussed due to its small size and soft lighting; the identity of the "Girl" is uncertain, and it is closer to a "tronie" - a study-style portrait with expressions and clothing as the theme - rather than a portrait of a specific person. The dark background makes the face and the pearls the only two bright parts. The light comes in from the upper left and brightens the edges of the cheekbones and lower lip.
+Do one thing first when looking at this small painting: just look for the pearl, and then look at its reflection. Vermeer's Pearl is painted as two or three points of light - first look at how the points are arranged, and then look at the line it leads the eye back to the eye.

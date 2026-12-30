@@ -149,6 +149,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 16 th century date QS:P,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Unknown (China) - The Lotus Sutra in Seven Volumes - 2004.85a-i - Minneapolis Institute of Art
+  description: 'The Lotus Sutra (Saddharmapundarika: The Lotus of the True Doctrine) was among the earlier texts to reach
+    China from India and it became extremely popular with most Far Eastern Buddhists. Like other canonical works, this sutra
+    was ascribed '
 ---
 
 ## 中文

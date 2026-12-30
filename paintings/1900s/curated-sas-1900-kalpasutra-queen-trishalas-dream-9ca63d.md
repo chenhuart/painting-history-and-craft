@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anishshah19
+  date_original: '2010-06-25 10:43:08'
+  source_year: 2010
+  license: Public domain
+  object_name: Kalpasutra Queen Trishalas dream
+  description: Queen Trishla , Mahaviras mother has 14 auspicious dreams. Folio 4 from Kalpasutra series, loose leaf manuscript,
+    Patan, Gujarat. c. 1472.
 ---
 
 ## 中文

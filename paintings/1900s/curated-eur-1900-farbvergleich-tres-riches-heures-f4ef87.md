@@ -144,6 +144,17 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Alexander Wilhelm
+  date_original: '2025-06-11'
+  source_year: 2025
+  license: CC BY 4.0
+  object_name: Farbvergleich-Tres-Riches-Heures-Schloss-Chantilly-Charlotte-Kramer
+  description: Charlotte Kramer (Publishing house Faksimile Verlag/Universal Art Group) is conducting a color comparison at
+    the Château de Chantilly (Musée Condé) using the original of the Très Riches Heures du Duc de Berry. The color comparison
+    is intend
 ---
 
 ## 中文

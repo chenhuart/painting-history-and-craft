@@ -92,12 +92,44 @@ note: '奥迪隆·雷东约 1905 年的油画，题为《瓶花》，藏克利�
 
   1905 年前后，雷东把花瓶放在画面中央，花瓣的边缘几乎融进背景。在象征主义一路，雷东证明静物可以不是物，而是一种情绪的外壳。雷东晚年失明加重，他的花因此更像记忆里的花：边缘融化，中心发光。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《瓶花》，作者或署名为奥迪隆·雷东，年代著录为c. 1905。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1905 and attributed to Odilon Redon, Vase of Flowers uses oil painting to address selected themes
-  imagery in the visual culture of Europe. Read it as part of Symbolism, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1905，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Vase of Flowers (Odilon Redon, 1905) serves as a oil painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Around 1905, Redon placed the vase in the center of the painting, with the edges of the petals almost blending
+  into the background; symbolism treated the visible flowers as shells of invisible emotions.
+
+  Odilon Redon’s circa 1905 oil painting entitled Vase of Flowers is in the collection of the Cleveland Museum of Art, open
+  under CC0. The painting places the vase in the center, with the edges of the petals almost blending into the background;
+  symbolism treats the visible flowers as shells of invisible emotions.
+
+  Lei Dong is a representative painter of Symbolism. He painted flowers, eyes and plan'
+why_here_zh: 《瓶花》（奥迪隆·雷东，c. 1905）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Vase of Flowers (Odilon Redon, c. 1905) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：瓶花，奥迪隆·雷东
+- 年代/地区：c. 1905，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Vase of Flowers — Odilon Redon'
+- 'Date/region: c. 1905 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1935.233
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1905, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1905，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 1905年前后，雷东把花瓶放在画面中央，花瓣的边缘几乎融进背景；象征主义把可见的花当成不可见情绪的外壳。
@@ -112,6 +144,8 @@ why_here_en: In the Europe sequence, Vase of Flowers (Odilon Redon, 1905) serves
 
 ## English
 
-Dated around 1905 and attributed to Odilon Redon, Vase of Flowers uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Symbolism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Vase of Flowers (Odilon Redon, 1905) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Around 1905, Redon placed the vase in the center of the painting, with the edges of the petals almost blending into the background; symbolism treated the visible flowers as shells of invisible emotions.
+Odilon Redon’s circa 1905 oil painting entitled Vase of Flowers is in the collection of the Cleveland Museum of Art, open under CC0. The painting places the vase in the center, with the edges of the petals almost blending into the background; symbolism treats the visible flowers as shells of invisible emotions.
+Lei Dong is a representative painter of Symbolism. He painted flowers, eyes and plants in dreams throughout his life. His vase flowers never pursue realism: the flowers are painted as luminous masses, the background is a dark void, and the boundary between the flowers and the vase melts in the dark part, like light growing out of the night.
+Looking at this painting, first look for the light: the petals are usually much brighter than the background, and the colors are warm tones of red, pink and gold; then look at the edges: the outer edge of the flower has no outline, but is submerged into the darkness with a color gradient, like a flower under candlelight.
+Around 1905, Redon placed the vase in the center of the painting, with the edges of the petals almost blending into the background. Along the way to Symbolism, Redon proved that a still life could not be an object but an emotional shell. Lei Dong's blindness worsened in his later years, so his flowers looked more like the flowers in his memory: the edges melted and the center glowed.

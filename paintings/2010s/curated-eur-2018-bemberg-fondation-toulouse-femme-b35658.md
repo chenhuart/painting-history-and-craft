@@ -148,6 +148,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Didier Descouens
+  date_original: Taken on 16 June 2018
+  source_year: 2018
+  license: Public domain
+  object_name: Bemberg Fondation Toulouse - Femme au jardin (Villa Arnulphi à Nice) - Berthe Morisot 1882 Inv.2113 56x33
+  description: ''
 ---
 
 ## 中文

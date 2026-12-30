@@ -144,6 +144,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: José María Velasco Gómez y Obregón
+  date_original: '1866'
+  source_year: 1866
+  license: Public domain
+  object_name: La Alameda Central en tiempos del Segundo Imperio - 1866 - José María Velasco
+  description: La Alameda Central en tiempos del Segundo Imperio, José María Velasco
 ---
 
 ## 中文

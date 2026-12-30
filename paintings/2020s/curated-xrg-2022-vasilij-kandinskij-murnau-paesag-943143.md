@@ -152,6 +152,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Threecharlie
+  date_original: '2022-04-24 18:00:18'
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Vasilij Kandinskij, Murnau paesaggio estivo (2), olio su cartone, 1909, foto scattata alla mostra Kandinskij.
+    L'opera 1900-1940, Palazzo Roverella, Rovigo
+  description: Vasilij Kandinskij, Murnau paesaggio estivo, olio su cartone, 1909, foto scattata alla mostra Kandinskij. L'opera
+    1900-1940, Palazzo Roverella, Rovigo.
 ---
 
 ## 中文

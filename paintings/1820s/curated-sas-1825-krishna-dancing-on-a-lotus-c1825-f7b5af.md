@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: circa 1825 date QS:P,+1825-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1825
+  license: Public domain
+  object_name: Krishna dancing on a lotus, c1825
+  description: Krishna dancing on a lotus, c1825. Gouache on watermarked paper. Tiruchchirappalli. Tamil Nadu.
 ---
 
 ## 中文

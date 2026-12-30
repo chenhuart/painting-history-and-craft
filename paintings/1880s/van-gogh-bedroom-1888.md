@@ -49,15 +49,21 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 后印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 梵高 1888 年 10 月的油画，72.4 × 91.3 厘米，梵高博物馆藏。木床靠墙，床下两把椅子，墙上挂着画和镜子；地板是红砖色，窗半开，墙是淡紫蓝。
-description_en: Van Gogh's oil of October 1888, 72.4 × 91.3 cm, Van Gogh Museum. A wooden bed against the wall, two chairs beneath it, pictures and a mirror on the wall; the floor is brick red, the window half open, the walls pale violet-blue.
+description_en: 'The room is slanted and the bed is stable. Van Gogh used flat paint and thick lines to draw a small house
+  into a quiet map: where to sleep, where to wash your face, and where to sit in a daze.
+
+  An oil painting from October 1888: "Bedroom in Arles". Source station records: wooden bed against the wall, two chairs under
+  the bed, paintings and mirrors hanging on the wall; the floor is red brick color, the window is half open, and the wall
+  is lavender blue. Recorded and signed by Vincent van Gogh (1853–1890) - a Dutch post-impressionist painter. This painting
+  was painted during the Yellow House peri'
 evidence:
   claim: 1888 年 10 月，The Bedroom，文森特·梵高，梵高博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -75,13 +81,42 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  一幅1888年10月的油画：《阿尔勒的卧室》。源站著录：木床靠墙，床下两把椅子，墙上挂着画和镜子；地板是红砖色，窗半开，墙是淡紫蓝。记录署名文森特·梵高（1853–1890）——荷兰后印象主义画家，此幅作于阿尔勒黄屋时期——现藏阿姆斯特丹梵高博物馆，画幅72.4×91.3厘米，公有领域。
-  
+note: '一幅1888年10月的油画：《阿尔勒的卧室》。源站著录：木床靠墙，床下两把椅子，墙上挂着画和镜子；地板是红砖色，窗半开，墙是淡紫蓝。记录署名文森特·梵高（1853–1890）——荷兰后印象主义画家，此幅作于阿尔勒黄屋时期——现藏阿姆斯特丹梵高博物馆，画幅72.4×91.3厘米，公有领域。
+
+
   梵高1888年到阿尔勒，租下黄屋并两度描绘自己的卧室：他自述画此幅想让睡眠与休息——色彩必须说明一切东西的休息；平涂的紫蓝墙与红砖地面、歪斜的轮廓，是他向高更发出的邀请：画的不是房间，是安眠的承诺。
-  
-  看这幅画先量比例：床与椅子的大小被故意歪斜——透视不准恰是目的；再看墙上的画与镜：镜中是空白，睡眠的空位就画在这里；最后看那两把椅子——一把是他的，一把是高更的。
+
+
+  看这幅画先量比例：床与椅子的大小被故意歪斜——透视不准恰是目的；再看墙上的画与镜：镜中是空白，睡眠的空位就画在这里；最后看那两把椅子——一把是他的，一把是高更的。'
 image_sha256: 71c9616796dbd3042ea48c9d7e2de4c0373536e3cb71931c537ab7ae6b41451e
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：阿尔勒的卧室，文森特·梵高
+- 年代/地区：1888 年 10 月，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Bedroom — Vincent van Gogh'
+- 'Date/region: 1888 年 10 月 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://www.vangoghmuseum.nl/en/collection/s0047V1962
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《阿尔勒的卧室》（文森特·梵高，1888 年 10 月）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Bedroom (Vincent van Gogh, 1888 年 10 月) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1888 年 10 月, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 房间是斜的，床是稳的。梵高用平涂和粗线把一间小屋画成一张安静的地图：哪里睡觉，哪里洗脸，哪里坐着发呆。
@@ -91,3 +126,10 @@ image_sha256: 71c9616796dbd3042ea48c9d7e2de4c0373536e3cb71931c537ab7ae6b41451e
 梵高1888年到阿尔勒，租下黄屋并两度描绘自己的卧室：他自述画此幅想让睡眠与休息——色彩必须说明一切东西的休息；平涂的紫蓝墙与红砖地面、歪斜的轮廓，是他向高更发出的邀请：画的不是房间，是安眠的承诺。
 
 看这幅画先量比例：床与椅子的大小被故意歪斜——透视不准恰是目的；再看墙上的画与镜：镜中是空白，睡眠的空位就画在这里；最后看那两把椅子——一把是他的，一把是高更的。
+
+## English
+
+The room is slanted and the bed is stable. Van Gogh used flat paint and thick lines to draw a small house into a quiet map: where to sleep, where to wash your face, and where to sit in a daze.
+An oil painting from October 1888: "Bedroom in Arles". Source station records: wooden bed against the wall, two chairs under the bed, paintings and mirrors hanging on the wall; the floor is red brick color, the window is half open, and the wall is lavender blue. Recorded and signed by Vincent van Gogh (1853–1890) - a Dutch post-impressionist painter. This painting was painted during the Yellow House period in Arles - now in the Van Gogh Museum in Amsterdam. The painting is 72.4 × 91.3 cm. It is in the public domain.
+Van Gogh came to Arles in 1888, rented the Yellow House and painted his bedroom twice: He said that he painted this painting to want to sleep and rest - the color must explain the rest of everything; the flat purple-blue wall and red brick floor, and the skewed outline, were his invitation to Gauguin: the painting was not a room, but a promise of sleep.
+When looking at this painting, first measure the proportions: the size of the bed and chairs are deliberately skewed - the inaccurate perspective is precisely the purpose; then look at the paintings and mirrors on the wall: there is a blank space in the mirror, and the space for sleeping is painted here; finally, look at the two chairs - one is his and the other is Gauguin's.

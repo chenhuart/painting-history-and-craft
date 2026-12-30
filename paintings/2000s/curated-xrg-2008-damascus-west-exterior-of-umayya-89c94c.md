@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dosseman
+  date_original: '2008-09-25 09:29:39'
+  source_year: 2008
+  license: CC BY-SA 4.0
+  object_name: Damascus west exterior of Umayyad Mosque 5594
+  description: We see the Minaret of Qaitbey, and before that the Bab al-Barid (western entrance) and before that what must
+    be an entrance to the halls behind the Barada Mosaic and the western portico of the courtyard. The pigeons are well-fed
+    at the squa
 ---
 
 ## 中文

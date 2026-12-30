@@ -147,6 +147,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Government of Van Diemen's Land, original conception by Surveyor General George Frankland.
+  date_original: between circa 1828 and circa 1830 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1828-00-00T00:00:00Z/9,P1326,+1830-00-00T00:0
+  source_year: 1828
+  license: Public domain
+  object_name: Gov Davey's proclamation-edit2
+  description: 'Governor Arthur''s Proclamation to the Aborigines, c.1828-30, by unknown, oil on huon pine board, 35.7 x 22.6
+    x 1 cm, State Library of New South Wales, purchased from J.W. Beattie, May 1919, SAFE/R 247 The image depicts four scenes:
+    Peaceful'
 ---
 
 ## 中文

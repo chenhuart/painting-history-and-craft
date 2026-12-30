@@ -149,6 +149,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Artist/maker unknown, India – Artist/Maker (India)
+  date_original: circa 1775 date QS:P571,+1775-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1775
+  license: Public domain
+  object_name: Crimson Horned Pheasant (Satyr Tragapan) title QS:P1476,en:"Crimson Horned Pheasant (Satyr Tragapan)" label
+    QS:Len,"Crimson Horned Pheasant (Satyr Tragapan)"
+  description: ''
 ---
 
 ## 中文

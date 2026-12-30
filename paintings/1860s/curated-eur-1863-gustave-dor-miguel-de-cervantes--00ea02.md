@@ -157,6 +157,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Héliodore Pisan / After Gustave Doré
+  date_original: Originally published 1863; This edition 1906
+  source_year: 1863
+  license: Public domain
+  object_name: Gustave Doré - Miguel de Cervantes - Don Quixote - Part 1 - Chapter 1 - Plate 1 "A world of disorderly notions,
+    picked out of his books, crowded into his imagin
+  description: 'Plate I of Gustave Doré''s illustrations to Miguel de Cervantes'' Don Quixote . From Chapter I. The ordering
+    of images in this edition is a little complex: There are numerous additional illustrations besides the numbered plates:
+    This is the o'
 ---
 
 ## 中文

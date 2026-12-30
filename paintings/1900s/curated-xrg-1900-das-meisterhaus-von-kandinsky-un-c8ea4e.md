@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: JensKunstfreund
+  date_original: '2025-05-10 08:52:37'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Das Meisterhaus von Kandinsky und Klee, Mai 2025 01
+  description: The Master House of Kandinsky and Klee, May 2025
 ---
 
 ## 中文

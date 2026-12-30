@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: e0e3b916944c9d19309d6d475588038859d0604506bac09bbe2e7724e429aee6
 image_processing: long-edge-1600-q82
 image_alt_zh: 阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页，蛋彩，1605–07
-image_alt_en: Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (History of Akbar), Gum tempera and ink on paper; Nim qalam drawing, 1605–07
+image_alt_en: Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (History of Akbar), Gum tempera and ink on
+  paper; Nim qalam drawing, 1605–07
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +81,30 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在“nim qalam”绘画中（波斯语的字面意思是“半支笔”），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以
-description_en: In nim qalam drawings, literally "half pen" in Persian, most of the composition is done with monochrome washes, with only a few areas brightly colored or embellished with gold.
-note: |-
-  一页莫卧儿细密画，出自《阿克巴纪事》切斯特·比提藏本：《阿克巴骑上马背》，整页 43.2×28.2 厘米，画心 23×12.4 厘米。记录署名 Sur Das Gujarati——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经 Dudley P. Allen 基金购藏，以 CC0 开放；成书于 1605–07 年。
-  
+description_en: 'A page of Mughal miniature painting, from the Chester Beatty collection of Akbar''s Chronicle: "Akbar Mounted
+  on Horseback", full page 43.2 × 28.2 cm, center 23 × 12.4 cm. Attribution recorded to Sur Das Gujarati—one of the illustrators
+  of Akbar''s Chronicle; now in the collection of the Cleveland Museum of Art, purchased from the Dudley P. Allen Fund, and
+  available under CC0; written 1605–07.
+
+  Source Note: In a "nim qalam" painting (literally "half pen" in Persian), most of the composition is a monochromatic bloom,
+  with only a few areas being brightly colored or embellished with gold. This "half'
+note: '一页莫卧儿细密画，出自《阿克巴纪事》切斯特·比提藏本：《阿克巴骑上马背》，整页 43.2×28.2 厘米，画心 23×12.4 厘米。记录署名 Sur Das Gujarati——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经
+  Dudley P. Allen 基金购藏，以 CC0 开放；成书于 1605–07 年。
+
+
   源注著录：在「nim qalam」绘画中（波斯语的字面意思是「半支笔」），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以金。这种「半笔」技法让画面在素雅中见重点——阿克巴上马的瞬间由马的动势与皇帝的姿态共同承担。
-  
+
+
   看这页先找上马的动势：马抬蹄、人俯身，瞬间被定格。再看色与金的分布——nim qalam 的「半笔」就是让少数颜色说话，素雅与重点的配比是这门技法的分寸。
-  
-  读这页先找马的肌肉线条：细密画里的马靠线条的弹性成立；再看阿克巴的手势——扶鞍与挥鞭的姿态，就是皇权的日常。
-note_en: 'In nim qalam drawings, literally "half pen" in Persian, most of the composition is done with monochrome washes, with only a few areas brightly colored or embellished with gold.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  读这页先找马的肌肉线条：细密画里的马靠线条的弹性成立；再看阿克巴的手势——扶鞍与挥鞭的姿态，就是皇权的日常。'
+note_en: 'In nim qalam drawings, literally "half pen" in Persian, most of the composition is done with monochrome washes,
+  with only a few areas brightly colored or embellished with gold.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1605–07，Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (History of Akbar)，Sur Das Gujarati，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +132,37 @@ images:
   width: 1042
   height: 1600
   sha256: 829a77762d7b7a0b7aaaaafa7ec820afcce4a7032c79c824057924eb58be5934
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页，Sur Das Gujarati
+- 年代/地区：1605–07，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Akbar Mounting his Horse; page from the Chester Be — Sur Das Gujarati'
+- 'Date/region: 1605–07 — 南亚'
+- 'Medium/source: Gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1939.65
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页》（Sur Das Gujarati，1605–07）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (His (Sur Das Gujarati, 1605–07) adds a Gum
+  tempera and ink on paper;  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and ink on paper; Nim qalam drawing sample to the 南亚 sequence, dated 1605–07, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1605–07，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页，蛋彩，1605–07](https://pre19century.chenhua.net/paintings/1600s/akbar-mounting-his-horse-page-from-the-chester-beatty-akbar-na-1605-3ef6b8b4.jpg)
@@ -131,3 +174,10 @@ images:
 看这页先找上马的动势：马抬蹄、人俯身，瞬间被定格。再看色与金的分布——nim qalam 的「半笔」就是让少数颜色说话，素雅与重点的配比是这门技法的分寸。
 
 读这页先找马的肌肉线条：细密画里的马靠线条的弹性成立；再看阿克巴的手势——扶鞍与挥鞭的姿态，就是皇权的日常。
+
+## English
+
+A page of Mughal miniature painting, from the Chester Beatty collection of Akbar's Chronicle: "Akbar Mounted on Horseback", full page 43.2 × 28.2 cm, center 23 × 12.4 cm. Attribution recorded to Sur Das Gujarati—one of the illustrators of Akbar's Chronicle; now in the collection of the Cleveland Museum of Art, purchased from the Dudley P. Allen Fund, and available under CC0; written 1605–07.
+Source Note: In a "nim qalam" painting (literally "half pen" in Persian), most of the composition is a monochromatic bloom, with only a few areas being brightly colored or embellished with gold. This "half-stroke" technique gives the painting an emphasis in simplicity and elegance - the moment Akbar mounts his horse is shared by the horse's movement and the emperor's posture.
+When reading this page, first look for the movement of the horse: the horse lifts its hooves, the person leans over, and they are instantly frozen. Let’s look at the distribution of color and gold – the “half-stroke” of nim qalam is to let a few colors speak for themselves. The ratio of elegance and emphasis is the measure of this technique.
+When reading this page, first look for the muscle lines of the horse: the horse in the miniature painting is formed by the elasticity of the lines; then look at Akbar's gestures - the gestures of holding the saddle and cracking the whip, which are the daily life of the imperial power.

@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Douglasebrown
+  date_original: 10/01/1911
+  source_year: 1911
+  license: CC BY-SA 4.0
+  object_name: Herbstsonne (Autumn Sun) by Edward Cucuel
+  description: The painting by [Edward Cucuel] features Frida Blell, a prominent painter in her own right, and the future
+    wife of Leo Putz. Ms. Blell is shown in the autumnal park of Castel Hartmannsberg at the Chiemgau in [Bavaria] A group
+    of painters in
 ---
 
 ## 中文

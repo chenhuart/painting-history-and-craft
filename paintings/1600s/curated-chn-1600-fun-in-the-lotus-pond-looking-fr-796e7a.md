@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Colorscorpion
+  date_original: '2014-06-19'
+  source_year: 2014
+  license: CC BY-SA 4.0
+  object_name: Fun in the Lotus Pond Looking from Heaven- A Pure Ink Impression
+  description: by Shaoqiang Chen, Ink and Watercolor on Rice Paper, 68 x 136 cm
 ---
 
 ## 中文

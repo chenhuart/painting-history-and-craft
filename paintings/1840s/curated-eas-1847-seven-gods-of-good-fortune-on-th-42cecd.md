@@ -141,6 +141,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hiart
+  date_original: 1847-1850
+  source_year: 1847
+  license: CC0
+  object_name: Seven Gods of Good Fortune on the Treasure Ship by Utagawa Hiroshige, 1847-1850
+  description: Seven Gods of Good Fortune on the Treasure Ship by Utagawa Hiroshige, 1847-1850, woodblock print, James Michener
+    Collection, Honolulu Museum of Art accession 23485
 ---
 
 ## 中文

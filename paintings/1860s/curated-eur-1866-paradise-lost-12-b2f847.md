@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré
+  date_original: 1866 date QS:P571,+1866-00-00T00:00:00Z/9
+  source_year: 1866
+  license: Public domain
+  object_name: Paradise Lost 12
+  description: Illustration for John Milton’s “ Paradise Lost “
 ---
 
 ## 中文

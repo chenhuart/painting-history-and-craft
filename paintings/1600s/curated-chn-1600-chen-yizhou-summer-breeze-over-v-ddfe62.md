@@ -146,6 +146,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 陳逸舟 Chen Yizhou
+  date_original: 江戸時代末期 Edo period
+  source_year: null
+  license: Public domain
+  object_name: Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection
+  description: Summer Breeze over Verdant Peaks,ink on paper,hanging scroll ,The Hashimoto Collection
 ---
 
 ## 中文

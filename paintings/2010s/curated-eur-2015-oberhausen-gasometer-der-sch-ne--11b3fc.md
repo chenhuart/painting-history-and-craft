@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frank Vincentz
+  date_original: '2015-10-31 15:03:28'
+  source_year: 2015
+  license: Public domain
+  object_name: Oberhausen - Gasometer - Der schöne Schein - Las Meninas (Velázquez) 02 ies
+  description: Las Meninas by Diego Velázquez, "Der schöne Schein" exhibition of replicas of well-known artwork in the Gasometer
+    in Oberhausen
 ---
 
 ## 中文

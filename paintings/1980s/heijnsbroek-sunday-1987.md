@@ -110,12 +110,44 @@ note: '丰斯·海恩斯布鲁克 1987 年的布面丙烯，约 66 × 50 厘米�
 
   在“人物与自我”的开放许可线索里，一张带自画像性质的画：艺术家把自己放进公园的星期日下午，把“战后绘画”从宏大叙事拉回到一个人的散步。'
 description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《一个星期日下午》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1987。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1987 and attributed to Fons Heijnsbroek, A Sunday Afternoon uses acrylic on canvas to address
-  selected themes imagery in the visual culture of Europe. Read it as part of Expressionism, comparing its composition and
-  surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件布面丙烯样本，年代著录为1987，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, A Sunday Afternoon (Fons Heijnsbroek, 1987) serves as a acrylic on canvas example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: '1987 Acrylic on canvas, approx. 66 × 50 cm. The picture is a self-portrait record of the artist walking in
+  Vondelpark; the color arrives before the form, and the characters are left behind in the light and crowd of the park.
+
+  In the "Open License" clue of "Character and Self", there is a painting with the nature of a self-portrait: the artist puts
+  himself into a Sunday afternoon in Vondelpark in Amsterdam, where the characters, tree shadows and colors tilt together.
+  It brings "postwar painting" back from a grand narrative to a person''s walk.
+
+  Fons Hainsbrouck’s 1987 acrylic on canvas, ca. 66 × 5'
+why_here_zh: 《一个星期日下午》（丰斯·海恩斯布鲁克，1987）为欧洲序列提供一件布面丙烯样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: A Sunday Afternoon (Fons Heijnsbroek, 1987) adds a acrylic on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：一个星期日下午，丰斯·海恩斯布鲁克
+- 年代/地区：1987，欧洲
+- 媒介/来源：布面丙烯，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A Sunday Afternoon — Fons Heijnsbroek'
+- 'Date/region: 1987 — 欧洲'
+- 'Medium/source: acrylic on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1987_-_A_Sunday_afternoon_-_acrylic_painting_on_canvas_by_artist_Fons_Heijnsbroek.tif
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a acrylic on canvas sample to the 欧洲 sequence, dated 1987, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件布面丙烯样本，年代著录为1987，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -133,6 +165,9 @@ why_here_en: In the Europe sequence, A Sunday Afternoon (Fons Heijnsbroek, 1987)
 
 ## English
 
-Dated around 1987 and attributed to Fons Heijnsbroek, A Sunday Afternoon uses acrylic on canvas to address selected themes imagery in the visual culture of Europe. Read it as part of Expressionism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, A Sunday Afternoon (Fons Heijnsbroek, 1987) serves as a acrylic on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+1987 Acrylic on canvas, approx. 66 × 50 cm. The picture is a self-portrait record of the artist walking in Vondelpark; the color arrives before the form, and the characters are left behind in the light and crowd of the park.
+In the "Open License" clue of "Character and Self", there is a painting with the nature of a self-portrait: the artist puts himself into a Sunday afternoon in Vondelpark in Amsterdam, where the characters, tree shadows and colors tilt together. It brings "postwar painting" back from a grand narrative to a person's walk.
+Fons Hainsbrouck’s 1987 acrylic on canvas, ca. 66 × 50 cm, entitled “A Sunday Afternoon”, self-published by the artist and open under CC0. The picture is a self-portrait record of the artist walking in Vondelpark; the color arrives before the form, and the characters are left behind in the light and crowd of the park.
+Hainsbrouck is a Dutch contemporary painter who has long been interested in walking and landscapes. This 1987 work records a Sunday afternoon in Amsterdam's Vondelpark: figures, tree shadows and colors slant together, with color arriving before form, and figures left behind in the light and crowds of the park.
+When looking at this painting, first look for the color: the afternoon light dyes the painting into a mixture of warm yellow and green, and the character is just a dark spot in the color block; then look at the brushstrokes: acrylic flat painting and dry brush alternate, and the tree shadows in the park are painted into loose colors.
+In the open license thread of "Character and Self", there is a painting with the nature of a self-portrait: the artist put himself into the park on a Sunday afternoon, pulling "post-war painting" from a grand narrative back to a personal walk.

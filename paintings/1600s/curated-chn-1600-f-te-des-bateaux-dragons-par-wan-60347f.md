@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wang Zhenpeng
+  date_original: 14 th century date QS:P,+1350-00-00T00:00:00Z/7
+  source_year: 1350
+  license: Public domain
+  object_name: Fête des bateaux-dragons par Wang Zhenpeng
+  description: Fête des bateaux-dragons , par le peintre chinois Wang Zhenpeng (XIVe siècle), section d'un rouleau portatif
+    25x114,6 centimètres, encre sur soie, dynastie des Yuan. Cette version représente l'une des nombreuses peintes par le
+    peintre sur l
 ---
 
 ## 中文

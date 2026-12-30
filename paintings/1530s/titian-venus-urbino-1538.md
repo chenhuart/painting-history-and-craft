@@ -49,15 +49,23 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 盛期文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg/1280px-Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg/1280px-Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 提香 1538 年的油画，119 × 165 厘米，乌菲齐美术馆藏。女人躺在床榻上，手放在腿间，直视画外；脚边一只小狗，背景是女仆在箱子里找衣服。
-description_en: Titian's 1538 oil, 119 × 165 cm, Uffizi Gallery. A woman lies on a bed, one hand between her thighs, looking out at us; a small dog at her feet, and behind her a maid searches a chest for clothes.
+description_en: 'She watches you, the dog sleeping, the maid looking for clothes. Titian put the mythical Venus into the bedroom:
+  nudity is no longer distant, but right in front of you, with a dog and an afternoon of housework.
+
+  An oil painting from 1538: Venus of Urbino. Center 119 x 165 cm, signed Titian, now in the Uffizi Gallery, Florence, public
+  domain.
+
+  Yuan Zhu recorded the scene: a woman lying on a bed, her hands between her legs, looking straight out of the painting; a
+  puppy at her feet, and a maid looking for clothes in a box in the background. This is a painting commissioned by Titian
+  for the Duke of'
 evidence:
   claim: 1538，Venus of Urbino，提香，乌菲齐美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -74,13 +82,42 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  一幅 1538 年的油画：《乌尔比诺的维纳斯》。画心 119×165 厘米，记录署名提香，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。
-  
+note: '一幅 1538 年的油画：《乌尔比诺的维纳斯》。画心 119×165 厘米，记录署名提香，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。
+
+
   源注著录了画面：女人躺在床榻上，手放在腿间，直视画外；脚边一只小狗，背景是女仆在箱子里找衣服。此为提香为乌尔比诺公爵订制的画作——神话题材为世俗订件提供掩护：维纳斯的名字之下，画中人的身份与场景至今有争议，源注未予确认，此处不展开。构图的横向卧姿自乔尔乔内《沉睡的维纳斯》而来，提香把躺姿画得更实：床单的反光、皮肤的红润与背景女仆的暗调层层分明。小狗在西方图像传统里象征忠诚。
-  
-  看这幅画先找目光：她看着你——十六世纪的维纳斯第一次这样看回来；再看狗与女仆：一个在前景打盹，一个在后景忙碌，主与仆的两层时间就在这一幅画里。
+
+
+  看这幅画先找目光：她看着你——十六世纪的维纳斯第一次这样看回来；再看狗与女仆：一个在前景打盹，一个在后景忙碌，主与仆的两层时间就在这一幅画里。'
 image_sha256: 249d99a6950db3cf98e188e833837bbb031cb4867dbecfb6aa9c71b95a54f1be
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：乌尔比诺的维纳斯，提香
+- 年代/地区：1538，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Venus of Urbino — Titian'
+- 'Date/region: 1538 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《乌尔比诺的维纳斯》（提香，1538）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Venus of Urbino (Titian, 1538) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1538, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 她看着你，狗睡着，女仆在找衣服。提香把神话里的维纳斯放进了卧室：裸体不再遥远，而是就在你面前，带着一只狗和一个家务的下午。
@@ -90,3 +127,10 @@ image_sha256: 249d99a6950db3cf98e188e833837bbb031cb4867dbecfb6aa9c71b95a54f1be
 源注著录了画面：女人躺在床榻上，手放在腿间，直视画外；脚边一只小狗，背景是女仆在箱子里找衣服。此为提香为乌尔比诺公爵订制的画作——神话题材为世俗订件提供掩护：维纳斯的名字之下，画中人的身份与场景至今有争议，源注未予确认，此处不展开。构图的横向卧姿自乔尔乔内《沉睡的维纳斯》而来，提香把躺姿画得更实：床单的反光、皮肤的红润与背景女仆的暗调层层分明。小狗在西方图像传统里象征忠诚。
 
 看这幅画先找目光：她看着你——十六世纪的维纳斯第一次这样看回来；再看狗与女仆：一个在前景打盹，一个在后景忙碌，主与仆的两层时间就在这一幅画里。
+
+## English
+
+She watches you, the dog sleeping, the maid looking for clothes. Titian put the mythical Venus into the bedroom: nudity is no longer distant, but right in front of you, with a dog and an afternoon of housework.
+An oil painting from 1538: Venus of Urbino. Center 119 x 165 cm, signed Titian, now in the Uffizi Gallery, Florence, public domain.
+Yuan Zhu recorded the scene: a woman lying on a bed, her hands between her legs, looking straight out of the painting; a puppy at her feet, and a maid looking for clothes in a box in the background. This is a painting commissioned by Titian for the Duke of Urbino—mythological subject matter provides cover for secular orders: under the name of Venus, the identity and scene of the painting are still controversial, and the source notes have not been confirmed, so they will not be discussed here. The horizontal reclining posture in the composition comes from Giorgione's "Sleeping Venus". Titian made the lying posture more realistic: the reflection of the sheets, the ruddy skin and the dark tones of the maid in the background are layered. Puppies symbolize loyalty in the Western iconographic tradition.
+When looking at this painting, first look for the eyes: She is looking at you - this is the first time Venus in the sixteenth century looked back like this; then look at the dog and the maid: one is napping in the foreground, the other is busy in the background. The two levels of time of the master and the servant are in this painting.

@@ -152,6 +152,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Yair-haklai
+  date_original: '2024-04-27 09:52:33'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Double sided icon with Saint Catherine in front. From Berroia. 14th cent. Byzantine and Christian Museum of
+    Athens
+  description: Double sided icon with Saint Catherine in front. From Berroia. 14th cent. Byzantine and Christian Museum of
+    Athens, BXM 988
 ---
 
 ## 中文

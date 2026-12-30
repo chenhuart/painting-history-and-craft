@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 龙和虎与阴阳的哲学概念紧密相连，阴阳描述的是相互对立但又相互补充的力量。
-description_en: The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary forces.
-note: |-
-  一幅约作于十三世纪中后期（约1250–79年）的绢本水墨挂轴：《龙虎》——龙与虎同帧对峙。画心125.2×57.2厘米，整体226.8×71.8厘米。记录署名法常（牧谿）——南宋末禅僧画家。现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出题材的哲学骨架：龙和虎与阴阳的哲学概念紧密相连，阴阳描述的是相互对立但又相互补充的力量——龙兴云致雨属阳，虎啸风生属阴，二者同帧即是「乾坤」「动静」的图像化。禅院壁画常以龙虎镇山门，此幅为立轴，龙虎以水墨写意，龙以细线立鳞、虎以粗笔写斑，一细一粗、一阴一阳，正是画题的落实。CC0 使全图可自由下载与引用。
-  
-  看这幅画，先找龙与虎的相对位置——龙虎各占一帧，中间是虚空还是云气？虚空就是「阴阳之间」；再看笔法粗细的对照，画家用笔的两种极端写两种力量。
-note_en: 'The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary forces.
+description_en: 'A hanging scroll of ink on silk painted in the mid-to-late 13th century (around 1250-79): "Dragon and Tiger"
+  - a dragon and a tiger confronting each other in the same frame. The center of the painting is 125.2×57.2 cm, and the overall
+  size is 226.8×71.8 cm. The record is signed by Fachang (Muxi) - a Zen monk painter in the late Southern Song Dynasty. Currently
+  in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
+
+  The source description gives the philosophical skeleton of the subject matter: dragons and tigers are closely connected'
+note: '一幅约作于十三世纪中后期（约1250–79年）的绢本水墨挂轴：《龙虎》——龙与虎同帧对峙。画心125.2×57.2厘米，整体226.8×71.8厘米。记录署名法常（牧谿）——南宋末禅僧画家。现藏克利夫兰艺术博物馆，经 J. H.
+  Wade 基金购藏，以 CC0 开放。
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  源著录给出题材的哲学骨架：龙和虎与阴阳的哲学概念紧密相连，阴阳描述的是相互对立但又相互补充的力量——龙兴云致雨属阳，虎啸风生属阴，二者同帧即是「乾坤」「动静」的图像化。禅院壁画常以龙虎镇山门，此幅为立轴，龙虎以水墨写意，龙以细线立鳞、虎以粗笔写斑，一细一粗、一阴一阳，正是画题的落实。CC0
+  使全图可自由下载与引用。
+
+
+  看这幅画，先找龙与虎的相对位置——龙虎各占一帧，中间是虚空还是云气？虚空就是「阴阳之间」；再看笔法粗细的对照，画家用笔的两种极端写两种力量。'
+note_en: 'The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary
+  forces.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1250–79，Dragon; Tiger，法常 牧谿，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1548
   height: 1600
   sha256: 134d5044528f1de7f2e5c5655e47afe3a48ab2613e8e23af195387dc6590cdfb
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：龙虎，法常 牧谿
+- 年代/地区：c. 1250–79，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Dragon; Tiger — Fachang Muqi'
+- 'Date/region: c. 1250–79 — 中国'
+- 'Medium/source: Pair of hanging scrolls;  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1958.427
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《龙虎》（法常 牧谿，c. 1250–79）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Dragon; Tiger (Fachang Muqi, c. 1250–79) adds a Pair of hanging scrolls; ink o sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Pair of hanging scrolls; ink on silk sample to the 中国 sequence, dated c. 1250–79, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1250–79，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![龙虎，绢本水墨，c. 1250–79](https://pre19century.chenhua.net/paintings/1250s/dragon-tiger-1250-d7ec9381.jpg)
@@ -127,3 +168,9 @@ images:
 源著录给出题材的哲学骨架：龙和虎与阴阳的哲学概念紧密相连，阴阳描述的是相互对立但又相互补充的力量——龙兴云致雨属阳，虎啸风生属阴，二者同帧即是「乾坤」「动静」的图像化。禅院壁画常以龙虎镇山门，此幅为立轴，龙虎以水墨写意，龙以细线立鳞、虎以粗笔写斑，一细一粗、一阴一阳，正是画题的落实。CC0 使全图可自由下载与引用。
 
 看这幅画，先找龙与虎的相对位置——龙虎各占一帧，中间是虚空还是云气？虚空就是「阴阳之间」；再看笔法粗细的对照，画家用笔的两种极端写两种力量。
+
+## English
+
+A hanging scroll of ink on silk painted in the mid-to-late 13th century (around 1250-79): "Dragon and Tiger" - a dragon and a tiger confronting each other in the same frame. The center of the painting is 125.2×57.2 cm, and the overall size is 226.8×71.8 cm. The record is signed by Fachang (Muxi) - a Zen monk painter in the late Southern Song Dynasty. Currently in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
+The source description gives the philosophical skeleton of the subject matter: dragons and tigers are closely connected with the philosophical concept of yin and yang. Yin and yang describe opposing but complementary forces - the dragon's rising clouds and rain belong to yang, while the tiger's roar and wind are yin. The two are in the same frame, which is the visualization of "cosmos" and "motion and stillness". Zen courtyard murals often show dragons and tigers guarding the mountain gates. This painting is a vertical scroll. The dragon and tiger are freehand in ink, the dragon has scales with fine lines, and the tiger has spots with thick brushes. One is thin, one is thick, one is yin and one is yang, which is the implementation of the painting title. CC0 makes the entire image freely downloadable and referenceable.
+Looking at this painting, first look for the relative positions of the dragon and the tiger - the dragon and the tiger each occupy one frame. Is it void or clouds in the middle? Void is "between yin and yang"; looking at the contrast of the thickness of the brushwork, the artist uses the two extremes of the brush to write two kinds of power.

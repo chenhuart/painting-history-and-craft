@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ivan Alekseyevich Vladimirov
+  date_original: '1899'
+  source_year: 1899
+  license: Public domain
+  object_name: Possible Alan king, Senty
+  description: '1899-copy of an 11th-century painting from the Senty church, Karachay-Cherkessia. The identity of the depicted
+    person is unclear, but it has been suggested that he may be an Alan king (Vinogradov & Beletsky 2011: "Нижний Архыз и
+    Сенты - дре'
 ---
 
 ## 中文

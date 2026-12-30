@@ -96,12 +96,43 @@ note: '一幅约 1890 年的蚀刻版画，原题 A Street in Cairo（开罗街�
 
   此件记录未提供进一步著录，观看以画面本身为准。在“城市与日常”的街巷线索里，开罗街景是 19 世纪末欧洲读者想象东方城市的主要图像之一，它记录的不只是街道，也是一种观看方式。'
 description_zh: 本页是一件收录于西亚·北非图像序列的版画文献《开罗街景（蚀刻版画）》，作者或署名为Marius Bauer，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Street in Cairo (etching) by Marius Bauer (c. 1890) is a print work in the Symbolism tradition of West
-  Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件版画样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, A Street in Cairo (etching) (Marius Bauer, 1890) serves as a print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An etching circa 1890, originally titled A Street in Cairo, by the Dutch artist Marius Bauer, classified
+  under the collection''s Symbolist classification. Record of undocumented dimensions and holdings, image provided by Wikimedia
+  Commons, public domain.
+
+  Bauer is famous for his prints of oriental themes. He traveled to Egypt and Turkey and carved the local streets, light and
+  architecture into detailed black and white images. Etching can preserve fine line levels on the copper plate, which is most
+  suitable for expressing the density of tents, door curtains and human figures in the streets of Nor'
+why_here_zh: 《开罗街景（蚀刻版画）》（Marius Bauer，1890）为西亚·北非序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Street in Cairo (etching) (Marius Bauer, 1890) adds a 版画 sample to the 西亚·北非 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：开罗街景（蚀刻版画），Marius Bauer
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A Street in Cairo (etching) — Marius Bauer'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Marius_Bauer.%27A_Street_in_Cairo%27.Etching_on_paper,28.5cm_%D1%85_23.1cm.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-wana-1130-mummy-portrait-man-with-balteus--22fe2b
+- curated-wana-1130-mummy-portrait-woman-with-antoni-aa839c
+- curated-wana-1163-karim-khan-zand-with-ottoman-amb-006396
+purpose_en: Adds a 版画 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件版画样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
@@ -116,6 +147,7 @@ why_here_en: In the West Asia and North Africa sequence, A Street in Cairo (etch
 
 ## English
 
-A Street in Cairo (etching) by Marius Bauer (c. 1890) is a print work in the Symbolism tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, A Street in Cairo (etching) (Marius Bauer, 1890) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An etching circa 1890, originally titled A Street in Cairo, by the Dutch artist Marius Bauer, classified under the collection's Symbolist classification. Record of undocumented dimensions and holdings, image provided by Wikimedia Commons, public domain.
+Bauer is famous for his prints of oriental themes. He traveled to Egypt and Turkey and carved the local streets, light and architecture into detailed black and white images. Etching can preserve fine line levels on the copper plate, which is most suitable for expressing the density of tents, door curtains and human figures in the streets of North Africa.
+When looking at this type of street scene prints, first look for depth: streets usually extend diagonally into the distance, characters gradually shrink from near to far, and roofs and awnings form a rhythm of light and dark. Find the light source again: light comes in from one end of the street, pedestrians become silhouettes, and details give way to atmosphere. The outline of the close-up view is the most solid, while only shadows remain in the distant view. This is the airy feeling created by the etched lines.
+This record does not provide further description, viewing depends on the picture itself. Among the street clues of "City and Everyday Life", the Cairo street scene is one of the main images that European readers imagined in Eastern cities at the end of the 19th century. It records not only the streets, but also a way of seeing.

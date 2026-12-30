@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Okumura Sekiran
+  date_original: late 19th century
+  source_year: null
+  license: Public domain
+  object_name: '''Cooling off by the Kamo River'' by Okumura Sekiran, late 19th century, HMA'
+  description: Cooling off by the Kamo River by Okumura Sekiran, late 19th century, ink and color on paper, Honolulu Museum
+    of Art
 ---
 
 ## 中文

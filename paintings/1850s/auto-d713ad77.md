@@ -91,12 +91,43 @@ note: '一幅约1850年的油画：《教室》（Classroom），十九世纪英
 
   看这幅画先排座位：座位的疏密与高低说明课堂秩序；再看光线从哪扇窗进来——风俗画的窗总是叙事的方向，光落在谁身上，谁就是主角。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《十九世纪英国学校教室》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Nineteenth-Century English Classroom by the attributed maker (c. 1850) is a oil painting work in the Genre
-  painting tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space
-  and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, A Nineteenth-Century English Classroom (the attributed maker, 1850) serves as a oil painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from around 1850: "Classroom", a genre painting from the British School of painting in the
+  19th century. The author of the record is unknown (the source site does not describe it), the current location and size
+  are not described, and it is in the public domain; the source site does not include details of the scene, so this article
+  is condensed into the text of the file card according to the general conventions of field and subject matter.
+
+  Victorian classrooms are common scenes in genre paintings: reading, writing, memorizing, and corporal punishment constitute
+  the image archive'
+why_here_zh: 《十九世纪英国学校教室》（作者不详（源站未著录），1850）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Nineteenth-Century English Classroom (作者不详（源站未著录）, 1850) adds a 油画 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：十九世纪英国学校教室，作者不详（源站未著录）
+- 年代/地区：1850，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A Nineteenth-Century English Classroom — 作者不详（源站未著录）'
+- 'Date/region: 1850 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Classroom_19th_century_English_School.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1850, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Classroom 19th century English School](https://paint19c.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg)
@@ -109,6 +140,6 @@ why_here_en: In the Europe sequence, A Nineteenth-Century English Classroom (the
 
 ## English
 
-A Nineteenth-Century English Classroom by the attributed maker (c. 1850) is a oil painting work in the Genre painting tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, A Nineteenth-Century English Classroom (the attributed maker, 1850) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from around 1850: "Classroom", a genre painting from the British School of painting in the 19th century. The author of the record is unknown (the source site does not describe it), the current location and size are not described, and it is in the public domain; the source site does not include details of the scene, so this article is condensed into the text of the file card according to the general conventions of field and subject matter.
+Victorian classrooms are common scenes in genre paintings: reading, writing, memorizing, and corporal punishment constitute the image archive of education. The viewer can see not only the classroom discipline, but also the class of the era - who can read and who is being taught, are all arranged in the space. At this time, the British School of Painting was in the golden age of the rise of the Pre-Raphaelite School and genre painting. The themes of classrooms were often connected to the social issues of charity schools: a classroom was an imperial literacy project.
+When looking at this painting, first arrange the seats: the density and height of the seats indicate the order of the classroom; then look at which window the light comes in - the window in a genre painting is always the direction of the narrative, and whoever the light falls on is the protagonist.

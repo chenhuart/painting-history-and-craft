@@ -97,12 +97,43 @@ note: '一幅约1705年的中国纸本水墨立轴：《黄山三十六峰图》
 
   看这幅画先退远看整体：两米高的画面要退到能看全的距离，峰峦的动势是石涛用大块墨与空白压出来的；再近看笔触——石涛的线盘曲而松动，与正统派的规整笔法判若两人。'
 description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《黄山三十六峰图》，作者或署名为石涛，年代著录为约1705。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1705 by the attributed maker, Thirty-six Peaks of Mount Huang Recollected belongs to the visual
-  tradition of China and is rendered in painting. It can be read as a landscape image within Early Qing individualist painting:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件纸本水墨样本，年代著录为约1705，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Thirty-six Peaks of Mount Huang Recollected (the attributed maker, 1705) serves as a painting
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A Chinese ink-on-paper vertical scroll from about 1705: "Thirty-Six Peaks of Huangshan Mountain", with a
+  center of 205.9 x 78.7 cm and a huge size of two meters high. The record is signed by Shi Tao - a representative of the
+  Individuality School in the early Qing Dynasty, a descendant of the Ming Dynasty, and a painter who advocated that "brush
+  and ink should follow the times"; now in the collection of the Metropolitan Museum of Art in New York, open to the public
+  domain.
+
+  Huangshan is a holy land for landscape painters in the Ming and Qing Dynasties. After Xu Xiake made two trips to Huangshan,'
+why_here_zh: 《黄山三十六峰图》（石涛，约1705）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Thirty-six Peaks of Mount Huang Recollected (石涛, 约1705) adds a 纸本水墨 sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：黄山三十六峰图，石涛
+- 年代/地区：约1705，中国
+- 媒介/来源：纸本水墨，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Thirty-six Peaks of Mount Huang Recollected — 石涛'
+- 'Date/region: 约1705 — 中国'
+- 'Medium/source: 纸本水墨 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Shitao_(Zhu_Ruoji)_-_Thirty-six_Peaks_of_Mount_Huang_Recollected_-_1976.1.1_-_Metropolitan_Museum_of_Art.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 纸本水墨 sample to the 中国 sequence, dated 约1705, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为约1705，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《黄山三十六峰图》](https://pre19century.chenhua.net/paintings/1700s/shitao-thirty-six-peaks-1705-ca3d9dc7.jpg)
@@ -115,6 +146,6 @@ why_here_en: In the China sequence, Thirty-six Peaks of Mount Huang Recollected 
 
 ## English
 
-Created around 1705 by the attributed maker, Thirty-six Peaks of Mount Huang Recollected belongs to the visual tradition of China and is rendered in painting. It can be read as a landscape image within Early Qing individualist painting: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Thirty-six Peaks of Mount Huang Recollected (the attributed maker, 1705) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A Chinese ink-on-paper vertical scroll from about 1705: "Thirty-Six Peaks of Huangshan Mountain", with a center of 205.9 x 78.7 cm and a huge size of two meters high. The record is signed by Shi Tao - a representative of the Individuality School in the early Qing Dynasty, a descendant of the Ming Dynasty, and a painter who advocated that "brush and ink should follow the times"; now in the collection of the Metropolitan Museum of Art in New York, open to the public domain.
+Huangshan is a holy land for landscape painters in the Ming and Qing Dynasties. After Xu Xiake made two trips to Huangshan, he became famous for "not looking at the peaks after returning to Huangshan". Shi Tao visited Huangshan several times in his life and took Huangshan as his teacher, painting and ink freely. The nearly two-meter vertical axis depicts the peaks in ink, relying on the stacking of ink blocks and the cutting of blank spaces, rather than color - the mountain structure forms the skeleton of the picture, and the clouds breathe in the blank spaces between the peaks. The details of the picture are based on the description and are not fictitious.
+To look at this painting, first step back and look at the overall picture: the two-meter-high painting needs to be set back to a distance where it can be fully seen. The momentum of the peaks and mountains was pressed out by Shi Tao with large pieces of ink and blank spaces; look closer at the brushstrokes - Shi Tao's lines are winding and loose, which is completely different from the regular brushwork of the orthodox school.

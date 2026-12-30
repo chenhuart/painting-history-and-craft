@@ -80,17 +80,27 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画描绘的是观音，她是佛教中慈悲为怀的多相神祇。这幅画被认为是著名禅僧月翁宗久的作品，他擅长水墨画。
-description_en: This painting of Kannon, a Buddhist deity of mercy and compassion with many forms. is attributed to Gakuō Zōkyū, a well-known Zen monk who specialized in ink painting.
-note: |-
-  一幅约 1500 年的纸本水墨立轴：水月观音——观音菩萨的一化身相，佛教中慈悲为怀的多相神祇。画心 104.8×44 厘米，装裱后 207×62.5 厘米，记录署名岳翁蔵丘（Gakuō Zōkyū），此画被认为出于著名禅僧月翁宗久之手，现藏克利夫兰艺术博物馆，经 Severance 基金入藏，CC0 开放。
-  
+description_en: 'A standing ink scroll on paper from around 1500: Water Moon Avalokitesvara, an incarnation of Avalokitesvara,
+  a multi-faceted and compassionate deity in Buddhism. The center of the painting is 104.8 × 44 cm, and the framed size is
+  207 × 62.5 cm. It is signed by Gakuō Zōkyū. This painting is believed to be the work of the famous Zen monk Gakuō Zōkyū.
+  It is now in the collection of the Cleveland Museum of Art, acquired by the Severance Fund, and is open to CC0.
+
+  Source Note: This painting depicts Guanyin, and the author is attributed to a Zen monk painter who was good at ink painting.
+  Water Moon'
+note: '一幅约 1500 年的纸本水墨立轴：水月观音——观音菩萨的一化身相，佛教中慈悲为怀的多相神祇。画心 104.8×44 厘米，装裱后 207×62.5 厘米，记录署名岳翁蔵丘（Gakuō Zōkyū），此画被认为出于著名禅僧月翁宗久之手，现藏克利夫兰艺术博物馆，经
+  Severance 基金入藏，CC0 开放。
+
+
   源注著录：此画描绘观音，作者被归于擅长水墨的禅僧画家。水月观音是唐五代以来中国佛教图像的独立品类——观音于岩侧临水对月而坐，观水中月，悟色即是空；宋室南渡后此样式传入日本，成为室町时代禅林水墨的代表题材。月翁宗久是室町前期入宋禅僧，水墨观音为其传世名题。
-  
-  看这幅画先看坐姿与背景的空：水月观音之「水月」不在画面里，在观者心里——月与水的隐喻全靠空白成立；再看衣纹用笔的干湿对比，那是禅画的呼吸。
-note_en: 'This painting of Kannon, a Buddhist deity of mercy and compassion with many forms. is attributed to Gakuō Zōkyū, a well-known Zen monk who specialized in ink painting.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这幅画先看坐姿与背景的空：水月观音之「水月」不在画面里，在观者心里——月与水的隐喻全靠空白成立；再看衣纹用笔的干湿对比，那是禅画的呼吸。'
+note_en: 'This painting of Kannon, a Buddhist deity of mercy and compassion with many forms. is attributed to Gakuō Zōkyū,
+  a well-known Zen monk who specialized in ink painting.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1500，Water-Moon Kannon，岳翁蔵丘，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 537
   height: 1600
   sha256: 93788921b2322f034a65ab1b98a769bf8d353710553df1f0f425898502b60df6
+story_routes:
+- city-architecture
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：水月观音，岳翁蔵丘
+- 年代/地区：c. 1500，东亚
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Water-Moon Kannon — Gakuō Zōkyū'
+- 'Date/region: c. 1500 — 东亚'
+- 'Medium/source: Hanging scroll; ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1985.110
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《水月观音》（岳翁蔵丘，c. 1500）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Water-Moon Kannon (Gakuō Zōkyū, c. 1500) adds a Hanging scroll; ink on paper sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on paper sample to the 东亚 sequence, dated c. 1500, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为c. 1500，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![水月观音，纸本水墨，c. 1500](https://pre19century.chenhua.net/paintings/1490s/water-moon-kannon-1490-07a22085.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录：此画描绘观音，作者被归于擅长水墨的禅僧画家。水月观音是唐五代以来中国佛教图像的独立品类——观音于岩侧临水对月而坐，观水中月，悟色即是空；宋室南渡后此样式传入日本，成为室町时代禅林水墨的代表题材。月翁宗久是室町前期入宋禅僧，水墨观音为其传世名题。
 
 看这幅画先看坐姿与背景的空：水月观音之「水月」不在画面里，在观者心里——月与水的隐喻全靠空白成立；再看衣纹用笔的干湿对比，那是禅画的呼吸。
+
+## English
+
+A standing ink scroll on paper from around 1500: Water Moon Avalokitesvara, an incarnation of Avalokitesvara, a multi-faceted and compassionate deity in Buddhism. The center of the painting is 104.8 × 44 cm, and the framed size is 207 × 62.5 cm. It is signed by Gakuō Zōkyū. This painting is believed to be the work of the famous Zen monk Gakuō Zōkyū. It is now in the collection of the Cleveland Museum of Art, acquired by the Severance Fund, and is open to CC0.
+Source Note: This painting depicts Guanyin, and the author is attributed to a Zen monk painter who was good at ink painting. Water Moon Guanyin is an independent category of Chinese Buddhist images since the Tang and Five Dynasties - Guanyin sits on the side of a rock facing the water, looking at the moon in the water, and realizing that the color is emptiness. After the Song Dynasty moved south, this style was introduced to Japan and became a representative theme of Zen forest ink paintings in the Muromachi period. Tsukio Sokyu was a Zen monk who entered the Song Dynasty in the early Muromachi period, and his ink painting Guanyin is famous for his inscriptions.
+When looking at this painting, first look at the sitting posture and the empty space in the background: the "water moon" of Shuiyue Guanyin is not in the picture, but in the mind of the viewer - the metaphor of the moon and water is entirely based on the blank space; then look at the contrast between dry and wet brushes on the clothing lines, which is the breath of Zen painting.

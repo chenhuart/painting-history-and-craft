@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gleb Simonov
+  date_original: '2020-05-19'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Chinese landscape painting timeline
+  description: This is a timeline of Chinese landscape painting (and some non-landscape works) from early Tang to the present
+    day.
 ---
 
 ## 中文

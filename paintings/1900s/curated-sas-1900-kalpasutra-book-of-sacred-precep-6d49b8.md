@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: Covers late 19th-early 20th century
+  source_year: null
+  license: Public domain
+  object_name: Kalpasutra (Book of Sacred Precepts) Manuscript (image 5 of 5)
+  description: 'India, Gujarat, 1520, covers late 19th-early 20th century Manuscripts Folios: Ink, opaque watercolor, and
+    gold on paper; Covers: Cotton warp and silk weft (mashru) Sheet: 4 1/2 x 11 in. (11.43 x 27.94 cm) each; Image: 4 1/2
+    x 3 in. (11.43 x'
 ---
 
 ## 中文

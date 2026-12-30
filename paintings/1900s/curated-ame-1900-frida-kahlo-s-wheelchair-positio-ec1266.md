@@ -146,6 +146,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rebeccananonof
+  date_original: '2026-03-05'
+  source_year: 2026
+  license: CC0
+  object_name: Frida Kahlo's wheelchair positioned directly in front of her easel, where she spent much of her later life
+  description: Frida Kahlo Museum, in Coyoacán, Mexico City. The studio shows Frida Kahlo's wheelchair positioned directly
+    in front of her easel, where she spent much of her later life. On the easel sits her final oil painting, "Still Life with
+    Flag" (195
 ---
 
 ## 中文

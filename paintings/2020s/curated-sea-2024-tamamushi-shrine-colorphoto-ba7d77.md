@@ -141,6 +141,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: IKARUGA KOKYOSHA
+  date_original: '2024-06-09 13:40:46'
+  source_year: 2024
+  license: Public domain
+  object_name: Tamamushi Shrine ColorPhoto
+  description: Tamamushi Shrine, Horyu-ji, Nara prefecture. Asuka Period, Height 233cm. Wood (Hinoki cypress and Camphorwood).
+    Decorated with lacquer and oil painting on wood, gilt bronze plaques, and the iridescent wings of jewel beetle(TAMAMUSHI).
+    7th c
 ---
 
 ## 中文

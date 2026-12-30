@@ -147,6 +147,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Auckland Museum Collections from Auckland, Aotearoa New Zealand
+  date_original: 2017-01-04 11:03
+  source_year: 2017
+  license: CC BY 2.0
+  object_name: Folio, Boats (Scroll; Drawings; Folio) (48709041156)
+  description: 'Folio folio with red silk covers; handwritten in black ink inside front cover: "Amy Clark / from Charles July
+    1889"; watercolour paintings on rice paper; maritime scenes, oriental boats, junks Part of the Applied Arts and Design
+    collection.'
 ---
 
 ## 中文

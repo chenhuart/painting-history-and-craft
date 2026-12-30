@@ -88,12 +88,45 @@ note: '埃贡·席勒 1912 年的木板油画，32.2 × 39.8 厘米，题为《�
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的自画像不是记录容貌，而是记录一种观看自己的方式：脸是花，花也是脸。1912 年席勒的木板油画尺寸普遍偏小，这张 32.2 × 39.8 厘米正属于他的小幅阶段。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（木板）文献《与中国灯笼花自画像》，作者或署名为埃贡·席勒，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1912 by the attributed maker, 与中国灯笼花自画像 belongs to the visual tradition of Europe and is rendered
-  in painting. It can be read as a selected themes image within Expressionism: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画（木板）样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 与中国灯笼花自画像 (the attributed maker, 1912) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Egon Schiele''s 1912 oil on panel, 32.2 × 39.8 cm, entitled Self-Portrait with Chinese Lantern Flowers, Leopold
+  Museum, Vienna, public domain.
+
+  In 1912, Schiele painted several self-portraits and flower combinations. This one puts his young self on the same wooden
+  board as Chinese lantern flowers: the face is painted pale and alert, the flowers are arranged with red and green color
+  dots, and the background is a dark plane. Schiele had just left the influence of Art Nouveau at this time and formed his
+  own grammar of line and color.
+
+  When looking at this painting, first look for the lines: the outl'
+why_here_zh: 《与中国灯笼花自画像》（埃贡·席勒，1912）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 与中国灯笼花自画像 (埃贡·席勒, 1912) adds a 油画（木板） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：与中国灯笼花自画像，埃贡·席勒
+- 年代/地区：1912，欧洲
+- 媒介/来源：油画（木板），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 与中国灯笼花自画像 — 埃贡·席勒'
+- 'Date/region: 1912 — 欧洲'
+- 'Medium/source: 油画（木板） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（木板） sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《与中国灯笼花自画像》](https://paint20c.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg)
@@ -108,6 +141,7 @@ why_here_en: In the Europe sequence, 与中国灯笼花自画像 (the attributed
 
 ## English
 
-Created around 1912 by the attributed maker, 与中国灯笼花自画像 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Expressionism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 与中国灯笼花自画像 (the attributed maker, 1912) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Egon Schiele's 1912 oil on panel, 32.2 × 39.8 cm, entitled Self-Portrait with Chinese Lantern Flowers, Leopold Museum, Vienna, public domain.
+In 1912, Schiele painted several self-portraits and flower combinations. This one puts his young self on the same wooden board as Chinese lantern flowers: the face is painted pale and alert, the flowers are arranged with red and green color dots, and the background is a dark plane. Schiele had just left the influence of Art Nouveau at this time and formed his own grammar of line and color.
+When looking at this painting, first look for the lines: the outline of the face is outlined with thin lines, and the structure of the cheekbones and jaw are explained by the position of the lines; then look at the flowers: the red and green of the lantern flowers shine against the dark background, like specimens pasted on the painting.
+The recorded dimensions of this painting are based on the museum's records. Along the way of Expressionism, Schiele's self-portrait is not a record of appearance, but a way of seeing oneself: the face is a flower, and the flower is also a face. Schiele's oil paintings on wood panels in 1912 were generally small in size, and this 32.2 × 39.8 cm piece belongs to his small-scale stage.

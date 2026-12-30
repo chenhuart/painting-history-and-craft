@@ -145,6 +145,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Francisco Goya
+  date_original: '2024-02-02 23:18:15'
+  source_year: 2024
+  license: Public domain
+  object_name: 'Danish: De ekviperer sig (16) title QS:P1476,da:"De ekviperer sig (16)" label QS:Lda,"De ekviperer sig (16)"'
+  description: De ekviperer sig (16)
 ---
 
 ## 中文

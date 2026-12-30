@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Taras Shevchenko
+  date_original: 1848 07
+  source_year: 1848
+  license: Public domain
+  object_name: Казах на коні Kazakh on horseback label QS:Len,"Kazakh on horseback"
+  description: Kazakh on horseback
 ---
 
 ## 中文

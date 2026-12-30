@@ -153,6 +153,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unspecified
+  date_original: 'Binding: 18c'
+  source_year: null
+  license: CC0
+  object_name: Liber Vitae of Newminster and Hyde, with register, charters, customs, the will of Alfred the Great, benedictions
+    and order of Mass, etc. [Manuscript] Origin Eng
+  description: 'Style: Armorial|Panel design; Caption: Unspecified; Colour: Green; Edge: Unspecified'
 ---
 
 ## 中文

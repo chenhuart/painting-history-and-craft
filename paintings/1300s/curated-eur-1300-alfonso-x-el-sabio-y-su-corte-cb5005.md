@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2007-05-28 01:39:30'
+  source_year: 2007
+  license: Public domain
+  object_name: Alfonso X el Sabio y su corte
+  description: Alfonso X of Castile, from his Libro de los Juegos (folio 65r)
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: anonymous
+  date_original: 1 March 2013, 09:15:45
+  source_year: 2013
+  license: Public domain
+  object_name: The Mahasattva of Truc Lam Coming out from the Mountains label QS:Lja,"竹林大士出山図" label QS:Lde,"Der Mahasattva
+    von Trúc Lâm verlässt den Berg." label QS:Lvi,"Trúc
+  description: Trúc Lâm Đại sĩ xuất sơn đồ
 ---
 
 ## 中文

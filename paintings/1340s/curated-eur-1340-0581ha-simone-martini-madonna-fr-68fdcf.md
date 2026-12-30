@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Simone Martini
+  date_original: between 1340 and 1344 date QS:P,+1340-00-00T00:00:00Z/8,P1319,+1340-00-00T00:00:00Z/9,P1326,+1344-00-00T00:00:00Z/9
+  source_year: 1340
+  license: Public domain
+  object_name: 0581Ha. Simone Martini. Madonna from the Annunciation Scene
+  description: 'Madonna from the Annunciation Scene, 1340-1344 (artist - Simone Martini, 1284-1344): Hall 207, State Hermitage
+    Museum, Palace Embankment, 34, Central District, St. Petersburg.'
 ---
 
 ## 中文

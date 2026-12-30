@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sneharshidasgupta
+  date_original: '2023-07-12 23:50:58'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Portrait of an European Lady
+  description: 'Artist: Jamini Roy. Watercolour on paper. 1889-1972. In the Indian Museum, Kolkata.'
 ---
 
 ## 中文

@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: unknown painter
+  date_original: '1582'
+  source_year: 1582
+  license: Public domain
+  object_name: Ottoman army at Tiflis in 1578 (Nusretname miniature)
+  description: Lala Mustafa Paşa 's Ottoman army parading before the walls of Tiflis ( Tbilisi ) in August 1578 after the
+    city had been evacuated by Da' ud Khan . Lala Mustafa Pasha is shown on horseback on the right hand side. A double-page
+    miniature pai
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Berthe Morisot
+  date_original: 1880 date QS:P571,+1880-00-00T00:00:00Z/9
+  source_year: 1880
+  license: Public domain
+  object_name: 'French: Hiver Winter aka Woman with a Muff title QS:P1476,fr:"Hiver" label QS:Lfr,"Hiver" label QS:Len," Winter
+    aka Woman with a Muff "'
+  description: ''
 ---
 
 ## 中文

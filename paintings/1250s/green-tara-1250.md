@@ -80,17 +80,28 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 对于藏族人来说，绿度母是他们佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象。
-description_en: For Tibetans, Green Tara is one of the preeminent figures of their Buddhist faith, a radiant savioress who embodies the female form of the perfect, enlightened mind.
-note: |-
-  一幅约作于十三世纪六十年代、并于2020年重装裱的蛋彩唐卡：《绿度母》——绿色身相的女度母，慈悲与行动的化现。画心52.4×43.2厘米，连同装裱整体107×65厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金以交换方式购藏，以 CC0 开放。
-  
-  源著录给出题材分量：对于藏族人来说，绿度母是其佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象——度母信仰（Tara）在十一世纪后由印度传入西藏，绿度母与白度母为最主要的双尊。此幅「c. 1260s」属西藏早期唐卡，1260年代正值萨迦时代初期，画风承尼泊尔—西藏传统；2020年重装裱说明博物馆对这幅早期唐卡的持续保护。CC0 使全图可自由高清使用。
-  
-  看这幅唐卡，先找度母的绿色身相——绿色在藏传图像里表「行动」与「事业」；再看她的坐姿（一腿盘、一腿垂）与手持的莲花，绿度母的标准像法全在这几个记号里。
-note_en: 'For Tibetans, Green Tara is one of the preeminent figures of their Buddhist faith, a radiant savioress who embodies the female form of the perfect, enlightened mind.
+description_en: 'A tempera thangka painted around the 1360s and remounted in 2020: "Green Tara" - the female Tara with a green
+  body, the embodiment of compassion and action. The heart of the painting is 52.4 x 43.2 cm, and the whole frame is 107 x
+  65 cm. Recorded by unnamed author, now in the collection of the Cleveland Museum of Art, acquired in exchange from the J.
+  H. Wade Fund, available under CC0.
+
+  The source description gives the weight of the theme: For Tibetans, Green Tara is one of the most outstanding images in
+  their Buddhist beliefs. She is a radiant savior and a female image that embodies a perfect a'
+note: '一幅约作于十三世纪六十年代、并于2020年重装裱的蛋彩唐卡：《绿度母》——绿色身相的女度母，慈悲与行动的化现。画心52.4×43.2厘米，连同装裱整体107×65厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade
+  基金以交换方式购藏，以 CC0 开放。
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  源著录给出题材分量：对于藏族人来说，绿度母是其佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象——度母信仰（Tara）在十一世纪后由印度传入西藏，绿度母与白度母为最主要的双尊。此幅「c. 1260s」属西藏早期唐卡，1260年代正值萨迦时代初期，画风承尼泊尔—西藏传统；2020年重装裱说明博物馆对这幅早期唐卡的持续保护。CC0
+  使全图可自由高清使用。
+
+
+  看这幅唐卡，先找度母的绿色身相——绿色在藏传图像里表「行动」与「事业」；再看她的坐姿（一腿盘、一腿垂）与手持的莲花，绿度母的标准像法全在这几个记号里。'
+note_en: 'For Tibetans, Green Tara is one of the preeminent figures of their Buddhist faith, a radiant savioress who embodies
+  the female form of the perfect, enlightened mind.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1260s, mounted 2020，Green Tara，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 980
   height: 1600
   sha256: 19fe1785818b7fbd69ec58539d69f2479ee747399ead250829e99b10a3b61b33
+story_routes:
+- feast-chess-market
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：绿度母，作者不详（源站未著录）
+- 年代/地区：c. 1260s, mounted 2020，跨地域
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Green Tara — 作者不详（源站未著录）'
+- 'Date/region: c. 1260s, mounted 2020 — 跨地域'
+- 'Medium/source: thangka; gum tempera, ink — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1970.156
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《绿度母》（作者不详（源站未著录），c. 1260s, mounted 2020）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Green Tara (作者不详（源站未著录）, c. 1260s, mounted 2020) adds a thangka; gum tempera, ink, and sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: 'Adds a thangka; gum tempera, ink, and gold on sized cotton; mount: silk sample to the 跨地域 sequence, dated c.
+  1260s, mounted 2020, for comparison with related works across periods.'
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1260s, mounted 2020，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![绿度母，蛋彩，c. 1260s, mounted 2020](https://pre19century.chenhua.net/paintings/1250s/green-tara-1250-0a226f28.jpg)
@@ -127,3 +169,9 @@ images:
 源著录给出题材分量：对于藏族人来说，绿度母是其佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象——度母信仰（Tara）在十一世纪后由印度传入西藏，绿度母与白度母为最主要的双尊。此幅「c. 1260s」属西藏早期唐卡，1260年代正值萨迦时代初期，画风承尼泊尔—西藏传统；2020年重装裱说明博物馆对这幅早期唐卡的持续保护。CC0 使全图可自由高清使用。
 
 看这幅唐卡，先找度母的绿色身相——绿色在藏传图像里表「行动」与「事业」；再看她的坐姿（一腿盘、一腿垂）与手持的莲花，绿度母的标准像法全在这几个记号里。
+
+## English
+
+A tempera thangka painted around the 1360s and remounted in 2020: "Green Tara" - the female Tara with a green body, the embodiment of compassion and action. The heart of the painting is 52.4 x 43.2 cm, and the whole frame is 107 x 65 cm. Recorded by unnamed author, now in the collection of the Cleveland Museum of Art, acquired in exchange from the J. H. Wade Fund, available under CC0.
+The source description gives the weight of the theme: For Tibetans, Green Tara is one of the most outstanding images in their Buddhist beliefs. She is a radiant savior and a female image that embodies a perfect and enlightened mind. Tara belief (Tara) was introduced to Tibet from India after the 11th century, with Green Tara and White Tara being the most important twins. This "c. 1260s" is an early thangka in Tibet. The 1260s was the early Sakya era, and the painting style inherits the Nepali-Tibetan tradition. Its re-mounting in 2020 shows the museum's continued protection of this early thangka. CC0 makes the full image freely available for HD use.
+When looking at this thangka, first look for the green body of Tara - green represents "action" and "career" in Tibetan images; then look at her sitting posture (one leg crossed, one leg hanging down) and the lotus in her hand. The standard image of Green Tara is all in these symbols.

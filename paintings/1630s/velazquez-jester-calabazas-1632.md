@@ -97,12 +97,43 @@ note: '一幅巴洛克早期的巨幅油画：《弄臣卡拉巴萨斯肖像》�
 
   看这幅肖像先量角度：画框下沿到视线的关系决定你仰视还是平视这幅像。委拉斯开兹常把人物画在与观者同等的高度——找一找这幅画的视线落在哪里，你就站在了宫廷的哪个位置。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《弄臣卡拉巴萨斯肖像》，作者或署名为迭戈·委拉斯开兹，年代著录为c. 1631–32。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Portrait of the Jester Calabazas (Diego Velázquez, c. 1632) is a oil painting work from Europe, placed within
-  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1631–32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Portrait of the Jester Calabazas (Diego Velázquez, 1632) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A large early Baroque oil painting: "Portrait of Rigoletto Calabasas", which is 1.99.3 centimeters high and
+  1.33.1 centimeters wide after being framed. Record signed Diego Velazquez, dated circa 1631-1632, now in the collection
+  of the Cleveland Museum of Art, open as CC0.
+
+  Calabasas was a jester at the Spanish court who suffered from dwarfism and a stutter and was known for his wise counsel
+  at the court of Philip IV. Velázquez was court painter from 1623, and the way he painted his jesters and dwarfs has been
+  discussed over and over in art history: the figures are placed at the same level as th'
+why_here_zh: 《弄臣卡拉巴萨斯肖像》（迭戈·委拉斯开兹，c. 1631–32）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of the Jester Calabazas (Diego Velázquez, c. 1631–32) adds a 油画 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：弄臣卡拉巴萨斯肖像，迭戈·委拉斯开兹
+- 年代/地区：c. 1631–32，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Portrait of the Jester Calabazas — Diego Velázquez'
+- 'Date/region: c. 1631–32 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1965.15
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1631–32, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1631–32，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《弄臣卡拉巴萨斯肖像》](https://pre19century.chenhua.net/paintings/1630s/velazquez-jester-calabazas-1632-99a069f4.jpg)
 
@@ -114,6 +145,6 @@ why_here_en: In the Europe sequence, Portrait of the Jester Calabazas (Diego Vel
 
 ## English
 
-Portrait of the Jester Calabazas (Diego Velázquez, c. 1632) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Portrait of the Jester Calabazas (Diego Velázquez, 1632) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A large early Baroque oil painting: "Portrait of Rigoletto Calabasas", which is 1.99.3 centimeters high and 1.33.1 centimeters wide after being framed. Record signed Diego Velazquez, dated circa 1631-1632, now in the collection of the Cleveland Museum of Art, open as CC0.
+Calabasas was a jester at the Spanish court who suffered from dwarfism and a stutter and was known for his wise counsel at the court of Philip IV. Velázquez was court painter from 1623, and the way he painted his jesters and dwarfs has been discussed over and over in art history: the figures are placed at the same level as the king's portrait, the background is an actual hall rather than a set, and his gaze is directed toward the viewer—unusual in seventeenth-century hierarchical images. The nearly two-meter-high frame indicates that this is a portrait that has been treated with care, rather than a sketch of a courtly comedy.
+When looking at this portrait, first measure the angle: the relationship between the lower edge of the frame and your line of sight determines whether you look up or down at the portrait. Velázquez often painted his figures at the same height as the viewer - look where the eye falls in the painting to tell where you are in the palace.

@@ -85,12 +85,43 @@ note: '一幅1873–1876年的布面油画：《舞蹈课》——芭蕾舞教�
 
   看这幅画先找角落里那两位观众：他们坐在边缘看着教室，观者的位置被画进了画面；再看教师扶住学生腰际的手——权力画在触碰里，整间教室的秩序就靠这只手维持。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《舞蹈课》，作者或署名为埃德加·德加，年代著录为1873–1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '舞蹈课 by the attributed maker (c. 1874) is a painting work in the Impressionism tradition of Europe. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1873–1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 舞蹈课 (the attributed maker, 1874) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1873 to 1876: "Dance Lesson" - In the ballet classroom, the teacher supports
+  the students to practice, the dancers are in their positions, and there are two spectators sitting in the corner of the
+  picture. Record signed: Edgar Degas (1834–1917) - French Impressionist painter, famous for his dance themes and bathing
+  girl series - now in the Musée d''Orsay, Paris, 85 x 75 cm, public domain.
+
+  Degas painted ballet themes hundreds of times in his life, and the classroom scene was his most disciplined subject: the
+  teacher supported the students, the dancer adjusted her s'
+why_here_zh: 《舞蹈课》（埃德加·德加，1873–1876）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 舞蹈课 (埃德加·德加, 1873–1876) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：舞蹈课，埃德加·德加
+- 年代/地区：1873–1876，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 舞蹈课 — 埃德加·德加'
+- 'Date/region: 1873–1876 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AEdgar_Degas_-_La_Classe_de_danse.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1873–1876, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1873–1876，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《舞蹈课》](https://paint19c.chenhua.net/paintings/1870s/degas-dance-class-1874-4d4cc1f3.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 舞蹈课 (the attributed maker, 1874) serv
 
 ## English
 
-舞蹈课 by the attributed maker (c. 1874) is a painting work in the Impressionism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 舞蹈课 (the attributed maker, 1874) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1873 to 1876: "Dance Lesson" - In the ballet classroom, the teacher supports the students to practice, the dancers are in their positions, and there are two spectators sitting in the corner of the picture. Record signed: Edgar Degas (1834–1917) - French Impressionist painter, famous for his dance themes and bathing girl series - now in the Musée d'Orsay, Paris, 85 x 75 cm, public domain.
+Degas painted ballet themes hundreds of times in his life, and the classroom scene was his most disciplined subject: the teacher supported the students, the dancer adjusted her skirt, and the audience waited on the sidelines - the front stage and the backstage were cut by diagonal lines. Around 1874, before and after the first Impressionist exhibition, Degas rejected the loose brushwork of Impressionism, and still adhered to classical rules in lines and composition; this academic Impressionism always kept him at a distance from his colleagues.
+When looking at this painting, first look at the two viewers in the corner: they are sitting on the edge looking at the classroom, and the position of the viewer is included in the painting; then look at the teacher's hand holding the student's waist - power is drawn in the touch, and the order of the entire classroom is maintained by this hand.

@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wassily Kandinsky
+  date_original: '2023-12-15 15:15:05'
+  source_year: 2023
+  license: Public domain
+  object_name: Kandinsky - Untitled 1940 - 2
+  description: 'Artist: Vassily Kandinsky Title : Untitled Date: 1940 Gouache on brown card. See other version below. Taken
+    at the Art gallery of New South Wales.'
 ---
 
 ## 中文

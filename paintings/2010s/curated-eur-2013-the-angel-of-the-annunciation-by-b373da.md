@@ -153,6 +153,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: 24 April 2013, 16:02:24
+  source_year: 2013
+  license: CC0
+  object_name: The Angel of the Annunciation by Simone Martini, c. 1333, tempera on panel - National Gallery of Art, Washington
+    - DSC00170
+  description: The Angel of the Annunciation by Simone Martini, c. 1333, tempera on panel - National Gallery of Art, Washington,
+    DC, USA. This painting is in the public domain because the artist died more than 70 years ago.
 ---
 
 ## 中文

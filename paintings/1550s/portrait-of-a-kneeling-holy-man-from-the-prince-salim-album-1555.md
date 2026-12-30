@@ -27,8 +27,10 @@ place: 南亚
 place_en: South Asia
 china: false
 medium: 蛋彩
-medium_en: Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold flowers and geometric motifs
-medium_detail: Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold flowers and geometric motifs
+medium_en: Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold flowers
+  and geometric motifs
+medium_detail: Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold flowers
+  and geometric motifs
 creator: Mir Sayyid Ali
 creator_en: Mir Sayyid Ali
 creator_status: named
@@ -57,8 +59,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-kneeling-holy-man-from-the-prince-salim-album-1555-eeace280.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.295/2013.295_print.jpg
@@ -71,7 +75,8 @@ image_repo: pre19century
 image_original_sha256: 4d5ad70d310626b114914f88bbe726deb507218b69749f0df7294678dcb2d10e
 image_processing: long-edge-1600-q82
 image_alt_zh: 跪着的圣人肖像，选自萨利姆王子画册，蛋彩，c. 1556–60; border c. 1602
-image_alt_en: Portrait of a kneeling holy man, from the Prince Salim Album, Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold flowers and geometric motifs, c. 1556–60; border c. 1602
+image_alt_en: Portrait of a kneeling holy man, from the Prince Salim Album, Gum tempera, ink, and gold on paper, laid down
+  on an album page with cream borders decorated with gold flowers and geometric motifs, c. 1556–60; border c. 1602
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +85,26 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 跪着的人物是一位江湖术士，身着苏菲派神秘主义者的蓝色长袍。
-description_en: The kneeling figure is a charlatan holy man who wears the blue robe of a Sufi mystic.
-note: |-
-  一幅约 1556–60 年的莫卧儿细密画页，出自萨利姆王子画册：跪着的人物，蛋彩、墨与金施于纸上，画心 12×7.1 厘米，整页 23.3×14.9 厘米，边框约 1602 年装饰。记录署名米尔·赛义德·阿里（Mir Sayyid Ali）——大不里士出身的细密画大师，十六世纪中叶应邀入莫卧儿宫廷；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page, circa 1556–60, from the Album of Prince Salim: Kneeling figure, tempera, ink and
+  gold on paper, center 12 × 7.1 cm, full page 23.3 × 14.9 cm, decorated border circa 1602. The record is signed by Mir Sayyid
+  Ali, a master of miniature painting who was born in Tabriz. He was invited to the Mughal court in the mid-16th century.
+  It is now in the Cleveland Museum of Art. It has been donated to the collection by many collectors and is open to the public
+  under CC0.
+
+  Source Note: The kneeling figure is a charlatan, dressed in the blue robes of a Sufi mystic. The blue robe and kn'
+note: '一幅约 1556–60 年的莫卧儿细密画页，出自萨利姆王子画册：跪着的人物，蛋彩、墨与金施于纸上，画心 12×7.1 厘米，整页 23.3×14.9 厘米，边框约 1602 年装饰。记录署名米尔·赛义德·阿里（Mir Sayyid
+  Ali）——大不里士出身的细密画大师，十六世纪中叶应邀入莫卧儿宫廷；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
+
+
   源注著录：跪着的人物是一名江湖术士，身着苏菲派神秘主义者的蓝色长袍。蓝色长袍与跪姿在图像里是身份符号——术士、苦行僧与托钵者共享这套着装。米尔·赛义德·阿里以人物与肖像见长，此页正是其人物传统的延伸。
-  
-  读这页先找蓝色长袍：它在画面里是唯一的强色，视线自然落向跪着的人；再看边框的金花装饰——画心之外，边框同样在讲述这本书的贵气。
+
+
+  读这页先找蓝色长袍：它在画面里是唯一的强色，视线自然落向跪着的人；再看边框的金花装饰——画心之外，边框同样在讲述这本书的贵气。'
 note_en: 'The kneeling figure is a charlatan holy man who wears the blue robe of a Sufi mystic.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1556–60; border c. 1602，Portrait of a kneeling holy man, from the Prince Salim Album，Mir Sayyid Ali，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +132,38 @@ images:
   width: 1060
   height: 1600
   sha256: 3e351f539d272905ef0d560b50bc9d9f2a140dd98e854f11aaade27e53694725
+story_routes:
+- continuous-narrative
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：跪着的圣人肖像，选自萨利姆王子画册，Mir Sayyid Ali
+- 年代/地区：c. 1556–60; border c. 1602，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a kneeling holy man, from the Prince S — Mir Sayyid Ali'
+- 'Date/region: c. 1556–60; border c. 1602 — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.295
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《跪着的圣人肖像，选自萨利姆王子画册》（Mir Sayyid Ali，c. 1556–60; border c. 1602）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a kneeling holy man, from the Prince Salim Album (Mir Sayyid Ali, c. 1556–60; border c. 1602) adds
+  a Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold
+  flowers and geometric motifs sample to the 南亚 sequence, dated c. 1556–60; border c. 1602, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1556–60; border c. 1602，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![跪着的圣人肖像，选自萨利姆王子画册，蛋彩，c. 1556–60; border c. 1602](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-kneeling-holy-man-from-the-prince-salim-album-1555-eeace280.jpg)
@@ -127,3 +173,9 @@ images:
 源注著录：跪着的人物是一名江湖术士，身着苏菲派神秘主义者的蓝色长袍。蓝色长袍与跪姿在图像里是身份符号——术士、苦行僧与托钵者共享这套着装。米尔·赛义德·阿里以人物与肖像见长，此页正是其人物传统的延伸。
 
 读这页先找蓝色长袍：它在画面里是唯一的强色，视线自然落向跪着的人；再看边框的金花装饰——画心之外，边框同样在讲述这本书的贵气。
+
+## English
+
+A Mughal miniature page, circa 1556–60, from the Album of Prince Salim: Kneeling figure, tempera, ink and gold on paper, center 12 × 7.1 cm, full page 23.3 × 14.9 cm, decorated border circa 1602. The record is signed by Mir Sayyid Ali, a master of miniature painting who was born in Tabriz. He was invited to the Mughal court in the mid-16th century. It is now in the Cleveland Museum of Art. It has been donated to the collection by many collectors and is open to the public under CC0.
+Source Note: The kneeling figure is a charlatan, dressed in the blue robes of a Sufi mystic. The blue robe and kneeling figure are status symbols in the image - sorcerers, ascetics and mendicants share this attire. Mir Said Ali was known for his figures and portraits, and this page is an extension of his figurative tradition.
+When reading this page, first look for the blue robe: it is the only strong color in the picture, and the gaze naturally falls on the kneeling person; then look at the gold flower decoration on the border - beyond the heart of the painting, the border also tells the story of the nobility of this book.

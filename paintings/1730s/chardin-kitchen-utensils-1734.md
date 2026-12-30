@@ -95,13 +95,43 @@ note: '一幅约1734年的油画：《厨房用具、韭葱、鱼与鸡蛋》，
 
   看这幅画先盯那口铜壶与鱼：夏尔丹画金属靠反光，画鱼鳞靠薄涂；再看笔触的方向——他的厚涂让物件有了触感，静物的力量在克制，不在排场。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《厨房用具、韭葱、鱼与鸡蛋》，作者或署名为让-巴蒂斯特-西梅翁·夏尔丹，年代著录为c. 1734。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1734 and attributed to the attributed maker, Kitchen Utensils with Leeks, Fish, and Eggs uses
-  oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its
-  composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1734，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Kitchen Utensils with Leeks, Fish, and Eggs (the attributed maker, 1734) serves as a
-  oil painting example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'An oil painting from about 1734: "Kitchen Utensils, Leeks, Fish and Eggs", with frame dimensions of approximately
+  52.5 x 60.5 cm. Recorded signed as Jean-Baptiste-Simeon Chardin—eighteenth-century French master of still-life painting;
+  Cleveland Museum of Art, open to CC0.
+
+  In Chardin''s hand, the still life of kitchen utensils (nature morte) is not a display but a trace of labor: pots, copper
+  kettles, chopping boards are juxtaposed with fish, eggs, and leeks to be processed, and everyday objects are painted with
+  weight. In the eighteenth century, French still life paintings were moving from the'
+why_here_zh: 《厨房用具、韭葱、鱼与鸡蛋》（让-巴蒂斯特-西梅翁·夏尔丹，c. 1734）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kitchen Utensils with Leeks, Fish, and Eggs (让-巴蒂斯特-西梅翁·夏尔丹, c. 1734) adds a 油画 sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：厨房用具、韭葱、鱼与鸡蛋，让-巴蒂斯特-西梅翁·夏尔丹
+- 年代/地区：c. 1734，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Kitchen Utensils with Leeks, Fish, and Eggs — 让-巴蒂斯特-西梅翁·夏尔丹'
+- 'Date/region: c. 1734 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1980.37
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1734, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1734，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《厨房用具、韭葱、鱼与鸡蛋》](https://pre19century.chenhua.net/paintings/1730s/chardin-kitchen-utensils-1734-28ca0a9a.jpg)
 
@@ -113,6 +143,6 @@ why_here_en: In the Europe sequence, Kitchen Utensils with Leeks, Fish, and Eggs
 
 ## English
 
-Dated around 1734 and attributed to the attributed maker, Kitchen Utensils with Leeks, Fish, and Eggs uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Kitchen Utensils with Leeks, Fish, and Eggs (the attributed maker, 1734) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from about 1734: "Kitchen Utensils, Leeks, Fish and Eggs", with frame dimensions of approximately 52.5 x 60.5 cm. Recorded signed as Jean-Baptiste-Simeon Chardin—eighteenth-century French master of still-life painting; Cleveland Museum of Art, open to CC0.
+In Chardin's hand, the still life of kitchen utensils (nature morte) is not a display but a trace of labor: pots, copper kettles, chopping boards are juxtaposed with fish, eggs, and leeks to be processed, and everyday objects are painted with weight. In the eighteenth century, French still life paintings were moving from the traditional richness of Flanders to a simple poetry. Chardin was famous for his gray tones and thick paint, which allowed ordinary objects to emit a quiet light. This painting is medium in size and belongs to his common table still life scale. The details of the picture are based on the description, and the placement intention is not fictitious.
+When looking at this painting, first stare at the copper pot and the fish: Chardin relied on reflection to paint metal, and thin paint to paint fish scales; then look at the direction of the brushstrokes - his thick paint gives the object a tactile feel, and the power of the still life is restrained and not ostentatious.

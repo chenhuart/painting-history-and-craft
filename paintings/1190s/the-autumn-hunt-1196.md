@@ -80,17 +80,27 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 骑马和狩猎在中国东北边境生活的契丹族和女真族中尤为盛行。
-description_en: Equestrian pursuits and hunting were particularly popular among the Khitan (also spelled “Qidan”) and Jurchen, ethnic groups who lived along China’s northeastern border.
-note: |-
-  一幅约作于十三世纪初（约1201–4年）的绢本设色册页：《秋季狩猎》——骑猎之景，人物与马匹行进于秋冬之交的野外。画心24.4×27.3厘米，连同卡纸整体33.3×40.5厘米。记录署名陳居中——南宋画院画家，人物、番马、山水兼能。现藏克利夫兰艺术博物馆，经 Charles W. Harkness Endowment Fund 购藏，以 CC0 开放。
-  
-  源著录给出了题材的背景：骑马和狩猎在中国东北边境生活的契丹族与女真族中尤为盛行——女真建立金朝后与宋通使、榷场，骑猎既是生计也是武备，宋人画「骑猎」因而带有观察北方民族的纪实意味。陈居中传称的这幅册页以小幅写大景，人物、马匹的动势与秋冬旷野的空旷形成对照。CC0 使小页可自由高清使用。
-  
-  看这幅画，先找马的动线——骑猎图的灵魂是「动」，马的四蹄与人的缰绳构成节奏；再看远景的留白，秋冬之交的天空与旷野，是南宋小品惯用的「空」。
-note_en: 'Equestrian pursuits and hunting were particularly popular among the Khitan (also spelled “Qidan”) and Jurchen, ethnic groups who lived along China’s northeastern border.
+description_en: 'A color album on silk painted around the beginning of the 13th century (around 1201-4): "Autumn Hunting"
+  - a scene of mounted hunting, with figures and horses traveling in the wild at the turn of autumn and winter. The center
+  of the painting is 24.4 x 27.3 cm, and the total size including the cardboard is 33.3 x 40.5 cm. The record is signed by
+  Chen Juzhong - a painter from the Painting Academy of the Southern Song Dynasty, who is good at figures, horses, and landscapes.
+  Currently in the collection of the Cleveland Museum of Art, acquired through the Charles W. Harkness Endowment Fund, and
+  rel'
+note: '一幅约作于十三世纪初（约1201–4年）的绢本设色册页：《秋季狩猎》——骑猎之景，人物与马匹行进于秋冬之交的野外。画心24.4×27.3厘米，连同卡纸整体33.3×40.5厘米。记录署名陳居中——南宋画院画家，人物、番马、山水兼能。现藏克利夫兰艺术博物馆，经
+  Charles W. Harkness Endowment Fund 购藏，以 CC0 开放。
 
 
-  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about the order of life than the anecdote does.'
+  源著录给出了题材的背景：骑马和狩猎在中国东北边境生活的契丹族与女真族中尤为盛行——女真建立金朝后与宋通使、榷场，骑猎既是生计也是武备，宋人画「骑猎」因而带有观察北方民族的纪实意味。陈居中传称的这幅册页以小幅写大景，人物、马匹的动势与秋冬旷野的空旷形成对照。CC0
+  使小页可自由高清使用。
+
+
+  看这幅画，先找马的动线——骑猎图的灵魂是「动」，马的四蹄与人的缰绳构成节奏；再看远景的留白，秋冬之交的天空与旷野，是南宋小品惯用的「空」。'
+note_en: 'Equestrian pursuits and hunting were particularly popular among the Khitan (also spelled “Qidan”) and Jurchen, ethnic
+  groups who lived along China’s northeastern border.
+
+
+  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about
+  the order of life than the anecdote does.'
 evidence:
   claim: c. 1201–4，The Autumn Hunt，陳居中，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +118,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- children-mothers-family
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：秋季狩猎，陳居中
+- 年代/地区：c. 1201–4，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Autumn Hunt — Chen Juzhong'
+- 'Date/region: c. 1201–4 — 中国'
+- 'Medium/source: album leaf, ink and color — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1930.314
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《秋季狩猎》（陳居中，c. 1201–4）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Autumn Hunt (Chen Juzhong, c. 1201–4) adds a album leaf, ink and color on s sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a album leaf, ink and color on silk sample to the 中国 sequence, dated c. 1201–4, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1201–4，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![秋季狩猎，绢本设色，c. 1201–4](https://pre19century.chenhua.net/paintings/1190s/the-autumn-hunt-1196-2378b45c.jpg)
@@ -117,3 +158,9 @@ audit:
 源著录给出了题材的背景：骑马和狩猎在中国东北边境生活的契丹族与女真族中尤为盛行——女真建立金朝后与宋通使、榷场，骑猎既是生计也是武备，宋人画「骑猎」因而带有观察北方民族的纪实意味。陈居中传称的这幅册页以小幅写大景，人物、马匹的动势与秋冬旷野的空旷形成对照。CC0 使小页可自由高清使用。
 
 看这幅画，先找马的动线——骑猎图的灵魂是「动」，马的四蹄与人的缰绳构成节奏；再看远景的留白，秋冬之交的天空与旷野，是南宋小品惯用的「空」。
+
+## English
+
+A color album on silk painted around the beginning of the 13th century (around 1201-4): "Autumn Hunting" - a scene of mounted hunting, with figures and horses traveling in the wild at the turn of autumn and winter. The center of the painting is 24.4 x 27.3 cm, and the total size including the cardboard is 33.3 x 40.5 cm. The record is signed by Chen Juzhong - a painter from the Painting Academy of the Southern Song Dynasty, who is good at figures, horses, and landscapes. Currently in the collection of the Cleveland Museum of Art, acquired through the Charles W. Harkness Endowment Fund, and released under CC0.
+The original description gives the background of the subject matter: Horseback riding and hunting are particularly popular among the Khitan and Jurchen tribes living on the northeastern border of China. After the Jurchens established the Jin Dynasty, they communicated with the Song Dynasty and negotiated with the Song Dynasty. Horseback riding and hunting were both livelihood and armament. The Song Dynasty paintings of "horseback riding" therefore have a documentary meaning of observing the northern peoples. This album, which is said to have been painted by Chen Juzhong, depicts a large scene in a small format, with the movements of the characters and horses contrasting with the emptiness of the autumn and winter wilderness. CC0 makes minipages freely available for HD use.
+When looking at this painting, first look for the movement of the horse - the soul of the riding and hunting painting is "movement", the horse's four hooves and the man's reins form a rhythm; then look at the blank space in the distant view. The sky and wilderness at the turn of autumn and winter are the "emptiness" commonly used in sketches of the Southern Song Dynasty.

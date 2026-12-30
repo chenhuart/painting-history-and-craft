@@ -147,6 +147,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: between circa 1330 and circa 1340 date QS:P571,+1350-00-00T00:00:00Z/7,P1319,+1330-00-00T00:00:00Z/9,P1326,+1340-00-00T0
+  source_year: 1330
+  license: Public domain
+  object_name: The death of the hero Rustam and his horse Rakhsh, Folio from the Great Mongol Shahnameh
+  description: The death of the hero Rustam and his horse Rakhsh, Folio from the Great Mongol Shahnameh. Artist Unknown. Painting
+    in goauche on paper. 40.7 x 29.6 cm. Tabriz, 1330/1340. British Museum 1948,1211,0.25
 ---
 
 ## 中文

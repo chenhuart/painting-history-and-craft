@@ -98,12 +98,43 @@ note: '一幅版画：《红海中的法老军队覆灭》，未装裱 40×55 �
 
   看这幅版先找浪：水在版画里全靠排线密度堆出来，线越密水越深；再看构图的对角——追兵与海岸的斜线，就是「淹没」的动势线。'
 description_zh: 本页是一件收录于欧洲图像序列的版画文献《红海中的法老军队覆灭》，作者或署名为提香（及多梅尼科·达莱·格雷凯），年代著录为1514–15, printed 1549。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Submersion of Pharaoh's Army in the Red Sea (Titian, c. 1515) is a print work from Europe, placed within
-  High Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件版画样本，年代著录为1514–15, printed 1549，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Submersion of Pharaoh's Army in the Red Sea (Titian, 1515) serves as a print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'One print: The Fall of Pharaoh''s Army in the Red Sea, unframed 40 x 55 cm. The record is signed by Titian,
+  and the engraver was Domenico Dale Grecay; the date_label states that it was drawn in 1514–15 and printed in 1549. It is
+  now in the collection of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the
+  picture. Here is an overview based on generally accepted art history knowledge.
+
+  The theme is taken from the Book of Exodus: the Israelites crossed the Red Sea, and the pursuing Pharaoh''s army was drowned
+  by the sea. This is a standard picture of "mira'
+why_here_zh: 《红海中的法老军队覆灭》（提香（及多梅尼科·达莱·格雷凯），1514–15, printed 1549）为欧洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Submersion of Pharaoh's Army in the Red Sea (Titian, 1514–15, printed 1549) adds a 版画 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：红海中的法老军队覆灭，提香（及多梅尼科·达莱·格雷凯）
+- 年代/地区：1514–15, printed 1549，欧洲
+- 媒介/来源：版画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: The Submersion of Pharaoh''s Army in the Red Sea — Titian'
+- 'Date/region: 1514–15, printed 1549 — 欧洲'
+- 'Medium/source: 版画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1952.296
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 版画 sample to the 欧洲 sequence, dated 1514–15, printed 1549, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1514–15, printed 1549，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《红海中的法老军队覆灭》](https://pre19century.chenhua.net/paintings/1510s/titian-submersion-pharaoh-1549-6d037765.jpg)
 
@@ -115,6 +146,6 @@ why_here_en: In the Europe sequence, The Submersion of Pharaoh's Army in the Red
 
 ## English
 
-The Submersion of Pharaoh's Army in the Red Sea (Titian, c. 1515) is a print work from Europe, placed within High Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The Submersion of Pharaoh's Army in the Red Sea (Titian, 1515) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+One print: The Fall of Pharaoh's Army in the Red Sea, unframed 40 x 55 cm. The record is signed by Titian, and the engraver was Domenico Dale Grecay; the date_label states that it was drawn in 1514–15 and printed in 1549. It is now in the collection of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+The theme is taken from the Book of Exodus: the Israelites crossed the Red Sea, and the pursuing Pharaoh's army was drowned by the sea. This is a standard picture of "miraculous intervention in history". The waves, drowning horses and people, and the distant shore, form a complete set of readable narratives. The production of prints is divided into two lines: Titian finalized the drawings or participated in the design, and Grequet made the engravings. The Venetian painter's drawings were converted into printed matter by the engraver, which was the norm in the circulation of images in the sixteenth century. The date field records 1515 and the label indicates that it was printed as late as 1549. The "drawing year" and "printing year" of the print could have been separated by several decades.
+When looking at this print, first look for the waves: the water in the print is formed entirely by the density of the lines. The denser the lines, the deeper the water. Then look at the diagonal line of the composition - the diagonal line between the pursuer and the coast, which is the dynamic line of "submergence".

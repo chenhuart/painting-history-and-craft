@@ -157,6 +157,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Possibly the atelier of Ghulam ‘Ali Khan and others
+  date_original: circa 1816 date QS:P,+1816-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1816
+  license: Public domain
+  object_name: Painting of villagers at Rania (located in modern-day Haryana), circa 1816. Painted by the company artists
+    Ghulam ‘Ali Khan and others
+  description: Painting of villagers at Rania (located in modern-day Haryana), circa 1816. Painted by the company artists
+    Ghulam ‘Ali Khan and others. Opaque watercolour on paper. Numbered "107" to the upper right; numbered and inscribed on
+    the reverse in
 ---
 
 ## 中文

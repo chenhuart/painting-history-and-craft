@@ -142,6 +142,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: PtrQs
+  date_original: '2017-01-04'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: BraunschweigerDom Vierung WB2485 DSC00065 PtrQs
+  description: Brunswick Cathedral St. Blasii, painting in the Crossing. The romanesque nave of the Brunswick Cathedral was
+    built between 1173 and 1226. After many additions over the centuries, the original paintings from the middle of the 13th
+    century we
 ---
 
 ## 中文

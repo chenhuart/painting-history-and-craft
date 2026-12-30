@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Robert Koldewey
+  date_original: '1914'
+  source_year: 1914
+  license: Public domain
+  object_name: Enameled wall length of Ishtar gate
+  description: Version of File:Enamelled piece of Ishtar gate with color added.
 ---
 
 ## 中文

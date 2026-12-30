@@ -95,12 +95,43 @@ note: '一幅约 1598–99 年的布面油画：《朱迪斯斩首荷罗孚尼�
 
   看这幅画先找光：刀锋与脸上。再看三人的位置关系：按压、挥剑、协助，动作的链条就是叙事——朱迪斯的表情是全画最不经修饰的一笔。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《朱迪斯斩首荷罗孚尼》，作者或署名为卡拉瓦乔，年代著录为约1598–1599。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1599 by the attributed maker, Judith Beheading Holofernes belongs to the visual tradition
-  of Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1598–1599，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Judith Beheading Holofernes (the attributed maker, 1599) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Oil on canvas, circa 1598–99: Judith Beheading Holofernes, 145 × 195 cm. Recorded signed by Caravaggio, the
+  founder of Italian Baroque painting; now in the Palazzo Barberini, Rome, open to the public domain. The source site does
+  not provide a description of the scene, but here is an overview based on the subject matter tradition and Caravaggio''s
+  recognized style.
+
+  Judith''s beheading of Holofernes is taken from the "Apocrypha": The widow Judith sneaked into the Assyrian military camp,
+  trapped and killed the commander Holofernes, and saved the city. Caravaggio used strong chiaroscuro to handle th'
+why_here_zh: 《朱迪斯斩首荷罗孚尼》（卡拉瓦乔，约1598–1599）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Judith Beheading Holofernes (卡拉瓦乔, 约1598–1599) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：朱迪斯斩首荷罗孚尼，卡拉瓦乔
+- 年代/地区：约1598–1599，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Judith Beheading Holofernes — 卡拉瓦乔'
+- 'Date/region: 约1598–1599 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ACaravaggio_Judith_Beheading_Holofernes.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1598–1599, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1598–1599，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《朱迪斯斩首荷罗孚尼》](https://pre19century.chenhua.net/paintings/1590s/caravaggio-judith-1599-af594aa0.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Judith Beheading Holofernes (the attributed
 
 ## English
 
-Created around 1599 by the attributed maker, Judith Beheading Holofernes belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Judith Beheading Holofernes (the attributed maker, 1599) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Oil on canvas, circa 1598–99: Judith Beheading Holofernes, 145 × 195 cm. Recorded signed by Caravaggio, the founder of Italian Baroque painting; now in the Palazzo Barberini, Rome, open to the public domain. The source site does not provide a description of the scene, but here is an overview based on the subject matter tradition and Caravaggio's recognized style.
+Judith's beheading of Holofernes is taken from the "Apocrypha": The widow Judith sneaked into the Assyrian military camp, trapped and killed the commander Holofernes, and saved the city. Caravaggio used strong chiaroscuro to handle this subject: one person holds down the struggling Holofernes, Judith wields a sword, and the old woman assists - the scene is like a theater, with light coming from above, and the characters' expressions and movements are unmodified; chiaroscuro focuses the drama on the blade and face.
+When looking at this painting, look for light first: the blade and the face. Let’s look at the positional relationship of the three people: pressing, swinging the sword, and assisting. The chain of actions is the narrative - Judith’s expression is the most unmodified touch in the whole painting.

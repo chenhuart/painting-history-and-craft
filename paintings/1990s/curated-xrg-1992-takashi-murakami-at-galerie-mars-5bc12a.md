@@ -142,6 +142,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: IthakaDarinPappas
+  date_original: '1992-02-01'
+  source_year: 1992
+  license: CC BY-SA 4.0
+  object_name: Takashi Murakami at Galerie Mars Tokyo 1992. Photo by Ithaka Darin Pappas
+  description: World-renowned "superflat" artist Takashi Murakami, on his thirtieth birthday, Feburary 1st 1992, at Galerie
+    Mars in Shibuya-Ku,Tokyo 1992. Photographed (with some of his early works) by Ithaka Darin Pappas
 ---
 
 ## 中文

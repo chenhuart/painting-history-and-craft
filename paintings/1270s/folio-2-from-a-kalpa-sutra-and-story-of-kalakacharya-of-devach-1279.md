@@ -6,7 +6,8 @@ type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年�
 review_status: clean
 title: 《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》
 title_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso)'
-title_original: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso)'
+title_original: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text
+  (verso)'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1279
 date_label: '1279'
@@ -71,7 +72,8 @@ image_repo: pre19century
 image_original_sha256: 37472854a2a2cb0ba85db2968ca033b5cc4882b4d6b096019a862e3f8d1906af
 image_processing: long-edge-1600-q82
 image_alt_zh: 第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面），蛋彩，1279
-image_alt_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso), gum tempera and ink on palm leaf, 1279'
+image_alt_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text
+  (verso), gum tempera and ink on palm leaf, 1279'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +82,31 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 第2页，选自《劫世经》和《德瓦钱德拉的卡拉卡查雅故事》：坐于宝座上的僧侣乔达摩（正面）；文字（背面），1279年。
-description_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso), 1279.'
-note: |-
-  一叶作于1279年的棕榈叶手稿：《劫经》与《提婆旃陀的迦拉迦查雅故事》第2页——正面为坐于宝座上的僧侣乔达摩，背面为文字。整体4.4×35.2厘米，细长一条，是贝叶手稿的标准形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出文本背景：《劫经》与《迦拉迦查雅故事》成对出现，讲述提婆旃陀（Deva Chandana）的皈依与传法故事，属耆那教叙事文献；「乔达摩」即耆那教主大雄（Mahavira）的另一名号——大雄出身乔达摩家族，故称乔达摩。手稿以棕榈叶为载体，正面图像、背面经文，图与文各占一面，是十二至十三世纪印度西部写本系统的常见形态。CC0 使这页贝叶可自由高清使用。
-  
-  看这页画，先找宝座的纹样与华盖——宝座是高-seat，是「说法者」的等级符号；再看僧侣的手印与坐姿，传法图像的身份全在姿势的细节里。
-note_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso), 1279.
+description_en: 'A palm leaf manuscript written in 1279: The Kalpa Sutra and the Story of Kalakacharya of Devachandra, page
+  2 - the front shows the monk Gautama sitting on the throne, and the back has text. The overall size is 4.4 x 35.2 centimeters
+  and is long and thin, which is the standard shape of the Bayeux manuscript. Documented by unnamed author, now in the collection
+  of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+
+  The source description gives the background of the text: "The Kalpa Sutra" and "The Story of Kalakacharya" appear in pairs,
+  telling the stor'
+note: '一叶作于1279年的棕榈叶手稿：《劫经》与《提婆旃陀的迦拉迦查雅故事》第2页——正面为坐于宝座上的僧侣乔达摩，背面为文字。整体4.4×35.2厘米，细长一条，是贝叶手稿的标准形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J.
+  H. Wade 基金购藏，以 CC0 开放。
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  源著录给出文本背景：《劫经》与《迦拉迦查雅故事》成对出现，讲述提婆旃陀（Deva Chandana）的皈依与传法故事，属耆那教叙事文献；「乔达摩」即耆那教主大雄（Mahavira）的另一名号——大雄出身乔达摩家族，故称乔达摩。手稿以棕榈叶为载体，正面图像、背面经文，图与文各占一面，是十二至十三世纪印度西部写本系统的常见形态。CC0
+  使这页贝叶可自由高清使用。
+
+
+  看这页画，先找宝座的纹样与华盖——宝座是高-seat，是「说法者」的等级符号；再看僧侣的手印与坐姿，传法图像的身份全在姿势的细节里。'
+note_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso),
+  1279.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: '1279，Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: '1279，Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text
+    (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: '1971.123'
   reference_url: https://clevelandart.org/art/1971.123
@@ -108,6 +122,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字，作者不详（源站未著录）
+- 年代/地区：1279，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Folio 2, from a Kalpa-sutra and Story of Kalakacha — 作者不详（源站未著录）'
+- 'Date/region: 1279 — 南亚'
+- 'Medium/source: gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.123
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》（作者不详（源站未著录），1279）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra:  (作者不详（源站未著录）, 1279) adds a gum tempera
+  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1279, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1279，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devach-1279-2aac20c7.jpg)
@@ -117,3 +162,9 @@ audit:
 源著录给出文本背景：《劫经》与《迦拉迦查雅故事》成对出现，讲述提婆旃陀（Deva Chandana）的皈依与传法故事，属耆那教叙事文献；「乔达摩」即耆那教主大雄（Mahavira）的另一名号——大雄出身乔达摩家族，故称乔达摩。手稿以棕榈叶为载体，正面图像、背面经文，图与文各占一面，是十二至十三世纪印度西部写本系统的常见形态。CC0 使这页贝叶可自由高清使用。
 
 看这页画，先找宝座的纹样与华盖——宝座是高-seat，是「说法者」的等级符号；再看僧侣的手印与坐姿，传法图像的身份全在姿势的细节里。
+
+## English
+
+A palm leaf manuscript written in 1279: The Kalpa Sutra and the Story of Kalakacharya of Devachandra, page 2 - the front shows the monk Gautama sitting on the throne, and the back has text. The overall size is 4.4 x 35.2 centimeters and is long and thin, which is the standard shape of the Bayeux manuscript. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+The source description gives the background of the text: "The Kalpa Sutra" and "The Story of Kalakacharya" appear in pairs, telling the story of Deva Chandana's conversion and teaching, which is a narrative document of Jainism; "Gautama" is another name of the Jain leader Mahavira - Mahavira was born in the Gautama family, so he is called Gautama. The manuscript uses palm leaves as a carrier, with images on the front and scriptures on the back. Pictures and text occupy one side each. This is a common form of manuscript systems in western India from the 12th to 13th centuries. CC0 makes this page Bayeux freely available in high definition.
+When looking at the painting on this page, first look for the pattern of the throne and the canopy - the throne is a high-seat, which is the rank symbol of the "speaker"; then look at the monk's handprints and sitting posture. The identity of the image of teaching the Dharma is all in the details of the posture.

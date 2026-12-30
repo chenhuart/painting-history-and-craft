@@ -112,12 +112,46 @@ note: '查尔斯·希勒 1920 年的布面油画，41 × 48.5 厘米，题为《
 
   在“城市与日常”的铁路线索里，希勒用精确主义的几何切面，把高架铁路和摩天楼压成同一套城市节奏：铁路不是风景的例外，而是风景的新骨架。希勒的精确主义把城市画成乐谱：明暗是音高，形状是节拍。'
 description_zh: 本页是一件收录于北美图像序列的布面油画文献《教堂街高架铁路》，作者或署名为查尔斯·希勒，年代著录为1920。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by Charles Sheeler, Church Street El belongs to the visual tradition of North America
-  and is rendered in oil on canvas. It can be read as a selected themes image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件布面油画样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Church Street El (Charles Sheeler, 1920) serves as a oil on canvas example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Starting from scenes from the movie "Manhattan," Hiller simplified Broadway, Wall Street, and the Church
+  Street Elevated Railway into the rhythm of light, dark, and shape.
+
+  In the "railway" clue of "city and daily life", the elevated railway and skyscrapers are pressed into the same urban rhythm
+  using precise geometric sections.
+
+  Charles Shearer’s 1920 oil on canvas, 41 × 48.5 cm, entitled Church Street Elevated Railway, Cleveland Museum of Art, acquired
+  with a grant from the Mr. and Mrs. William H. Marlatt Fund, available under CC0.
+
+  Starting from scenes from the movie "Manhattan," Hiller simpli'
+why_here_zh: 《教堂街高架铁路》（查尔斯·希勒，1920）为北美序列提供一件布面油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Church Street El (Charles Sheeler, 1920) adds a oil on canvas sample to the 北美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：教堂街高架铁路，查尔斯·希勒
+- 年代/地区：1920，北美
+- 媒介/来源：布面油画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Church Street El — Charles Sheeler'
+- 'Date/region: 1920 — 北美'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1977.43
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a oil on canvas sample to the 北美 sequence, dated 1920, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件布面油画样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -135,6 +169,9 @@ why_here_en: In the North America sequence, Church Street El (Charles Sheeler, 1
 
 ## English
 
-Created around 1920 by Charles Sheeler, Church Street El belongs to the visual tradition of North America and is rendered in oil on canvas. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Church Street El (Charles Sheeler, 1920) serves as a oil on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Starting from scenes from the movie "Manhattan," Hiller simplified Broadway, Wall Street, and the Church Street Elevated Railway into the rhythm of light, dark, and shape.
+In the "railway" clue of "city and daily life", the elevated railway and skyscrapers are pressed into the same urban rhythm using precise geometric sections.
+Charles Shearer’s 1920 oil on canvas, 41 × 48.5 cm, entitled Church Street Elevated Railway, Cleveland Museum of Art, acquired with a grant from the Mr. and Mrs. William H. Marlatt Fund, available under CC0.
+Starting from scenes from the movie "Manhattan," Hiller simplified Broadway, Wall Street, and the Church Street Elevated Railway into the rhythm of light, dark, and shape. He is a representative figure of Precisionism: cities are drawn as geometry, light is drawn as hard edges, and skyscrapers and elevated railways share an industrial grammar.
+When looking at this painting, first look for the shape: the steel frame of the elevated railway and the outline of the skyscraper are simplified into black and white triangles and trapezoids; then look at the light: light presses in from one side, cutting the city into light and dark parts.
+In the railway thread of "City and Everyday Life", Shearer uses precisionist geometric sections to combine elevated railways and skyscrapers into the same urban rhythm: railways are not an exception to the landscape, but the new skeleton of the landscape. Hiller's precisionism paints the city as a musical score: light and shade are pitches, shapes are beats.

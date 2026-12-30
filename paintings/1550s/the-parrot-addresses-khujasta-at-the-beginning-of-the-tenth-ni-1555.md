@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: e5f9ec95e4fada02eae6b5b53721af9252dc2894f307b5573cb54fba8d365aa9
 image_processing: long-edge-1600-q82
 image_alt_zh: 鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话，蛋彩，c. 1560
-image_alt_en: The Parrot Addresses Khujasta at the Beginning of the Tenth Night, from a Tuti-nama (Tales of a Parrot), gum tempera, ink, and gold on paper, c. 1560
+image_alt_en: The Parrot Addresses Khujasta at the Beginning of the Tenth Night, from a Tuti-nama (Tales of a Parrot), gum
+  tempera, ink, and gold on paper, c. 1560
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +81,32 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 聪明的鹦鹉图提开始向胡贾斯塔讲述一个寓意深刻的故事，故事的主角是一位商人、一位宰相的儿子和一只神奇的木制鹦鹉。
-description_en: Tuti the wise parrot begins to tell Khujasta a moralizing tale of a merchant, the son of a vizier, and a magical, wooden parrot.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 9.9×10.1 厘米，整页 20.3×14 厘米。记录署名 Iqbal——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 9.9 x 10.1 cm, full page 20.3
+  x 14 cm. Recorded as Iqbal, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum
+  of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: Tuti, a clever parrot, began to tell Hujasta a profound story about a businessman, the son of a prime minister,
+  and a magical wooden parrot. The frame story of Tenth Night begins here - the wooden parrot is a stand-in for the real parrot,
+  and the plot moves between the real and the fake.
+
+  When reading this'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 9.9×10.1 厘米，整页 20.3×14 厘米。记录署名 Iqbal——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
+  捐赠入藏，以 CC0 开放。
+
+
   源注著录：聪明的鹦鹉图提开始向胡贾斯塔讲述一个寓意深刻的故事，故事的主角是一位商人、一位宰相的儿子和一只神奇的木制鹦鹉。第十夜的框架故事由此展开——木鹦鹉是真鹦鹉的替身，情节在真假之间推进。
-  
+
+
   读这开先找木鹦鹉：它与人物的比例、位置就是叙事的机关；再看商人与宰相之子在画面里的关系——故事的三方由位置决定主次。
-  
-  木鹦鹉是真鹦鹉的替身，真假互换是第十夜的机关：商人、宰相之子与木鹦鹉的三方关系由位置决定主次。细密画里这类「替身」题材常靠道具的相似与差异成立——一只木鸟与一只真鸟同框，故事就开始了。
-note_en: 'Tuti the wise parrot begins to tell Khujasta a moralizing tale of a merchant, the son of a vizier, and a magical, wooden parrot.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  木鹦鹉是真鹦鹉的替身，真假互换是第十夜的机关：商人、宰相之子与木鹦鹉的三方关系由位置决定主次。细密画里这类「替身」题材常靠道具的相似与差异成立——一只木鸟与一只真鸟同框，故事就开始了。'
+note_en: 'Tuti the wise parrot begins to tell Khujasta a moralizing tale of a merchant, the son of a vizier, and a magical,
+  wooden parrot.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1560，The Parrot Addresses Khujasta at the Beginning of the Tenth Night, from a Tuti-nama (Tales of a Parrot)，Iqbal，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +134,37 @@ images:
   width: 1041
   height: 1600
   sha256: 53c619cfe0a0744aed1825340692b39f3e21ad346a3b010750fcdb5ef077a539
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话，Iqbal
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Parrot Addresses Khujasta at the Beginning of  — Iqbal'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.80.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话》（Iqbal，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Parrot Addresses Khujasta at the Beginning of the Tenth Night, fro (Iqbal, c. 1560) adds a gum tempera, ink,
+  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-parrot-addresses-khujasta-at-the-beginning-of-the-tenth-ni-1555-3bdddb3c.jpg)
@@ -131,3 +176,10 @@ images:
 读这开先找木鹦鹉：它与人物的比例、位置就是叙事的机关；再看商人与宰相之子在画面里的关系——故事的三方由位置决定主次。
 
 木鹦鹉是真鹦鹉的替身，真假互换是第十夜的机关：商人、宰相之子与木鹦鹉的三方关系由位置决定主次。细密画里这类「替身」题材常靠道具的相似与差异成立——一只木鸟与一只真鸟同框，故事就开始了。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 9.9 x 10.1 cm, full page 20.3 x 14 cm. Recorded as Iqbal, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+Source Note: Tuti, a clever parrot, began to tell Hujasta a profound story about a businessman, the son of a prime minister, and a magical wooden parrot. The frame story of Tenth Night begins here - the wooden parrot is a stand-in for the real parrot, and the plot moves between the real and the fake.
+When reading this, first look for the wooden parrot: its proportion to the characters and its position are the mechanism of the narrative; then look at the relationship between the businessman and the prime minister's son in the picture - the position of the three parties in the story determines the priority.
+The wooden parrot is a substitute for the real parrot, and the exchange of true and false is the mechanism of the Tenth Night: the three-way relationship between the businessman, the prime minister's son, and the wooden parrot is determined by their position. This kind of "substitute" theme in miniature paintings often relies on the similarity and difference of props - a wooden bird and a real bird are framed together, and the story begins.

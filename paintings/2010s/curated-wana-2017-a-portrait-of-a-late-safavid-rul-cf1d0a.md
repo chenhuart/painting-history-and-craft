@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: '2017-02-05'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: A Portrait of a Late Safavid Ruler, Persia- Sahand Ace
+  description: 'پرتره، احتمالاً شاه سلطان حسین آخرین پادشاه از دودمان صفوی، شیوه شیخ عباسی، اصفهان، اواخر قرن 17 میلادی، آبرنگ
+    و طلا بر روی کاغذ طراحی: 14.3 در 22.2سانتیمتر برگ: 26.3 در 40.2سانتیمتر A PORTRAIT OF A LATE SAFAVID RULER, PERSIA, ISFAHAN,
+    LATE'
 ---
 
 ## 中文

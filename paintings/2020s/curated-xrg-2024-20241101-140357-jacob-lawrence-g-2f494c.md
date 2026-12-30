@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gayest Frogs
+  date_original: '2024-11-01 14:03:57'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: 20241101 140357 Jacob Lawrence Gallery - Shared Tools
+  description: Jacob Lawrence Gallery - Shared Tools
 ---
 
 ## 中文

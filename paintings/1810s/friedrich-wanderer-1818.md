@@ -85,12 +85,43 @@ note: '一幅约1818年的布面油画：《雾海上的漫游者》——黑衣
 
   看这幅画先走一遍层次：近景的岩、中景的树与雾、远景的山尖，三层之间只隔着云；再想那个背影——他站的地方，正是你此刻站的地方。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《雾海上的漫游者》，作者或署名为卡斯帕·大卫·弗里德里希，年代著录为约1818。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1818 by the attributed maker, 雾海上的漫游者 belongs to the visual tradition of Europe and is rendered
-  in painting. It can be read as a landscape image within Romanticism: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为约1818，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 雾海上的漫游者 (the attributed maker, 1818) serves as a painting example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas circa 1818: "Wanderer on the Sea of ​​Fog" - a man in black stands with his back
+  to the viewer, standing on the top of a rugged rock, overlooking the sea of ​​clouds flowing over the mountains. Recorded
+  signed by Caspar David Friedrich - the founder of German Romantic landscape painting - now in the Hamburg Kunsthalle, Hamburg.
+  The painting is 94.8 × 74.8 cm. It is in the public domain.
+
+  Deeply influenced by Lutheran piety and Enlightenment natural philosophy, Friedrich painted landscapes as "inner mirrors":
+  mountains, fog, and light are all spiritual signposts. The fi'
+why_here_zh: 《雾海上的漫游者》（卡斯帕·大卫·弗里德里希，约1818）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 雾海上的漫游者 (卡斯帕·大卫·弗里德里希, 约1818) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：雾海上的漫游者，卡斯帕·大卫·弗里德里希
+- 年代/地区：约1818，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 雾海上的漫游者 — 卡斯帕·大卫·弗里德里希'
+- 'Date/region: 约1818 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ACaspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 约1818, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为约1818，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《雾海上的漫游者》](https://paint19c.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 雾海上的漫游者 (the attributed maker
 
 ## English
 
-Created around 1818 by the attributed maker, 雾海上的漫游者 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a landscape image within Romanticism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 雾海上的漫游者 (the attributed maker, 1818) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas circa 1818: "Wanderer on the Sea of ​​Fog" - a man in black stands with his back to the viewer, standing on the top of a rugged rock, overlooking the sea of ​​clouds flowing over the mountains. Recorded signed by Caspar David Friedrich - the founder of German Romantic landscape painting - now in the Hamburg Kunsthalle, Hamburg. The painting is 94.8 × 74.8 cm. It is in the public domain.
+Deeply influenced by Lutheran piety and Enlightenment natural philosophy, Friedrich painted landscapes as "inner mirrors": mountains, fog, and light are all spiritual signposts. The figure with his back to the viewer is a viewing device invented by him - the person in the painting looks for you, and you look for him, so the viewer stands inside the painting. This painting was created around the time when the Romanticism movement was emerging in Germany. It is often associated with themes such as "infinity" and "reverence for nature". It is the most copied painting in the German-speaking world.
+When looking at this painting, first walk through the layers: the rocks in the close-up, the trees and fog in the mid-ground, and the mountain tops in the distance. There are only clouds between the three levels. Then think about the figure in the back - where he is standing is exactly where you are standing at the moment.

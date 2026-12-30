@@ -57,8 +57,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1600s/a-european-couple-1605-4e781fc3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.285/2013.285_print.jpg
@@ -80,17 +82,26 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅描绘一对欧洲夫妇的画作似乎源于对外国人的细致观察和记录其相貌的愿望。
-description_en: This painting of a European couple seems to be based on close observation and a desire to record the appearance of foreigners.
-note: |-
-  一幅约 1610–27 年的莫卧儿细密画画页：《一对欧洲夫妇》，蛋彩、墨与金施于纸上。记录署名 Ali Riza，世称「博德利安画家」（Bodleian Painter）；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；源站未著录尺幅。
-  
+description_en: 'A page from a Mughal miniature painting, "A European Couple", circa 1610–27, tempera, ink and gold on paper.
+  Recorded and signed by Ali Riza, known as the "Bodleian Painter" in the world; now in the Cleveland Museum of Art. It has
+  been donated to the collection by many collectors and is open under CC0; the source site does not record the size.
+
+  Source Note: This painting of a European couple seems to have originated from a careful observation of foreigners and a
+  desire to record their appearance. In the early 17th century, South Asian ports and palaces were frequented by European
+  merchants and'
+note: '一幅约 1610–27 年的莫卧儿细密画画页：《一对欧洲夫妇》，蛋彩、墨与金施于纸上。记录署名 Ali Riza，世称「博德利安画家」（Bodleian Painter）；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；源站未著录尺幅。
+
+
   源注著录：这幅描绘一对欧洲夫妇的画作似乎源于对外国人的细致观察和记录其相貌的愿望。十七世纪初的南亚港口与宫廷是欧洲商人与传教士的常经之地——画中人是谁已不可考，画家用本地绘画的规整笔法记录了一对欧洲来客的衣料与饰件。一对欧洲夫妇的并置，让「他者」有了具体的形象。
-  
-  看这幅画先看衣料画法：那是本地工艺对「外国人」的翻译，两边都没错，错的是看画的人只认一边。再看两人的并置：服饰与相貌的记录，就是这幅画的动机。
-note_en: 'This painting of a European couple seems to be based on close observation and a desire to record the appearance of foreigners.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先看衣料画法：那是本地工艺对「外国人」的翻译，两边都没错，错的是看画的人只认一边。再看两人的并置：服饰与相貌的记录，就是这幅画的动机。'
+note_en: 'This painting of a European couple seems to be based on close observation and a desire to record the appearance
+  of foreigners.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1610–27，A European Couple，Ali Riza, the "Bodleian Painter"，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1159
   height: 1600
   sha256: 494995ae95047c5398513ffec0e6ec2424e73f9bba6f2d52a181f556f068d505
+story_routes:
+- faces
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：一对欧洲夫妇，Ali Riza, the "Bodleian Painte
+- 年代/地区：c. 1610–27，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: A European Couple — Ali Riza, the "Bodleian Painter"'
+- 'Date/region: c. 1610–27 — 南亚'
+- 'Medium/source: Gum tempera and gold on p — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.285
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《一对欧洲夫妇》（Ali Riza, the "Bodleian Pain，c. 1610–27）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A European Couple (Ali Riza, the "Bodleian Painter", c. 1610–27) adds a Gum tempera and gold on paper sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and gold on paper sample to the 南亚 sequence, dated c. 1610–27, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1610–27，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一对欧洲夫妇，蛋彩，c. 1610–27](https://pre19century.chenhua.net/paintings/1600s/a-european-couple-1605-4e781fc3.jpg)
@@ -127,3 +169,9 @@ images:
 源注著录：这幅描绘一对欧洲夫妇的画作似乎源于对外国人的细致观察和记录其相貌的愿望。十七世纪初的南亚港口与宫廷是欧洲商人与传教士的常经之地——画中人是谁已不可考，画家用本地绘画的规整笔法记录了一对欧洲来客的衣料与饰件。一对欧洲夫妇的并置，让「他者」有了具体的形象。
 
 看这幅画先看衣料画法：那是本地工艺对「外国人」的翻译，两边都没错，错的是看画的人只认一边。再看两人的并置：服饰与相貌的记录，就是这幅画的动机。
+
+## English
+
+A page from a Mughal miniature painting, "A European Couple", circa 1610–27, tempera, ink and gold on paper. Recorded and signed by Ali Riza, known as the "Bodleian Painter" in the world; now in the Cleveland Museum of Art. It has been donated to the collection by many collectors and is open under CC0; the source site does not record the size.
+Source Note: This painting of a European couple seems to have originated from a careful observation of foreigners and a desire to record their appearance. In the early 17th century, South Asian ports and palaces were frequented by European merchants and missionaries. It is no longer clear who the people in the painting are. The artist used the regular brushwork of local paintings to record the clothing and accessories of a pair of European visitors. The juxtaposition of a European couple gives the "other" a concrete image.
+When looking at this painting, let’s first look at the method of painting the fabric: it is the translation of local craftsmanship to “foreigners”. Both sides are right, but the wrong thing is that the viewer only recognizes one side. Look at the juxtaposition of the two people again: the record of clothing and appearance is the motivation for this painting.

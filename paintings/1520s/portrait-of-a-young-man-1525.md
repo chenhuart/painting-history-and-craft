@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 与多西画室的其他画作一样，这幅作品传达了肖像人物的社会地位和自信心。他手里拿着一封皱巴巴的意大利文信。
-description_en: Like other paintings from the Dossi workshop, this work conveys the sitter's social status and self-confidence. He holds a crumpled letter written in Italian.
-note: |-
-  一幅约 1530 年的木板油画（金箔）：《青年肖像》。画心 97.2×77.5 厘米（含框 128.2×102.2 厘米），记录署名费拉腊画家多索·多西（Dosso Dossi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。
-  
+description_en: 'Oil on wood (gold leaf), circa 1530: Portrait of a Youth. The center of the painting is 97.2 × 77.5 cm (including
+  frame 128.2 × 102.2 cm), signed by the Ferrara painter Dosso Dossi, now in the collection of the Cleveland Museum of Art,
+  acquired through the Holden Collection, and open to CC0.
+
+  Source Note: Like other paintings from Doshi''s studio, this work conveys the social status and self-confidence of the figure
+  holding a crumpled Italian letter. The letter was a common prop in Renaissance portraits: a letter not only illustrates
+  the character''s connection to the outside world, but also hint'
+note: '一幅约 1530 年的木板油画（金箔）：《青年肖像》。画心 97.2×77.5 厘米（含框 128.2×102.2 厘米），记录署名费拉腊画家多索·多西（Dosso Dossi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0
+  开放。
+
+
   源注著录：与多西画室的其他画作一样，这幅作品传达了肖像人物的社会地位和自信心——他手里拿着一封皱巴巴的意大利文信。信物（letter）是文艺复兴肖像的常用道具：一封信既说明人物与外界的联系，也暗示识字、身份与事务。多索·多西是费拉拉宫廷画家，笔下的服饰与皮肤以金色调与呢料质感著称——介质字段著录「金箔」，提示画面或饰有真实的金，让背景在烛光里微微发亮。
-  
-  看这幅画先找那封信：皱褶的纸面是画家炫技的地方，也是人物「有故事」的道具；再看金底——多西的金色不是背景色，是氛围。
-note_en: 'Like other paintings from the Dossi workshop, this work conveys the sitter''s social status and self-confidence. He holds a crumpled letter written in Italian.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅画先找那封信：皱褶的纸面是画家炫技的地方，也是人物「有故事」的道具；再看金底——多西的金色不是背景色，是氛围。'
+note_en: 'Like other paintings from the Dossi workshop, this work conveys the sitter''s social status and self-confidence.
+  He holds a crumpled letter written in Italian.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1530，Portrait of a Young Man，Dosso Dossi，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +118,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：青年肖像，Dosso Dossi
+- 年代/地区：c. 1530，欧洲
+- 媒介/来源：金箔，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Young Man — Dosso Dossi'
+- 'Date/region: c. 1530 — 欧洲'
+- 'Medium/source: oil and gold on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.803
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《青年肖像》（Dosso Dossi，c. 1530）为欧洲序列提供一件金箔样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Portrait of a Young Man (Dosso Dossi, c. 1530) adds a oil and gold on wood sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil and gold on wood sample to the 欧洲 sequence, dated c. 1530, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件金箔样本，年代著录为c. 1530，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![青年肖像，金箔，c. 1530](https://pre19century.chenhua.net/paintings/1520s/portrait-of-a-young-man-1525-5aa3678f.jpg)
@@ -117,3 +158,9 @@ audit:
 源注著录：与多西画室的其他画作一样，这幅作品传达了肖像人物的社会地位和自信心——他手里拿着一封皱巴巴的意大利文信。信物（letter）是文艺复兴肖像的常用道具：一封信既说明人物与外界的联系，也暗示识字、身份与事务。多索·多西是费拉拉宫廷画家，笔下的服饰与皮肤以金色调与呢料质感著称——介质字段著录「金箔」，提示画面或饰有真实的金，让背景在烛光里微微发亮。
 
 看这幅画先找那封信：皱褶的纸面是画家炫技的地方，也是人物「有故事」的道具；再看金底——多西的金色不是背景色，是氛围。
+
+## English
+
+Oil on wood (gold leaf), circa 1530: Portrait of a Youth. The center of the painting is 97.2 × 77.5 cm (including frame 128.2 × 102.2 cm), signed by the Ferrara painter Dosso Dossi, now in the collection of the Cleveland Museum of Art, acquired through the Holden Collection, and open to CC0.
+Source Note: Like other paintings from Doshi's studio, this work conveys the social status and self-confidence of the figure holding a crumpled Italian letter. The letter was a common prop in Renaissance portraits: a letter not only illustrates the character's connection to the outside world, but also hints at literacy, identity, and affairs. Doso Dosi was a court painter in Ferrara. The clothes and skin in his paintings are famous for their golden tone and texture. The medium field describes "gold leaf", suggesting that the painting may be decorated with real gold, making the background glow slightly in the candlelight.
+When looking at this painting, first look for the letter: the wrinkled paper surface is where the artist shows off his skills, and it is also a prop for the character to "tell a story"; then look at the gold background - Doshi's gold is not the background color, but the atmosphere.

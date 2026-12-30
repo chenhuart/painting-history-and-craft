@@ -80,17 +80,26 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这是两幅可能出自雪舟等杨之手的画作之一。它们曾与一幅描绘水墨山水的中央卷轴并列。
-description_en: This is one of two paintings possibly by Sesshū Tōyō. They once flanked a central scroll with an ink landscape.
-note: |-
-  一幅十五世纪中至十六世纪初的绢本设色花鸟画：鸟语花香。源注著录：这是两幅可能出自雪舟等杨之手的画作之一，曾与一幅描绘水墨山水的中央卷轴并列。画心 55.9×53.4 厘米，连同裱件 117×58 厘米，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人捐赠入藏，以 CC0 开放。
-  
+description_en: 'A color painting of flowers and birds on silk from the mid-15th to early 16th century: Birds singing and
+  flowers fragrant. Note from the source: This is one of two paintings that may have been by Sesshu et al. It was once alongside
+  a central scroll depicting an ink landscape. Heart 55.9 x 53.4 cm, frame 117 x 58 cm, now in the collection of the Cleveland
+  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+
+  Sesshu Toyo (1420–1506) was the pinnacle of Japanese ink painting during the Muromachi period: he was a monk at Tendai Temple
+  and entered the Ming Dynasty to seek Dharma. After retu'
+note: '一幅十五世纪中至十六世纪初的绢本设色花鸟画：鸟语花香。源注著录：这是两幅可能出自雪舟等杨之手的画作之一，曾与一幅描绘水墨山水的中央卷轴并列。画心 55.9×53.4 厘米，连同裱件 117×58 厘米，现藏克利夫兰艺术博物馆，经
+  A. Dean Perry 夫人捐赠入藏，以 CC0 开放。
+
+
   雪舟等杨（1420–1506）是日本室町时代水墨画的最高峰：曾为天台寺僧、入明求法，归国后以水墨山水与花鸟开宗立派。这件作品被系于雪舟名下但标注「可能」，说明归属仍有讨论——花鸟题材在雪舟传派中常作为山水画的配轴出现，两幅并列的格式正是日本禅林挂轴的常规配置。
-  
-  看这幅画先找鸟与花的墨色层次：设色花鸟在绢本上以色扶墨，色不掩墨——这是雪舟一脉的画法。再看装裱的通高：一幅一景，与中央卷轴并列时，花鸟是山水的「近景」。
+
+
+  看这幅画先找鸟与花的墨色层次：设色花鸟在绢本上以色扶墨，色不掩墨——这是雪舟一脉的画法。再看装裱的通高：一幅一景，与中央卷轴并列时，花鸟是山水的「近景」。'
 note_en: 'This is one of two paintings possibly by Sesshū Tōyō. They once flanked a central scroll with an ink landscape.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: mid-1400s-early 1500s，Birds and Flowers，雪舟等楊，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,37 @@ images:
   width: 792
   height: 1600
   sha256: 86c7aedbe926b9ee5e4a3e69c47d2acdd68da3e40da19a8590973876242ecf4e
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：鸟语花香，雪舟等楊
+- 年代/地区：mid-1400s-early 1500s，东亚
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Birds and Flowers — Sesshū Tōyō'
+- 'Date/region: mid-1400s-early 1500s — 东亚'
+- 'Medium/source: Hanging scroll from a tri — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1964.157.1
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《鸟语花香》（雪舟等楊，mid-1400s-early 1500s）为东亚序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Birds and Flowers (Sesshū Tōyō, mid-1400s-early 1500s) adds a Hanging scroll from a triptych sample to the 东亚
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll from a triptych; ink and color on silk sample to the 东亚 sequence, dated mid-1400s-early
+  1500s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件绢本设色样本，年代著录为mid-1400s-early 1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![鸟语花香，绢本设色，mid-1400s-early 1500s](https://pre19century.chenhua.net/paintings/1440s/birds-and-flowers-1440-650e45c2.jpg)
@@ -127,3 +167,9 @@ images:
 雪舟等杨（1420–1506）是日本室町时代水墨画的最高峰：曾为天台寺僧、入明求法，归国后以水墨山水与花鸟开宗立派。这件作品被系于雪舟名下但标注「可能」，说明归属仍有讨论——花鸟题材在雪舟传派中常作为山水画的配轴出现，两幅并列的格式正是日本禅林挂轴的常规配置。
 
 看这幅画先找鸟与花的墨色层次：设色花鸟在绢本上以色扶墨，色不掩墨——这是雪舟一脉的画法。再看装裱的通高：一幅一景，与中央卷轴并列时，花鸟是山水的「近景」。
+
+## English
+
+A color painting of flowers and birds on silk from the mid-15th to early 16th century: Birds singing and flowers fragrant. Note from the source: This is one of two paintings that may have been by Sesshu et al. It was once alongside a central scroll depicting an ink landscape. Heart 55.9 x 53.4 cm, frame 117 x 58 cm, now in the collection of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+Sesshu Toyo (1420–1506) was the pinnacle of Japanese ink painting during the Muromachi period: he was a monk at Tendai Temple and entered the Ming Dynasty to seek Dharma. After returning to Japan, he founded a sect based on ink landscapes, flowers and birds. This work is attributed to Sesshu but marked "possible", indicating that the attribution is still under discussion - flowers and birds are often used as landscape paintings in the Sesshu school, and the two side-by-side format is the conventional arrangement of hanging scrolls in Japanese Zen forests.
+When looking at this painting, first look for the ink levels of the birds and flowers: the flowers and birds are painted on the silk with color supporting the ink, and the color does not cover the ink - this is the painting method of Sesshu's lineage. Let’s look at the full height of the frame: one scene after another, when juxtaposed with the central scroll, the flowers and birds are the “close-up views” of the landscape.

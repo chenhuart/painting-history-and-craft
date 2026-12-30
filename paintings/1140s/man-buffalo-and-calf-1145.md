@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在这里，一位牧童正照看一头带着小牛的母牛，他坐在树下，身边是他的宠物八哥。这幅画可以被解读为一幅田园风光。
-description_en: Here, a herdboy tending a cow with a calf is sitting beneath a tree with his pet myna bird. The painting can be read as a pastoral scene.
-note: |-
-  一幅作于十二世纪中叶（约1145年）的绢本设色册页：一位牧童坐于树下，照看一头带着小牛的母牛，身畔立着宠物八哥——田园之景自成一幅。画芯25×26.7厘米，连同卡纸33.3×40.5厘米。记录署名李祐——南宋初期画家，生平未详。现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin 购藏基金入藏，以 CC0 开放。
-  
-  源著录提示了两层读法：其一，这是一幅田园风光——牧童、母牛、小牛、八哥各得其所，无人间戏剧，只有日常的秩序；其二，八哥作为宠物入画，是宋代市民生活趣味渗入田园题材的证据：连牧童也有「伴侣动物」，田舍不再是苦寒的符号。宋代牧牛图传统上承唐代韩滉、五代厉归真，李祐此幅以小幅写大境，是南宋田园画的佳例。CC0 使册页可自由下载。
-  
-  看这幅画，先找那只八哥——它是画面的「闲笔」，也是生活气息的落点；再看牧童与牛的相对位置，人牛相安的距离，就是田园画的全部主题。
-note_en: 'Here, a herdboy tending a cow with a calf is sitting beneath a tree with his pet myna bird. The painting can be read as a pastoral scene.
+description_en: 'An album with color on silk painted in the mid-twelfth century (about 1145): a shepherd boy sits under a
+  tree, tending a cow with a calf, and a pet starling stands beside him - a pastoral scene of its own. The painting core is
+  25×26.7 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Li You - a painter in the early Southern Song Dynasty,
+  whose life is unknown. Currently in the collection of the Cleveland Museum of Art, acquired through the Severance and Greta
+  Millikin Acquisition Fund, open under CC0.
+
+  The source description suggests two levels of reading: first, this is a pastoral'
+note: '一幅作于十二世纪中叶（约1145年）的绢本设色册页：一位牧童坐于树下，照看一头带着小牛的母牛，身畔立着宠物八哥——田园之景自成一幅。画芯25×26.7厘米，连同卡纸33.3×40.5厘米。记录署名李祐——南宋初期画家，生平未详。现藏克利夫兰艺术博物馆，经
+  Severance 与 Greta Millikin 购藏基金入藏，以 CC0 开放。
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  源著录提示了两层读法：其一，这是一幅田园风光——牧童、母牛、小牛、八哥各得其所，无人间戏剧，只有日常的秩序；其二，八哥作为宠物入画，是宋代市民生活趣味渗入田园题材的证据：连牧童也有「伴侣动物」，田舍不再是苦寒的符号。宋代牧牛图传统上承唐代韩滉、五代厉归真，李祐此幅以小幅写大境，是南宋田园画的佳例。CC0
+  使册页可自由下载。
+
+
+  看这幅画，先找那只八哥——它是画面的「闲笔」，也是生活气息的落点；再看牧童与牛的相对位置，人牛相安的距离，就是田园画的全部主题。'
+note_en: 'Here, a herdboy tending a cow with a calf is sitting beneath a tree with his pet myna bird. The painting can be
+  read as a pastoral scene.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: 1145，Man, Buffalo, and Calf，李祐，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1600
   height: 1328
   sha256: 787719b545b4de7d5b992dc18a260e0ada556edfc5b4f1e3ac1532050d33b20e
+story_routes:
+- nature
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：人、水牛和小牛，李祐
+- 年代/地区：1145，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Man, Buffalo, and Calf — Li You'
+- 'Date/region: 1145 — 中国'
+- 'Medium/source: album leaf; ink and color — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1960.41
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《人、水牛和小牛》（李祐，1145）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Man, Buffalo, and Calf (Li You, 1145) adds a album leaf; ink and color on s sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a album leaf; ink and color on silk sample to the 中国 sequence, dated 1145, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1145，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![人、水牛和小牛，绢本设色，1145](https://pre19century.chenhua.net/paintings/1140s/man-buffalo-and-calf-1145-a1f44bce.jpg)
@@ -127,3 +169,9 @@ images:
 源著录提示了两层读法：其一，这是一幅田园风光——牧童、母牛、小牛、八哥各得其所，无人间戏剧，只有日常的秩序；其二，八哥作为宠物入画，是宋代市民生活趣味渗入田园题材的证据：连牧童也有「伴侣动物」，田舍不再是苦寒的符号。宋代牧牛图传统上承唐代韩滉、五代厉归真，李祐此幅以小幅写大境，是南宋田园画的佳例。CC0 使册页可自由下载。
 
 看这幅画，先找那只八哥——它是画面的「闲笔」，也是生活气息的落点；再看牧童与牛的相对位置，人牛相安的距离，就是田园画的全部主题。
+
+## English
+
+An album with color on silk painted in the mid-twelfth century (about 1145): a shepherd boy sits under a tree, tending a cow with a calf, and a pet starling stands beside him - a pastoral scene of its own. The painting core is 25×26.7 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Li You - a painter in the early Southern Song Dynasty, whose life is unknown. Currently in the collection of the Cleveland Museum of Art, acquired through the Severance and Greta Millikin Acquisition Fund, open under CC0.
+The source description suggests two levels of reading: first, this is a pastoral scene - shepherd boys, cows, calves, and starlings all have their own places, with no human drama, only daily order; second, the inclusion of starlings as pets is evidence that the life interests of Song Dynasty citizens have penetrated into pastoral themes: even shepherd boys have "companion animals", and farmhouses are no longer a symbol of bitter cold. The paintings of cattle herding in the Song Dynasty are traditionally inherited from Han Huang in the Tang Dynasty and Li Guizhen in the Five Dynasties. This painting by Li You depicts a large scene in a small format, which is an excellent example of pastoral painting in the Southern Song Dynasty. CC0 makes the album freely downloadable.
+When looking at this painting, first look for the starling - it is the "idle brush" of the painting and the focus of the breath of life; then look at the relative position of the shepherd boy and the cow, the distance between man and cow, which is the entire theme of pastoral painting.

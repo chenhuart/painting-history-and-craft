@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: thesandiegomuseumofartcollection
+  date_original: '2001-07-27 15:17:05'
+  source_year: 2001
+  license: Public domain
+  object_name: Portrait of Mughal Grandee, Standing (6124535445)
+  description: 'Display Artist: Ilyas Bahadur Creation Date: ca. 1640 Display Dimensions: 7 1/16 in. x 4 1/16 in. (17.9 cm
+    x 10.3 cm) Credit Line: Edwin Binney 3rd Collection Accession Number: 1990.356 Collection: <a href=" http://www.sdmart.org/art/our-co'
 ---
 
 ## 中文

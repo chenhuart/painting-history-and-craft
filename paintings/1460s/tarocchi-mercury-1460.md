@@ -115,14 +115,47 @@ note: '墨丘利以赫尔墨斯形象出现：翼帽、翼鞋、蛇杖与公鸡�
 
   补充：牌面以铜版排线刻出信使神与翼帽翼鞋，蛇杖是画面最显眼的符号；观看时先找墨丘利的翅膀，再看公鸡的位置。'
 description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《墨丘利（水星），天球系列第42号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the E-Series Tarocchi,
-  c. before 1467) is a engraving work from Europe, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.'
-why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Europe sequence, Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the
-  E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.'
+description_en: 'Mercury appears as Hermes: winged hat, winged shoes, snake staff and rooster, placing Mercury into a recognizable
+  mythological narrative.
+
+  In the "space" clue of "landscape and nature", planets are not abstract points, but complete characters with messenger identities,
+  animals and artifacts.
+
+  A pre-1467 etching: Mercury, Celestial Sphere Series No. 42. Record Signed E Series Talocchi Master, now in the collection
+  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
+  museum''s collection.
+
+  Mercury is the messenger god in Roman mytho'
+why_here_zh: 《墨丘利（水星），天球系列第42号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the E-Series Tarocchi, before
+  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：墨丘利（水星），天球系列第42号，E 系列塔罗奇大师
+- 年代/地区：before 1467，欧洲
+- 媒介/来源：铜版画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Mercury (from the Tarocchi, series A: Firmaments o — Master of the E-Series Tarocchi'
+- 'Date/region: before 1467 — 欧洲'
+- 'Medium/source: engraving — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1924.432.42
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 墨丘利以赫尔墨斯形象出现：翼帽、翼鞋、蛇杖与公鸡，把水星放进可辨认的神话叙事。
 
@@ -137,6 +170,9 @@ why_here_en: 'In the Europe sequence, Mercury (from the Tarocchi, series A: Firm
 
 ## English
 
-Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the E-Series Tarocchi, c. before 1467) is a engraving work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Mercury appears as Hermes: winged hat, winged shoes, snake staff and rooster, placing Mercury into a recognizable mythological narrative.
+In the "space" clue of "landscape and nature", planets are not abstract points, but complete characters with messenger identities, animals and artifacts.
+A pre-1467 etching: Mercury, Celestial Sphere Series No. 42. Record Signed E Series Talocchi Master, now in the collection of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the museum's collection.
+Mercury is the messenger god in Roman mythology, corresponding to commerce, news and travel; in astrological images, the god Mercury often wears a winged hat, winged shoes and a double snake staff - these symbols have been repeatedly translated in the iconographic traditions of the Middle Ages and the Renaissance. The Mercury card in the Celestial Sphere series depicts a god as a "message bearer": his gesture is always walking or delivering.
+When looking at this card, look for the wings first: the winged hat and winged shoes are Mercury's identity fingerprints and are also the "lightest" elements in the whole picture. The lines of the etching allow the feathers of the wings to appear as lines - a translation of the myth into the printed language.
+Supplement: The card surface is engraved with copperplate lines to depict the Messenger God and the winged hat and winged shoes. The snake staff is the most conspicuous symbol on the picture. When viewing, first look for Mercury's wings, and then look at the position of the rooster.

@@ -144,6 +144,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: circa 1867 date QS:P571,+1867-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1867
+  license: Public domain
+  object_name: The racehorse 'Achievement' led by its trainer
+  description: Portrait of racehorse 'Achievement'.
 ---
 
 ## 中文

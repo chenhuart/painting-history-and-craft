@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: 15th century
+  source_year: null
+  license: Public domain
+  object_name: Horseman drawing his bow
+  description: A mounted archer drawing his bow while riding a galloping black horse. Bridgeman Images attributes the work
+    to the Turkish School of the 15th century and records it as being held in the Topkapı Palace Museum, Istanbul. The language
+    and natu
 ---
 
 ## 中文

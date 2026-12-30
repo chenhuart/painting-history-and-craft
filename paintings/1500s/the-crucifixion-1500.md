@@ -79,18 +79,29 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《耶稣受难》，16世纪。索多玛的追随者（意大利，1477–1549）。布面油画；带框：72 x 59 x 4厘米（28 3/8 x 23 1/4 x 1 9/16英寸）；不带框：59 x 47厘米（23 1/4 x 18 1
-description_en: 'The Crucifixion, 1500s. Follower of Sodoma (Italian, 1477–1549). Oil on canvas; framed: 72 x 59 x 4 cm (28 3/8 x 23 1/4 x 1 9/16 in.); unframed: 59 x 47 cm (23 1/4 x 18 1/2 in.).'
-note: |-
-  一幅十六世纪的布面油画：《钉十字架》，即耶稣受难题材。画心 59×47 厘米（含框 72×59 厘米），记录归于索多玛（Sodoma，意大利，1477–1549）及其追随者，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。
-  
+description_zh: 《耶稣受难》，16世纪。索多玛的追随者（意大利，1477–1549）。布面油画；带框：72 x 59 x 4厘米（28 3/8 x 23 1/4 x 1 9/16英寸）；不带框：59 x 47厘米（23 1/4
+  x 18 1
+description_en: 'An oil painting on canvas from the 16th century: "The Crucifixion", the subject of the Crucifixion of Jesus.
+  Center 59 × 47 cm (with frame 72 × 59 cm), attributed to Sodoma (Italy, 1477–1549) and his followers, now in the Cleveland
+  Museum of Art, through the Holden Collection, open to CC0.
+
+  Sodom was a painter born in Siena who later worked in Rome and Genoa. His style combines the softness of Umbria with the
+  light and dark treatment of Lombardy. The signature of "Follower of Sodom" suggests that this piece may have come from his
+  workshop or the hands of an influenced painter. The crucifixion i'
+note: '一幅十六世纪的布面油画：《钉十字架》，即耶稣受难题材。画心 59×47 厘米（含框 72×59 厘米），记录归于索多玛（Sodoma，意大利，1477–1549）及其追随者，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0
+  开放。
+
+
   索多玛是锡耶纳出生的画家，后在罗马与热那亚活动，风格兼有翁布里亚的柔和与伦巴第的明暗处理；「索多玛的追随者」的署名提示此件或出自其作坊或受影响画师之手。钉十字架是文艺复兴受难题材的标准构图：基督居中，左右两个强盗分置，下方或有哀悼者，背景常见耶路撒冷城与天空的明暗对比。布面油画在此期已逐渐取代木板，允许更自由的笔触与色调过渡。
-  
-  看这幅画先找天空：十六世纪的受难画常在背景里安排日食般的明暗变化——天象与人事互相注脚；再看基督脚下的姿态处理，透视越短越见功夫。
-note_en: 'The Crucifixion, 1500s. Follower of Sodoma (Italian, 1477–1549). Oil on canvas; framed: 72 x 59 x 4 cm (28 3/8 x 23 1/4 x 1 9/16 in.); unframed: 59 x 47 cm (23 1/4 x 18 1/2 in.).
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先找天空：十六世纪的受难画常在背景里安排日食般的明暗变化——天象与人事互相注脚；再看基督脚下的姿态处理，透视越短越见功夫。'
+note_en: 'The Crucifixion, 1500s. Follower of Sodoma (Italian, 1477–1549). Oil on canvas; framed: 72 x 59 x 4 cm (28 3/8 x
+  23 1/4 x 1 9/16 in.); unframed: 59 x 47 cm (23 1/4 x 18 1/2 in.).
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1500s，The Crucifixion，Sodoma，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,36 @@ images:
   width: 1280
   height: 1600
   sha256: 9904f711c3fff79bfb1750ca86c8d95f7e1a585067e66e4f78edf1bd3dfa9537
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：钉十字架，Sodoma
+- 年代/地区：1500s，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Crucifixion — Sodoma'
+- 'Date/region: 1500s — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.786
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《钉十字架》（Sodoma，1500s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Crucifixion (Sodoma, 1500s) adds a oil on canvas sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1500s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![钉十字架，油画，1500s](https://pre19century.chenhua.net/paintings/1500s/the-crucifixion-1500-83d0b94a.jpg)
@@ -127,3 +168,9 @@ images:
 索多玛是锡耶纳出生的画家，后在罗马与热那亚活动，风格兼有翁布里亚的柔和与伦巴第的明暗处理；「索多玛的追随者」的署名提示此件或出自其作坊或受影响画师之手。钉十字架是文艺复兴受难题材的标准构图：基督居中，左右两个强盗分置，下方或有哀悼者，背景常见耶路撒冷城与天空的明暗对比。布面油画在此期已逐渐取代木板，允许更自由的笔触与色调过渡。
 
 看这幅画先找天空：十六世纪的受难画常在背景里安排日食般的明暗变化——天象与人事互相注脚；再看基督脚下的姿态处理，透视越短越见功夫。
+
+## English
+
+An oil painting on canvas from the 16th century: "The Crucifixion", the subject of the Crucifixion of Jesus. Center 59 × 47 cm (with frame 72 × 59 cm), attributed to Sodoma (Italy, 1477–1549) and his followers, now in the Cleveland Museum of Art, through the Holden Collection, open to CC0.
+Sodom was a painter born in Siena who later worked in Rome and Genoa. His style combines the softness of Umbria with the light and dark treatment of Lombardy. The signature of "Follower of Sodom" suggests that this piece may have come from his workshop or the hands of an influenced painter. The crucifixion is a standard composition of Renaissance passion themes: Christ is in the center, two robbers are placed on the left and right, and there may be mourners below. The contrast between Jerusalem and the sky is common in the background. Oil paintings on canvas gradually replaced wood panels during this period, allowing for freer brushstrokes and tonal transitions.
+When looking at this painting, first look for the sky: Passion paintings of the 16th century often arranged eclipse-like light and dark changes in the background - celestial phenomena and human affairs are footnotes to each other. Then look at the posture of Christ's feet. The shorter the perspective, the more skillful it is.

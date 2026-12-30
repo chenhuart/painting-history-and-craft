@@ -97,12 +97,43 @@ note: '一幅 1514 年的铜版画：《忧郁 I》。刻线版 23.8×18.9 厘�
 
   看这幅版先找那个多面体：它出现在画面下缘，从下方角度看会变成一个不规则的「变形」——数学的谜题就藏在版画里；再看人物的手：圆规在握，思想却停在半空。'
 description_zh: 本页是一件收录于欧洲图像序列的版画文献《忧郁 I》，作者或署名为阿尔布雷希特·丢勒，年代著录为1514。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Melencolia I (Albrecht Dürer, c. 1514) is a print work from Europe, placed within Northern Renaissance and
-  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
-  return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件版画样本，年代著录为1514，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Melencolia I (Albrecht Dürer, 1514) serves as a print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1514 etching: Melancholy I. Engraved plate 23.8 x 18.9 cm, signed Albrecht Dürer, now in the collection
+  of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview
+  based on generally accepted art history knowledge.
+
+  The painting shows a winged meditator seated among tools and geometric objects: compasses, saws, chisels, hourglasses, polyhedrons
+  and a ladder are scattered around, with a rainbow and a distant view of the city in the background. This painting is often
+  read by art historians as a "portrait of the creative soul" -'
+why_here_zh: 《忧郁 I》（阿尔布雷希特·丢勒，1514）为欧洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Melencolia I (Albrecht Dürer, 1514) adds a 版画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：忧郁 I，阿尔布雷希特·丢勒
+- 年代/地区：1514，欧洲
+- 媒介/来源：版画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Melencolia I — Albrecht Dürer'
+- 'Date/region: 1514 — 欧洲'
+- 'Medium/source: 版画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1926.211
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 版画 sample to the 欧洲 sequence, dated 1514, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1514，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《忧郁 I》](https://pre19century.chenhua.net/paintings/1510s/durer-melencolia-i-1514-1e585170.jpg)
 
@@ -114,6 +145,6 @@ why_here_en: In the Europe sequence, Melencolia I (Albrecht Dürer, 1514) serves
 
 ## English
 
-Melencolia I (Albrecht Dürer, c. 1514) is a print work from Europe, placed within Northern Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Melencolia I (Albrecht Dürer, 1514) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1514 etching: Melancholy I. Engraved plate 23.8 x 18.9 cm, signed Albrecht Dürer, now in the collection of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+The painting shows a winged meditator seated among tools and geometric objects: compasses, saws, chisels, hourglasses, polyhedrons and a ladder are scattered around, with a rainbow and a distant view of the city in the background. This painting is often read by art historians as a "portrait of the creative soul" - the tools of geometry and arithmetic point to astronomy and mathematics, while the pause and trance of the characters point out the theme of "melancholy": the Renaissance transformed melancholy (melancolia) from the pessimistic temperament of the traditional four humors into a symbol of creativity and knowledge. Dürer himself was closely associated with humanist circles, and the meaning of this painting still has many interpretations.
+When looking at this print, first look for the polyhedron: it appears at the lower edge of the picture, and when viewed from below it becomes an irregular "deformation" - the mathematical puzzle is hidden in the print; then look at the character's hand: the compass is held, but his thoughts are suspended in mid-air.

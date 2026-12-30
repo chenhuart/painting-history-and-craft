@@ -146,6 +146,17 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, Qihao Zhu, Runxin Xu, Ruoyu Zhang, Shirong Ma, Xiao
+    Bi, Xiaokang Zhang, Xingkai Yu, Yu Wu, Z. F. '
+  date_original: '2025-09-17'
+  source_year: 2025
+  license: CC BY 4.0
+  object_name: The multistage pipeline of DeepSeek-R1
+  description: A detailed background on DeepSeek-V3 Base and DeepSeek-V3 is provided in Supplementary Information, section
+    1.1. The models DeepSeek-R1 Dev1, Dev2 and Dev3 represent intermediate checkpoints in this pipeline.
 ---
 
 ## 中文

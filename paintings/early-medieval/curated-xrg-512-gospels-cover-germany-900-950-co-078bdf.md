@@ -151,6 +151,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: between 900 and 950
+  source_year: null
+  license: CC0
+  object_name: Gospels Cover, Germany, 900-950, copper gilt on wood, crystals - Victoria and Albert Museum - London, England
+    - DSC05121
+  description: Exhibit in the Victoria and Albert Museum, London, England.
 ---
 
 ## 中文

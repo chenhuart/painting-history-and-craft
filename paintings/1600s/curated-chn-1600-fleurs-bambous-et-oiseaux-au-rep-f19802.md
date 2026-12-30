@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wang Wu
+  date_original: '1967'
+  source_year: 1967
+  license: Public domain
+  object_name: Fleurs, bambous et oiseaux au repos par Wang Wu
+  description: Fleurs, bambous et oiseaux au repos par le peintre chinois Wang Wu en 1967. Rouleau mural, encre et couleur
+    sur papier, 79,8x40,4 centimètres. Cette peinture est conservée au Musée du palais impérial de Beijing .
 ---
 
 ## 中文

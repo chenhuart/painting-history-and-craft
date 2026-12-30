@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Tulip Hysteria / Go to albums
+  date_original: '2018-03-31 22:22:50'
+  source_year: 2018
+  license: Public domain
+  object_name: Diego Velázquez (1599–1660), Las meninas, 1656
+  description: Diego Velázquez (1599–1660) Las meninas 1656 Oil on canvas 318 x 276 cm Museo del Prado, Madrid
 ---
 
 ## 中文

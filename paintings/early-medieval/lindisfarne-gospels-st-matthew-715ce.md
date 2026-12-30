@@ -65,7 +65,12 @@ attribution_status: attributed
 version_status: original
 provenance_note: ''
 description_zh: 《林迪斯法恩福音书》圣马太肖像页（f.25v），约 710—721 年，大英图书馆藏。
-description_en: St Matthew portrait page from the Lindisfarne Gospels, f.25v, c. 710–721 CE, British Library.
+description_en: 'This miniature painting is from the Lindisfarne Gospels, painted around AD 710-721, one of the most important
+  manuscripts of Anglo-Saxon island art. St. Matthew sits in the center of the painting, holding a pen and book, lowering
+  his head to write; beside him is a winged figure symbolizing him, surrounded by interlaced patterns and bright color bands.
+
+  Island art combines Christian iconography with local geometric decorative traditions: interweaving curves, symmetrical borders,
+  and bright mineral colors of red, yellow, blue, and green form a highly decorative visual language. The manuscript is'
 note: '这幅细密画来自约作于公元 710 至 721 年的《林迪斯法恩福音书》，是盎格鲁-撒克逊海岛艺术最重要的手抄本之一。圣马太坐在画面中央，手持笔与书，低头书写；身旁是象征他的带翼人形，四周填满交织纹样与鲜艳色带。
 
 
@@ -73,6 +78,37 @@ note: '这幅细密画来自约作于公元 710 至 721 年的《林迪斯法恩
 
 
   看这一页时，先看圣马太的眼睛与手中的笔，再沿着边框追踪交织的纹样：图像既在讲述福音书作者的神圣灵感，也在展示抄写与装饰本身的技艺。'
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- illuminated_manuscript
+key_facts_zh:
+- 题名/署名：林迪斯法恩福音书：圣马太肖像，林迪斯法恩的埃德弗里斯（推定）
+- 年代/地区：约 710—721，欧洲
+- 媒介/来源：羊皮纸手抄本设色，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lindisfarne Gospels: St Matthew (f.25v) — Eadfrith of Lindisfarne (presumed)'
+- 'Date/region: 约 710—721 — 欧洲'
+- 'Medium/source: Pigment and ink on vellum — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ASt._Matthew_-_Lindisfarne_Gospels_%28710-721%29%2C_f.25v_-_BL_Cotton_MS_Nero_D_IV.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《林迪斯法恩福音书：圣马太肖像》（林迪斯法恩的埃德弗里斯（推定），约 710—721）为欧洲序列提供一件羊皮纸手抄本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Lindisfarne Gospels: St Matthew (f.25v) (Eadfrith of Lindisfarne (presumed), 约 710—721) adds a Pigment and ink
+  on vellum sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Pigment and ink on vellum sample to the 欧洲 sequence, dated 约 710—721, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件羊皮纸手抄本设色样本，年代著录为约 710—721，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ## 中文
@@ -84,3 +120,9 @@ note: '这幅细密画来自约作于公元 710 至 721 年的《林迪斯法恩
 海岛艺术把基督教图像与本地几何装饰传统结合：曲线交织、对称的边框、明亮的红、黄、蓝、绿矿物色，共同构成一种高度装饰化的视觉语言。抄本据传由林迪斯法恩主教埃德弗里斯书写与装饰，页面尺寸虽小，却像一件精密的珠宝。
 
 看这一页时，先看圣马太的眼睛与手中的笔，再沿着边框追踪交织的纹样：图像既在讲述福音书作者的神圣灵感，也在展示抄写与装饰本身的技艺。
+
+## English
+
+This miniature painting is from the Lindisfarne Gospels, painted around AD 710-721, one of the most important manuscripts of Anglo-Saxon island art. St. Matthew sits in the center of the painting, holding a pen and book, lowering his head to write; beside him is a winged figure symbolizing him, surrounded by interlaced patterns and bright color bands.
+Island art combines Christian iconography with local geometric decorative traditions: interweaving curves, symmetrical borders, and bright mineral colors of red, yellow, blue, and green form a highly decorative visual language. The manuscript is said to have been written and decorated by Edfrith, Bishop of Lindisfarne, and despite its small size, the page resembles a piece of precision jewellery.
+As you look at this page, look first at St. Matthew's eyes and the pen in his hand, and then trace the interwoven patterns along the border: the image speaks both of the divine inspiration of the evangelist and of the skill of copying and decoration itself.

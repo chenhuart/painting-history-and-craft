@@ -88,12 +88,45 @@ note: '恩斯特·路德维希·基尔希纳 1913 年的布面油画，121.3 × 
 
   基尔希纳将城市的刺激、速度和不安转化为视觉张力。表现主义并不在意街道是否正确，它在意的是城市在身体中产生的震动。这张画是柏林作为现代都市的神经图。1913 年的柏林是德意志帝国的首都，街头的时尚与不安在基尔希纳笔下同时成立。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《柏林街景》，作者或署名为恩斯特·路德维希·基尔希纳，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '柏林街景 by the attributed maker (c. 1913) is a painting work in the Expressionism tradition of Europe. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 柏林街景 (the attributed maker, 1913) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Ernst Ludwig Kirchner''s 1913 oil on canvas, 121.3 × 91.1 cm, entitled Berlin Street Scene, Museum of Modern
+  Art, New York, public domain.
+
+  Berlin Street shows two intersecting city streets. In the foreground are two women dressed in stylish black and exaggerated
+  hats, their faces reduced to sharp, almost mask-like triangles; the street is cut into diagonals, and pedestrians bend like
+  pieces of paper in the wind.
+
+  When looking at this painting, first look for the colors: acid pink, green and black are juxtaposed, and the short and sharp
+  brushstrokes make the entire street scene tremble; then look'
+why_here_zh: 《柏林街景》（恩斯特·路德维希·基尔希纳，1913）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 柏林街景 (恩斯特·路德维希·基尔希纳, 1913) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：柏林街景，恩斯特·路德维希·基尔希纳
+- 年代/地区：1913，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 柏林街景 — 恩斯特·路德维希·基尔希纳'
+- 'Date/region: 1913 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner,_1913,_Street,_Berlin,_oil_on_canvas,_120.6_x_91.1_cm,_MoMA.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1913, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《柏林街景》](https://paint20c.chenhua.net/paintings/1910s/kirchner-street-berlin-1913-6d5a48f5.jpg)
@@ -108,6 +141,7 @@ why_here_en: In the Europe sequence, 柏林街景 (the attributed maker, 1913) s
 
 ## English
 
-柏林街景 by the attributed maker (c. 1913) is a painting work in the Expressionism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 柏林街景 (the attributed maker, 1913) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Ernst Ludwig Kirchner's 1913 oil on canvas, 121.3 × 91.1 cm, entitled Berlin Street Scene, Museum of Modern Art, New York, public domain.
+Berlin Street shows two intersecting city streets. In the foreground are two women dressed in stylish black and exaggerated hats, their faces reduced to sharp, almost mask-like triangles; the street is cut into diagonals, and pedestrians bend like pieces of paper in the wind.
+When looking at this painting, first look for the colors: acid pink, green and black are juxtaposed, and the short and sharp brushstrokes make the entire street scene tremble; then look at the diagonal lines: the diagonal lines of the street cut the picture into triangles of varying sizes, and the characters are pushed along by these diagonal lines.
+Kirchner transforms the excitement, speed and unrest of the city into visual tension. Expressionism is not concerned with whether the streets are correct, it is concerned with the vibrations the city produces in the body. This painting is a neurological map of Berlin as a modern city. Berlin in 1913 was the capital of the German Empire, and Kirchner created both fashion and unrest on the streets.

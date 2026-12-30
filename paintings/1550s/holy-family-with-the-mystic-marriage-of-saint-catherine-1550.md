@@ -80,19 +80,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画中描绘的婚姻被称为“神秘婚姻”，因为它纯粹是象征性的。
-description_en: The marriage shown in this painting is called “mystic” because it was a purely symbolic.
-note: |-
-  一幅约 1560 年的木板油画：圣母子与圣凯瑟琳同框，画心 148×103 厘米，近两米高的画幅在佛罗伦萨画派中属大制。记录署名 Tommaso d Antonio Manzuoli，世称 Maso da San Friano，佛罗伦萨画派画家；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
-  
+description_en: 'An oil painting on wood around 1560: the Virgin and Child with St. Catherine in the same frame. The center
+  of the painting is 148 × 103 cm. The nearly two-meter-high painting is a large-scale painting in the Florentine school.
+  Recorded signed as Tommaso d Antonio Manzuoli, known as Maso da San Friano, a Florentine school painter; now in the collection
+  of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, and open under CC0.
+
+  Source Note: The marriage in the painting is called a "mystical marriage" because it is purely symbolic - St. Catherine''s
+  engagement to Christ in a vision'
+note: '一幅约 1560 年的木板油画：圣母子与圣凯瑟琳同框，画心 148×103 厘米，近两米高的画幅在佛罗伦萨画派中属大制。记录署名 Tommaso d Antonio Manzuoli，世称 Maso da San Friano，佛罗伦萨画派画家；现藏克利夫兰艺术博物馆，经
+  Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
+
+
   源注点题：画面中的婚姻被称为「神秘婚姻」，因为它纯粹是象征性的——圣凯瑟琳在异象中与基督订婚，是基督教艺术中反复出现的题材。圣凯瑟琳常持轮或剑作为标志物，与圣母、圣婴同框时，观看顺序便成了神学顺序：先看中心，再看两侧。约 1560 年的佛罗伦萨，晚期文艺复兴的肖像化圣像正趋于冷静工整。
-  
+
+
   看这幅画先找凯瑟琳的标志性持物，再看她跪向圣婴的姿态——「神秘婚姻」不在情节里，在姿态与视线的方向里。
-  
-  凯瑟琳的持物是辨识的关键：轮或剑提醒观者她的殉道故事；而「神秘婚姻」的图式让她跪向圣婴，把圣徒的忠诚画成一场订约。近两米的画心在十六世纪佛罗伦萨属大制，足以容纳人物的姿态与衣褶的层层铺陈。
+
+
+  凯瑟琳的持物是辨识的关键：轮或剑提醒观者她的殉道故事；而「神秘婚姻」的图式让她跪向圣婴，把圣徒的忠诚画成一场订约。近两米的画心在十六世纪佛罗伦萨属大制，足以容纳人物的姿态与衣褶的层层铺陈。'
 note_en: 'The marriage shown in this painting is called “mystic” because it was a purely symbolic.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1560，Holy Family with the Mystic Marriage of Saint Catherine，Tommaso d’Antonio Manzuoli, called Maso da San Friano，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +130,36 @@ images:
   width: 1256
   height: 1600
   sha256: c224300eff3ecbda25364c7ceeabffad5a6227b6ddf972c05ad8d8c9317f0c1e
+story_routes:
+- continuous-narrative
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣母子与圣凯瑟琳的神圣婚礼，Tommaso d’Antonio Manzuoli, ca
+- 年代/地区：c. 1560，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Holy Family with the Mystic Marriage of Saint Cath — Tommaso d’Antonio Manzuoli, called '
+- 'Date/region: c. 1560 — 欧洲'
+- 'Medium/source: oil on panel — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2019.168
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣母子与圣凯瑟琳的神圣婚礼》（Tommaso d’Antonio Manzuoli, ，c. 1560）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Holy Family with the Mystic Marriage of Saint Catherine (Tommaso d’Antonio Manzuoli, called , c. 1560) adds a
+  oil on panel sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on panel sample to the 欧洲 sequence, dated c. 1560, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣母子与圣凯瑟琳的神圣婚礼，木板油画，c. 1560](https://pre19century.chenhua.net/paintings/1550s/holy-family-with-the-mystic-marriage-of-saint-catherine-1550-4299d9d4.jpg)
@@ -131,3 +171,10 @@ images:
 看这幅画先找凯瑟琳的标志性持物，再看她跪向圣婴的姿态——「神秘婚姻」不在情节里，在姿态与视线的方向里。
 
 凯瑟琳的持物是辨识的关键：轮或剑提醒观者她的殉道故事；而「神秘婚姻」的图式让她跪向圣婴，把圣徒的忠诚画成一场订约。近两米的画心在十六世纪佛罗伦萨属大制，足以容纳人物的姿态与衣褶的层层铺陈。
+
+## English
+
+An oil painting on wood around 1560: the Virgin and Child with St. Catherine in the same frame. The center of the painting is 148 × 103 cm. The nearly two-meter-high painting is a large-scale painting in the Florentine school. Recorded signed as Tommaso d Antonio Manzuoli, known as Maso da San Friano, a Florentine school painter; now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, and open under CC0.
+Source Note: The marriage in the painting is called a "mystical marriage" because it is purely symbolic - St. Catherine's engagement to Christ in a vision is a recurring theme in Christian art. St. Catherine often holds a wheel or a sword as a symbol. When she is in the same frame as the Virgin and the Holy Child, the viewing order becomes the theological order: first look at the center, then look at the sides. In Florence around 1560, the iconographic iconography of the late Renaissance was moving toward sober neatness.
+When looking at this painting, first look for Catherine's iconic holding, and then look at her kneeling posture towards the Holy Child - the "mysterious marriage" is not in the plot, but in the posture and direction of sight.
+The object Catherine holds is the key to identification: a wheel or sword reminds the viewer of her martyrdom story; and the pattern of "mystical marriage" has her kneeling to the Holy Child, painting the saint's loyalty as a contract. The nearly two-meter-long painting center was a large one in Florence in the 16th century, and it was enough to accommodate the postures of the characters and the layers of folds of clothing.

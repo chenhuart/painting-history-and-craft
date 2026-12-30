@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: GualdimG
+  date_original: '2025-04-15 14:31:36'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Yayoi Kusama, San Francisco Museum of Modern Art, SFMOMA 29
+  description: Yayoi Kusama, citado no San Francisco Museum of Modern Art
 ---
 
 ## 中文

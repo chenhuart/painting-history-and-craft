@@ -148,6 +148,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Five artists from the Painting Academy and active at the Qing court: Chen Mei (陳枚) Sun Hu (孫祜) Jin Kun (金昆) Dai
+    Hong (戴洪) Cheng Zhidao (程志道)'
+  date_original: 1736 date QS:P571,+1736-00-00T00:00:00Z/9
+  source_year: 1736
+  license: CC BY-SA 4.0
+  object_name: Along the River During the Qingming Festival (Qing Court Version) 清院本清明上河圖
+  description: This is a section of the "Qing Court Version" of Along the River During the Qingming Festival .
 ---
 
 ## 中文

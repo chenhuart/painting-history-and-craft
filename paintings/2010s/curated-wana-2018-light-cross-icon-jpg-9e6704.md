@@ -144,6 +144,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: George E Koronaios
+  date_original: '2018-10-24 10:27:24'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Light Cross icon jpg
+  description: This is the back of a 14th c doubled-sided Greek icon of the Crucifixion, based on a photo by George Koronaios.
+    I cropped and lightened it.
 ---
 
 ## 中文

@@ -95,13 +95,43 @@ note: '一幅 1290–1354 年间的绢本设色山水：夏山图。记录署名
 
   补充：画面为夏山图，绢本设色的夏山草木构成主体；观看时先找山势的走向，再看草木的层次。'
 description_zh: 本页是一件收录于中国图像序列的绢本设色文献《夏山图》，作者或署名为黄公望，年代著录为1290–1354。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, c. 1350) is a colour on silk
-  work from China, placed within Yuan Literati Landscape and centred on the theme of landscape. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为1290–1354，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, 1350) serves
-  as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A landscape on silk: Summer Mountains, 1290–1354. Recorded signed by Huang Gongwang – the leading literati
+  landscape painter of the Yuan Dynasty – painting heart 131.7 x 55.6 cm, now in the collection of the Cleveland Museum of
+  Art, open under CC0.
+
+  Huang Gongwang''s landscapes are based on Fuchun Mountain, transforming the southern traditions of Dong Yuan and Ju Ran
+  into "literati landscapes" with hemp and light crimson colors: mountains and rocks are layered with lines, ink does not
+  cover the brush, and color does not take away the ink. He was a wanderer for most of his life, and only started'
+why_here_zh: 《夏山图》（黄公望，1290–1354）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Summer Mountains (after Dong Yuan [active c. 937–75]) (黄公望, 1290–1354) adds a 绢本设色 sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：夏山图，黄公望
+- 年代/地区：1290–1354，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Summer Mountains (after Dong Yuan [active c. 937–7 — 黄公望'
+- 'Date/region: 1290–1354 — 中国'
+- 'Medium/source: 绢本设色 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1992.1
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 1290–1354, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1290–1354，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《夏山图》](https://pre19century.chenhua.net/paintings/1350s/huang-gongwang-summer-mountains-1350-ca98d98d.jpg)
 
@@ -114,6 +144,7 @@ why_here_en: In the China sequence, Summer Mountains (after Dong Yuan [active c.
 
 ## English
 
-Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, c. 1350) is a colour on silk work from China, placed within Yuan Literati Landscape and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, 1350) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A landscape on silk: Summer Mountains, 1290–1354. Recorded signed by Huang Gongwang – the leading literati landscape painter of the Yuan Dynasty – painting heart 131.7 x 55.6 cm, now in the collection of the Cleveland Museum of Art, open under CC0.
+Huang Gongwang's landscapes are based on Fuchun Mountain, transforming the southern traditions of Dong Yuan and Ju Ran into "literati landscapes" with hemp and light crimson colors: mountains and rocks are layered with lines, ink does not cover the brush, and color does not take away the ink. He was a wanderer for most of his life, and only started to learn painting after he was forty years old. He reached the highest point of the Yuan Dynasty with one painting - "Summer Mountain" is a seasonal theme in the landscape pedigree.
+When looking at this painting, first look for the method of chaffing: Huang Gongwang's chaff is like loose strands of hemp, "building up" the rocks layer by layer; then look at the thinness of the coloring - the light crimson is not to add color, but to add a layer of warmth to the ink.
+Supplement: The picture is a picture of a summer mountain, with the summer mountain grass and trees in color on silk forming the main body; when viewing, first look for the direction of the mountain, and then look at the layers of the grass and trees.

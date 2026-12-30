@@ -153,6 +153,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mateus2019
+  date_original: Taken on 20 November 2026
+  source_year: 2026
+  license: Public domain
+  object_name: GER — HE — Kassel — Brüder-Grimm-Platz 5 (Hessisches Landesmuseum · Beschlagplatte mit männl. Heiligen · Kupfer,
+    vergoldet · 1. Viertel 13. Jhd.) 2026-11-20 Mat
+  description: ''
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: HuongAnna Nguyen
+  date_original: '2020-08-14 09:27:16'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Gia Đình Mục Đồng - 1985
+  description: lacquer painting that includes engravings plus gold and silver pigments. Made in collaboration by the artists
+    Nguyen Khang and Nguyen Kim Diep. The painting depicts a scene with a family of horse trainers in vietnamese environment.
 ---
 
 ## 中文

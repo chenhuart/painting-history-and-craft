@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 月岡芳年
+  date_original: '1868'
+  source_year: 1868
+  license: Public domain
+  object_name: Tokyo-fu Kyobashi no zu by Tsukioka Yoshitoshi
+  description: 東京府京橋之図
 ---
 
 ## 中文

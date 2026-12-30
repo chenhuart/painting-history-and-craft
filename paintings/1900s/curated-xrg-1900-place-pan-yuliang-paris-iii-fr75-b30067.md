@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chabe01
+  date_original: '2025-07-24 18:42:14'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Place Pan Yuliang - Paris III (FR75) - 2025-07-24 - 2
+  description: Place Pan Yuliang, Paris.
 ---
 
 ## 中文

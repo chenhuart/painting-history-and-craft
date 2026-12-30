@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ding Yunpeng
+  date_original: '1580'
+  source_year: 1580
+  license: Public domain
+  object_name: Cinq formes du bodhisattva Guanyin par Din Yunpeng
+  description: Cinq formes du bodhisattva Guanyin , peinture par le peintre chinois Ding Yunpeng du XVIe-XVIIe siècles, rouleau
+    mural, encre, couleur et or sur papier, vers 1580. Ses dimensions ne sont pas données. Cette œuvre est conservée au Nelson-Atki
 ---
 
 ## 中文

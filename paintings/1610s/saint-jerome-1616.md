@@ -34,8 +34,10 @@ creator_en: Hendrick ter Brugghen
 creator_status: named
 movement: 巴洛克
 movement_en: Baroque
-dimensions: 'Framed: 149.2 x 125.4 x 8.3 cm (58 3/4 x 49 3/8 x 3 1/4 in.); Painted surface: 125.5 x 102 cm (49 7/16 x 40 3/16 in.); Tacking margins of oritinal fabric let out: 131.5 x 107 cm (5'
-dimensions_en: 'Framed: 149.2 x 125.4 x 8.3 cm (58 3/4 x 49 3/8 x 3 1/4 in.); Painted surface: 125.5 x 102 cm (49 7/16 x 40 3/16 in.); Tacking margins of oritinal fabric let out: 131.5 x 107 cm (5'
+dimensions: 'Framed: 149.2 x 125.4 x 8.3 cm (58 3/4 x 49 3/8 x 3 1/4 in.); Painted surface: 125.5 x 102 cm (49 7/16 x 40 3/16
+  in.); Tacking margins of oritinal fabric let out: 131.5 x 107 cm (5'
+dimensions_en: 'Framed: 149.2 x 125.4 x 8.3 cm (58 3/4 x 49 3/8 x 3 1/4 in.); Painted surface: 125.5 x 102 cm (49 7/16 x 40
+  3/16 in.); Tacking margins of oritinal fabric let out: 131.5 x 107 cm (5'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +82,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 并非所有主体都容易识别。
-description_en: Not all subjects are easy to identify.
-note: |-
-  一幅巴洛克早期的油画：《圣杰罗姆》，画布一二五点.五×一〇二厘米（含原画布缝边则为一三一点.五×一〇七厘米），装框后高一四九.二厘米、宽一二五点.四厘米。记录署名 Hendrick ter Brugghen（亨德里克·特·布鲁根），年代标为约 1621 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
-  
+description_en: 'An early Baroque oil painting: "Saint Jerome", the canvas is 125.5 × 102 cm (including the original canvas
+  seam edge, it is 131.5 × 107 cm). After being framed, it is 149.2 cm high and 125.4 cm wide. Record signed Hendrick ter
+  Brugghen, dated circa 1621, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and
+  Mrs. William H. Marlatt, and open under CC0.
+
+  The source description leaves only a frank reminder: not all subjects are easy to identify. St. Jerome is one of the Fathers
+  of the Latin Church and is famous for his translation of the Vulgate Bible. In trad'
+note: '一幅巴洛克早期的油画：《圣杰罗姆》，画布一二五点.五×一〇二厘米（含原画布缝边则为一三一点.五×一〇七厘米），装框后高一四九.二厘米、宽一二五点.四厘米。记录署名 Hendrick ter Brugghen（亨德里克·特·布鲁根），年代标为约
+  1621 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+
+
   源著录只留了一句坦率的提示：并非所有主体都容易识别。圣杰罗姆是拉丁教会的教父之一，以翻译《武加大》圣经著称，传统图像里他常伴一头狮子、红衣、戴枢机帽或作苦修状；但乌得勒支的卡拉瓦乔派画家常把圣者画成普通老者，让人物先成立、再被认出。特·布鲁根是在罗马学画后返回北方的荷兰画家之一，他把明暗对照法带进荷兰绘画，画面里的光往往只照亮脸与手，其余沉入暗部。
-  
-  看这幅画先找手：卡拉瓦乔派的圣者像里，手比脸更常承担说明工作——翻书、合十或撑在石上，姿势先于面容告诉你他是谁。
+
+
+  看这幅画先找手：卡拉瓦乔派的圣者像里，手比脸更常承担说明工作——翻书、合十或撑在石上，姿势先于面容告诉你他是谁。'
 note_en: 'Not all subjects are easy to identify.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1621，Saint Jerome，Hendrick ter Brugghen，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,36 @@ images:
   width: 1349
   height: 1600
   sha256: 38828729897e8ec17b4355c6d5dca883f89eb80fe3a6d8cef81f267a61104a0e
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣杰罗姆，Hendrick ter Brugghen
+- 年代/地区：c. 1621，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Saint Jerome — Hendrick ter Brugghen'
+- 'Date/region: c. 1621 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1977.2
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣杰罗姆》（Hendrick ter Brugghen，c. 1621）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Saint Jerome (Hendrick ter Brugghen, c. 1621) adds a oil on canvas sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1621, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1621，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣杰罗姆，油画，c. 1621](https://pre19century.chenhua.net/paintings/1610s/saint-jerome-1616-26771edd.jpg)
@@ -127,3 +168,9 @@ images:
 源著录只留了一句坦率的提示：并非所有主体都容易识别。圣杰罗姆是拉丁教会的教父之一，以翻译《武加大》圣经著称，传统图像里他常伴一头狮子、红衣、戴枢机帽或作苦修状；但乌得勒支的卡拉瓦乔派画家常把圣者画成普通老者，让人物先成立、再被认出。特·布鲁根是在罗马学画后返回北方的荷兰画家之一，他把明暗对照法带进荷兰绘画，画面里的光往往只照亮脸与手，其余沉入暗部。
 
 看这幅画先找手：卡拉瓦乔派的圣者像里，手比脸更常承担说明工作——翻书、合十或撑在石上，姿势先于面容告诉你他是谁。
+
+## English
+
+An early Baroque oil painting: "Saint Jerome", the canvas is 125.5 × 102 cm (including the original canvas seam edge, it is 131.5 × 107 cm). After being framed, it is 149.2 cm high and 125.4 cm wide. Record signed Hendrick ter Brugghen, dated circa 1621, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and open under CC0.
+The source description leaves only a frank reminder: not all subjects are easy to identify. St. Jerome is one of the Fathers of the Latin Church and is famous for his translation of the Vulgate Bible. In traditional images, he is often accompanied by a lion, red robe, wearing a cardinal's hat, or in an ascetic pose; however, the Caravaggio painters of Utrecht often painted the saint as an ordinary old man, allowing the character to be established first and then recognized. Te Bruggen was one of the Dutch painters who returned to the north after studying painting in Rome. He brought the chiaroscuro method into Dutch painting. The light in the picture often only illuminates the face and hands, while the rest sinks into the dark parts.
+Look for the hands first when looking at this painting: in the Caravaggio saints, the hands are more often responsible for the explanatory work than the face - turning the book, folding hands or leaning on the stone. The posture tells you who he is before the face.

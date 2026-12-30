@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面）》
-title_en: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to a disciple with a lay audience (recto); Text (verso)'
-title_original: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to a disciple with a lay audience (recto); Text (verso)'
+title_en: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to a
+  disciple with a lay audience (recto); Text (verso)'
+title_original: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching
+  to a disciple with a lay audience (recto); Text (verso)'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1270
 date_label: c. 1275–1300
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 09e51f458f56646740bcafb450fe06cfe8a289e1d6e39b8eb01401d2fc97fe8e
 image_processing: long-edge-1600-q82
 image_alt_zh: 巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面），蛋彩，c. 1275–1300
-image_alt_en: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to a disciple with a lay audience (recto); Text (verso), Gum tempera and ink on palm leaf, c. 1275–1300'
+image_alt_en: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to
+  a disciple with a lay audience (recto); Text (verso), Gum tempera and ink on palm leaf, c. 1275–1300'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +83,31 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（耆那教中的解脱者）帕什瓦（Parshva）的一生和九世前生。
-description_en: This leaf comes from the beginning of a manuscript about the life and nine past lives of the penultimate Jina (liberated being in the Jain religion), known as Parshva.
-note: |-
-  一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页——正面为僧侣向弟子和俗众宣讲，背面为文字。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出题材背景：这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（解脱者）帕什瓦（Parshva）的一生和九世前生——帕什瓦尊者在耆那教传统里是第二十四祖，其传记（Charitra）是印度西部写本系统的常见题材；此页「僧侣宣讲」的图像正是传记的开篇：讲法者居中，弟子与俗众分坐两侧。CC0 使这页贝叶可自由高清使用。
-  
-  看这页画，先数听众——弟子与俗众的数目和座次，是「教团」的图像化；再看讲者的手势，说法的手印是整幅画的动词。
-note_en: 'This leaf comes from the beginning of a manuscript about the life and nine past lives of the penultimate Jina (liberated being in the Jain religion), known as Parshva.
+description_en: 'A palm leaf manuscript dated from the late 13th to the early 14th century (around 1275–1300): Page 2 of Parshwanatha
+  Charitra - the front shows a monk preaching to his disciples and lay people, and the back has text. Overall 6.7×32.4 cm.
+  Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation,
+  and available under CC0.
+
+  The source description gives the background of the subject matter: This leaf comes from the beginning of a manuscript, which
+  tells the life and nine previous lives of Parshva, the penultimate Jain (liberator) -'
+note: '一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页——正面为僧侣向弟子和俗众宣讲，背面为文字。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H.
+  Wade 基金购藏，以 CC0 开放。
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  源著录给出题材背景：这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（解脱者）帕什瓦（Parshva）的一生和九世前生——帕什瓦尊者在耆那教传统里是第二十四祖，其传记（Charitra）是印度西部写本系统的常见题材；此页「僧侣宣讲」的图像正是传记的开篇：讲法者居中，弟子与俗众分坐两侧。CC0
+  使这页贝叶可自由高清使用。
+
+
+  看这页画，先数听众——弟子与俗众的数目和座次，是「教团」的图像化；再看讲者的手势，说法的手印是整幅画的动词。'
+note_en: 'This leaf comes from the beginning of a manuscript about the life and nine past lives of the penultimate Jina (liberated
+  being in the Jain religion), known as Parshva.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: 'c. 1275–1300，Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to a disciple with a lay audience (recto); Text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1275–1300，Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching
+    to a disciple with a lay audience (recto); Text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: '1971.125'
   reference_url: https://clevelandart.org/art/1971.125
@@ -108,6 +123,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟，作者不详（源站未著录）
+- 年代/地区：c. 1275–1300，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Folio 2 from a Parshvanatha Charitra (Life and Sto — 作者不详（源站未著录）'
+- 'Date/region: c. 1275–1300 — 南亚'
+- 'Medium/source: Gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.125
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）》（作者不详（源站未著录），c. 1275–1300）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva (作者不详（源站未著录）, c. 1275–1300) adds a Gum
+  tempera and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275–1300, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-parshvanatha-charitra-life-and-stories-of-lord--1270-dbfcfff4.jpg)
@@ -117,3 +163,9 @@ audit:
 源著录给出题材背景：这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（解脱者）帕什瓦（Parshva）的一生和九世前生——帕什瓦尊者在耆那教传统里是第二十四祖，其传记（Charitra）是印度西部写本系统的常见题材；此页「僧侣宣讲」的图像正是传记的开篇：讲法者居中，弟子与俗众分坐两侧。CC0 使这页贝叶可自由高清使用。
 
 看这页画，先数听众——弟子与俗众的数目和座次，是「教团」的图像化；再看讲者的手势，说法的手印是整幅画的动词。
+
+## English
+
+A palm leaf manuscript dated from the late 13th to the early 14th century (around 1275–1300): Page 2 of Parshwanatha Charitra - the front shows a monk preaching to his disciples and lay people, and the back has text. Overall 6.7×32.4 cm. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+The source description gives the background of the subject matter: This leaf comes from the beginning of a manuscript, which tells the life and nine previous lives of Parshva, the penultimate Jain (liberator) - Parshva is the 24th ancestor in the Jain tradition, and his biography (Charitra) is a common theme in the western Indian script system; the image of "Monk Preaching" on this page is the beginning of the biography: the lecturer is in the center, and the disciples and laypeople sit on both sides. CC0 makes this page Bayeux freely available in high definition.
+Looking at this painting, first count the number and seating positions of the audience - the disciples and lay people, which is the visualization of the "religious group"; then look at the speaker's gestures, the mudra of the sermon is the verb of the entire painting.

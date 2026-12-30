@@ -142,6 +142,18 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wassily Kandinsky
+  date_original: between 1901 and 1903 date QS:P,+1901-00-00T00:00:00Z/8,P1319,+1901-00-00T00:00:00Z/9,P1326,+1903-00-00T00:00:00Z/9
+  source_year: 1901
+  license: CC BY-SA 4.0
+  object_name: 'Russian: «Осень » Autumn title QS:P1476,ru:"Осень " label QS:Lru,"Осень " label QS:Lit,"Fiume d''autunno"
+    label QS:Lfr,"Automne" label QS:Len,"Autumn" label QS:L'
+  description: 'Autunno (Herbst, Autumn), opera olio su compensato di Vasilij Vasil''evič Kandinskij datata tra il 1901 e
+    il 1903 (come da pannello informativo), esposto all''omonima mostra del 2022 a Palazzo Roverella, Rovigo, di provenienza
+    Museo di Stato '
 ---
 
 ## 中文

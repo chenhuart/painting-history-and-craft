@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Workshop of Diebold Lauber
+  date_original: between 1450 and 1470 date QS:P,+1450-00-00T00:00:00Z/7,P1319,+1450-00-00T00:00:00Z/9,P1326,+1470-00-00T00:00:00Z/9
+  source_year: 1450
+  license: Public domain
+  object_name: Wilhelm von Orlens has a conversation with Princess Amelie
+  description: 'Wilhelm von Orlens Place of origin, date: Hagenau (Alsace), Workshop of Diebold Lauber (illuminator); c. 1450-1470
+    Material: Paper, ff. 383, 285x212 (185x100) mm, 24 lines, littera cursiva. German. Binding: 18th-century brown leather,
+    gilt,'
 ---
 
 ## 中文

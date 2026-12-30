@@ -80,17 +80,25 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅册页现已装裱成挂轴，被认为是13世纪艺术家梁楷的作品。梁楷曾短暂地在南宋朝廷担任宫廷画家。
-description_en: This album leaf now mounted as a hanging scroll is attributed to the 13th-century artist Liang Kai, who served for a time in the Southern Song court as a court painter.
-note: |-
-  一幅约作于十三世纪初的绢本水墨册页：《水禽与芦苇》——水禽栖于苇渚之间。画心23.4×23.5厘米，连同装裱整体108×42.4厘米。此幅册页现已重裱为挂轴。记录传为梁楷所作——源著录记梁楷曾短暂在南宋朝廷担任宫廷画家，山水人物、佛道禅玄皆入画，简笔画之祖。现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
-  
+description_en: 'An ink-on-silk album made around the beginning of the 13th century: "Waterfowl and Reeds" - waterfowl inhabiting
+  the reeds. The heart of the painting is 23.4 x 23.5 cm, and the whole frame is 108 x 42.4 cm. This album page has now been
+  remounted as a hanging scroll. The records are attributed to Liang Kai - the source records record that Liang Kai briefly
+  served as a court painter in the Southern Song Dynasty. He painted landscapes, figures, Buddhism, Taoism, Zen and Mysticism,
+  and was the ancestor of simple painting. Currently in the collection of the Cleveland Museum of Art, acquired through'
+note: '一幅约作于十三世纪初的绢本水墨册页：《水禽与芦苇》——水禽栖于苇渚之间。画心23.4×23.5厘米，连同装裱整体108×42.4厘米。此幅册页现已重裱为挂轴。记录传为梁楷所作——源著录记梁楷曾短暂在南宋朝廷担任宫廷画家，山水人物、佛道禅玄皆入画，简笔画之祖。现藏克利夫兰艺术博物馆，经
+  Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
+
+
   芦苇水禽是「秋浦」题材的经典组合：芦花如雪、水禽浮沉，写的是江湖之远与隐逸之思。梁楷的「减笔」画法在花鸟上同样适用——芦以数笔扫出，禽以淡墨点出，形简而神全；此幅重裱为挂轴，小画大幅观之，是后世装裱趣味与原作尺幅的有趣错位。CC0 使全图可自由下载与引用。
-  
-  看这幅画，先找水禽的眼睛——梁楷减笔的「简」不是少，是把功夫放在最该多的地方；再看芦苇的数笔，一笔一笔都在风里。
-note_en: 'This album leaf now mounted as a hanging scroll is attributed to the 13th-century artist Liang Kai, who served for a time in the Southern Song court as a court painter.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这幅画，先找水禽的眼睛——梁楷减笔的「简」不是少，是把功夫放在最该多的地方；再看芦苇的数笔，一笔一笔都在风里。'
+note_en: 'This album leaf now mounted as a hanging scroll is attributed to the 13th-century artist Liang Kai, who served for
+  a time in the Southern Song court as a court painter.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: early 1200s，Waterfowl and Reeds，梁楷，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 653
   height: 1600
   sha256: 385f5fac2deed4eb70b75485a1a33481e636758f1d0faf590b2b9c54f213ac4a
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：水禽与芦苇，梁楷
+- 年代/地区：early 1200s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Waterfowl and Reeds — Liang Kai'
+- 'Date/region: early 1200s — 中国'
+- 'Medium/source: Hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1984.42
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《水禽与芦苇》（梁楷，early 1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Waterfowl and Reeds (Liang Kai, early 1200s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated early 1200s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为early 1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![水禽与芦苇，绢本水墨，early 1200s](https://pre19century.chenhua.net/paintings/1200s/waterfowl-and-reeds-1200-f09607aa.jpg)
@@ -127,3 +166,9 @@ images:
 芦苇水禽是「秋浦」题材的经典组合：芦花如雪、水禽浮沉，写的是江湖之远与隐逸之思。梁楷的「减笔」画法在花鸟上同样适用——芦以数笔扫出，禽以淡墨点出，形简而神全；此幅重裱为挂轴，小画大幅观之，是后世装裱趣味与原作尺幅的有趣错位。CC0 使全图可自由下载与引用。
 
 看这幅画，先找水禽的眼睛——梁楷减笔的「简」不是少，是把功夫放在最该多的地方；再看芦苇的数笔，一笔一笔都在风里。
+
+## English
+
+An ink-on-silk album made around the beginning of the 13th century: "Waterfowl and Reeds" - waterfowl inhabiting the reeds. The heart of the painting is 23.4 x 23.5 cm, and the whole frame is 108 x 42.4 cm. This album page has now been remounted as a hanging scroll. The records are attributed to Liang Kai - the source records record that Liang Kai briefly served as a court painter in the Southern Song Dynasty. He painted landscapes, figures, Buddhism, Taoism, Zen and Mysticism, and was the ancestor of simple painting. Currently in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and released under CC0.
+Reeds and waterfowls are a classic combination of the "Qiupu" theme: reed flowers are like snow and waterfowls float and sink, which depicts the distance of rivers and lakes and the thought of seclusion. Liang Kai's "reduced brushwork" painting method is also applicable to flowers and birds - the reeds are swept out with several strokes, and the birds are highlighted with light ink. The form is simple but spiritual. This painting is mounted as a hanging scroll, and the small painting is large when viewed, which is an interesting mismatch between the taste of later generations and the size of the original work. CC0 makes the entire image freely downloadable and referenceable.
+When looking at this painting, first look for the eyes of the waterfowl - Liang Kai did not reduce the number of "simple" strokes, but put more effort where they should be. Then look at the several strokes of the reeds, each stroke is in the wind.

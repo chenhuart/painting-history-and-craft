@@ -154,6 +154,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: YUEO YRUAIN LUKAM
+  date_original: '2024-04-03 16:52:31'
+  source_year: 2024
+  license: CC0
+  object_name: HK 灣仔北 Wan Chai North 香港會展 HKCEC 中國嘉德國際拍賣 China Guardian Auctions 中國書畫 Chinese paintings and calligraphy April
+    2024 R12S 601
+  description: HK 灣仔北 Wan Chai North 香港會展 HKCEC 中國嘉德國際拍賣 China Guardian Auctions in April 2024
 ---
 
 ## 中文

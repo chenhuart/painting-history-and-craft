@@ -94,12 +94,43 @@ note: '一幅约1865年的版画：《老妇肖像》。记录署名 Wilhelm Lei
 
   看这幅版画先找脸：老妇的皱纹如何用线与色调分层——莱布尔的版画不回避皮肤；再看头巾与衣领，那是身份的坐标。'
 description_zh: 本页是一件收录于跨地域图像序列的版画文献《老妇肖像》，作者或署名为Wilhelm Leibl，年代著录为1865。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait of an Old Woman by Wilhelm Leibl (c. 1865) is a print work in the Realism tradition of transregional
-  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件版画样本，年代著录为1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of an Old Woman (Wilhelm Leibl, 1865) serves as a print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An engraving from about 1865: Portrait of an Old Woman. Recorded signature: Wilhelm Leibl (William Leibl,
+  1844–1900) - German realist painter, famous for his portraits of farmers and citizens - now in the collection of the Los
+  Angeles County Museum of Art, print; the source site does not record the size and painting details, public domain, this
+  article is condensed into the text of the file card according to the field and subject matter.
+
+  Leibl painted peasants and citizens in the Munich area. The characters are frontal, thick, and flat in light. He was called
+  German realism by his contemporari'
+why_here_zh: 《老妇肖像》（Wilhelm Leibl，1865）为跨地域序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Portrait of an Old Woman (Wilhelm Leibl, 1865) adds a 版画 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：老妇肖像，Wilhelm Leibl
+- 年代/地区：1865，跨地域
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait of an Old Woman — Wilhelm Leibl'
+- 'Date/region: 1865 — 跨地域'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portrait_of_an_old_woman_LACMA_83.1.1354c.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 版画 sample to the 跨地域 sequence, dated 1865, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件版画样本，年代著录为1865，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
@@ -112,6 +143,6 @@ why_here_en: In the transregional contexts sequence, Portrait of an Old Woman (W
 
 ## English
 
-Portrait of an Old Woman by Wilhelm Leibl (c. 1865) is a print work in the Realism tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Portrait of an Old Woman (Wilhelm Leibl, 1865) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An engraving from about 1865: Portrait of an Old Woman. Recorded signature: Wilhelm Leibl (William Leibl, 1844–1900) - German realist painter, famous for his portraits of farmers and citizens - now in the collection of the Los Angeles County Museum of Art, print; the source site does not record the size and painting details, public domain, this article is condensed into the text of the file card according to the field and subject matter.
+Leibl painted peasants and citizens in the Munich area. The characters are frontal, thick, and flat in light. He was called German realism by his contemporaries. Printing reproduction allowed his oil paintings to enter ordinary households. The portrait of an old woman is part of his pedigree of peasant faces - wrinkles, turbans, and hands are all faithfully recorded rather than beautified. In Germany in the 1860s, realism was being imported from France into the local painting scene, and portraits became a touchstone for testing the "non-beautification" stance.
+When looking at this print, first look for the face: how the old woman's wrinkles are layered with lines and tones - Leible's prints do not avoid skin; then look at the headscarf and collar, which are the coordinates of identity.

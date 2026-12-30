@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 竹子是一种常绿植物，不会因积雪的重量或风力而折断，因此成为文人画和禅宗佛教中的常见主题。
-description_en: Bamboo is an evergreen plant that does not break under the weight of snow or the force of the wind, and thus became a favorite motif in literati painting and Chan Buddhism as a met
-note: |-
-  一幅约作于十四世纪的绢本水墨挂轴：《风中竹》——竹在风中，叶叶翻飞。画心77.6×45.7厘米，连同轴端整体209.5×75.5厘米。记录署名普明（雪窗）——元代禅僧画家，以墨竹名世，画竹多得禅门「直指」之法。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
-  源著录给出题材传统：竹子是常绿植物，不会因积雪的重量或风力而折断，因此成为文人画和禅宗佛教中的常见主题——「岁不寒，无以知松柏」，风中竹更是「节操」的极端呈现：风越大，竹越显其韧，画竹即画骨。雪窗（普明）一系的墨竹承宋人文同、苏轼传统，以墨分浓淡、以竿见节，风中之竹最考验「一笔竹」的功夫。CC0 使大轴可自由高清使用。
-  
-  看这幅画，先找竹叶的翻飞方向——风从哪边来，全在叶的朝向里；再看竹竿的直与叶的乱，竿是节，叶是情，风中竹的「动」全靠叶来写。
-note_en: 'Bamboo is an evergreen plant that does not break under the weight of snow or the force of the wind, and thus became a favorite motif in literati painting and Chan Buddhism as a met
+description_en: 'A hanging scroll of ink on silk painted around the 14th century: "Bamboo in the Wind" - Bamboo is blowing
+  in the wind, its leaves fluttering. The center of the painting is 77.6 × 45.7 cm, and the entire shaft end is 209.5 × 75.5
+  cm. The record is signed by Pu Ming (Xue Chuang) - a Zen monk painter of the Yuan Dynasty who is famous for his ink bamboo.
+  He painted many bamboos and adopted the Zen method of "direct pointing". Currently in the collection of the Cleveland Museum
+  of Art, acquired through the John L. Severance Foundation, and released under CC0.
+
+  The source description gives the subjec'
+note: '一幅约作于十四世纪的绢本水墨挂轴：《风中竹》——竹在风中，叶叶翻飞。画心77.6×45.7厘米，连同轴端整体209.5×75.5厘米。记录署名普明（雪窗）——元代禅僧画家，以墨竹名世，画竹多得禅门「直指」之法。现藏克利夫兰艺术博物馆，经
+  John L. Severance 基金购藏，以 CC0 开放。
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  源著录给出题材传统：竹子是常绿植物，不会因积雪的重量或风力而折断，因此成为文人画和禅宗佛教中的常见主题——「岁不寒，无以知松柏」，风中竹更是「节操」的极端呈现：风越大，竹越显其韧，画竹即画骨。雪窗（普明）一系的墨竹承宋人文同、苏轼传统，以墨分浓淡、以竿见节，风中之竹最考验「一笔竹」的功夫。CC0
+  使大轴可自由高清使用。
+
+
+  看这幅画，先找竹叶的翻飞方向——风从哪边来，全在叶的朝向里；再看竹竿的直与叶的乱，竿是节，叶是情，风中竹的「动」全靠叶来写。'
+note_en: 'Bamboo is an evergreen plant that does not break under the weight of snow or the force of the wind, and thus became
+  a favorite motif in literati painting and Chan Buddhism as a met
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1300s，Bamboo in the Wind，普明（雪窗），克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1600
   height: 1272
   sha256: 7b3dd7f957b550445f7669bae20a54e0cf967eb0e37f6b5c892ab57d9cd678a8
+story_routes:
+- baroque-global
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：风中竹，普明（雪窗）
+- 年代/地区：1300s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Bamboo in the Wind — Puming'
+- 'Date/region: 1300s — 中国'
+- 'Medium/source: Hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1953.246
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《风中竹》（普明（雪窗），1300s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Bamboo in the Wind (Puming, 1300s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 1300s, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![风中竹，绢本水墨，1300s](https://pre19century.chenhua.net/paintings/1250s/bamboo-in-the-wind-1250-c771b5ec.jpg)
@@ -127,3 +169,9 @@ images:
 源著录给出题材传统：竹子是常绿植物，不会因积雪的重量或风力而折断，因此成为文人画和禅宗佛教中的常见主题——「岁不寒，无以知松柏」，风中竹更是「节操」的极端呈现：风越大，竹越显其韧，画竹即画骨。雪窗（普明）一系的墨竹承宋人文同、苏轼传统，以墨分浓淡、以竿见节，风中之竹最考验「一笔竹」的功夫。CC0 使大轴可自由高清使用。
 
 看这幅画，先找竹叶的翻飞方向——风从哪边来，全在叶的朝向里；再看竹竿的直与叶的乱，竿是节，叶是情，风中竹的「动」全靠叶来写。
+
+## English
+
+A hanging scroll of ink on silk painted around the 14th century: "Bamboo in the Wind" - Bamboo is blowing in the wind, its leaves fluttering. The center of the painting is 77.6 × 45.7 cm, and the entire shaft end is 209.5 × 75.5 cm. The record is signed by Pu Ming (Xue Chuang) - a Zen monk painter of the Yuan Dynasty who is famous for his ink bamboo. He painted many bamboos and adopted the Zen method of "direct pointing". Currently in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and released under CC0.
+The source description gives the subject matter tradition: Bamboo is an evergreen plant that will not be broken by the weight of snow or wind, so it has become a common theme in literati paintings and Zen Buddhism - "It is not cold until the year, and there is no way to know the pines and cypresses." Bamboo in the wind is an extreme expression of "morality": the stronger the wind, the more tough the bamboo is. Painting bamboo is like painting bones. The Xuechang (Puming) series of ink bamboos inherits the tradition of Wen Tong and Su Shi of the Song Dynasty, using ink to distinguish shades of shades and distinguish knots with strokes. Bamboo in the wind is the best test of the skill of "one-stroke bamboo". CC0 makes the big axis free for HD use.
+When looking at this painting, first look for the direction in which the bamboo leaves are flying - which way the wind is coming from, it all depends on the direction of the leaves; then look at the straightness of the bamboo poles and the chaos of the leaves. The poles are the joints and the leaves are the feelings. The "movement" of the bamboo in the wind is all written by the leaves.

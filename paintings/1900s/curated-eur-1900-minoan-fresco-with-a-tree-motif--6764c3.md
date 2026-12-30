@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zde
+  date_original: '2025-06-12 16:14:50'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Minoan fresco with a tree motif, AMH, 258360
+  description: Minoan fresco with a tree motif. Maybe from Knossos. Archaeological Museum of Heraklion.
 ---
 
 ## 中文

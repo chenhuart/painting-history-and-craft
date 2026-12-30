@@ -88,12 +88,44 @@ note: '蒙克 1893 年的作品，媒材著录为蛋彩与油彩、纸板，91 �
 
   此件与挪威国家博物馆藏的粉彩版本是同一主题的不同印痕，两者相隔数月，媒材之差即心态之差。在蒙克的作品系谱里，《呐喊》从私人日记变成公共图像，而每一个版本都是一次重新叙述。'
 description_zh: 本页是一件收录于欧洲图像序列的蛋彩与油彩（纸板）文献《呐喊》，作者或署名为爱德华·蒙克，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1893 by the attributed maker, 呐喊 belongs to the visual tradition of Europe and is rendered
-  in painting. It can be read as a selected themes image within Symbolism: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件蛋彩与油彩（纸板）样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 呐喊 (the attributed maker, 1893) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Munch''s 1893 work, medium described as tempera and oil paint, cardboard, 91 × 73.5 cm, entitled "The Scream",
+  is in the collection of the Norwegian National Gallery, Oslo, and is in the public domain.
+
+  "The Scream" was a theme that Munch worked on repeatedly throughout his life: he painted many versions in tempera, pastel,
+  crayon, lithograph, and oil painting. The same composition showed different characters in different media. The oil version
+  is thicker and the ripples in the sky are heavier; the pastel version is lighter, like a breath.
+
+  When looking at this version, first pay attention to the'
+why_here_zh: 《呐喊》（爱德华·蒙克，1893）为欧洲序列提供一件蛋彩与油彩（纸板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 呐喊 (爱德华·蒙克, 1893) adds a 蛋彩与油彩（纸板） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：呐喊，爱德华·蒙克
+- 年代/地区：1893，欧洲
+- 媒介/来源：蛋彩与油彩（纸板），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 呐喊 — 爱德华·蒙克'
+- 'Date/region: 1893 — 欧洲'
+- 'Medium/source: 蛋彩与油彩（纸板） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AEdvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 蛋彩与油彩（纸板） sample to the 欧洲 sequence, dated 1893, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件蛋彩与油彩（纸板）样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《呐喊》](https://paint19c.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg)
@@ -108,6 +140,7 @@ why_here_en: In the Europe sequence, 呐喊 (the attributed maker, 1893) serves 
 
 ## English
 
-Created around 1893 by the attributed maker, 呐喊 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Symbolism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 呐喊 (the attributed maker, 1893) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Munch's 1893 work, medium described as tempera and oil paint, cardboard, 91 × 73.5 cm, entitled "The Scream", is in the collection of the Norwegian National Gallery, Oslo, and is in the public domain.
+"The Scream" was a theme that Munch worked on repeatedly throughout his life: he painted many versions in tempera, pastel, crayon, lithograph, and oil painting. The same composition showed different characters in different media. The oil version is thicker and the ripples in the sky are heavier; the pastel version is lighter, like a breath.
+When looking at this version, first pay attention to the cardboard medium: the paint absorbs slowly on the cardboard, the colors bleed into each other, and the outline is more blurred than the pastel version; look at the diagonal line of the railing, which cuts in from the lower left corner, arranging the viewer's position into the picture.
+This piece and the pastel version in the National Museum of Norway are different impressions of the same theme. They are several months apart, and the difference in media is a difference in mentality. In the genealogy of Munch's work, "The Scream" changes from a private diary to a public image, and each version is a retelling.

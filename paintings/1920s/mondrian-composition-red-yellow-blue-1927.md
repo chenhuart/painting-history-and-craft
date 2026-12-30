@@ -92,12 +92,44 @@ note: '皮特·蒙德里安 1927 年的油画，题为《红、黄、蓝构成�
 
   黑色线把画面切成不等大的矩形，红黄蓝只占少数面积；蒙德里安用最少的颜色测试平衡。这张画是新造型主义的标准样本：平衡不是对称，是力互相抵住。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《红、黄、蓝构成》，作者或署名为皮特·蒙德里安，年代著录为1927。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Composition with Red, Yellow, and Blue (Piet Mondrian, c. 1927) is a oil painting work from Europe, placed
-  within De Stijl and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1927，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Composition with Red, Yellow, and Blue (Piet Mondrian, 1927) serves as a oil painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue occupying only
+  a small area; Mondrian used the fewest colors to test balance.
+
+  Piet Mondrian''s 1927 oil painting entitled "Composition in Red, Yellow and Blue" is in the collection of the Cleveland
+  Museum of Art, open under CC0. The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue
+  occupying only a small area; Mondrian used the fewest colors to test balance.
+
+  Mondrian pushed New Plasticism to maturity in the 1920s: black lines cut out rectangles, the three primary col'
+why_here_zh: 《红、黄、蓝构成》（皮特·蒙德里安，1927）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Composition with Red, Yellow, and Blue (Piet Mondrian, 1927) adds a 油画 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：红、黄、蓝构成，皮特·蒙德里安
+- 年代/地区：1927，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Composition with Red, Yellow, and Blue — Piet Mondrian'
+- 'Date/region: 1927 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1967.215
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1927, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 黑色线把画面切成不等大的矩形，红黄蓝只占少数面积；蒙德里安用最少的颜色测试平衡。
@@ -112,6 +144,8 @@ why_here_en: In the Europe sequence, Composition with Red, Yellow, and Blue (Pie
 
 ## English
 
-Composition with Red, Yellow, and Blue (Piet Mondrian, c. 1927) is a oil painting work from Europe, placed within De Stijl and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Composition with Red, Yellow, and Blue (Piet Mondrian, 1927) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue occupying only a small area; Mondrian used the fewest colors to test balance.
+Piet Mondrian's 1927 oil painting entitled "Composition in Red, Yellow and Blue" is in the collection of the Cleveland Museum of Art, open under CC0. The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue occupying only a small area; Mondrian used the fewest colors to test balance.
+Mondrian pushed New Plasticism to maturity in the 1920s: black lines cut out rectangles, the three primary colors of red, yellow and blue occupy only a small area, and white and gray account for the majority. In this "Composition of Red, Yellow and Blue", black lines are crisscrossed horizontally and vertically, and color blocks are arranged at the edges and middle of the picture, like a scale that has been accurately weighed.
+When looking at this painting, first look for the lines: the black lines vary in width, some are thick and some are thin, and are the only "strokes" in the painting; then look at the colors: red, yellow and blue are each surrounded by white and gray, and the weight of the colors is determined by the area and position.
+The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue occupying only a small area; Mondrian used the fewest colors to test balance. This painting is a standard example of neoplasticism: balance is not symmetry, but forces resisting each other.

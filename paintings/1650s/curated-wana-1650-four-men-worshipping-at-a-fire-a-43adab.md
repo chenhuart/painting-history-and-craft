@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 1650–1700
+  source_year: 1650
+  license: Public domain
+  object_name: Four men worshipping at a fire altar and idol shrine, Safavid Iran, dated 1650–1700
+  description: 'Four men worshipping at a fire altar and idol shrine, Safavid Iran, dated 1650–1700. With their hands held
+    out in prayer, the four men in this painting demonstrate acts of worship associated with two different faiths. At left,
+    two men pray '
 ---
 
 ## 中文

@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mughal muralists
+  date_original: circa 17th century
+  source_year: null
+  license: Public domain
+  object_name: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+    Fort, Punjab, circa 17th century
+  description: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+    Fort, Punjab, circa 17th century. It is proposed that the mural was deliberately damaged by musket fire. The mural is
+    located in a li
 ---
 
 ## 中文

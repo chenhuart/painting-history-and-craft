@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Limbourg brothers
+  date_original: between 1411 and 1416 date QS:P571,+1411-00-00T00:00:00Z/8,P1319,+1411-00-00T00:00:00Z/9,P1326,+1416-00-00T00:00:00Z/9
+  source_year: 1411
+  license: Public domain
+  object_name: Anatomical Man.
+  description: 'The signs of the zodiac correspond to each part of the body, starting with Pisces, the feet, and working up
+    their way to the head, with Aries, the ram. In each top corner are painted the arms of the Duke of Berry. Each area is
+    complemented '
 ---
 
 ## 中文

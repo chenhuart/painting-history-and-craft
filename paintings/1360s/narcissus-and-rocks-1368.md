@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《兰石图》，1368–1644年。陆天枢（中国，15世纪上半叶）。绢本水墨立轴；整体尺寸：66.8 x 42.8厘米（26 5/16 x 16 7/8英寸）。
-description_en: 'Narcissus and Rocks (蘭石圖), 1368–1644. Lu Tianru (Chinese, first half of 1400s). Hanging scroll, ink on silk; overall: 66.8 x 42.8 cm (26 5/16 x 16 7/8 in.).'
-note: |-
-  一幅明代（1368–1644）绢本水墨立轴：兰石图。源注著录作者为陆天枢（活跃于十五世纪上半叶），整体 66.8×42.8 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+description_en: 'A Ming Dynasty (1368–1644) ink scroll on silk: orchid and stone. The author is Lu Tianshu (active in the
+  first half of the fifteenth century). The overall size is 66.8 × 42.8 cm. It is now in the collection of the Cleveland Museum
+  of Art. It was acquired through the J. H. Wade Fund and is open to the public under CC0.
+
+  Orchid stone is the oldest partner in literati paintings: Confucius used orchid to represent the fragrance of a gentleman,
+  and Qu Yuan used orchid as an ornament. In the hands of Song Dynasty people, "lan stone" officially became a pattern of
+  personality juxtaposition - the softn'
+note: '一幅明代（1368–1644）绢本水墨立轴：兰石图。源注著录作者为陆天枢（活跃于十五世纪上半叶），整体 66.8×42.8 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+
   兰石是文人画最古老的搭档：孔子以兰喻君子之香，屈原以兰为佩，到宋人手里「兰石」正式成为人格并置的图式——兰之柔与石之刚，香与寿，虚与实。明代文人画兰承赵孟頫、郑思肖一脉，以草书笔法写叶，一笔一叶都有书法的提按。
+
   看这幅画先看叶：兰叶的笔触是「一笔长、二笔短、三笔破凤眼」的书法结构，画兰即是写字。再看石的皴法与兰叶的对照——刚与柔在同一张绢上对话。
+
   补充：画面为兰石图，绢本水墨的兰叶与石构成主体；观看时先找兰叶的姿态，再看石块的皴法。
-  兰叶的书法用笔与石的皴法对照，是文人画「以书入画」的典型样本，绢素的沉稳底色更衬出墨色的层次。
-note_en: 'Narcissus and Rocks (蘭石圖), 1368–1644. Lu Tianru (Chinese, first half of 1400s). Hanging scroll, ink on silk; overall: 66.8 x 42.8 cm (26 5/16 x 16 7/8 in.).
+
+  兰叶的书法用笔与石的皴法对照，是文人画「以书入画」的典型样本，绢素的沉稳底色更衬出墨色的层次。'
+note_en: 'Narcissus and Rocks (蘭石圖), 1368–1644. Lu Tianru (Chinese, first half of 1400s). Hanging scroll, ink on silk; overall:
+  66.8 x 42.8 cm (26 5/16 x 16 7/8 in.).
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1368–1644，Narcissus and Rocks，律天如，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1028
   height: 1600
   sha256: c125f486212a46abf058b4717e17dc4f38e2cb2e5487ce940a1ca1b4728c4656
+story_routes:
+- myth-epic-fable
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：水仙花和岩石，律天如
+- 年代/地区：1368–1644，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Narcissus and Rocks — Lu Tianru'
+- 'Date/region: 1368–1644 — 中国'
+- 'Medium/source: hanging scroll, ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1974.28
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《水仙花和岩石》（律天如，1368–1644）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Narcissus and Rocks (Lu Tianru, 1368–1644) adds a hanging scroll, ink on silk sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll, ink on silk sample to the 中国 sequence, dated 1368–1644, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![水仙花和岩石，绢本水墨，1368–1644](https://pre19century.chenhua.net/paintings/1360s/narcissus-and-rocks-1368-17de3ede.jpg)
@@ -130,3 +172,11 @@ images:
 补充：画面为兰石图，绢本水墨的兰叶与石构成主体；观看时先找兰叶的姿态，再看石块的皴法。
 
 兰叶的书法用笔与石的皴法对照，是文人画「以书入画」的典型样本，绢素的沉稳底色更衬出墨色的层次。
+
+## English
+
+A Ming Dynasty (1368–1644) ink scroll on silk: orchid and stone. The author is Lu Tianshu (active in the first half of the fifteenth century). The overall size is 66.8 × 42.8 cm. It is now in the collection of the Cleveland Museum of Art. It was acquired through the J. H. Wade Fund and is open to the public under CC0.
+Orchid stone is the oldest partner in literati paintings: Confucius used orchid to represent the fragrance of a gentleman, and Qu Yuan used orchid as an ornament. In the hands of Song Dynasty people, "lan stone" officially became a pattern of personality juxtaposition - the softness of orchid and the hardness of stone, fragrance and longevity, virtuality and reality. The literati of the Ming Dynasty painted orchids in the lineage of Zhao Mengfu and Zheng Sixiao. They wrote leaves in cursive script, and each stroke has a calligraphy reference.
+When looking at this painting, first look at the leaves: the brush strokes of the orchid leaves are the calligraphy structure of "one long stroke, two short strokes, and three broken phoenix eyes". Painting the orchid is like writing. Look again at the contrast between the stone's chamfering method and the orchid leaves - a dialogue between hardness and softness on the same piece of silk.
+Supplement: The picture is a picture of orchid and stone, with orchid leaves and stones composed of ink on silk. When viewing, first look for the posture of the orchid leaves, and then look at the way the stones are chiseled.
+Lanye's calligraphy contrasts the roughness of the brush with the stone, which is a typical example of "using calligraphy into painting" in literati paintings. The calm background of silk brings out the layers of ink.

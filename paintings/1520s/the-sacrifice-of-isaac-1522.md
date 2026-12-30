@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在旧约《创世记》中这场对信仰的严峻考验中，亚伯拉罕遵照上帝的旨意同意献祭自己的儿子以撒。
-description_en: In this dramatic test of faith from the Old Testament book of Genesis, Abraham agrees to slay his son Isaac on God’s command.
-note: |-
-  一幅约 1527 年的木板油画：《以撒的献祭》。画心 178×138 厘米（含框 208×171 厘米），记录署名安德烈亚·德尔·萨尔托，现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden 基金入藏，CC0 开放。
-  
+description_en: 'An oil on wood panel from about 1527: The Sacrifice of Isaac. Center 178 x 138 cm (with frame 208 x 171 cm),
+  signed Andrea del Sarto, now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden
+  Fund, open to CC0.
+
+  The source note records the subject matter: In this severe test in the Old Testament "Genesis", Abraham agreed to sacrifice
+  his son Isaac in accordance with God''s will. The picture usually shows the moment when Abraham holds Isaac down with his
+  sword - the cross-shaped tension formed by the father and son, the angel and the altar wood is a popula'
+note: '一幅约 1527 年的木板油画：《以撒的献祭》。画心 178×138 厘米（含框 208×171 厘米），记录署名安德烈亚·德尔·萨尔托，现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden 基金入藏，CC0
+  开放。
+
+
   源注著录了题材：在旧约《创世记》的这场严峻考验中，亚伯拉罕遵照上帝的旨意同意献祭自己的儿子以撒。画面通常取亚伯拉罕举刀按住以撒的一刻——父子、天使与祭坛木构成十字形的张力，是文艺复兴大画题材里的热门：它同时考验信仰、父亲与画家的难度——三个人的手势与表情必须互相对应。萨尔托的素描功夫在此体现为衣褶的流畅与人物调子的柔和。
-  
-  看这幅画先找刀的位置：举刀的臂与按住的臂如何构成一条对角线；再看以撒的姿态——顺从还是挣扎，画家的选择就是解读。
-note_en: 'In this dramatic test of faith from the Old Testament book of Genesis, Abraham agrees to slay his son Isaac on God’s command.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这幅画先找刀的位置：举刀的臂与按住的臂如何构成一条对角线；再看以撒的姿态——顺从还是挣扎，画家的选择就是解读。'
+note_en: 'In this dramatic test of faith from the Old Testament book of Genesis, Abraham agrees to slay his son Isaac on God’s
+  command.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1527，The Sacrifice of Isaac，Andrea del Sarto，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1317
   height: 1600
   sha256: 820f13ba4308a0f73c049457747ef7af21fd747f2c2df2c9b36bd63675371d56
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：以撒的献祭，Andrea del Sarto
+- 年代/地区：c. 1527，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Sacrifice of Isaac — Andrea del Sarto'
+- 'Date/region: c. 1527 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1937.577
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《以撒的献祭》（Andrea del Sarto，c. 1527）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Sacrifice of Isaac (Andrea del Sarto, c. 1527) adds a oil on wood sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1527, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1527，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![以撒的献祭，木板油画，c. 1527](https://pre19century.chenhua.net/paintings/1520s/the-sacrifice-of-isaac-1522-a00982ba.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录了题材：在旧约《创世记》的这场严峻考验中，亚伯拉罕遵照上帝的旨意同意献祭自己的儿子以撒。画面通常取亚伯拉罕举刀按住以撒的一刻——父子、天使与祭坛木构成十字形的张力，是文艺复兴大画题材里的热门：它同时考验信仰、父亲与画家的难度——三个人的手势与表情必须互相对应。萨尔托的素描功夫在此体现为衣褶的流畅与人物调子的柔和。
 
 看这幅画先找刀的位置：举刀的臂与按住的臂如何构成一条对角线；再看以撒的姿态——顺从还是挣扎，画家的选择就是解读。
+
+## English
+
+An oil on wood panel from about 1527: The Sacrifice of Isaac. Center 178 x 138 cm (with frame 208 x 171 cm), signed Andrea del Sarto, now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden Fund, open to CC0.
+The source note records the subject matter: In this severe test in the Old Testament "Genesis", Abraham agreed to sacrifice his son Isaac in accordance with God's will. The picture usually shows the moment when Abraham holds Isaac down with his sword - the cross-shaped tension formed by the father and son, the angel and the altar wood is a popular theme in Renaissance paintings: it tests the difficulty of faith, father and painter at the same time - the gestures and expressions of the three people must correspond to each other. Salto's sketching skills are reflected here in the smoothness of the pleats and the softness of the characters' tones.
+When looking at this painting, first look for the position of the knife: how the arm holding the knife and the arm holding the knife form a diagonal line; then look at Isaac's posture - obedient or struggling, the artist's choice is interpretation.

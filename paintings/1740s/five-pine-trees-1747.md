@@ -80,16 +80,24 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 李山出生于扬州的一个学者和官员之家。
-description_en: Li Shan was born into a family of scholars and officials in Yangzhou.
-note: |-
-  一幅1747年的中国纸本水墨立轴：《五棵松》，画心199.9×94.3厘米，装裱后通高约260厘米。记录署名李鱔——源站著录：画家出生于扬州的一个学者和官员之家；克利夫兰艺术博物馆以 J. H. Wade 基金购藏，CC0 开放。
+description_en: 'A 1747 Chinese ink-on-paper vertical scroll: "Five Pines", the center of the painting is 199.9 x 94.3 cm,
+  and the height after mounting is about 260 cm. Record signed Li E - Source Station Records: The painter was born in Yangzhou
+  to a family of scholars and officials; acquired by the Cleveland Museum of Art with the J. H. Wade Fund, open to CC0.
+
+  The "Li Shan" recorded in Yuanzhan is Li Eel (also named Zongyang, nicknamed Futang), one of the Eight Eccentrics of Yangzhou.
+  He was born into a family of scholars and officials, and after serving as an official twice, he made a career out of paintin'
+note: '一幅1747年的中国纸本水墨立轴：《五棵松》，画心199.9×94.3厘米，装裱后通高约260厘米。记录署名李鱔——源站著录：画家出生于扬州的一个学者和官员之家；克利夫兰艺术博物馆以 J. H. Wade 基金购藏，CC0 开放。
+
   源站著录的「李山」即李鱔（字宗扬，号复堂），扬州八怪之一，出身学者官员之家、两度为官后以画为业。松树是文人画的硬题材：立轴以五棵松为题，近两米的高度让树有顶天之势；水墨写松靠中锋立干、侧锋散针，树皮的鳞甲与松针的层次全在墨色里。画面细节以著录为准。
+
   看这幅画先数松：五棵松的布局如何分主次——哪棵最近、哪棵退远；再看树干的皴法与松针的组形，李鱔的笔墨以纵逸见长，树皮的质感是检验点。
-  补充：画面为五棵松，纸本水墨的松干与针叶构成主体，立轴体量大；观看时先找松干的排列，再看针叶的笔法。
+
+  补充：画面为五棵松，纸本水墨的松干与针叶构成主体，立轴体量大；观看时先找松干的排列，再看针叶的笔法。'
 note_en: 'Li Shan was born into a family of scholars and officials in Yangzhou.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1747，Five Pine Trees，李鱔，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +125,37 @@ images:
   width: 528
   height: 1600
   sha256: eb7b491ec2b926d38ba50c408bd2bb4eadad3dd07fe38d0c002aa4eecef130bf
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：五棵松，李鱔
+- 年代/地区：1747，中国
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Five Pine Trees — Li Shan'
+- 'Date/region: 1747 — 中国'
+- 'Medium/source: Hanging scroll; ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1976.112
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《五棵松》（李鱔，1747）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Five Pine Trees (Li Shan, 1747) adds a Hanging scroll; ink on paper sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink on paper sample to the 中国 sequence, dated 1747, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1747，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![五棵松，纸本水墨，1747](https://pre19century.chenhua.net/paintings/1740s/five-pine-trees-1747-f09d6a5f.jpg)
@@ -127,3 +166,10 @@ images:
 
 看这幅画先数松：五棵松的布局如何分主次——哪棵最近、哪棵退远；再看树干的皴法与松针的组形，李鱔的笔墨以纵逸见长，树皮的质感是检验点。
 补充：画面为五棵松，纸本水墨的松干与针叶构成主体，立轴体量大；观看时先找松干的排列，再看针叶的笔法。
+
+## English
+
+A 1747 Chinese ink-on-paper vertical scroll: "Five Pines", the center of the painting is 199.9 x 94.3 cm, and the height after mounting is about 260 cm. Record signed Li E - Source Station Records: The painter was born in Yangzhou to a family of scholars and officials; acquired by the Cleveland Museum of Art with the J. H. Wade Fund, open to CC0.
+The "Li Shan" recorded in Yuanzhan is Li Eel (also named Zongyang, nicknamed Futang), one of the Eight Eccentrics of Yangzhou. He was born into a family of scholars and officials, and after serving as an official twice, he made a career out of painting. Pine trees are a hard subject for literati paintings: the vertical scroll is based on five pine trees, and the height of nearly two meters makes the trees reach the sky; the ink painting depicts pine trees with upright trunks at the center and scattered needles at the side. The scales of the bark and the layers of pine needles are all in ink. Picture details are subject to description.
+When looking at this painting, first count the pine trees: how the layout of the five pine trees is prioritized - which one is closest and which one is far away; then look at the texture of the tree trunks and the arrangement of the pine needles. Li Eel's brushwork is known for its free and easy style, and the texture of the bark is the test point.
+Supplement: The picture is of five pine trees. The pine trunks and needles of the ink on paper form the main body, and the vertical axis is large. When viewing, first look for the arrangement of the pine trunks, and then look at the brushwork of the needles.

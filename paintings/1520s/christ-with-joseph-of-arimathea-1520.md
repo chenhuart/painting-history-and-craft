@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 耶稣被钉十字架后，亚利马太的约瑟获得许可，将基督的遗体安葬在自己的坟墓中。
-description_en: After the Crucifixion, Joseph of Arimathea obtained permission to bury Christ’s body in Joseph’s own tomb.
-note: |-
-  一幅约 1525 年的木板油画：《基督与亚利马太的约瑟》。画心 105×191.8 厘米（含框 134.6×221 厘米），记录署名布雷西亚画家萨沃尔多（Giovanni Girolamo Savoldo），现藏克利夫兰艺术博物馆，经 Hanna 基金捐赠入藏，CC0 开放。
-  
+description_en: 'An oil on wood panel from about 1525: Christ with Joseph of Arimathea. The center of the painting is 105×191.8
+  cm (including frame 134.6×221 cm), signed by the Brescia painter Giovanni Girolamo Savoldo, now in the collection of the
+  Cleveland Museum of Art, donated by the Hanna Foundation, and open to CC0.
+
+  The source note records the subject matter: After Jesus was crucified, Joseph of Arimathea obtained permission to bury Christ''s
+  body in his own tomb - this is a less popular post-crucifixion subject besides the "Maryan Pietà". The scene usually shows
+  the moment when Christ''s body is removed f'
+note: '一幅约 1525 年的木板油画：《基督与亚利马太的约瑟》。画心 105×191.8 厘米（含框 134.6×221 厘米），记录署名布雷西亚画家萨沃尔多（Giovanni Girolamo Savoldo），现藏克利夫兰艺术博物馆，经
+  Hanna 基金捐赠入藏，CC0 开放。
+
+
   源注著录了题材：耶稣被钉十字架后，亚利马太的约瑟获得许可，将基督的遗体安葬在自己的坟墓中——这是「圣母哀悼」之外较冷门的受难后题材，画面通常取基督遗体被从十字架上卸下、由约瑟扶持的一刻，光线集中在遗体上，四周沉入暗调。萨沃尔多以夜间光效与明暗对照著称，此件的宽幅横构图（近两米）正适合把这一夜的场景铺开。
-  
-  看这幅画先找光源：画面里的亮从哪来——是天窗、火把还是不可见的神圣之光；萨沃尔多的暗不是空暗，暗里有衣纹与手，这就是他的功夫。
+
+
+  看这幅画先找光源：画面里的亮从哪来——是天窗、火把还是不可见的神圣之光；萨沃尔多的暗不是空暗，暗里有衣纹与手，这就是他的功夫。'
 note_en: 'After the Crucifixion, Joseph of Arimathea obtained permission to bury Christ’s body in Joseph’s own tomb.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1525，Christ with Joseph of Arimathea，Giovanni Girolamo Savoldo，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1600
   height: 976
   sha256: 46cfccaa1265927686175014b12edb591d205facc8ccf9562377ddabfa4ed1b0
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：基督与亚利马太的约瑟，Giovanni Girolamo Savoldo
+- 年代/地区：c. 1525，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Christ with Joseph of Arimathea — Giovanni Girolamo Savoldo'
+- 'Date/region: c. 1525 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1952.512
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《基督与亚利马太的约瑟》（Giovanni Girolamo Savoldo，c. 1525）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Christ with Joseph of Arimathea (Giovanni Girolamo Savoldo, c. 1525) adds a oil on wood sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1525, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1525，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![基督与亚利马太的约瑟，木板油画，c. 1525](https://pre19century.chenhua.net/paintings/1520s/christ-with-joseph-of-arimathea-1520-09d99ddd.jpg)
@@ -127,3 +166,9 @@ images:
 源注著录了题材：耶稣被钉十字架后，亚利马太的约瑟获得许可，将基督的遗体安葬在自己的坟墓中——这是「圣母哀悼」之外较冷门的受难后题材，画面通常取基督遗体被从十字架上卸下、由约瑟扶持的一刻，光线集中在遗体上，四周沉入暗调。萨沃尔多以夜间光效与明暗对照著称，此件的宽幅横构图（近两米）正适合把这一夜的场景铺开。
 
 看这幅画先找光源：画面里的亮从哪来——是天窗、火把还是不可见的神圣之光；萨沃尔多的暗不是空暗，暗里有衣纹与手，这就是他的功夫。
+
+## English
+
+An oil on wood panel from about 1525: Christ with Joseph of Arimathea. The center of the painting is 105×191.8 cm (including frame 134.6×221 cm), signed by the Brescia painter Giovanni Girolamo Savoldo, now in the collection of the Cleveland Museum of Art, donated by the Hanna Foundation, and open to CC0.
+The source note records the subject matter: After Jesus was crucified, Joseph of Arimathea obtained permission to bury Christ's body in his own tomb - this is a less popular post-crucifixion subject besides the "Maryan Pietà". The scene usually shows the moment when Christ's body is removed from the cross and is supported by Joseph. The light is concentrated on the body and the surroundings are darkened. Salvaldo is famous for his nighttime light effects and chiaroscuro, and the wide horizontal composition of this piece (nearly two meters) is perfect for spreading out this night scene.
+When looking at this painting, first look for the light source: Where does the light in the painting come from - is it a skylight, a torch, or the invisible sacred light; Salvoldo's darkness is not empty darkness, there are patterns of clothing and hands in the darkness, and this is his kung fu.

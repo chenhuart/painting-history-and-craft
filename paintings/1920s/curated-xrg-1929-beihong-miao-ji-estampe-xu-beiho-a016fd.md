@@ -145,6 +145,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Xu, Bei Hong (1895-1953). Auteur du texte
+  date_original: 1929 date QS:P571,+1929-00-00T00:00:00Z/9
+  source_year: 1929
+  license: Public domain
+  object_name: '@ [Beihong miao ji] : [estampe] / [ @ Xu Beihong]'
+  description: 'Sujet : Xu Beihong, 1895-1963. Reprod. Langue : chinois Éditeur : [Zhonghua Shuju] (Shanghai)'
 ---
 
 ## 中文

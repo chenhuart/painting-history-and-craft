@@ -140,6 +140,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anthony van Dyck
+  date_original: '1624'
+  source_year: 1624
+  license: Public domain
+  object_name: Portrait of Sofonisba Anguissola (1532-1625) title QS:P1476,en:"Portrait of Sofonisba Anguissola (1532-1625)
+    " label QS:Len,"Portrait of Sofonisba Anguissola (1
+  description: A fragment of a larger portrait that has been cut down on all sides, Sofonisba Anguissola (1624) is touching
+    evidence of the young artist’s encounter with an aged celebrity painter.
 ---
 
 ## 中文

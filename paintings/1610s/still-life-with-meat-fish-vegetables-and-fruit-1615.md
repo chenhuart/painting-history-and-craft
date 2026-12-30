@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 雅各布·范·胡尔斯东克（Jacob van Hulsdonck）描绘了一系列色彩缤纷的食物和餐具，从陶制餐盘到精致的中国瓷器应有尽有，后者是一种昂贵的奢侈品，
-description_en: Jacob van Hulsdonck depicted a colorful array of foods, and tablewares ranging from an earthenware trencher to delicate Chinese porcelain—an expensive luxury made possible by inter
-note: |-
-  一幅巴洛克早期的木板油画静物：《肉类、鱼类、蔬菜和水果》，七一点.五×一〇四厘米。记录署名 Jacob van Hulsdonck（雅各布·范·胡尔斯东克），年代标为约 1615 至 1620 年，现藏克利夫兰艺术博物馆，由 Janice Hammond 与 Edward Hemmelgarn 捐赠，以 CC0 开放。
-  
+description_en: 'An early Baroque oil painting on wood still life: "Meat, Fish, Vegetables and Fruits", 7.5 x 1.04 cm. Record
+  signed Jacob van Hulsdonck, dated circa 1615-1620, now in the collection of the Cleveland Museum of Art, gifted by Janice
+  Hammond and Edward Hemmelgarn, open under CC0.
+
+  The source book highlights a class clue in the picture: the colorful food and tableware on the table range from earthenware
+  plates to exquisite Chinese porcelain, which was an expensive luxury item at the time. Dutch still life in the early seventeenth
+  century had just become an independent subject from the corner of mur'
+note: '一幅巴洛克早期的木板油画静物：《肉类、鱼类、蔬菜和水果》，七一点.五×一〇四厘米。记录署名 Jacob van Hulsdonck（雅各布·范·胡尔斯东克），年代标为约 1615 至 1620 年，现藏克利夫兰艺术博物馆，由 Janice
+  Hammond 与 Edward Hemmelgarn 捐赠，以 CC0 开放。
+
+
   源著录点出了画面里的一处阶层线索：桌上色彩缤纷的食物与餐具从陶制餐盘一直排到精致的中国瓷器，后者在当时是昂贵的奢侈品。十七世纪初的荷兰静物刚刚从壁画与挂毯的角落独立成科，画肉、画鱼、画果不是写生练习，而是对富庶与供给的展示——餐桌上的品类越杂，越说明这张桌子背后有一条从海到岸的贸易线。胡尔斯东克是安特卫普的静物画家，这类横向铺开的构图正是荷兰与佛兰德斯早期静物的标准句法。
-  
-  看这幅画先做一件事：把餐具从左到右扫一遍，找那只中国瓷。它与旁边的陶盘不是同一等级的物件——静物里的贵重器，从来都是画给看得懂的人的。
-note_en: 'Jacob van Hulsdonck depicted a colorful array of foods, and tablewares ranging from an earthenware trencher to delicate Chinese porcelain—an expensive luxury made possible by inter
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先做一件事：把餐具从左到右扫一遍，找那只中国瓷。它与旁边的陶盘不是同一等级的物件——静物里的贵重器，从来都是画给看得懂的人的。'
+note_en: 'Jacob van Hulsdonck depicted a colorful array of foods, and tablewares ranging from an earthenware trencher to delicate
+  Chinese porcelain—an expensive luxury made possible by inter
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1615–20，Still Life with Meat, Fish, Vegetables, and Fruit，Jacob van Hulsdonck，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 1086
   sha256: f0f4ac1b920e20f2921808481182ee6ff0624e3ad7783f6a8a06b001994ee347
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：静物：肉类、鱼类、蔬菜和水果，Jacob van Hulsdonck
+- 年代/地区：c. 1615–20，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Still Life with Meat, Fish, Vegetables, and Fruit — Jacob van Hulsdonck'
+- 'Date/region: c. 1615–20 — 欧洲'
+- 'Medium/source: Oil on panel, the reverse — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2018.258
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《静物：肉类、鱼类、蔬菜和水果》（Jacob van Hulsdonck，c. 1615–20）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Still Life with Meat, Fish, Vegetables, and Fruit (Jacob van Hulsdonck, c. 1615–20) adds a Oil on panel, the
+  reverse prep sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Oil on panel, the reverse prepared with gesso sample to the 欧洲 sequence, dated c. 1615–20, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1615–20，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![静物：肉类、鱼类、蔬菜和水果，木板油画，c. 1615–20](https://pre19century.chenhua.net/paintings/1610s/still-life-with-meat-fish-vegetables-and-fruit-1615-f7960f95.jpg)
@@ -127,3 +168,9 @@ images:
 源著录点出了画面里的一处阶层线索：桌上色彩缤纷的食物与餐具从陶制餐盘一直排到精致的中国瓷器，后者在当时是昂贵的奢侈品。十七世纪初的荷兰静物刚刚从壁画与挂毯的角落独立成科，画肉、画鱼、画果不是写生练习，而是对富庶与供给的展示——餐桌上的品类越杂，越说明这张桌子背后有一条从海到岸的贸易线。胡尔斯东克是安特卫普的静物画家，这类横向铺开的构图正是荷兰与佛兰德斯早期静物的标准句法。
 
 看这幅画先做一件事：把餐具从左到右扫一遍，找那只中国瓷。它与旁边的陶盘不是同一等级的物件——静物里的贵重器，从来都是画给看得懂的人的。
+
+## English
+
+An early Baroque oil painting on wood still life: "Meat, Fish, Vegetables and Fruits", 7.5 x 1.04 cm. Record signed Jacob van Hulsdonck, dated circa 1615-1620, now in the collection of the Cleveland Museum of Art, gifted by Janice Hammond and Edward Hemmelgarn, open under CC0.
+The source book highlights a class clue in the picture: the colorful food and tableware on the table range from earthenware plates to exquisite Chinese porcelain, which was an expensive luxury item at the time. Dutch still life in the early seventeenth century had just become an independent subject from the corner of murals and tapestries. Painting meat, painting fish, and painting fruits were not sketching exercises, but a display of wealth and supply. The more diverse the categories on the table, the more it showed that there was a trade line from sea to coast behind the table. Hulsdonk was a still life painter from Antwerp, and this horizontally spread composition was the standard syntax of early still lifes in the Netherlands and Flanders.
+Do one thing first when looking at this painting: scan the tableware from left to right and look for the Chinese porcelain. It is not an object of the same level as the pottery plate next to it - precious objects in still lifes are always painted for people who can understand.

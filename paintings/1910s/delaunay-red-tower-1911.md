@@ -47,12 +47,12 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 image_alt_zh: 《战神广场：红塔》，红色埃菲尔铁塔与旋转的城市屋顶
-image_alt_en: "Champs de Mars: The Red Tower, a red Eiffel Tower and turning city roofs"
+image_alt_en: 'Champs de Mars: The Red Tower, a red Eiffel Tower and turning city roofs'
 year_basis: object
 object_year: 1911
 curation_theme: 城市与日常
@@ -60,7 +60,15 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 公版图像；本页不作真伪或完残状态鉴定。
 description_zh: 德劳内《战神广场：红塔》，1911，布面油画，160.7 × 128.6 厘米，芝加哥艺术博物馆。埃菲尔铁塔被拆成斜切的铁架与色面，红色塔身从城市屋顶间升起；天空、房屋和塔身在同一平面上旋转。
-description_en: "Delaunay, Champs de Mars: The Red Tower, 1911, oil on canvas, 160.7 × 128.6 cm, Art Institute of Chicago. The Eiffel Tower is broken into slanting ironwork and colour planes; its red body rises among city roofs, and sky, houses and tower turn on the same plane."
+description_en: 'The tower did not fall, but the way you watched it rotated. Delaunay pressed the tower body, roof and sky
+  into the same plane, letting the red burn out of the gray city; Cubism here is not just dismantling, but also giving a new
+  light to modern life.
+
+  Delaunay, Champ de Mars: Red Tower, 1911, oil on canvas, 160.7 × 128.6 cm, Collection of the Art Institute of Chicago. The
+  Eiffel Tower is dismantled into chamfered iron frames and colored surfaces, with the red tower rising from the city rooftops;
+  the sky, houses and tower rotate on the same plane.
+
+  This is another picture from the Delaunay Tower'
 evidence:
   claim: 1911；oil on canvas；160.7 × 128.6 cm；Art Institute of Chicago
   basis: 芝加哥艺术博物馆藏品页与维基共享资源文件页逐项核对
@@ -78,15 +86,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  德劳内《战神广场：红塔》，1911，布面油画，160.7 × 128.6 厘米，芝加哥艺术博物馆藏。埃菲尔铁塔被拆成斜切的铁架与色面，红色塔身从城市屋顶间升起；天空、房屋和塔身在同一平面上旋转。
-  
+note: '德劳内《战神广场：红塔》，1911，布面油画，160.7 × 128.6 厘米，芝加哥艺术博物馆藏。埃菲尔铁塔被拆成斜切的铁架与色面，红色塔身从城市屋顶间升起；天空、房屋和塔身在同一平面上旋转。
+
+
   这是德劳内铁塔系列的另一张，与古根海姆藏的那张同年：塔被拆成斜切的铁架，红、蓝与灰的色面互相穿插；战神广场的屋顶在下方排成锯齿，天空不是背景，而是与塔身同质的旋转色面。
-  
+
+
   看这张画先找红色：塔身的红从灰与蓝里烧出来，是全画唯一的高饱和色；再看斜线：塔架的斜线把画面切成不等边三角形，视线被迫跟随铁的走向移动。
-  
-  铁塔没有倒，是观看它的方式在旋转。德劳内把塔身、屋顶和天空压进同一个平面，让红色从灰色的城市里烧起来；立体主义在这里不只是拆解，也是给现代生活一种新的光。
+
+
+  铁塔没有倒，是观看它的方式在旋转。德劳内把塔身、屋顶和天空压进同一个平面，让红色从灰色的城市里烧起来；立体主义在这里不只是拆解，也是给现代生活一种新的光。'
 image_sha256: 462eaca93b09f0c1bab6166abb48fe58187118890bb99bfdc51c0e1c8fb8fdae
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：战神广场：红塔，罗贝尔·德劳内
+- 年代/地区：1911，欧洲
+- 媒介/来源：油画，Art Institute of Chicago
+key_facts_en:
+- 'Title/creator: Champs de Mars: The Red Tower — Robert Delaunay'
+- 'Date/region: 1911 — 欧洲'
+- 'Medium/source: Oil on canvas — Art Institute of Chicago'
+sources_extra:
+- title: Art Institute of Chicago source page
+  url: https://commons.wikimedia.org/wiki/File:Delaunay_ChampDeMars.jpg
+- title: License / rights reference
+  url: https://www.artic.edu/artworks/9503
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《战神广场：红塔》（罗贝尔·德劳内，1911）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Champs de Mars: The Red Tower (Robert Delaunay, 1911) adds a Oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.'
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1911, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 铁塔没有倒，是观看它的方式在旋转。德劳内把塔身、屋顶和天空压进同一个平面，让红色从灰色的城市里烧起来；立体主义在这里不只是拆解，也是给现代生活一种新的光。
@@ -98,3 +136,11 @@ image_sha256: 462eaca93b09f0c1bab6166abb48fe58187118890bb99bfdc51c0e1c8fb8fdae
 看这张画先找红色：塔身的红从灰与蓝里烧出来，是全画唯一的高饱和色；再看斜线：塔架的斜线把画面切成不等边三角形，视线被迫跟随铁的走向移动。
 
 铁塔没有倒，是观看它的方式在旋转。德劳内把塔身、屋顶和天空压进同一个平面，让红色从灰色的城市里烧起来；立体主义在这里不只是拆解，也是给现代生活一种新的光。
+
+## English
+
+The tower did not fall, but the way you watched it rotated. Delaunay pressed the tower body, roof and sky into the same plane, letting the red burn out of the gray city; Cubism here is not just dismantling, but also giving a new light to modern life.
+Delaunay, Champ de Mars: Red Tower, 1911, oil on canvas, 160.7 × 128.6 cm, Collection of the Art Institute of Chicago. The Eiffel Tower is dismantled into chamfered iron frames and colored surfaces, with the red tower rising from the city rooftops; the sky, houses and tower rotate on the same plane.
+This is another picture from the Delaunay Tower series, from the same year as the one in the Guggenheim collection: the tower is dismantled into chamfered iron frames, with red, blue and gray color planes interspersed with each other; the roofs of the Champ de Mars are arranged in zigzags below, and the sky is not the background, but a rotating color plane that is the same as the tower body.
+When looking at this painting, first look for red: the red of the tower body is burned out from the gray and blue, and is the only highly saturated color in the whole painting; then look at the diagonal lines: the diagonal lines of the tower cut the picture into scalene triangles, and the line of sight is forced to follow the direction of the iron.
+The tower did not fall, but the way you watched it rotated. Delaunay pressed the tower body, roof and sky into the same plane, letting the red burn out of the gray city; Cubism here is not just dismantling, but also giving a new light to modern life.

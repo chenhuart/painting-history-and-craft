@@ -139,6 +139,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 不详
+  date_original: 16 th century date QS:P,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Detail of《史褒善像》
+  description: Detail of File:史褒善.png. 史褒善（1499年－1562年），字文直，号南渠，直隶大名府开州（今河南省濮阳县）人，明朝政治人物，官至大理寺卿。 Shi Baoshan, official of
+    the Ming Dynasty.
 ---
 
 ## 中文

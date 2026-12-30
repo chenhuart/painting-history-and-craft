@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous ( Category:Etruscans ) Unknown author
+  date_original: early 5th century BC
+  source_year: null
+  license: Public domain
+  object_name: Relief from a Funerary Cippus
+  description: On this relief from a funerary cippus (monument), a man holding a lyre stands between two dancing women. Such
+    pyramidal monuments are typical of the region around Chiusi and depict the dances that took place during the ritual funerary
+    banqu
 ---
 
 ## 中文

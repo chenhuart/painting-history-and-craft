@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Minuchihr
+  date_original: late 17th-early 18th century
+  source_year: null
+  license: Public domain
+  object_name: Portrait of Abu'l Hasan, the Last Sultan of Golconda
+  description: This portrait depicts Abu\'l Hasan, the last sultan of the Qutb-Shahi dynasty of Golconda, a kingdom in the
+    Deccan (central southern India) that was much celebrated for its refusal to bow to the Mughal emperors. The sultan is
+    shown with a r
 ---
 
 ## 中文

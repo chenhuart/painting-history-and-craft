@@ -142,6 +142,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: anonymous
+  date_original: IIIe siècle av.n.è.
+  source_year: null
+  license: Public domain
+  object_name: silk painting depicting a man riding a dragon label QS:Lfr,"Peinture sur soie représentant un homme chevauchant
+    un dragon" label QS:Len,"silk painting depicting
+  description: Silk painting featuring a man (a wizard) asking a dragon to go to the sky , dated to 5th century BCE ( Warring
+    States period ). Describe a wizard, asking with a rope to a dragon to go up in the sky, meaning a peacefull year, as it
+    should do
 ---
 
 ## 中文

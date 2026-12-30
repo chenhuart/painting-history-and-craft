@@ -80,17 +80,26 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《蹴鞠图》，约1100年代末至1200年代初。传为马远（中国，约1150年—1255年后）所作。
-description_en: The Football Players (蹴鞠圖), c. late 1100s–1st quarter 1200s. Attributed to Ma Yuan (Chinese, c. 1150–after 1255).
-note: |-
-  一幅约作于十二世纪末至十三世纪初的绢本设色挂轴：《足球运动员》（《蹴鞠图》）——两名球员正在踢鞠。画心115.6×55.3厘米，连同装裱整体214.8×78厘米。记录传为馬遠所作——南宋画院待诏，人物、山水皆精。现藏克利夫兰艺术博物馆，经 Wilbur Cowett 夫妇捐赠，以 CC0 开放。
-  
+description_en: 'A hanging scroll with colors on silk painted around the end of the 12th century and the beginning of the
+  13th century: "Football Players" ("Cuju Picture") - two players are playing Juju. The heart of the painting is 115.6 x 55.3
+  cm, and the whole frame is 214.8 x 78 cm. The record is attributed to Ma Yuan - The Painting Academy of the Southern Song
+  Dynasty was waiting for the imperial edict, and the figures and landscapes are all exquisite. Now in the collection of the
+  Cleveland Museum of Art, donated by Mr. and Mrs. Wilbur Cowett, open under CC0.
+
+  Cuju was a ball game played by both the milita'
+note: '一幅约作于十二世纪末至十三世纪初的绢本设色挂轴：《足球运动员》（《蹴鞠图》）——两名球员正在踢鞠。画心115.6×55.3厘米，连同装裱整体214.8×78厘米。记录传为馬遠所作——南宋画院待诏，人物、山水皆精。现藏克利夫兰艺术博物馆，经
+  Wilbur Cowett 夫妇捐赠，以 CC0 开放。
+
+
   蹴鞠是宋代军民两用的球类运动：军队以蹴鞠练足技，城市瓦子里则是商业化的娱乐，高俅即以善蹴闻名——「一张球场走天下」的技艺在宋代有真实的制度土壤。此图以挂轴形式描绘竞技瞬间，人物衣带的飘动与球的动势构成画面主线。CC0 使大轴可自由下载与研究。
-  
-  看这幅画，先找球的落点与两人的重心——宋代蹴鞠以「球不离身」为巧，画家的镜头感全在动作的连续性上；再看衣纹的飘向，风与动势都藏在衣带里。
+
+
+  看这幅画，先找球的落点与两人的重心——宋代蹴鞠以「球不离身」为巧，画家的镜头感全在动作的连续性上；再看衣纹的飘向，风与动势都藏在衣带里。'
 note_en: 'The Football Players (蹴鞠圖), c. late 1100s–1st quarter 1200s. Attributed to Ma Yuan (Chinese, c. 1150–after 1255).
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. late 1100s–1st quarter 1200s，The Football Players，馬遠，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,37 @@ images:
   width: 1070
   height: 1600
   sha256: fd88f5cbe282c65d914a223f39053c56b71779c90b8e082cd36475242550827c
+story_routes:
+- material
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：足球运动员，馬遠
+- 年代/地区：c. late 1100s–1st quarter 1200s，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Football Players — Ma Yuan'
+- 'Date/region: c. late 1100s–1st quarter 1200s — 中国'
+- 'Medium/source: Hanging scroll; ink and l — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.26
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《足球运动员》（馬遠，c. late 1100s–1st quarter 1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Football Players (Ma Yuan, c. late 1100s–1st quarter 1200s) adds a Hanging scroll; ink and light  sample
+  to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll; ink and light color on silk sample to the 中国 sequence, dated c. late 1100s–1st quarter
+  1200s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. late 1100s–1st quarter 1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![足球运动员，绢本设色，c. late 1100s–1st quarter 1200s](https://pre19century.chenhua.net/paintings/1180s/the-football-players-1189-69e85c21.jpg)
@@ -127,3 +167,9 @@ images:
 蹴鞠是宋代军民两用的球类运动：军队以蹴鞠练足技，城市瓦子里则是商业化的娱乐，高俅即以善蹴闻名——「一张球场走天下」的技艺在宋代有真实的制度土壤。此图以挂轴形式描绘竞技瞬间，人物衣带的飘动与球的动势构成画面主线。CC0 使大轴可自由下载与研究。
 
 看这幅画，先找球的落点与两人的重心——宋代蹴鞠以「球不离身」为巧，画家的镜头感全在动作的连续性上；再看衣纹的飘向，风与动势都藏在衣带里。
+
+## English
+
+A hanging scroll with colors on silk painted around the end of the 12th century and the beginning of the 13th century: "Football Players" ("Cuju Picture") - two players are playing Juju. The heart of the painting is 115.6 x 55.3 cm, and the whole frame is 214.8 x 78 cm. The record is attributed to Ma Yuan - The Painting Academy of the Southern Song Dynasty was waiting for the imperial edict, and the figures and landscapes are all exquisite. Now in the collection of the Cleveland Museum of Art, donated by Mr. and Mrs. Wilbur Cowett, open under CC0.
+Cuju was a ball game played by both the military and civilians in the Song Dynasty: the army used Cuju to practice their skills, while in urban Wazili it was used as a commercial entertainment. Gao Qiu was famous for his good cuju - the skill of "one court can conquer the world" had real institutional roots in the Song Dynasty. This picture depicts a competitive moment in the form of a hanging scroll. The fluttering of the characters' belts and the movement of the ball form the main line of the picture. CC0 makes large axes freely downloadable and researchable.
+When looking at this painting, first look for the landing point of the ball and the center of gravity of the two people - in Song Dynasty Cuju, "the ball never leaves the body" was a skill, and the artist's sense of camera is all about the continuity of the movements; then look at the direction of the clothing lines, the wind and momentum are all hidden in the clothes.

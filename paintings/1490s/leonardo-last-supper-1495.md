@@ -95,12 +95,43 @@ note: '一幅约 1495–1498 年的巨幅湿壁画：《最后的晚餐》，画
 
   这是文艺复兴盛期最具决定性的壁画之一。看这幅画先退到门口：全画的比例要在远处才成立；再看犹大与基督同侧的那一组手——手势的呼应就是叙事的线索。'
 description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《最后的晚餐》，作者或署名为列奥纳多·达·芬奇，年代著录为约1495–1498。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Last Supper by the attributed maker (c. 1495) is a fresco work in the High Renaissance tradition of Europe.
-  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
-  how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为约1495–1498，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Last Supper (the attributed maker, 1495) serves as a fresco example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A huge fresco from about 1495–1498: "The Last Supper", with a center of 460 × 880 cm - a wall nearly nine
+  meters long and four and six meters high, which is the entire north wall of the refectory of the Church of Santa Maria delle
+  Grazie in Milan. Record signed Leonardo da Vinci, now in its original location, open to the public domain.
+
+  The title of the picture is taken from the moment of Jesus'' betrayal and crucifixion in the dinner preview: thirteen people
+  spread out along the long table, with Christ in the middle, and two groups of disciples lined up on the left and right,
+  forming a space th'
+why_here_zh: 《最后的晚餐》（列奥纳多·达·芬奇，约1495–1498）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Last Supper (列奥纳多·达·芬奇, 约1495–1498) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：最后的晚餐，列奥纳多·达·芬奇
+- 年代/地区：约1495–1498，欧洲
+- 媒介/来源：湿壁画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Last Supper — 列奥纳多·达·芬奇'
+- 'Date/region: 约1495–1498 — 欧洲'
+- 'Medium/source: 湿壁画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ALeonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 约1495–1498, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约1495–1498，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《最后的晚餐》](https://pre19century.chenhua.net/paintings/1490s/leonardo-last-supper-1495-caeeb6f8.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, The Last Supper (the attributed maker, 1495
 
 ## English
 
-The Last Supper by the attributed maker (c. 1495) is a fresco work in the High Renaissance tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, The Last Supper (the attributed maker, 1495) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A huge fresco from about 1495–1498: "The Last Supper", with a center of 460 × 880 cm - a wall nearly nine meters long and four and six meters high, which is the entire north wall of the refectory of the Church of Santa Maria delle Grazie in Milan. Record signed Leonardo da Vinci, now in its original location, open to the public domain.
+The title of the picture is taken from the moment of Jesus' betrayal and crucifixion in the dinner preview: thirteen people spread out along the long table, with Christ in the middle, and two groups of disciples lined up on the left and right, forming a space that shrinks toward the vanishing point of perspective; the words "Someone wants to betray me" caused a set of waves to explode in each person's hands and shoulders. Leonardo abandoned the traditional quick-drying method of wet plaster for murals here and instead used experimental layers of paint, so the work quickly peeled off after him and was restored many times in later generations - the picture today is part of the history of restoration.
+This is one of the most decisive frescoes of the High Renaissance. When looking at this painting, first retreat to the door: the proportions of the whole painting are only established from a distance; then look at the set of hands on the same side of Judas and Christ - the echo of the gestures is the clue to the narrative.

@@ -85,12 +85,43 @@ note: '一幅1839年的布面油画：《被拖去解体的无畏号》——风
 
   补充：画面中风帆战列舰被拖船拉走，夕阳与光秃桅杆构成主体；观看时先找拖船的位置，再看船体的倾斜。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《被拖去解体的无畏号》，作者或署名为约瑟夫·马洛德·威廉·特纳，年代著录为1839。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 被拖去解体的无畏号 (the attributed maker, c. 1839) is a painting work from Europe, placed within Romanticism and centred
-  on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1839，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 被拖去解体的无畏号 (the attributed maker, 1839) serves as a painting example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1839 oil painting on canvas: "Dreadnaught being towed away for disintegration" - a sailing battleship
+  was pulled away by a tugboat in the sunset, with bare masts and a silent hull. Recorded and signed by Joseph Mallord William
+  Turner - a master of British Romanticism - now in the National Gallery, London. The painting is 91 x 122 cm. It is in the
+  public domain.
+
+  The Intrepid lost its two masts in a naval battle at the mouth of the Nile and was towed to the scrapping yard in 1838.
+  Turner painted the process of its decommissioning: the sun was sinking, orange covered the sky and sea, the small'
+why_here_zh: 《被拖去解体的无畏号》（约瑟夫·马洛德·威廉·特纳，1839）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 被拖去解体的无畏号 (约瑟夫·马洛德·威廉·特纳, 1839) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：被拖去解体的无畏号，约瑟夫·马洛德·威廉·特纳
+- 年代/地区：1839，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 被拖去解体的无畏号 — 约瑟夫·马洛德·威廉·特纳'
+- 'Date/region: 1839 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AThe_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1839, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1839，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《被拖去解体的无畏号》](https://paint19c.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg)
@@ -104,6 +135,7 @@ why_here_en: In the Europe sequence, 被拖去解体的无畏号 (the attributed
 
 ## English
 
-被拖去解体的无畏号 (the attributed maker, c. 1839) is a painting work from Europe, placed within Romanticism and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 被拖去解体的无畏号 (the attributed maker, 1839) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1839 oil painting on canvas: "Dreadnaught being towed away for disintegration" - a sailing battleship was pulled away by a tugboat in the sunset, with bare masts and a silent hull. Recorded and signed by Joseph Mallord William Turner - a master of British Romanticism - now in the National Gallery, London. The painting is 91 x 122 cm. It is in the public domain.
+The Intrepid lost its two masts in a naval battle at the mouth of the Nile and was towed to the scrapping yard in 1838. Turner painted the process of its decommissioning: the sun was sinking, orange covered the sky and sea, the small black spots of the tugboat formed a scale contrast with the giant ship, and crows were perched on the sail yard. Turner titled this painting "going to" to dismantle it, painting glory and forgetfulness in the same sunset. This painting is a representative work of Turner's mature seascape. The light is sublime and does not depict a person.
+When looking at this painting, first look for the sun: the position of the setting sun at the top of the mast almost overlaps with the remaining mast of the Intrepid - the light and the silhouette of the ship complement each other; look at the small size of the tugboat, and the more you look at it, the more you feel that the huge ship is so big and lonely.
+Supplement: In the picture, the sail battleship is being pulled away by a tugboat, with the setting sun and bare masts forming the main body. When watching, first look for the position of the tugboat, and then look at the inclination of the hull.

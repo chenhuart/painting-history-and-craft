@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 57dacdfef0125363330af976c015214ef40ee0f6cf16070a2181457db65a77ff
 image_processing: long-edge-1600-q82
 image_alt_zh: 拙政园十二景·听松风，纸本设色，after 1490
-image_alt_en: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou, Album leaf; ink on paper or ink and slight color on paper, after 1490
+image_alt_en: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou, Album leaf; ink on paper or ink and slight color
+  on paper, after 1490
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: Views of Tiger Hill depicts a historic site a few miles northwest of Suzhou.
-note: |-
-  一幅约 1490 年后的纸本设色册页：组册中「听松风」一景，题名或作《拙政园十二景·听松风》，源注则归入虎丘题材。画心 31.7×41.1 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0 开放。
-  
+description_en: 'An album coloring on paper from around 1490: a scene in the album called "Listening to the Wind in the Pines",
+  possibly titled "Twelve Scenes in the Humble Administrator''s Garden - Listening to the Wind in the Pines", with an annotation
+  indicating the theme of Tiger Hill. The center of the painting is 31.7 × 41.1 cm (with frame 36.5 × 49.9 cm), signed Shen
+  Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to
+  CC0.
+
+  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Listen to the wind in'
+note: '一幅约 1490 年后的纸本设色册页：组册中「听松风」一景，题名或作《拙政园十二景·听松风》，源注则归入虎丘题材。画心 31.7×41.1 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard
+  C. Hanna Jr. 基金入藏，CC0 开放。
+
+
   源注著录：《虎丘图》描绘的是苏州西北数英里处的一处历史遗迹。「听松风」是山水审美里的经典命题：松声如涛，不必有瀑布而自有水意；以耳代目的景，在视觉艺术里只能靠树势与留白来暗示——风从画面外进来，松针的斜势就是它的方向。沈周一生写吴中山水，松是其笔下最常见的树。
-  
-  看这开先别找水：找松。针叶的笔触向哪边倒、树冠朝哪个方向倾，风就在哪里；再体会整开的留白——听景靠空，不靠满；画面越空，风声越满，这是「听松」二字的画法。
+
+
+  看这开先别找水：找松。针叶的笔触向哪边倒、树冠朝哪个方向倾，风就在哪里；再体会整开的留白——听景靠空，不靠满；画面越空，风声越满，这是「听松」二字的画法。'
 note_en: 'Views of Tiger Hill depicts a historic site a few miles northwest of Suzhou.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: after 1490，The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou，沈周，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 1210
   sha256: 29c892188501aef246893b320f72ef4ed24ac4086d96aa5a7bf8d0f7a048a5ee
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：拙政园十二景·听松风，沈周
+- 年代/地区：after 1490，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Fool''s Spring, from Twelve Views of Tiger Hill — Shen Zhou'
+- 'Date/region: after 1490 — 中国'
+- 'Medium/source: Album leaf; ink on paper  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1964.371.2
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《拙政园十二景·听松风》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf; ink on
+  paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![拙政园十二景·听松风，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-fool-s-spring-from-twelve-views-of-tiger-hill-suzhou-1491-d460e711.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录：《虎丘图》描绘的是苏州西北数英里处的一处历史遗迹。「听松风」是山水审美里的经典命题：松声如涛，不必有瀑布而自有水意；以耳代目的景，在视觉艺术里只能靠树势与留白来暗示——风从画面外进来，松针的斜势就是它的方向。沈周一生写吴中山水，松是其笔下最常见的树。
 
 看这开先别找水：找松。针叶的笔触向哪边倒、树冠朝哪个方向倾，风就在哪里；再体会整开的留白——听景靠空，不靠满；画面越空，风声越满，这是「听松」二字的画法。
+
+## English
+
+An album coloring on paper from around 1490: a scene in the album called "Listening to the Wind in the Pines", possibly titled "Twelve Scenes in the Humble Administrator's Garden - Listening to the Wind in the Pines", with an annotation indicating the theme of Tiger Hill. The center of the painting is 31.7 × 41.1 cm (with frame 36.5 × 49.9 cm), signed Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to CC0.
+Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Listen to the wind in the pines" is a classic proposition in landscape aesthetics: the sound of pines is like waves, and there is no need for a waterfall to have the meaning of water; the scenery that is represented by the ears can only be suggested by the shape of the trees and the blank space in visual art - the wind comes from outside the picture, and the slant of the pine needles is its direction. Shen Zhou wrote about the landscapes of Wuzhong throughout his life, and pine was the most common tree in his works.
+Don't look for water when you look at this opening: look for pine. Whichever way the needle strokes fall and which direction the tree crown tilts, the wind is there; and then appreciate the open space - listening to the scenery is empty, not full; the emptier the picture, the fuller the wind sound. This is the painting method of "listening to the pine".

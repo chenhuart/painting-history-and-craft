@@ -147,6 +147,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Yokoyama Taikan (1868 - 1958) – Painter (Japanese) Born in Ibaraki. Died in Tokyo. Details on Google Art Project
+  date_original: 1921 date QS:P571,+1921-00-00T00:00:00Z/9
+  source_year: 1921
+  license: Public domain
+  object_name: 愛宕路
+  description: ''
 ---
 
 ## 中文

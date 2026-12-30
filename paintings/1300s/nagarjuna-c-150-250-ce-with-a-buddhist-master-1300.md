@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 来自印度南部的佛教哲学家龙树（Nagarjuna）坐在与他同名的红黑双蛇（即那伽）之上。与他交谈的人可能是他的弟子龙树。
-description_en: Nagarjuna, the Buddhist philosopher from southern India, sits on his eponymous red and black serpents, or naga . His interlocutor may be his disciple Aryadeva.
-note: |-
-  一幅约十三世纪的佛教图像：印度南部哲学家龙树坐于红黑双蛇之上，与他对谈者可能是与他同名的弟子。画面 57.8×45.1 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 George P. Bickford 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Buddhist image from around the 13th century: the southern Indian philosopher Nagarjuna sits on two red
+  and black snakes, and his interlocutor may be his disciple of the same name. Screen 57.8×45.1 cm, unknown author (original
+  site not listed), now in the collection of the Cleveland Museum of Art, donated by George P. Bickford, open under CC0.
+
+  Nagarjuna was active around the second to third centuries AD and is regarded by Mahayana Buddhism as the founder of the
+  Madhyamaka school; the source notes record that he sat on "two red and black snakes (i.e. Nagas)" - Nagas are not only the
+  snake clan'
+note: '一幅约十三世纪的佛教图像：印度南部哲学家龙树坐于红黑双蛇之上，与他对谈者可能是与他同名的弟子。画面 57.8×45.1 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 George P. Bickford 捐赠入藏，以
+  CC0 开放。
+
+
   龙树约活动于公元二至三世纪，被大乘佛教奉为中观学派的奠基者；源注著录他坐在「红黑双蛇（即那伽）」之上——那伽既是与佛同名的蛇族，也是佛教传说里守护经典的族类。这一图像传统把教义转成身体语言：坐具即身份，双蛇即护法，对谈即传法。
-  
-  佛教绢画与唐卡的读法相通：先看中心人物的手印与坐姿，再看环绕的标识物，最后读边饰——图像本身就是教义的载体。看这幅画先盯住龙树身下的双蛇——红与黑两色在那里不是装饰，而是整幅画的身份说明书。
-note_en: 'Nagarjuna, the Buddhist philosopher from southern India, sits on his eponymous red and black serpents, or naga . His interlocutor may be his disciple Aryadeva.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  佛教绢画与唐卡的读法相通：先看中心人物的手印与坐姿，再看环绕的标识物，最后读边饰——图像本身就是教义的载体。看这幅画先盯住龙树身下的双蛇——红与黑两色在那里不是装饰，而是整幅画的身份说明书。'
+note_en: 'Nagarjuna, the Buddhist philosopher from southern India, sits on his eponymous red and black serpents, or naga .
+  His interlocutor may be his disciple Aryadeva.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1300s，Nagarjuna (c. 150–250 CE) with a Buddhist Master，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1238
   height: 1600
   sha256: c31727558ce441bed16b6655896ba3659ef2a24b7eb2fc03fc20914dc6d8b0a5
+story_routes:
+- war-disaster-witness
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：龙树（约公元150–250年）与一位佛教大师，作者不详（源站未著录）
+- 年代/地区：c. 1300s，跨地域
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Nagarjuna (c. 150–250 CE) with a Buddhist Master — 作者不详（源站未著录）'
+- 'Date/region: c. 1300s — 跨地域'
+- 'Medium/source: gum tempera on sized cott — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1985.186
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《龙树（约公元150–250年）与一位佛教大师》（作者不详（源站未著录），c. 1300s）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nagarjuna (c. 150–250 CE) with a Buddhist Master (作者不详（源站未著录）, c. 1300s) adds a gum tempera on sized cotton sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera on sized cotton sample to the 跨地域 sequence, dated c. 1300s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1300s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![龙树（约公元150–250年）与一位佛教大师，蛋彩，c. 1300s](https://pre19century.chenhua.net/paintings/1300s/nagarjuna-c-150-250-ce-with-a-buddhist-master-1300-6bf85694.jpg)
@@ -127,3 +168,9 @@ images:
 龙树约活动于公元二至三世纪，被大乘佛教奉为中观学派的奠基者；源注著录他坐在「红黑双蛇（即那伽）」之上——那伽既是与佛同名的蛇族，也是佛教传说里守护经典的族类。这一图像传统把教义转成身体语言：坐具即身份，双蛇即护法，对谈即传法。
 
 佛教绢画与唐卡的读法相通：先看中心人物的手印与坐姿，再看环绕的标识物，最后读边饰——图像本身就是教义的载体。看这幅画先盯住龙树身下的双蛇——红与黑两色在那里不是装饰，而是整幅画的身份说明书。
+
+## English
+
+A Buddhist image from around the 13th century: the southern Indian philosopher Nagarjuna sits on two red and black snakes, and his interlocutor may be his disciple of the same name. Screen 57.8×45.1 cm, unknown author (original site not listed), now in the collection of the Cleveland Museum of Art, donated by George P. Bickford, open under CC0.
+Nagarjuna was active around the second to third centuries AD and is regarded by Mahayana Buddhism as the founder of the Madhyamaka school; the source notes record that he sat on "two red and black snakes (i.e. Nagas)" - Nagas are not only the snake clan with the same name as the Buddha, but also the clan that protects the scriptures in Buddhist legends. This iconographic tradition translates teachings into body language: the seat is the status, the two snakes are the protectors, and the conversation is the transmission of the Dharma.
+The reading methods of Buddhist silk paintings and thangkas are similar: first look at the handprints and sitting postures of the central figure, then look at the surrounding markers, and finally read the side decorations - the image itself is the carrier of teachings. When looking at this painting, first stare at the two snakes under Nagarjuna - the red and black colors there are not decorations, but an identity statement for the entire painting.

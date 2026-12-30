@@ -141,6 +141,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gary Todd from Xinzheng, China
+  date_original: 2016-08-01 18:27
+  source_year: 2016
+  license: CC0
+  object_name: Umayyad Islamic Art (28418630540)
+  description: Gallery of Islamic Art, Pergamon Museum, Berlin, Germany. Complete indexed photo collection at WorldHistoryPics.com.
 ---
 
 ## 中文

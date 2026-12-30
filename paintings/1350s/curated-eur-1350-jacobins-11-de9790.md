@@ -139,6 +139,15 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Traumrune
+  date_original: '2010-05-02'
+  source_year: 2010
+  license: CC BY 3.0
+  object_name: Jacobins 11
+  description: The Jacobins, detail of the ceiling painting (14th century), chapel of St Antonin, Toulouse, France
 ---
 
 ## 中文

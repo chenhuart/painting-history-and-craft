@@ -141,6 +141,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Birgitta Sigfusdatter
+  date_original: circa 1450 date QS:P,+1450-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1450
+  license: Public domain
+  object_name: SigfusdatterAdDominum
+  description: Jungfrau mit Kind. Buchstabe "A" aus dem 120. Psalm "Ad dominum ...", gemalt von der Nonne Birgitta Sigfusdatter
+    im Birgittenkloster Munkeliv in Bergen (Norwegen). Kodex des Domkapitels von Prag (Sign. B IV/I) Archiv Pražského hradu
+    , Prag.
 ---
 
 ## 中文

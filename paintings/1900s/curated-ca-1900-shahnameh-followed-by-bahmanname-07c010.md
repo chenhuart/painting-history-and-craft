@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Artcurial
+  date_original: 17th century with later additions
+  source_year: null
+  license: Public domain
+  object_name: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions
+  description: 'Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions Persian manuscript on paper
+    of 531 leaves, containing 88 illustrations by several hands, the majority dating from the 17th century, others probably
+    added in '
 ---
 
 ## 中文

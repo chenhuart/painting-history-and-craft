@@ -80,16 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 画家巧妙地将宁静航行的船只与背景中高耸山脉的汹涌澎湃形成鲜明对比，营造出一种矛盾的并置效果。
-description_en: The painter created a paradoxical juxtaposition of the boat serenely sailing against the turbulent onrushing movement of the towering mountains in the background.
-note: |-
-  一幅十四世纪的纸本设色山水：平缓水面上扁舟安然航行，背景是高耸山脉翻卷而来的动势。记录署名方從義——元末明初活动于信州（今江西上饶）一带的云水方士画家，传世作品极少——作品属 1300 年代，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，画心 46.6×43.3 厘米，装裱后 148.6×67.4 厘米，以 CC0 开放。
+description_en: 'A 14th-century landscape on paper depicts a boat sailing safely on gentle water, with towering mountains
+  rolling in the background. The record is signed by Fang Congyi, a Yunshui alchemist painter who was active in Xinzhou (now
+  Shangrao, Jiangxi Province) in the late Yuan and early Ming dynasties. There are very few extant works. The work belongs
+  to the 1300s and is now in the collection of the Cleveland Museum of Art. It was acquired through the John L. Severance
+  Fund. The center of the painting is 46.6×43.3 cm. After mounting, it is 148.6×67.4 cm. It is open to CC0.
+
+  The source points out the'
+note: '一幅十四世纪的纸本设色山水：平缓水面上扁舟安然航行，背景是高耸山脉翻卷而来的动势。记录署名方從義——元末明初活动于信州（今江西上饶）一带的云水方士画家，传世作品极少——作品属 1300 年代，现藏克利夫兰艺术博物馆，经 John
+  L. Severance Fund 入藏，画心 46.6×43.3 厘米，装裱后 148.6×67.4 厘米，以 CC0 开放。
+
   源注点出全画的关键：一条安静的小船与翻涌的山形成鲜明对比，「矛盾的并置」正是题旨。山水自宋代以来便是文人安顿身心的坐标；方從義身居方外，把行旅、云气与山骨化进笔墨——设色在纸本上薄薄敷开，水色与墨色互相渗让，动与静因此共用同一层空气。
+
   看这幅画先找那条船——它越小，山的压迫感越强；再退一步看纸地的空白，那是云气与水汽的来处。
-  补充：画面为扁舟航行于平缓水面，背景高山翻卷，纸本设色的动势构成主体；观看时先找扁舟的位置，再看山势的对比。
-note_en: 'The painter created a paradoxical juxtaposition of the boat serenely sailing against the turbulent onrushing movement of the towering mountains in the background.
+
+  补充：画面为扁舟航行于平缓水面，背景高山翻卷，纸本设色的动势构成主体；观看时先找扁舟的位置，再看山势的对比。'
+note_en: 'The painter created a paradoxical juxtaposition of the boat serenely sailing against the turbulent onrushing movement
+  of the towering mountains in the background.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1300s，Landscape Ink-Play，方從義，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +128,37 @@ images:
   width: 894
   height: 1600
   sha256: fa68ca255618cf9293d059dc0bf6b2de68fc804edfae054f5067b5580f7d1b23
+story_routes:
+- material
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：山水墨戏，方從義
+- 年代/地区：1300s，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Landscape Ink-Play — Fang Congyi'
+- 'Date/region: 1300s — 中国'
+- 'Medium/source: hanging scroll; ink and c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.34
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《山水墨戏》（方從義，1300s）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Landscape Ink-Play (Fang Congyi, 1300s) adds a hanging scroll; ink and color  sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink and color on paper sample to the 中国 sequence, dated 1300s, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![山水墨戏，纸本设色，1300s](https://pre19century.chenhua.net/paintings/1300s/landscape-ink-play-1300-5b518024.jpg)
@@ -127,3 +169,10 @@ images:
 
 看这幅画先找那条船——它越小，山的压迫感越强；再退一步看纸地的空白，那是云气与水汽的来处。
 补充：画面为扁舟航行于平缓水面，背景高山翻卷，纸本设色的动势构成主体；观看时先找扁舟的位置，再看山势的对比。
+
+## English
+
+A 14th-century landscape on paper depicts a boat sailing safely on gentle water, with towering mountains rolling in the background. The record is signed by Fang Congyi, a Yunshui alchemist painter who was active in Xinzhou (now Shangrao, Jiangxi Province) in the late Yuan and early Ming dynasties. There are very few extant works. The work belongs to the 1300s and is now in the collection of the Cleveland Museum of Art. It was acquired through the John L. Severance Fund. The center of the painting is 46.6×43.3 cm. After mounting, it is 148.6×67.4 cm. It is open to CC0.
+The source points out the key point of the whole painting: a quiet boat and the rolling mountains are in sharp contrast. The "juxtaposition of contradictions" is exactly the theme. Landscapes have been the coordinates for literati to settle their bodies and minds since the Song Dynasty; Fang Congyi, living outside, transformed travel, clouds and mountain bones into pen and ink - the colors are spread thinly on the paper, and the water and ink colors blend into each other, so that movement and stillness share the same air.
+When looking at this painting, first look for the boat - the smaller it is, the stronger the pressure of the mountain; then step back and look at the blank space on the paper, which is where the clouds and water vapor come from.
+Supplement: The picture shows a small boat sailing on a gentle water surface, with rolling mountains in the background, and the momentum of the coloring on paper constitutes the main body; when viewing, first find the position of the small boat, and then look at the contrast of the mountains.

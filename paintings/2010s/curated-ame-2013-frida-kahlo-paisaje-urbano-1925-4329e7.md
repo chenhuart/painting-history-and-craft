@@ -139,6 +139,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Artotem
+  date_original: '2013-11-27 04:29:49'
+  source_year: 2013
+  license: CC BY 2.0
+  object_name: Frida Kahlo, Paisaje urbano, 1925
+  description: At the Museo Nacional de Arte INBA in Mexico City www.artotems.com
 ---
 
 ## 中文

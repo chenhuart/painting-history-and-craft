@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Friedrich Herlin
+  date_original: circa 1462-1465
+  source_year: 1462
+  license: Public domain
+  object_name: 'Hochaltarretabel von St.Georg in Nördlingen, rechter Flügel außen, Szene: Jakob Fuchsarts Gattin und seine
+    Töchter'
+  description: ''
 ---
 
 ## 中文

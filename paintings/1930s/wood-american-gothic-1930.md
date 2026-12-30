@@ -88,12 +88,45 @@ note: '格兰特·伍德 1930 年的纤维板油画，78 × 65.3 厘米，题为
 
   格兰特·伍德把中西部的本地人物变成了几乎宗教般的肖像：严肃、封闭，又带着一种防御性的尊严。这幅画成了美国画作里最容易被误解的作品——有人看到坚忍不拔，有人看到压抑，两种解读都成立。'
 description_zh: 本页是一件收录于北美图像序列的油画（纤维板）文献《美国哥特式》，作者或署名为格兰特·伍德，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '美国哥特式 by the attributed maker (c. 1930) is a painting work in the American Regionalism tradition of North
-  America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件油画（纤维板）样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 美国哥特式 (the attributed maker, 1930) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Grant Wood''s 1930 oil on fiberboard, 78 × 65.3 cm, entitled American Gothic, Art Institute of Chicago, public
+  domain.
+
+  "American Gothic" shows a father and daughter standing in front of a white log house in Iowa. The man wears a black coat
+  and glasses and holds a pitchfork; the woman stands slightly behind him, with a patterned apron and her hair combed tightly.
+  The house''s pointed windows are Carpenter Gothic and look like a chapel.
+
+  When looking at this painting, first look for symmetry: the two people are one behind the other, with their faces facing
+  the viewer, as if they are nailed to the p'
+why_here_zh: 《美国哥特式》（格兰特·伍德，1930）为北美序列提供一件油画（纤维板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 美国哥特式 (格兰特·伍德, 1930) adds a 油画（纤维板） sample to the 北美 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- faces
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：美国哥特式，格兰特·伍德
+- 年代/地区：1930，北美
+- 媒介/来源：油画（纤维板），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 美国哥特式 — 格兰特·伍德'
+- 'Date/region: 1930 — 北美'
+- 'Medium/source: 油画（纤维板） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画（纤维板） sample to the 北美 sequence, dated 1930, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件油画（纤维板）样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《美国哥特式》](https://paint20c.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg)
@@ -108,6 +141,7 @@ why_here_en: In the North America sequence, 美国哥特式 (the attributed make
 
 ## English
 
-美国哥特式 by the attributed maker (c. 1930) is a painting work in the American Regionalism tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, 美国哥特式 (the attributed maker, 1930) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Grant Wood's 1930 oil on fiberboard, 78 × 65.3 cm, entitled American Gothic, Art Institute of Chicago, public domain.
+"American Gothic" shows a father and daughter standing in front of a white log house in Iowa. The man wears a black coat and glasses and holds a pitchfork; the woman stands slightly behind him, with a patterned apron and her hair combed tightly. The house's pointed windows are Carpenter Gothic and look like a chapel.
+When looking at this painting, first look for symmetry: the two people are one behind the other, with their faces facing the viewer, as if they are nailed to the picture; then look at the windows: the pointed arch windows in the background are Gothic, and the farmhouse is painted as a church, so the characters have the solemnity of religious paintings.
+Grant Wood transformed native Midwestern figures into almost religious portraits: serious, closed-off, and with a defensive dignity. This painting has become the most misunderstood work in American painting - some people see it as stoic, others see it as depression, both interpretations are valid.

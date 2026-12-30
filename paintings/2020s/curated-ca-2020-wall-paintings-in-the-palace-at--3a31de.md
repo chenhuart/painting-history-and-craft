@@ -146,6 +146,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Painter of the murals: undetermined (8th century CE artist) Photographer: The State Hermitage Museum.'
+  date_original: '2020-10-18'
+  source_year: 2020
+  license: Public domain
+  object_name: Wall Paintings in the Palace at Varakhsha
+  description: Wall Paintings in the Palace at Varakhsha
 ---
 
 ## 中文

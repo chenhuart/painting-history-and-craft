@@ -139,6 +139,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Diego Velázquez
+  date_original: 1656 date QS:P571,+1656-00-00T00:00:00Z/9
+  source_year: 1656
+  license: Public domain
+  object_name: Las Meninas (The Maids of Honor) title QS:P1476,en:"Las Meninas (The Maids of Honor) " label QS:Len,"Las Meninas
+    (The Maids of Honor) " label QS:Les,"Las Menina
+  description: Self-portrait de Velázquez en Las Meninas
 ---
 
 ## 中文

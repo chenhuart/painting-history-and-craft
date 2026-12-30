@@ -139,6 +139,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 横山大観
+  date_original: '1912'
+  source_year: 1912
+  license: CC BY 4.0
+  object_name: Goryu Sensei 02
+  description: 横山大観作『五柳先生』右隻、1912年、東京国立博物館蔵
 ---
 
 ## 中文

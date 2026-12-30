@@ -34,8 +34,10 @@ creator_en: Tawaraya Sōtatsu
 creator_status: named
 movement: 桃山时代绘画
 movement_en: Momoyama painting
-dimensions: 'Overall: 161.7 x 139.2 x 46.3 cm (63 11/16 x 54 13/16 x 18 1/4 in.); Diameter of base: 46.3 cm (18 1/4 in.); Painting only: 125.9 x 121.4 cm (49 9/16 x 47 13/16 in.); with frame: 1'
-dimensions_en: 'Overall: 161.7 x 139.2 x 46.3 cm (63 11/16 x 54 13/16 x 18 1/4 in.); Diameter of base: 46.3 cm (18 1/4 in.); Painting only: 125.9 x 121.4 cm (49 9/16 x 47 13/16 in.); with frame: 1'
+dimensions: 'Overall: 161.7 x 139.2 x 46.3 cm (63 11/16 x 54 13/16 x 18 1/4 in.); Diameter of base: 46.3 cm (18 1/4 in.);
+  Painting only: 125.9 x 121.4 cm (49 9/16 x 47 13/16 in.); with frame: 1'
+dimensions_en: 'Overall: 161.7 x 139.2 x 46.3 cm (63 11/16 x 54 13/16 x 18 1/4 in.); Diameter of base: 46.3 cm (18 1/4 in.);
+  Painting only: 125.9 x 121.4 cm (49 9/16 x 47 13/16 in.); with frame: 1'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +82,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起
-description_en: Like many paintings from the Sōtatsu studio, a Kyoto-based atelier that ran the shop Tawaraya, this one is done in ink, mineral colors, and gold, and is formally reminiscent of 12t
-note: |-
-  一幅约 1600–40 年的纸本设色作品：《小山站的铁路道口》，单幅装裱屏风，画心 125.9×121.4 厘米，连同底座通幅 161.7×139.2×46.3 厘米。记录署名俵屋宗達（Tawaraya Sōtatsu）——京都俵屋工坊的创始人；现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
+description_en: 'A work of color on paper, circa 1600–40: "Railway Crossing at a Hill Station", single framed screen, 125.9×121.4
+  cm center, 161.7×139.2×46.3 cm complete with base. Recorded and signed by Tawaraya Sōtatsu, founder of the Tawaraya Workshop
+  in Kyoto; now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and open
+  under CC0.
+
+  Source note: Like many paintings by Tawaraya Kobo, the Kyoto-based studio that ran the Tawaraya Gallery, this painting is
+  painted with ink, mineral pigments, and gold leaf, in a form that recalls the twelfth-century Yamato-e tr'
+note: '一幅约 1600–40 年的纸本设色作品：《小山站的铁路道口》，单幅装裱屏风，画心 125.9×121.4 厘米，连同底座通幅 161.7×139.2×46.3 厘米。记录署名俵屋宗達（Tawaraya Sōtatsu）——京都俵屋工坊的创始人；现藏克利夫兰艺术博物馆，经
+  John L. Severance 基金购藏，以 CC0 开放。
+
+
   源注著录：与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起十二世纪的大和绘传统。俵屋宗達以金箔云与洗练构图著称，此件的铁路道口题材是近世日本与「道口」地名传统结合的产物——日常场景被金箔托起，就获得了仪式感。
-  
-  看这幅画先找金箔：云与地的金底处理是俵屋派的标志。再看道口：得了仪式感——画心与底座的比例提示了屏风的陈设方式。
-note_en: 'Like many paintings from the Sōtatsu studio, a Kyoto-based atelier that ran the shop Tawaraya, this one is done in ink, mineral colors, and gold, and is formally reminiscent of 12t
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先找金箔：云与地的金底处理是俵屋派的标志。再看道口：得了仪式感——画心与底座的比例提示了屏风的陈设方式。'
+note_en: 'Like many paintings from the Sōtatsu studio, a Kyoto-based atelier that ran the shop Tawaraya, this one is done
+  in ink, mineral colors, and gold, and is formally reminiscent of 12t
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1600–1640，Crossing at Sano，俵屋宗達，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +130,37 @@ images:
   width: 1536
   height: 1597
   sha256: cdbb6986295b8d4c820b523a76f73006c884ac17ace18868ba740f9d886fe802
+story_routes:
+- renaissance-world
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：小山站的铁路道口，俵屋宗達
+- 年代/地区：c. 1600–1640，东亚
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Crossing at Sano — Tawaraya Sōtatsu'
+- 'Date/region: c. 1600–1640 — 东亚'
+- 'Medium/source: Hanging scroll mounted as — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1949.554
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《小山站的铁路道口》（俵屋宗達，c. 1600–1640）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Crossing at Sano (Tawaraya Sōtatsu, c. 1600–1640) adds a Hanging scroll mounted as a si sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Hanging scroll mounted as a single-panel screen; ink, color, and gold on paper sample to the 东亚 sequence,
+  dated c. 1600–1640, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为c. 1600–1640，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![小山站的铁路道口，纸本设色，c. 1600–1640](https://pre19century.chenhua.net/paintings/1600s/crossing-at-sano-1600-4c2b0641.jpg)
@@ -127,3 +170,9 @@ images:
 源注著录：与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起十二世纪的大和绘传统。俵屋宗達以金箔云与洗练构图著称，此件的铁路道口题材是近世日本与「道口」地名传统结合的产物——日常场景被金箔托起，就获得了仪式感。
 
 看这幅画先找金箔：云与地的金底处理是俵屋派的标志。再看道口：得了仪式感——画心与底座的比例提示了屏风的陈设方式。
+
+## English
+
+A work of color on paper, circa 1600–40: "Railway Crossing at a Hill Station", single framed screen, 125.9×121.4 cm center, 161.7×139.2×46.3 cm complete with base. Recorded and signed by Tawaraya Sōtatsu, founder of the Tawaraya Workshop in Kyoto; now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and open under CC0.
+Source note: Like many paintings by Tawaraya Kobo, the Kyoto-based studio that ran the Tawaraya Gallery, this painting is painted with ink, mineral pigments, and gold leaf, in a form that recalls the twelfth-century Yamato-e tradition. Tawaraya Sotatsu is famous for his gold foil clouds and refined compositions. The railway crossing theme of this piece is a product of the traditional combination of modern Japan and "crossing" place names - everyday scenes are held up by gold foil, giving them a sense of ritual.
+When looking at this painting, first look for gold foil: the gold background treatment of clouds and ground is a symbol of the Tawara School. Look at the entrance again: we get a sense of ritual - the ratio between the heart of the painting and the base hints at the way the screen is displayed.

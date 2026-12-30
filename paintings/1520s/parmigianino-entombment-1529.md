@@ -95,12 +95,43 @@ note: '一幅 1529–1530 年的版画：《下葬》。整页 27.1×20.4 厘米
 
   看这幅版先找人体比例：帕米贾尼诺的人物比真人长出四分之一——注意腿与躯干的比；再看构图的高与窄：纵向的画幅把悲伤压成一个竖直的通道，观者的视线只能顺着往下走，直到墓口。'
 description_zh: 本页是一件收录于欧洲图像序列的版画文献《下葬》，作者或署名为帕米贾尼诺，年代著录为1529–30。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Entombment (the attributed maker, c. 1529) is a print work from Europe, placed within Mannerism and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件版画样本，年代著录为1529–30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Entombment (the attributed maker, 1529) serves as a print example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An engraving from 1529–1530: Burial. Full page 27.1 × 20.4 cm, signed Parmigianino, now in the collection
+  of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview
+  based on generally accepted art history knowledge.
+
+  "Burial" is the final scene of the Passion narrative of Christ: the body is lifted off the cross and placed in the tomb,
+  surrounded by mourners - unlike the embrace in the arms of "Pieta", "Burial" treats death as placement. Parmigianino is
+  a representative of Mannerism: the elongated human body, the closed space,'
+why_here_zh: 《下葬》（帕米贾尼诺，1529–30）为欧洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Entombment (帕米贾尼诺, 1529–30) adds a 版画 sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：下葬，帕米贾尼诺
+- 年代/地区：1529–30，欧洲
+- 媒介/来源：版画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: The Entombment — 帕米贾尼诺'
+- 'Date/region: 1529–30 — 欧洲'
+- 'Medium/source: 版画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1985.10
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 版画 sample to the 欧洲 sequence, dated 1529–30, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1529–30，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《下葬》](https://pre19century.chenhua.net/paintings/1520s/parmigianino-entombment-1529-9df74760.jpg)
 
@@ -112,6 +143,6 @@ why_here_en: In the Europe sequence, The Entombment (the attributed maker, 1529)
 
 ## English
 
-The Entombment (the attributed maker, c. 1529) is a print work from Europe, placed within Mannerism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The Entombment (the attributed maker, 1529) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An engraving from 1529–1530: Burial. Full page 27.1 × 20.4 cm, signed Parmigianino, now in the collection of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+"Burial" is the final scene of the Passion narrative of Christ: the body is lifted off the cross and placed in the tomb, surrounded by mourners - unlike the embrace in the arms of "Pieta", "Burial" treats death as placement. Parmigianino is a representative of Mannerism: the elongated human body, the closed space, the cold light, and the gestures of the mourners are arranged to be as graceful and uneasy as a dance. This is where the medium of printmaking comes into play—thin lines outline the ripples of folds, and the figures are as precise as marionettes.
+When looking at this version, first look for the proportions of the human body: Parmigianino's figure is a quarter longer than the real person - pay attention to the ratio of legs to torso; then look at the height and narrowness of the composition: the vertical frame compresses the sadness into a vertical channel, and the viewer's line of sight can only go down to the entrance of the tomb.

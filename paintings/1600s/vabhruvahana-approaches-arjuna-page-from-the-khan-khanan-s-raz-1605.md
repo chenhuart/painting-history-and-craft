@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 212ef766bbd9918a489365b740e37980769a762a2756e0a82aac9f1c1af4c89f
 image_processing: long-edge-1600-q82
 image_alt_zh: 瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛，蛋彩，c. 1610?–17
-image_alt_en: Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama, Gum tempera, ink, and gold on paper, c. 1610?–17
+image_alt_en: Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama, Gum tempera, ink, and gold on paper,
+  c. 1610?–17
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 文本块的左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿和筑有鸟蛋的鸟巢。文本块中以佩尔语描述了下方的动作。
-description_en: A tree with a whimsically mint-green trunk populated with birds and nests with eggs appears to the left of the block of text, in which the action below is described in Persian.
-note: |-
-  一页南亚细密画，选自汗·哈南的《拉兹姆·纳玛》（战争之书）：瓦布鲁瓦哈纳接近阿诸那的场景，蛋彩绘于纸页，通幅三五×二四厘米。记录署名 Sur Das Gujarati，年代标为约 1610 至 17 世纪，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
-  
+description_en: 'A page of South Asian miniatures from Khan Hanan''s Razim Nama (Book of War): Scene of Vabruvahana approaching
+  Arjuna, tempera painted on the page, 35 x 24 cm across. Record signed Sur Das Gujarati, dated circa 1610-17th century, now
+  in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, open under
+  CC0.
+
+  The source description leaves two verifiable details: on the left side of the text block is a tree with a peculiar mint
+  green trunk, with birds perched on it and nests built on it; the text block describes the actions below in Pell langua'
+note: '一页南亚细密画，选自汗·哈南的《拉兹姆·纳玛》（战争之书）：瓦布鲁瓦哈纳接近阿诸那的场景，蛋彩绘于纸页，通幅三五×二四厘米。记录署名 Sur Das Gujarati，年代标为约 1610 至 17 世纪，现藏克利夫兰艺术博物馆，经
+  Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+
+
   源著录留了两处可核对的细节：文本块左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿、筑有鸟巢；文本块中以佩尔语描述下方的动作。一棵树同时承担三件事——分隔画面、提供生态细节、标记文本与图像的交界；而《拉兹姆·纳玛》这类为波斯语读者编纂的战争故事集，正文用波斯文、画面却带着印度画坊的设色习惯，一页之上叠着语言与地域的两层来源。
-  
-  看这一页先找那棵树：把视线沿着薄荷绿的树干走一遍，再看它右边的树与鸟。细密画的边料往往比中心更见画坊的趣味，树色在这里就是它不肯守规矩的证据。
-note_en: 'A tree with a whimsically mint-green trunk populated with birds and nests with eggs appears to the left of the block of text, in which the action below is described in Persian.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这一页先找那棵树：把视线沿着薄荷绿的树干走一遍，再看它右边的树与鸟。细密画的边料往往比中心更见画坊的趣味，树色在这里就是它不肯守规矩的证据。'
+note_en: 'A tree with a whimsically mint-green trunk populated with birds and nests with eggs appears to the left of the block
+  of text, in which the action below is described in Persian.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1610?–17，Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama，Sur Das Gujarati，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1104
   height: 1600
   sha256: 87ee71b4e6708c759009aacf06095fc492ebe1679da0dc8b53322852936ae1a6
+story_routes:
+- city-architecture
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛，Sur Das Gujarati
+- 年代/地区：c. 1610?–17，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Vabhruvahana Approaches Arjuna, page from the Khan — Sur Das Gujarati'
+- 'Date/region: c. 1610?–17 — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1960.44
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛》（Sur Das Gujarati，c. 1610?–17）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama (Sur Das Gujarati, c. 1610?–17) adds a
+  Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1610?–17, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1610?–17，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛，蛋彩，c. 1610?–17](https://pre19century.chenhua.net/paintings/1600s/vabhruvahana-approaches-arjuna-page-from-the-khan-khanan-s-raz-1605-b4892390.jpg)
@@ -127,3 +169,9 @@ images:
 源著录留了两处可核对的细节：文本块左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿、筑有鸟巢；文本块中以佩尔语描述下方的动作。一棵树同时承担三件事——分隔画面、提供生态细节、标记文本与图像的交界；而《拉兹姆·纳玛》这类为波斯语读者编纂的战争故事集，正文用波斯文、画面却带着印度画坊的设色习惯，一页之上叠着语言与地域的两层来源。
 
 看这一页先找那棵树：把视线沿着薄荷绿的树干走一遍，再看它右边的树与鸟。细密画的边料往往比中心更见画坊的趣味，树色在这里就是它不肯守规矩的证据。
+
+## English
+
+A page of South Asian miniatures from Khan Hanan's Razim Nama (Book of War): Scene of Vabruvahana approaching Arjuna, tempera painted on the page, 35 x 24 cm across. Record signed Sur Das Gujarati, dated circa 1610-17th century, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, open under CC0.
+The source description leaves two verifiable details: on the left side of the text block is a tree with a peculiar mint green trunk, with birds perched on it and nests built on it; the text block describes the actions below in Pell language. A tree does three things at the same time - separates the picture, provides ecological details, and marks the boundary between text and image. In war story collections such as "Razim Nama" compiled for Persian readers, the text is in Persian, but the pictures have the coloring habits of Indian painting studios. The two layers of language and regional sources are superimposed on the page.
+When reading this page, first look for the tree: walk your eyes along the mint green trunk, and then look at the trees and birds on the right. The edges of a miniature painting often show more studio interest than the center, and the color of the tree here is evidence of its unwillingness to abide by the rules.

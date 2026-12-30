@@ -152,6 +152,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'A. Davey from Where I Live Now: Pacific Northwest'
+  date_original: 2007-11-01 16:29
+  source_year: 2007
+  license: CC BY 2.0
+  object_name: Painting of Saint Abbo with Lions and Leopards, Church of Debre Sina, Lalibela, Ethiopia (3234412919)
+  description: I love this vignette so much that I uploaded it in spite of having processed it so heavily. I took the photo
+    in very low ambient light at a high ISO value, which meant the image contained a lot of noise. To counter that, I processed
+    it with
 ---
 
 ## 中文

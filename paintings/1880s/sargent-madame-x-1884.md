@@ -85,12 +85,43 @@ note: '一幅1883–1884年的布面油画：《X夫人》——黑衣黑纱的�
 
   看这幅画先找那黑纱：纱衣让皮肤半透，白与黑之间只有灰；再看目光——她看向画外右侧，不在看你。'
 description_zh: 本页是一件收录于北美图像序列的油画（布面）文献《X夫人》，作者或署名为约翰·辛格·萨金特，年代著录为1883–1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1884 and attributed to the attributed maker, X夫人 uses painting to address selected themes imagery
-  in the visual culture of North America. Read it as part of Portraiture beyond the Academy, comparing its composition and
-  surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件油画（布面）样本，年代著录为1883–1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, X夫人 (the attributed maker, 1884) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1883-1884: "Madame X" - a lady in black and black veil stands sideways at
+  the edge of the frame, looking beyond the viewer. The record is signed by John Singer Sargent (1856–1925) - a British portrait
+  painter living in the United States - now in the Metropolitan Museum of Art, New York. The painting is 208.6 × 109.9 cm.
+  It is in the public domain.
+
+  In 1884, Sargent was invited by Mrs. The contrast between black gauze and white skin is the signature of Sargent''s tonal
+  portraits: he rejected the smoothness of academics throughout his life, and used loose brushstroke'
+why_here_zh: 《X夫人》（约翰·辛格·萨金特，1883–1884）为北美序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: X夫人 (约翰·辛格·萨金特, 1883–1884) adds a 油画（布面） sample to the 北美 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：X夫人，约翰·辛格·萨金特
+- 年代/地区：1883–1884，北美
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: X夫人 — 约翰·辛格·萨金特'
+- 'Date/region: 1883–1884 — 北美'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AMadame_X_%28Madame_Pierre_Gautreau%29%2C_John_Singer_Sargent%2C_1884_%28unfree_frame_crop%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画（布面） sample to the 北美 sequence, dated 1883–1884, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件油画（布面）样本，年代著录为1883–1884，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《X夫人》](https://paint19c.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the North America sequence, X夫人 (the attributed maker, 1884)
 
 ## English
 
-Dated around 1884 and attributed to the attributed maker, X夫人 uses painting to address selected themes imagery in the visual culture of North America. Read it as part of Portraiture beyond the Academy, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, X夫人 (the attributed maker, 1884) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1883-1884: "Madame X" - a lady in black and black veil stands sideways at the edge of the frame, looking beyond the viewer. The record is signed by John Singer Sargent (1856–1925) - a British portrait painter living in the United States - now in the Metropolitan Museum of Art, New York. The painting is 208.6 × 109.9 cm. It is in the public domain.
+In 1884, Sargent was invited by Mrs. The contrast between black gauze and white skin is the signature of Sargent's tonal portraits: he rejected the smoothness of academics throughout his life, and used loose brushstrokes to let the gauze pass through the light, so that the characters are alive - there is not a single superfluous accessory on the more than two hundred centimeters of the picture. The black eats up all the light, leaving only the face, hands and the edges of the gauze to speak.
+When looking at this painting, first look for the black gauze: the gauze makes the skin semi-transparent, and there is only gray between white and black; then look at the eyes - she is looking to the right outside the painting, not at you.

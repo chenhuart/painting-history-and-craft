@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jamini Bhushan Ashtanga Ayurveda Vidyalaya Jubilee Committee; original photographer unknown
+  date_original: '1964-09-30'
+  source_year: 1964
+  license: Public domain
+  object_name: Ashtanga Ayurveda Hospital, Raja Dinendra Street, Kolkata, 1964
+  description: Historic view of the Raja Dinendra Street campus of Jamini Bhushan Ashtanga Ayurveda Vidyalaya and Arogyashala,
+    later J. B. Roy State Ayurvedic Medical College and Hospital, Kolkata. The image was published in the institution's 1964
+    commemo
 ---
 
 ## 中文

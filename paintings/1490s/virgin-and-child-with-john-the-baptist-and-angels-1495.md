@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 圣母子与施洗约翰和天使，约 1500年左右。彼得罗·德尔·东泽洛（意大利，1452–1509）。
-description_en: Virgin and Child with John the Baptist and Angels, c. 1500. Pietro del Donzello (Italian, 1452–1509).
-note: |-
-  一幅约 1500 年的木板油画，圆形画（tondo）形制：圣母子与施洗约翰、天使同框。画心直径约 95.2×92.8 厘米，含框 120×120 厘米，记录署名彼得罗·德尔·东泽洛（Pietro del Donzello，意大利，1452–1509），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。
-  
+description_en: 'An oil on wood panel from about 1500, in the form of a tondo: the Virgin and Child, John the Baptist and
+  angels in the same frame. The diameter of the center of the painting is about 95.2×92.8 cm, and the frame is 120×120 cm.
+  It is signed by Pietro del Donzello (Italy, 1452–1509). It is currently in the collection of the Cleveland Museum of Art,
+  acquired through the Holden Collection, and is open to CC0.
+
+  Circle paintings were a popular form in Renaissance Florence, and were mostly used for home devozione worship: the round
+  frame puts the figures into a universe without edges and corners, makin'
+note: '一幅约 1500 年的木板油画，圆形画（tondo）形制：圣母子与施洗约翰、天使同框。画心直径约 95.2×92.8 厘米，含框 120×120 厘米，记录署名彼得罗·德尔·东泽洛（Pietro del Donzello，意大利，1452–1509），现藏克利夫兰艺术博物馆，经
+  Holden 收藏入藏，CC0 开放。
+
+
   圆形画是文艺复兴佛罗伦萨流行的形制，多用于家庭 devozione 敬拜：圆框把人物收进一个没有棱角的宇宙，适合陈设于宅内。构图上圣母子居中，施洗约翰以成年先知形象立于侧——他手持杖与「Ecce Agnus Dei」的宣示，预告基督的使命；天使或托框或奏乐，把天上与室内接通。东泽洛是威尼斯画家，笔下的圣像带有威内托的柔和肉色与金色调背景传统。
-  
-  看这幅圆画先沿圆框走一圈视线：人物的肩线如何顺着弧度排开，再回到中心——圆形的力量就是把一切收拢到圣母怀里。
+
+
+  看这幅圆画先沿圆框走一圈视线：人物的肩线如何顺着弧度排开，再回到中心——圆形的力量就是把一切收拢到圣母怀里。'
 note_en: 'Virgin and Child with John the Baptist and Angels, c. 1500. Pietro del Donzello (Italian, 1452–1509).
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1500，Virgin and Child with John the Baptist and Angels，Pietro del Donzello，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1561
   height: 1600
   sha256: 76702118b588279f862beb5284142edbefde6a128518d7dffe38712272225167
+story_routes:
+- rock-to-canvas
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣母子与施洗约翰和天使，Pietro del Donzello
+- 年代/地区：c. 1500，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Virgin and Child with John the Baptist and Angels — Pietro del Donzello'
+- 'Date/region: c. 1500 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.792
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣母子与施洗约翰和天使》（Pietro del Donzello，c. 1500）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Virgin and Child with John the Baptist and Angels (Pietro del Donzello, c. 1500) adds a oil on wood sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1500, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1500，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣母子与施洗约翰和天使，木板油画，c. 1500](https://pre19century.chenhua.net/paintings/1490s/virgin-and-child-with-john-the-baptist-and-angels-1495-c64ceb03.jpg)
@@ -127,3 +166,9 @@ images:
 圆形画是文艺复兴佛罗伦萨流行的形制，多用于家庭 devozione 敬拜：圆框把人物收进一个没有棱角的宇宙，适合陈设于宅内。构图上圣母子居中，施洗约翰以成年先知形象立于侧——他手持杖与「Ecce Agnus Dei」的宣示，预告基督的使命；天使或托框或奏乐，把天上与室内接通。东泽洛是威尼斯画家，笔下的圣像带有威内托的柔和肉色与金色调背景传统。
 
 看这幅圆画先沿圆框走一圈视线：人物的肩线如何顺着弧度排开，再回到中心——圆形的力量就是把一切收拢到圣母怀里。
+
+## English
+
+An oil on wood panel from about 1500, in the form of a tondo: the Virgin and Child, John the Baptist and angels in the same frame. The diameter of the center of the painting is about 95.2×92.8 cm, and the frame is 120×120 cm. It is signed by Pietro del Donzello (Italy, 1452–1509). It is currently in the collection of the Cleveland Museum of Art, acquired through the Holden Collection, and is open to CC0.
+Circle paintings were a popular form in Renaissance Florence, and were mostly used for home devozione worship: the round frame puts the figures into a universe without edges and corners, making them suitable for display in the house. In the composition, the Virgin and Child are in the center, and John the Baptist stands on the side as an adult prophet - he holds a staff and declares "Ecce Agnus Dei" to foretell the mission of Christ; angels either hold the frame or play music to connect the sky with the indoors. Donzero was a Venetian painter who painted icons with the Veneto tradition of soft flesh tones and golden tones on backgrounds.
+When looking at this circular painting, first walk around the circle frame: how the characters' shoulder lines follow the arc and then return to the center - the power of the circle is to gather everything into the arms of the Virgin.

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zairon
+  date_original: '2017-09-30 13:40:35'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Padova Cappella degli Scrovegni Innen Chorfresken 1
+  description: Choir Frescoes of the Scrovegni Chapel, Padua, Province of Padua, Region of Veneto, Italy
 ---
 
 ## 中文

@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 伊藤若冲（1716-1800）
+  date_original: 18 th century date QS:P,+1750-00-00T00:00:00Z/7
+  source_year: 1750
+  license: Public domain
+  object_name: Ito-Jakuchu-Juka-choujuzu-byoubuｰZu
+  description: 伊藤若冲「樹下鳥獣屏風図」静岡県立美術館蔵
 ---
 
 ## 中文

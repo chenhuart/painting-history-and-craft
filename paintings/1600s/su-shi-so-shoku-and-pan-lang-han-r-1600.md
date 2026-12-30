@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: b75e06d2f0ce1082cfc140aeb7d8d33a5732a7fe9710837d9fc65082ccc22c89
 image_processing: long-edge-1600-q82
 image_alt_zh: 苏轼（苏涉）和潘阆（潘郎），纸本设色，early 1600s
-image_alt_en: Su Shi (So Shoku) and Pan Lang (Han Rō), pair of six-panel folding screens; ink, light color, and gold on paper, early 1600s
+image_alt_en: Su Shi (So Shoku) and Pan Lang (Han Rō), pair of six-panel folding screens; ink, light color, and gold on paper,
+  early 1600s
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这组屏风描绘了宋代著名诗人苏轼（公元十一世纪）和周代官员潘郎（公元十世纪）的故事片段。
-description_en: This pair of screens depicts episodes from the stories of famed Song-dynasty poets Su Shi of the 1000s and Zhou-dynasty official Pan Lang of the 900s.
-note: |-
-  一组日本桃山时代的纸本设色屏风，绘苏轼与潘阆的故事片段，通幅高一七二厘米、宽三七四厘米——将近四米宽、一米七高，是典型的隔扇或六曲屏风尺度。记录署名雲谷等顔，年代标为十七世纪初，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购置，以 CC0 开放。
-  
+description_en: 'A set of color-on-paper screens from the Momoyama period in Japan depicts fragments of the story of Su Shi
+  and Pan Lang. The entire screen is 1.72 cm high and 3.74 cm wide - nearly 4 meters wide and 1.7 meters high. It is a typical
+  partition or six-curve screen scale. Record signed Yungu et al., dated early 17th century, now in the collection of the
+  Cleveland Museum of Art, purchased through the John L. Severance Foundation, and open under CC0.
+
+  The original description clearly explains two figures: Su Shi (11th century), a famous poet in the Song Dynasty, and Pan
+  Lang, whom the description cal'
+note: '一组日本桃山时代的纸本设色屏风，绘苏轼与潘阆的故事片段，通幅高一七二厘米、宽三七四厘米——将近四米宽、一米七高，是典型的隔扇或六曲屏风尺度。记录署名雲谷等顔，年代标为十七世纪初，现藏克利夫兰艺术博物馆，经 John L. Severance
+  基金购置，以 CC0 开放。
+
+
   源著录把两位人物交代清楚：宋代著名诗人苏轼（十一世纪）与著录所称的潘郎。以诗人的轶事配屏，是东亚屏风常见的题材策略：苏轼自北宋以来就是文人画与话本里的常客，他的贬谪、游宴与唱和几乎可以被拆成任意多格画面。屏风又与挂轴不同——它是可移动的建筑内部构件，画面被折页切成数段，观者的视线必须绕过接缝，人物因此常被有意安排在每扇的显眼处。
-  
-  看这组屏先找折缝：数一数画面被切了几次，再看人物有没有避开接缝。屏风的设计感，一半藏在这种「不让你一眼看完」的排布里。
-note_en: 'This pair of screens depicts episodes from the stories of famed Song-dynasty poets Su Shi of the 1000s and Zhou-dynasty official Pan Lang of the 900s.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这组屏先找折缝：数一数画面被切了几次，再看人物有没有避开接缝。屏风的设计感，一半藏在这种「不让你一眼看完」的排布里。'
+note_en: 'This pair of screens depicts episodes from the stories of famed Song-dynasty poets Su Shi of the 1000s and Zhou-dynasty
+  official Pan Lang of the 900s.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: early 1600s，Su Shi (So Shoku) and Pan Lang (Han Rō)，雲谷等顔，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1600
   height: 686
   sha256: 222091662cc47dd40fa3fe424f83d2139822df40ed644468f6ab1ffe283ddbc4
+story_routes:
+- body
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：苏轼（苏涉）和潘阆（潘郎），雲谷等顔
+- 年代/地区：early 1600s，东亚
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Su Shi (So Shoku) and Pan Lang (Han Rō) — Unkoku Tōgan'
+- 'Date/region: early 1600s — 东亚'
+- 'Medium/source: pair of six-panel folding — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2006.135
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《苏轼（苏涉）和潘阆（潘郎）》（雲谷等顔，early 1600s）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Su Shi (So Shoku) and Pan Lang (Han Rō) (Unkoku Tōgan, early 1600s) adds a pair of six-panel folding scre sample
+  to the 东亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a pair of six-panel folding screens; ink, light color, and gold on paper sample to the 东亚 sequence, dated
+  early 1600s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为early 1600s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![苏轼（苏涉）和潘阆（潘郎），纸本设色，early 1600s](https://pre19century.chenhua.net/paintings/1600s/su-shi-so-shoku-and-pan-lang-han-r-1600-3719a2db.jpg)
@@ -127,3 +169,9 @@ images:
 源著录把两位人物交代清楚：宋代著名诗人苏轼（十一世纪）与著录所称的潘郎。以诗人的轶事配屏，是东亚屏风常见的题材策略：苏轼自北宋以来就是文人画与话本里的常客，他的贬谪、游宴与唱和几乎可以被拆成任意多格画面。屏风又与挂轴不同——它是可移动的建筑内部构件，画面被折页切成数段，观者的视线必须绕过接缝，人物因此常被有意安排在每扇的显眼处。
 
 看这组屏先找折缝：数一数画面被切了几次，再看人物有没有避开接缝。屏风的设计感，一半藏在这种「不让你一眼看完」的排布里。
+
+## English
+
+A set of color-on-paper screens from the Momoyama period in Japan depicts fragments of the story of Su Shi and Pan Lang. The entire screen is 1.72 cm high and 3.74 cm wide - nearly 4 meters wide and 1.7 meters high. It is a typical partition or six-curve screen scale. Record signed Yungu et al., dated early 17th century, now in the collection of the Cleveland Museum of Art, purchased through the John L. Severance Foundation, and open under CC0.
+The original description clearly explains two figures: Su Shi (11th century), a famous poet in the Song Dynasty, and Pan Lang, whom the description calls. Using anecdotes of poets to match the screen is a common theme strategy for East Asian screens: Su Shi has been a frequent visitor to literati paintings and storybooks since the Northern Song Dynasty. His relegations, banquets and singing can be broken down into almost any number of frames. The screen is different from the hanging scroll - it is a movable internal component of the building. The picture is folded into several sections, and the viewer's line of sight must go around the joints. Therefore, characters are often deliberately arranged in conspicuous places on each screen.
+When looking at this set of screens, first look for creases: count how many times the screen is cut, and then see if the characters avoid the seams. Half of the design sense of the screen is hidden in the arrangement that “doesn’t let you see it at a glance”.

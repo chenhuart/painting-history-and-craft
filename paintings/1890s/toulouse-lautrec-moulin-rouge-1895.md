@@ -49,15 +49,22 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 后印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg/1280px-Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg/1280px-Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/1/10/Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 洛特雷克 1892–1895 年的油画，123 × 141 厘米，芝加哥艺术博物馆藏。舞厅里一群人围桌而坐，右侧高个女人戴着帽子，远处舞池被一道斜栏切开；灯光把脸压成绿、黄、粉三块。
-description_en: Toulouse-Lautrec's 1892–95 oil, 123 × 141 cm, Art Institute of Chicago. A group sits around a table, a tall woman in a hat stands at the right, the dance floor is cut by a diagonal rail, and the gaslight presses faces into green, yellow and pink.
+description_en: 'The light is green and so is the face. Lautrec painted nightlife as a row of seated people: everyone is present,
+  everyone is distracted.
+
+  Oil on canvas by Lautrec, 1892-1895, 123 × 141 cm, entitled "At the Moulin Rouge", Art Institute of Chicago, public domain.
+  A group of people were sitting around a table in the ballroom. The tall woman on the right was wearing a hat. The dance
+  floor in the distance was cut by a diagonal railing; the lights made her face appear green, yellow and pink.
+
+  Lautrec was a chronicler of Parisian nightlife, and the Moulin Rouge and ballrooms were the places he painted'
 evidence:
   claim: 1892–95，At the Moulin Rouge，亨利·德·图卢兹-洛特雷克，芝加哥艺术博物馆；馆藏 API 与共享资源文件页核对。
   basis: 馆藏 API（题名、年代、尺寸、编号）与共享资源文件页（许可、图像）
@@ -75,15 +82,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  洛特雷克 1892 至 1895 年的油画，123 × 141 厘米，题为《在红磨坊》，芝加哥艺术博物馆藏，属公有领域。舞厅里一群人围桌而坐，右侧高个女人戴着帽子，远处舞池被一道斜栏切开；灯光把脸压成绿、黄、粉三块。
-  
+note: '洛特雷克 1892 至 1895 年的油画，123 × 141 厘米，题为《在红磨坊》，芝加哥艺术博物馆藏，属公有领域。舞厅里一群人围桌而坐，右侧高个女人戴着帽子，远处舞池被一道斜栏切开；灯光把脸压成绿、黄、粉三块。
+
+
   洛特雷克是巴黎夜生活的记录者，红磨坊与舞厅是他最常画的场所。他把夜生活画成一排坐着的人：每个人都在场，每个人都在走神；灯是绿的，脸也是绿的，夜总会的照明本身成了画面的主角。
-  
+
+
   看这张画先找色块：绿、黄、粉在每张脸上平涂，没有过渡；再看斜栏：一道栏杆把舞池切开，前景的人与远处的舞池被分成两个世界。洛特雷克用海报式的平涂与剪影，把社交场画成解剖图。
-  
-  在“城市与日常”的夜生活线索里，这张画不评判任何人：舞客、歌女与侍应生都被同等地画进光的波长里，这是洛特雷克对现代都市最诚实的观察。
+
+
+  在“城市与日常”的夜生活线索里，这张画不评判任何人：舞客、歌女与侍应生都被同等地画进光的波长里，这是洛特雷克对现代都市最诚实的观察。'
 image_sha256: 327d35e10661edcda627946f8167aef684d8306bdb98423c48a41b76363b3e84
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：在红磨坊，亨利·德·图卢兹-洛特雷克
+- 年代/地区：1892–95，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: At the Moulin Rouge — Henri de Toulouse-Lautrec'
+- 'Date/region: 1892–95 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg
+- title: License / rights reference
+  url: https://www.artic.edu/artworks/61128
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《在红磨坊》（亨利·德·图卢兹-洛特雷克，1892–95）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: At the Moulin Rouge (Henri de Toulouse-Lautrec, 1892–95) adds a Oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1892–95, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 灯是绿的，脸也是绿的。洛特雷克把夜生活画成一排坐着的人：每个人都在场，每个人都在走神。
@@ -95,3 +132,11 @@ image_sha256: 327d35e10661edcda627946f8167aef684d8306bdb98423c48a41b76363b3e84
 看这张画先找色块：绿、黄、粉在每张脸上平涂，没有过渡；再看斜栏：一道栏杆把舞池切开，前景的人与远处的舞池被分成两个世界。洛特雷克用海报式的平涂与剪影，把社交场画成解剖图。
 
 在“城市与日常”的夜生活线索里，这张画不评判任何人：舞客、歌女与侍应生都被同等地画进光的波长里，这是洛特雷克对现代都市最诚实的观察。
+
+## English
+
+The light is green and so is the face. Lautrec painted nightlife as a row of seated people: everyone is present, everyone is distracted.
+Oil on canvas by Lautrec, 1892-1895, 123 × 141 cm, entitled "At the Moulin Rouge", Art Institute of Chicago, public domain. A group of people were sitting around a table in the ballroom. The tall woman on the right was wearing a hat. The dance floor in the distance was cut by a diagonal railing; the lights made her face appear green, yellow and pink.
+Lautrec was a chronicler of Parisian nightlife, and the Moulin Rouge and ballrooms were the places he painted most often. He painted nightlife as a row of people sitting: everyone is present, everyone is distracted; the lights are green, the faces are green, and the lighting of the nightclub itself becomes the protagonist of the picture.
+When looking at this painting, first look for the color blocks: green, yellow, and pink are painted flatly on each face without transition; then look at the diagonal railing: a railing cuts the dance floor, and the people in the foreground and the dance floor in the distance are divided into two worlds. Lautrec used poster-style flat paintings and silhouettes to paint the social scene into an anatomy.
+In the nightlife clue of "city and daily life", this painting does not judge anyone: dancers, showgirls and waiters are all painted equally within the wavelength of light. This is Lautrec's most honest observation of modern cities.

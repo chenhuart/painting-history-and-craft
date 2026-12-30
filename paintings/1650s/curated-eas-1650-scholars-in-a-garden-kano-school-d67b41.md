@@ -144,6 +144,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unidentified Kanō school artist
+  date_original: early 17 th century date QS:P,+1650-00-00T00:00:00Z/7,P4241,Q40719727
+  source_year: 1650
+  license: CC0
+  object_name: '''Scholars in a Garden'', Kano school, early 17th century, Cincinnati Art Museum'
+  description: Scholars in a Garden , Kanō school six-fold screen, Momoyama period, early 17th century, ink, color and gold
+    on paper, Cincinnati Art Museum
 ---
 
 ## 中文

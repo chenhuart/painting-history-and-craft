@@ -95,12 +95,44 @@ note: '安德斯·佐恩约 1900 年的版画，题为 Billy Mason（比利·梅
 
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，佐恩的肖像版画把普通人画得有尊严：不美化，也不贬低，只是一次认真的观看。佐恩的铜版与石版技术当时属欧洲一流，他的线能在黑白之间留出呼吸的空隙。'
 description_zh: 本页是一件收录于大洋洲图像序列的版画文献《比利·梅森》，作者或署名为Anders Zorn，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Anders Zorn, Billy Mason belongs to the visual tradition of Oceania and is rendered
-  in print. It can be read as a selected themes image within Realism: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为大洋洲序列补充一件版画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Billy Mason (Anders Zorn, 1900) serves as a print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Anders Zorn''s circa 1900 engraving, entitled Billy Mason, falls within the realist tradition, is undocumented,
+  and the image is in the public domain.
+
+  Zorn was a Swedish painter and printmaker, known for his portraits, nudes and landscape prints, with copperplate and lithograph
+  being his main media. The lines of his prints are smooth and rhythmic, and the characters often have a Nordic silence.
+
+  When looking at this kind of prints, first look for lines: Zorn uses the density of lines to express light and shade. The
+  bright parts of the face are almost not lined up, and the dark parts are superimp'
+why_here_zh: 《比利·梅森》（Anders Zorn，1900）为大洋洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Billy Mason (Anders Zorn, 1900) adds a 版画 sample to the 大洋洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：比利·梅森，Anders Zorn
+- 年代/地区：1900，大洋洲
+- 媒介/来源：版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Billy Mason — Anders Zorn'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Billy_Mason_1900_-_Museum_of_New_Zealand_1971-0012-48.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- hodges-tahiti-war-galleys-1776
+- webber-death-captain-cook-1790
+- webber-queen-charlotte-sound-1790
+purpose_en: Adds a 版画 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件版画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
@@ -115,6 +147,7 @@ why_here_en: In the Oceania sequence, Billy Mason (Anders Zorn, 1900) serves as 
 
 ## English
 
-Created around 1900 by Anders Zorn, Billy Mason belongs to the visual tradition of Oceania and is rendered in print. It can be read as a selected themes image within Realism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Oceania sequence, Billy Mason (Anders Zorn, 1900) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Anders Zorn's circa 1900 engraving, entitled Billy Mason, falls within the realist tradition, is undocumented, and the image is in the public domain.
+Zorn was a Swedish painter and printmaker, known for his portraits, nudes and landscape prints, with copperplate and lithograph being his main media. The lines of his prints are smooth and rhythmic, and the characters often have a Nordic silence.
+When looking at this kind of prints, first look for lines: Zorn uses the density of lines to express light and shade. The bright parts of the face are almost not lined up, and the dark parts are superimposed layer by layer. Then look at the posture of the characters: usually they are standing still, and the position of the hands determines the rhythm of the entire painting.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. In the tradition of realism, Zorn's portrait prints depict ordinary people with dignity: not beautifying, not demeaning, just a serious look. Zorn's copperplate and lithography techniques were among the best in Europe at the time, and his lines could leave a breathing space between black and white.

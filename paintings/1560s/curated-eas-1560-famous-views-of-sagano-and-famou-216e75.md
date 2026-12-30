@@ -146,6 +146,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Kanō Eitoku
+  date_original: late 1560s
+  source_year: 1560
+  license: Public domain
+  object_name: '''Famous Views of Sagano'' and ''Famous Views of Uji'', pair of four-panel screens by Kano Eitoku'
+  description: \ Famous Views of Sagano (top) and Famous Views of Uji (bottom), pair of four-panel screens by Kanō Eitoku,
+    late 1560s
 ---
 
 ## 中文

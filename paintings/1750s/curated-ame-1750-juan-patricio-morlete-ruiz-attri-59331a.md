@@ -154,6 +154,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Juan Patricio Morlete Ruiz (attributed to) (1713 - 1772) – painter (Mexican) Details on Google Art Project
+  date_original: 18 th century date QS:P571,+1750-00-00T00:00:00Z/7
+  source_year: 1750
+  license: Public domain
+  object_name: Casta Painting (From Spaniard and Morisca, Albino) title QS:P1476,en:"Casta Painting (From Spaniard and Morisca,
+    Albino)" label QS:Len,"Casta Painting (From Spa
+  description: ''
 ---
 
 ## 中文

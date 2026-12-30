@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: e6b9722da1f2efa05133e88e543bd85e20f19288b8234f8af33a0bfbd8bc8ac5
 image_processing: long-edge-1600-q82
 image_alt_zh: 释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀，绢本设色，c. 900
-image_alt_en: 'Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra, Hanging scroll; ink and color on silk, c. 900'
+image_alt_en: 'Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra, Hanging scroll; ink and color on silk, c.
+  900'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 普贤菩萨骑着一头六牙白象，文殊菩萨则端坐在狮子背上。
-description_en: Samantabhadra rides a six-tusked white elephant, while Manjusri is seated upon a lion.
-note: |-
-  一幅约作于九至十世纪的绢本设色佛像：释迦牟尼三尊——文殊菩萨与普贤菩萨侍奉佛陀；文殊端坐狮子背上，普贤骑六牙白象。画心94×61厘米，连同轴端整体179.5×87厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金购藏，以 CC0 开放。
-  
-  「一佛二菩萨」的华严三尊式配置，在唐宋佛教绘画里是经典图样：文殊以智慧辩才著称，坐骑狮子表威猛；普贤以行愿著称，坐骑白象表负重致远的实践。二者分侍释迦，等于把「解」与「行」同时呈给观者。九世纪正值唐武宗灭佛（845）之后，中原佛教艺术重心南移、绢素佛像兴盛，此类作品多由供养人发愿绘製。CC0 使全图可自由下载与引用。
-  
-  看这幅三尊像，先数坐骑——狮之威与象之忍，两位菩萨的性格都在畜身上；再看主尊与二侍的尺度关系，佛陀居中而略大，尊卑秩序以大小见之。
+description_en: 'A silk and color Buddha statue made around the 9th to 10th century: three statues of Sakyamuni - Manjushri
+  and Samantabhadra serving the Buddha; Manjushri sitting on the back of a lion, and Samantabhadra riding a six-tusked white
+  elephant. The center of the painting is 94 x 61 cm, and the entire axis together with the end is 179.5 x 87 cm. Record of
+  unnamed author. Now in the collection of the Cleveland Museum of Art. Acquired from the William H. Marlatt and Mrs. William
+  H. Marlatt Foundation. Open under CC0.
+
+  The "one Buddha and two Bodhisattvas" arrangement of three gorgeous statues is a clas'
+note: '一幅约作于九至十世纪的绢本设色佛像：释迦牟尼三尊——文殊菩萨与普贤菩萨侍奉佛陀；文殊端坐狮子背上，普贤骑六牙白象。画心94×61厘米，连同轴端整体179.5×87厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 William H.
+  Marlatt 夫妇基金购藏，以 CC0 开放。
+
+
+  「一佛二菩萨」的华严三尊式配置，在唐宋佛教绘画里是经典图样：文殊以智慧辩才著称，坐骑狮子表威猛；普贤以行愿著称，坐骑白象表负重致远的实践。二者分侍释迦，等于把「解」与「行」同时呈给观者。九世纪正值唐武宗灭佛（845）之后，中原佛教艺术重心南移、绢素佛像兴盛，此类作品多由供养人发愿绘製。CC0
+  使全图可自由下载与引用。
+
+
+  看这幅三尊像，先数坐骑——狮之威与象之忍，两位菩萨的性格都在畜身上；再看主尊与二侍的尺度关系，佛陀居中而略大，尊卑秩序以大小见之。'
 note_en: 'Samantabhadra rides a six-tusked white elephant, while Manjusri is seated upon a lion.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: 'c. 900，Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1149
   height: 1600
   sha256: cfcdf603aba653224ced20618667c90c397950ed46decfa454fc0c95f177f323
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀，作者不详（源站未著录）
+- 年代/地区：c. 900，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Shakyamuni Triad: Buddha Attended by Manjushri and — 作者不详（源站未著录）'
+- 'Date/region: c. 900 — 中国'
+- 'Medium/source: Hanging scroll; ink and c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1975.92
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀》（作者不详（源站未著录），c. 900）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (作者不详（源站未著录）, c. 900) adds a Hanging scroll;
+  ink and color  sample to the 中国 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Hanging scroll; ink and color on silk sample to the 中国 sequence, dated c. 900, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀，绢本设色，c. 900](https://pre19century.chenhua.net/paintings/850s/shakyamuni-triad-buddha-attended-by-manjushri-and-samantabhadr-850-c679b41e.jpg)
@@ -127,3 +169,9 @@ images:
 「一佛二菩萨」的华严三尊式配置，在唐宋佛教绘画里是经典图样：文殊以智慧辩才著称，坐骑狮子表威猛；普贤以行愿著称，坐骑白象表负重致远的实践。二者分侍释迦，等于把「解」与「行」同时呈给观者。九世纪正值唐武宗灭佛（845）之后，中原佛教艺术重心南移、绢素佛像兴盛，此类作品多由供养人发愿绘製。CC0 使全图可自由下载与引用。
 
 看这幅三尊像，先数坐骑——狮之威与象之忍，两位菩萨的性格都在畜身上；再看主尊与二侍的尺度关系，佛陀居中而略大，尊卑秩序以大小见之。
+
+## English
+
+A silk and color Buddha statue made around the 9th to 10th century: three statues of Sakyamuni - Manjushri and Samantabhadra serving the Buddha; Manjushri sitting on the back of a lion, and Samantabhadra riding a six-tusked white elephant. The center of the painting is 94 x 61 cm, and the entire axis together with the end is 179.5 x 87 cm. Record of unnamed author. Now in the collection of the Cleveland Museum of Art. Acquired from the William H. Marlatt and Mrs. William H. Marlatt Foundation. Open under CC0.
+The "one Buddha and two Bodhisattvas" arrangement of three gorgeous statues is a classic pattern in Buddhist paintings of the Tang and Song Dynasties: Manjusri is famous for his wisdom and eloquence, and his mount on a lion represents his might; Samantabhadra is famous for his vows, and his mount on a white elephant represents the practice of carrying heavy burdens and long distances. The two serve Sakyamuni separately, which is equivalent to presenting "explanation" and "action" to the viewer at the same time. In the ninth century, after Emperor Wuzong of the Tang Dynasty exterminated Buddhism (845), the center of Buddhist art in the Central Plains moved south, and silk Buddhist statues flourished. Most of these works were painted by donors. CC0 makes the entire image freely downloadable and referenceable.
+Looking at this three-figure statue, first count the mounts - the majesty of a lion and the endurance of an elephant. The characters of the two Bodhisattvas are in the animal bodies; then look at the scale relationship between the main statue and the two attendants. The Buddha is in the middle and slightly larger. The order of hierarchy is based on size.

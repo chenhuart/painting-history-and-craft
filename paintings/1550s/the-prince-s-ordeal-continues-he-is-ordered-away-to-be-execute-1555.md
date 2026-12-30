@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》
-title_en: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night'
-title_original: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night'
+title_en: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of
+  a Parrot): Eighth Night'
+title_original: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales
+  of a Parrot): Eighth Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 68ddd9d2572f16dc344d399654ce8327ff26008a6f1ce4e16a8070d37336f1ff
 image_processing: long-edge-1600-q82
 image_alt_zh: 王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560
-image_alt_en: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales
+  of a Parrot): Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +83,33 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 狡诈的女仆向登基的国王申诉，诬告年轻的王子侵犯了她。
-description_en: The deceptive handmaiden appeals her case to the enthroned king, falsely claiming that the young prince has assaulted her.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 16.4×11.1 厘米——本系列同类中偏大的一幅，整页 20×14.4 厘米。记录署名 Ghulam Ali——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 16.4 x 11.1 cm - one of the larger
+  of its kind in the series, full page 20 x 14.4 cm. Recorded attribution to Ghulam Ali, one of the painters of the "Parrot
+  Tale" album; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: The cunning maid complained to the enthroned king, falsely accusing the young prince of violating her. This
+  page belongs to Night Eight - the Prince''s ordeal continues as he is ordered to be executed for the fifth time. The repetition
+  of the'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 16.4×11.1 厘米——本系列同类中偏大的一幅，整页 20×14.4 厘米。记录署名 Ghulam Ali——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经
+  Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+
+
   源注著录：狡诈的女仆向登基的国王申诉，诬告年轻的王子侵犯了她。此页属第八夜——王子的磨难仍在继续，他被下令第五次去处决。情节的反复（第五次）靠画面人物的队列与姿态呈现：行刑的队伍、被告的王子、申诉的女仆各就其位。
-  
+
+
   读这开先数画面里的人数与队列：重复的处决令在画面里是重复的场景结构；再看王子的姿态——是辩解、顺从还是绝望，姿态决定情绪。
-  
-  第五次处决的反复是第八夜的叙事策略：同一命令的重复在画面里是同一场景结构的重复。细密画里这类「重复」靠人物队列与姿态的相似成立——行刑队伍、被告王子与申诉女仆各就其位，情节的循环就藏在结构的循环里。
-note_en: 'The deceptive handmaiden appeals her case to the enthroned king, falsely claiming that the young prince has assaulted her.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  第五次处决的反复是第八夜的叙事策略：同一命令的重复在画面里是同一场景结构的重复。细密画里这类「重复」靠人物队列与姿态的相似成立——行刑队伍、被告王子与申诉女仆各就其位，情节的循环就藏在结构的循环里。'
+note_en: 'The deceptive handmaiden appeals her case to the enthroned king, falsely claiming that the young prince has assaulted
+  her.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
-  claim: 'c. 1560，The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night，Ghulam ''Ali，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales
+    of a Parrot): Eighth Night，Ghulam ''Ali，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.66.a
   reference_url: https://clevelandart.org/art/1962.279.66.a
@@ -110,6 +125,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- faith
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八，Ghulam 'Ali
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The prince’s ordeal continues, he is ordered away  — Ghulam ''Ali'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.66.a
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》（Ghulam 'Ali，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The prince’s ordeal continues, he is ordered away to be executed for t (Ghulam 'Ali, c. 1560) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-prince-s-ordeal-continues-he-is-ordered-away-to-be-execute-1555-6555bcc4.jpg)
@@ -121,3 +167,10 @@ audit:
 读这开先数画面里的人数与队列：重复的处决令在画面里是重复的场景结构；再看王子的姿态——是辩解、顺从还是绝望，姿态决定情绪。
 
 第五次处决的反复是第八夜的叙事策略：同一命令的重复在画面里是同一场景结构的重复。细密画里这类「重复」靠人物队列与姿态的相似成立——行刑队伍、被告王子与申诉女仆各就其位，情节的循环就藏在结构的循环里。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 16.4 x 11.1 cm - one of the larger of its kind in the series, full page 20 x 14.4 cm. Recorded attribution to Ghulam Ali, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+Source Note: The cunning maid complained to the enthroned king, falsely accusing the young prince of violating her. This page belongs to Night Eight - the Prince's ordeal continues as he is ordered to be executed for the fifth time. The repetition of the plot (the fifth time) is presented by the formation and posture of the characters on the screen: the execution team, the accused prince, and the complaining maid are all in their places.
+When reading this, first count the number of people and queues in the picture: the repeated execution order is a repeated scene structure in the picture; then look at the prince's posture - whether it is justification, submission or despair, the posture determines the emotion.
+The repetition of the fifth execution is the narrative strategy of Eighth Night: the repetition of the same order is the repetition of the same scene structure in the picture. This kind of "repetition" in the miniature painting is established by the similarity of the formation and posture of the figures - the execution procession, the accused prince and the complaining maid are all in their places, and the cycle of the plot is hidden in the cycle of the structure.

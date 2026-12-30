@@ -80,17 +80,27 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 坎皮是北意大利著名画家家族的一员，他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。
-description_en: Part of a distinguished family of Northern northern Italian painters, Campi depicts his sitter with an unidealized face dominated by carefully observed wrinkles.
-note: |-
-  一幅十五世纪中叶的木板油画：《老人肖像》。画心 92.4×63.5 厘米（含框 120.7×91.4 厘米），记录署名朱利奥·坎皮（Giulio Campi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1525 并存，此处以源注为准。
-  
+description_en: 'An oil on wood panel from the mid-fifteenth century: Portrait of an Old Man. Center 92.4 × 63.5 cm (frame
+  120.7 × 91.4 cm), signed Giulio Campi, now in the collection of the Cleveland Museum of Art, acquired through the Holden
+  Collection, open to CC0. The record year field is marked mid-1500s, which coexists with the year description 1525. The source
+  note shall prevail here.
+
+  Source Note: Campi is a member of a famous family of painters in Northern Italy - the Campi family in Cremona has been engaged
+  in painting for several generations; the faces of his portrait subjects are not perfect and are'
+note: '一幅十五世纪中叶的木板油画：《老人肖像》。画心 92.4×63.5 厘米（含框 120.7×91.4 厘米），记录署名朱利奥·坎皮（Giulio Campi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。记录年代字段标
+  mid-1500s，与 year 著录 1525 并存，此处以源注为准。
+
+
   源注著录：坎皮是北意大利著名画家家族的一员——克里蒙纳的坎皮家族数代以绘画为业；他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。这类「不完美」的肖像在文艺复兴中晚期是一种诚实的姿态：老年、皱纹、皮肤松弛被如实记录，肖像的功能从「美化」转向「见证」。坎皮兼有威尼斯画派的色调与伦巴第的细部刻画。
-  
-  看这幅画先看皱纹的画法：每一条沟壑都是一笔一笔画上去的观察，不是一层阴影抹过去；再看眼睛——老年人的眼窝与光泽，坎皮画得比谁都耐心。
-note_en: 'Part of a distinguished family of Northern northern Italian painters, Campi depicts his sitter with an unidealized face dominated by carefully observed wrinkles.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅画先看皱纹的画法：每一条沟壑都是一笔一笔画上去的观察，不是一层阴影抹过去；再看眼睛——老年人的眼窝与光泽，坎皮画得比谁都耐心。'
+note_en: 'Part of a distinguished family of Northern northern Italian painters, Campi depicts his sitter with an unidealized
+  face dominated by carefully observed wrinkles.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: mid-1500s，Portrait of an Old Man，Giulio Campi，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1224
   height: 1600
   sha256: 06b1d3fe0d7eccbc2ade9ab52668688dd0fa29bd3ca6522ce96dfa3957bc45df
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：老人肖像，Giulio Campi
+- 年代/地区：mid-1500s，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of an Old Man — Giulio Campi'
+- 'Date/region: mid-1500s — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.794
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《老人肖像》（Giulio Campi，mid-1500s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of an Old Man (Giulio Campi, mid-1500s) adds a oil on wood sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated mid-1500s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为mid-1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![老人肖像，木板油画，mid-1500s](https://pre19century.chenhua.net/paintings/1520s/portrait-of-an-old-man-1525-21888776.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录：坎皮是北意大利著名画家家族的一员——克里蒙纳的坎皮家族数代以绘画为业；他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。这类「不完美」的肖像在文艺复兴中晚期是一种诚实的姿态：老年、皱纹、皮肤松弛被如实记录，肖像的功能从「美化」转向「见证」。坎皮兼有威尼斯画派的色调与伦巴第的细部刻画。
 
 看这幅画先看皱纹的画法：每一条沟壑都是一笔一笔画上去的观察，不是一层阴影抹过去；再看眼睛——老年人的眼窝与光泽，坎皮画得比谁都耐心。
+
+## English
+
+An oil on wood panel from the mid-fifteenth century: Portrait of an Old Man. Center 92.4 × 63.5 cm (frame 120.7 × 91.4 cm), signed Giulio Campi, now in the collection of the Cleveland Museum of Art, acquired through the Holden Collection, open to CC0. The record year field is marked mid-1500s, which coexists with the year description 1525. The source note shall prevail here.
+Source Note: Campi is a member of a famous family of painters in Northern Italy - the Campi family in Cremona has been engaged in painting for several generations; the faces of his portrait subjects are not perfect and are dominated by carefully observed wrinkles. This kind of "imperfect" portrait was an honest gesture in the middle and late Renaissance: old age, wrinkles, and sagging skin were truthfully recorded, and the function of the portrait shifted from "beautifying" to "witnessing." Campi combines Venetian tones with Lombard detail.
+When looking at this painting, first look at the way the wrinkles are painted: each ravine is an observation drawn one by one, not a layer of shadow. Then look at the eyes - the eye sockets and luster of the elderly. Campi painted it more patiently than anyone else.

@@ -80,19 +80,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在这幅作品中，右侧屏风后方一棵大松树下盛开着白色山茶花，左侧屏风上则有蓝色牵牛花攀附在竹子上。
-description_en: White camellias bloom behind a large pine in the right screen and blue morning glories creep through bamboo in the left screen of this composition.
-note: |-
-  一幅约 1600 年的纸本设色六曲屏风一对：《冬夏花卉》，通幅 174×376 厘米。记录署名海北友松——桃山时代障屏画大家；现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
+description_en: 'A pair of six-curved screens with color on paper, "Winter and Summer Flowers", circa 1600, measuring 174
+  x 376 cm. Recorded and signed by Umatsu Tomatsu, a master of barrier painting in the Momoyama era; now in the collection
+  of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and open under CC0.
+
+  Note from the source: In this work, white camellias bloom under a large pine tree behind the screen on the right, and blue
+  morning glories cling to bamboo on the screen on the left. Winter and summer flowers are composed with seasonal contrasts:
+  camellia and pine corresp'
+note: '一幅约 1600 年的纸本设色六曲屏风一对：《冬夏花卉》，通幅 174×376 厘米。记录署名海北友松——桃山时代障屏画大家；现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
+
+
   源注著录：在这幅作品中，右侧屏风后方一棵大松树下盛开着白色山茶花，左侧屏风上则有蓝色牵牛花攀附在竹子上。冬夏花卉以季节对比构图：山茶与松对应冬，牵牛与竹对应夏，两屏相合即是四季的循环。桃山时代的障屏画以金底与设色著称，花卉题材在屏风上的呈现尤为华丽。
-  
+
+
   看这对屏风先找左右对比：山茶与牵牛分居两屏，季节在画面上对话。再看金底——花卉浮在金地上，桃山障屏画的标志。
-  
-  读这对屏风先找山茶与牵牛的呼应：一白一蓝，一冬一夏；再看金地上的花影——桃山障屏画的华丽，就藏在这层光影里。
-note_en: 'White camellias bloom behind a large pine in the right screen and blue morning glories creep through bamboo in the left screen of this composition.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  读这对屏风先找山茶与牵牛的呼应：一白一蓝，一冬一夏；再看金地上的花影——桃山障屏画的华丽，就藏在这层光影里。'
+note_en: 'White camellias bloom behind a large pine in the right screen and blue morning glories creep through bamboo in the
+  left screen of this composition.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: c. 1600，Winter and Summer Flowers，海北友松，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -110,6 +120,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- baroque-global
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：冬夏花卉，海北友松
+- 年代/地区：c. 1600，东亚
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Winter and Summer Flowers — Kaihō Yūshō'
+- 'Date/region: c. 1600 — 东亚'
+- 'Medium/source: Pair of six-panel folding — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1987.40
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《冬夏花卉》（海北友松，c. 1600）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Winter and Summer Flowers (Kaihō Yūshō, c. 1600) adds a Pair of six-panel folding scre sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Pair of six-panel folding screens; ink, color, and gold on paper sample to the 东亚 sequence, dated c. 1600,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为c. 1600，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![冬夏花卉，纸本设色，c. 1600](https://pre19century.chenhua.net/paintings/1590s/winter-and-summer-flowers-1595-82711c5b.jpg)
@@ -121,3 +162,10 @@ audit:
 看这对屏风先找左右对比：山茶与牵牛分居两屏，季节在画面上对话。再看金底——花卉浮在金地上，桃山障屏画的标志。
 
 读这对屏风先找山茶与牵牛的呼应：一白一蓝，一冬一夏；再看金地上的花影——桃山障屏画的华丽，就藏在这层光影里。
+
+## English
+
+A pair of six-curved screens with color on paper, "Winter and Summer Flowers", circa 1600, measuring 174 x 376 cm. Recorded and signed by Umatsu Tomatsu, a master of barrier painting in the Momoyama era; now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and open under CC0.
+Note from the source: In this work, white camellias bloom under a large pine tree behind the screen on the right, and blue morning glories cling to bamboo on the screen on the left. Winter and summer flowers are composed with seasonal contrasts: camellia and pine correspond to winter, morning glory and bamboo correspond to summer. The combination of the two screens represents the cycle of the four seasons. The screen paintings of the Momoyama period are famous for their gold background and coloring, and the presentation of flower themes on the screens is particularly gorgeous.
+When looking at this pair of screens, first compare the left and right: camellia and morning glory are separated on two screens, and the seasons have a dialogue on the screen. Look at the gold background again - flowers are floating on the gold ground, a symbol of the Peach Mountain Barrier Painting.
+When reading this pair of screens, first look for the echo between camellia and morning glory: one white and one blue, one winter and one summer; then look at the shadows of flowers on the golden ground - the gorgeousness of the Peach Mountain barrier painting is hidden in this layer of light and shadow.

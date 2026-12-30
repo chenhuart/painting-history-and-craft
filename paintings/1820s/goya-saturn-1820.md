@@ -85,12 +85,43 @@ note: '一幅1819–1823年间的油画：《农神吞噬其子》——罗马�
 
   看这幅画先看那只举到画面外的手：它几乎要伸出画框——黑暗里的暴力需要一个出口；再看父亲的眼睛，白多黑少，疯与醒的界线就画在那里。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（壁画转布面）文献《农神吞噬其子》，作者或署名为弗朗西斯科·戈雅，年代著录为1819–1823。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1820 by the attributed maker, 农神吞噬其子 belongs to the visual tradition of Europe and is rendered
-  in painting. It can be read as a selected themes image within Romanticism: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画（壁画转布面）样本，年代著录为1819–1823，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 农神吞噬其子 (the attributed maker, 1820) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from 1819 to 1823: "Saturn Devouring His Son" - the Roman god of agriculture, Saturn, bites
+  his son''s head, the whites of his eyes roll up, and his limbs struggle in the darkness. Recorded and signed by Francisco
+  Goya - who at this time had entered the period of black painting he created in the "House of Pleasure" on the outskirts
+  of Madrid - is now in the Prado Museum in Madrid. It was transferred to canvas around 1820. The frame is 143.5 × 81.4 cm.
+  It is in the public domain.
+
+  Saturn was the Roman version of Cronus in Greek mythology: he swallowed newborn children to prevent h'
+why_here_zh: 《农神吞噬其子》（弗朗西斯科·戈雅，1819–1823）为欧洲序列提供一件油画（壁画转布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 农神吞噬其子 (弗朗西斯科·戈雅, 1819–1823) adds a 油画（壁画转布面） sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：农神吞噬其子，弗朗西斯科·戈雅
+- 年代/地区：1819–1823，欧洲
+- 媒介/来源：油画（壁画转布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 农神吞噬其子 — 弗朗西斯科·戈雅'
+- 'Date/region: 1819–1823 — 欧洲'
+- 'Medium/source: 油画（壁画转布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（壁画转布面） sample to the 欧洲 sequence, dated 1819–1823, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（壁画转布面）样本，年代著录为1819–1823，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《农神吞噬其子》](https://paint19c.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 农神吞噬其子 (the attributed maker, 1
 
 ## English
 
-Created around 1820 by the attributed maker, 农神吞噬其子 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Romanticism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 农神吞噬其子 (the attributed maker, 1820) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from 1819 to 1823: "Saturn Devouring His Son" - the Roman god of agriculture, Saturn, bites his son's head, the whites of his eyes roll up, and his limbs struggle in the darkness. Recorded and signed by Francisco Goya - who at this time had entered the period of black painting he created in the "House of Pleasure" on the outskirts of Madrid - is now in the Prado Museum in Madrid. It was transferred to canvas around 1820. The frame is 143.5 × 81.4 cm. It is in the public domain.
+Saturn was the Roman version of Cronus in Greek mythology: he swallowed newborn children to prevent him from being overthrown by his children. Goya became deaf in his later years and became disillusioned with the political situation. He painted these black paintings directly on the exterior walls of his house. The brushstrokes are rough and the background is burnt. They are called the beginning of irrational modernity. This painting was transferred from the wall to canvas in the 1820s, and then entered the collection and circulation.
+When looking at this painting, first look at the hand raised outside the frame: it almost extends out of the frame - the violence in the darkness needs an outlet; then look at the father's eyes, more white than black, the line between madness and wakefulness is drawn there.

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 2le2im-bdc
+  date_original: '2022-02-17 14:04:10'
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Berthe Morisot Portrait Jeanne Pontillon
+  description: photographie prise dans l'exposition du Musée d'art et d'histoire de Genève en 2022
 ---
 
 ## 中文

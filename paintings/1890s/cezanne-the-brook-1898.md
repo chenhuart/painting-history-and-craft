@@ -92,12 +92,44 @@ note: '一幅约 1895 至 1900 年间的油画，题为《溪流》，塞尚作�
 
   这张画的著录尺寸依馆藏记录。在塞尚的晚年探索里，溪流证明了他真正关心的不是水，而是“看”本身：当一切对象都被译成色块，风景反而获得了绘画自己的秩序。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《溪流》，作者或署名为保罗·塞尚，年代著录为c. 1895–1900。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Brook by Paul Cezanne (c. 1898) is a oil painting work in the Post-Impressionism tradition of Europe.
-  The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how
-  the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1895–1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Brook (Paul Cezanne, 1898) serves as a oil painting example of landscape imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Cézanne treated streams, rocks and trees into the same set of brushstrokes; the water was not a reflection,
+  but another set of slanted blocks of color.
+
+  An oil painting titled "Stream" by Cézanne, circa 1895-1900, in the collection of the Cleveland Museum of Art, open under
+  CC0. The picture is of a valley in the Provence countryside: water, rocks and trees are treated with the same set of brushstrokes.
+  The water is not a reflection, but another set of sloping color blocks.
+
+  In his later years, Cézanne repeatedly returned to the waters and rock walls near Provence, and streams were his old subjec'
+why_here_zh: 《溪流》（保罗·塞尚，c. 1895–1900）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Brook (Paul Cezanne, c. 1895–1900) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：溪流，保罗·塞尚
+- 年代/地区：c. 1895–1900，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: The Brook — Paul Cezanne'
+- 'Date/region: c. 1895–1900 — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1958.20
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1895–1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1895–1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 塞尚把溪流、岩石和树处理成同一套笔触；水不是倒影，而是另一组倾斜的色块。
@@ -112,6 +144,8 @@ why_here_en: In the Europe sequence, The Brook (Paul Cezanne, 1898) serves as a 
 
 ## English
 
-The Brook by Paul Cezanne (c. 1898) is a oil painting work in the Post-Impressionism tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, The Brook (Paul Cezanne, 1898) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Cézanne treated streams, rocks and trees into the same set of brushstrokes; the water was not a reflection, but another set of slanted blocks of color.
+An oil painting titled "Stream" by Cézanne, circa 1895-1900, in the collection of the Cleveland Museum of Art, open under CC0. The picture is of a valley in the Provence countryside: water, rocks and trees are treated with the same set of brushstrokes. The water is not a reflection, but another set of sloping color blocks.
+In his later years, Cézanne repeatedly returned to the waters and rock walls near Provence, and streams were his old subject. He does not paint landscape postcards, but disassembles landscapes into juxtaposed color surfaces: short diagonal strokes on the water surface, flat painted blocks on the rock walls, and stacked dots on the tree crowns. The three share a rhythm.
+When looking at this painting, first look for the direction: the diagonal lines of the water and the horizontal lines of the shore interlock with each other to form a slanted net; then look for the edges: there are no clear outlines between trees and sky, rocks and water, and the boundaries are separated by the temperature difference of color. There is no real white space in the entire painting, and the colors squeeze into each other.
+The recorded dimensions of this painting are based on the museum's records. In Cézanne's exploration in his later years, the stream proved that what he really cared about was not water, but "seeing" itself: when all objects were translated into color blocks, the landscape gained its own order in painting.

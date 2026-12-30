@@ -80,17 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画充满了写实的细节，例如骑手们努力让马和骡子保持不动，还有一只小狗在梁上撒尿。
-description_en: This painting is filled with naturalistic details such as the riders who struggle to keep their horses and mules still and a small dog who urinates on a beam.
-note: |-
-  一幅十六世纪的巨幅油画：东方三博士朝拜圣婴的场面。画心 134.5×217 厘米——超过两米一的宽度，意味着这是为大厅或教堂场景绘制的祭坛画级作品。记录署名提香（工作室）：威尼斯画室传统里，大师定调、学徒分工是常态，工作室署名并非贬义——油画媒介让大幅作品的重写与调整成为可能。现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，CC0 开放。
-  
+description_en: 'A large oil painting from the 16th century: the scene of the three wise men worshiping the Holy Child. Centerpiece
+  134.5 x 217 cm – a width of over two metres, meaning this was an altarpiece-quality work painted for a hall or church scene.
+  Record signature Titian (studio): In the tradition of Venetian studios, it is normal for the master to set the tone and
+  the division of labor between apprentices. Studio signature is not derogatory - the medium of oil painting makes it possible
+  to rewrite and adjust large-scale works. Now in the collection of the Cleveland Museum of Art, acquired through the'
+note: '一幅十六世纪的巨幅油画：东方三博士朝拜圣婴的场面。画心 134.5×217 厘米——超过两米一的宽度，意味着这是为大厅或教堂场景绘制的祭坛画级作品。记录署名提香（工作室）：威尼斯画室传统里，大师定调、学徒分工是常态，工作室署名并非贬义——油画媒介让大幅作品的重写与调整成为可能。现藏克利夫兰艺术博物馆，经
+  William H. Marlatt 夫妇基金入藏，CC0 开放。
+
+
   源注著录了满幅的写实细节：骑手们费力按住躁动的马与骡，房梁上还有一只小狗在撒尿。题材是神圣的，笔法却是世俗的——朝拜被画成一场拥挤、混乱、充满等待的人间事件，这正是威尼斯画派与北方细笔传统不同的地方：真实感优先于仪式感。
-  
-  看这幅画顺着马群走：视线先被躁动的牲口拽回人间，再被朝拜的方向带回去——一推一拉之间，画的空间就被撑开了。
-note_en: 'This painting is filled with naturalistic details such as the riders who struggle to keep their horses and mules still and a small dog who urinates on a beam.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画顺着马群走：视线先被躁动的牲口拽回人间，再被朝拜的方向带回去——一推一拉之间，画的空间就被撑开了。'
+note_en: 'This painting is filled with naturalistic details such as the riders who struggle to keep their horses and mules
+  still and a small dog who urinates on a beam.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1500s，Adoration of the Magi，Titian、Workshop，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +116,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- body
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：博士来朝，Titian、Workshop
+- 年代/地区：1500s，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Adoration of the Magi — Titian、Workshop'
+- 'Date/region: 1500s — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1957.150
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《博士来朝》（Titian、Workshop，1500s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Adoration of the Magi (Titian、Workshop, 1500s) adds a oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1500s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![博士来朝，油画，1500s](https://pre19century.chenhua.net/paintings/1500s/adoration-of-the-magi-1500-25fc3c56.jpg)
@@ -117,3 +155,9 @@ audit:
 源注著录了满幅的写实细节：骑手们费力按住躁动的马与骡，房梁上还有一只小狗在撒尿。题材是神圣的，笔法却是世俗的——朝拜被画成一场拥挤、混乱、充满等待的人间事件，这正是威尼斯画派与北方细笔传统不同的地方：真实感优先于仪式感。
 
 看这幅画顺着马群走：视线先被躁动的牲口拽回人间，再被朝拜的方向带回去——一推一拉之间，画的空间就被撑开了。
+
+## English
+
+A large oil painting from the 16th century: the scene of the three wise men worshiping the Holy Child. Centerpiece 134.5 x 217 cm – a width of over two metres, meaning this was an altarpiece-quality work painted for a hall or church scene. Record signature Titian (studio): In the tradition of Venetian studios, it is normal for the master to set the tone and the division of labor between apprentices. Studio signature is not derogatory - the medium of oil painting makes it possible to rewrite and adjust large-scale works. Now in the collection of the Cleveland Museum of Art, acquired through the William H. Marlatt and Mrs. William H. Marlatt Foundation, open to CC0.
+The source notes are full of realistic details: the riders struggled to hold down the restless horses and mules, and a puppy was peeing on the rafters. The subject matter is sacred, but the brushwork is secular - the pilgrimage is painted as a crowded, chaotic, and waiting human event. This is where the Venetian School differs from the northern fine-brush tradition: the sense of reality takes precedence over the sense of ritual.
+Look at this painting and follow the herd of horses: your eyes are first pulled back to the human world by the restless animals, and then taken back in the direction of worship - with a push and a pull, the space of the painting is stretched open.

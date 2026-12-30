@@ -140,6 +140,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: David from Colorado Springs, United States
+  date_original: 2007-04-28 13:53
+  source_year: 2007
+  license: CC BY 2.0
+  object_name: St Giles church Risby Suffolk (496877035)
+  description: Mediæval wall-painting in St Giles' parish church, Risby, Suffolk
 ---
 
 ## 中文

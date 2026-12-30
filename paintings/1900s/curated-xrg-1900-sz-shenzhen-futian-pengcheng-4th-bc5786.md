@@ -149,6 +149,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: BUOSHALM MTEWO
+  date_original: '2026-11-12 15:06:00'
+  source_year: 2026
+  license: CC0
+  object_name: SZ 深圳 Shenzhen 福田 Futian 鹏程四路 Pengcheng 4th Road MOCAUP art exhibition 潘玉良 Pan Yuliang November 2026 N13P 05
+  description: SZ 深圳 Shenzhen 福田 Futian 鹏程四路 Pengcheng 4th Road MOCAUP art exhibition 潘玉良 Pan Yuliang in November 2026
 ---
 
 ## 中文

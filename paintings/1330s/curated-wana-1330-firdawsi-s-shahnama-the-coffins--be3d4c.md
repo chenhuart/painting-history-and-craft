@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: Circa 1330-1340
+  source_year: 1330
+  license: Public domain
+  object_name: Firdawsi's "Shahnama" - The Coffins of Rustam and Zavara
+  description: 'Firdawsi''s "Shahnama": The Coffins of Rustam and Zavara, from the "Great Mongol Shahnama". Ink, color, and
+    gold on paper. 59.1 x 40.2 cm. Tabriz, c. 1330-1340. Museum of Fine Arts, Boston 22.393'
 ---
 
 ## 中文

@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hiroshige II (1826-1869)
+  date_original: '1860'
+  source_year: 1860
+  license: Public domain
+  object_name: Hiroshige II - Kishu kumano iwatake tori - Shokoku meisho hyakkei
+  description: Kishū kumano iwatake tori (Iwatake mushroom gathering at Kumano in Kishu) from Hiroshige II's Shokoku meisho
+    hyakkei ("100 famous views of Japan" or "100 famous views of the provinces").
 ---
 
 ## 中文

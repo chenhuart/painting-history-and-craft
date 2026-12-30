@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Georges Seurat
+  date_original: '1889'
+  source_year: 1889
+  license: Public domain
+  object_name: The Can-Can title QS:P1476,en:"The Can-Can " label QS:Len,"The Can-Can " label QS:Lit,"Lo Chahut" label QS:Lfr,"Le
+    Chahut" label QS:Lde,"Le Chahut" label QS:Lpt
+  description: Can-can
 ---
 
 ## 中文

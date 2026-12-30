@@ -6,7 +6,8 @@ type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年�
 review_status: clean
 title: 《古诗为画册：书案旁侍童研墨图》
 title_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink'
-title_original: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink'
+title_original: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing
+  the Ink'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1745
 date_label: '1745'
@@ -34,8 +35,10 @@ creator_en: Hua Yan
 creator_status: named
 movement: 清代绘画
 movement_en: Qing painting
-dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
-dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
+dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5
+  3/16 in.)'
+dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x
+  5 3/16 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -71,7 +74,8 @@ image_repo: pre19century
 image_original_sha256: fc088a8ef08267b7f23f07d648b7eeb9e8b40782f3a9fd38c70767c2ca6a0816
 image_processing: long-edge-1600-q82
 image_alt_zh: 古诗为画册：书案旁侍童研墨图，纸本设色，1745
-image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink, Album leaf; ink and light color on paper, 1745'
+image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the
+  Ink, Album leaf; ink and light color on paper, 1745'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,18 +84,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 华岩是“扬州八怪”之一，他拒绝接受正统的绘画观念。
-description_en: Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected Orthodox ideas about painting.
-note: |-
-  一册1745年的中国纸本设色册页：《古诗为画册：书案旁侍童研墨图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，拒绝接受正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
+description_en: 'A 1745 Chinese album with color on paper: "Ancient Poetry as a Painting Album: A Waiter Studying the Ink
+  Drawing Next to the Book Desk". The center of each painting is 11.2 x 13.1 cm, and the closed pages are 15.4 x 18.5 cm.
+  Record signed by Hua Yan - Source Station Description: One of the Eight Eccentrics of Yangzhou, who refused to accept orthodox
+  concepts of painting; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
+
+  The scene of studying ink next to a book table is a mirror image of "calligraphy and painting itself" in literati paintings:
+  the scholar w'
+note: '一册1745年的中国纸本设色册页：《古诗为画册：书案旁侍童研墨图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，拒绝接受正统的绘画观念；克利夫兰艺术博物馆以 Perkins
+  纪念基金入藏，CC0 开放。
+
   书案旁研墨的场景是文人画里「书画本身」的镜像：士人执笔，侍童研墨，画画的动作被画成画面内容——画者在画自己如何作画，这一开因此具有自况意味。册页题材取自古诗意境，华喦以松秀的笔墨处理书斋小景，案头器物虽细而不板。画面细节以著录为准。
+
   看这开先找研墨的手与执笔的手：两只手的分工就是画面的叙事；再看案上笔砚的摆置——文房清供的位置，透露画者的趣味与身份想象。
-  补充：画面为书案旁侍童研墨的场景，文房器具与人物动作清晰；观看时先找案上文具，再看人物姿态的呼应。
+
+  补充：画面为书案旁侍童研墨的场景，文房器具与人物动作清晰；观看时先找案上文具，再看人物姿态的呼应。'
 note_en: 'Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected Orthodox ideas about painting.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: '1745，Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink，華喦，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: '1745，Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the
+    Ink，華喦，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1982.68.10
   reference_url: https://clevelandart.org/art/1982.68.10
@@ -111,12 +126,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-a-scholar--1745-c73f5d22-detail.jpg
   alt_zh: 古诗为画册：书案旁侍童研墨图，局部
-  alt_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink, detail'
+  alt_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink,
+    detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1600
   height: 1362
   sha256: c73f5d22b41681d07bf2af611d8d737674f2f7b90f02d402ffbff5b8f83f23fe
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：古诗为画册：书案旁侍童研墨图，華喦
+- 年代/地区：1745，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Album of Landscape Paintings Illustrating Old Poem — Hua Yan'
+- 'Date/region: 1745 — 中国'
+- 'Medium/source: Album leaf; ink and light — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.68.10
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《古诗为画册：书案旁侍童研墨图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Ta (Hua Yan, 1745) adds a Album leaf; ink
+  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![古诗为画册：书案旁侍童研墨图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-a-scholar--1745-b7282938.jpg)
@@ -127,3 +174,10 @@ images:
 
 看这开先找研墨的手与执笔的手：两只手的分工就是画面的叙事；再看案上笔砚的摆置——文房清供的位置，透露画者的趣味与身份想象。
 补充：画面为书案旁侍童研墨的场景，文房器具与人物动作清晰；观看时先找案上文具，再看人物姿态的呼应。
+
+## English
+
+A 1745 Chinese album with color on paper: "Ancient Poetry as a Painting Album: A Waiter Studying the Ink Drawing Next to the Book Desk". The center of each painting is 11.2 x 13.1 cm, and the closed pages are 15.4 x 18.5 cm. Record signed by Hua Yan - Source Station Description: One of the Eight Eccentrics of Yangzhou, who refused to accept orthodox concepts of painting; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
+The scene of studying ink next to a book table is a mirror image of "calligraphy and painting itself" in literati paintings: the scholar writes the pen, the servant studies the ink, and the action of painting is painted as the content of the picture - the painter is painting how he paints, so this opening has a self-proclaimed meaning. The theme of the album is taken from the artistic conception of ancient poetry. Hua Yan uses pine and graceful brushwork to depict the small scene of the study, and the desk utensils are thin but not rigid. Picture details are subject to description.
+Looking at this, first look for the hand that grinds ink and the hand that holds the pen: the division of labor between the two hands is the narrative of the picture; then look at the placement of the brush and inkstone on the table - the position of the study room, which reveals the artist's interest and identity imagination.
+Supplement: The picture shows a scene of a boy studying ink beside a bookcase. The stationery and the characters’ movements are clear. When viewing, first look for the stationery on the table, and then look at the response of the characters’ postures.

@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 2.0 uk；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jenny O'Donnell
+  date_original: Photographed in February 2010
+  source_year: 2010
+  license: CC BY-SA 2.0 uk
+  object_name: BLW Page from Kalpasutra (Book of Rituals)
+  description: Mahavira Plucks Out His Hair from Kalpasutra (Book of Rituals) Opaque watercolour, ink and gold on paper Western
+    India About 1450-1500 The Kalpasutra (Book of Rituals) is the most important canonical text in Jain literature for the
+    Svetamba
 ---
 
 ## 中文

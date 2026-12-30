@@ -113,12 +113,46 @@ note: '马克斯·贝克曼 1949 年的布面油画，89.4 × 142 厘米，题�
 
   在“人物与自我”的战后线索里，战后神话不是胜利叙事，而是控诉：贝克曼用神话的壳，装下战争与暴行的核。'
 description_zh: 本页是一件收录于欧洲图像序列的布面油画文献《珀耳修斯的最后一役》，作者或署名为马克斯·贝克曼，年代著录为1949。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Perseus's Last Duty (Max Beckmann, c. 1949) is a oil on canvas work from Europe, placed within regional visual
-  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
-  materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件布面油画样本，年代著录为1949，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Perseus's Last Duty (Max Beckmann, 1949) serves as a oil on canvas example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Beckmann rewrites the Perseus myth in the aftermath of World War II and the nuclear threat: the hero dresses
+  in women''s clothing, surrounded by carnage that does not exist in the myth, and victory is turned into an indictment.
+
+  In the "post-war" clue of "character and self", post-war myth is not a narrative of victory, but a dismantling of massacre,
+  violence and heroic images.
+
+  Max Beckmann’s 1949 oil on canvas, 89.4 × 142 cm, entitled The Last Battle of Perseus, Cleveland Museum of Art, donated
+  in exchange by Mrs. Henry White Cannon, open under CC0.
+
+  Beckmann rewrites the Perseus myth in the aft'
+why_here_zh: 《珀耳修斯的最后一役》（马克斯·贝克曼，1949）为欧洲序列提供一件布面油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Perseus's Last Duty (Max Beckmann, 1949) adds a oil on canvas sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：珀耳修斯的最后一役，马克斯·贝克曼
+- 年代/地区：1949，欧洲
+- 媒介/来源：布面油画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Perseus''s Last Duty — Max Beckmann'
+- 'Date/region: 1949 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/2013.7
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1949, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件布面油画样本，年代著录为1949，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -136,6 +170,9 @@ why_here_en: In the Europe sequence, Perseus's Last Duty (Max Beckmann, 1949) se
 
 ## English
 
-Perseus's Last Duty (Max Beckmann, c. 1949) is a oil on canvas work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Perseus's Last Duty (Max Beckmann, 1949) serves as a oil on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Beckmann rewrites the Perseus myth in the aftermath of World War II and the nuclear threat: the hero dresses in women's clothing, surrounded by carnage that does not exist in the myth, and victory is turned into an indictment.
+In the "post-war" clue of "character and self", post-war myth is not a narrative of victory, but a dismantling of massacre, violence and heroic images.
+Max Beckmann’s 1949 oil on canvas, 89.4 × 142 cm, entitled The Last Battle of Perseus, Cleveland Museum of Art, donated in exchange by Mrs. Henry White Cannon, open under CC0.
+Beckmann rewrites the Perseus myth in the aftermath of World War II and the nuclear threat: the hero dresses in women's clothing, surrounded by carnage that does not exist in the myth, and victory is turned into an indictment. Perseus is the hero in Greek mythology who slew the Gorgon Medusa. Beckmann painted him as a man wearing pink women's clothing and standing with a shield, with the slain girl lying beside him.
+When looking at this painting, first look for the center: the hero in women's clothing stands in the middle of the picture, his posture stiff, as if he is nailed; then look at the two sides: on the left is the murdered girl and her naked body, and on the right is Beckmann's own self-portrait. The whole portrait is like an arranged trial.
+In the postwar thread of "character and self", postwar myth is not a narrative of victory, but an accusation: Beckman uses the shell of myth to contain the core of war and atrocities.

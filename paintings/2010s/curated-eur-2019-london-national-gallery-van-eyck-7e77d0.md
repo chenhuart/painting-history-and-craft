@@ -146,6 +146,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example:
+    © Ad Meskens / Wikimedia Commons If you use '
+  date_original: '2019-09-22 10:40:30'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: London National gallery Van Eyck Arnolfini Marriage 03
+  description: Jan van Eycks Arnolfinihuwelijk in de National Gallery, Londen.
 ---
 
 ## 中文

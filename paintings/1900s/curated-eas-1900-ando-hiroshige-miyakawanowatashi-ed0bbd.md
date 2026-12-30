@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Utagawa Hiroshige
+  date_original: '2012-01-07 23:12:17'
+  source_year: 2012
+  license: Public domain
+  object_name: Ando hiroshige miyakawanowatashi
+  description: japanese ukiyoe
 ---
 
 ## 中文

@@ -114,14 +114,47 @@ note: '维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图�
 
   补充：牌面以铜版排线刻出维纳斯与沐浴场景，曲线的身体是画面最显眼的元素；观看时先找维纳斯的持物，再看丘比特与三美神的位置。'
 description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《维纳斯（金星），天球系列第43号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Venus (from the Tarocchi, series
-  A: Firmaments of the Universe, #43) uses engraving to address selected themes imagery in the visual culture of Europe. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.'
-why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Europe sequence, Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the
-  E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.'
+description_en: 'Venus bathes in a river, surrounded by Cupid and the Three Beauties; astronomical images bear both moral
+  and mythological interpretations.
+
+  In the "space" clue of "landscape and nature", Venus is written as a bathing goddess, and the planet is tied to love, nature
+  and mythology.
+
+  A pre-1467 etching: Venus, Celestial Sphere Series No. 43. Record Signed E Series Talocchi Master, now in the collection
+  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
+  museum''s collection.
+
+  Venus is the goddess of love and beauty in Roman mythology'
+why_here_zh: 《维纳斯（金星），天球系列第43号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the E-Series Tarocchi, before
+  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：维纳斯（金星），天球系列第43号，E 系列塔罗奇大师
+- 年代/地区：before 1467，欧洲
+- 媒介/来源：铜版画，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Venus (from the Tarocchi, series A: Firmaments of  — Master of the E-Series Tarocchi'
+- 'Date/region: before 1467 — 欧洲'
+- 'Medium/source: engraving — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1924.432.43
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
 
@@ -136,6 +169,9 @@ why_here_en: 'In the Europe sequence, Venus (from the Tarocchi, series A: Firmam
 
 ## English
 
-Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) uses engraving to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Venus bathes in a river, surrounded by Cupid and the Three Beauties; astronomical images bear both moral and mythological interpretations.
+In the "space" clue of "landscape and nature", Venus is written as a bathing goddess, and the planet is tied to love, nature and mythology.
+A pre-1467 etching: Venus, Celestial Sphere Series No. 43. Record Signed E Series Talocchi Master, now in the collection of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the museum's collection.
+Venus is the goddess of love and beauty in Roman mythology, corresponding to love, beauty and harmony; the Venus cards of the celestial sphere series often depict female gods and symbols (doves, shells or mirrors). In the visual culture of the Renaissance, Venus was simultaneously a mythical figure and an astrological symbol - her cards painted "beauty" as a cosmic order. The E-Series Talocchi Master's etchings made this set of images collectible as a set, and the cards thus became a microencyclopedia of visual culture.
+When looking at this card, first look for the female image and her holding object: the recognition of the Venus card lies in the "soft" elements - the curvy body and the docile animals. The lines of the etching make the skin and fabric appear at different line distances, which is the translation of texture by typography.
+Supplement: Venus and the bathing scene are engraved on the card surface with copper plate lines. The curved body is the most conspicuous element of the picture. When viewing, first look for Venus's holding object, and then look at the positions of Cupid and the Three Beauties.

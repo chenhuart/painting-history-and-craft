@@ -143,6 +143,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: Circa 1330
+  source_year: 1330
+  license: CC0
+  object_name: Iskandar and His Men Killing a Dragon in the Mountains
+  description: Iskandar and His Men Killing a Dragon in the Mountains, detached folio from the Great Mongol Shahnama. Iran,
+    c. 1330. 59.06 × 43.18 cm. The Keir Collection of Islamic Art, on loan to the Dallas Museum of Art K.1.2014.391 recto
+    (Keir catalog
 ---
 
 ## 中文

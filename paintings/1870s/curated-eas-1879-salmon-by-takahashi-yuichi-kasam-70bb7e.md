@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Takahashi Yuichi
+  date_original: between 1879 and 1880 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1879-00-00T00:00:00Z/9,P1326,+1880-00-00T00:00:00Z/9
+  source_year: 1879
+  license: Public domain
+  object_name: Salmon by Takahashi Yuichi (Kasama Nichido Museum of Art)
+  description: Salmon, by Takahashi Yuichi, Kasama Nichido Museum of Art, Kasama, Ibaraki, Japan
 ---
 
 ## 中文

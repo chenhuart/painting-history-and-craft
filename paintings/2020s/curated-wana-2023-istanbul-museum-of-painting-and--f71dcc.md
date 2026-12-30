@@ -149,6 +149,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dosseman
+  date_original: '2023-04-27 15:10:25'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Istanbul Museum of Painting and Sculpture, Dervish in the childrens tomb 1908, Osman Hamdi Bey 1842-1910 4424
+  description: The museum dedicated a large room to works by this Turkish master, who also played a decisive role in the development
+    of archaeology in the Ottoman world, and the founding of the museum dedicated to that as well as of the first arts academy
 ---
 
 ## 中文

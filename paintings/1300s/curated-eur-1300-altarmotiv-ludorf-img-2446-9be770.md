@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Albert Ludorff
+  date_original: created 1894
+  source_year: 1894
+  license: Public domain
+  object_name: Altarmotiv-Ludorf-IMG 2446
+  description: Dortmund, Marienkirche, Marienaltar, Altarmotiv (Brokatstoffe), Zeichnung
 ---
 
 ## 中文

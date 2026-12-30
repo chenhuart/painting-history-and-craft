@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Janiwiki0
+  date_original: '2016-11-11 14:43:25'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Jumalniemen kalliomaalaus Kotka
+  description: This is a photo of a monument in Finland identified by the ID 'Q11867906' (Q11867906)
 ---
 
 ## 中文

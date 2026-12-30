@@ -148,6 +148,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: unknown painter, Egypt, 18th Dynasty , c. 1422-1411 BCE
+  date_original: c. 1422-1411 BCE
+  source_year: 1422
+  license: Public domain
+  object_name: Egyptian 18th Dynasty - Musicians and a Dancer from the Tomb of Nakht New Kingdom
+  description: 18th dynasty musicians playing zummâra double clarinet, lute and arched harp, circa c. 1422-1411 BCE
 ---
 
 ## 中文

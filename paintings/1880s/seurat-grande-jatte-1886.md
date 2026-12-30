@@ -85,12 +85,43 @@ note: '一幅1884–1886年的布面油画：《大碗岛的星期天下午》�
 
   看这幅画先站远三米：点在三米外合成人物与树影；再凑近看色点——红与绿并置处最亮，这就是视觉混合的原理；最后看前景那对散步者与picnic的人群，修拉把动作画成姿态，每个人物都是一根立着的柱。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《大碗岛的星期天下午》，作者或署名为乔治·修拉，年代著录为1884–1886。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1886 and attributed to the attributed maker, 大碗岛的星期天下午 uses painting to address selected themes
-  imagery in the visual culture of Europe. Read it as part of Post-Impressionism, comparing its composition and surface with
-  related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1884–1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 大碗岛的星期天下午 (the attributed maker, 1886) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1884 to 1886: "Sunday Afternoon on the Isle of Grande Jatte" - On the Isle
+  of Grande Jatte on the banks of the Seine, citizens picnicked, walked, and rested, and the figures were arranged in fine
+  dots. The record is signed by Georges Seurat (1859–1891), the founder of French Neo-Impressionism (Pointillism). This painting
+  is his life''s work. It is now in the collection of the Art Institute of Chicago. The painting is 207.6 × 308 cm. It is
+  in the public domain.
+
+  Seurat took two years to complete this painting: the pointillism method breaks down the colors into small'
+why_here_zh: 《大碗岛的星期天下午》（乔治·修拉，1884–1886）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 大碗岛的星期天下午 (乔治·修拉, 1884–1886) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- faith
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：大碗岛的星期天下午，乔治·修拉
+- 年代/地区：1884–1886，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 大碗岛的星期天下午 — 乔治·修拉'
+- 'Date/region: 1884–1886 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AA_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1884–1886, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1884–1886，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《大碗岛的星期天下午》](https://paint19c.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 大碗岛的星期天下午 (the attributed
 
 ## English
 
-Dated around 1886 and attributed to the attributed maker, 大碗岛的星期天下午 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Post-Impressionism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 大碗岛的星期天下午 (the attributed maker, 1886) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1884 to 1886: "Sunday Afternoon on the Isle of Grande Jatte" - On the Isle of Grande Jatte on the banks of the Seine, citizens picnicked, walked, and rested, and the figures were arranged in fine dots. The record is signed by Georges Seurat (1859–1891), the founder of French Neo-Impressionism (Pointillism). This painting is his life's work. It is now in the collection of the Art Institute of Chicago. The painting is 207.6 × 308 cm. It is in the public domain.
+Seurat took two years to complete this painting: the pointillism method breaks down the colors into small dots of primary colors, allowing the viewer's eyes to adjust on their own; the weekend scene on the Island of La Grande Jatte is painted into a geometric stillness. This painting was exhibited at the last Impressionist exhibition in 1886, and was the only work selected by Seurat during his lifetime. On the two-meter-high painting, Parisian leisure is painted as a scientific specimen.
+To look at this painting, first stand three meters away: point three meters away to combine the figures and tree shadows; then look closer at the color point - the juxtaposition of red and green is the brightest, which is the principle of visual mixing; finally look at the pair of walkers and the picnic crowd in the foreground, Seurat painted the movements into gestures, and each character is a standing column.

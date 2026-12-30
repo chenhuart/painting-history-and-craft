@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 70e22aa0451581b3765d285cb4d85fcf0d8992e37004b57979de8fa5fd8150d8
 image_processing: long-edge-1600-q82
 image_alt_zh: 姑苏台十二景·虎丘远眺，纸本设色，after 1490
-image_alt_en: Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou, Album leaf; ink on paper or ink and slight color on paper, after 1490
+image_alt_en: Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou, Album leaf; ink
+  on paper or ink and slight color on paper, after 1490
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: Views of Tiger Hill depicts a historic site a few miles northwest of Suzhou.
-note: |-
-  一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「虎丘远眺」一景——自运河舟次远望虎丘。画心 31.5×40.6 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0 开放。
-  
+description_en: 'An album with colors on paper from about 1490: the scene "View of Tiger Hill from afar" in "Twelve Scenes
+  of Gusu Terrace" - looking at Tiger Hill from a boat on the canal. The center of the painting is 31.5×40.6 cm (with frame
+  36.5×49.9 cm), signed by Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C.
+  Hanna Jr. Fund, and open to CC0.
+
+  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. The special feature of this
+  opening lies in the perspective: the viewer is not on the mountain, but on the canal where the b'
+note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「虎丘远眺」一景——自运河舟次远望虎丘。画心 31.5×40.6 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C.
+  Hanna Jr. 基金入藏，CC0 开放。
+
+
   源注著录：《虎丘图》描绘的是苏州西北数英里处的一处历史遗迹。此开的特殊处在于视点：观者不在山上，而在运河泊船处——虎丘被水面与平芜推到远处，山形只剩一个含混的轮廓，塔影隐约。组册十二景各有视点，此开把「远」当作题材本身：山不画而画，靠云气与水面把它让出来。
-  
-  沈周晚年山水以平稳开阔著称。看这开先眯起眼找虎丘的轮廓——若即若离才对；再看近景与远景之间留出的那条水带，那是画面呼吸的地方——运河、泊船与远山三层，全在这一条水带上连成一体。
+
+
+  沈周晚年山水以平稳开阔著称。看这开先眯起眼找虎丘的轮廓——若即若离才对；再看近景与远景之间留出的那条水带，那是画面呼吸的地方——运河、泊船与远山三层，全在这一条水带上连成一体。'
 note_en: 'Views of Tiger Hill depicts a historic site a few miles northwest of Suzhou.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: after 1490，Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou，沈周，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 1223
   sha256: 92591bae377434cdf487cc94e0ff344d17d67b13c67dd8cbebda43e041c118c9
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：姑苏台十二景·虎丘远眺，沈周
+- 年代/地区：after 1490，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Distant View of Tiger Hill from the Canal Mooring, — Shen Zhou'
+- 'Date/region: after 1490 — 中国'
+- 'Medium/source: Album leaf; ink on paper  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1964.371.1
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《姑苏台十二景·虎丘远眺》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Distant View of Tiger Hill from the Canal Mooring, from Twelve Views o (Shen Zhou, after 1490) adds a Album leaf;
+  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![姑苏台十二景·虎丘远眺，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/distant-view-of-tiger-hill-from-the-canal-mooring-from-twelve--1491-cb90f263.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录：《虎丘图》描绘的是苏州西北数英里处的一处历史遗迹。此开的特殊处在于视点：观者不在山上，而在运河泊船处——虎丘被水面与平芜推到远处，山形只剩一个含混的轮廓，塔影隐约。组册十二景各有视点，此开把「远」当作题材本身：山不画而画，靠云气与水面把它让出来。
 
 沈周晚年山水以平稳开阔著称。看这开先眯起眼找虎丘的轮廓——若即若离才对；再看近景与远景之间留出的那条水带，那是画面呼吸的地方——运河、泊船与远山三层，全在这一条水带上连成一体。
+
+## English
+
+An album with colors on paper from about 1490: the scene "View of Tiger Hill from afar" in "Twelve Scenes of Gusu Terrace" - looking at Tiger Hill from a boat on the canal. The center of the painting is 31.5×40.6 cm (with frame 36.5×49.9 cm), signed by Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to CC0.
+Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. The special feature of this opening lies in the perspective: the viewer is not on the mountain, but on the canal where the boat is parked - the tiger hill is pushed into the distance by the water and the plains, leaving only a vague outline of the mountain shape, and the shadow of the tower is faint. Each of the twelve scenes in the album has its own viewpoint. This chapter takes "distance" as the subject matter itself: the mountains are painted without being painted, and the clouds and water surface are used to make them come out.
+In his later years, Shen Zhou's landscapes were famous for their smoothness and openness. When looking at this scene, first squint your eyes to look for the outline of Tiger Hill - it's just a little bit away; then look at the water strip left between the close shot and the distant view, which is where the picture breathes - the canal, the moored boats and the distant mountains are all connected together on this water strip.

@@ -92,13 +92,45 @@ note: '神坂雪佳 1909 年的素描，题为《百世界之花：菊童》，�
 
   1909 年的这件作品属于设计性绘画：它不是为观看而画，而是为图案与装饰而画。在“工艺与图案”的线索里，菊童证明日本画的线描可以怎样变成现代设计的骨架。明治日本的图案设计需要大量可复制的画稿，神坂雪佳的工作正是这一需求的回应。'
 description_zh: 本页是一件收录于东亚图像序列的素描文献《百世界之花：菊童》，作者或署名为神坂雪佳，年代著录为1909。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, c. 1909) is a drawing
-  work from East Asia, placed within Nihonga and centred on the theme of selected themes. Look first at the organisation of
-  the picture and the handling of materials, then return to the source page for title, medium and collection details.'
-why_here_zh: 该条目为东亚序列补充一件素描样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the East Asia sequence, Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka
-  Sekka, 1909) serves as a drawing example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.'
+description_en: 'Lines and patterns are almost as important as the chrysanthemums painted by Yuki Kanzaka for "Flower of a
+  Hundred Worlds"; this is a design painting from 1909.
+
+  Yukika Kamisaka’s 1909 sketch, entitled Flower of the World: Chrysanthemum Child, is in the collection of the Cleveland
+  Museum of Art and is available under CC0.
+
+  "Flowers of a Hundred Worlds" is a collection of flower pattern designs by Yuki Kanzaka, and the chrysanthemum boy is one
+  of the pages: to draw a boy among the chrysanthemums, lines and patterns are almost equally important. Yukika Kamisaka was
+  a representative figure of Japane'
+why_here_zh: 《百世界之花：菊童》（神坂雪佳，1909）为东亚序列提供一件素描样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, 1909) adds a 素描 sample
+  to the 东亚 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：百世界之花：菊童，神坂雪佳
+- 年代/地区：1909，东亚
+- 媒介/来源：素描，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Flowers of a Hundred Worlds (Momoyogusa): Chrysant — Kamisaka Sekka'
+- 'Date/region: 1909 — 东亚'
+- 'Medium/source: 素描 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1989.85.20
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+purpose_en: Adds a 素描 sample to the 东亚 sequence, dated 1909, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件素描样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 神坂雪佳为《百世界之花》画的菊童，线条和图案几乎同等重要；这是1909年的设计性绘画。
@@ -113,6 +145,8 @@ why_here_en: 'In the East Asia sequence, Flowers of a Hundred Worlds (Momoyogusa
 
 ## English
 
-Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, c. 1909) is a drawing work from East Asia, placed within Nihonga and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, 1909) serves as a drawing example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Lines and patterns are almost as important as the chrysanthemums painted by Yuki Kanzaka for "Flower of a Hundred Worlds"; this is a design painting from 1909.
+Yukika Kamisaka’s 1909 sketch, entitled Flower of the World: Chrysanthemum Child, is in the collection of the Cleveland Museum of Art and is available under CC0.
+"Flowers of a Hundred Worlds" is a collection of flower pattern designs by Yuki Kanzaka, and the chrysanthemum boy is one of the pages: to draw a boy among the chrysanthemums, lines and patterns are almost equally important. Yukika Kamisaka was a representative figure of Japanese painting during the Meiji period. He also engaged in decorative patterns and screen murals, bringing traditional Yamato-e line drawings into modern design.
+When looking at this painting, first look for the lines: the clothing lines are outlined with even thin lines, and the chrysanthemum petals are arranged in repeated arcs to form a pattern; then look at the composition: the characters are surrounded by flowers, the picture is almost full, and there is no blank space for the eyes to rest.
+This work from 1909 is a design painting: it was painted not for viewing but for pattern and decoration. In the thread of "craft and pattern," Kikudo demonstrates how the line drawings of Japanese paintings can become the skeleton of modern design. Meiji Japan's pattern design required a large number of reproducible drawings, and Kanzaka Yukika's work was a response to this need.

@@ -143,6 +143,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Image provided by Baidu Tieba, Spliced by SJLD
+  date_original: '2019-03-04'
+  source_year: 2019
+  license: CC0
+  object_name: Along the River During the Qingming Festival Section 5
+  description: 'English: Section 5 --> 12th century, Song Dynasty 中文（简体）‎: 十二世纪北宋时期'
 ---
 
 ## 中文

@@ -140,6 +140,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Xyxyzyz
+  date_original: '2023-12-15 15:08:52'
+  source_year: 2023
+  license: CC0
+  object_name: Kandinsky - Far Away, 1930 - 3
+  description: 'Artist: Vassily Kandinsky Date: November 1930 Title:Far Away Oil on board Photo taken at the Art Gallery of
+    New South Wales'
 ---
 
 ## 中文

@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Shen Yuan 沈源 (fl. 18th century)
+  date_original: Qing dynasty
+  source_year: null
+  license: Public domain
+  object_name: Along the River During the Qingming Festival 清明上河圖
+  description: Shen Yuan was an artist from the Painting Academy of the Qing imperial court. This painting is his version
+    of Along the River During the Qingming Festival , done mostly in ink with a few washes of ochre to the outlines.
 ---
 
 ## 中文

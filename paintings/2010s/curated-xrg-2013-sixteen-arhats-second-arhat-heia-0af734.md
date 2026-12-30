@@ -145,6 +145,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: '2013-09-02 23:34:01'
+  source_year: 2013
+  license: CC0
+  object_name: Sixteen Arhats, Second Arhat, Heian period, 11th century, color on silk - Tokyo National Museum - DSC05737
+  description: Exhibit in the Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public
+    domain.
 ---
 
 ## 中文

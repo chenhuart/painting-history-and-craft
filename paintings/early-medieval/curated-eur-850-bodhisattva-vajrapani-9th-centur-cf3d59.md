@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: '2013-06-28 10:57:53'
+  source_year: 2013
+  license: Public domain
+  object_name: Bodhisattva Vajrapani, 9th century, British Museum
+  description: Bodhisattva Vajrapani, 9th century, British Museum. One of the earliest tibetan thangkas.
 ---
 
 ## 中文

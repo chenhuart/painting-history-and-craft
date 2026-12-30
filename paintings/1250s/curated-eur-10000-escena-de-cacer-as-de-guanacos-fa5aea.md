@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Elijo el Sur
+  date_original: '2019-03-10'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Escena de cacerías de guanacos
+  description: Se ven las manos que se hacían con al técnica del soplado de minerales,de color rojizo, de la zona, sobre la
+    mano, de manera que la figura queda en negativo. También se ven lineas de puntos y algunos círculos con puntos.
 ---
 
 ## 中文

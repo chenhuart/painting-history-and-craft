@@ -147,6 +147,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bernard Spragg. NZ from Christchurch, New Zealand
+  date_original: 2012-09-08 08:38
+  source_year: 2012
+  license: CC0
+  object_name: A-Maze ing -Laughter.English Bay Vancouver. (11976914464)
+  description: A-maze-ing Laughter was designed by Yue Minjun and installed in Morton Park along the English Bay in West End,
+    Vancouver in 2009. The patinated bronze sculpture portrays the artist's own image "in a state of hysterical laughter".
+    It was cre
 ---
 
 ## 中文

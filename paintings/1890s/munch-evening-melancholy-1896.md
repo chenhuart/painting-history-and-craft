@@ -90,12 +90,45 @@ note: '爱德华·蒙克 1896 年的版画，手工上色木刻，图像 37.7 ×
 
   在蒙克的作品系谱里，《傍晚的忧郁》属于他最安静的系列：没有《呐喊》那样的尖叫，只有一个人面对水域时的孤独。安静不等于轻，忧郁在这里是一种被反复练习的姿态。'
 description_zh: 本页是一件收录于欧洲图像序列的版画（手工上色木刻）文献《傍晚的忧郁 I》，作者或署名为爱德华·蒙克，年代著录为1896。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Evening, Melancholy I (the attributed maker, c. 1896) is a painting work from Europe, placed within Expressionism
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件版画（手工上色木刻）样本，年代著录为1896，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Evening, Melancholy I (the attributed maker, 1896) serves as a painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: '1896, Oslo, Norway. Print by Edvard Munch, now in the collection of the Cleveland Museum of Art. This is
+  a printmaking work, with lines and impressions recording the path along which the image was copied.
+
+  Edvard Munch 1896 print, hand-colored woodcut, image 37.7 × 45 cm, entitled Evening Melancholy I, Cleveland Museum of Art,
+  open under CC0.
+
+  Munch dealt with a group of themes repeatedly throughout his life: anxiety, love and death, and printmaking was his main
+  medium to spread these themes. The lines of woodcuts are naturally suitable for expressing nervous tremors: the black line
+  drawn by the'
+why_here_zh: 《傍晚的忧郁 I》（爱德华·蒙克，1896）为欧洲序列提供一件版画（手工上色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Evening, Melancholy I (爱德华·蒙克, 1896) adds a 版画（手工上色木刻） sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- woodcut
+key_facts_zh:
+- 题名/署名：傍晚的忧郁 I，爱德华·蒙克
+- 年代/地区：1896，欧洲
+- 媒介/来源：版画（手工上色木刻），Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Evening, Melancholy I — 爱德华·蒙克'
+- 'Date/region: 1896 — 欧洲'
+- 'Medium/source: 版画（手工上色木刻） — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1959.82
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 版画（手工上色木刻） sample to the 欧洲 sequence, dated 1896, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件版画（手工上色木刻）样本，年代著录为1896，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 1896，挪威 奥斯陆。爱德华·蒙克的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。
@@ -110,6 +143,8 @@ why_here_en: In the Europe sequence, Evening, Melancholy I (the attributed maker
 
 ## English
 
-Evening, Melancholy I (the attributed maker, c. 1896) is a painting work from Europe, placed within Expressionism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Evening, Melancholy I (the attributed maker, 1896) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+1896, Oslo, Norway. Print by Edvard Munch, now in the collection of the Cleveland Museum of Art. This is a printmaking work, with lines and impressions recording the path along which the image was copied.
+Edvard Munch 1896 print, hand-colored woodcut, image 37.7 × 45 cm, entitled Evening Melancholy I, Cleveland Museum of Art, open under CC0.
+Munch dealt with a group of themes repeatedly throughout his life: anxiety, love and death, and printmaking was his main medium to spread these themes. The lines of woodcuts are naturally suitable for expressing nervous tremors: the black line drawn by the blade is not smooth, just like the trembling of emotions. Hand-painted colors give the same composition slight differences in color, and each piece is an independent imprint.
+When looking at this print, first look for the horizontal lines: the sky, water and shore are usually pressed into several horizontal strips, and the characters are simplified into silhouettes or elongated shapes; then look at the color surface: the purple, blue and orange in the evening seep out of the borders in the hand-painted colors, and the colors and knife marks interfere with each other.
+In the genealogy of Munch's works, "Evening Melancholy" belongs to his quietest series: there is no scream like "The Scream", only the loneliness of a man facing the water. Quietness does not mean lightness. Melancholy is a posture that has been practiced repeatedly.

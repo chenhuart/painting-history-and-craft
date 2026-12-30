@@ -95,12 +95,43 @@ note: '一幅1784年的巨幅油画：三名荷拉斯兄弟在父亲与战士之
 
   临到这幅画，先数前景并立的手臂——三兄弟举起的手构成全画的支点；再把视线移到右侧暗处低头的女子，个人哀伤与公共誓言的对照就落在这一步上。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《荷拉斯兄弟之誓》，作者或署名为雅克-路易·大卫，年代著录为1784。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1784 and attributed to the attributed maker, Oath of the Horatii uses oil painting to address
-  selected themes imagery in the visual culture of Europe. Read it as part of Neoclassicism, comparing its composition and
-  surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1784，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Oath of the Horatii (the attributed maker, 1784) serves as a oil painting example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A large oil painting from 1784: three Horace brothers raised their hands to swear an oath between their father
+  and the warriors. A mourning woman stands in the shadow on the right, with arcades and trophies in the background. The record
+  is signed by Jacques-Louis David - a leader of French neoclassicism and a painter later appointed to serve Napoleon''s court
+  - the work was painted in 1784 and is now in the Louvre Museum in Paris. The painting is 330 x 425 cm and is in the public
+  domain.
+
+  The theme is taken from Roman legend: the Horatii brothers represent the city-state, and the enemy Curias br'
+why_here_zh: 《荷拉斯兄弟之誓》（雅克-路易·大卫，1784）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Oath of the Horatii (雅克-路易·大卫, 1784) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：荷拉斯兄弟之誓，雅克-路易·大卫
+- 年代/地区：1784，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Oath of the Horatii — 雅克-路易·大卫'
+- 'Date/region: 1784 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3A%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1784, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1784，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《荷拉斯兄弟之誓》](https://pre19century.chenhua.net/paintings/1780s/david-oath-of-horatii-1784-d2f088b0.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Oath of the Horatii (the attributed maker, 
 
 ## English
 
-Dated around 1784 and attributed to the attributed maker, Oath of the Horatii uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Neoclassicism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Oath of the Horatii (the attributed maker, 1784) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A large oil painting from 1784: three Horace brothers raised their hands to swear an oath between their father and the warriors. A mourning woman stands in the shadow on the right, with arcades and trophies in the background. The record is signed by Jacques-Louis David - a leader of French neoclassicism and a painter later appointed to serve Napoleon's court - the work was painted in 1784 and is now in the Louvre Museum in Paris. The painting is 330 x 425 cm and is in the public domain.
+The theme is taken from Roman legend: the Horatii brothers represent the city-state, and the enemy Curias brothers represent another city. The two families decide the ownership of the city of Albert in a duel. David used classical hard outlines and dramatic lighting to paint "justice above family affection" as a ceremony. The geometric composition and cold contrast of light and dark are the declaration of neoclassicism against the delicacy of Rococo. This painting was painted at a time when France's old system was about to collapse, and the theme of civic virtue was therefore read as a clarion call of the times.
+When looking at this painting, first count the arms standing side by side in the foreground - the raised hands of the three brothers form the fulcrum of the whole painting; then move your eyes to the woman with her head bowed in the dark on the right. This is where the contrast between personal grief and public oaths falls.

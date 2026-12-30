@@ -95,12 +95,43 @@ note: '一幅 1599–1600 年的布面油画：《圣马太蒙召》，322×340 
 
   看的时候先找光：那道斜光就是「召」的视觉化。再看马太的手势：指己之问，是全画的转折，也是人物与观者的连接点——明暗对照法把神圣事件画进当代酒馆。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《圣马太蒙召》，作者或署名为卡拉瓦乔，年代著录为1599–1600。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Calling of Saint Matthew (the attributed maker, c. 1600) is a oil painting work from Europe, placed within
-  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1599–1600，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Calling of Saint Matthew (the attributed maker, 1600) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil on canvas painting from 1599–1600: The Calling of St. Matthew, 322 x 340 centimeters – a massive work
+  of over three metres. Recorded signed Caravaggio; now in the Basilica of San Luigi de Francesi, Rome, in the public domain.
+  The source site does not provide a description of the scene, but here is an overview based on the subject matter tradition
+  and Caravaggio''s recognized style.
+
+  The call of St. Matthew is taken from the Gospel of Matthew: Matthew, the tax collector, was sitting at the tax booth collecting
+  taxes. Christ and Peter passed by and pointed to him with one hand - "Follow me.'
+why_here_zh: 《圣马太蒙召》（卡拉瓦乔，1599–1600）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Calling of Saint Matthew (卡拉瓦乔, 1599–1600) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣马太蒙召，卡拉瓦乔
+- 年代/地区：1599–1600，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Calling of Saint Matthew — 卡拉瓦乔'
+- 'Date/region: 1599–1600 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1599–1600, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1599–1600，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《圣马太蒙召》](https://pre19century.chenhua.net/paintings/1600s/caravaggio-calling-of-matthew-1600-b15c3300.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, The Calling of Saint Matthew (the attribute
 
 ## English
 
-The Calling of Saint Matthew (the attributed maker, c. 1600) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The Calling of Saint Matthew (the attributed maker, 1600) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil on canvas painting from 1599–1600: The Calling of St. Matthew, 322 x 340 centimeters – a massive work of over three metres. Recorded signed Caravaggio; now in the Basilica of San Luigi de Francesi, Rome, in the public domain. The source site does not provide a description of the scene, but here is an overview based on the subject matter tradition and Caravaggio's recognized style.
+The call of St. Matthew is taken from the Gospel of Matthew: Matthew, the tax collector, was sitting at the tax booth collecting taxes. Christ and Peter passed by and pointed to him with one hand - "Follow me." Caravaggio painted this theme into a contemporary Roman tavern: in a dark interior, a beam of light cuts in diagonally from above, and Matthew raises his hand and points to himself, as if asking "Who am I?" Chiaroscuro reaches its extreme here - characters emerge from the darkness and everyday scenes become the stage for divine events.
+When looking, look for light first: that slanting light is the visualization of "calling". Let’s look at Matthew’s gesture again: the self-referential question is the turning point of the whole painting and the connection point between the character and the viewer - the chiaroscuro method draws the sacred event into the contemporary tavern.

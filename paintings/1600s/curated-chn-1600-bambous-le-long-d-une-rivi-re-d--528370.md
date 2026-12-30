@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Xia Chang
+  date_original: '1441'
+  source_year: 1441
+  license: Public domain
+  object_name: Bambous le long d'une rivière, (détail 1) par Xia Chang
+  description: Bambous le long d'une rivière, dans la pluie, au printemps par le peintre chinois Xia Chang en 1441. (Détail
+    1) d'un rouleau en longueur. C'est une encre sur papier d'une hauteur de 40,9 centimètres, et d'une longueur de 127 centimètres.
+    Ce
 ---
 
 ## 中文

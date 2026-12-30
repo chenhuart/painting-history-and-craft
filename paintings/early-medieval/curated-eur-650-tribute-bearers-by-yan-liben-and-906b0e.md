@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Yan Liben
+  date_original: Song Dynasty (960–1279) copy of original by Yan Liben from 631
+  source_year: 1279
+  license: Public domain
+  object_name: Foreign Envoy with Tribute Bearers label QS:Lzh,"唐閻立本職貢圖 卷" label QS:Len,"Foreign Envoy with Tribute Bearers"
+  description: Tribute Bearers by Yan Liben and Yan Lide. National Palace Museum, Taipei. Song copy of the Tang scroll.
 ---
 
 ## 中文

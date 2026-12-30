@@ -140,6 +140,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zairon
+  date_original: '2023-04-19 13:50:24'
+  source_year: 2023
+  license: CC0
+  object_name: Siena Museo dell'Opera del Duomo Maestà 2
+  description: Maestà at the Cathedral Museum, Siena, Province of Siena, Region of Tuscany, Italy
 ---
 
 ## 中文

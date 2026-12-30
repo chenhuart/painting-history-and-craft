@@ -95,12 +95,43 @@ note: '一幅约 1503–1519 年的木板油画：《蒙娜丽莎》，画心 77
 
   看这幅画先盯住嘴角：别聚焦，让视线散着扫过去——那抹笑会在余光里出现；再看手：两只手的安详与背景山水的荒率形成整幅画的张力。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《蒙娜丽莎》，作者或署名为列奥纳多·达·芬奇，年代著录为约1503–1519。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Mona Lisa by the attributed maker (c. 1503) is a oil painting work in the High Renaissance tradition of Europe.
-  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
-  how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1503–1519，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Mona Lisa (the attributed maker, 1503) serves as a oil painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Oil on wood panel, circa 1503–1519: Mona Lisa, center 77 x 53 cm. Record signed Leonardo da Vinci, now in
+  the Louvre, Paris, in the public domain. The source site does not provide a description of the picture. Here is an overview
+  based on generally accepted art history knowledge.
+
+  The identity of the woman in the painting has been in doubt for a long time. The mainstream theory points to Lisa Gradini,
+  the wife of the Florentine merchant Giocondo. The source note has not been confirmed and will not be discussed here. The
+  picture shows a three-quarter-length seated figure with his hands folded in'
+why_here_zh: 《蒙娜丽莎》（列奥纳多·达·芬奇，约1503–1519）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Mona Lisa (列奥纳多·达·芬奇, 约1503–1519) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：蒙娜丽莎，列奥纳多·达·芬奇
+- 年代/地区：约1503–1519，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mona Lisa — 列奥纳多·达·芬奇'
+- 'Date/region: 约1503–1519 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AMona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1503–1519, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1503–1519，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《蒙娜丽莎》](https://pre19century.chenhua.net/paintings/1500s/leonardo-mona-lisa-1503-27686884.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Mona Lisa (the attributed maker, 1503) serv
 
 ## English
 
-Mona Lisa by the attributed maker (c. 1503) is a oil painting work in the High Renaissance tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Mona Lisa (the attributed maker, 1503) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Oil on wood panel, circa 1503–1519: Mona Lisa, center 77 x 53 cm. Record signed Leonardo da Vinci, now in the Louvre, Paris, in the public domain. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+The identity of the woman in the painting has been in doubt for a long time. The mainstream theory points to Lisa Gradini, the wife of the Florentine merchant Giocondo. The source note has not been confirmed and will not be discussed here. The picture shows a three-quarter-length seated figure with his hands folded in front of him. The background is a fantasy landscape and road. Leonardo da Vinci used the "sfumato" method to cancel the contour lines, and the gradient of light and dark at the corners of the mouth and eyes creates an effect that looks like a smile but not a smile - the smile changes according to the viewer's position and gaze. This painting is an isolated example that Leonardo da Vinci carried with him for many years and revised it repeatedly. It was collected by the French royal family in the 16th century and has since become the treasure of the Louvre.
+When looking at this painting, first focus on the corners of the mouth: don't focus, let your eyes wander across - the smile will appear in the peripheral vision; then look at the hands: the serenity of the two hands and the wildness of the background landscape form the tension of the entire painting.

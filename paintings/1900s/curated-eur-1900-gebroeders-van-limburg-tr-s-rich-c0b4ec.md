@@ -152,6 +152,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: de Limbourg, Pol (Netherlandish painter and illuminator, active early 15th century) (artist)
+  date_original: Unknown
+  source_year: null
+  license: Public domain
+  object_name: Gebroeders Van Limburg. Très Riches Heures du duc de Berry Miniatuur December, GD002926
+  description: 'Title Gebroeders Van Limburg. Très Riches Heures du duc de Berry: Miniatuur: December Contributor de Limbourg,
+    Herman (Netherlandish illuminator, active 1400-1416) (artist) de Limbourg, Pol (Netherlandish painter and illuminator,
+    active ear'
 ---
 
 ## 中文

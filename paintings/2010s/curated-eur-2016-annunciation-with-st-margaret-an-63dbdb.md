@@ -156,6 +156,16 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dimitris Kamaras from Athens, Greece
+  date_original: 2016-04-23 14:47
+  source_year: 2016
+  license: CC BY 2.0
+  object_name: Annunciation with St. Margaret and St. Ansanus (Annunciazione tra i Santi Ansano e Margherita), Galleria degli
+    Uffizi, Florence (26603431725)
+  description: ''
 ---
 
 ## 中文

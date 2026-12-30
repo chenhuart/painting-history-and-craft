@@ -95,12 +95,42 @@ note: '一幅作于北宋政和三年（1113年）的绢本设色长卷：《千
 
   看这卷画，先看石青石绿的层积——青绿不是平涂，是矿物颜料的多次罩染，色面之下仍有墨骨；再看水面的分段，十二米长卷的节奏，全靠水与烟来断。'
 description_zh: 本页是一件收录于中国图像序列的绢本设色文献《千里江山图》，作者或署名为王希孟，年代著录为1113。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1113 by the attributed maker, A Thousand Li of Rivers and Mountains belongs to the visual
-  tradition of China and is rendered in colour on silk. It can be read as a landscape image within Northern Song blue-and-green
-  landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为1113，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, A Thousand Li of Rivers and Mountains (the attributed maker, 1113) serves as a colour
-  on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A long scroll with colors on silk painted in the third year of Zhenghe in the Northern Song Dynasty (1113):
+  "Thousands of Miles of Rivers and Mountains", with a height of 51.5 cm and a total length of 1191.5 cm - a giant green painting
+  of nearly 12 meters, which is the pinnacle of green landscapes in China. The record is signed by Wang Ximeng - according
+  to Cai Jing''s postscript after the volume, Ximeng was a painting student and signed this volume at the age of eighteen.
+  He "died before he was over 10 years old" and is said to be a genius who died young. Now in the collection of the Palace
+  Mu'
+why_here_zh: 《千里江山图》（王希孟，1113）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: A Thousand Li of Rivers and Mountains (王希孟, 1113) adds a 绢本设色 sample to the 中国 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：千里江山图，王希孟
+- 年代/地区：1113，中国
+- 媒介/来源：绢本设色，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A Thousand Li of Rivers and Mountains — 王希孟'
+- 'Date/region: 1113 — 中国'
+- 'Medium/source: 绢本设色 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Bridge).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 1113, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1113，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《千里江山图》](https://pre19century.chenhua.net/paintings/1110s/wang-ximeng-thousand-li-1113-dab1fcaf.jpg)
@@ -113,6 +143,6 @@ why_here_en: In the China sequence, A Thousand Li of Rivers and Mountains (the a
 
 ## English
 
-Created around 1113 by the attributed maker, A Thousand Li of Rivers and Mountains belongs to the visual tradition of China and is rendered in colour on silk. It can be read as a landscape image within Northern Song blue-and-green landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, A Thousand Li of Rivers and Mountains (the attributed maker, 1113) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A long scroll with colors on silk painted in the third year of Zhenghe in the Northern Song Dynasty (1113): "Thousands of Miles of Rivers and Mountains", with a height of 51.5 cm and a total length of 1191.5 cm - a giant green painting of nearly 12 meters, which is the pinnacle of green landscapes in China. The record is signed by Wang Ximeng - according to Cai Jing's postscript after the volume, Ximeng was a painting student and signed this volume at the age of eighteen. He "died before he was over 10 years old" and is said to be a genius who died young. Now in the collection of the Palace Museum, Beijing, public domain.
+The entire volume is covered with layers of azurite and stone green, and the peaks, rivers, courtyards, and fishing villages are covered with more than ten meters of silk. The green and ocher colors complement each other, and it is known as "unique for thousands of years." This is the only trace of Wang Ximeng, and the historical record of painting is very simple. Therefore, this volume has become a physical testimony of the painting education of the Song Dynasty (the Huizong Dynasty established painting studies and selected scholars based on landscape) and the court's taste. The long scroll can be read in sections: each section is separated by water or waves of smoke, such as the twelve-chapter landscape suite. Public domain makes the full volume freely available for high-definition download.
+When looking at this scroll, first look at the layers of azurite green - green is not a flat coating, but multiple over-dyes of mineral pigments, and there are still ink bones under the color surface; then look at the segmentation of the water surface, the rhythm of the twelve-meter-long scroll is entirely broken by water and smoke.

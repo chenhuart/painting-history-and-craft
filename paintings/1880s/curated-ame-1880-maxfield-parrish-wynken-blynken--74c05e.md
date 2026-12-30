@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Maxfield Parrish
+  date_original: November 1902 date QS:P571,+1902-11-00T00:00:00Z/10
+  source_year: 1902
+  license: Public domain
+  object_name: Wynken, Blynken, and Nod
+  description: ''
 ---
 
 ## 中文

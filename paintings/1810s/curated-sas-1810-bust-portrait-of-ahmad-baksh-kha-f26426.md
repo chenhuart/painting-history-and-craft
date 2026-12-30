@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown (production)
+  date_original: circa 1810 date QS:P,+1810-00-00T00:00:00Z/9,P1480,Q5727902 (painted)
+  source_year: 1810
+  license: Public domain
+  object_name: Bust portrait of Ahmad Baksh Khan
+  description: This Company painting depicts Ahmad Baksh Khan, Nawab of Firozpur in the Panjab, and was made by an unknown
+    artist in Delhi around 1810. The nawab was a distinguished chief who gave assistance to the British during the Second
+    Maratha War of
 ---
 
 ## 中文

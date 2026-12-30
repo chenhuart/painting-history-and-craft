@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raja Ravi Varma (1848 - 1906)
+  date_original: Circa 1888 -1890
+  source_year: 1888
+  license: Public domain
+  object_name: Draupadi Vastraharan, Raja Ravi Varma
+  description: A painting by Raja Ravi Varma depicts the shameful act of the Draupadi Vastraharan or Disrobing of Draupadi.
+    Draupadi is seen in the foreground seeking mercy as the haughty Dussasana mercilessly disrobes her. Drupadi was the wife
+    of the fiv
 ---
 
 ## 中文

@@ -154,6 +154,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sujātabhadra (scribe)
+  date_original: 31 March 1015 date QS:P571,+1015-03-31T00:00:00Z/11
+  source_year: 1015
+  license: Public domain
+  object_name: Wooden cover from the manuscript containing Prajñāpāramitāstotra, Aṣṭasāhasrikā Prajñāpāramitā and Vajradhvajapariṇāmanā
+    (Camb. Univ. Lib. MS Add.1643)
+  description: Painted wooden cover from the manuscript containing Prajñāpāramitāstotra , Aṣṭasāhasrikā Prajñāpāramitā and
+    Vajradhvajapariṇāmanā . Palm-leaf, 5.5 x 54.5-55 cm. Written by scribe Sujātabhadra, dated 31 March 1015 in Hlāṃ vihāra,
+    Nepal. Camb
 ---
 
 ## 中文

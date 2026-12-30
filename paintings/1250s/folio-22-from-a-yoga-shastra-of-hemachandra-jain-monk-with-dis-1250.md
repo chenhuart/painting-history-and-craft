@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面）》
-title_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto); Text (verso)'
-title_original: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto); Text (verso)'
+title_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto);
+  Text (verso)'
+title_original: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman
+  (recto); Text (verso)'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1250
 date_label: c. 1275
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: e858a192313942d7a1a9fb2b974511582331ea2487b27e7ee5d186535bfa8bd4
 image_processing: long-edge-1600-q82
 image_alt_zh: Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面），蛋彩，c. 1275
-image_alt_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto); Text (verso), Gum tempera and ink on palm leaf, c. 1275'
+image_alt_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman
+  (recto); Text (verso), Gum tempera and ink on palm leaf, c. 1275'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +83,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承。
-description_en: This painting, from later in a Sanskrit text on yoga and meditation, shows the transmission of the teaching.
-note: |-
-  一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《Hemachandra 瑜伽经》第22页——正面绘耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒，背面为文字。整体7.5×31.1厘米。出自印度西部，记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录点明其内容：这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承——Hemachandra 是十三世纪耆那教论师，此页把僧团七众（比丘、比丘尼、沙弥、沙弥尼、优婆塞、优婆夷等在家出家众）画在一起，等于用图像呈现「教团」的完整结构。棕榈叶手稿的图常与背面文字互为索引，读一页须两面合看。CC0 使这页贝叶可自由高清使用。
-  
-  看这页画，先数人物——僧侣、弟子、在家信徒、尼姑各多少？七众的排列就是一张教团结构图；再看人物间的视线与手势，谁在讲、谁在听，传承的秩序在互动里。
+description_en: 'A palm leaf manuscript dating from the late 13th century (circa 1275): page 22 of the Hemachandra Yoga Sutra
+  - a Jain monk and disciple, two lay followers, two nuns and a lay woman on the front, with text on the reverse. Overall
+  7.5×31.1 cm. From Western India, to an unnamed author, now in the collection of the Cleveland Museum of Art, acquired through
+  the J. H. Wade Fund, and available under CC0.
+
+  The source description clarifies its content: This painting comes from a later Sanskrit document on yoga and meditation,
+  depicting the inheritance of the teachings - Hemachandra was a 13th-century Ja'
+note: '一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《Hemachandra 瑜伽经》第22页——正面绘耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒，背面为文字。整体7.5×31.1厘米。出自印度西部，记录未著录作者，现藏克利夫兰艺术博物馆，经
+  J. H. Wade 基金购藏，以 CC0 开放。
+
+
+  源著录点明其内容：这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承——Hemachandra 是十三世纪耆那教论师，此页把僧团七众（比丘、比丘尼、沙弥、沙弥尼、优婆塞、优婆夷等在家出家众）画在一起，等于用图像呈现「教团」的完整结构。棕榈叶手稿的图常与背面文字互为索引，读一页须两面合看。CC0
+  使这页贝叶可自由高清使用。
+
+
+  看这页画，先数人物——僧侣、弟子、在家信徒、尼姑各多少？七众的排列就是一张教团结构图；再看人物间的视线与手势，谁在讲、谁在听，传承的秩序在互动里。'
 note_en: 'This painting, from later in a Sanskrit text on yoga and meditation, shows the transmission of the teaching.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: 'c. 1275，Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto); Text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1275，Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman
+    (recto); Text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: '1971.129'
   reference_url: https://clevelandart.org/art/1971.129
@@ -112,12 +126,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1250s/folio-22-from-a-yoga-shastra-of-hemachandra-jain-monk-with-dis-1250-bd1ff092-detail.jpg
   alt_zh: Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面），局部
-  alt_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto); Text (verso), detail'
+  alt_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto);
+    Text (verso), detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1600
   height: 682
   sha256: bd1ff0924f7781ecba5df34134f1a1ec9e8a49f6d5a05ef4eb5cca7814d517bf
+story_routes:
+- faith
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑，作者不详（源站未著录）
+- 年代/地区：c. 1275，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Folio 22 from a Yoga-shastra of Hemachandra: Jain  — 作者不详（源站未著录）'
+- 'Date/region: c. 1275 — 南亚'
+- 'Medium/source: Gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.129
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正》（作者不详（源站未著录），c. 1275）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple a (作者不详（源站未著录）, c. 1275) adds a Gum tempera
+  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面），蛋彩，c. 1275](https://pre19century.chenhua.net/paintings/1250s/folio-22-from-a-yoga-shastra-of-hemachandra-jain-monk-with-dis-1250-5437af79.jpg)
@@ -127,3 +173,9 @@ images:
 源著录点明其内容：这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承——Hemachandra 是十三世纪耆那教论师，此页把僧团七众（比丘、比丘尼、沙弥、沙弥尼、优婆塞、优婆夷等在家出家众）画在一起，等于用图像呈现「教团」的完整结构。棕榈叶手稿的图常与背面文字互为索引，读一页须两面合看。CC0 使这页贝叶可自由高清使用。
 
 看这页画，先数人物——僧侣、弟子、在家信徒、尼姑各多少？七众的排列就是一张教团结构图；再看人物间的视线与手势，谁在讲、谁在听，传承的秩序在互动里。
+
+## English
+
+A palm leaf manuscript dating from the late 13th century (circa 1275): page 22 of the Hemachandra Yoga Sutra - a Jain monk and disciple, two lay followers, two nuns and a lay woman on the front, with text on the reverse. Overall 7.5×31.1 cm. From Western India, to an unnamed author, now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, and available under CC0.
+The source description clarifies its content: This painting comes from a later Sanskrit document on yoga and meditation, depicting the inheritance of the teachings - Hemachandra was a 13th-century Jain commentator. This page draws the seven members of the Sangha (monks, bhikshunis, novices, novices, Upasakas, Upasikas and other lay and monastic people) together, which is equivalent to using images to present the complete structure of the "sect". The pictures on palm leaf manuscripts often serve as indexes to the text on the back, so to read a page one must read both sides. CC0 makes this page Bayeux freely available in high definition.
+Looking at the picture on this page, first count the characters—how many monks, disciples, lay followers, and nuns? The arrangement of the seven congregations is a structural diagram of the religious order; look at the sightlines and gestures between the characters, who is speaking and who is listening, the order of inheritance lies in the interaction.

@@ -95,12 +95,43 @@ note: '一幅1780年代的油画：一个身披红色衬斗篷的男孩，画幅
 
   看这幅画先看那块红：斗篷的笔触松动、边缘含糊，与面部精细的过渡形成对照——洛可可的功夫一半藏在衣料的「快」与皮肤的「慢」之间。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《披红衬斗篷的男孩》，作者或署名为让-奥诺雷·弗拉戈纳尔，年代著录为1780s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1782 by the attributed maker, A Boy in a Red-Lined Cloak belongs to the visual tradition of
-  Europe and is rendered in oil painting. It can be read as a selected themes image within Rococo: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1780s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, A Boy in a Red-Lined Cloak (the attributed maker, 1782) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from the 1780s: a boy wearing a red-lined cloak. The painting is small and half-length of
+  the figure is included in the painting. The record is signed by Jean-Honoré Fragonard - a representative painter of the
+  late Rococo, famous for his light brushstrokes and sensual skin tones - now in the collection of the Cleveland Museum of
+  Art. The frame size is only 36×27 cm, open to CC0 1.0. The source site description does not include a detailed picture description,
+  so this entry is written as a standardized file card based on the record fields and the artist''s convention.
+
+  Fragonard wa'
+why_here_zh: 《披红衬斗篷的男孩》（让-奥诺雷·弗拉戈纳尔，1780s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: A Boy in a Red-Lined Cloak (让-奥诺雷·弗拉戈纳尔, 1780s) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：披红衬斗篷的男孩，让-奥诺雷·弗拉戈纳尔
+- 年代/地区：1780s，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: A Boy in a Red-Lined Cloak — 让-奥诺雷·弗拉戈纳尔'
+- 'Date/region: 1780s — 欧洲'
+- 'Medium/source: 油画 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1942.49
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1780s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1780s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《披红衬斗篷的男孩》](https://pre19century.chenhua.net/paintings/1780s/fragonard-boy-red-cloak-1780-44f6f0c7.jpg)
 
@@ -112,6 +143,6 @@ why_here_en: In the Europe sequence, A Boy in a Red-Lined Cloak (the attributed 
 
 ## English
 
-Created around 1782 by the attributed maker, A Boy in a Red-Lined Cloak belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Rococo: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, A Boy in a Red-Lined Cloak (the attributed maker, 1782) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from the 1780s: a boy wearing a red-lined cloak. The painting is small and half-length of the figure is included in the painting. The record is signed by Jean-Honoré Fragonard - a representative painter of the late Rococo, famous for his light brushstrokes and sensual skin tones - now in the collection of the Cleveland Museum of Art. The frame size is only 36×27 cm, open to CC0 1.0. The source site description does not include a detailed picture description, so this entry is written as a standardized file card based on the record fields and the artist's convention.
+Fragonard was a transitional figure: he inherited the Rococo vocabulary of Boucher and Watteau, and prepared a looser brushwork for the new tastes of the late eighteenth century. These small portraits of children are mostly for private appreciation rather than public commissions - the red cloak stands out particularly against the dark background, which is the usual technique of "a little bright color sets the overall picture" used in Rococo portraits.
+When looking at this painting, first look at the red patch: the loose brushstrokes and blurred edges of the cloak contrast with the delicate transition on the face - half of the Rococo skill is hidden between the "fast" of the clothing and the "slow" of the skin.

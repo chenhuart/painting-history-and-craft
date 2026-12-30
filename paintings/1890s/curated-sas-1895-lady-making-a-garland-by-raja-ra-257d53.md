@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raja Ravi Varma
+  date_original: '1895'
+  source_year: 1895
+  license: Public domain
+  object_name: 'Malayalam: മാലകെട്ടുന്ന സ്ത്രീ Lady making a garland title QS:P1476,ml:"മാലകെട്ടുന്ന സ്ത്രീ " label QS:Lml,"മാലകെട്ടുന്ന
+    സ്ത്രീ " label QS:Len,"Lady making a ga'
+  description: ''
 ---
 
 ## 中文

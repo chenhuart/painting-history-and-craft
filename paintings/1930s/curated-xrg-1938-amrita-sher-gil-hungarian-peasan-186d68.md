@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Amrita Sher-Gil
+  date_original: 1938-11
+  source_year: 1938
+  license: Public domain
+  object_name: Amrita Sher-Gil Hungarian Peasant 1938 Kiskunhalas
+  description: Hungarian Peasant 1938
 ---
 
 ## 中文

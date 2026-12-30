@@ -143,6 +143,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: circa 1330 date QS:P571,+1330-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1330
+  license: CC0
+  object_name: Iskandar Emerging from the Gloom
+  description: Iskandar Emerging from the Gloom, detached folio from the Great Mongol Shahnama. 59.06 × 43.18 cm. Iran, c.
+    1330. The Keir Collection of Islamic Art, on loan to the Dallas Museum of Art K.1.2014.389 recto (Keir catalogue number
+    PP.03)
 ---
 
 ## 中文

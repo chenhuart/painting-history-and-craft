@@ -140,6 +140,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Cameron Norman from Toronto, ON, Canada
+  date_original: 2013-03-11 10:06
+  source_year: 2013
+  license: CC BY 2.0
+  object_name: A-maze-ing Laughter close 2013
+  description: A-maze-ing Laughter by Yue Minjun in English Bay , Vancouver, Canada.
 ---
 
 ## 中文

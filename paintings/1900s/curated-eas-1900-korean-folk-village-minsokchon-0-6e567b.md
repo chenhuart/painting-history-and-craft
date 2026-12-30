@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: unknown painter, Joseon Period, Korea
+  date_original: Joseon Period
+  source_year: null
+  license: Public domain
+  object_name: Korean.Folk.Village-Minsokchon-04-alt
+  description: Another photo of this tiger, corrected from perspective. See Korean.Folk.Village-Minsokchon-04.jpg for more
+    details.
 ---
 
 ## 中文

@@ -90,12 +90,44 @@ note: '恩斯特·路德维希·基尔希纳 1918 至 1919 年的素描，题为
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，基尔希纳的山景不是风景写生，而是神经与山石的相互测绘：树越直，山越重，人越轻。达沃斯的山地给了基尔希纳第一次远离柏林的喘息。'
 description_zh: 本页是一件收录于欧洲图像序列的素描（石墨、毛笔、墨）文献《冷杉山景》，作者或署名为恩斯特·路德维希·基尔希纳，年代著录为1918/19。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by the attributed maker, Mountain Landscape with Fir Trees belongs to the visual tradition
-  of Europe and is rendered in painting. It can be read as a landscape image within Expressionism: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件素描（石墨、毛笔、墨）样本，年代著录为1918/19，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Mountain Landscape with Fir Trees (the attributed maker, 1918) serves as a painting example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: '1918/19, Davos, Switzerland. Drawing by Ernst Ludwig Kirchner, now in the collection of the Cleveland Museum
+  of Art. This is a sketch on paper, and the brush strokes and white space are more direct than the degree of completion.
+
+  Drawing by Ernst Ludwig Kirchner, 1918-1919, entitled Fir Mountain View, graphite, brush and ink, 34.6 × 50.7 cm paper,
+  Cleveland Museum of Art, open under CC0.
+
+  From 1918 to 1919, Kirchner convalesced in Davos, Switzerland, where mountain views were his dominant theme. He used brushes
+  and inks to paint fir trees: the tree trunks were pressed out with thick brushes, the'
+why_here_zh: 《冷杉山景》（恩斯特·路德维希·基尔希纳，1918/19）为欧洲序列提供一件素描（石墨、毛笔、墨）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mountain Landscape with Fir Trees (恩斯特·路德维希·基尔希纳, 1918/19) adds a 素描（石墨、毛笔、墨） sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：冷杉山景，恩斯特·路德维希·基尔希纳
+- 年代/地区：1918/19，欧洲
+- 媒介/来源：素描（石墨、毛笔、墨），Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Mountain Landscape with Fir Trees — 恩斯特·路德维希·基尔希纳'
+- 'Date/region: 1918/19 — 欧洲'
+- 'Medium/source: 素描（石墨、毛笔、墨） — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1963.86
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 素描（石墨、毛笔、墨） sample to the 欧洲 sequence, dated 1918/19, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件素描（石墨、毛笔、墨）样本，年代著录为1918/19，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 1918/19，瑞士 达沃斯。恩斯特·路德维希·基尔希纳的素描，今藏克利夫兰艺术博物馆。这是一件纸本素描，笔触和留白比完成度更直接。
@@ -110,6 +142,8 @@ why_here_en: In the Europe sequence, Mountain Landscape with Fir Trees (the attr
 
 ## English
 
-Created around 1918 by the attributed maker, Mountain Landscape with Fir Trees belongs to the visual tradition of Europe and is rendered in painting. It can be read as a landscape image within Expressionism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Mountain Landscape with Fir Trees (the attributed maker, 1918) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+1918/19, Davos, Switzerland. Drawing by Ernst Ludwig Kirchner, now in the collection of the Cleveland Museum of Art. This is a sketch on paper, and the brush strokes and white space are more direct than the degree of completion.
+Drawing by Ernst Ludwig Kirchner, 1918-1919, entitled Fir Mountain View, graphite, brush and ink, 34.6 × 50.7 cm paper, Cleveland Museum of Art, open under CC0.
+From 1918 to 1919, Kirchner convalesced in Davos, Switzerland, where mountain views were his dominant theme. He used brushes and inks to paint fir trees: the tree trunks were pressed out with thick brushes, the crowns were arranged with short horizontal lines, and the rocks were rubbed out with dry brushes. The entire painting retained the white space of the paper. The brushstrokes and white space were more direct than the degree of completion.
+When looking at this sketch, first look for the character of the lines: the vertical lines of the fir trees are straight and hard, and the outlines of the rocks are broken and wrinkled; then look at the blank spaces: the snow and sky are not drawn, the white of the paper is snow. This is the economy of expressionist sketches.
+The recorded dimensions of this painting are based on the museum's records. Along the way of expressionism, Kirchner's mountain scenes are not landscape sketches, but the mutual mapping of nerves and rocks: the straighter the trees, the heavier the mountains, and the lighter the people. The mountains of Davos gave Kirchner his first respite from Berlin.

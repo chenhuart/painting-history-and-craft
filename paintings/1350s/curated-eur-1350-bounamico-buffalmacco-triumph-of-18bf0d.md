@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Buonamico Buffalmacco
+  date_original: circa 1350 date QS:P571,+1350-00-00T00:00:00Z/9,P1480,Q5727902 (?)
+  source_year: 1350
+  license: Public domain
+  object_name: Triumph of Death label QS:Lde,"Triumph des Todes" label QS:Len,"Triumph of Death" label QS:Lfr,"Le Triomphe
+    de la Mort" label QS:Lit,"Trionfo della Morte"
+  description: detail
 ---
 
 ## 中文

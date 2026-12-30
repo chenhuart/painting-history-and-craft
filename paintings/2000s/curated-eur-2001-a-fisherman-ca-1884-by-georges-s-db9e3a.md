@@ -154,6 +154,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rawpixel Ltd
+  date_original: 2001-07-25 06:55
+  source_year: 2001
+  license: CC BY 2.0
+  object_name: A Fisherman (ca. 1884) by Georges Seurat. Original from Yale University Art Gallery. Digitally enhanced by
+    rawpixel. (50434033938)
+  description: Free download under CC Attribution (CC BY 4.0). Please credit the artist and rawpixel.com. Georges-Pierre Seurat
+    (1859–1891) was a French artist and painter. Seurat's paintings were known for vibrancy of color and the use of tiny brushstrok
 ---
 
 ## 中文

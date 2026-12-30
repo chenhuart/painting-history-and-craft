@@ -144,6 +144,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Salwa Farwaneh Dameh
+  date_original: '2026-08-27 21:58:41'
+  source_year: 2026
+  license: CC0
+  object_name: Umayyad Mosque courtyard and main prayer hall facade, Damascus
+  description: The southern facade of the Umayyad Mosque sanctuary, showing the classical columns, arched entryways, surviving
+    historical exterior mosaics, and the wet, reflective stone courtyard.
 ---
 
 ## 中文

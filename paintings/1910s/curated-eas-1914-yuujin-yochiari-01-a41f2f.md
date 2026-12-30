@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 横山大観
+  date_original: '1914'
+  source_year: 1914
+  license: Public domain
+  object_name: Yuujin-yochiari 01
+  description: 横山大観作《游刃有余地》左隻、1914年、東京国立博物館蔵
 ---
 
 ## 中文

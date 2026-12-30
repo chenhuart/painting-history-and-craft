@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Zunkir
+  date_original: '2023-01-12 10:29:03'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Personnage royal elephant Varakhsha
+  description: 'Wall painting from the Varakhsha Palace (Bukhara, Uzbekistan): royal figure on the back of an elephant fighting
+    wild beasts. About 730. Tashkent, State Museum of Arts of Uzbekistan (inv. no1618).'
 ---
 
 ## 中文

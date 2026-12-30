@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Attributed_to_Wu_Daozi
+  date_original: 8 th century date QS:P,+750-00-00T00:00:00Z/7
+  source_year: null
+  license: Public domain
+  object_name: Attributed to Wu Daozi. Flying Demon. Rubbing of a stone engraving in the Northern Yue Temple in Quyang, Hebei
+    Province. 97,5 cm high.
+  description: Attributed_to_Wu_Daozi._Flying_Demon._Rubbing_of_a_stone_engraving_in_the_Northern_Yue_Temple_in_Quyang,_Hebei_Province._97,5_cm_high.
+    Ming copy.
 ---
 
 ## 中文

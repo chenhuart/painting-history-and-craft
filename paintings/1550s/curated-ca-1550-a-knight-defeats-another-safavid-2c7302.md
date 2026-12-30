@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: 16 th century date QS:P,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: A knight defeats another, Safavid Herat, Iran, 16th century
+  description: 'A KNIGHT DEFEATS ANOTHER SAFAVID HERAT, IRAN, 16TH CENTURY An illustration to a Persian epic, opaque pigments
+    heightened with gold on paper, their steeds in the foreground, a knight tumbles forward, an army brandishing severed heads
+    in the '
 ---
 
 ## 中文

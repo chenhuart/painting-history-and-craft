@@ -155,6 +155,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous ( Ethiopia ) Unknown author
+  date_original: early 17 th century date QS:P571,+1650-00-00T00:00:00Z/7 (Early Gondarine)
+  source_year: 1650
+  license: Public domain
+  object_name: The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints
+  description: The central panel of this triptych features a version of Mary and the infant Christ based on a famous icon
+    from the Roman basilica of Santa Maria Maggiore that was believed to have been painted by St. Luke the Evangelist. Prints
+    of this pai
 ---
 
 ## 中文

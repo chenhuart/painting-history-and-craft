@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Paolo Veneziano
+  date_original: '2008-05-26 13:57:30'
+  source_year: 2008
+  license: CC BY-SA 3.0
+  object_name: Paolo Veneziano 008
+  description: Attributed to Paolo Veneziano, Crucifix , about 1325 Tempera on panel, 127 x 123 cm Slatine, Parish church.
 ---
 
 ## 中文

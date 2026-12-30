@@ -49,15 +49,22 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg/1280px-Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg/1280px-Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 蒙德里安 1942–1943 年的布面油画，127 × 127 厘米，纽约现代艺术博物馆藏。黑线消失，换成黄色短线与红、蓝、灰的小方块；画面像一张会闪的城市地图。
-description_en: Mondrian's 1942–43 oil on canvas, 127 × 127 cm, The Museum of Modern Art. Black lines disappear into yellow segments and small red, blue and grey squares; the surface reads like a city map that flickers.
+description_en: 'The grid loosened up. Mondrian heard jazz music and traffic in New York, and split the black lines into jumping
+  color blocks; he pursued "static balance" throughout his life, and finally painted "moving balance".
+
+  Mondrian''s oil on canvas, 1942-1943, 127 × 127 cm, entitled Jazz on Broadway, Museum of Modern Art, New York, public domain.
+  The black lines disappeared and were replaced by short yellow lines and small red, blue, and gray squares; the picture looked
+  like a flashing city map.
+
+  Mondrian moved to New York in the 1940s, and the traffic and jazz music of Broadway changed his paintings: the'
 evidence:
   claim: 1942–43，Broadway Boogie Woogie，皮特·蒙德里安，纽约现代艺术博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -74,15 +81,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  蒙德里安 1942 至 1943 年的布面油画，127 × 127 厘米，题为《百老汇爵士乐》，纽约现代艺术博物馆藏，属公有领域。黑线消失，换成黄色短线与红、蓝、灰的小方块；画面像一张会闪的城市地图。
-  
+note: '蒙德里安 1942 至 1943 年的布面油画，127 × 127 厘米，题为《百老汇爵士乐》，纽约现代艺术博物馆藏，属公有领域。黑线消失，换成黄色短线与红、蓝、灰的小方块；画面像一张会闪的城市地图。
+
+
   蒙德里安 1940 年代移居纽约，百老汇的车流与爵士乐改变了他的画面：黑线消失，换成黄色短线与红、蓝、灰的小方块，整张画像一张会闪的城市地图。他一生追求“静止的平衡”，最后画出了“动的平衡”。
-  
+
+
   看这张画先找黄线：黄色短线横竖交错，像百老汇的车灯；再看色块：红、蓝、灰的小方块散布，像街口的人群与楼影。
-  
-  格子松开了。蒙德里安在纽约听见爵士乐和车流，把黑线拆成会跳的色块。这张画是他对都市节奏的最终回应：平衡不再靠线，而靠色块的跳。127 × 127 厘米的方幅让黄色短线像百老汇的灯阵一样在画面上跳动。
+
+
+  格子松开了。蒙德里安在纽约听见爵士乐和车流，把黑线拆成会跳的色块。这张画是他对都市节奏的最终回应：平衡不再靠线，而靠色块的跳。127 × 127 厘米的方幅让黄色短线像百老汇的灯阵一样在画面上跳动。'
 image_sha256: a5fd539d0f1e57021911850c0ee26fa391d1f29f184b56c930d8d1502f129c95
+story_routes:
+- renaissance-world
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：百老汇爵士乐，皮特·蒙德里安
+- 年代/地区：1942–1943，美洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Broadway Boogie Woogie — Piet Mondrian'
+- 'Date/region: 1942–1943 — 美洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- grolier-codex-page4-1250ce
+- curated-ame-1750-casta-painting-all-70f2af
+- curated-ame-1750-casta-painting-by-luis-de-mena-81b52b
+why_here_zh: 《百老汇爵士乐》（皮特·蒙德里安，1942–1943）为美洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Broadway Boogie Woogie (Piet Mondrian, 1942–1943) adds a Oil on canvas sample to the 美洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 美洲 sequence, dated 1942–1943, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 格子松开了。蒙德里安在纽约听见爵士乐和车流，把黑线拆成会跳的色块；他一生追求“静止的平衡”，最后画出了“动的平衡”。
@@ -94,3 +131,11 @@ image_sha256: a5fd539d0f1e57021911850c0ee26fa391d1f29f184b56c930d8d1502f129c95
 看这张画先找黄线：黄色短线横竖交错，像百老汇的车灯；再看色块：红、蓝、灰的小方块散布，像街口的人群与楼影。
 
 格子松开了。蒙德里安在纽约听见爵士乐和车流，把黑线拆成会跳的色块。这张画是他对都市节奏的最终回应：平衡不再靠线，而靠色块的跳。127 × 127 厘米的方幅让黄色短线像百老汇的灯阵一样在画面上跳动。
+
+## English
+
+The grid loosened up. Mondrian heard jazz music and traffic in New York, and split the black lines into jumping color blocks; he pursued "static balance" throughout his life, and finally painted "moving balance".
+Mondrian's oil on canvas, 1942-1943, 127 × 127 cm, entitled Jazz on Broadway, Museum of Modern Art, New York, public domain. The black lines disappeared and were replaced by short yellow lines and small red, blue, and gray squares; the picture looked like a flashing city map.
+Mondrian moved to New York in the 1940s, and the traffic and jazz music of Broadway changed his paintings: the black lines disappeared and were replaced by short yellow lines and small squares of red, blue, and gray, making the entire painting a flashing city map. He pursued "static balance" throughout his life, and finally painted "dynamic balance".
+When looking at this painting, first look for the yellow lines: short yellow lines criss-crossing horizontally and vertically, like the headlights on Broadway; then look at the color blocks: small squares of red, blue, and gray scattered around, like the crowds and shadows of buildings at the intersection.
+The grid loosened up. Mondrian heard jazz music and traffic in New York, and split the black threads into dancing blocks of color. This painting is his final response to urban rhythm: balance no longer relies on lines, but on the jumping of color blocks. The square format of 127 x 127 centimeters allows short yellow lines to dance across the frame like a Broadway array of lights.

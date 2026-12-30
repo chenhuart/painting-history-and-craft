@@ -151,6 +151,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Juriaen Pool / Rachel Ruysch
+  date_original: 1716 date QS:P571,+1716-00-00T00:00:00Z/9
+  source_year: 1716
+  license: Public domain
+  object_name: Self portrait of Juriaen Pool II (1666-1745) with Rachel Ruysch (1664-1750) and their son Jan Willem Pool title
+    QS:P1476,en:"Self portrait of Juriaen Pool II (1
+  description: This image is available from the Netherlands Institute for Art History under digital ID 228715 .
 ---
 
 ## 中文

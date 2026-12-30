@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jerome O. Kilmartin
+  date_original: '1923'
+  source_year: 1923
+  license: Public domain
+  object_name: Stela with 132 hieroglyphs found at Chichen Itza, 1923
+  description: 'Photographer''s caption: " This stela was found by S.G. Morley on March 6, 1923 in the niche in the stairway
+    of El Caracol. There are 132 hieroglyphs carved on the front, both ends and the top and it is the longest text yet found
+    at Chichen '
 ---
 
 ## 中文

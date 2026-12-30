@@ -139,6 +139,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Johannes Vermeer
+  date_original: from 1660 until 1661 date QS:P571,+1660-00-00T00:00:00Z/8,P580,+1660-00-00T00:00:00Z/9,P582,+1661-00-00T00:00:00Z/9
+  source_year: 1660
+  license: Public domain
+  object_name: View of Delft title QS:P1476,en:"View of Delft " label QS:Len,"View of Delft " label QS:Les,"Vista de Delft"
+    label QS:Lhu,"Delft látképe" label QS:Lms,"Pemandan
+  description: 'View of Delft oil on canvas 96.5 x 115.7 cm signed b.l.: IVM 1660 - 1661'
 ---
 
 ## 中文

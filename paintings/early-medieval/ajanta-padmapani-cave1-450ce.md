@@ -65,7 +65,13 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 description_zh: 印度阿旃陀石窟第一窟《莲花手菩萨》壁画，约 5 世纪。
-description_en: Mural of Bodhisattva Padmapani, Cave 1, Ajanta, India, c. 5th century CE.
+description_en: 'The Ajanta Caves are located in Maharashtra, India. The mural of the Buddha with Lotus Hands in the first
+  cave was painted around the 5th century AD. The Bodhisattva wears a crown and gauze, holds a lotus in his right hand, his
+  body is slightly turned sideways, his eyes are lowered, and the background is dense branches and leaves and figures.
+
+  Ajanta painters used ocher, cinnabar, blue-green and white to cover the rock walls in layers, and then used thin lines to
+  outline the facial features and clothing patterns. The figure of the Bodhisattva is soft and full, with flowing lines. It
+  not only fo'
 note: '阿旃陀石窟位于印度马哈拉施特拉邦，第一窟的莲花手菩萨壁画约作于公元 5 世纪。菩萨头戴宝冠、身披轻纱，右手持莲花，身体微微侧转，目光低垂，背景是浓密的枝叶与人物群像。
 
 
@@ -73,6 +79,37 @@ note: '阿旃陀石窟位于印度马哈拉施特拉邦，第一窟的莲花手�
 
 
   看这幅画时，先看低垂的眼睛与微微倾斜的颈项，再看手中的莲花与身后的枝叶：宗教形象并未被画成僵硬的神像，而是带着呼吸与温度，让观者在静默中感到悲悯。'
+story_routes:
+- faces
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：阿旃陀第一窟：莲花手菩萨，古印度无名画师
+- 年代/地区：约 5 世纪（450—500），南亚
+- 媒介/来源：岩壁壁画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bodhisattva Padmapani, Ajanta Cave 1 — Anonymous Indian painter'
+- 'Date/region: 约 5 世纪（450—500） — 南亚'
+- 'Medium/source: Mural painting on rock — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ABodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《阿旃陀第一窟：莲花手菩萨》（古印度无名画师，约 5 世纪（450—500））为南亚序列提供一件岩壁壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bodhisattva Padmapani, Ajanta Cave 1 (Anonymous Indian painter, 约 5 世纪（450—500）) adds a Mural painting on rock
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Mural painting on rock sample to the 南亚 sequence, dated 约 5 世纪（450—500）, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件岩壁壁画样本，年代著录为约 5 世纪（450—500），便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ## 中文
@@ -84,3 +121,9 @@ note: '阿旃陀石窟位于印度马哈拉施特拉邦，第一窟的莲花手�
 阿旃陀画家以赭石、朱砂、蓝绿与白色在岩壁上层层罩染，然后用细线勾勒五官与衣纹。菩萨的身形柔和而饱满，线条流动，既遵循佛教造像的量度，又保留了笈多时代对人体与装饰的精细观察。
 
 看这幅画时，先看低垂的眼睛与微微倾斜的颈项，再看手中的莲花与身后的枝叶：宗教形象并未被画成僵硬的神像，而是带着呼吸与温度，让观者在静默中感到悲悯。
+
+## English
+
+The Ajanta Caves are located in Maharashtra, India. The mural of the Buddha with Lotus Hands in the first cave was painted around the 5th century AD. The Bodhisattva wears a crown and gauze, holds a lotus in his right hand, his body is slightly turned sideways, his eyes are lowered, and the background is dense branches and leaves and figures.
+Ajanta painters used ocher, cinnabar, blue-green and white to cover the rock walls in layers, and then used thin lines to outline the facial features and clothing patterns. The figure of the Bodhisattva is soft and full, with flowing lines. It not only follows the measurement of Buddhist statues, but also retains the meticulous observation of the human body and decoration of the Gupta period.
+When looking at this painting, first look at the lowered eyes and slightly tilted neck, and then look at the lotus in the hand and the branches and leaves behind it: the religious image is not painted as a rigid statue of a god, but with breath and warmth, allowing the viewer to feel compassion in silence.

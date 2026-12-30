@@ -150,6 +150,16 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Michael Garlick
+  date_original: '2017-07-20'
+  source_year: 2017
+  license: CC BY-SA 2.0
+  object_name: Hailes Old Church, Early c14th wall painting, huntsman and three hounds chasing hare 2 - geograph.org.uk -
+    5470985
+  description: 'Hailes Old Church: Early c14th wall painting, huntsman and three hounds chasing hare 2'
 ---
 
 ## 中文

@@ -6,7 +6,8 @@ type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年�
 review_status: clean
 title: 《阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式》
 title_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602)
-title_original: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602)
+title_original: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian,
+  1551–1602)
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1600
 date_label: c. 1602–3
@@ -71,7 +72,8 @@ image_repo: pre19century
 image_original_sha256: 2ff8eb7928c17a285b51a2e5c6dc1db1bfe71476bb97a94dcdacfceb053372d1
 image_processing: long-edge-1600-q82
 image_alt_zh: 阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式，蛋彩，c. 1602–3
-image_alt_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602), gum tempera, ink, and gold on paper, c. 1602–3
+image_alt_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian,
+  1551–1602), gum tempera, ink, and gold on paper, c. 1602–3
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +82,32 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 本页出自一份阿克巴传记的副本，该传记于1605年阿克巴去世前不久完成。
-description_en: This page is from a copy of the biography of Akbar that was completed not long before his death in 1605.
-note: |-
-  一页莫卧儿细密画，出自《阿克巴纪事》（Akbar-nama）第 126 幅插图：《阿克巴的儿子们行割礼仪式》，画心 22.9×12.1 厘米，含边框整页 34.7×22.5 厘米。记录署名 Dharam Das——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经 Andrew R. and Martha Holden Jennings 基金购藏，以 CC0 开放；成书年代约 1602–3 年。
-  
+description_en: 'A page of Mughal miniature painting from the Akbar-nama, Illustration 126: "The Circumcision Ceremony of
+  Akbar''s Sons", center 22.9 x 12.1 cm, full page 34.7 x 22.5 cm including border. Attribution recorded to Dharam Das, one
+  of the illustrators of Akbar''s Chronicle; now in the collection of the Cleveland Museum of Art through the Andrew R. and
+  Martha Holden Jennings Fund, available under CC0; dated c. 1602–3.
+
+  Source Note: This page comes from a copy of Akbar''s biography, completed shortly before Akbar''s death in 1605. Circumcision
+  is a royal ceremony: figures, musical instruments and ritual p'
+note: '一页莫卧儿细密画，出自《阿克巴纪事》（Akbar-nama）第 126 幅插图：《阿克巴的儿子们行割礼仪式》，画心 22.9×12.1 厘米，含边框整页 34.7×22.5 厘米。记录署名 Dharam Das——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经
+  Andrew R. and Martha Holden Jennings 基金购藏，以 CC0 开放；成书年代约 1602–3 年。
+
+
   源注著录：本页出自一份阿克巴传记的副本，该传记于 1605 年阿克巴去世前不久完成。割礼是皇室仪式：人物、乐器与仪式队列构成画面，细密画把典礼画成「事件」而非仪式说明——观者看到的是宫廷生活的切片。
-  
+
+
   看这页先找仪式的中心：谁是画面焦点。再看人物队列——典礼的等级就藏在位置的远近里；仪式的队列与乐器的排列，让典礼成为一场「被观看的事件」。
-  
-  读这页先找乐器的排列：仪式的听觉靠乐器的位置表达；再看人物之间的间距——典礼的等级就藏在间距里。
+
+
+  读这页先找乐器的排列：仪式的听觉靠乐器的位置表达；再看人物之间的间距——典礼的等级就藏在间距里。'
 note_en: 'This page is from a copy of the biography of Akbar that was completed not long before his death in 1605.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: c. 1602–3，Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602)，Dharam Das，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
+  claim: c. 1602–3，Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian,
+    1551–1602)，Dharam Das，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: '1971.76'
   reference_url: https://clevelandart.org/art/1971.76
@@ -114,12 +127,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1600s/circumcision-ceremony-for-akbar-s-sons-painting-126-from-an-ak-1600-5e7c5d03-detail.jpg
   alt_zh: 阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式，局部
-  alt_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602), detail
+  alt_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602),
+    detail
   caption_zh: 局部
   caption_en: Detail
   width: 1056
   height: 1600
   sha256: 5e7c5d038f42ae84e73d6d1222ddf6f19bf9cab591e3d48b8a97a5cd321b3387
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第1，Dharam Das
+- 年代/地区：c. 1602–3，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Circumcision ceremony for Akbar’s sons, painting 1 — Dharam Das'
+- 'Date/region: c. 1602–3 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.76
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的》（Dharam Das，c. 1602–3）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nam (Dharam Das, c. 1602–3) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1602–3, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1602–3，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式，蛋彩，c. 1602–3](https://pre19century.chenhua.net/paintings/1600s/circumcision-ceremony-for-akbar-s-sons-painting-126-from-an-ak-1600-8350c2ff.jpg)
@@ -131,3 +176,10 @@ images:
 看这页先找仪式的中心：谁是画面焦点。再看人物队列——典礼的等级就藏在位置的远近里；仪式的队列与乐器的排列，让典礼成为一场「被观看的事件」。
 
 读这页先找乐器的排列：仪式的听觉靠乐器的位置表达；再看人物之间的间距——典礼的等级就藏在间距里。
+
+## English
+
+A page of Mughal miniature painting from the Akbar-nama, Illustration 126: "The Circumcision Ceremony of Akbar's Sons", center 22.9 x 12.1 cm, full page 34.7 x 22.5 cm including border. Attribution recorded to Dharam Das, one of the illustrators of Akbar's Chronicle; now in the collection of the Cleveland Museum of Art through the Andrew R. and Martha Holden Jennings Fund, available under CC0; dated c. 1602–3.
+Source Note: This page comes from a copy of Akbar's biography, completed shortly before Akbar's death in 1605. Circumcision is a royal ceremony: figures, musical instruments and ritual processions constitute the picture. The miniature painting depicts the ceremony as an "event" rather than a ritual explanation - what the viewer sees is a slice of palace life.
+When looking at this page, first look for the center of the ceremony: who is the focus of the picture. Look at the queue of people again - the level of the ceremony is hidden in the distance of the location; the queue of the ceremony and the arrangement of the musical instruments make the ceremony a "viewed event".
+When reading this page, first look for the arrangement of the instruments: the auditory feeling of the ceremony is expressed by the position of the instruments; then look at the spacing between the figures - the hierarchy of the ceremony is hidden in the spacing.

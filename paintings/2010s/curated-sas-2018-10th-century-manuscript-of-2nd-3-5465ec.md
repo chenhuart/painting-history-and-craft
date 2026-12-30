@@ -154,6 +154,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ms Sarah Welch
+  date_original: '2018-10-29'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: 10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali
+    scripts
+  description: ''
 ---
 
 ## 中文

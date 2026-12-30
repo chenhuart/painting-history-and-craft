@@ -144,6 +144,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gary Todd from Xinzheng, China
+  date_original: 2019-08-02 19:15
+  source_year: 2019
+  license: Public domain
+  object_name: Pompeii, Macellum, Ancient Roman Fresco of Odysseus and Penelope (48441967016)
+  description: Pompeii, Macellum, Ancient Roman fresco of Odysseus and Penelope.
 ---
 
 ## 中文

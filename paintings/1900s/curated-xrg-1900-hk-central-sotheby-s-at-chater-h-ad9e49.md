@@ -142,6 +142,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MATOWU HAUDOSM
+  date_original: '2025-09-18 17:33:01'
+  source_year: 2025
+  license: CC0
+  object_name: HK Central Sotheby's at Chater House Auction preview September 2025 N13P 147
+  description: HK Central Sotheby's at Chater House Auction preview in September 2025 Zhang Xiaogang {1958} 張曉剛
 ---
 
 ## 中文

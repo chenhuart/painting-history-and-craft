@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《烟江帆影图》，13 世纪。夏旉（中国，活跃于13世纪）协助。
-description_en: Full Sail on the Misty River (煙江颿景圖), 1200s. Assisted by Xia Sheng (Chinese, active 1200s).
-note: |-
-  一幅约作于十三世纪的绢本水墨挂轴：《烟江帆影图》——烟水苍茫的江面上，一帆借风而行。画心24.2×26.1厘米，连同装裱整体80×50厘米。记录署名夏生（源著录作夏旉，活跃于十三世纪，为夏圭画派传称之作）。现藏克利夫兰艺术博物馆，为 A. Dean Perry 夫人遗赠，以 CC0 开放。
-  
-  「烟江」与「平远」是宋代水墨山水的经典题材：范宽、郭熙写北方大山大水，米芾、牧溪与夏圭一派则写江南烟水——远山如enie 淡，帆影片片，水与天的界限被雾气吃掉，「远」成为画面的主题。此类小挂轴多为文房清玩，观画如观一段行程：帆在动，烟在动，唯江岸不动。CC0 使挂轴可自由下载与引用。
-  
-  看这幅画，先找帆——烟江画里帆是最小也最亮的一点，是全画的「眼」；再看远山的淡墨层次，越远越淡，三层淡墨就是三重空间。
+description_en: 'A hanging scroll of ink on silk painted around the 13th century: "Sail Shadow on the Smokey River" - On the
+  vast river with smoke and water, a sail is riding on the wind. The center of the painting is 24.2 x 26.1 cm, and the whole
+  frame is 80 x 50 cm. The record is signed Xia Sheng (originally recorded as Xia Chang, who was active in the 13th century
+  and is a legendary work of the Xia Gui School). Currently in the collection of the Cleveland Museum of Art, bequeathed by
+  Mrs. A. Dean Perry, open under CC0.
+
+  "Smoky River" and "Pingyuan" are classic themes of ink landscapes in the Song Dynasty: Fa'
+note: '一幅约作于十三世纪的绢本水墨挂轴：《烟江帆影图》——烟水苍茫的江面上，一帆借风而行。画心24.2×26.1厘米，连同装裱整体80×50厘米。记录署名夏生（源著录作夏旉，活跃于十三世纪，为夏圭画派传称之作）。现藏克利夫兰艺术博物馆，为
+  A. Dean Perry 夫人遗赠，以 CC0 开放。
+
+
+  「烟江」与「平远」是宋代水墨山水的经典题材：范宽、郭熙写北方大山大水，米芾、牧溪与夏圭一派则写江南烟水——远山如enie 淡，帆影片片，水与天的界限被雾气吃掉，「远」成为画面的主题。此类小挂轴多为文房清玩，观画如观一段行程：帆在动，烟在动，唯江岸不动。CC0
+  使挂轴可自由下载与引用。
+
+
+  看这幅画，先找帆——烟江画里帆是最小也最亮的一点，是全画的「眼」；再看远山的淡墨层次，越远越淡，三层淡墨就是三重空间。'
 note_en: 'Full Sail on the Misty River (煙江颿景圖), 1200s. Assisted by Xia Sheng (Chinese, active 1200s).
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1200s，Full Sail on the Misty River，夏生，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1177
   height: 1600
   sha256: 38628ff22cabd98c84215ae861e0d2a0bc06a4fdabcb5b5eaa45640bd10214a9
+story_routes:
+- light
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：雾中河上全帆行，夏生
+- 年代/地区：1200s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Full Sail on the Misty River — Xia Sheng'
+- 'Date/region: 1200s — 中国'
+- 'Medium/source: Fan painting; ink on silk — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1997.90
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《雾中河上全帆行》（夏生，1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Full Sail on the Misty River (Xia Sheng, 1200s) adds a Fan painting; ink on silk sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Fan painting; ink on silk sample to the 中国 sequence, dated 1200s, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![雾中河上全帆行，绢本水墨，1200s](https://pre19century.chenhua.net/paintings/1200s/full-sail-on-the-misty-river-1200-14c06d77.jpg)
@@ -127,3 +168,9 @@ images:
 「烟江」与「平远」是宋代水墨山水的经典题材：范宽、郭熙写北方大山大水，米芾、牧溪与夏圭一派则写江南烟水——远山如enie 淡，帆影片片，水与天的界限被雾气吃掉，「远」成为画面的主题。此类小挂轴多为文房清玩，观画如观一段行程：帆在动，烟在动，唯江岸不动。CC0 使挂轴可自由下载与引用。
 
 看这幅画，先找帆——烟江画里帆是最小也最亮的一点，是全画的「眼」；再看远山的淡墨层次，越远越淡，三层淡墨就是三重空间。
+
+## English
+
+A hanging scroll of ink on silk painted around the 13th century: "Sail Shadow on the Smokey River" - On the vast river with smoke and water, a sail is riding on the wind. The center of the painting is 24.2 x 26.1 cm, and the whole frame is 80 x 50 cm. The record is signed Xia Sheng (originally recorded as Xia Chang, who was active in the 13th century and is a legendary work of the Xia Gui School). Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
+"Smoky River" and "Pingyuan" are classic themes of ink landscapes in the Song Dynasty: Fan Kuan and Guo Xi wrote about the mountains and rivers in the north, while Mi Fu, Mu Xi and Xia Gui wrote about the smoke and water in the south of the Yangtze River - the distant mountains are as pale as enie, the sails film, the boundary between water and sky is eaten away by the fog, and "distance" becomes the theme of the painting. These small hanging scrolls are mostly kept as a plaything in the study room. Viewing the paintings is like observing a journey: the sails are moving, the smoke is moving, but the river bank is motionless. CC0 makes hanging scrolls freely downloadable and referenceable.
+When looking at this painting, first look for the sail - in the Yanjiang painting, the sail is the smallest and brightest point, the "eye" of the whole painting. Then look at the light ink layers of the distant mountains. The farther away they are, the lighter they become. The three layers of light ink represent the triple space.

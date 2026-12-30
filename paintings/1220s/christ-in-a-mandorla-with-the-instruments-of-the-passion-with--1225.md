@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: e3ffc73b3b4867bf8ec253ccfd776e19688969fb65acf2cb6bf28d7302c8f606
 image_processing: long-edge-1600-q82
 image_alt_zh: 杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐，蛋彩，c. 1230s
-image_alt_en: Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence below, tempera and gold on wood, c. 1230s
+image_alt_en: Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence below, tempera
+  and gold on wood, c. 1230s
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
-description_en: This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported.
-note: |-
-  一幅约作于十三世纪二十至四十年代的蛋彩画：《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》。无框尺寸42.4×12厘米——窄而高的板画。记录署名 Berlinghiero（贝林圭耶罗）——源站记为托斯卡纳画派先驱、比萨与卢卡地区的「曼涅拉」传统代表。现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
-  
-  源著录点出这类作品的性质：这是一幅小型祭坛画，专为家居内饰或私人小教堂而作，由三块画板组成，可折叠、便于携带——十三世纪的「便携式祭坛画」是信徒家庭祈祷的实物。基督居于杏仁形光轮（mandorla）中，手持受难刑具（柱子、钉子、荆棘冠等），下方两位圣徒——圣斯德望（初代殉道者）与圣老楞佐（执盘烤肉的殉道者）——是罗马教会的重要见证者。CC0 使全图可自由下载与引用。
-  
-  看这幅板画，先找基督手中的刑具——受难物是「预告」，不是「重现」；再看两侧圣徒的尺寸与姿态，圣徒略小于基督，等级以尺度呈现，这是中世纪板画的语法规则。
-note_en: 'This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported.
+description_en: 'A tempera painting from around the 1320s to 1340s: "Christ in an almond-shaped halo with the instruments
+  of crucifixion, with Saints Stephen and Saint Lawrence below." Unframed size 42.4 x 12 cm - narrow and tall panel painting.
+  The record is signed by Berlinghiero - the origin is recorded as a pioneer of the Tuscan School of painting and a representative
+  of the "Mannera" tradition in Pisa and Lucca. Currently in the collection of the Cleveland Museum of Art, donated by the
+  John Huntington Art and Polytechnic Trust, open under CC0.
+
+  The source description points out the nature of this type of w'
+note: '一幅约作于十三世纪二十至四十年代的蛋彩画：《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》。无框尺寸42.4×12厘米——窄而高的板画。记录署名 Berlinghiero（贝林圭耶罗）——源站记为托斯卡纳画派先驱、比萨与卢卡地区的「曼涅拉」传统代表。现藏克利夫兰艺术博物馆，经
+  John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  源著录点出这类作品的性质：这是一幅小型祭坛画，专为家居内饰或私人小教堂而作，由三块画板组成，可折叠、便于携带——十三世纪的「便携式祭坛画」是信徒家庭祈祷的实物。基督居于杏仁形光轮（mandorla）中，手持受难刑具（柱子、钉子、荆棘冠等），下方两位圣徒——圣斯德望（初代殉道者）与圣老楞佐（执盘烤肉的殉道者）——是罗马教会的重要见证者。CC0
+  使全图可自由下载与引用。
+
+
+  看这幅板画，先找基督手中的刑具——受难物是「预告」，不是「重现」；再看两侧圣徒的尺寸与姿态，圣徒略小于基督，等级以尺度呈现，这是中世纪板画的语法规则。'
+note_en: 'This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it
+  to be folded and easily transported.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1230s，Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence below，Berlinghiero，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +120,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐，Berlinghiero
+- 年代/地区：c. 1230s，欧洲
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Christ in a Mandorla, with the instruments of the  — Berlinghiero'
+- 'Date/region: c. 1230s — 欧洲'
+- 'Medium/source: tempera and gold on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1966.237.c
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》（Berlinghiero，c. 1230s）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Christ in a Mandorla, with the instruments of the Passion, with St. St (Berlinghiero, c. 1230s) adds a tempera
+  and gold on wood sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a tempera and gold on wood sample to the 欧洲 sequence, dated c. 1230s, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐，蛋彩，c. 1230s](https://pre19century.chenhua.net/paintings/1220s/christ-in-a-mandorla-with-the-instruments-of-the-passion-with--1225-bdbb0a03.jpg)
@@ -117,3 +160,9 @@ audit:
 源著录点出这类作品的性质：这是一幅小型祭坛画，专为家居内饰或私人小教堂而作，由三块画板组成，可折叠、便于携带——十三世纪的「便携式祭坛画」是信徒家庭祈祷的实物。基督居于杏仁形光轮（mandorla）中，手持受难刑具（柱子、钉子、荆棘冠等），下方两位圣徒——圣斯德望（初代殉道者）与圣老楞佐（执盘烤肉的殉道者）——是罗马教会的重要见证者。CC0 使全图可自由下载与引用。
 
 看这幅板画，先找基督手中的刑具——受难物是「预告」，不是「重现」；再看两侧圣徒的尺寸与姿态，圣徒略小于基督，等级以尺度呈现，这是中世纪板画的语法规则。
+
+## English
+
+A tempera painting from around the 1320s to 1340s: "Christ in an almond-shaped halo with the instruments of crucifixion, with Saints Stephen and Saint Lawrence below." Unframed size 42.4 x 12 cm - narrow and tall panel painting. The record is signed by Berlinghiero - the origin is recorded as a pioneer of the Tuscan School of painting and a representative of the "Mannera" tradition in Pisa and Lucca. Currently in the collection of the Cleveland Museum of Art, donated by the John Huntington Art and Polytechnic Trust, open under CC0.
+The source description points out the nature of this type of work: it is a small altarpiece, specially made for home interiors or private chapels. It consists of three panels and is foldable and portable - the "portable altarpiece" of the thirteenth century was a physical object for family prayers of believers. Christ resides in an almond-shaped halo (mandorla), holding the instruments of torture (pillars, nails, crown of thorns, etc.). The two saints below - Saint Stephen (the first martyr) and Saint Lawrence (the martyr holding the roasted meat) - are important witnesses of the Roman Church. CC0 makes the entire image freely downloadable and referenceable.
+When looking at this panel painting, first look for the instruments of torture in the hands of Christ - the crucifixion is a "premonition", not a "reappearance"; then look at the size and posture of the saints on both sides. The saints are slightly smaller than Christ, and the hierarchy is presented in scale. This is the grammatical rule of medieval panel paintings.

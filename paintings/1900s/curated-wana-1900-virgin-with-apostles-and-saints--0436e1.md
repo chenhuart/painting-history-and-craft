@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Constantinople master
+  date_original: mid 14th century
+  source_year: null
+  license: Public domain
+  object_name: Virgin with apostles and saints (14th c., Constantinople)
+  description: 'Η Παναγία βρεφοκρατούσα με αποστόλους και αγίους μέσα 14ου αιώνα, 71x92εκ. άγνωστος ζωγράφος από την Κωνσταντινούπολη
+    Στην εικόνα αυτή παριστάνεται μετωπική και μέχρι τη μέση η Παναγία που κρατεί τον Χριστό μπροστά στο στήθος της και με
+    τα '
 ---
 
 ## 中文

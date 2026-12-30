@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sahibdin
+  date_original: from 1649 until 1653 date QS:P571,+1650-00-00T00:00:00Z/7,P580,+1649-00-00T00:00:00Z/9,P582,+1653-00-00T00:00:00Z/9
+  source_year: 1649
+  license: Public domain
+  object_name: Battle at Lanka, Ramayana, Udaipur, 1649-53
+  description: Battle at Lanka, Ramayana, by Sahib Din. Battle between the armies of Rama and the King of Lanka. Udaipur,
+    1649–1653. "Sahib Din's illustration shows in grisly detail a fierce landmark battle. It takes place between Rama's army
+    of monkeys a
 ---
 
 ## 中文

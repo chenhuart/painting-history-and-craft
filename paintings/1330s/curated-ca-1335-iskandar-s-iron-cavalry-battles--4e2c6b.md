@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: Circa 1335
+  source_year: 1335
+  license: Public domain
+  object_name: Iskandar's Iron Cavalry Battles King Fur of Hind, folio from the Great Ilkhanid Shahnama
+  description: Iskandar's Iron Cavalry Battles King Fur of Hind, illustrated folio from the Great Ilkhanid Shahnama. Artist
+    Unknown. Ink, colors, gold, and silver on paper. 50.2 x 39.5 cm. Tabriz, c. 1335. Harvard Art Museums 1955.167 verso
 ---
 
 ## 中文

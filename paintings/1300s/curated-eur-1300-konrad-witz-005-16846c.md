@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Konrad Witz
+  date_original: circa 1440s date QS:P,+1440-00-00T00:00:00Z/8,P1480,Q5727902
+  source_year: 1440
+  license: Public domain
+  object_name: 'German: Christus am Kreuz Christ on the Cross title QS:P1476,de:"Christus am Kreuz " label QS:Lde,"Christus
+    am Kreuz " label QS:Len,"Christ on the Cross" label '
+  description: ''
 ---
 
 ## 中文

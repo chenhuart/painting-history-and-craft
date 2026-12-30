@@ -150,6 +150,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Arghun al-Kamili (calligraphy), Muhammad ibn Sayf al-Din Baghdadi (al-Naqqash) (illumination)
+  date_original: September-October 1325
+  source_year: 1325
+  license: Public domain
+  object_name: Illuminated frontispiece from the Ilkhanid Qur'an manuscript
+  description: Illuminated frontispiece from the Ilkhanid Qur'an manuscript copied by Arghun al-Kamili and illuminated by
+    Muhammad ibn Sayf al-Din Baghdadi (al-Naqqash). Ink, opaque watercolor and gold on paper. Iraq, probably Baghdad, dated
+    Shawwal 725 A
 ---
 
 ## 中文

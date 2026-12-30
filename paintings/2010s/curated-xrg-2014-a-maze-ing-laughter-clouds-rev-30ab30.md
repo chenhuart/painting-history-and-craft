@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: PamMcP
+  date_original: '2014-08-26 15:33:15'
+  source_year: 2014
+  license: CC BY-SA 4.0
+  object_name: A-maze-ing laughter clouds (rev)
+  description: A-maze-ing Laughter sculpture by Yue Minjun, Morton Park, West End, Vancouver
 ---
 
 ## 中文

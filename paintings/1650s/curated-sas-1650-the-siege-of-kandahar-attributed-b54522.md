@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mughal, circa 1650
+  date_original: '1650'
+  source_year: 1650
+  license: Public domain
+  object_name: The Siege of Kandahar. Attributed to Payag Mughal, mid-17th century. Opaque watercolor on paper. The Knellington
+    Collection, Courtesy Harvard University Art Mus
+  description: The Siege of Kandahar. Attributed to Payag Mughal, mid-17th century. Opaque watercolor on paper. The Knellington
+    Collection, Courtesy Harvard University Art Museums, Cambridge, Massachusetts "If Murad's siege raised the spirits of
+    his imper
 ---
 
 ## 中文

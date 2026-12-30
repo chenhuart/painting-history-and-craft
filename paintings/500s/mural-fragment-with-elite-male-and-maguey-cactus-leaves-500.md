@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这位衣着华丽的精英男性属于一排相同的形象，他们沿着特奥蒂瓦坎一处富人公寓院落的庭院墙壁列队行进。
-description_en: This richly dressed elite male belonged to a row of identical figures who processed along the walls of a patio in one of Teotihuacán’s wealthy apartment compounds.
-note: |-
-  一幅约作于五至六世纪的壁画残片：一位衣着华丽的精英男性与龙舌兰属仙人掌的叶，整体83.2×116.2厘米。出自墨西哥特奥蒂瓦坎一处富人公寓院落的庭院墙壁——画中人与一排相同形象一起，沿院墙列队行进。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  特奥蒂瓦坎是公元元年前后兴起的中型城市，其壁画以羽蛇神、仪式队列与植物纹样著称；此类「列队贵族」图像反复出现于住宅院落，说明画面不是孤立肖像，而是仪典序列中的一环。龙舌兰叶在墨西哥中部仪式生活里是常见母题，与朝圣、采集和祭祀活动相关。CC0 意味着这帧残片可自由用于出版与再创作。
-  
-  看这块残片，先找人物衣饰的重复纹样——列队形象彼此相同，个人被织进集体仪式；再看龙舌兰叶的硬边与壁画底面的关系，那是六世纪墨西哥中部的墙面语言。
-note_en: 'This richly dressed elite male belonged to a row of identical figures who processed along the walls of a patio in one of Teotihuacán’s wealthy apartment compounds.
+description_en: 'A fragment of a mural dating from the 5th to 6th century: a richly dressed elite male with leaves of an agave
+  cactus. The overall size is 83.2 × 116.2 cm. From the courtyard wall of a wealthy apartment complex in Teotihuacan, Mexico
+  - the people in the painting are marching along the courtyard wall together with a row of identical figures. Documented
+  by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available
+  under CC0.
+
+  Teotihuacan was a medium-sized city that arose around the first year of the Christian era. Its murals are f'
+note: '一幅约作于五至六世纪的壁画残片：一位衣着华丽的精英男性与龙舌兰属仙人掌的叶，整体83.2×116.2厘米。出自墨西哥特奥蒂瓦坎一处富人公寓院落的庭院墙壁——画中人与一排相同形象一起，沿院墙列队行进。记录未著录作者，现藏克利夫兰艺术博物馆，经
+  J. H. Wade 基金购藏，以 CC0 开放。
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  特奥蒂瓦坎是公元元年前后兴起的中型城市，其壁画以羽蛇神、仪式队列与植物纹样著称；此类「列队贵族」图像反复出现于住宅院落，说明画面不是孤立肖像，而是仪典序列中的一环。龙舌兰叶在墨西哥中部仪式生活里是常见母题，与朝圣、采集和祭祀活动相关。CC0
+  意味着这帧残片可自由用于出版与再创作。
+
+
+  看这块残片，先找人物衣饰的重复纹样——列队形象彼此相同，个人被织进集体仪式；再看龙舌兰叶的硬边与壁画底面的关系，那是六世纪墨西哥中部的墙面语言。'
+note_en: 'This richly dressed elite male belonged to a row of identical figures who processed along the walls of a patio in
+  one of Teotihuacán’s wealthy apartment compounds.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 500–550，Mural Fragment with Elite Male and Maguey Cactus Leaves，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -123,7 +134,39 @@ subtheme_en: Mural
 themes_secondary:
 - 壁画
 why_included: 补足「材料与技法 / 壁画」子线索：《描绘贵族男子和龙舌兰叶的壁画残片》以壁画残片进入材料与墙面尺度的讨论。
-why_included_en: 'Fills the “Material and Technique / Mural” thread: Mural Fragment with Elite Male and Maguey Cactus Leaves enters through a wall-painting fragment and the scale of the wall.'
+why_included_en: 'Fills the “Material and Technique / Mural” thread: Mural Fragment with Elite Male and Maguey Cactus Leaves
+  enters through a wall-painting fragment and the scale of the wall.'
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：描绘贵族男子和龙舌兰叶的壁画残片，作者不详（源站未著录）
+- 年代/地区：500–550，中南美
+- 媒介/来源：壁画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Mural Fragment with Elite Male and Maguey Cactus L — 作者不详（源站未著录）'
+- 'Date/region: 500–550 — 中南美'
+- 'Medium/source: fresco on wall fragment — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1963.252
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《描绘贵族男子和龙舌兰叶的壁画残片》（作者不详（源站未著录），500–550）为中南美序列提供一件壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mural Fragment with Elite Male and Maguey Cactus Leaves (作者不详（源站未著录）, 500–550) adds a fresco on wall fragment
+  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a fresco on wall fragment sample to the 中南美 sequence, dated 500–550, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件壁画样本，年代著录为500–550，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![描绘贵族男子和龙舌兰叶的壁画残片，壁画，500–550](https://pre19century.chenhua.net/paintings/500s/mural-fragment-with-elite-male-and-maguey-cactus-leaves-500-d7f10ab5.jpg)
@@ -133,3 +176,9 @@ why_included_en: 'Fills the “Material and Technique / Mural” thread: Mural F
 特奥蒂瓦坎是公元元年前后兴起的中型城市，其壁画以羽蛇神、仪式队列与植物纹样著称；此类「列队贵族」图像反复出现于住宅院落，说明画面不是孤立肖像，而是仪典序列中的一环。龙舌兰叶在墨西哥中部仪式生活里是常见母题，与朝圣、采集和祭祀活动相关。CC0 意味着这帧残片可自由用于出版与再创作。
 
 看这块残片，先找人物衣饰的重复纹样——列队形象彼此相同，个人被织进集体仪式；再看龙舌兰叶的硬边与壁画底面的关系，那是六世纪墨西哥中部的墙面语言。
+
+## English
+
+A fragment of a mural dating from the 5th to 6th century: a richly dressed elite male with leaves of an agave cactus. The overall size is 83.2 × 116.2 cm. From the courtyard wall of a wealthy apartment complex in Teotihuacan, Mexico - the people in the painting are marching along the courtyard wall together with a row of identical figures. Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
+Teotihuacan was a medium-sized city that arose around the first year of the Christian era. Its murals are famous for Quetzalcoatl, ritual queues, and plant patterns. Such images of "nobles in procession" appear repeatedly in residential courtyards, indicating that the picture is not an isolated portrait, but a link in a ceremonial sequence. The agave leaf is a common motif in central Mexican ritual life, associated with pilgrimages, gatherings, and ritual activities. CC0 means that the frame fragment can be freely used for publication and re-creation.
+Looking at this fragment, first look for the repeated patterns of the characters' clothing - the formation images are the same, and individuals are woven into the collective ritual; then look at the relationship between the hard edges of the agave leaves and the bottom surface of the mural, which is the wall language of central Mexico in the sixth century.

@@ -153,6 +153,16 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sailko
+  date_original: '2016-05-27 17:17:00'
+  source_year: 2016
+  license: CC BY 3.0
+  object_name: Bottega del ghirlandaio, pala ghirlandaiesca di s. andrea a san donnino, 1490 ca., sacra conversazione attr.
+    a david ghirlandaio, 04 cinghiale
+  description: ''
 ---
 
 ## 中文

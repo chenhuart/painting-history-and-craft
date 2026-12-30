@@ -149,6 +149,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: between 1390 and 1353 BC date QS:P,-1350-00-00T00:00:00Z/7,P1319,-1390-00-00T00:00:00Z/9,P1326,-1353-00-00T00:00:00Z/9
+    E
+  source_year: 1390
+  license: CC0
+  object_name: 'Fragments of a wall painting from a tomb chapel title QS:P1476,en:"Fragments of a wall painting from a tomb
+    chapel " label QS:Len,"Fragments of a wall painting '
+  description: ''
 ---
 
 ## 中文

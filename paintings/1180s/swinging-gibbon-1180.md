@@ -80,17 +80,25 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《猿戏图》，12世纪末至13世纪初。传为夏圭（中国，活跃于约1209–约 1243年左右）。册页；绢本水墨设色；画心：24.8 x 26.5厘米（9 3/4 x 10 7/16英寸）
-description_en: 'Swinging Gibbon, late 1100s–early 1200s. Attributed to Xia Gui (Chinese, active c. 1209–c. 1243). Album leaf; ink and color on silk; image: 24.8 x 26.5 cm (9 3/4 x 10 7/16 in.).'
-note: |-
-  一幅约作于十二世纪末至十三世纪初的绢本水墨设色册页：《猿戏图》——长臂猿荡于枝间，戏态可掬。画心24.8×26.5厘米。记录传为夏珪所作——源著录记夏圭（活跃于约1209–约1243年），南宋画院待诏，山水与人物、动物皆能，与马远并称「马夏」，后世称「夏半边」。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
-  
+description_en: 'An album of ink and color on silk painted around the end of the twelfth century to the beginning of the thirteenth
+  century: "Ape Play" - a gibbon swinging among the branches, showing a dramatic look. The heart of the painting is 24.8 x
+  26.5 cm. The record is attributed to Xia Gui - the source records Xia Gui (active from about 1209 to about 1243), who was
+  waiting for an imperial edict from the Painting Academy of the Southern Song Dynasty. He painted landscapes, figures, and
+  animals. Together with Ma Yuan, he was called "Ma Xia", and later generations called him "Xia Banbian". Currently in the'
+note: '一幅约作于十二世纪末至十三世纪初的绢本水墨设色册页：《猿戏图》——长臂猿荡于枝间，戏态可掬。画心24.8×26.5厘米。记录传为夏珪所作——源著录记夏圭（活跃于约1209–约1243年），南宋画院待诏，山水与人物、动物皆能，与马远并称「马夏」，后世称「夏半边」。现藏克利夫兰艺术博物馆，经
+  John L. Severance 基金购藏，以 CC0 开放。
+
+
   猿猴入画在宋代是花鸟画的传统门类：苏轼曾论「蜀之猿」之态，宋人画猿以「戏」为乐土——挂枝、相抱、腾掷，皆是对自然观察的趣味化。夏圭传称的册页尺幅虽小而笔力不减，水墨设色的「设色」极淡，猿臂的伸缩与枝的弹性靠线条与浓淡支撑。CC0 使小页可自由高清使用。
-  
-  看这幅画，先找猿的臂与枝的接触点——荡秋千靠的是臂力与握持，画家的功夫全在「悬」的力学上；再看它面向何处，猿的视线往往就是观者的视线落点。
-note_en: 'Swinging Gibbon, late 1100s–early 1200s. Attributed to Xia Gui (Chinese, active c. 1209–c. 1243). Album leaf; ink and color on silk; image: 24.8 x 26.5 cm (9 3/4 x 10 7/16 in.).
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这幅画，先找猿的臂与枝的接触点——荡秋千靠的是臂力与握持，画家的功夫全在「悬」的力学上；再看它面向何处，猿的视线往往就是观者的视线落点。'
+note_en: 'Swinging Gibbon, late 1100s–early 1200s. Attributed to Xia Gui (Chinese, active c. 1209–c. 1243). Album leaf; ink
+  and color on silk; image: 24.8 x 26.5 cm (9 3/4 x 10 7/16 in.).
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: late 1100s–early 1200s，Swinging Gibbon，夏珪，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 986
   height: 1600
   sha256: ccb726d1258eaf0f211ee4422f1ddea622e323d10c60010bcd0b2b64de03d88c
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：荡秋千的长臂猿，夏珪
+- 年代/地区：late 1100s–early 1200s，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Swinging Gibbon — Xia Gui'
+- 'Date/region: late 1100s–early 1200s — 中国'
+- 'Medium/source: Album leaf; ink and color — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1978.1
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《荡秋千的长臂猿》（夏珪，late 1100s–early 1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Swinging Gibbon (Xia Gui, late 1100s–early 1200s) adds a Album leaf; ink and color on s sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated late 1100s–early 1200s, for comparison
+  with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为late 1100s–early 1200s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![荡秋千的长臂猿，绢本设色，late 1100s–early 1200s](https://pre19century.chenhua.net/paintings/1180s/swinging-gibbon-1180-8177cc61.jpg)
@@ -127,3 +166,9 @@ images:
 猿猴入画在宋代是花鸟画的传统门类：苏轼曾论「蜀之猿」之态，宋人画猿以「戏」为乐土——挂枝、相抱、腾掷，皆是对自然观察的趣味化。夏圭传称的册页尺幅虽小而笔力不减，水墨设色的「设色」极淡，猿臂的伸缩与枝的弹性靠线条与浓淡支撑。CC0 使小页可自由高清使用。
 
 看这幅画，先找猿的臂与枝的接触点——荡秋千靠的是臂力与握持，画家的功夫全在「悬」的力学上；再看它面向何处，猿的视线往往就是观者的视线落点。
+
+## English
+
+An album of ink and color on silk painted around the end of the twelfth century to the beginning of the thirteenth century: "Ape Play" - a gibbon swinging among the branches, showing a dramatic look. The heart of the painting is 24.8 x 26.5 cm. The record is attributed to Xia Gui - the source records Xia Gui (active from about 1209 to about 1243), who was waiting for an imperial edict from the Painting Academy of the Southern Song Dynasty. He painted landscapes, figures, and animals. Together with Ma Yuan, he was called "Ma Xia", and later generations called him "Xia Banbian". Currently in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and released under CC0.
+The inclusion of apes in paintings was a traditional category of flower-and-bird paintings in the Song Dynasty: Su Shi once discussed the state of "apes in Sichuan". People in the Song Dynasty regarded "play" as their paradise for painting apes - hanging branches, hugging each other, and jumping around, all of which are interesting observations of nature. Although the size of Xia Gui's album is small, the power of his writing is not compromised. The "coloring" of the ink and wash is extremely light. The expansion and contraction of the ape's arms and the elasticity of the branches are supported by lines and shades. CC0 makes minipages freely available for HD use.
+When looking at this painting, first look for the contact point between the ape's arms and the branches - swinging relies on arm strength and holding, and the artist's efforts are all in the mechanics of "hanging"; then look at where it faces, the ape's sight is often where the viewer's sight falls.

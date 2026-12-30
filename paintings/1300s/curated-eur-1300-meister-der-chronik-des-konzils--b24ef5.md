@@ -145,6 +145,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Meister der Chronik des Konzils von Konstanz
+  date_original: circa 1440 date QS:P571,+1440-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1440
+  license: Public domain
+  object_name: 'German: Chronik des Konzils von Konstanz des Ulrich von Richental, Szene: König Sigismund und Königin Barbara,
+    rechts und Tochter, Königin Elisabeth von Luxembu'
+  description: 'Chronik des Konzils von Konstanz des Ulrich von Richental, Szene: König Sigismund und Königin Barbara (Slovenian:
+    Barbara Celjska; Hungarian: Cillei Borbála) or Barbara of Cilli), rechts, und Tochter, Königin Elisabeth von Luxemburg
+    (Frau v'
 ---
 
 ## 中文

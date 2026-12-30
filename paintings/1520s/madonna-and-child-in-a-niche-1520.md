@@ -80,17 +80,27 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅圣母玛利亚抱着圣婴的画作经过多次修复，面貌已大为改观。
-description_en: This image of Madonna with the Christ Child on her lap has been extensively altered by restoration.
-note: |-
-  一幅约 1520 年代的木板油画：《圣母子小壁龛像》。画心 59.5×43.9 厘米（含框 87×72 厘米），记录署名雕塑家兼画家 Antonio del Ceraiolo，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。
-  
-  源注著录：这幅圣母玛利亚抱着圣婴的画作经过多次修复，面貌已大为改观——修复史本身就是这类木板画的一部分：重绘、清洗与补色层层叠加，今天的「原画」往往是多层历史的合影。壁龛像（sacra conversazione 的壁龛变体）把圣母置于仿建筑龛中，龛的柱式与帘饰以幻觉画法绘出，是十五世纪末至十六世纪初佛罗伦萨与中部地区的流行形制；Ceraiolo 本职为雕塑家，画面的立体感与体量感带有雕刻的痕迹。
-  
-  看这幅画先找龛的边线：绘出的壁龛与真实画框如何重叠；再看圣母衣纹的硬度——雕塑家的手画衣褶，转折处带石头的分量。
+description_en: 'An oil on wood panel, circa 1520s: Virgin and Child in a niche. Center 59.5 x 43.9 cm (with frame 87 x 72
+  cm), attributed to the sculptor and painter Antonio del Ceraiolo, now in the collection of the Cleveland Museum of Art,
+  via the Holden Collection, available under CC0.
+
+  Note from the source: This painting of the Virgin Mary holding the Holy Child has been restored many times, and its appearance
+  has been greatly changed - the history of restoration itself is part of this type of wood panel painting: repainting, cleaning
+  and complementary colors are layered on top of each other. Today''s "orig'
+note: '一幅约 1520 年代的木板油画：《圣母子小壁龛像》。画心 59.5×43.9 厘米（含框 87×72 厘米），记录署名雕塑家兼画家 Antonio del Ceraiolo，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0
+  开放。
+
+
+  源注著录：这幅圣母玛利亚抱着圣婴的画作经过多次修复，面貌已大为改观——修复史本身就是这类木板画的一部分：重绘、清洗与补色层层叠加，今天的「原画」往往是多层历史的合影。壁龛像（sacra conversazione 的壁龛变体）把圣母置于仿建筑龛中，龛的柱式与帘饰以幻觉画法绘出，是十五世纪末至十六世纪初佛罗伦萨与中部地区的流行形制；Ceraiolo
+  本职为雕塑家，画面的立体感与体量感带有雕刻的痕迹。
+
+
+  看这幅画先找龛的边线：绘出的壁龛与真实画框如何重叠；再看圣母衣纹的硬度——雕塑家的手画衣褶，转折处带石头的分量。'
 note_en: 'This image of Madonna with the Christ Child on her lap has been extensively altered by restoration.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1520s，Madonna and Child in a Niche，Antonio del Ceraiolo，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1240
   height: 1600
   sha256: 463cb07a412fb3c8603e57b5aff430c8fc06a2f0a6ce4a3287a096a48f0afed6
+story_routes:
+- faith
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣母子小壁龛像，Antonio del Ceraiolo
+- 年代/地区：c. 1520s，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Madonna and Child in a Niche — Antonio del Ceraiolo'
+- 'Date/region: c. 1520s — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.813
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣母子小壁龛像》（Antonio del Ceraiolo，c. 1520s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Madonna and Child in a Niche (Antonio del Ceraiolo, c. 1520s) adds a oil on wood sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1520s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1520s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣母子小壁龛像，木板油画，c. 1520s](https://pre19century.chenhua.net/paintings/1520s/madonna-and-child-in-a-niche-1520-84108d81.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录：这幅圣母玛利亚抱着圣婴的画作经过多次修复，面貌已大为改观——修复史本身就是这类木板画的一部分：重绘、清洗与补色层层叠加，今天的「原画」往往是多层历史的合影。壁龛像（sacra conversazione 的壁龛变体）把圣母置于仿建筑龛中，龛的柱式与帘饰以幻觉画法绘出，是十五世纪末至十六世纪初佛罗伦萨与中部地区的流行形制；Ceraiolo 本职为雕塑家，画面的立体感与体量感带有雕刻的痕迹。
 
 看这幅画先找龛的边线：绘出的壁龛与真实画框如何重叠；再看圣母衣纹的硬度——雕塑家的手画衣褶，转折处带石头的分量。
+
+## English
+
+An oil on wood panel, circa 1520s: Virgin and Child in a niche. Center 59.5 x 43.9 cm (with frame 87 x 72 cm), attributed to the sculptor and painter Antonio del Ceraiolo, now in the collection of the Cleveland Museum of Art, via the Holden Collection, available under CC0.
+Note from the source: This painting of the Virgin Mary holding the Holy Child has been restored many times, and its appearance has been greatly changed - the history of restoration itself is part of this type of wood panel painting: repainting, cleaning and complementary colors are layered on top of each other. Today's "original painting" is often a group photo of multiple layers of history. The niche image (a niche variant of the sacra conversazione) places the Virgin in a mock-architectural niche. The columns and curtains of the niche are painted with illusionistic painting, which was a popular form in Florence and the central region from the late 15th century to the early 16th century. Ceraiolo was a sculptor by profession, and the three-dimensionality and volume of the painting bear traces of sculpture.
+When looking at this painting, first look for the edge of the niche: how the painted niche overlaps with the real frame; then look at the hardness of the pattern of the Virgin's clothing - the sculptor's hand-painted pleats, and the weight of the stone at the turning point.

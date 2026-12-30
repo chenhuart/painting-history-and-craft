@@ -157,6 +157,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sotheby's
+  date_original: '1219'
+  source_year: 1219
+  license: Public domain
+  object_name: 'Abu Bakr Muhammad ibn Zakariyya al-Razi (known as Rhazes or Rasis, d.925), Kitab al-iklil fi''l-tibb, a treatise
+    on medicine and health, probably Iraq, Abbasid, '
+  description: Abu Bakr Muhammad ibn Zakariyya al-Razi (known as Rhazes or Rasis, d.925), Kitab al-iklil fi'l-tibb, a treatise
+    on medicine and health, probably Iraq, Abbasid, dated 1219 Arabic manuscript on paper, 40 leaves in safina form, 11 lines
+    to the
 ---
 
 ## 中文

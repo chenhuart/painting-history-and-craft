@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: South Asia
+  date_original: 18 th century date QS:P,+1750-00-00T00:00:00Z/7
+  source_year: 1750
+  license: Public domain
+  object_name: Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal
+    style, undated
+  description: 'Portrait of a prince seated on a golden throne, facing left, wearing a purple dress. Formerly attributed to
+    Miran Shah by Ouseley in the 19th century, reversed by the Bodleian Library: "Description: An album of 33 calligraphic
+    specimens and'
 ---
 
 ## 中文

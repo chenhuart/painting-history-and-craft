@@ -95,12 +95,43 @@ note: '一幅约 1305 年的湿壁画：基督的遗体被从十字架上请下�
 
   乔托被后世视为西方绘画走出中世纪平面传统的关键：他让人物有重量、空间有纵深，这铺壁画正是转变最早的现场证据之一。看这幅画先找人的身体——衣褶之下隆起的腿与肩；「人」回到画面之后，悲伤才第一次有了分量。'
 description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《哀悼基督》，作者或署名为乔托，年代著录为约1305。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1305 and attributed to the attributed maker, Lamentation uses fresco to address selected themes
-  imagery in the visual culture of Europe. Read it as part of Early Renaissance, comparing its composition and surface with
-  related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为约1305，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Lamentation (the attributed maker, 1305) serves as a fresco example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A fresco from about 1305 showing the body of Christ being removed from the cross and surrounded by mourners.
+  Frame 200×185 cm. Recorded signed by Giotto, circa 1305, now in the Scrovegni Chapel (commonly known as the Chapel of Lamentation)
+  in Padua, Italy, and in the public domain.
+
+  This wall belongs to a series of frescoes painted by Giotto around 1303–1305 for the Scrovegni family: the body of Christ
+  is at the center of the painting, surrounded by the bodies and gazes of the mourners forming a heavy ring. Fresco is a process
+  in which the paint penetrates the gray layer while the plaster is st'
+why_here_zh: 《哀悼基督》（乔托，约1305）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Lamentation (乔托, 约1305) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- light
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：哀悼基督，乔托
+- 年代/地区：约1305，欧洲
+- 媒介/来源：湿壁画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lamentation — 乔托'
+- 'Date/region: 约1305 — 欧洲'
+- 'Medium/source: 湿壁画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 约1305, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约1305，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《哀悼基督》](https://pre19century.chenhua.net/paintings/1300s/giotto-lamentation-1305-58832b23.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Lamentation (the attributed maker, 1305) se
 
 ## English
 
-Dated around 1305 and attributed to the attributed maker, Lamentation uses fresco to address selected themes imagery in the visual culture of Europe. Read it as part of Early Renaissance, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Lamentation (the attributed maker, 1305) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A fresco from about 1305 showing the body of Christ being removed from the cross and surrounded by mourners. Frame 200×185 cm. Recorded signed by Giotto, circa 1305, now in the Scrovegni Chapel (commonly known as the Chapel of Lamentation) in Padua, Italy, and in the public domain.
+This wall belongs to a series of frescoes painted by Giotto around 1303–1305 for the Scrovegni family: the body of Christ is at the center of the painting, surrounded by the bodies and gazes of the mourners forming a heavy ring. Fresco is a process in which the paint penetrates the gray layer while the plaster is still wet - the color is therefore stable and durable, but there is no way to go back and modify it, every stroke is a one-way journey.
+Giotto is regarded by later generations as the key to Western painting moving away from the flat tradition of the Middle Ages: he gave weight to the figures and depth to the space. This mural is one of the earliest on-site evidences of this transformation. When looking at this painting, we first look for the person's body - the bulging legs and shoulders under the folds of clothes. After the "person" returns to the picture, sadness takes on weight for the first time.

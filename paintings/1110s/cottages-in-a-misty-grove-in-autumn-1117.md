@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅作品是自900年代以来发展起来的水景风光画新模式的早期范例。
-description_en: This leaf is an early example of a new mode in landscape painting expressed in vistas of water-rich scenery that developed since the 900s.
-note: |-
-  一幅作于十二世纪初（1117年）的绢本设色册页：《秋季迷雾丛林中的乡村小屋》——水景风光的新模式在此已见雏形。整体24.2×26.3厘米。记录署名李安忠——南宋画院祗候，擅画花竹、禽兽与山水小景。现藏克利夫兰艺术博物馆，经 Severance A. Millikin 夫妇捐赠，以 CC0 开放。
-  
-  源著录点出此幅的分量：它是自十世纪以来水景风光画新模式发展的早期范例。宋代水景从「背景」走向「主角」：雾霭、水波、远岸以墨色晕出，屋宇只占一角，观者的视线被水牵着走。李安忠以工整的花鸟笔法作小景，把院体的精微带入山水，册页的方幅之内自成一段秋溪。CC0 使小页可自由高清使用。
-  
-  看这页画，先找雾——宋代水景的「空」不是没画，而是以留白与淡墨烘出的湿气；再看小屋在画面中的位置，它被水与树推着退到边缘，人退景进，正是水景画成熟的标志。
-note_en: 'This leaf is an early example of a new mode in landscape painting expressed in vistas of water-rich scenery that developed since the 900s.
+description_en: 'A silk color album painted in the early twelfth century (1117): "Country House in the Autumn Misty Wood"
+  - a new model of waterscape scenery has taken shape here. Overall 24.2×26.3 cm. The record is signed by Li Anzhong - a master
+  of the Southern Song Dynasty Painting Academy, good at painting flowers, bamboos, animals and small landscapes. Currently
+  in the collection of the Cleveland Museum of Art, donated by Mr. and Mrs. Severance A. Millikin, open under CC0.
+
+  The original description highlights the importance of this painting: it is an early example of the development of new modes
+  of watersc'
+note: '一幅作于十二世纪初（1117年）的绢本设色册页：《秋季迷雾丛林中的乡村小屋》——水景风光的新模式在此已见雏形。整体24.2×26.3厘米。记录署名李安忠——南宋画院祗候，擅画花竹、禽兽与山水小景。现藏克利夫兰艺术博物馆，经 Severance
+  A. Millikin 夫妇捐赠，以 CC0 开放。
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  源著录点出此幅的分量：它是自十世纪以来水景风光画新模式发展的早期范例。宋代水景从「背景」走向「主角」：雾霭、水波、远岸以墨色晕出，屋宇只占一角，观者的视线被水牵着走。李安忠以工整的花鸟笔法作小景，把院体的精微带入山水，册页的方幅之内自成一段秋溪。CC0
+  使小页可自由高清使用。
+
+
+  看这页画，先找雾——宋代水景的「空」不是没画，而是以留白与淡墨烘出的湿气；再看小屋在画面中的位置，它被水与树推着退到边缘，人退景进，正是水景画成熟的标志。'
+note_en: 'This leaf is an early example of a new mode in landscape painting expressed in vistas of water-rich scenery that
+  developed since the 900s.
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1117，Cottages in a Misty Grove in Autumn，李安忠，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 982
   height: 1600
   sha256: 53d9667b4bf54ef75a152960ad466268faf26492c7265b76520c8798a58e9280
+story_routes:
+- baroque-global
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：秋季迷雾丛林中的乡村小屋，李安忠
+- 年代/地区：1117，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Cottages in a Misty Grove in Autumn — Li Anzhong'
+- 'Date/region: 1117 — 中国'
+- 'Medium/source: Album leaf; ink and color — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1963.588
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《秋季迷雾丛林中的乡村小屋》（李安忠，1117）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Cottages in a Misty Grove in Autumn (Li Anzhong, 1117) adds a Album leaf; ink and color on s sample to the 中国
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated 1117, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1117，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![秋季迷雾丛林中的乡村小屋，绢本设色，1117](https://pre19century.chenhua.net/paintings/1110s/cottages-in-a-misty-grove-in-autumn-1117-75a15c54.jpg)
@@ -127,3 +169,9 @@ images:
 源著录点出此幅的分量：它是自十世纪以来水景风光画新模式发展的早期范例。宋代水景从「背景」走向「主角」：雾霭、水波、远岸以墨色晕出，屋宇只占一角，观者的视线被水牵着走。李安忠以工整的花鸟笔法作小景，把院体的精微带入山水，册页的方幅之内自成一段秋溪。CC0 使小页可自由高清使用。
 
 看这页画，先找雾——宋代水景的「空」不是没画，而是以留白与淡墨烘出的湿气；再看小屋在画面中的位置，它被水与树推着退到边缘，人退景进，正是水景画成熟的标志。
+
+## English
+
+A silk color album painted in the early twelfth century (1117): "Country House in the Autumn Misty Wood" - a new model of waterscape scenery has taken shape here. Overall 24.2×26.3 cm. The record is signed by Li Anzhong - a master of the Southern Song Dynasty Painting Academy, good at painting flowers, bamboos, animals and small landscapes. Currently in the collection of the Cleveland Museum of Art, donated by Mr. and Mrs. Severance A. Millikin, open under CC0.
+The original description highlights the importance of this painting: it is an early example of the development of new modes of waterscape and landscape painting since the tenth century. Waterscapes in the Song Dynasty moved from "background" to "protagonist": the mist, water waves, and the far shore are blurred out in ink color, and the house only occupies a corner, and the viewer's sight is led by the water. Li Anzhong used the neat brushwork of flowers and birds to create small scenes, bringing the subtlety of the courtyard into the landscape, forming an autumn stream within the square format of the album. CC0 makes minipages freely available for HD use.
+When looking at this painting, first look for fog - the "emptiness" of waterscapes in the Song Dynasty is not that there is no painting, but the moisture created by white space and light ink; then look at the position of the hut in the painting, it is pushed back to the edge by the water and trees, and people retreat and the scenery enters, which is a sign of the maturity of waterscape painting.

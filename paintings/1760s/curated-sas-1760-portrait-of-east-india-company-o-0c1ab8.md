@@ -142,6 +142,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dip Chand (artist)
+  date_original: between circa 1760 and circa 1764 date QS:P571,+1760-00-00T00:00:00Z/8,P1319,+1760-00-00T00:00:00Z/9,P1326,+1764-00-00T0
+  source_year: 1760
+  license: Public domain
+  object_name: William Fullerton of Rosemount, EIC Surgeon in Patna, and Mayor of Calcutta, receiving a visitor, attended
+    by servants with fly-whisks (chauri), 1764.
+  description: The pictures made by Indian artists for the British in India are called Company paintings. Picture labelled
+    "W.F. 1764", and believed to depict William Fullerton of Rosemount, who joined the East India Company's service in 1744
+    and was seco
 ---
 
 ## 中文

@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edgar Degas
+  date_original: between 1858 and 1869 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1858-00-00T00:00:00Z/9,P1326,+1869-00-00T00:00:00Z/9
+  source_year: 1858
+  license: Public domain
+  object_name: 'French: La Famille Bellelli The Bellelli Family title QS:P1476,fr:"La Famille Bellelli " label QS:Lfr,"La
+    Famille Bellelli " label QS:Les,"Die Bellelli Familie"'
+  description: ''
 ---
 
 ## 中文

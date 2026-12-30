@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Shishirdasika
+  date_original: '2023-03-05 11:54:09'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Vajrapani Ajanta Cave 1
+  description: Buddha as Vajrapani in Ajanta Cave 1
 ---
 
 ## 中文

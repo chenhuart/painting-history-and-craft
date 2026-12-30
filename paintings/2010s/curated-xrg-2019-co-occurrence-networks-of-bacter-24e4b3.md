@@ -148,6 +148,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Yang Liu, Xiaodong Qu, James J. Elser, Wenqi Peng, Min Zhang, Ze Ren, Haiping Zhang, Yuhang Zhang and Hua Yang
+  date_original: '2019-08-17'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Co-occurrence networks of bacterial communities in a stream and a lake
+  description: Co-occurrence networks of bacterial communities in a stream and a lake
 ---
 
 ## 中文

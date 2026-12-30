@@ -49,15 +49,22 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Vassily_Kandinsky%2C_1923_-_On_White_II%2C_GAC.jpg/1280px-Vassily_Kandinsky%2C_1923_-_On_White_II%2C_GAC.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Vassily_Kandinsky%2C_1923_-_On_White_II%2C_GAC.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Vassily_Kandinsky%2C_1923_-_On_White_II%2C_GAC.jpg/1280px-Vassily_Kandinsky%2C_1923_-_On_White_II%2C_GAC.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/6/61/Vassily_Kandinsky%2C_1923_-_On_White_II%2C_GAC.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 康定斯基 1923 年的油画，105 × 98 厘米，蓬皮杜中心藏。白底上散布黑色细线、彩色三角和十字，左下有两条交叉的粗黑线；所有形状都浮着，没有地面。
-description_en: Kandinsky's 1923 oil, 105 × 98 cm, Centre Pompidou. Black lines, coloured triangles and crosses scatter across white, two thick black lines crossing at the lower left; every shape floats without a ground.
+description_en: 'White is not the background, it is the space itself. The line runs on it, the color blocks stop on it, and
+  no one is suppressing anyone; it''s like a star map that has not yet landed.
+
+  Kandinsky''s 1923 oil painting, 105 × 98 cm, entitled Over White II, Center Pompidou, Paris, is in the public domain. Thin
+  black lines, colorful triangles and crosses are scattered on a white background, with two intersecting thick black lines
+  on the lower left; all shapes are floating and have no ground.
+
+  The "On White" series is Kandinsky''s experiment during the Bauhaus period: he placed shapes on a white backgrou'
 evidence:
   claim: 1923，On White II，瓦西里·康定斯基，蓬皮杜中心；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -74,15 +81,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  康定斯基 1923 年的油画，105 × 98 厘米，题为《在白之上 II》，巴黎蓬皮杜中心藏，属公有领域。白底上散布黑色细线、彩色三角和十字，左下有两条交叉的粗黑线；所有形状都浮着，没有地面。
-  
+note: '康定斯基 1923 年的油画，105 × 98 厘米，题为《在白之上 II》，巴黎蓬皮杜中心藏，属公有领域。白底上散布黑色细线、彩色三角和十字，左下有两条交叉的粗黑线；所有形状都浮着，没有地面。
+
+
   《在白之上》系列是康定斯基包豪斯时期的实验：他把形状放在白底上，像把天体放在真空里。这张《在白之上 II》里，黑色细线、彩色三角与十字散布，左下两条交叉的粗黑线是唯一的重，其余都轻。
-  
+
+
   看这张画先找白：白不是背景，是空间本身，形状在白上投不影子；再看线：黑色细线各自走自己的方向，互不连接，像星图上的连线。
-  
-  白色不是背景，是空间本身。线在上面走，色块在上面停，谁也不压住谁；像一张还没落地的星图。康定斯基这时把白底当成“宇宙”本身，形状在真空里各自运动，这是他在包豪斯墙报上常见的实验。
+
+
+  白色不是背景，是空间本身。线在上面走，色块在上面停，谁也不压住谁；像一张还没落地的星图。康定斯基这时把白底当成“宇宙”本身，形状在真空里各自运动，这是他在包豪斯墙报上常见的实验。'
 image_sha256: c2d38c71cb32e6a6f69fc44321c4a8a2b41ba56c2f0afbf88442a81d9874cfae
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：在白之上 II，瓦西里·康定斯基
+- 年代/地区：1923，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: On White II — Vasily Kandinsky'
+- 'Date/region: 1923 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_On_White_II,_GAC.jpg
+- title: License / rights reference
+  url: https://www.centrepompidou.fr/en/ressources/oeuvre/cKaan6A
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《在白之上 II》（瓦西里·康定斯基，1923）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: On White II (Vasily Kandinsky, 1923) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1923, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 白色不是背景，是空间本身。线在上面走，色块在上面停，谁也不压住谁；像一张还没落地的星图。
@@ -94,3 +131,11 @@ image_sha256: c2d38c71cb32e6a6f69fc44321c4a8a2b41ba56c2f0afbf88442a81d9874cfae
 看这张画先找白：白不是背景，是空间本身，形状在白上投不影子；再看线：黑色细线各自走自己的方向，互不连接，像星图上的连线。
 
 白色不是背景，是空间本身。线在上面走，色块在上面停，谁也不压住谁；像一张还没落地的星图。康定斯基这时把白底当成“宇宙”本身，形状在真空里各自运动，这是他在包豪斯墙报上常见的实验。
+
+## English
+
+White is not the background, it is the space itself. The line runs on it, the color blocks stop on it, and no one is suppressing anyone; it's like a star map that has not yet landed.
+Kandinsky's 1923 oil painting, 105 × 98 cm, entitled Over White II, Center Pompidou, Paris, is in the public domain. Thin black lines, colorful triangles and crosses are scattered on a white background, with two intersecting thick black lines on the lower left; all shapes are floating and have no ground.
+The "On White" series is Kandinsky's experiment during the Bauhaus period: he placed shapes on a white background, like placing celestial bodies in a vacuum. In "On White II", thin black lines, colorful triangles and crosses are scattered. The two intersecting thick black lines on the lower left are the only heavy ones, and the rest are light.
+When looking at this painting, first look for the white: white is not the background, it is the space itself, and shapes will not cast shadows on the white. Then look at the lines: the thin black lines each go in their own direction and are not connected to each other, like the lines on a star map.
+White is not the background, it is the space itself. The line runs on it, the color blocks stop on it, and no one is suppressing anyone; it's like a star map that has not yet landed. At this time, Kandinsky regarded the white background as the "universe" itself, and the shapes moved individually in the vacuum. This was a common experiment he did on the Bauhaus posters.

@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2006-03-08 13:50:10'
+  source_year: 2006
+  license: Public domain
+  object_name: Birthday celebration
+  description: ''
 ---
 
 ## 中文

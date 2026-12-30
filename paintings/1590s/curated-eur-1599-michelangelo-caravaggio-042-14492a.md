@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Michelangelo Merisi da Caravaggio
+  date_original: 1599-1600
+  source_year: 1599
+  license: Public domain
+  object_name: 'Gemälde der Contarelli-Kapelle in San Luigi di Francesi in Rom, Szene: Berufung des Hl. Matthäus, Detail'
+  description: Calling of Matthew
 ---
 
 ## 中文

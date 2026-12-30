@@ -95,12 +95,43 @@ note: '一幅1793年的油画：马拉之死——法国革命家让-保尔·马
 
   临这幅画先看那条垂下的手臂：笔从指间滑落、手稿摊在箱沿——死者被画成静止的，凶手留下的字条却是活的；一静一动之间，整幅画的叙事就立住了。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《马拉之死》，作者或署名为雅克-路易·大卫，年代著录为1793。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Death of Marat by the attributed maker (c. 1793) is a oil painting work in the Neoclassicism tradition
-  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1793，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Death of Marat (the attributed maker, 1793) serves as a oil painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting from 1793: The Death of Marat - After the French revolutionary Jean-Paul Marat was stabbed
+  in the bathtub, he bowed his head in the bathtub and held a manuscript. The assassin''s correspondence was left on the case.
+  Recorded as signed by Jacques-Louis David - the leader of neoclassicism and Marat''s close friend - the work was painted
+  the day after Marat was assassinated in 1793. It is now in the Royal Museum of Belgium in Brussels. The painting is 165
+  x 128 cm and is in the public domain.
+
+  Marat, a core figure of the Jacobins, was assassinated in a bathtub by Gilli Corday on July'
+why_here_zh: 《马拉之死》（雅克-路易·大卫，1793）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Death of Marat (雅克-路易·大卫, 1793) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：马拉之死，雅克-路易·大卫
+- 年代/地区：1793，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Death of Marat — 雅克-路易·大卫'
+- 'Date/region: 1793 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AJacques-Louis_David_-_Marat_assassinated_-_Google_Art_Project_2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1793, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1793，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《马拉之死》](https://pre19century.chenhua.net/paintings/1790s/david-death-of-marat-1793-71a5fa31.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, The Death of Marat (the attributed maker, 1
 
 ## English
 
-The Death of Marat by the attributed maker (c. 1793) is a oil painting work in the Neoclassicism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, The Death of Marat (the attributed maker, 1793) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting from 1793: The Death of Marat - After the French revolutionary Jean-Paul Marat was stabbed in the bathtub, he bowed his head in the bathtub and held a manuscript. The assassin's correspondence was left on the case. Recorded as signed by Jacques-Louis David - the leader of neoclassicism and Marat's close friend - the work was painted the day after Marat was assassinated in 1793. It is now in the Royal Museum of Belgium in Brussels. The painting is 165 x 128 cm and is in the public domain.
+Marat, a core figure of the Jacobins, was assassinated in a bathtub by Gilli Corday on July 13, 1793. After hearing the news, David rushed to depict the scene, painting a political murder into a classical martyrdom: the sunken arm, the slipping pen, and the blood stains on the edge of the basin were all simplified into clear geometry. The background sank into darkness, leaving only the corpse struck by light like a statue. This painting is therefore known as the graphic monument to Marat's death and has become the most important visual testimony of the French Revolution.
+When looking at this painting, first look at the hanging arm: the pen slipped from the fingers and the manuscript was spread out on the edge of the box - the deceased was painted as still, but the note left by the murderer was alive; between stillness and movement, the narrative of the entire painting stood firm.

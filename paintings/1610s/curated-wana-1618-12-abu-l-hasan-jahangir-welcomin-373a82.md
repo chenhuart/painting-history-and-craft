@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bishandas (attribution)
+  date_original: circa 1618 date QS:P571,+1618-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1618
+  license: Public domain
+  object_name: 12 Abu'l Hasan Jahangir Welcoming Shah 'Abbas, ca. 1618, Freer Gallery of Art, Washington DC
+  description: 'Attributed to Bishandas. A creative image of Jahangir Welcoming Shah ''Abbas, ca. 1618, Freer Gallery of Art,
+    Washington DC - for more information see Keating, Jessica. "Metamorphosis at the Mughal Court." Art History 38.4 (2015):
+    732-747. T'
 ---
 
 ## 中文

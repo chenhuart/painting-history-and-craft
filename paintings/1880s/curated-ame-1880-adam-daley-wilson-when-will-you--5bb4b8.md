@@ -142,6 +142,16 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Adam Daley Wilson
+  date_original: '2026'
+  source_year: 2026
+  license: CC BY 4.0
+  object_name: When Will You Want The New Constitution
+  description: 'Text-based painting by Adam Daley Wilson, 2026: layered handwriting in black, gray and white on an unstretched
+    canvas hung on a wall.'
 ---
 
 ## 中文

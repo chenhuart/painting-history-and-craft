@@ -148,6 +148,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ito Jakuchu (1716 - 1800) (Japanese) Details on Google Art Project
+  date_original: (1740 - 1800)
+  source_year: 1740
+  license: Public domain
+  object_name: Hanging Scroll (white rooster) title QS:P1476,en:"Hanging Scroll (white rooster)" label QS:Len,"Hanging Scroll
+    (white rooster)"
+  description: ''
 ---
 
 ## 中文

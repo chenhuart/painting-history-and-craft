@@ -97,12 +97,45 @@ note: '卡米耶·毕沙罗约 1900 年的作品，题为《咖啡壶静物》�
 
   此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，毕沙罗把静物也当成光线研究的场所：壶、布与果物只是让光停下来的借口。咖啡壶的铜色、桌布的白与背景灰在一张小画里互相校准，这是印象派最日常的训练。'
 description_zh: 本页是一件收录于欧洲图像序列的绘画文献《咖啡壶静物》，作者或署名为Camille Pissarro，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Still Life with a Coffeepot (Camille Pissarro, c. 1900) is a painting work from Europe, placed within Impressionism
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件绘画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Still Life with a Coffeepot (Camille Pissarro, 1900) serves as a painting example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Camille Pissarro''s circa 1900 work, titled Still Life with a Coffee Pot, falls within the Impressionist
+  tradition and is undocumented and the image is in the public domain.
+
+  Pissarro is famous for his Impressionist landscapes and city street scenes. There are not many still lifes in his works,
+  but they also adopt the Impressionist method: juxtaposition of colors, loose brushstrokes, and light dancing on the surface
+  of objects. The coffee pot is an everyday utensil in French households, and the metal reflection on the pot body is perfect
+  for testing the painter''s handling of light.
+
+  When looking'
+why_here_zh: 《咖啡壶静物》（Camille Pissarro，1900）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Still Life with a Coffeepot (Camille Pissarro, 1900) adds a 绘画 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：咖啡壶静物，Camille Pissarro
+- 年代/地区：1900，欧洲
+- 媒介/来源：绘画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Still Life with a Coffeepot — Camille Pissarro'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 绘画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Still_Life_with_a_Coffeepot,_1900,_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527,_Hermitage_Museum.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 绘画 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Camille Pissarro, Still Life with a Coffeepot](https://paint20c.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg)
@@ -117,6 +150,7 @@ why_here_en: In the Europe sequence, Still Life with a Coffeepot (Camille Pissar
 
 ## English
 
-Still Life with a Coffeepot (Camille Pissarro, c. 1900) is a painting work from Europe, placed within Impressionism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Still Life with a Coffeepot (Camille Pissarro, 1900) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Camille Pissarro's circa 1900 work, titled Still Life with a Coffee Pot, falls within the Impressionist tradition and is undocumented and the image is in the public domain.
+Pissarro is famous for his Impressionist landscapes and city street scenes. There are not many still lifes in his works, but they also adopt the Impressionist method: juxtaposition of colors, loose brushstrokes, and light dancing on the surface of objects. The coffee pot is an everyday utensil in French households, and the metal reflection on the pot body is perfect for testing the painter's handling of light.
+When looking at this kind of still life, first look for reflections: the metal pot body usually has a bright edge, and the creases on the tablecloth take over the pot's shadow; then look at the brushstrokes: the colors are not mixed evenly, and the boundaries between the tabletop and the background are separated by color temperature.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. Along the way of Impressionism, Pissarro regarded still life as a place to study light: pots, cloths and fruits were just excuses for light to stop. The copper color of the coffee pot, the white of the tablecloth and the gray background are calibrated with each other in a small painting. This is the most daily training of the Impressionists.

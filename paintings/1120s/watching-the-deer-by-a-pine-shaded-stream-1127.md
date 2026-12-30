@@ -80,17 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《松溪观鹿图》，1127–1279年。马远（中国，约1150年—1255年后）。
-description_en: Watching the Deer by a Pine Shaded Stream (松溪觀鹿圖), 1127–1279. Ma Yuan (Chinese, c. 1150–after 1255).
-note: |-
-  一幅约作于十三世纪的绢本设色册页：《松溪观鹿图》——松荫之下、溪水之滨，观者与鹿相遇。整体33.7×39.3厘米，连同护封67.5×39.3厘米。记录署名馬遠——南宋画院待诏，李唐之后，山水、花鸟、人物皆精，山水取景「偏角半边」，人称「马一角」。现藏克利夫兰艺术博物馆，为 A. Dean Perry 夫人遗赠，以 CC0 开放。
-  
-  鹿在传统文化里是禄位与长寿的双关：「鹿」谐「禄」，又为仙兽，松下观鹿因此是吉祥而清雅的组合，南宋画院与文人皆乐为之。马远的册页常以小见大：松、溪、鹿各占一角，其余以空白让给想象；人物（或观者自身）被置于鹿与松的「场」中，观鹿即观己，鹿不惊而行者不趋，是人与自然相安的距离。CC0 使册页可自由高清使用。
-  
-  看这幅画，先找鹿的视线——它望向观者还是松荫深处？视线决定这头鹿是「被看」还是「在看」；再看松针与溪水的笔法对比，马远写松如写草篆，粗中有细。
+description_en: 'A color album on silk, circa the 13th century: "Viewing Deer on a Pine River" - Under the shade of pine trees,
+  on the bank of the stream, the viewer encounters the deer. The overall size is 33.7 x 39.3 cm, and together with the cover,
+  it is 67.5 x 39.3 cm. The record is signed Ma Yuan - the painting academy of the Southern Song Dynasty was waiting for an
+  edict. After Li and Tang Dynasties, landscapes, flowers, birds, and figures were all exquisite. The landscape scenery was
+  "half-angled", known as "Ma Yijiao". Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. De'
+note: '一幅约作于十三世纪的绢本设色册页：《松溪观鹿图》——松荫之下、溪水之滨，观者与鹿相遇。整体33.7×39.3厘米，连同护封67.5×39.3厘米。记录署名馬遠——南宋画院待诏，李唐之后，山水、花鸟、人物皆精，山水取景「偏角半边」，人称「马一角」。现藏克利夫兰艺术博物馆，为
+  A. Dean Perry 夫人遗赠，以 CC0 开放。
+
+
+  鹿在传统文化里是禄位与长寿的双关：「鹿」谐「禄」，又为仙兽，松下观鹿因此是吉祥而清雅的组合，南宋画院与文人皆乐为之。马远的册页常以小见大：松、溪、鹿各占一角，其余以空白让给想象；人物（或观者自身）被置于鹿与松的「场」中，观鹿即观己，鹿不惊而行者不趋，是人与自然相安的距离。CC0
+  使册页可自由高清使用。
+
+
+  看这幅画，先找鹿的视线——它望向观者还是松荫深处？视线决定这头鹿是「被看」还是「在看」；再看松针与溪水的笔法对比，马远写松如写草篆，粗中有细。'
 note_en: 'Watching the Deer by a Pine Shaded Stream (松溪觀鹿圖), 1127–1279. Ma Yuan (Chinese, c. 1150–after 1255).
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1127–1279，Watching the Deer by a Pine Shaded Stream，馬遠，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 1600
   height: 1493
   sha256: 383eb749307eae066963e2fd4e4b219221524c2cdece3499d3fc559d3bd241eb
+story_routes:
+- nature
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：松下观鹿，馬遠
+- 年代/地区：1127–1279，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Watching the Deer by a Pine Shaded Stream — Ma Yuan'
+- 'Date/region: 1127–1279 — 中国'
+- 'Medium/source: Album leaf; ink and light — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1997.88
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《松下观鹿》（馬遠，1127–1279）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Watching the Deer by a Pine Shaded Stream (Ma Yuan, 1127–1279) adds a Album leaf; ink and light colo sample to
+  the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and light color on silk sample to the 中国 sequence, dated 1127–1279, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![松下观鹿，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/watching-the-deer-by-a-pine-shaded-stream-1127-6cb6857c.jpg)
@@ -127,3 +166,9 @@ images:
 鹿在传统文化里是禄位与长寿的双关：「鹿」谐「禄」，又为仙兽，松下观鹿因此是吉祥而清雅的组合，南宋画院与文人皆乐为之。马远的册页常以小见大：松、溪、鹿各占一角，其余以空白让给想象；人物（或观者自身）被置于鹿与松的「场」中，观鹿即观己，鹿不惊而行者不趋，是人与自然相安的距离。CC0 使册页可自由高清使用。
 
 看这幅画，先找鹿的视线——它望向观者还是松荫深处？视线决定这头鹿是「被看」还是「在看」；再看松针与溪水的笔法对比，马远写松如写草篆，粗中有细。
+
+## English
+
+A color album on silk, circa the 13th century: "Viewing Deer on a Pine River" - Under the shade of pine trees, on the bank of the stream, the viewer encounters the deer. The overall size is 33.7 x 39.3 cm, and together with the cover, it is 67.5 x 39.3 cm. The record is signed Ma Yuan - the painting academy of the Southern Song Dynasty was waiting for an edict. After Li and Tang Dynasties, landscapes, flowers, birds, and figures were all exquisite. The landscape scenery was "half-angled", known as "Ma Yijiao". Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
+Deer is a pun on wealth and longevity in traditional culture: "Deer" is a play on "Lu", and it is also a fairy animal. Therefore, watching deer at Panasonic is an auspicious and elegant combination, which is enjoyed by both painting academies and literati of the Southern Song Dynasty. Ma Yuan's album pages often use the small to make the big appear bigger: pines, streams, and deer each occupy a corner, and the rest is left blank to the imagination; the characters (or the viewer himself) are placed in the "field" of deer and pine. Watching the deer means observing oneself. The deer does not startle and the person walking does not follow, which is the distance between man and nature. CC0 makes the album freely available for HD use.
+When looking at this painting, first look for the deer’s gaze—is it looking towards the viewer or deep into the shade of the pine trees? The line of sight determines whether the deer is "seen" or "looking"; and looking at the contrast between the pine needles and the stream, Ma Yuan's writing of pine is like writing cursive seal, with some thick and thin.

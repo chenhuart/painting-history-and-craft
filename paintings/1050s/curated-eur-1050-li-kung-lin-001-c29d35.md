@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Li Gonglin / After Zhang Xuan
+  date_original: 12 th century date QS:P571,+1150-00-00T00:00:00Z/7
+  source_year: 1150
+  license: Public domain
+  object_name: Beauties on an Outing
+  description: 'English: A 12th century Song Dynasty handscroll painting by Li Gonglin, a remake of an earlier 8th century
+    version by the Tang Dynasty artist Zhang Xuan.'
 ---
 
 ## 中文

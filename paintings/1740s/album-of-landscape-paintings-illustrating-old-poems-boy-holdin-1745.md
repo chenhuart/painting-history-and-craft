@@ -34,8 +34,10 @@ creator_en: Hua Yan
 creator_status: named
 movement: 清代绘画
 movement_en: Qing painting
-dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
-dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
+dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5
+  3/16 in.)'
+dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x
+  5 3/16 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: b825e25ff69282b0a979ecec06be606d22f4c221083b578c0f7ee83427075e85
 image_processing: long-edge-1600-q82
 image_alt_zh: 仿古诗意册页：牧童，纸本设色，1745
-image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse, Album leaf; ink and light color on paper, 1745'
+image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse, Album leaf; ink and light color on
+  paper, 1745'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,16 +83,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 华岩是“扬州八怪”之一，他摒弃了正统的绘画观念。
-description_en: Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
-note: |-
-  一册1745年的中国纸本设色册页：《仿古诗意册页：牧童》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
+description_en: 'A 1745 Chinese album with color on paper: "Anti-Antique Poetic Album: Shepherd Boy", each opening is 11.2
+  × 13.1 cm, and the album closed is 15.4 × 18.5 cm. The record is signed by Hua Yan - the source station records: one of
+  the Eight Eccentrics of Yangzhou, who abandoned the orthodox concept of painting; acquired by the Cleveland Museum of Art
+  through the Perkins Memorial Fund, open to CC0.
+
+  The shepherd boy is a common theme in poetry and painting since the Tang and Song Dynasties: I asked where the restaurant
+  is, and the shepherd boy points to Xinghua Village - the child on the cow''s back i'
+note: '一册1745年的中国纸本设色册页：《仿古诗意册页：牧童》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0
+  开放。
+
   牧童是唐宋以来诗歌与绘画共享的母题：借问酒家何处有、牧童遥指杏花村——牛背上的孩子是全诗的眼睛。册页以古诗意为本，华喦把牧童话成山水里的一点生机：人物虽小，却是画面的气眼。扬州八怪的「怪」正在这类不受正统拘束的题材选择上。画面细节以著录为准。
+
   看这开先找牧童与牛的大小对比：人物点景在山水里是尺度也是戏剧；再看牛的画法——湿墨晕出体积，华喦的牛有毛的质感，这是细功。
-  补充：画面为牧童小景，牛、童与草木构成田园一角；观看时先找牧童与牛的相对位置，再看田埂与草木的用笔。
+
+  补充：画面为牧童小景，牛、童与草木构成田园一角；观看时先找牧童与牛的相对位置，再看田埂与草木的用笔。'
 note_en: 'Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: '1745，Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse，華喦，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +130,37 @@ images:
   width: 1600
   height: 1357
   sha256: 4a89f74a2673b995c8687a2e888af4186dc8201eb2fe48156203c372a30e3535
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：仿古诗意册页：牧童，華喦
+- 年代/地区：1745，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Album of Landscape Paintings Illustrating Old Poem — Hua Yan'
+- 'Date/region: 1745 — 中国'
+- 'Medium/source: Album leaf; ink and light — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.68.8
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《仿古诗意册页：牧童》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Hor (Hua Yan, 1745) adds a Album leaf; ink
+  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![仿古诗意册页：牧童，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-boy-holdin-1745-a87cefce.jpg)
@@ -127,3 +171,10 @@ images:
 
 看这开先找牧童与牛的大小对比：人物点景在山水里是尺度也是戏剧；再看牛的画法——湿墨晕出体积，华喦的牛有毛的质感，这是细功。
 补充：画面为牧童小景，牛、童与草木构成田园一角；观看时先找牧童与牛的相对位置，再看田埂与草木的用笔。
+
+## English
+
+A 1745 Chinese album with color on paper: "Anti-Antique Poetic Album: Shepherd Boy", each opening is 11.2 × 13.1 cm, and the album closed is 15.4 × 18.5 cm. The record is signed by Hua Yan - the source station records: one of the Eight Eccentrics of Yangzhou, who abandoned the orthodox concept of painting; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
+The shepherd boy is a common theme in poetry and painting since the Tang and Song Dynasties: I asked where the restaurant is, and the shepherd boy points to Xinghua Village - the child on the cow's back is the eyes of the whole poem. The album pages are based on ancient poetry, and Hua Yan transforms pastoral fairy tales into a bit of life in the landscape: although the characters are small, they are the highlight of the picture. The "weirdness" of "Eight Monsters of Yangzhou" lies in the choice of themes that are not bound by orthodoxy. Picture details are subject to description.
+Let’s look at the size comparison between the shepherd boy and the cow at the beginning: the characters and scenery in the landscape are both scale and drama; then look at the painting method of the cow-the wet ink blurs out the volume, and Huayan’s cow has the texture of hair. This is fine work.
+Supplement: The picture is a small scene of a shepherd boy, with cows, children and grass and trees forming a corner of the countryside. When viewing, first look for the relative positions of the shepherd boy and cows, and then look at the brushwork on the field ridges and grass and trees.

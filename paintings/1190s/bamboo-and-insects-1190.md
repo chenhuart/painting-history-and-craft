@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 吴炳是平江人，深得李皇后宠幸，在绍熙年间（1190–94年）在杭州宫廷担任侍画。
-description_en: Wu Bing, a native of Piling, gained Empress Li’s favor and served as a painter-in-attendance at the court in Hangzhou during the Shaoxi reign (1190–94).
-note: |-
-  一幅约作于十二世纪末（绍熙年间，1190–94）的绢本水墨册页：《竹子与昆虫》——竹与草间的小虫，是宋代「草虫」门类的典型小品。画心24.8×26.8厘米。记录署名吳炳——源著录记其为平江人，深得李皇后宠遇，于绍熙年间在杭州宫廷担任侍画。现藏克利夫兰艺术博物馆，为 A. Dean Perry 夫人遗赠，以 CC0 开放。
-  
+description_en: 'An ink-on-silk album made around the end of the twelfth century (1190-94): "Bamboo and Insects" - small insects
+  between bamboo and grass. It is a typical sketch of the "grass and insect" category in the Song Dynasty. The heart of the
+  painting is 24.8 x 26.8 cm. The record is signed by Wu Bing - the source records record that he was a native of Pingjiang.
+  He was favored by Empress Li and served as a painter at the Hangzhou court during the Shaoxi period. Currently in the collection
+  of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
+
+  The tradition of flower and bird'
+note: '一幅约作于十二世纪末（绍熙年间，1190–94）的绢本水墨册页：《竹子与昆虫》——竹与草间的小虫，是宋代「草虫」门类的典型小品。画心24.8×26.8厘米。记录署名吳炳——源著录记其为平江人，深得李皇后宠遇，于绍熙年间在杭州宫廷担任侍画。现藏克利夫兰艺术博物馆，为
+  A. Dean Perry 夫人遗赠，以 CC0 开放。
+
+
   宋人花鸟册页的传统，是把「一草一木」当完整的宇宙来画：竹报平安、虫鸣应时，昆虫的须足翅翼被描到纤毫毕现，与竹的劲节互为映衬。吴炳在宫廷担任侍画，画风承黄崇嗣、赵昌一系的写生传统，以没骨与轻色见长。CC0 使小页可自由高清使用。
-  
-  看这幅画，先找那只虫——宋人画虫，须与翅皆以细线立形，翅翼的透明感靠淡墨烘出；再看竹与虫的尺度对照，一茎一须，小中见大，正是册页小品的方法。
-note_en: 'Wu Bing, a native of Piling, gained Empress Li’s favor and served as a painter-in-attendance at the court in Hangzhou during the Shaoxi reign (1190–94).
 
 
-  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about the order of life than the anecdote does.'
+  看这幅画，先找那只虫——宋人画虫，须与翅皆以细线立形，翅翼的透明感靠淡墨烘出；再看竹与虫的尺度对照，一茎一须，小中见大，正是册页小品的方法。'
+note_en: 'Wu Bing, a native of Piling, gained Empress Li’s favor and served as a painter-in-attendance at the court in Hangzhou
+  during the Shaoxi reign (1190–94).
+
+
+  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about
+  the order of life than the anecdote does.'
 evidence:
   claim: late 1100s，Bamboo and Insects，吳炳，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1489
   height: 1600
   sha256: c51a5fbb7856eb4fd637fde102b8c753fccb705ad28629208467815772a86112
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：竹子与昆虫，吳炳
+- 年代/地区：late 1100s，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Bamboo and Insects — Wu Bing'
+- 'Date/region: late 1100s — 中国'
+- 'Medium/source: Album leaf; fan painting, — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1964.154
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《竹子与昆虫》（吳炳，late 1100s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Bamboo and Insects (Wu Bing, late 1100s) adds a Album leaf; fan painting, ink  sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; fan painting, ink on silk sample to the 中国 sequence, dated late 1100s, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为late 1100s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![竹子与昆虫，绢本水墨，late 1100s](https://pre19century.chenhua.net/paintings/1190s/bamboo-and-insects-1190-5a269c66.jpg)
@@ -127,3 +168,9 @@ images:
 宋人花鸟册页的传统，是把「一草一木」当完整的宇宙来画：竹报平安、虫鸣应时，昆虫的须足翅翼被描到纤毫毕现，与竹的劲节互为映衬。吴炳在宫廷担任侍画，画风承黄崇嗣、赵昌一系的写生传统，以没骨与轻色见长。CC0 使小页可自由高清使用。
 
 看这幅画，先找那只虫——宋人画虫，须与翅皆以细线立形，翅翼的透明感靠淡墨烘出；再看竹与虫的尺度对照，一茎一须，小中见大，正是册页小品的方法。
+
+## English
+
+An ink-on-silk album made around the end of the twelfth century (1190-94): "Bamboo and Insects" - small insects between bamboo and grass. It is a typical sketch of the "grass and insect" category in the Song Dynasty. The heart of the painting is 24.8 x 26.8 cm. The record is signed by Wu Bing - the source records record that he was a native of Pingjiang. He was favored by Empress Li and served as a painter at the Hangzhou court during the Shaoxi period. Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
+The tradition of flower and bird albums in the Song Dynasty is to paint "every plant and tree" as a complete universe: bamboo signals peace and insects chirp at the right time. The insects' whiskers, feet and wings are depicted to the last detail, contrasting with the strong joints of bamboo. Wu Bing served as a painter at the court. His painting style inherited the sketching tradition of Huang Chongsi and Zhao Chang, and he was known for his boneless and light colors. CC0 makes minipages freely available for HD use.
+When looking at this painting, first look for the insect - people in the Song Dynasty painted insects. The whiskers and wings are both vertically shaped with thin lines, and the transparency of the wings is created by light ink. Then look at the comparison of the scales of the bamboo and the insect. One stem and one whisker, small and large, which is exactly the method of the album sketch.

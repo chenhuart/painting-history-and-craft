@@ -85,12 +85,43 @@ note: '一幅1857年的布面油画：《拾穗者》——三名农妇在收割
 
   看这幅画先看三个背影：她们占满画面下半，弯腰的动作重复成节奏，像一组雕刻；再看背景——满载的马车与监督的人站在高处，拾穗者离他们只有几步，这几步就是米勒的全部立场。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《拾穗者》，作者或署名为让-弗朗索瓦·米勒，年代著录为1857。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1857 and attributed to the attributed maker, 拾穗者 uses painting to address selected themes imagery
-  in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related works from
-  the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 拾穗者 (the attributed maker, 1857) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1857: "The Gleaners" - three peasant women bend down to pick up leftover ears
+  in a wheat field after harvest, with a fully loaded carriage and overseer in the background. The record is signed by Jean-François
+  Millet—a representative of the Barbizon School and the author of French peasant themes—now in the Musée d''Orsay, Paris.
+  The painting is 83.5 × 110 cm and is in the public domain.
+
+  "Gleaning" is a reference to the Book of Ruth in the Bible: Gleaning is a legitimate way of survival for the poor. The subject
+  has existed in French paintings since ancient times, b'
+why_here_zh: 《拾穗者》（让-弗朗索瓦·米勒，1857）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 拾穗者 (让-弗朗索瓦·米勒, 1857) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：拾穗者，让-弗朗索瓦·米勒
+- 年代/地区：1857，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 拾穗者 — 让-弗朗索瓦·米勒'
+- 'Date/region: 1857 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AJean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1857, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《拾穗者》](https://paint19c.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 拾穗者 (the attributed maker, 1857) serv
 
 ## English
 
-Dated around 1857 and attributed to the attributed maker, 拾穗者 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 拾穗者 (the attributed maker, 1857) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1857: "The Gleaners" - three peasant women bend down to pick up leftover ears in a wheat field after harvest, with a fully loaded carriage and overseer in the background. The record is signed by Jean-François Millet—a representative of the Barbizon School and the author of French peasant themes—now in the Musée d'Orsay, Paris. The painting is 83.5 × 110 cm and is in the public domain.
+"Gleaning" is a reference to the Book of Ruth in the Bible: Gleaning is a legitimate way of survival for the poor. The subject has existed in French paintings since ancient times, but Millet painted it as a monumental portrait of three people - with their backs to the viewer, and the curve of their bends is almost the same shape as the earth. When it was exhibited at the Salon in 1857, some critics said that farmers were painted as goddesses; this painting, alongside "Vespers" and "The Sower", constituted Miller's social vision of rural themes: the background of the harvest and the bent foreground are in the same frame, and the rich and the poor are complete and do not explain each other.
+When looking at this painting, first look at the three back figures: they occupy the lower half of the picture, and their bending movements repeat in a rhythm, like a group of sculptures; then look at the background - the fully loaded carriage and the supervisors are standing on a high place, and the gleaners are only a few steps away from them. These few steps are Miller's entire stance.

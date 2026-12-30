@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Emperor Huizong of Song
+  date_original: '2019-06-04 18:13:36'
+  source_year: 2019
+  license: Public domain
+  object_name: Listening to the Qin label QS:Lzh-hant,"趙佶聽琴圖" label QS:Len,"Listening to the Qin" label QS:Lzh,"赵佶听琴图轴"
+  description: ''
 ---
 
 ## 中文

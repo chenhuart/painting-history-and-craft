@@ -80,19 +80,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。
-description_en: One of the first artists to specialize in flower painting, Ambrosius Bosschaert may have been inspired by the botanical gardens and scientific collections in his hometown of Middel
-note: |-
-  一幅 1606 年的油画：《玻璃瓶中的鲜花》，画心 35.6×29.3 厘米，连框 60.3×52.8×6.4 厘米。记录署名 Ambrosius Bosschaert——荷兰花卉画先驱；现藏克利夫兰艺术博物馆，经 Carrie Moss Halle 为纪念 Salmon Portland Halle 捐赠入藏，以 CC0 开放。
-  
+description_en: 'An oil painting from 1606: "Flowers in a Glass Vase", with a center of 35.6×29.3 cm and a frame of 60.3×52.8×6.4
+  cm. Recorded as Ambrosius Bosschaert, Dutch pioneer of flower painting; now in the collection of the Cleveland Museum of
+  Art, donated by Carrie Moss Halle in memory of Salmon Portland Halle, open under CC0.
+
+  Source Note: Ambrosius Bosshardt was one of the first artists to specialize in flower paintings, and he may have been inspired
+  by the botanical gardens and scientific collections of his hometown. The flowers in the glass vase are a classic form of
+  Dutch Golden Age flower painting'
+note: '一幅 1606 年的油画：《玻璃瓶中的鲜花》，画心 35.6×29.3 厘米，连框 60.3×52.8×6.4 厘米。记录署名 Ambrosius Bosschaert——荷兰花卉画先驱；现藏克利夫兰艺术博物馆，经 Carrie
+  Moss Halle 为纪念 Salmon Portland Halle 捐赠入藏，以 CC0 开放。
+
+
   源注著录：安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。玻璃瓶中的花是荷兰黄金时代花卉画的经典形制：花枝在瓶中有序展开，昆虫与露珠作为细节；此类作品既是装饰也是科学的观看。
-  
+
+
   看这幅画先找瓶：玻璃的透明与花的层叠是画面的看点。再看细节——昆虫与露珠的精确是这类画作的标志。
-  
-  读这幅画先找瓶中的水位线：花卉画的精确常藏在这些细节里；再看花瓣的朝向——每朵花的光照方向是否一致。读这幅画先找瓶中的茎干：花卉画的精确常藏在茎干的交叠里；再看玻璃的反光——瓶壁的透明度与花的层叠，是这幅画的两条线索。
-note_en: 'One of the first artists to specialize in flower painting, Ambrosius Bosschaert may have been inspired by the botanical gardens and scientific collections in his hometown of Middel
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  读这幅画先找瓶中的水位线：花卉画的精确常藏在这些细节里；再看花瓣的朝向——每朵花的光照方向是否一致。读这幅画先找瓶中的茎干：花卉画的精确常藏在茎干的交叠里；再看玻璃的反光——瓶壁的透明度与花的层叠，是这幅画的两条线索。'
+note_en: 'One of the first artists to specialize in flower painting, Ambrosius Bosschaert may have been inspired by the botanical
+  gardens and scientific collections in his hometown of Middel
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1606，Flowers in a Glass，Ambrosius Bosschaert，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -110,6 +121,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：玻璃瓶中的鲜花，Ambrosius Bosschaert
+- 年代/地区：1606，欧洲
+- 媒介/来源：绘画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Flowers in a Glass — Ambrosius Bosschaert'
+- 'Date/region: 1606 — 欧洲'
+- 'Medium/source: oil on copper — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1960.108
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《玻璃瓶中的鲜花》（Ambrosius Bosschaert，1606）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flowers in a Glass (Ambrosius Bosschaert, 1606) adds a oil on copper sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on copper sample to the 欧洲 sequence, dated 1606, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1606，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![玻璃瓶中的鲜花，绘画，1606](https://pre19century.chenhua.net/paintings/1600s/flowers-in-a-glass-1606-4e7333c1.jpg)
@@ -121,3 +162,10 @@ audit:
 看这幅画先找瓶：玻璃的透明与花的层叠是画面的看点。再看细节——昆虫与露珠的精确是这类画作的标志。
 
 读这幅画先找瓶中的水位线：花卉画的精确常藏在这些细节里；再看花瓣的朝向——每朵花的光照方向是否一致。读这幅画先找瓶中的茎干：花卉画的精确常藏在茎干的交叠里；再看玻璃的反光——瓶壁的透明度与花的层叠，是这幅画的两条线索。
+
+## English
+
+An oil painting from 1606: "Flowers in a Glass Vase", with a center of 35.6×29.3 cm and a frame of 60.3×52.8×6.4 cm. Recorded as Ambrosius Bosschaert, Dutch pioneer of flower painting; now in the collection of the Cleveland Museum of Art, donated by Carrie Moss Halle in memory of Salmon Portland Halle, open under CC0.
+Source Note: Ambrosius Bosshardt was one of the first artists to specialize in flower paintings, and he may have been inspired by the botanical gardens and scientific collections of his hometown. The flowers in the glass vase are a classic form of Dutch Golden Age flower paintings: flower branches spread out in an orderly manner in the vase, with insects and dewdrops as details; such works are both decorative and scientific viewing.
+When looking at this painting, look for the vase first: the transparency of the glass and the layering of flowers are the highlights of the painting. Look at the details again - the precision of insects and dewdrops is a hallmark of this type of painting.
+When reading this painting, first look for the water level in the bottle: the accuracy of flower paintings is often hidden in these details; then look at the direction of the petals - whether the direction of light for each flower is consistent. When reading this painting, first look for the stems in the vase: the accuracy of flower paintings is often hidden in the overlapping of the stems; then look at the reflection of the glass - the transparency of the bottle wall and the overlapping of flowers are two clues to this painting.

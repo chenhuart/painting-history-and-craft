@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Thesupermat
+  date_original: '2019-09-14 13:44:03'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Edma Morisot - Berthe Morisot - vers 1865 - 001
+  description: Berthe Morisot par sa soeur Edma vers 1865. Huile sur toile 100x71 cm. Collection particulière.
 ---
 
 ## 中文

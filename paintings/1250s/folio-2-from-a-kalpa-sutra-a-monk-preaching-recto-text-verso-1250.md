@@ -80,17 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 第2页，出自《劫世经》：僧侣布道（正面）；文字（背面），约 1275年。印度西部，古吉拉特邦。棕榈叶上的胶质蛋彩画和墨水；整体尺寸：5.7 x 18.4厘米（2 1/4 x 7
-description_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso), c. 1275. Western India, Gujarat. Gum tempera and ink on palm leaf; overall: 5.7 x 18.4 cm (2 1/4 x 7 1/4 in.).'
-note: |-
-  一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《劫经》第2页——正面为僧人布道图，背面为文字，以胶质蛋彩与墨水绘于棕榈叶。整体5.7×18.4厘米。出自印度西部古吉拉特邦，记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
-  
-  源著录给出了材料史：在十五世纪之前，棕榈叶是印度神圣经文的首选材料——贝叶以铁笔刻字、墨与胶彩填色，防蛀耐存；《劫经》（Kalpa-sutra）是耆那教最神圣的经典之一，此页「僧人布道」是常见的卷首图像：上师趺坐、听众环绕，图与文互为表里（正面图、背面文）。古吉拉特邦的耆那教写本以精细彩饰著称，此页属早期实例。CC0 使这页贝叶可自由高清使用。
-  
-  看这页贝叶，先翻到背面看文字——刻写的行距与正面图的边饰如何对齐；再看僧人的坐姿与听众，布道图的「场」决定每个位置的意义。
-note_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso), c. 1275. Western India, Gujarat. Gum tempera and ink on palm leaf; overall: 5.7 x 18.4 cm (2 1/4 x 7 1/4 in.).
+description_en: 'A palm leaf manuscript dating from the late 13th century (around 1275): Page 2 of the Tribulation Sutra -
+  a picture of a monk preaching on the front and text on the back, painted on the palm leaf with gel tempera and ink. Overall
+  5.7×18.4 cm. From the western Indian state of Gujarat, to an unnamed author, now in the collection of the Cleveland Museum
+  of Art, acquired through the J. H. Wade Fund, and available under CC0.
+
+  The source description gives the history of the material: before the fifteenth century, palm leaves were the preferred material
+  for Indian sacred scriptures - the leaves were e'
+note: '一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《劫经》第2页——正面为僧人布道图，背面为文字，以胶质蛋彩与墨水绘于棕榈叶。整体5.7×18.4厘米。出自印度西部古吉拉特邦，记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H.
+  Wade 基金购藏，以 CC0 开放。
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  源著录给出了材料史：在十五世纪之前，棕榈叶是印度神圣经文的首选材料——贝叶以铁笔刻字、墨与胶彩填色，防蛀耐存；《劫经》（Kalpa-sutra）是耆那教最神圣的经典之一，此页「僧人布道」是常见的卷首图像：上师趺坐、听众环绕，图与文互为表里（正面图、背面文）。古吉拉特邦的耆那教写本以精细彩饰著称，此页属早期实例。CC0
+  使这页贝叶可自由高清使用。
+
+
+  看这页贝叶，先翻到背面看文字——刻写的行距与正面图的边饰如何对齐；再看僧人的坐姿与听众，布道图的「场」决定每个位置的意义。'
+note_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso), c. 1275. Western India, Gujarat. Gum tempera
+  and ink on palm leaf; overall: 5.7 x 18.4 cm (2 1/4 x 7 1/4 in.).
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: 'c. 1275，Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +119,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：劫经第2页：僧人布道（正面）；文字（背面），作者不详（源站未著录）
+- 年代/地区：c. 1275，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Folio 2, from a Kalpa-sutra: A Monk Preaching (rec — 作者不详（源站未著录）'
+- 'Date/region: c. 1275 — 南亚'
+- 'Medium/source: gum tempera and ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1971.119
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《劫经第2页：僧人布道（正面）；文字（背面）》（作者不详（源站未著录），c. 1275）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso) (作者不详（源站未著录）, c. 1275) adds a gum tempera
+  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![劫经第2页：僧人布道（正面）；文字（背面），蛋彩，c. 1275](https://pre19century.chenhua.net/paintings/1250s/folio-2-from-a-kalpa-sutra-a-monk-preaching-recto-text-verso-1250-ab773725.jpg)
@@ -117,3 +159,9 @@ audit:
 源著录给出了材料史：在十五世纪之前，棕榈叶是印度神圣经文的首选材料——贝叶以铁笔刻字、墨与胶彩填色，防蛀耐存；《劫经》（Kalpa-sutra）是耆那教最神圣的经典之一，此页「僧人布道」是常见的卷首图像：上师趺坐、听众环绕，图与文互为表里（正面图、背面文）。古吉拉特邦的耆那教写本以精细彩饰著称，此页属早期实例。CC0 使这页贝叶可自由高清使用。
 
 看这页贝叶，先翻到背面看文字——刻写的行距与正面图的边饰如何对齐；再看僧人的坐姿与听众，布道图的「场」决定每个位置的意义。
+
+## English
+
+A palm leaf manuscript dating from the late 13th century (around 1275): Page 2 of the Tribulation Sutra - a picture of a monk preaching on the front and text on the back, painted on the palm leaf with gel tempera and ink. Overall 5.7×18.4 cm. From the western Indian state of Gujarat, to an unnamed author, now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, and available under CC0.
+The source description gives the history of the material: before the fifteenth century, palm leaves were the preferred material for Indian sacred scriptures - the leaves were engraved with stylus and filled with ink and glue to prevent moth and survive; the "Kalpa-sutra" (Kalpa-sutra) is one of the most sacred scriptures of Jainism. The "Monk's Sermon" on this page is a common frontispiece image: the master is sitting, surrounded by the audience, and the pictures and text are mutually exclusive (front picture, back text). Jain manuscripts from Gujarat are known for their elaborate illumination, and this page is an early example. CC0 makes this page Bayeux freely available in high definition.
+To look at this page of Bayeux, first turn to the back and look at the text - how the engraved line spacing aligns with the edges of the front picture; then look at the monk's sitting posture and the audience. The "field" of the sermon picture determines the meaning of each position.

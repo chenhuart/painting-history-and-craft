@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Possibly the atelier of Ghulam ‘Ali Khan and others
+  date_original: ca.1816
+  source_year: 1816
+  license: Public domain
+  object_name: Painting of a herdsman and a buffalo, plus villagers, outside the village of Rania (located in modern-day Haryana),
+    circa 1816. Painted by the company artists G
+  description: Painting of a herdsman and a buffalo, plus villagers, outside the village of Rania (located in modern-day Haryana),
+    circa 1816. Painted by the company artists Ghulam ‘Ali Khan and others. Kept in the collection of the Virginia Museum
+    of Fin
 ---
 
 ## 中文

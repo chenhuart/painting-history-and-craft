@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christies.com
+  date_original: second half 16th century
+  source_year: null
+  license: Public domain
+  object_name: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century
+  description: THREE ILLUSTRATIONS FROM A SHAHNAMA OF FIRDAWSI SAFAVID ISFAHAN, IRAN, SECOND HALF 16TH CENTURY The paintings
+    include Zal rescued by the Simurgh, Rustam slaying the White Div, and the Fire Ordeal of Siyawush, opaque pigments heightened
+    with
 ---
 
 ## 中文

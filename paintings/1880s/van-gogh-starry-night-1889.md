@@ -85,12 +85,42 @@ note: '一幅1889年的布面油画：《星月夜》——圣雷米疗养院窗
 
   看这幅画先找星涡：星云涡卷的方向与柏树的焰状互相呼应；再看村庄的安静与天空的沸腾——一静一动，夜空就这样立起来；退后一步看整幅画的蓝与黄比例——夜空的蓝从不是黑的。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《星月夜》，作者或署名为文森特·梵高，年代著录为1889。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1889 by the attributed maker, 星月夜 belongs to the visual tradition of Europe and is rendered
-  in painting. It can be read as a landscape image within Post-Impressionism: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1889，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 星月夜 (the attributed maker, 1889) serves as a painting example of landscape imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'An 1889 oil painting on canvas: "Starry Night" - the night sky outside the window of the Saint-Remy Sanatorium,
+  with swirling nebulae and bright moon, cypress trees rising like flames, and villages lying quietly in the valley. Recorded
+  signed by Vincent van Gogh - a Dutch post-impressionist painter. This painting was painted during the Saint-Rémy Sanatorium
+  - now in the Museum of Modern Art, New York. The painting is 73.7 × 92.1 cm. It is in the public domain.
+
+  In 1889, Van Gogh was in the Saint-Remy Sanatorium. This painting is the night sky he looked out from the bars of the sanatorium:
+  the s'
+why_here_zh: 《星月夜》（文森特·梵高，1889）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 星月夜 (文森特·梵高, 1889) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：星月夜，文森特·梵高
+- 年代/地区：1889，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 星月夜 — 文森特·梵高'
+- 'Date/region: 1889 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1889, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1889，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《星月夜》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the Europe sequence, 星月夜 (the attributed maker, 1889) serv
 
 ## English
 
-Created around 1889 by the attributed maker, 星月夜 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a landscape image within Post-Impressionism: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 星月夜 (the attributed maker, 1889) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1889 oil painting on canvas: "Starry Night" - the night sky outside the window of the Saint-Remy Sanatorium, with swirling nebulae and bright moon, cypress trees rising like flames, and villages lying quietly in the valley. Recorded signed by Vincent van Gogh - a Dutch post-impressionist painter. This painting was painted during the Saint-Rémy Sanatorium - now in the Museum of Modern Art, New York. The painting is 73.7 × 92.1 cm. It is in the public domain.
+In 1889, Van Gogh was in the Saint-Remy Sanatorium. This painting is the night sky he looked out from the bars of the sanatorium: the swirling nebulae contrasted with the flames of the cypress trees; he said that this was a night sky outside of reality - imagination is more real than reality. The scrolls of the starry sky and the upward movement of the cypress trees are his most famous images in his later years. The moon and stars are both painted as vortices.
+When looking at this painting, first look for the star vortex: the direction of the nebula spiral echoes the flame shape of the cypress trees; then look at the quietness of the village and the boiling sky - every moment of silence and movement, the night sky stands up like this; take a step back and look at the ratio of blue and yellow in the entire painting - the blue of the night sky is never black.

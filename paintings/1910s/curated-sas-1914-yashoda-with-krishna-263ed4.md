@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: B C Law
+  date_original: '1914'
+  source_year: 1914
+  license: Public domain
+  object_name: Yashoda with Krishna
+  description: Untitled 1914 Watercolour on Gold paint 7.0 X 10.0 in. (17.8 X 25.4 cms) Signed in English (Lower left) Largely
+    a self-taught academic realist, Bhabani Chandra Law (original Bengali surname is Laha), was a landholder, owned a lucrative
+    busi
 ---
 
 ## 中文

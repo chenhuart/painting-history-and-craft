@@ -154,6 +154,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '2012-08-21'
+  source_year: 2012
+  license: Public domain
+  object_name: 3 Master of the Devasano Pado. A Monk is Greeted at the Gate of the Coronation Hall Folio from a Kalpasutra
+    Manuscript. ca. 1475. Museum Rietberg, Zurich
+  description: 3 Master of the Devasano Pado. A Monk is Greeted at the Gate of the Coronation Hall Folio from a Kalpasutra
+    Manuscript. ca. 1475. Museum Rietberg, Zurich
 ---
 
 ## 中文

@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pietro Cavallini
+  date_original: circa 1291 date QS:P571,+1291-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1291
+  license: Public domain
+  object_name: 'Mosaiken mit Zyklus von 6 Szenen zum Marienleben in der Absis von Santa Maria Trasteverde in Rom, Szene: Geburt
+    der Maria, Detail'
+  description: ''
 ---
 
 ## 中文

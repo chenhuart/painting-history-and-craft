@@ -146,6 +146,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Muhammad ibn Aybak ibn 'Abdallah / Attributed to Ahmad al-Suhrawardi
+  date_original: between 1307 and 1313 date QS:P,+1350-00-00T00:00:00Z/7,P1319,+1307-00-00T00:00:00Z/9,P1326,+1313-00-00T00:00:00Z/9
+  source_year: 1307
+  license: Public domain
+  object_name: Double page from Ilkanid Qur'an manuscript copied by Ahmad al-Suhrawardi
+  description: Ilkhanid Qur'an manuscritpt by Ahmad al-Suhrawardi (calligraphy) and Muhammad ibn Aybak ibn 'Abdallah (illumination).
+    Muhaqqaq script. Commisioned by ilkhan Öljaitü. Baghdad, year 1307/1308. Turkish and Islamic Arts Museum 538, ff.109b-110a
 ---
 
 ## 中文

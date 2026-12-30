@@ -154,6 +154,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MicKennei KAGMOIRZ
+  date_original: '2023-10-06 17:39:47'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: HK 香港會展 HKCEC 灣仔北 Wan Chai North 蘇富比 Sotheby's Preview 拍賣 預展 中國水墨畫書法 Chinese painting n calligraphy art October
+    2023 R12S 339
+  description: HK 香港會展 HKCEC 灣仔北 Wan Chai North zh:蘇富比 Sotheby's Preview 拍賣 預展 中國水墨畫書法 Chinese painting n calligraphy art
+    in October 2023
 ---
 
 ## 中文

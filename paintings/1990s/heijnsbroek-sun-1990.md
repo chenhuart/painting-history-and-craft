@@ -110,12 +110,45 @@ note: '丰斯·海恩斯布鲁克 1990 年的布面丙烯，题为《有太阳�
 
   绿色和黄色被推到画面上方，太阳不再是天体，而是一块让地景失重的颜色。它说明 1990 年代的风景画可以不依赖地平线，仍然让人感到“在外面”。'
 description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《有太阳的抽象风景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1990。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Abstract Landscape with Sun (Fons Heijnsbroek, c. 1990) is a acrylic on canvas work from Europe, placed within
-  Abstract art and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件布面丙烯样本，年代著录为1990，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Abstract Landscape with Sun (Fons Heijnsbroek, 1990) serves as a acrylic on canvas example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Acrylic on canvas from 1990, predominantly green and yellow. The title is still "Landscape," but there are
+  no identifiable mountains, trees, or roads; the sun becomes a color field, and the landscape is compressed into relationships
+  between colors.
+
+  In the "Open License" clue of "Landscape and Nature", green and yellow are pushed to the top of the picture. The sun is
+  no longer a celestial body, but a color that makes the landscape weightless. It illustrates that landscapes of the 1990s
+  could be independent of the horizon and still feel "out there."
+
+  Fons Hainsbrouck’s 1990 acrylic on canvas, tit'
+why_here_zh: 《有太阳的抽象风景》（丰斯·海恩斯布鲁克，1990）为欧洲序列提供一件布面丙烯样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Abstract Landscape with Sun (Fons Heijnsbroek, 1990) adds a acrylic on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：有太阳的抽象风景，丰斯·海恩斯布鲁克
+- 年代/地区：1990，欧洲
+- 媒介/来源：布面丙烯，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Abstract Landscape with Sun — Fons Heijnsbroek'
+- 'Date/region: 1990 — 欧洲'
+- 'Medium/source: acrylic on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas,_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek,_free_image_of_art_in_high_resolutions.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a acrylic on canvas sample to the 欧洲 sequence, dated 1990, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件布面丙烯样本，年代著录为1990，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -133,6 +166,9 @@ why_here_en: In the Europe sequence, Abstract Landscape with Sun (Fons Heijnsbro
 
 ## English
 
-Abstract Landscape with Sun (Fons Heijnsbroek, c. 1990) is a acrylic on canvas work from Europe, placed within Abstract art and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Abstract Landscape with Sun (Fons Heijnsbroek, 1990) serves as a acrylic on canvas example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Acrylic on canvas from 1990, predominantly green and yellow. The title is still "Landscape," but there are no identifiable mountains, trees, or roads; the sun becomes a color field, and the landscape is compressed into relationships between colors.
+In the "Open License" clue of "Landscape and Nature", green and yellow are pushed to the top of the picture. The sun is no longer a celestial body, but a color that makes the landscape weightless. It illustrates that landscapes of the 1990s could be independent of the horizon and still feel "out there."
+Fons Hainsbrouck’s 1990 acrylic on canvas, titled Abstract Landscape with Sun, is self-published by the artist and is open under CC0. Mainly green and yellow. The title is still "Landscape," but there are no identifiable mountains, trees, or roads; the sun becomes a color field, and the landscape is compressed into relationships between colors.
+In this 1990 work, greens and yellows are pushed to the top of the painting, and the sun is no longer a celestial body but a patch of color that makes the landscape weightless. The title is still "Landscape," but there are no discernible mountains, trees, or roads; the landscape is compressed into relationships between colors.
+When looking at this painting, first look for the color fields: large blocks of green and yellow penetrate each other, and the sun is one of the brighter yellows; then look at the edges: there are no contour lines between the color fields, and they are separated by color temperature.
+Greens and yellows are pushed to the top of the frame, and the sun is no longer a celestial body but a patch of color that makes the landscape weightless. It illustrates that landscapes of the 1990s could be independent of the horizon and still feel "out there."

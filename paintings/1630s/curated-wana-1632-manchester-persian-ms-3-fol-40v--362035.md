@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '1632-06-30'
+  source_year: 1632
+  license: Public domain
+  object_name: Manchester, Persian MS 3 fol 40v ʻAjāyib al-Makhlūqāt Harut and Marut
+  description: Harut and Marut hanging in a well in Babylon from a Persian 1632 manuscript of ʻAjā’ib al-Makhlūqāt va Gharāʼib
+    al-Mawjūdāt
 ---
 
 ## 中文

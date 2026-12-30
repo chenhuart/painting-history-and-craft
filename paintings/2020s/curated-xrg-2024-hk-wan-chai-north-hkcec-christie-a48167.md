@@ -154,6 +154,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: He Tai Ngan AuYang Suki
+  date_original: '2024-05-26 17:08:58'
+  source_year: 2024
+  license: CC0
+  object_name: HK 灣仔北 Wan Chai North 香港會展 HKCEC 佳士得 拍賣 Christie's Auction 預展 preview art Chinese painting n calligraphy May
+    2024 R12S 567
+  description: HK 灣仔北 Wan Chai North 香港會展 HKCEC 佳士得 拍賣 Christie's Auction 預展 preview art Chinese calligraphy n painting in
+    May 2024
 ---
 
 ## 中文

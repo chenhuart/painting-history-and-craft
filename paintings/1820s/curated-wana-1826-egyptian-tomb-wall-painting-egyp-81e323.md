@@ -147,6 +147,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: between 1826 and 1838 date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1826-00-00T00:00:00Z/9,P1326,+1838-00-00T00:00:00Z/9
+  source_year: 1826
+  license: CC0
+  object_name: Egyptian tomb wall-painting - Egyptian Collections, Vol. XI (1826-1838), f.118 - BL Add MS 29822
+  description: Egyptian tomb wall-painting (Whole drawing) Procession of figures with offerings; part of a wall-painting from
+    the tenth tomb at Gourna, Thebes. Made during an expedition to Egypt organised by Robert Hay between 1826 and 1838
 ---
 
 ## 中文

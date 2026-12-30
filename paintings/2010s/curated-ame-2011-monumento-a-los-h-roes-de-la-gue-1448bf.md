@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Inri
+  date_original: '2011-02-06'
+  source_year: 2011
+  license: Public domain
+  object_name: Monumento a los Héroes de la Guerra de Castas, Mérida, Yucatán (01)
+  description: Monumento erigido en 1883 en el parque Eulogio Rosado a los héroes de la Guerra de Castas. Por la antigüedad
+    del monumento y por la libertad de panorama, está en dominio público y puede ser fotografiado libremente.
 ---
 
 ## 中文

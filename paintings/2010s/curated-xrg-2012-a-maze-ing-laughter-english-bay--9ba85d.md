@@ -145,6 +145,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bernard Spragg. NZ from Christchurch, New Zealand
+  date_original: 2012-09-08 06:48
+  source_year: 2012
+  license: CC0
+  object_name: A-Maze ing -Laughter.English Bay Vancouver. (13079518644)
+  description: A-maze-ing Laughter, a collection of 14 larger-than-life bronze self-portraits by the Chinese artist Yue Minjun,
+    exists in a state of overwhelming amusement in Morton Park at English Bay in Vancouver. Some of the figures playfully
+    make face
 ---
 
 ## 中文

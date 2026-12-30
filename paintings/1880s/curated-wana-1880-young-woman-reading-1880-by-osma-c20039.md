@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Osman Hamdi Bey
+  date_original: 1880 date QS:P571,+1880-00-00T00:00:00Z/9
+  source_year: 1880
+  license: Public domain
+  object_name: 'Turkish: Kuran okuyan kiz Young woman reading (Young girl reading the Qur''an) title QS:P1476,tr:"Kuran okuyan
+    kiz" label QS:Ltr,"Kuran okuyan kiz" label QS:Len,'
+  description: Young woman reading (1880), by Osman Hamdi Bey
 ---
 
 ## 中文

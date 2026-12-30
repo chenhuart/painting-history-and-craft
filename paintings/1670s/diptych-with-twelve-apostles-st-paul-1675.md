@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅双联画（两幅画板组成的绘画）描绘了13位圣人，其尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。
-description_en: Depicting 13 holy men, this diptych (two-panel painting) is sized for an Ethiopian Orthodox Christian church or elite home.
-note: |-
-  一幅埃塞俄比亚基督教绘画双联画：《十二使徒与圣保罗》，三十九×五十一厘米，蛋彩绘于两幅画板。作者未著录，年代标为约 1700 年（记录另标 1675），现藏克利夫兰艺术博物馆，由 Severance 与 Greta Millikin 购藏基金购置，以 CC0 开放。
-  
+description_en: 'An Ethiopian Christian painting diptych: The Twelve Apostles with St. Paul, 39 x 51 cm, tempera on two panels.
+  Author unknown, dated circa 1700 (recorded separately as 1675), now in the collection of the Cleveland Museum of Art, acquired
+  from the Severance and Greta Millikin Acquisition Fund, open under CC0.
+
+  The source description explains its function and scale: the diptych depicts thirteen saints—the Twelve Apostles plus St.
+  Paul—and is sized for an Ethiopian Orthodox church or an elite residence. Ethiopian Christian painting has its own tradition:
+  figures are often arranged in frontal order'
+note: '一幅埃塞俄比亚基督教绘画双联画：《十二使徒与圣保罗》，三十九×五十一厘米，蛋彩绘于两幅画板。作者未著录，年代标为约 1700 年（记录另标 1675），现藏克利夫兰艺术博物馆，由 Severance 与 Greta Millikin
+  购藏基金购置，以 CC0 开放。
+
+
   源著录说明了它的功能与尺度：这幅双联画描绘十三位圣人——十二使徒加圣保罗——尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。埃塞俄比亚基督教绘画自成传统：人物常以正面律排列，平面化的背景与象征性的色彩优先于写实，金与红是仪式场合的常用色。双联的形制让它既可以在教堂里展开，也可以在私人礼拜空间里合拢携带——画板因此同时是礼拜物与可移动的物件。
-  
-  看这幅双联先数人物：十三位圣人各占一个位置，先找他们的区别在哪——头巾、书卷、胡须与手势。非洲基督教图像的读法是符号优先：先认标志，再认脸。
-note_en: 'Depicting 13 holy men, this diptych (two-panel painting) is sized for an Ethiopian Orthodox Christian church or elite home.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  看这幅双联先数人物：十三位圣人各占一个位置，先找他们的区别在哪——头巾、书卷、胡须与手势。非洲基督教图像的读法是符号优先：先认标志，再认脸。'
+note_en: 'Depicting 13 holy men, this diptych (two-panel painting) is sized for an Ethiopian Orthodox Christian church or
+  elite home.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1700，Diptych with Twelve Apostles & St. Paul，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1600
   height: 989
   sha256: 68a6c160380885ae55d02c08ebb038f863cc0a8c4ee01db61fcd5e02d26d5487
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：十二使徒与圣保罗双联画，作者不详（源站未著录）
+- 年代/地区：c. 1700，撒哈拉以南非洲
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Diptych with Twelve Apostles & St. Paul — 作者不详（源站未著录）'
+- 'Date/region: c. 1700 — 撒哈拉以南非洲'
+- 'Medium/source: Tempera, wood, textile — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2023.4
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-ssa-1248-icon-triptych-ewostatewos-and-ei-a2ff98
+- walters-ethiopian-diptych-st-george-1420
+- curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265
+why_here_zh: 《十二使徒与圣保罗双联画》（作者不详（源站未著录），c. 1700）为撒哈拉以南非洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Diptych with Twelve Apostles & St. Paul (作者不详（源站未著录）, c. 1700) adds a Tempera, wood, textile sample to the 撒哈拉以南非洲
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Tempera, wood, textile sample to the 撒哈拉以南非洲 sequence, dated c. 1700, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件蛋彩样本，年代著录为c. 1700，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![十二使徒与圣保罗双联画，蛋彩，c. 1700](https://pre19century.chenhua.net/paintings/1670s/diptych-with-twelve-apostles-st-paul-1675-953ab467.jpg)
@@ -127,3 +168,9 @@ images:
 源著录说明了它的功能与尺度：这幅双联画描绘十三位圣人——十二使徒加圣保罗——尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。埃塞俄比亚基督教绘画自成传统：人物常以正面律排列，平面化的背景与象征性的色彩优先于写实，金与红是仪式场合的常用色。双联的形制让它既可以在教堂里展开，也可以在私人礼拜空间里合拢携带——画板因此同时是礼拜物与可移动的物件。
 
 看这幅双联先数人物：十三位圣人各占一个位置，先找他们的区别在哪——头巾、书卷、胡须与手势。非洲基督教图像的读法是符号优先：先认标志，再认脸。
+
+## English
+
+An Ethiopian Christian painting diptych: The Twelve Apostles with St. Paul, 39 x 51 cm, tempera on two panels. Author unknown, dated circa 1700 (recorded separately as 1675), now in the collection of the Cleveland Museum of Art, acquired from the Severance and Greta Millikin Acquisition Fund, open under CC0.
+The source description explains its function and scale: the diptych depicts thirteen saints—the Twelve Apostles plus St. Paul—and is sized for an Ethiopian Orthodox church or an elite residence. Ethiopian Christian painting has its own tradition: figures are often arranged in frontal order, flat backgrounds and symbolic colors take precedence over realism, and gold and red are commonly used colors in ceremonial occasions. The diptych's form allows it to be unfolded in the church or folded and carried in private worship spaces - the panel is thus simultaneously a worship object and a movable object.
+Looking at this diptych, count the characters first: each of the thirteen saints occupies a position, and first look for their differences - turbans, scrolls, beards and gestures. The reading of African Christian iconography is symbol-first: recognize the logo first, then the face.

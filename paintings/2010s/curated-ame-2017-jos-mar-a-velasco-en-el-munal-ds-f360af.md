@@ -140,6 +140,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gobierno CDMX
+  date_original: 2017-07-05 02:27
+  source_year: 2017
+  license: CC0
+  object_name: José María Velasco en el MUNAL DSC0289 (35613765931)
+  description: Obra de José María Velasco en el Museo Nacional de Arte de la Ciudad de México
 ---
 
 ## 中文

@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Master of the Life of the Virgin
+  date_original: between circa 1460 and circa 1480 date QS:P571,+1450-00-00T00:00:00Z/7,P1319,+1460-00-00T00:00:00Z/9,P1326,+1480-00-00T0
+  source_year: 1460
+  license: Public domain
+  object_name: Mondsichel-Madonna
+  description: ''
 ---
 
 ## 中文

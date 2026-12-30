@@ -85,12 +85,43 @@ note: '一幅1863年的布面油画：《草地上的午餐》——两名衣冠
 
   看这幅画先找那道目光：裸女的眼睛直接对着画外——模特不是女神，是女人；再看前景沐浴者与中景野餐的关系，纵深被压成一个平面舞台，透视让位给了观看。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《草地上的午餐》，作者或署名为爱德华·马奈，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to the attributed maker, 草地上的午餐 uses painting to address selected themes
-  imagery in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 草地上的午餐 (the attributed maker, 1863) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1863 oil painting on canvas: "Luncheon on the Grass" - two well-dressed men and a naked woman sitting
+  on the grass in the countryside, with another naked woman bathing by the water in the foreground. Recorded signed by Édouard
+  Manet (1832–1883) - a key figure in France''s transition from realism to modernism - now in the Musée d''Orsay, Paris, 207
+  x 265 cm, public domain.
+
+  This painting was exhibited at the Salon of the Unfaithful in 1863 and became a scandal: the nude woman''s gaze is directed
+  towards the viewer, with no mythical excuse - the nudity is no longer hidden behind the name of Venus'
+why_here_zh: 《草地上的午餐》（爱德华·马奈，1863）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 草地上的午餐 (爱德华·马奈, 1863) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- nature
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：草地上的午餐，爱德华·马奈
+- 年代/地区：1863，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 草地上的午餐 — 爱德华·马奈'
+- 'Date/region: 1863 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3A%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe%2C_1863.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1863, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《草地上的午餐》](https://paint19c.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 草地上的午餐 (the attributed maker, 1
 
 ## English
 
-Dated around 1863 and attributed to the attributed maker, 草地上的午餐 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 草地上的午餐 (the attributed maker, 1863) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1863 oil painting on canvas: "Luncheon on the Grass" - two well-dressed men and a naked woman sitting on the grass in the countryside, with another naked woman bathing by the water in the foreground. Recorded signed by Édouard Manet (1832–1883) - a key figure in France's transition from realism to modernism - now in the Musée d'Orsay, Paris, 207 x 265 cm, public domain.
+This painting was exhibited at the Salon of the Unfaithful in 1863 and became a scandal: the nude woman's gaze is directed towards the viewer, with no mythical excuse - the nudity is no longer hidden behind the name of Venus. Manet flattened space and intensified the contrast between light and dark, which was read by the avant-garde as the forerunner of modern painting. This painting appeared paired with "Olympia", forming a double variation on Manet's "female gaze" theme. The two paintings were rejected in the same year and became famous in the same year.
+When looking at this painting, first look for the gaze: the naked woman's eyes are directly facing the outside of the painting - the model is not a goddess, but a woman; then look at the relationship between the bather in the foreground and the picnic in the middle ground. The depth is compressed into a flat stage, and perspective gives way to viewing.

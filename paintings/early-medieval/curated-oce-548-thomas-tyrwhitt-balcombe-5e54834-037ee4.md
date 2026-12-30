@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Thomas Tyrwhitt Balcombe
+  date_original: '2024-12-11 17:36:28'
+  source_year: 2024
+  license: Public domain
+  object_name: ABORIGINAL ENCAMPMENT, 1847 oil on canvas 33
+  description: 'THOMAS BALCOMBE (1810 - 1861) ABORIGINAL ENCAMPMENT, 1847 oil on canvas 33.0 x 45.5 cm signed and dated lower
+    left: T. Balcombe / 1847 PROVENANCE Private collection, United Kingdom Christie’s, London, 25 May 1983, lot 177 (as ,A
+    Group of Ab'
 ---
 
 ## 中文

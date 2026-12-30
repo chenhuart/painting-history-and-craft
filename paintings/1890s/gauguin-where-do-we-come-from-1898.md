@@ -88,12 +88,43 @@ note: '高更 1897 至 1898 年的布面油画，139.1 × 374.6 厘米，波士�
 
   高更于 1897 年在塔希提完成此画，那时他已贫病交加。题目借自他的疑问，答案留给画面：出生、生活、死亡，是任何人都要读完的一幅画。'
 description_zh: 本页是一件收录于大洋洲图像序列的油画（布面）文献《我们从何处来？我们是谁？我们向何处去？》，作者或署名为保罗·高更，年代著录为1897–1898。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '我们从何处来？我们是谁？我们向何处去？ by the attributed maker (c. 1898) is a painting work in the Post-Impressionism tradition
-  of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件油画（布面）样本，年代著录为1897–1898，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, 我们从何处来？我们是谁？我们向何处去？ (the attributed maker, 1898) serves as a painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Gauguin, oil on canvas, 1897-1898, 139.1 × 374.6 cm, Collection of the Museum of Fine Arts, Boston, public
+  domain. The whole title is "Where Do We Come From?" Who are we? Where are we going? ", is a huge triptych work he completed
+  in Tahiti.
+
+  The picture reads from right to left: three babies, a middle-aged man, and an old woman, corresponding to the three moments
+  of life respectively; in the distance there is a statue of a god on the sea, and birds are falling on the fruit trees. Gauguin
+  used large flat color blocks and tropical plants to organize the picture. The colors were thick and matte,'
+why_here_zh: 《我们从何处来？我们是谁？我们向何处去？》（保罗·高更，1897–1898）为大洋洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 我们从何处来？我们是谁？我们向何处去？ (保罗·高更, 1897–1898) adds a 油画（布面） sample to the 大洋洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：我们从何处来？我们是谁？我们向何处去？，保罗·高更
+- 年代/地区：1897–1898，大洋洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 我们从何处来？我们是谁？我们向何处去？ — 保罗·高更'
+- 'Date/region: 1897–1898 — 大洋洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3APaul_Gauguin_-_D%27ou_venons-nous.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- hodges-tahiti-war-galleys-1776
+- webber-death-captain-cook-1790
+- webber-queen-charlotte-sound-1790
+purpose_en: Adds a 油画（布面） sample to the 大洋洲 sequence, dated 1897–1898, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件油画（布面）样本，年代著录为1897–1898，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《我们从何处来？我们是谁？我们向何处去？》](https://paint19c.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg)
@@ -108,6 +139,7 @@ why_here_en: In the Oceania sequence, 我们从何处来？我们是谁？我们
 
 ## English
 
-我们从何处来？我们是谁？我们向何处去？ by the attributed maker (c. 1898) is a painting work in the Post-Impressionism tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, 我们从何处来？我们是谁？我们向何处去？ (the attributed maker, 1898) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Gauguin, oil on canvas, 1897-1898, 139.1 × 374.6 cm, Collection of the Museum of Fine Arts, Boston, public domain. The whole title is "Where Do We Come From?" Who are we? Where are we going? ", is a huge triptych work he completed in Tahiti.
+The picture reads from right to left: three babies, a middle-aged man, and an old woman, corresponding to the three moments of life respectively; in the distance there is a statue of a god on the sea, and birds are falling on the fruit trees. Gauguin used large flat color blocks and tropical plants to organize the picture. The colors were thick and matte, and he did not pursue three-dimensionality.
+When looking at this painting, first measure the proportions: the banner is nearly four meters, and the size of the characters is not scaled according to perspective, but distributed according to narrative position; then look at the color surface: large blocks of red, yellow, and blue are cut into each other, and the outline of the tree is simplified into a pattern. The rhythm of the whole painting is like a poem, with three stages of life unfolding on a horizontal line.
+Gauguin completed this painting in Tahiti in 1897, when he was poor and ill. The title is borrowed from his question, and the answer is left in the picture: birth, life, death. It is a picture that everyone must read through.

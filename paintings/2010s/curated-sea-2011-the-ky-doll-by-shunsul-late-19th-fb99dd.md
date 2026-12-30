@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Shunsul
+  date_original: late 19th century
+  source_year: null
+  license: Public domain
+  object_name: The Kyō Doll by Shunsul, late 19th century, Honolulu Museum of Art TD 2011-23-276
+  description: The Kyō Doll by Shunsul, late 19th century, ink and color on silk, Richard Lane Collection, Honolulu Museum
+    of Art, accession TD 2011-23-276
 ---
 
 ## 中文

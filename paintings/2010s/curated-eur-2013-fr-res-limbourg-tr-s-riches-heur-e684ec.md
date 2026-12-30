@@ -147,6 +147,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Frères_Limbourg_-_Très_Riches_Heures_du_duc_de_Berry_-_mois_de_mai_-_Google_Art_Project.jpg : Paris 16 derivative
+    work: Il Dottore'
+  date_original: 2013-07-30 11:43
+  source_year: 2013
+  license: Public domain
+  object_name: Frères Limbourg - Très Riches Heures du duc de Berry - mois de mai - Google Art Project cropped
+  description: ''
 ---
 
 ## 中文

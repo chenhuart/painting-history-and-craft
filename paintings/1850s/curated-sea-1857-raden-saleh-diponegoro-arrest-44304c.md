@@ -139,6 +139,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raden Saleh
+  date_original: 1857 date QS:P571,+1857-00-00T00:00:00Z/9
+  source_year: 1857
+  license: Public domain
+  object_name: 'Indonesian: Penangkapan Diponegoro The Arrest of Diponegoro title QS:P1476,id:"Penangkapan Diponegoro" label
+    QS:Lid,"Penangkapan Diponegoro" label QS:Lde,"Die F'
+  description: Depicts the arrest of prince Diponegoro at the end of the Javan War (1835-1830 ??).
 ---
 
 ## 中文

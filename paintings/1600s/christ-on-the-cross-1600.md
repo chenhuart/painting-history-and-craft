@@ -80,19 +80,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 埃尔·格列柯（西班牙语意为“希腊人”）在其故乡克里特岛接受了小幅宗教画（圣像）的绘画训练。
-description_en: El Greco (Spanish for "the Greek") was trained on his native island, Crete, as a painter of small-scale devotional images (icons).
-note: |-
-  一幅约 1600–10 年的布面油画：《耶稣死在十字架上》，画心 193×116 厘米。记录署名埃尔·格列柯（El Greco）；现藏克利夫兰艺术博物馆，经 Hanna 基金捐赠入藏，以 CC0 开放。
-  
+description_en: 'An oil on canvas painting, c. 1600–1600: The Death of Jesus on the Cross, center 193 × 116 cm. Recorded signed
+  El Greco; now in the collection of the Cleveland Museum of Art, donated by the Hanna Foundation, open under CC0.
+
+  Source Note: El Greco (Spanish for "Greek") received training in the painting of small religious paintings (icons) in his
+  native Crete. Christ on the cross is the core subject of religious painting: El Greco''s image of Christ is slender, dynamic
+  and cold in color - the influence of icon training and the Venetian School are superimposed on him to form a unique style.
+  The tre'
+note: '一幅约 1600–10 年的布面油画：《耶稣死在十字架上》，画心 193×116 厘米。记录署名埃尔·格列柯（El Greco）；现藏克利夫兰艺术博物馆，经 Hanna 基金捐赠入藏，以 CC0 开放。
+
+
   源注著录：埃尔·格列柯（西班牙语意为「希腊人」）在其故乡克里特岛接受了小幅宗教画（圣像）的绘画训练。十字架上的基督是宗教画的核心题材：格列柯的基督形象瘦长、动态强烈，色彩冷冽——圣像训练与威尼斯画派的影响在他身上叠加，形成独一无二的风格。冷色与暗部的处理是他的标志——拉长的人体是信仰语言。
-  
+
+
   看这幅画先找色彩：冷色与暗部的处理是格列柯的标志。再看基督身体的比例——拉长的人体是格列柯的语言，也是他的信仰表达。
-  
-  读这幅画先找基督手指的姿态：格列柯的手部常带表现主义张力；再看天空的色层——冷色与暗部的堆叠，就是这幅画的情绪。
-note_en: 'El Greco (Spanish for "the Greek") was trained on his native island, Crete, as a painter of small-scale devotional images (icons).
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  读这幅画先找基督手指的姿态：格列柯的手部常带表现主义张力；再看天空的色层——冷色与暗部的堆叠，就是这幅画的情绪。'
+note_en: 'El Greco (Spanish for "the Greek") was trained on his native island, Crete, as a painter of small-scale devotional
+  images (icons).
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1600–1610，Christ on the Cross，El Greco，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -110,6 +120,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：耶稣死在十字架上，El Greco
+- 年代/地区：c. 1600–1610，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Christ on the Cross — El Greco'
+- 'Date/region: c. 1600–1610 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1952.222
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《耶稣死在十字架上》（El Greco，c. 1600–1610）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Christ on the Cross (El Greco, c. 1600–1610) adds a oil on canvas sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1600–1610, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1600–1610，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![耶稣死在十字架上，油画，c. 1600–1610](https://pre19century.chenhua.net/paintings/1600s/christ-on-the-cross-1600-b70550a7.jpg)
@@ -121,3 +161,10 @@ audit:
 看这幅画先找色彩：冷色与暗部的处理是格列柯的标志。再看基督身体的比例——拉长的人体是格列柯的语言，也是他的信仰表达。
 
 读这幅画先找基督手指的姿态：格列柯的手部常带表现主义张力；再看天空的色层——冷色与暗部的堆叠，就是这幅画的情绪。
+
+## English
+
+An oil on canvas painting, c. 1600–1600: The Death of Jesus on the Cross, center 193 × 116 cm. Recorded signed El Greco; now in the collection of the Cleveland Museum of Art, donated by the Hanna Foundation, open under CC0.
+Source Note: El Greco (Spanish for "Greek") received training in the painting of small religious paintings (icons) in his native Crete. Christ on the cross is the core subject of religious painting: El Greco's image of Christ is slender, dynamic and cold in color - the influence of icon training and the Venetian School are superimposed on him to form a unique style. The treatment of cool colors and dark parts is his signature - the elongated human body is the language of faith.
+When looking at this painting, look for the color first: the treatment of cold colors and dark parts is El Greco’s signature. Let’s look at the proportions of Christ’s body again—the elongated human body is El Greco’s language and an expression of his faith.
+To read this painting, first look for the gesture of Christ's fingers: El Greco's hands often carry expressionistic tension; then look at the color layers of the sky - the stacking of cold colors and dark parts, which is the mood of this painting.

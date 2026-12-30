@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Al-Husayn ibn Muhammad al-Husayni
+  date_original: August 1303
+  source_year: 1303
+  license: Public domain
+  object_name: Page from the Ilkhanid Qur'an manuscript (LTS1999.3)
+  description: Page from the Ilkhanid Qur'an manuscript copied by Al-Husayn ibn Muhammad al-Husayni. Ink, color, and gold
+    on paper. Possibly Iraq, Mosul, August 1303 (AH Dhu'l-hijja 702). Lent by Mr. and Mrs. Farhad Ebrahimi, Arthur M. Sackler
+    Gallery LTS
 ---
 
 ## 中文

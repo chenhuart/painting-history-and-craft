@@ -143,6 +143,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Osman Hamdi Bey
+  date_original: '1906'
+  source_year: 1906
+  license: Public domain
+  object_name: The Tortoise Trainer label QS:Lit,"L'ammaestratore di tartarughe" label QS:Lfr,"Le Dresseur de tortues" label
+    QS:Lru,"Дрессировщик черепах" label QS:Lba,"Гөбөрг
+  description: '221.5 x 120 cm. According to modern researchers (Bettelheim, Matthew P. and Ertan Taskavak. 2006. The Tortoise
+    and the Tulip - Testudo graeca ibera and Osman Hamdi''s "The Tortoise Trainer". Bibliotheca Herpetologica. 6(2): pp 11-15.),
+    the a'
 ---
 
 ## 中文

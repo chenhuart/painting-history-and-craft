@@ -95,12 +95,43 @@ note: '一幅巴洛克中期的巨幅油画：《夜巡》，三七九.五×四�
 
   看这幅画先退远再走近：远看找光的节拍，近看找面孔。团体肖像的常规是人人有脸，《夜巡》偏不——先接受它不是一份名单，再决定要不要找齐每个人。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《夜巡》，作者或署名为伦勃朗，年代著录为1642。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1642 and attributed to the attributed maker, The Night Watch uses oil painting to address selected
-  themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1642，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Night Watch (the attributed maker, 1642) serves as a oil painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A large oil painting from the mid-Baroque period: "The Night Watch", 379.5 x 453.5 cm, is a group portrait
+  commissioned by the Shooters'' Guild of Amsterdam and is Rembrandt''s most famous commission in 1642. Now in the Rijksmuseum,
+  Amsterdam, it is in the public domain.
+
+  Conventionally, the picture should paint each investor with a clearly identifiable image, but Rembrandt''s treatment breaks
+  the rules: Captain Kirk and the deputy captain set off with the people, and the whole team changed from a static sitting
+  to a dynamic assembly. The light pushed the characters out of the darkness and was rea'
+why_here_zh: 《夜巡》（伦勃朗，1642）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Night Watch (伦勃朗, 1642) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：夜巡，伦勃朗
+- 年代/地区：1642，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Night Watch — 伦勃朗'
+- 'Date/region: 1642 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AThe_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1642, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1642，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《夜巡》](https://pre19century.chenhua.net/paintings/1640s/rembrandt-night-watch-1642-22e6717c.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, The Night Watch (the attributed maker, 1642
 
 ## English
 
-Dated around 1642 and attributed to the attributed maker, The Night Watch uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, The Night Watch (the attributed maker, 1642) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A large oil painting from the mid-Baroque period: "The Night Watch", 379.5 x 453.5 cm, is a group portrait commissioned by the Shooters' Guild of Amsterdam and is Rembrandt's most famous commission in 1642. Now in the Rijksmuseum, Amsterdam, it is in the public domain.
+Conventionally, the picture should paint each investor with a clearly identifiable image, but Rembrandt's treatment breaks the rules: Captain Kirk and the deputy captain set off with the people, and the whole team changed from a static sitting to a dynamic assembly. The light pushed the characters out of the darkness and was ready to take them back into the darkness at any time. The 380- to 400-centimeter screen means that this is not a list that can be read at a glance, but an action directed by the light - someone is raising the flag, someone is beating the drum, someone is loading, and the team is moving around the painting. The gap between the dissatisfaction of the client and the fame of later generations was the fate of this painting.
+When looking at this painting, step back first and then get closer: look from a distance to look for the rhythm of the light, look close to look for the faces. The rule of thumb for group portraits is that everyone has a face, but "Night Watch" does not - first accept that it is not a list, and then decide whether to include everyone.

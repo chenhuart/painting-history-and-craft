@@ -143,6 +143,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: ca. 1479–1458 B.C.
+  source_year: 1479
+  license: CC0
+  object_name: Ceiling Painting from the Tomb Chapel of Senenmut
+  description: ''
 ---
 
 ## 中文

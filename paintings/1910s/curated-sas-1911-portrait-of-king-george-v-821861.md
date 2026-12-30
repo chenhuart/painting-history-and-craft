@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown (production)
+  date_original: circa 1911 date QS:P,+1911-00-00T00:00:00Z/9,P1480,Q5727902 (painted)
+  source_year: 1911
+  license: Public domain
+  object_name: Portrait of King George V
+  description: This Company painting is a portrait of King George V, who succeeded his father, Edward VII, in 1910. The painting
+    is probably based on an illustration in a magazine, perhaps one issued to commemorate his coronation on 22 June, 1911
+    or, more
 ---
 
 ## 中文

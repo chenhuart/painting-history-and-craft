@@ -149,6 +149,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: '''Abdallah ibn Ahmad ibn Fadlallah ibn ''Abd al-Hamid al-Qadi al-Qazvini'
+  date_original: 1338 date QS:P571,+1338-00-00T00:00:00Z/9
+  source_year: 1338
+  license: Public domain
+  object_name: Double-page from Ilkhanid Qur'an manuscript
+  description: 'Double-page from the Juz'' 11 of Ilkhanid Qur''an manuscript, containing chapter 9, At-Tawba, verses 94-96.
+    Copied by ''Abdallah ibn Ahmad ibn Fadlallah ibn ''Abd al-Hamid al-Qadi al-Qazvini. Naskh script. Maragha, Iran, 1338
+    (AH 738). Chester '
 ---
 
 ## 中文

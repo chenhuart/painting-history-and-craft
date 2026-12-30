@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Robert Koldewey
+  date_original: '1914'
+  source_year: 1914
+  license: Public domain
+  object_name: Ishtar gate from the west
+  description: '"In the case of small isolated foundations, the actual foundation of burnt brick rests in a substructure of
+    crude brick shaped like a well, filled up with earth, in which it can shift about at the base without leaning over, which
+    gives it p'
 ---
 
 ## 中文

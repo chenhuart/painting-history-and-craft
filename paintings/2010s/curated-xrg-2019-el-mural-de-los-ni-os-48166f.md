@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: A01610095
+  date_original: '2019-02-20 02:48:00'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: El mural de los niños
+  description: Mural de niños, que representa en una sola imagen la cultura mexicana
 ---
 
 ## 中文

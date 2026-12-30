@@ -80,19 +80,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 亚历山大的圣凯瑟琳是一位基督徒，因拒绝按照异教罗马皇帝马克森提乌斯的旨意向偶像献祭而被殉道。
-description_en: Saint Catherine of Alexandria, a Christian, was martyred for refusing to make sacrifices to idols as decreed by the pagan Roman emperor Maxentius.
-note: |-
-  一幅约 1560 年的木板油画：《圣凯瑟琳肖像》，画心 95×71.3 厘米。记录署名皮耶尔·弗朗切斯科· Foschi——佛罗伦萨晚期文艺复兴画家；现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，以 CC0 开放。
-  
+description_en: 'Oil on panel, circa 1560: Portrait of Saint Catherine, center 95 x 71.3 cm. Recorded as Pier Francesco Foschi
+  – Florentine late Renaissance painter; now in the Cleveland Museum of Art, via the Holden Collection, open under CC0.
+
+  Source Note: St. Catherine of Alexandria was a Christian who was martyred for refusing to sacrifice to idols as ordered
+  by the pagan Roman Emperor Maxentius. Painting a woman as Saint Catherine means the superposition of portrait and icon:
+  her face is lent to the saint''s narrative, and the saint''s virtues are imbued with her image - a common technique in sixteenth-centu'
+note: '一幅约 1560 年的木板油画：《圣凯瑟琳肖像》，画心 95×71.3 厘米。记录署名皮耶尔·弗朗切斯科· Foschi——佛罗伦萨晚期文艺复兴画家；现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，以 CC0 开放。
+
+
   源注著录：亚历山大的圣凯瑟琳是一位基督徒，因拒绝按照异教罗马皇帝马克森提乌斯的旨意向偶像献祭而被殉道。把一位女性画成圣凯瑟琳，意味着肖像与圣像的叠合：她的面貌被借给圣徒的叙事，圣徒的德性也被赋予她的形象——十六世纪佛罗伦萨肖像画的常见手法。
-  
+
+
   看这幅画先找圣凯瑟琳的标志：轮或剑是她的传统持物；再看画中人如何被安排——肖像的「像」与圣像的「圣」在这幅画里是同一件事。
-  
-  圣凯瑟琳的殉道故事在基督教图像里反复出现：她辩论失败后被轮刑折磨，轮碎而身不全伤。画师把一位现实女性的面貌借给圣徒，等于把她的德行与圣徒的传说缝在一起——这类「圣像化肖像」在佛罗伦萨画派中常见。
-note_en: 'Saint Catherine of Alexandria, a Christian, was martyred for refusing to make sacrifices to idols as decreed by the pagan Roman emperor Maxentius.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  圣凯瑟琳的殉道故事在基督教图像里反复出现：她辩论失败后被轮刑折磨，轮碎而身不全伤。画师把一位现实女性的面貌借给圣徒，等于把她的德行与圣徒的传说缝在一起——这类「圣像化肖像」在佛罗伦萨画派中常见。'
+note_en: 'Saint Catherine of Alexandria, a Christian, was martyred for refusing to make sacrifices to idols as decreed by
+  the pagan Roman emperor Maxentius.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1560，Portrait of a Woman as Saint Catherine，Pier Francesco Foschi，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +129,36 @@ images:
   width: 1211
   height: 1600
   sha256: 7e3830bcc6c46eb29893cdfada259282a368f14ca68026f943ebd92c4168a0c8
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣凯瑟琳肖像，Pier Francesco Foschi
+- 年代/地区：c. 1560，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Woman as Saint Catherine — Pier Francesco Foschi'
+- 'Date/region: c. 1560 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1916.825
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣凯瑟琳肖像》（Pier Francesco Foschi，c. 1560）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman as Saint Catherine (Pier Francesco Foschi, c. 1560) adds a oil on wood sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1560, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣凯瑟琳肖像，木板油画，c. 1560](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-woman-as-saint-catherine-1555-0bf033cd.jpg)
@@ -131,3 +170,10 @@ images:
 看这幅画先找圣凯瑟琳的标志：轮或剑是她的传统持物；再看画中人如何被安排——肖像的「像」与圣像的「圣」在这幅画里是同一件事。
 
 圣凯瑟琳的殉道故事在基督教图像里反复出现：她辩论失败后被轮刑折磨，轮碎而身不全伤。画师把一位现实女性的面貌借给圣徒，等于把她的德行与圣徒的传说缝在一起——这类「圣像化肖像」在佛罗伦萨画派中常见。
+
+## English
+
+Oil on panel, circa 1560: Portrait of Saint Catherine, center 95 x 71.3 cm. Recorded as Pier Francesco Foschi – Florentine late Renaissance painter; now in the Cleveland Museum of Art, via the Holden Collection, open under CC0.
+Source Note: St. Catherine of Alexandria was a Christian who was martyred for refusing to sacrifice to idols as ordered by the pagan Roman Emperor Maxentius. Painting a woman as Saint Catherine means the superposition of portrait and icon: her face is lent to the saint's narrative, and the saint's virtues are imbued with her image - a common technique in sixteenth-century Florentine portraiture.
+When looking at this painting, first look for the symbol of St. Catherine: a wheel or sword is her traditional holding object; then look at how the people in the painting are arranged - the "image" of the portrait and the "holy" of the icon are the same thing in this painting.
+The story of St. Catherine's martyrdom appears repeatedly in Christian iconography: she was tortured by a wheel after losing an argument, her wheel was broken and her body was severely injured. The painter lent the face of a real woman to the saint, which was tantamount to stitching her virtues with the saint's legend - this type of "iconic portrait" was common in the Florentine school.

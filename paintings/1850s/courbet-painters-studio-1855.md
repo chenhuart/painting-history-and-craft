@@ -85,12 +85,42 @@ note: '一幅1855年的布面油画：库尔贝的画室全景——他把自己
 
   看这幅画先找中央的画架：库尔贝的背影挡住了他正在画的内容——他拒绝天才自画像，让劳动与旁观者平分画面；再看左边的人群与右边的梦境，那是他立场的两极。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《画室》，作者或署名为居斯塔夫·库尔贝，年代著录为1855。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 画室 (the attributed maker, c. 1855) is a painting work from Europe, placed within Realism and centred on the
-  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 画室 (the attributed maker, 1855) serves as a painting example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1855 oil painting on canvas: Panoramic view of Courbet''s studio - he painted seven years of his artistic
+  life into a room together with the crowd around him. Recorded and signed by Gustave Courbet - the standard bearer of realism
+  - now in the Musée d''Orsay, Paris. The painting is 361 x 598 cm. It is in the public domain. The original recording does
+  not include a detailed description of the painting, and the description of the painting follows the usual conventions in
+  the history of painting.
+
+  In 1855, Courbet built his own realism exhibition hall outside the official salon. This painting stu'
+why_here_zh: 《画室》（居斯塔夫·库尔贝，1855）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 画室 (居斯塔夫·库尔贝, 1855) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：画室，居斯塔夫·库尔贝
+- 年代/地区：1855，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 画室 — 居斯塔夫·库尔贝'
+- 'Date/region: 1855 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ACourbet_LAtelier_du_peintre.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1855, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《画室》](https://paint19c.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the Europe sequence, 画室 (the attributed maker, 1855) serves 
 
 ## English
 
-画室 (the attributed maker, c. 1855) is a painting work from Europe, placed within Realism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 画室 (the attributed maker, 1855) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1855 oil painting on canvas: Panoramic view of Courbet's studio - he painted seven years of his artistic life into a room together with the crowd around him. Recorded and signed by Gustave Courbet - the standard bearer of realism - now in the Musée d'Orsay, Paris. The painting is 361 x 598 cm. It is in the public domain. The original recording does not include a detailed description of the painting, and the description of the painting follows the usual conventions in the history of painting.
+In 1855, Courbet built his own realism exhibition hall outside the official salon. This painting studio is the facade of the exhibition hall: in the center of the picture is the painter himself painting, with models, workers, collectors and muses on both sides - he arranged the left and right ends of society into an allegory and used the studio as a statement. The painting was later destroyed in 1892, and the surviving version was reconstructed based on photos and sketches—the reconstruction itself has become a piece of the history of painting.
+When looking at this painting, first look for the easel in the center: Courbet's back blocks the content of what he is painting - he rejected the self-portrait of genius, allowing labor and spectators to equally divide the picture; look at the crowd on the left and the dream on the right, they are the two poles of his stance.

@@ -147,6 +147,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gustave Doré
+  date_original: Originally 1857
+  source_year: 1857
+  license: Public domain
+  object_name: Gustave Doré - Dante Alighieri - Inferno - Plate 22 (Canto VII - Hoarders and Wasters)
+  description: 'Gustave Doré''s illustration to Dante''s Inferno. Plate XXII: Canto VII: The hoarders and wasters. "For all
+    the gold that is beneath the moon, / Or ever has been, of these weary souls / Could never make a single one repose" (Longfellow''s
+    tran'
 ---
 
 ## 中文

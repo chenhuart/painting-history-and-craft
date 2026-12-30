@@ -142,6 +142,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Yair Haklai
+  date_original: '2010-03-28 13:24:58'
+  source_year: 2010
+  license: CC BY-SA 4.0
+  object_name: Fayum mummy portrait at Kunsthistorisches Museum-2
+  description: Fayum mummy portrait at Kunsthistorisches Museum
 ---
 
 ## 中文

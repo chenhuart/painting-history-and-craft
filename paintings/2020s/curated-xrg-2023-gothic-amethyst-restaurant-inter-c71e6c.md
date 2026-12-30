@@ -146,6 +146,17 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: © VulcanSphere / CC BY 4.0
+  date_original: '2023-01-22'
+  source_year: 2023
+  license: CC BY 4.0
+  object_name: Gothic Amethyst Restaurant Interior at Night (CLIP-Guided Diffusion)
+  description: A generative art of a gothic amethyst restaurant interior at night created in NightCafe Studio with CLIP-Guided
+    Diffusion (Coherent mode). There are 11 prompts (positive and negative) used in this artwork; The first positive prompt
+    is Enigm
 ---
 
 ## 中文

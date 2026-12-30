@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 特洛伊王子帕里斯被要求评判哪位女神最美。
-description_en: The Trojan prince Paris was asked to determine which goddess was the most beautiful.
-note: |-
-  一幅荷兰巴洛克早期的小幅绘画：《帕里斯的评判》，画心仅一五点四×二〇.五厘米，装框后二五点.五×三〇.五厘米。记录署名 Joachim Anthoniz Wtewael（乌特韦尔），年代标为 1602 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
-  
+description_en: 'A small early Dutch Baroque painting: "The Judgment of Paris", the center of the painting is only 15.4 ×
+  20.5 cm, and the framed frame is 25.5 × 30.5 cm. Record signed Joachim Anthoniz Wtewael (Utewael), dated 1602, now in the
+  collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and released under
+  CC0.
+
+  The theme is taken from Greek mythology: the Trojan prince Paris was asked to judge which goddess was the most beautiful.
+  Hera, Athena and Aphrodite each promised that he would give the golden apple to the latter - this choice eventually led
+  t'
+note: '一幅荷兰巴洛克早期的小幅绘画：《帕里斯的评判》，画心仅一五点四×二〇.五厘米，装框后二五点.五×三〇.五厘米。记录署名 Joachim Anthoniz Wtewael（乌特韦尔），年代标为 1602 年，现藏克利夫兰艺术博物馆，经
+  Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+
+
   题材取自希腊神话：特洛伊王子帕里斯被要求评判哪位女神最美，赫拉、雅典娜与阿佛洛狄忒各自许诺，他把金苹果给了后者——这个选择最终引出特洛伊战争。乌特韦尔是乌得勒支画家，以精细的小幅神话与宗教画著称，二十厘米见方的画面对他并不构成限制，反而利于把人体、金属器与衣料纹样画到近乎珐琅的密度。这类小幅在十七世纪多为私人观玩而作：尺寸小，画得密，靠凑近看而不是靠远观。
-  
-  看这幅画先把距离缩到三十厘米以内：找三位女神身上反光最强的地方——金饰、甲光与镜面。小尺幅的北方绘画，细节就是它的全部说服力。
+
+
+  看这幅画先把距离缩到三十厘米以内：找三位女神身上反光最强的地方——金饰、甲光与镜面。小尺幅的北方绘画，细节就是它的全部说服力。'
 note_en: 'The Trojan prince Paris was asked to determine which goddess was the most beautiful.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: 1602，The Judgment of Paris，Joachim Anthoniz Wtewael，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1600
   height: 1221
   sha256: 3111f3dd1915db1b51ff351f6ceae492075c85e07a5292e88d6752400368ce22
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：帕里斯的评判，Joachim Anthoniz Wtewael
+- 年代/地区：1602，欧洲
+- 媒介/来源：绘画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Judgment of Paris — Joachim Anthoniz Wtewael'
+- 'Date/region: 1602 — 欧洲'
+- 'Medium/source: oil on copper — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1984.14
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《帕里斯的评判》（Joachim Anthoniz Wtewael，1602）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Judgment of Paris (Joachim Anthoniz Wtewael, 1602) adds a oil on copper sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on copper sample to the 欧洲 sequence, dated 1602, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1602，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![帕里斯的评判，绘画，1602](https://pre19century.chenhua.net/paintings/1600s/the-judgment-of-paris-1602-ea3b80cd.jpg)
@@ -127,3 +167,9 @@ images:
 题材取自希腊神话：特洛伊王子帕里斯被要求评判哪位女神最美，赫拉、雅典娜与阿佛洛狄忒各自许诺，他把金苹果给了后者——这个选择最终引出特洛伊战争。乌特韦尔是乌得勒支画家，以精细的小幅神话与宗教画著称，二十厘米见方的画面对他并不构成限制，反而利于把人体、金属器与衣料纹样画到近乎珐琅的密度。这类小幅在十七世纪多为私人观玩而作：尺寸小，画得密，靠凑近看而不是靠远观。
 
 看这幅画先把距离缩到三十厘米以内：找三位女神身上反光最强的地方——金饰、甲光与镜面。小尺幅的北方绘画，细节就是它的全部说服力。
+
+## English
+
+A small early Dutch Baroque painting: "The Judgment of Paris", the center of the painting is only 15.4 × 20.5 cm, and the framed frame is 25.5 × 30.5 cm. Record signed Joachim Anthoniz Wtewael (Utewael), dated 1602, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and released under CC0.
+The theme is taken from Greek mythology: the Trojan prince Paris was asked to judge which goddess was the most beautiful. Hera, Athena and Aphrodite each promised that he would give the golden apple to the latter - this choice eventually led to the Trojan War. Utweil was a Utrecht painter who was famous for his exquisite small-scale mythological and religious paintings. The 20-centimetre square picture did not pose a restriction to him, but it was conducive to painting the human body, metal objects and clothing patterns to a density close to enamel. This type of small painting was mostly made for private viewing in the seventeenth century: small in size, densely painted, and viewed closely rather than from a distance.
+When looking at this painting, first reduce the distance to less than 30 centimeters: find the most reflective parts of the three goddesses - gold ornaments, armor and mirrors. The details of this small-scale northern painting are all its convincing power.

@@ -147,6 +147,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: François Gérard
+  date_original: '1810'
+  source_year: 1810
+  license: Public domain
+  object_name: 'French: Elisa Bonaparte et sa fille Elisa Napoléone dans les jardins Boboli a Florence Elisa Bonaparte with
+    her daughter Napoleona Baciocchi title QS:P1476,fr:"'
+  description: ''
 ---
 
 ## 中文

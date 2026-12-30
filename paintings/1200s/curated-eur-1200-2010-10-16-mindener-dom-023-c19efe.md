@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: TUBS
+  date_original: '2010-09-16'
+  source_year: 2010
+  license: Public domain
+  object_name: 2010-10-16 Mindener Dom 023
+  description: Cathedral in Minden , District of Minden-Lübbecke , North Rhine-Westphalia , Germany .
 ---
 
 ## 中文

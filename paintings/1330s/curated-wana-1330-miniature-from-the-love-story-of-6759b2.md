@@ -155,6 +155,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author
+  date_original: between 1330 and 1337 date QS:P,+1330-00-00T00:00:00Z/8,P1319,+1330-00-00T00:00:00Z/9,P1326,+1337-00-00T00:00:00Z/9
+  source_year: 1330
+  license: Public domain
+  object_name: Miniature from the love story of Zal and Rudaba, from a 14th-century manuscript of the Shahnama, known as the
+    Great Ilkhanid Shahnama
+  description: A miniature from the story of Zal and Rudaba, one of the most important love stories in the Shahnama, from
+    the Great Ilkhanid Shahnama. This manuscript was produced in the 1330s for Abu Sa'id Bahadur Khan, the last Chinggisid
+    monarch of Ira
 ---
 
 ## 中文

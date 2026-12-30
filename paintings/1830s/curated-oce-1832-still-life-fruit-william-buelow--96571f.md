@@ -150,6 +150,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: William Buelow Gould (1801 - 1853). Reproduction by the Allport Library and Museum of Fine Arts, Tasmanian Archive
+    and Heritage Office .
+  date_original: 1832 date QS:P571,+1832-00-00T00:00:00Z/9
+  source_year: 1832
+  license: Public domain
+  object_name: Still life, fruit - William Buelow Gould, 1832 edit
+  description: Still life, fruit oil on canvas painting by Van Diemonian (Tasmanian) artist and convict William Buelow Gould
+    (1801 - 1853). Painted in 1832 either while Gould was working as house servant for the colonial surgeon Dr James Scott,
+    or after b
 ---
 
 ## 中文

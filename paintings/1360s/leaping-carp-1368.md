@@ -34,8 +34,10 @@ creator_en: Liu Jie
 creator_status: named
 movement: 明代绘画
 movement_en: Ming painting
-dimensions: 'Image: 140.5 x 83.7 cm (55 5/16 x 32 15/16 in.); Overall: 226 x 101.2 cm (89 x 39 13/16 in.); with knobs: 226 x 109.5 cm (89 x 43 1/8 in.)'
-dimensions_en: 'Image: 140.5 x 83.7 cm (55 5/16 x 32 15/16 in.); Overall: 226 x 101.2 cm (89 x 39 13/16 in.); with knobs: 226 x 109.5 cm (89 x 43 1/8 in.)'
+dimensions: 'Image: 140.5 x 83.7 cm (55 5/16 x 32 15/16 in.); Overall: 226 x 101.2 cm (89 x 39 13/16 in.); with knobs: 226
+  x 109.5 cm (89 x 43 1/8 in.)'
+dimensions_en: 'Image: 140.5 x 83.7 cm (55 5/16 x 32 15/16 in.); Overall: 226 x 101.2 cm (89 x 39 13/16 in.); with knobs:
+  226 x 109.5 cm (89 x 43 1/8 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,16 +82,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅作品以细腻的墨线和层次分明的晕染，栩栩如生地描绘了游动迅捷的鲤鱼，体现了明代宫廷画家刘珏作品的高超品质。
-description_en: With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of the high quality of works by Liu Jie, a Ming dynasty court painter k
-note: |-
-  一幅明代（1368–1644）绢本设色：跃鲤图。源注著录：以细腻的墨线与层次分明的晕染，描绘游动迅捷的鲤鱼，体现明代宫廷画家的超高水准。记录署名劉節，画心 140.5×83.7 厘米，连同轴头通高 226×109.5 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
+description_en: 'A Ming Dynasty (1368–1644) silk scroll with color: Leaping Carp. Note from the source: Depicting the swiftly
+  swimming carp with delicate ink lines and distinct layers of smudge, it reflects the extremely high standard of the Ming
+  Dynasty court painters. Recorded and signed by Liu Jie, the center of the painting is 140.5×83.7 cm, and the height including
+  the axis head is 226×109.5 cm. It is currently in the collection of the Cleveland Museum of Art, acquired by the John L.
+  Severance Fund, and is open under CC0.
+
+  Carp is the protagonist of "Leaping over the Dragon Gate" in Chinese culture: Legend'
+note: '一幅明代（1368–1644）绢本设色：跃鲤图。源注著录：以细腻的墨线与层次分明的晕染，描绘游动迅捷的鲤鱼，体现明代宫廷画家的超高水准。记录署名劉節，画心 140.5×83.7 厘米，连同轴头通高 226×109.5 厘米，现藏克利夫兰艺术博物馆，经
+  John L. Severance Fund 入藏，以 CC0 开放。
+
   鲤在中华文化里是「跃龙门」的主角：传说黄河鲤鱼登龙门则化为龙，鲤因此成为科举登第、士人进取的符号。以鲤入画自宋代已有，明代宫廷绘画更把这一题材做成规整的吉意图像——墨线勾鳞、层层晕染，水纹与鱼身互相生发。
+
   看这幅画先找鱼鳞的墨线：细腻到每一片鳞都是一个独立的椭圆，这是宫廷画的功夫；再看晕染的层次——水在鱼身周围不是背景，而是被画出来的「场」。
-  补充：画面为跃鲤图，绢本设色的鲤鱼与墨线构成主体；观看时先找鱼的动势，再看晕染的层次。
-note_en: 'With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of the high quality of works by Liu Jie, a Ming dynasty court painter k
+
+  补充：画面为跃鲤图，绢本设色的鲤鱼与墨线构成主体；观看时先找鱼的动势，再看晕染的层次。'
+note_en: 'With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of
+  the high quality of works by Liu Jie, a Ming dynasty court painter k
 
 
-  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about the order of life than the anecdote does.'
+  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about
+  the order of life than the anecdote does.'
 evidence:
   claim: 1368–1644，Leaping Carp，劉節，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +130,37 @@ images:
   width: 928
   height: 1600
   sha256: b297353e65378f42c6c0aa51d2b9694aa3e5ca82aa9b0f0fe0c7feb1e1cecc50
+story_routes:
+- continuous-narrative
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：跃鲤，劉節
+- 年代/地区：1368–1644，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Leaping Carp — Liu Jie'
+- 'Date/region: 1368–1644 — 中国'
+- 'Medium/source: hanging scroll, ink and c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1977.55
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《跃鲤》（劉節，1368–1644）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Leaping Carp (Liu Jie, 1368–1644) adds a hanging scroll, ink and color  sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll, ink and color on silk sample to the 中国 sequence, dated 1368–1644, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![跃鲤，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/leaping-carp-1368-d4fb611a.jpg)
@@ -127,3 +171,10 @@ images:
 
 看这幅画先找鱼鳞的墨线：细腻到每一片鳞都是一个独立的椭圆，这是宫廷画的功夫；再看晕染的层次——水在鱼身周围不是背景，而是被画出来的「场」。
 补充：画面为跃鲤图，绢本设色的鲤鱼与墨线构成主体；观看时先找鱼的动势，再看晕染的层次。
+
+## English
+
+A Ming Dynasty (1368–1644) silk scroll with color: Leaping Carp. Note from the source: Depicting the swiftly swimming carp with delicate ink lines and distinct layers of smudge, it reflects the extremely high standard of the Ming Dynasty court painters. Recorded and signed by Liu Jie, the center of the painting is 140.5×83.7 cm, and the height including the axis head is 226×109.5 cm. It is currently in the collection of the Cleveland Museum of Art, acquired by the John L. Severance Fund, and is open under CC0.
+Carp is the protagonist of "Leaping over the Dragon Gate" in Chinese culture: Legend has it that a carp from the Yellow River will turn into a dragon when it climbs the Dragon Gate. Therefore, the carp has become a symbol of imperial examinations and the advancement of scholars. Carp has been used in paintings since the Song Dynasty, and the court paintings of the Ming Dynasty turned this theme into regular auspicious images - ink lines outline the scales, layer by layer of blending, and the water patterns and the fish body grow together.
+When looking at this painting, first look for the ink lines of the fish scales: they are so delicate that each scale is an independent oval, which is the skill of court painting; then look at the levels of blooming - the water around the fish is not a background, but a "field" that is painted.
+Supplement: The picture is a leaping carp picture, with the carp colored on silk and the ink lines forming the main body; when viewing, first look for the movement of the fish, and then look at the layers of smudged colors.

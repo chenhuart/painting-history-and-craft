@@ -143,6 +143,15 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sailko
+  date_original: '2013-09-16 12:00:51'
+  source_year: 2013
+  license: CC BY 3.0
+  object_name: Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 02
+  description: ''
 ---
 
 ## 中文

@@ -95,12 +95,43 @@ note: '一幅约 1534–1540 年的油画：《长颈圣母》。画心 216×132
 
   看这幅画先看比例：从圣母的肩到下巴有几倍于常人的长度——先接受它，再看它如何把视线引向圣婴；再看背景的拱与透视：对称的秩序是矫饰主义的信仰。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《长颈圣母》，作者或署名为帕米贾尼诺，年代著录为约1534–1540。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Madonna with the Long Neck by the attributed maker (c. 1535) is a oil painting work in the Mannerism tradition
-  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1534–1540，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Madonna with the Long Neck (the attributed maker, 1535) serves as a oil painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting circa 1534–1540: Madonna with a Long Neck. Center 216 x 132 cm, signed Parmigianino, now
+  in the Uffizi Gallery, Florence, open to the public domain. The source site does not provide a description of the picture.
+  Here is an overview based on generally accepted art history knowledge.
+
+  This piece is an iconic work of Mannerism: the Madonna’s neck is elongated to unanatomical proportions, and her fingers
+  and shoulder lines are equally slender and extraordinary—the elongation is not for the sake of realism, but for “grazia”:
+  Mannerists believe that art should transcend nature and ach'
+why_here_zh: 《长颈圣母》（帕米贾尼诺，约1534–1540）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Madonna with the Long Neck (帕米贾尼诺, 约1534–1540) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：长颈圣母，帕米贾尼诺
+- 年代/地区：约1534–1540，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Madonna with the Long Neck — 帕米贾尼诺'
+- 'Date/region: 约1534–1540 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AParmigianino_-_Madonna_and_Child_with_Angels%2C_known_as_the_Madonna_with_the_Long_Neck.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1534–1540, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1534–1540，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《长颈圣母》](https://pre19century.chenhua.net/paintings/1530s/parmigianino-madonna-long-neck-1535-192c94b4.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Madonna with the Long Neck (the attributed 
 
 ## English
 
-Madonna with the Long Neck by the attributed maker (c. 1535) is a oil painting work in the Mannerism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Madonna with the Long Neck (the attributed maker, 1535) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting circa 1534–1540: Madonna with a Long Neck. Center 216 x 132 cm, signed Parmigianino, now in the Uffizi Gallery, Florence, open to the public domain. The source site does not provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
+This piece is an iconic work of Mannerism: the Madonna’s neck is elongated to unanatomical proportions, and her fingers and shoulder lines are equally slender and extraordinary—the elongation is not for the sake of realism, but for “grazia”: Mannerists believe that art should transcend nature and achieve an artificial perfection. The composition is a strictly symmetrical pyramid, with the Virgin sitting under the vault, the Infant holding the cross in the foreground, Joseph looking in the dark, and saints standing on both sides. The delicate over-dyeing of the oil painting allows the textures of silk, marble and skin to appear in their proper place.
+When looking at this painting, first look at the proportions: the length from the Virgin's shoulders to the chin is several times longer than that of an ordinary person - accept it first, and then see how it leads the line of sight to the Christ Child; then look at the arch and perspective of the background: the symmetrical order is the belief of Mannerism.

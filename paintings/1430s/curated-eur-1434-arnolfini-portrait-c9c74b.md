@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jan van Eyck
+  date_original: 1434 date QS:P571,+1434-00-00T00:00:00Z/9
+  source_year: 1434
+  license: Public domain
+  object_name: 'The Arnolfini Portrait title QS:P1476,en:"The Arnolfini Portrait " label QS:Len,"The Arnolfini Portrait "
+    label QS:Les,"Retrato de Arnolfini y su esposa" label '
+  description: ''
 ---
 
 ## 中文

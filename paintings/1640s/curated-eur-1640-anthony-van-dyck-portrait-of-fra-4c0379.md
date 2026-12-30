@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anthony van Dyck
+  date_original: '1640'
+  source_year: 1640
+  license: Public domain
+  object_name: Portrait of Frans Hals label QS:Len,"Portrait of Frans Hals" label QS:Lfr,"Portrait du peintre Frans Hals"
+    label QS:Lnl,"Portret van Frans Hals"
+  description: ''
 ---
 
 ## 中文

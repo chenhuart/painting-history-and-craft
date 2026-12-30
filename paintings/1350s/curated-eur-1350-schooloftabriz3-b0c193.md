@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: From the Sarai Albums.
+  date_original: circa 1370 date QS:P,+1370-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1370
+  license: Public domain
+  object_name: SchoolOfTabriz3
+  description: Abduction of Zal by the Simurgh Shah-nama. From the Sarai Albums Tabriz, ca. 1370 Hazine 2153, folio 23a Painting
+    under the Jala'ir rule Kept at Topkapı Palace Museum
 ---
 
 ## 中文

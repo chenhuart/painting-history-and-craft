@@ -57,8 +57,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1590s/a-mounted-prince-hunting-lion-in-a-rocky-landscape-1595-1f986822.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.310/2013.310_print.jpg
@@ -80,19 +82,29 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 一位莫卧儿王子在荒野中遇到了一只狮子，他镇定自若，一剑将其斩杀。
-description_en: A Mughal prince encounters a lion in the wilderness and, maintaining his composure, dispatches it with a single blow of his sword.
-note: |-
-  一幅约 1600 年的莫卧儿细密画画页：《骑马的王子在岩石景观中猎狮》，整页 33×22.2 厘米，蛋彩、墨与金施于纸上。记录署名 Khem Karan——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page, circa 1600: Prince on Horseback Hunting a Lion in a Rocky Landscape, 33 x 22.2 cm,
+  tempera, ink and gold on paper. Record signed Khem Karan - Mughal court painter; now in the Cleveland Museum of Art, donated
+  to the collection by several collectors, open under CC0.
+
+  Source Note: A Mughal prince encountered a lion in the wilderness. He calmly killed it with one sword. Lion hunting is a
+  classic metaphor for royal power: the confrontation between the prince and the lion is borne by the position and posture
+  in the picture - the man is small and the mountain is huge, but the'
+note: '一幅约 1600 年的莫卧儿细密画画页：《骑马的王子在岩石景观中猎狮》，整页 33×22.2 厘米，蛋彩、墨与金施于纸上。记录署名 Khem Karan——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
+
+
   源注著录：一位莫卧儿王子在荒野中遇到了一只狮子，他镇定自若，一剑将其斩杀。猎狮是王权的经典隐喻：王子与狮子的对峙在画面里由位置与姿态承担——人小山大，狮子虽小却占据画面重心，紧张感来自比例的逆转。猎狮题材在莫卧儿细密画里反复出现：王子与狮子的对峙是王权的经典隐喻。
-  
+
+
   看这页先找狮子：它在哪里、朝哪边。再看王子的剑与马：动作的瞬间被定格在画面里，细密画的「动」靠构图而非笔触。
-  
-  读这页先找狮子的耳朵与鬃毛：细密画里的动物靠这些细部成立；再看王子的剑锋指向——叙事的方向就藏在这一刺之间。
-note_en: 'A Mughal prince encounters a lion in the wilderness and, maintaining his composure, dispatches it with a single blow of his sword.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  读这页先找狮子的耳朵与鬃毛：细密画里的动物靠这些细部成立；再看王子的剑锋指向——叙事的方向就藏在这一刺之间。'
+note_en: 'A Mughal prince encounters a lion in the wilderness and, maintaining his composure, dispatches it with a single
+  blow of his sword.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1600，A Mounted Prince Hunting Lion in a Rocky Landscape，Khem Karan，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -120,6 +132,37 @@ images:
   width: 1109
   height: 1600
   sha256: 509861f282916a5de17f8318a1236138cfba4897594a4aa35d14722b18903a52
+story_routes:
+- continuous-narrative
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：骑马的王子在岩石景观中猎狮，Khem Karan
+- 年代/地区：c. 1600，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: A Mounted Prince Hunting Lion in a Rocky Landscape — Khem Karan'
+- 'Date/region: c. 1600 — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.310
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《骑马的王子在岩石景观中猎狮》（Khem Karan，c. 1600）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Mounted Prince Hunting Lion in a Rocky Landscape (Khem Karan, c. 1600) adds a Gum tempera, ink, and gold on  sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1600, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1600，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![骑马的王子在岩石景观中猎狮，蛋彩，c. 1600](https://pre19century.chenhua.net/paintings/1590s/a-mounted-prince-hunting-lion-in-a-rocky-landscape-1595-1f986822.jpg)
@@ -131,3 +174,10 @@ images:
 看这页先找狮子：它在哪里、朝哪边。再看王子的剑与马：动作的瞬间被定格在画面里，细密画的「动」靠构图而非笔触。
 
 读这页先找狮子的耳朵与鬃毛：细密画里的动物靠这些细部成立；再看王子的剑锋指向——叙事的方向就藏在这一刺之间。
+
+## English
+
+A Mughal miniature page, circa 1600: Prince on Horseback Hunting a Lion in a Rocky Landscape, 33 x 22.2 cm, tempera, ink and gold on paper. Record signed Khem Karan - Mughal court painter; now in the Cleveland Museum of Art, donated to the collection by several collectors, open under CC0.
+Source Note: A Mughal prince encountered a lion in the wilderness. He calmly killed it with one sword. Lion hunting is a classic metaphor for royal power: the confrontation between the prince and the lion is borne by the position and posture in the picture - the man is small and the mountain is huge, but the lion is small but occupies the center of the picture, and the tension comes from the reversal of proportions. The theme of lion hunting appears repeatedly in Mughal miniature paintings: the confrontation between the prince and the lion is a classic metaphor for royal power.
+Look at this page first and look for the lion: where is it and which way is it facing. Look at the prince's sword and horse again: the moment of action is frozen in the painting, and the "movement" of the miniature painting relies on composition rather than brushstrokes.
+When reading this page, first look for the lion's ears and mane: the animals in the miniature painting are based on these details; then look at the direction of the prince's sword - the direction of the narrative is hidden between this thorn.

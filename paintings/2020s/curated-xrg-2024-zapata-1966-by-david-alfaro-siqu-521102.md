@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: José Luiz
+  date_original: '2024-06-09 13:58:18'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: '''Zapata'' (1966) by David Alfaro Siqueiros - Museo Soumaya - Mexico 2024'
+  description: '''Zapata'' (1966) by David Alfaro Siqueiros - Museo Soumaya - Mexico'
 ---
 
 ## 中文

@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Johannes Vermeer
+  date_original: between circa 1666 and circa 1668 date QS:P,+1666-00-00T00:00:00Z/8,P1319,+1666-00-00T00:00:00Z/9,P1326,+1668-00-00T00:0
+  source_year: 1666
+  license: Public domain
+  object_name: 'German: Die Malkunst The Art of Painting title QS:P1476,de:"Die Malkunst " label QS:Lde,"Die Malkunst " label
+    QS:Les,"El arte de la pintura" label QS:Lca,"Al·le'
+  description: ''
 ---
 
 ## 中文

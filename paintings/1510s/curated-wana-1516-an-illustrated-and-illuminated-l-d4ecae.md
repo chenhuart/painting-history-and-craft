@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sotheby's
+  date_original: '1516'
+  source_year: 1516
+  license: Public domain
+  object_name: An Illustrated and Illuminated leaf from a Persian Manuscript, Persia, Safavid, dated 1516
+  description: 'An Illustrated and Illuminated leaf from a Persian Manuscript, Persia, Safavid, dated 922 AH/1516 AD Opaque
+    watercolor heightened with gold on paper Painting: 33.3 by 20.3cm. Leaf: 43.2 by 30cm. Gouache heightened with gold on
+    paper, depict'
 ---
 
 ## 中文

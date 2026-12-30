@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Khan, Ghulam Ali (maker)
+  date_original: circa 1820 date QS:P571,+1820-00-00T00:00:00Z/9,P1480,Q5727902 (painted)
+  source_year: 1820
+  license: Public domain
+  object_name: A tiger hunt at Jhajjar, Rohtak District, Panjab
+  description: This Company painting is by Ghulam Ali Khan, who was working in Delhi around 1820 and was the brother of another
+    Company artist, Faiz Ali Khan. The painting depicts a tiger hunt at Jhajjar, Rohtak District, Panjab. Nearly all of the
+    figures
 ---
 
 ## 中文

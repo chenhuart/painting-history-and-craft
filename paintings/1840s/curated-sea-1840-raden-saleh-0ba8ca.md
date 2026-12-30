@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Attributed to Friedrich Carl Albert Schreuel / Attributed to Raden Saleh
+  date_original: Circa 1840 date QS:P571,+1840-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1840
+  license: Public domain
+  object_name: Portrait of Raden Saleh (1811-1880), painter
+  description: Portrait of the painter Raden Saleh, sitting in front of a marine painting, holding a palette in his left hand
+    and a brush and a maulstick in his right.
 ---
 
 ## 中文

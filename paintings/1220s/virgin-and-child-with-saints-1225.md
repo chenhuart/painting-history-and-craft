@@ -34,8 +34,10 @@ creator_en: Berlinghiero
 creator_status: named
 movement: 中世纪绘画
 movement_en: Medieval painting
-dimensions: 'Overall: 42.6 x 51.5 cm (16 3/4 x 20 1/4 in.); Center: 42.8 x 27 cm (16 7/8 x 10 5/8 in.); Left: 42.5 x 12.5 cm (16 3/4 x 4 15/16 in.); Right: 42.4 x 12 cm (16 11/16 x 4 3/4 in.)'
-dimensions_en: 'Overall: 42.6 x 51.5 cm (16 3/4 x 20 1/4 in.); Center: 42.8 x 27 cm (16 7/8 x 10 5/8 in.); Left: 42.5 x 12.5 cm (16 3/4 x 4 15/16 in.); Right: 42.4 x 12 cm (16 11/16 x 4 3/4 in.)'
+dimensions: 'Overall: 42.6 x 51.5 cm (16 3/4 x 20 1/4 in.); Center: 42.8 x 27 cm (16 7/8 x 10 5/8 in.); Left: 42.5 x 12.5
+  cm (16 3/4 x 4 15/16 in.); Right: 42.4 x 12 cm (16 11/16 x 4 3/4 in.)'
+dimensions_en: 'Overall: 42.6 x 51.5 cm (16 3/4 x 20 1/4 in.); Center: 42.8 x 27 cm (16 7/8 x 10 5/8 in.); Left: 42.5 x 12.5
+  cm (16 3/4 x 4 15/16 in.); Right: 42.4 x 12 cm (16 11/16 x 4 3/4 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +82,28 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
-description_en: This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported.
-note: |-
-  一幅约作于十三世纪二十至四十年代的三折蛋彩板画：《圣母子与诸圣》——中央为圣母子，两侧翼板为诸圣。整体42.6×51.5厘米；中央板42.8×27厘米、左翼42.5×12.5厘米、右翼42.4×12厘米。记录署名 Berlinghiero——托斯卡纳画派先驱。现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
-  
-  源著录再次点明其功能：小型祭坛画，三块画板可折叠、便于携带，专为家居内饰或私人小教堂而作——这是十三世纪信徒「随身信仰」的典型实物：打开是祭坛，合上是护身。中央圣母子与两侧圣徒构成「宝座」（Maestà）式图式的早期形态，背景金箔在暗处仍有微光，是拜占庭传统向意大利本土过渡的标本。CC0 使全图可自由下载与引用。
-  
-  看这幅三折画，先把它想象成「打开的门」：合上是祈祷盒，打开是祭坛；再看中央圣母子与两侧圣徒的尺度差——圣母子最大，圣徒渐小，等级以尺寸呈现。
-note_en: 'This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported.
+description_en: 'A three-fold egg tempera panel painting made around the 1320s to 1340s: "The Virgin and Child with All Saints"
+  - the center is the Virgin and Child, and the wings on both sides are all saints. The overall size is 42.6×51.5 cm; the
+  central panel is 42.8×27 cm, the left wing is 42.5×12.5 cm, and the right wing is 42.4×12 cm. Record signed Berlinghiero
+  - pioneer of the Tuscan School. Currently in the collection of the Cleveland Museum of Art, donated by the John Huntington
+  Art and Polytechnic Trust, open under CC0.
+
+  The source description once again points out its function: a small altarpiece, wit'
+note: '一幅约作于十三世纪二十至四十年代的三折蛋彩板画：《圣母子与诸圣》——中央为圣母子，两侧翼板为诸圣。整体42.6×51.5厘米；中央板42.8×27厘米、左翼42.5×12.5厘米、右翼42.4×12厘米。记录署名 Berlinghiero——托斯卡纳画派先驱。现藏克利夫兰艺术博物馆，经
+  John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  源著录再次点明其功能：小型祭坛画，三块画板可折叠、便于携带，专为家居内饰或私人小教堂而作——这是十三世纪信徒「随身信仰」的典型实物：打开是祭坛，合上是护身。中央圣母子与两侧圣徒构成「宝座」（Maestà）式图式的早期形态，背景金箔在暗处仍有微光，是拜占庭传统向意大利本土过渡的标本。CC0
+  使全图可自由下载与引用。
+
+
+  看这幅三折画，先把它想象成「打开的门」：合上是祈祷盒，打开是祭坛；再看中央圣母子与两侧圣徒的尺度差——圣母子最大，圣徒渐小，等级以尺寸呈现。'
+note_en: 'This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it
+  to be folded and easily transported.
+
+
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1230s，Virgin and Child with Saints，Berlinghiero，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +121,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- city-streets
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：圣母子与诸圣，Berlinghiero
+- 年代/地区：c. 1230s，欧洲
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Virgin and Child with Saints — Berlinghiero'
+- 'Date/region: c. 1230s — 欧洲'
+- 'Medium/source: triptych (tabernacle); te — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1966.237
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣母子与诸圣》（Berlinghiero，c. 1230s）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Virgin and Child with Saints (Berlinghiero, c. 1230s) adds a triptych (tabernacle); tempera sample to the 欧洲
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a triptych (tabernacle); tempera and gold on poplar panel sample to the 欧洲 sequence, dated c. 1230s, for
+  comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣母子与诸圣，蛋彩，c. 1230s](https://pre19century.chenhua.net/paintings/1220s/virgin-and-child-with-saints-1225-181baa12.jpg)
@@ -117,3 +161,9 @@ audit:
 源著录再次点明其功能：小型祭坛画，三块画板可折叠、便于携带，专为家居内饰或私人小教堂而作——这是十三世纪信徒「随身信仰」的典型实物：打开是祭坛，合上是护身。中央圣母子与两侧圣徒构成「宝座」（Maestà）式图式的早期形态，背景金箔在暗处仍有微光，是拜占庭传统向意大利本土过渡的标本。CC0 使全图可自由下载与引用。
 
 看这幅三折画，先把它想象成「打开的门」：合上是祈祷盒，打开是祭坛；再看中央圣母子与两侧圣徒的尺度差——圣母子最大，圣徒渐小，等级以尺寸呈现。
+
+## English
+
+A three-fold egg tempera panel painting made around the 1320s to 1340s: "The Virgin and Child with All Saints" - the center is the Virgin and Child, and the wings on both sides are all saints. The overall size is 42.6×51.5 cm; the central panel is 42.8×27 cm, the left wing is 42.5×12.5 cm, and the right wing is 42.4×12 cm. Record signed Berlinghiero - pioneer of the Tuscan School. Currently in the collection of the Cleveland Museum of Art, donated by the John Huntington Art and Polytechnic Trust, open under CC0.
+The source description once again points out its function: a small altarpiece, with three foldable panels for easy portability, specially made for home interiors or private chapels - this is a typical object of "carrying faith" for believers in the thirteenth century: open as an altar, closed as a protection. The Virgin and Child in the center and the saints on both sides form an early form of the "Throne" (Maestà) pattern. The gold foil on the background still shimmers in the dark. It is a specimen of the transition from Byzantine tradition to the Italian mainland. CC0 makes the entire image freely downloadable and referenceable.
+When looking at this triptych painting, first imagine it as an "open door": closed is the prayer box, open is the altar; then look at the size difference between the Virgin and Child in the center and the saints on both sides - the Madonna and Child are the largest, and the saints are getting smaller, and the hierarchy is expressed in size.

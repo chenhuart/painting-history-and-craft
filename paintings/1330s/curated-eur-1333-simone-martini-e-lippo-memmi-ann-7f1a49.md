@@ -149,6 +149,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Simone Martini / Lippo Memmi
+  date_original: '1333'
+  source_year: 1333
+  license: Public domain
+  object_name: Annunciation with St. Maxima and St. Ansanus title QS:P1476,en:"Annunciation with St. Maxima and St. Ansanus
+    " label QS:Len,"Annunciation with St. Maxima and St
+  description: Annunciation
 ---
 
 ## 中文

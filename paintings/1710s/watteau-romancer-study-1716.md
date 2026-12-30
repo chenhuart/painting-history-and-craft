@@ -97,12 +97,43 @@ note: '一页约1716年的素描：《〈说书人〉习作》，画幅35×27.5�
 
   补充：画面为说书人习作，素描的人物动态构成主体；观看时先找人物的姿态，再看线条的运用。'
 description_zh: 本页是一件收录于欧洲图像序列的素描文献《〈说书人〉习作》，作者或署名为让-安托万·华托，年代著录为c. 1716。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Study for "The Romancer" (Le Conteur) by Jean-Antoine Watteau (c. 1716) is a drawing work in the Rococo tradition
-  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件素描样本，年代著录为c. 1716，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Study for "The Romancer" (Le Conteur) (Jean-Antoine Watteau, 1716) serves as a drawing
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A page of sketch circa 1716: "Study for "The Storyteller"", 35 x 27.5 cm. Recorded as Jean-Antoine Watteau,
+  a leading Rococo painter; from the collection of the Cleveland Museum of Art, open to CC0.
+
+  The storyteller (conteur) is a subject that Watteau repeatedly depicts: folk artists hold scrolls in their hands and tell
+  stories to the gathered audience - the bustle of the market is painted into a poetic scene, which is Watteau''s attempt
+  to aristocraticize the lower-class subjects. This page is a study rather than a finished product: the sketch allows the
+  artist''s hesitations, revisions, and att'
+why_here_zh: 《〈说书人〉习作》（让-安托万·华托，c. 1716）为欧洲序列提供一件素描样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Study for "The Romancer" (Le Conteur) (Jean-Antoine Watteau, c. 1716) adds a 素描 sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：〈说书人〉习作，让-安托万·华托
+- 年代/地区：c. 1716，欧洲
+- 媒介/来源：素描，Cleveland Museum of Art (
+key_facts_en:
+- 'Title/creator: Study for "The Romancer" (Le Conteur) — Jean-Antoine Watteau'
+- 'Date/region: c. 1716 — 欧洲'
+- 'Medium/source: 素描 — Cleveland Museum of Art ('
+sources_extra:
+- title: Cleveland Museum of Art (Open Access) source page
+  url: https://clevelandart.org/art/1928.661
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 素描 sample to the 欧洲 sequence, dated c. 1716, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件素描样本，年代著录为c. 1716，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![《〈说书人〉习作》](https://pre19century.chenhua.net/paintings/1710s/watteau-romancer-study-1716-490b8882.jpg)
 
@@ -115,6 +146,7 @@ why_here_en: In the Europe sequence, Study for "The Romancer" (Le Conteur) (Jean
 
 ## English
 
-Study for "The Romancer" (Le Conteur) by Jean-Antoine Watteau (c. 1716) is a drawing work in the Rococo tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Study for "The Romancer" (Le Conteur) (Jean-Antoine Watteau, 1716) serves as a drawing example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A page of sketch circa 1716: "Study for "The Storyteller"", 35 x 27.5 cm. Recorded as Jean-Antoine Watteau, a leading Rococo painter; from the collection of the Cleveland Museum of Art, open to CC0.
+The storyteller (conteur) is a subject that Watteau repeatedly depicts: folk artists hold scrolls in their hands and tell stories to the gathered audience - the bustle of the market is painted into a poetic scene, which is Watteau's attempt to aristocraticize the lower-class subjects. This page is a study rather than a finished product: the sketch allows the artist's hesitations, revisions, and attempts to remain on the paper, making it closer to the creation site than the finished product. Watteau mostly uses charcoal and pastels in his sketches, and the loose lines are what make him recognizable. The details of the picture are based on the description, and the characters in the picture are not fictitious.
+When looking at this page, first look for traces of modification—the lines and bold outlines of the original draft, which hide the artist’s thinking process; the practice is not as bright as the finished product, but it is the most honest archive.
+Supplement: The picture is a storyteller's study, and the characters in the sketch constitute the main body; when viewing, first look for the posture of the characters, and then look at the use of lines.

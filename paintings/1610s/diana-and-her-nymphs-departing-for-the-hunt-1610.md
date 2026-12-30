@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 罗马狩猎女神狄安娜额头上戴着一弯新月，这也表明她是月神。
-description_en: Diana, the Roman goddess of the hunt, wears a crescent on her forehead, also identifying her as the moon goddess.
-note: |-
-  一幅巴洛克早期的巨幅油画：《狄安娜和她的仙女们出发去狩猎》，画心二一六×一七八点七厘米，装框后高二六一点、宽二二五厘米。记录署名彼得·保罗·鲁本斯（工作室），年代标为约 1615 年，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金购置，以 CC0 开放。
-  
+description_en: 'A large early Baroque oil painting: "Diana and Her Fairies Set out to Hunt", with a center of 2.16 x 1,78.7
+  centimeters and a framed height of 2.61 centimeters and a width of 2.25 centimeters. Record signed Peter Paul Rubens (studio),
+  dated circa 1615, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund,
+  open under CC0.
+
+  The source description gives a verifiable image symbol: Diana, the Roman goddess of hunting, wears a crescent moon on her
+  forehead, indicating that she is also the moon goddess. Rubens'' Antwerp studio was the most productive pain'
+note: '一幅巴洛克早期的巨幅油画：《狄安娜和她的仙女们出发去狩猎》，画心二一六×一七八点七厘米，装框后高二六一点、宽二二五厘米。记录署名彼得·保罗·鲁本斯（工作室），年代标为约 1615 年，现藏克利夫兰艺术博物馆，经 Leonard C.
+  Hanna Jr. 基金购置，以 CC0 开放。
+
+
   源著录给了一个可核对的图像符号：罗马狩猎女神狄安娜额前戴着一弯新月，表明她同时是月神。鲁本斯的安特卫普画室是十七世纪欧洲产能最高的绘画作坊，神话题材常由画室按定购批量绘制，大师定调、助手分工，因此「工作室」署名在那个语境里是常态而非降级。这批「森林与狩猎」组画本为装饰厅堂而作，尺寸即用途：两米多高的横长画面挂在长墙上，肉感的人体与流动的背景才压得住空间。
-  
-  看这幅画先找那弯新月，再顺着它的方向读整队人的朝向。画室里画得最费工的从来不是脸，而是从暗部走出来的那条轮廓线——狄安娜的出场靠它。
+
+
+  看这幅画先找那弯新月，再顺着它的方向读整队人的朝向。画室里画得最费工的从来不是脸，而是从暗部走出来的那条轮廓线——狄安娜的出场靠它。'
 note_en: 'Diana, the Roman goddess of the hunt, wears a crescent on her forehead, also identifying her as the moon goddess.
 
 
-  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about the order of life than the anecdote does.'
+  A scene of daily life turns a city, an interior or labour into a picture. Objects, actions and clothes tell us more about
+  the order of life than the anecdote does.'
 evidence:
   claim: c. 1615，Diana and Her Nymphs Departing for the Hunt，Peter Paul Rubens、Workshop，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,36 @@ images:
   width: 1368
   height: 1600
   sha256: f05cf7f8a9c7a35624c1e9e7c7725906e6f272923cc04af4395c98cba0746c4b
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：狄安娜和她的仙女们出发去狩猎，Peter Paul Rubens、Workshop
+- 年代/地区：c. 1615，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Diana and Her Nymphs Departing for the Hunt — Peter Paul Rubens、Workshop'
+- 'Date/region: c. 1615 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1959.190
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《狄安娜和她的仙女们出发去狩猎》（Peter Paul Rubens、Workshop，c. 1615）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Diana and Her Nymphs Departing for the Hunt (Peter Paul Rubens、Workshop, c. 1615) adds a oil on canvas sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1615, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1615，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![狄安娜和她的仙女们出发去狩猎，油画，c. 1615](https://pre19century.chenhua.net/paintings/1610s/diana-and-her-nymphs-departing-for-the-hunt-1610-d98a103d.jpg)
@@ -127,3 +166,9 @@ images:
 源著录给了一个可核对的图像符号：罗马狩猎女神狄安娜额前戴着一弯新月，表明她同时是月神。鲁本斯的安特卫普画室是十七世纪欧洲产能最高的绘画作坊，神话题材常由画室按定购批量绘制，大师定调、助手分工，因此「工作室」署名在那个语境里是常态而非降级。这批「森林与狩猎」组画本为装饰厅堂而作，尺寸即用途：两米多高的横长画面挂在长墙上，肉感的人体与流动的背景才压得住空间。
 
 看这幅画先找那弯新月，再顺着它的方向读整队人的朝向。画室里画得最费工的从来不是脸，而是从暗部走出来的那条轮廓线——狄安娜的出场靠它。
+
+## English
+
+A large early Baroque oil painting: "Diana and Her Fairies Set out to Hunt", with a center of 2.16 x 1,78.7 centimeters and a framed height of 2.61 centimeters and a width of 2.25 centimeters. Record signed Peter Paul Rubens (studio), dated circa 1615, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, open under CC0.
+The source description gives a verifiable image symbol: Diana, the Roman goddess of hunting, wears a crescent moon on her forehead, indicating that she is also the moon goddess. Rubens' Antwerp studio was the most productive painting studio in Europe in the seventeenth century. Mythological themes were often painted in batches by the studio, with the master setting the tone and the assistants dividing the work. Therefore, the "studio" signature was the norm in that context, not a downgrade. This batch of paintings from the "Forest and Hunting" series was created to decorate the hall. The size reflects the purpose: the horizontal paintings more than two meters high are hung on the long wall, and the sensual human body and flowing background can fill the space.
+When looking at this painting, first look for the crescent moon, and then follow its direction to read the direction of the entire group of people. The most laborious thing to draw in the studio is never the face, but the outline coming out of the dark part - Diana's appearance depends on it.

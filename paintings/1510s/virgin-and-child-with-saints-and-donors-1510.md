@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这件作品重新诠释了文艺复兴艺术中最常见的主题——圣母与圣子。
-description_en: This work reinterprets the most common subject in Renaissance art—the Madonna and Child.
-note: |-
-  一幅约 1515 年的木板油画：《圣母子与圣人和捐赠者》。画心 56×78.8 厘米（含框 103×125 厘米），记录署名科雷利亚诺的奇马（Giovanni Battista Cima da Conegliano）及工作室，现藏克利夫兰艺术博物馆，经 John L. Severance 遗赠入藏，CC0 开放。
-  
+description_en: 'Oil on wood panel, circa 1515: Virgin and Child with Saints and Donors. Center 56 × 78.8 cm (103 × 125 cm
+  with frame), signed Giovanni Battista Cima da Conegliano and his studio, now in the collection of the Cleveland Museum of
+  Art, bequested by John L. Severance, open to CC0.
+
+  Source Note: This work reinterprets one of the most common themes in Renaissance art - the Madonna and Child. The shape
+  of this piece is a variation of the "sacra conversazione": the Virgin and Child are in the center, with saints on both sides.
+  The donor - the person who funded the painting - kneels on the side in a sma'
+note: '一幅约 1515 年的木板油画：《圣母子与圣人和捐赠者》。画心 56×78.8 厘米（含框 103×125 厘米），记录署名科雷利亚诺的奇马（Giovanni Battista Cima da Conegliano）及工作室，现藏克利夫兰艺术博物馆，经
+  John L. Severance 遗赠入藏，CC0 开放。
+
+
   源注著录：这件作品重新诠释了文艺复兴艺术中最常见的主题——圣母与圣子。此件的形制是「论道画」（sacra conversazione）的变体：圣母子居于中央，两侧圣徒分立，而捐赠者——出资订画的人——以较小比例跪立于侧，由本城守护圣者引荐到圣母面前。捐赠者肖像在文艺复兴画作里是「信仰与金钱同框」的证据：画他们，就是让他们的虔诚被记住。奇马是威尼斯画派前期画家，以金色背景与安静的构图著称。
-  
-  看这幅画先找捐赠者：他们站在哪一侧、跪的姿态多恭谨、比例比圣母小多少——这三处就是「谁出钱谁说话」的全部答案。
+
+
+  看这幅画先找捐赠者：他们站在哪一侧、跪的姿态多恭谨、比例比圣母小多少——这三处就是「谁出钱谁说话」的全部答案。'
 note_en: 'This work reinterprets the most common subject in Renaissance art—the Madonna and Child.
 
 
-  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
+  The work arranges sacred figures inside a legible composition: bodies, gestures, objects and borders prescribe the order
+  of looking. Read the centre first, then the sides and the lower edge; the image becomes a reusable language of faith.'
 evidence:
   claim: c. 1515，Virgin and Child with Saints and Donors，Giovanni Battista Cima da Conegliano、Workshop，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +117,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：圣母子与圣人和捐赠者，Giovanni Battista Cima da Cone
+- 年代/地区：c. 1515，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Virgin and Child with Saints and Donors — Giovanni Battista Cima da Coneglian'
+- 'Date/region: c. 1515 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1942.636
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《圣母子与圣人和捐赠者》（Giovanni Battista Cima da Co，c. 1515）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Virgin and Child with Saints and Donors (Giovanni Battista Cima da Coneglian, c. 1515) adds a oil on wood sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1515, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1515，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![圣母子与圣人和捐赠者，木板油画，c. 1515](https://pre19century.chenhua.net/paintings/1510s/virgin-and-child-with-saints-and-donors-1510-5ee5ca83.jpg)
@@ -117,3 +156,9 @@ audit:
 源注著录：这件作品重新诠释了文艺复兴艺术中最常见的主题——圣母与圣子。此件的形制是「论道画」（sacra conversazione）的变体：圣母子居于中央，两侧圣徒分立，而捐赠者——出资订画的人——以较小比例跪立于侧，由本城守护圣者引荐到圣母面前。捐赠者肖像在文艺复兴画作里是「信仰与金钱同框」的证据：画他们，就是让他们的虔诚被记住。奇马是威尼斯画派前期画家，以金色背景与安静的构图著称。
 
 看这幅画先找捐赠者：他们站在哪一侧、跪的姿态多恭谨、比例比圣母小多少——这三处就是「谁出钱谁说话」的全部答案。
+
+## English
+
+Oil on wood panel, circa 1515: Virgin and Child with Saints and Donors. Center 56 × 78.8 cm (103 × 125 cm with frame), signed Giovanni Battista Cima da Conegliano and his studio, now in the collection of the Cleveland Museum of Art, bequested by John L. Severance, open to CC0.
+Source Note: This work reinterprets one of the most common themes in Renaissance art - the Madonna and Child. The shape of this piece is a variation of the "sacra conversazione": the Virgin and Child are in the center, with saints on both sides. The donor - the person who funded the painting - kneels on the side in a smaller proportion, and is introduced to the Virgin by the patron saint of the city. The portraits of donors in Renaissance paintings are evidence of "faith and money in the same frame": to paint them is to remember their piety. Chima was a painter of the early Venetian School, known for his golden backgrounds and quiet compositions.
+When looking at this painting, first look for the donors: which side they stand on, how respectful their kneeling posture is, and how much smaller they are than the Virgin - these three points are all the answers to "who pays, who speaks".

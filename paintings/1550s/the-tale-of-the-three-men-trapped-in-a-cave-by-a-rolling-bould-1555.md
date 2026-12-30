@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事》
-title_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second Night'
-title_original: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second Night'
+title_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+  Night'
+title_original: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+  Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 6f0cca1d5d8156337f1134eb3e7188636592e7c981903ca1e3a3f508d3a02732
 image_processing: long-edge-1600-q82
 image_alt_zh: 鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事，蛋彩，c. 1560
-image_alt_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+  Night, gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +83,32 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 三个男人跪在一个黑暗洞穴的深处，他们在寻找隐藏的宝藏时被困在这里。
-description_en: Three men kneel in the bowels of a dark cave where they have been trapped while seeking hidden treasure.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 11.1×10.2 厘米，整页 20×13.3 厘米。记录署名 Bihzad（比赫扎德）——源站著录为波斯细密画传统的大师之名；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 11.1 x 10.2 cm, full page 20 x
+  13.3 cm. Record Signed Bihzad - Source listed as the name of a master of the Persian miniature tradition; now in the collection
+  of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: Three men knelt in the depths of a dark cave where they were trapped while searching for hidden treasure. The
+  cave, the rolling stone, and the kneeling figure form the allegory of the Thirty-Second Night—the figures in the depths
+  of darkness are established through chiarosc'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 11.1×10.2 厘米，整页 20×13.3 厘米。记录署名 Bihzad（比赫扎德）——源站著录为波斯细密画传统的大师之名；现藏克利夫兰艺术博物馆，经 Mrs.
+  A. Dean Perry 捐赠入藏，以 CC0 开放。
+
+
   源注著录：三个男人跪在一个黑暗洞穴的深处，他们在寻找隐藏的宝藏时被困在这里。洞穴、滚石与跪着的人构成第三十二夜的寓言——黑暗深处的人物靠明暗对比与姿态成立，细密画里的「暗」通常靠留白与淡色而非黑影。
-  
+
+
   读这开先找洞穴的深度：画面用色阶画出多深；再看三人的跪姿——被困者的身体语言比任何文字都直接。署名与画风的对应关系，留待细密画研究继续核对。
-  
-  把视线交给黑暗：洞穴的深度靠色阶成立，跪着的人靠明暗对比成立——这页的「光」不是照亮，而是分隔。被困者的姿态是这页最不动声色的叙事，比任何文字都直接；洞穴深处的构图语言，是这类题材的通用语法。
+
+
+  把视线交给黑暗：洞穴的深度靠色阶成立，跪着的人靠明暗对比成立——这页的「光」不是照亮，而是分隔。被困者的姿态是这页最不动声色的叙事，比任何文字都直接；洞穴深处的构图语言，是这类题材的通用语法。'
 note_en: 'Three men kneel in the bowels of a dark cave where they have been trapped while seeking hidden treasure.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
-  claim: 'c. 1560，The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second Night，Bihzad，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot):
+    Thirty-second Night，Bihzad，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.215.a
   reference_url: https://clevelandart.org/art/1962.279.215.a
@@ -114,12 +128,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1550s/the-tale-of-the-three-men-trapped-in-a-cave-by-a-rolling-bould-1555-a4c705c5-detail.jpg
   alt_zh: 鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事，局部
-  alt_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second Night, detail'
+  alt_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+    Night, detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1457
   height: 1600
   sha256: a4c705c5e4634821471473952e0442b4f1b576cf5fbb427903d956cbc1f02892
+story_routes:
+- children-mothers-family
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事，Bihzad
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The tale of the three men trapped in a cave by a r — Bihzad'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.215.a
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事》（Bihzad，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The tale of the three men trapped in a cave by a rolling boulder, from (Bihzad, c. 1560) adds a gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-tale-of-the-three-men-trapped-in-a-cave-by-a-rolling-bould-1555-a29e9a39.jpg)
@@ -131,3 +177,10 @@ images:
 读这开先找洞穴的深度：画面用色阶画出多深；再看三人的跪姿——被困者的身体语言比任何文字都直接。署名与画风的对应关系，留待细密画研究继续核对。
 
 把视线交给黑暗：洞穴的深度靠色阶成立，跪着的人靠明暗对比成立——这页的「光」不是照亮，而是分隔。被困者的姿态是这页最不动声色的叙事，比任何文字都直接；洞穴深处的构图语言，是这类题材的通用语法。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 11.1 x 10.2 cm, full page 20 x 13.3 cm. Record Signed Bihzad - Source listed as the name of a master of the Persian miniature tradition; now in the collection of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
+Source Note: Three men knelt in the depths of a dark cave where they were trapped while searching for hidden treasure. The cave, the rolling stone, and the kneeling figure form the allegory of the Thirty-Second Night—the figures in the depths of darkness are established through chiaroscuro and gestures. The "darkness" in miniature paintings usually relies on white space and light colors rather than black shadows.
+When reading this, first look for the depth of the cave: how deep the picture is drawn with color gradients; then look at the kneeling postures of the three people - the body language of the trapped people is more direct than any words. The correspondence between the signature and the painting style will be left to the study of miniature paintings for further verification.
+Give your eyes to the darkness: the depth of the cave is established by color gradation, and the kneeling figure is established by the contrast of light and dark - the "light" on this page does not illuminate, but separates. The posture of the trapped man is the most silent narrative on this page, more direct than any words; the compositional language deep in the cave is the universal grammar of this kind of subject.

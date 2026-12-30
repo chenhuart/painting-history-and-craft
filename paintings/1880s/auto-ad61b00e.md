@@ -97,14 +97,43 @@ note: '一幅约1885年的油画：《里约热内卢全景与圣安东尼奥山
 
   看这幅研究稿先想象它属于一张圆形画布：它是360度视图的一块碎片，山脊线与海湾的走向都为圆厅的中心而安排；再看笔触的速写感——准备稿不追求完成度，追求机位与层次的确定。'
 description_zh: 本页是一件收录于中南美图像序列的油画文献《里约全景习作：蛇岛》，作者或署名为Victor Meirelles，年代著录为1885。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dated around 1885 and attributed to Victor Meirelles, Study for Panorama of Rio de Janeiro: Ilha das Cobras
-  and Morro de Santo Antônio uses oil painting to address landscape imagery in the visual culture of transregional contexts.
-  Read it as part of Academic painting, comparing its composition and surface with related works from the same region and
-  period.'
-why_here_zh: 该条目为中南美序列补充一件油画样本，年代著录为1885，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the transregional contexts sequence, Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo
-  Antônio (Victor Meirelles, 1885) serves as a oil painting example of landscape imagery and a point of comparison with related
-  works from the same region and across regions.'
+description_en: 'An oil painting circa 1885: Panorama of Rio de Janeiro and Study of Mount San Antonio. Recorded signature:
+  Victor Meirelles (1832–1903) - Brazilian painter, famous historical painter and panoramic painter - Academic School; size
+  and current collection are not recorded in the source site, public domain, this article is condensed into the text of the
+  file card according to the general rules of field and subject matter.
+
+  Meirelles was one of the founders of Brazilian academic painting, creating circular views for Rio''s panorama in the 1870s
+  and 1880s for use in specialized exhibition buildings; th'
+why_here_zh: 《里约全景习作：蛇岛》（Victor Meirelles，1885）为中南美序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de San (Victor Meirelles, 1885) adds a 油画 sample
+  to the 中南美 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- continuous-narrative
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：里约全景习作：蛇岛，Victor Meirelles
+- 年代/地区：1885，中南美
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Study for Panorama of Rio de Janeiro: Ilha das Cob — Victor Meirelles'
+- 'Date/region: 1885 — 中南美'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Victor_Meirelles_-_Estudo_para_Panorama_do_Rio_de_Janeiro_-_Ilha_das_Cobras_e_Morro_de_Santo_Ant%C3%B4nio_-_c._1885.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画 sample to the 中南美 sequence, dated 1885, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件油画样本，年代著录为1885，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885](https://paint19c.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg)
@@ -117,6 +146,6 @@ why_here_en: 'In the transregional contexts sequence, Study for Panorama of Rio 
 
 ## English
 
-Dated around 1885 and attributed to Victor Meirelles, Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo Antônio uses oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Academic painting, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo Antônio (Victor Meirelles, 1885) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An oil painting circa 1885: Panorama of Rio de Janeiro and Study of Mount San Antonio. Recorded signature: Victor Meirelles (1832–1903) - Brazilian painter, famous historical painter and panoramic painter - Academic School; size and current collection are not recorded in the source site, public domain, this article is condensed into the text of the file card according to the general rules of field and subject matter.
+Meirelles was one of the founders of Brazilian academic painting, creating circular views for Rio's panorama in the 1870s and 1880s for use in specialized exhibition buildings; this study was a preparation for that circular canvas. Mount San Antonio is the central peak above the city, and together with the bay and the urban area, it forms the skeleton of the panorama - the research paper serves the illusion of a panoramic view: allowing the audience standing in the center of the rotunda to believe that they are looking at the city from the top of the mountain.
+When looking at this research draft, first imagine that it belongs to a circular canvas: it is a fragment of a 360-degree view, and the direction of the ridgeline and bay are all arranged for the center of the rotunda; then look at the sketchy feel of the brushstrokes - the preparation does not pursue completion, but pursues the determination of camera position and level.

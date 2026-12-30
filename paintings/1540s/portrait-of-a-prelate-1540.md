@@ -35,7 +35,8 @@ creator_status: named
 movement: 文艺复兴晚期
 movement_en: Late Renaissance
 dimensions: 'Framed: 171 x 138.5 x 12.5 cm (67 5/16 x 54 1/2 x 4 15/16 in.); Unframed: 140.4 x 108 cm (55 1/4 x 42 1/2 in.)'
-dimensions_en: 'Framed: 171 x 138.5 x 12.5 cm (67 5/16 x 54 1/2 x 4 15/16 in.); Unframed: 140.4 x 108 cm (55 1/4 x 42 1/2 in.)'
+dimensions_en: 'Framed: 171 x 138.5 x 12.5 cm (67 5/16 x 54 1/2 x 4 15/16 in.); Unframed: 140.4 x 108 cm (55 1/4 x 42 1/2
+  in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 来自费拉拉的宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi）受到了意大利风格主义艺术中优雅和理性人为性的影响，这体现在
-description_en: Girolamo da Carpi, a court artist from Ferrara, was influenced by the grace and intellectual artificiality found in Italian Mannerist art, seen in the flowing S-curve of the sitter
-note: |-
-  一幅十五世纪中叶的油画：《主教肖像》。画心 140.4×108 厘米（含框 171×138.5 厘米），记录署名费拉拉宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi），现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1540 并存，此处以源注为准。
-  
+description_en: 'An oil painting from the mid-fifteenth century: "Portrait of a Bishop". The center of the painting is 140.4
+  × 108 cm (171 × 138.5 cm with frame), signed by Girolamo da Carpi, the court artist of Ferrara, now in the collection of
+  the Cleveland Museum of Art, acquired through the William H. Marlatt and his wife''s foundation, open to CC0. The record
+  year field is marked mid-1500s, which coexists with the year description 1540. The source note shall prevail here.
+
+  Only fragments of the source note remain, mentioning that da Carpi was influenced by the elegance and rational artificiality
+  of Italian'
+note: '一幅十五世纪中叶的油画：《主教肖像》。画心 140.4×108 厘米（含框 171×138.5 厘米），记录署名费拉拉宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi），现藏克利夫兰艺术博物馆，经 William
+  H. Marlatt 夫妇基金入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1540 并存，此处以源注为准。
+
+
   源注仅存残句，提及达·卡尔皮受到意大利风格主义艺术中优雅与理性人为性的影响。主教（高级教士）肖像是文艺复兴肖像的重要品类：法衣、帽子与手印各有规制，肖像的任务是同时画出「人」与「职分」——个人的面容要真实，教士的符号要齐全。风格主义的「优雅」在此体现为姿态的精心与调子的冷峻：人物不像被拍下来，更像被设计出来。
-  
-  看这幅画先找职分的符号：冠、戒指与权杖在哪里；再看脸与手的对比——脸是观察，手是设计，两者分工明确，这大概就是风格主义的肖像法。
-note_en: 'Girolamo da Carpi, a court artist from Ferrara, was influenced by the grace and intellectual artificiality found in Italian Mannerist art, seen in the flowing S-curve of the sitter
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅画先找职分的符号：冠、戒指与权杖在哪里；再看脸与手的对比——脸是观察，手是设计，两者分工明确，这大概就是风格主义的肖像法。'
+note_en: 'Girolamo da Carpi, a court artist from Ferrara, was influenced by the grace and intellectual artificiality found
+  in Italian Mannerist art, seen in the flowing S-curve of the sitter
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: mid-1500s，Portrait of a Prelate，Girolamo da Carpi，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,36 @@ images:
   width: 1299
   height: 1600
   sha256: 0ce3fc0d3aa30784b6b18c9b8ca838afae770d8b550723d7786ad53c6035da26
+story_routes:
+- myth-epic-fable
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：主教肖像，Girolamo da Carpi
+- 年代/地区：mid-1500s，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Prelate — Girolamo da Carpi'
+- 'Date/region: mid-1500s — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1947.210
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《主教肖像》（Girolamo da Carpi，mid-1500s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Prelate (Girolamo da Carpi, mid-1500s) adds a oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated mid-1500s, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为mid-1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![主教肖像，油画，mid-1500s](https://pre19century.chenhua.net/paintings/1540s/portrait-of-a-prelate-1540-aa01c6a6.jpg)
@@ -127,3 +168,9 @@ images:
 源注仅存残句，提及达·卡尔皮受到意大利风格主义艺术中优雅与理性人为性的影响。主教（高级教士）肖像是文艺复兴肖像的重要品类：法衣、帽子与手印各有规制，肖像的任务是同时画出「人」与「职分」——个人的面容要真实，教士的符号要齐全。风格主义的「优雅」在此体现为姿态的精心与调子的冷峻：人物不像被拍下来，更像被设计出来。
 
 看这幅画先找职分的符号：冠、戒指与权杖在哪里；再看脸与手的对比——脸是观察，手是设计，两者分工明确，这大概就是风格主义的肖像法。
+
+## English
+
+An oil painting from the mid-fifteenth century: "Portrait of a Bishop". The center of the painting is 140.4 × 108 cm (171 × 138.5 cm with frame), signed by Girolamo da Carpi, the court artist of Ferrara, now in the collection of the Cleveland Museum of Art, acquired through the William H. Marlatt and his wife's foundation, open to CC0. The record year field is marked mid-1500s, which coexists with the year description 1540. The source note shall prevail here.
+Only fragments of the source note remain, mentioning that da Carpi was influenced by the elegance and rational artificiality of Italian Mannerist art. Portraits of bishops (senior priests) are an important category of Renaissance portraits: vestments, hats, and handprints have their own regulations. The task of the portrait is to draw both the "person" and the "office" at the same time - the individual's face must be real, and the priest's symbols must be complete. The "elegance" of Mannerism is reflected here in the elaboration of gestures and the coldness of tone: the characters don't look like they were photographed, but more like they were designed.
+When looking at this painting, first look for the symbols of office: where are the crown, ring and scepter; then look at the contrast between the face and the hands - the face is observation and the hands are design. The division of labor between the two is clear. This is probably the portrait method of Mannerism.

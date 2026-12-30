@@ -80,17 +80,26 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这位身着白袍的耆那教僧侣左臂下夹着一本红色封面的手稿，暗示着他的智慧。
-description_en: Alluding to his wisdom, this white-clad Jain monk carries a manuscript under his left arm, bound with a red cover.
-note: |-
-  一幅约 1600 年的莫卧儿细密画画页：《沿着河岸行走的耆那教苦行僧》，画心 14.7×9.8 厘米，整页 38.8×26.3 厘米。记录署名 Basavana——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin Collection 入藏，以 CC0 开放。
-  
+description_en: 'Page of a Mughal miniature painting from about 1600: "Jain Dervishes Walking Along the River Bank", center
+  14.7 x 9.8 cm, full page 38.8 x 26.3 cm. Record signed Basavana - Mughal court painter; now in the collection of the Cleveland
+  Museum of Art, via the Severance and Greta Millikin Collection, available under CC0.
+
+  Source Note: This Jain monk in white robes holds a red-covered manuscript under his left arm, implying his wisdom. Jain
+  ascetics use white robes, manuscripts and travel as icons: walking on the river bank is both spiritual practice and narrative
+  - the contrast between the white ro'
+note: '一幅约 1600 年的莫卧儿细密画画页：《沿着河岸行走的耆那教苦行僧》，画心 14.7×9.8 厘米，整页 38.8×26.3 厘米。记录署名 Basavana——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经 Severance 与
+  Greta Millikin Collection 入藏，以 CC0 开放。
+
+
   源注著录：这位身着白袍的耆那教僧侣左臂下夹着一本红色封面的手稿，暗示着他的智慧。耆那教苦行僧以白袍、手稿与行旅为图像符号：河岸的行走是修行也是叙事——白色长袍与红色手稿的对比就是画面的色彩焦点。耆那教苦行僧的图像符号是白袍、手稿与行旅：三者共同构成身份的注脚。细密画里的宗教人物常以道具与衣色标明身份，红色手稿即智慧的注脚；
-  
-  看这幅画先找红手稿：它是全画唯一的强色，也是智慧的符号。再看河岸的走向——路径引导视线，也暗示行者的方向，行旅因此有了叙事。
+
+
+  看这幅画先找红手稿：它是全画唯一的强色，也是智慧的符号。再看河岸的走向——路径引导视线，也暗示行者的方向，行旅因此有了叙事。'
 note_en: 'Alluding to his wisdom, this white-clad Jain monk carries a manuscript under his left arm, bound with a red cover.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1600，Jain Ascetic Walking Along a Riverbank，Basavana，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,37 @@ images:
   width: 1063
   height: 1600
   sha256: 049f52bd18f648bb7084d26ae6c77e5de944e814c9051a76119a0f285a85ebd2
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：沿着河岸行走的耆那教苦行僧，Basavana
+- 年代/地区：c. 1600，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Jain Ascetic Walking Along a Riverbank — Basavana'
+- 'Date/region: c. 1600 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1967.244
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《沿着河岸行走的耆那教苦行僧》（Basavana，c. 1600）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jain Ascetic Walking Along a Riverbank (Basavana, c. 1600) adds a gum tempera, ink, and gold on  sample to the
+  南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1600, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1600，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![沿着河岸行走的耆那教苦行僧，蛋彩，c. 1600](https://pre19century.chenhua.net/paintings/1590s/jain-ascetic-walking-along-a-riverbank-1595-1f3e6840.jpg)
@@ -127,3 +167,9 @@ images:
 源注著录：这位身着白袍的耆那教僧侣左臂下夹着一本红色封面的手稿，暗示着他的智慧。耆那教苦行僧以白袍、手稿与行旅为图像符号：河岸的行走是修行也是叙事——白色长袍与红色手稿的对比就是画面的色彩焦点。耆那教苦行僧的图像符号是白袍、手稿与行旅：三者共同构成身份的注脚。细密画里的宗教人物常以道具与衣色标明身份，红色手稿即智慧的注脚；
 
 看这幅画先找红手稿：它是全画唯一的强色，也是智慧的符号。再看河岸的走向——路径引导视线，也暗示行者的方向，行旅因此有了叙事。
+
+## English
+
+Page of a Mughal miniature painting from about 1600: "Jain Dervishes Walking Along the River Bank", center 14.7 x 9.8 cm, full page 38.8 x 26.3 cm. Record signed Basavana - Mughal court painter; now in the collection of the Cleveland Museum of Art, via the Severance and Greta Millikin Collection, available under CC0.
+Source Note: This Jain monk in white robes holds a red-covered manuscript under his left arm, implying his wisdom. Jain ascetics use white robes, manuscripts and travel as icons: walking on the river bank is both spiritual practice and narrative - the contrast between the white robe and the red manuscript is the color focus of the picture. The iconographic symbols of Jain ascetics are white robes, manuscripts and journeys: the three together form a footnote of identity. Religious figures in miniature paintings often use props and clothing colors to identify themselves, and red manuscripts are footnotes of wisdom;
+When looking at this painting, first look for the red manuscript: it is the only strong color in the whole painting and is also a symbol of wisdom. Look at the direction of the river bank again - the path guides the line of sight and also hints at the direction of the traveler, so the journey has a narrative.

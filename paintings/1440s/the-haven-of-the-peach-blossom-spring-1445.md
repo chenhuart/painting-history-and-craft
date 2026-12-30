@@ -80,17 +80,27 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅小品画的灵感源自《桃花源记》，描绘了隐士诗人陶渊明（公元365–427年）所著的著名故事，故事中一位渔夫
-description_en: A miniature inspired by the “Peach Blossom Spring,” this painting illustrates the well-known tale written by the poet-recluse Tao Yuanming (365–427 CE), in which a fisherman accide
-note: |-
-  一幅十五世纪中叶的绢本设色小品：《桃花源》。源注著录：这幅小品画的灵感源自《桃花源记》，描绘隐士诗人陶渊明（公元 365–427）所著的著名故事，故事中一位渔夫……画心 24.7×22.2 厘米，连同裱件 66.7×40.4 厘米，记录署名石銳——明代宫廷画家——现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
-  
+description_en: 'A sketch with color on silk from the mid-fifteenth century: "Peach Blossom Spring". Note from the source:
+  This sketch was inspired by "The Peach Blossom Spring", a famous story by the hermit poet Tao Yuanming (365–427 AD), in
+  which a fisherman... Center 24.7 x 22.2 cm, frame 66.7 x 40.4 cm, signed Shi Rui - court painter of the Ming Dynasty - now
+  in the collection of the Cleveland Museum of Art, through the John L. Severance Fund, open under CC0.
+
+  "Peach Blossom Spring" is Tao Yuanming''s fictional utopia to avoid the chaos of the Qin Dynasty: a fisherman is walking
+  along a stream, and suddenly'
+note: '一幅十五世纪中叶的绢本设色小品：《桃花源》。源注著录：这幅小品画的灵感源自《桃花源记》，描绘隐士诗人陶渊明（公元 365–427）所著的著名故事，故事中一位渔夫……画心 24.7×22.2 厘米，连同裱件 66.7×40.4 厘米，记录署名石銳——明代宫廷画家——现藏克利夫兰艺术博物馆，经
+  John L. Severance Fund 入藏，以 CC0 开放。
+
+
   《桃花源记》是陶渊明为避秦时乱虚构的理想国：渔人缘溪行，忽逢桃花林，绝境之后是「黄发垂髫并怡然自乐」的村落——桃花源因此成为中国文化里「乌托邦」的代名词。以桃花源入画自宋以来不断，石銳把这一文学理想画成了可游的青绿山水。
-  
-  看这幅画先找桃花与溪流：那是进入桃花源的入口标记。小品的观看方式是「入」——顺着溪水的方向走，画家的导航就在你自己的视线里。
-note_en: 'A miniature inspired by the “Peach Blossom Spring,” this painting illustrates the well-known tale written by the poet-recluse Tao Yuanming (365–427 CE), in which a fisherman accide
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  看这幅画先找桃花与溪流：那是进入桃花源的入口标记。小品的观看方式是「入」——顺着溪水的方向走，画家的导航就在你自己的视线里。'
+note_en: 'A miniature inspired by the “Peach Blossom Spring,” this painting illustrates the well-known tale written by the
+  poet-recluse Tao Yuanming (365–427 CE), in which a fisherman accide
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: mid-1400s，The Haven of the Peach-Blossom Spring，石銳，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1424
   height: 1600
   sha256: 259d4aa4c5e72f9a68be5a7d1eed2fc5267ec650e231a3cb586846423b2ae62b
+story_routes:
+- body
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：桃花源，石銳
+- 年代/地区：mid-1400s，中国
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Haven of the Peach-Blossom Spring — Shi Rui'
+- 'Date/region: mid-1400s — 中国'
+- 'Medium/source: Album leaf; ink and sligh — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1952.283
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《桃花源》（石銳，mid-1400s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: The Haven of the Peach-Blossom Spring (Shi Rui, mid-1400s) adds a Album leaf; ink and slight col sample to the
+  中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink and slight color on silk sample to the 中国 sequence, dated mid-1400s, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为mid-1400s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![桃花源，绢本设色，mid-1400s](https://pre19century.chenhua.net/paintings/1440s/the-haven-of-the-peach-blossom-spring-1445-ecd945bd.jpg)
@@ -127,3 +168,9 @@ images:
 《桃花源记》是陶渊明为避秦时乱虚构的理想国：渔人缘溪行，忽逢桃花林，绝境之后是「黄发垂髫并怡然自乐」的村落——桃花源因此成为中国文化里「乌托邦」的代名词。以桃花源入画自宋以来不断，石銳把这一文学理想画成了可游的青绿山水。
 
 看这幅画先找桃花与溪流：那是进入桃花源的入口标记。小品的观看方式是「入」——顺着溪水的方向走，画家的导航就在你自己的视线里。
+
+## English
+
+A sketch with color on silk from the mid-fifteenth century: "Peach Blossom Spring". Note from the source: This sketch was inspired by "The Peach Blossom Spring", a famous story by the hermit poet Tao Yuanming (365–427 AD), in which a fisherman... Center 24.7 x 22.2 cm, frame 66.7 x 40.4 cm, signed Shi Rui - court painter of the Ming Dynasty - now in the collection of the Cleveland Museum of Art, through the John L. Severance Fund, open under CC0.
+"Peach Blossom Spring" is Tao Yuanming's fictional utopia to avoid the chaos of the Qin Dynasty: a fisherman is walking along a stream, and suddenly encounters a peach blossom forest. After the desperate situation, there is a village where "yellow hair hangs down and he is enjoying himself" - Peach Blossom Spring has become synonymous with "utopia" in Chinese culture. Shi Rui has been using the Peach Blossom Spring in his paintings since the Song Dynasty. Shi Rui painted this literary ideal into a swimable green landscape.
+When looking at this painting, first look for the peach blossoms and streams: those are the entrance marks to the Peach Blossom Land. The way to view the sketch is "entering" - walking along the direction of the stream, the painter's navigation is within your own sight.

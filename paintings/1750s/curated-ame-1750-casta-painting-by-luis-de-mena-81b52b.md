@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Luis de Mena
+  date_original: '1750-01-01'
+  source_year: 1750
+  license: Public domain
+  object_name: Casta Painting by Luis de Mena
+  description: Casta Painting of the Virgin of Guadalupe
 ---
 
 ## 中文

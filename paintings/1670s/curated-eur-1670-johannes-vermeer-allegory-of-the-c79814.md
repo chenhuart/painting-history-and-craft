@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Johannes Vermeer
+  date_original: circa 1670 date QS:P571,+1670-00-00T00:00:00Z/9,P1480,Q5727902 –72
+  source_year: 1670
+  license: Public domain
+  object_name: Allegory of the Catholic Faith title QS:P1476,en:"Allegory of the Catholic Faith " label QS:Len,"Allegory of
+    the Catholic Faith " label QS:Les,"La alegoría de l
+  description: Johannes Vermeer, Allegory of the Catholic Faith , The Metropolitan Museum of Art. Oil on canvas. 45 x 35 in.
+    (114.3 x 88.9 cm).
 ---
 
 ## 中文

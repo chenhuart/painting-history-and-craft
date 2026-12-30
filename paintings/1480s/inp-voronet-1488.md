@@ -26,9 +26,11 @@ subtheme_en: Fresco
 themes_secondary:
 - 壁画
 why_included: 补足「欧洲」区域页：《沃罗内茨修道院：最后的审判》以1488年入列，给出一条可核对的时段与材料。
-why_included_en: 'Builds the regional page for Europe: Biserica Voroneț (sec XV) - Fresca: Judecata de apoi enters at 1488 with a verifiable date and medium.'
+why_included_en: 'Builds the regional page for Europe: Biserica Voroneț (sec XV) - Fresca: Judecata de apoi enters at 1488
+  with a verifiable date and medium.'
 summary: 《沃罗内茨修道院：最后的审判》，1488年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-summary_en: 'Biserica Voroneț (sec XV) - Fresca: Judecata de apoi, 1488. Europe. fresco (exterior wall); in situ wall painting; see image record for pixel dimensions.'
+summary_en: 'Biserica Voroneț (sec XV) - Fresca: Judecata de apoi, 1488. Europe. fresco (exterior wall); in situ wall painting;
+  see image record for pixel dimensions.'
 visual_motifs:
 - 湿壁画
 - 欧洲
@@ -93,14 +95,24 @@ attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
 description_zh: 《沃罗内茨修道院：最后的审判》，1488年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele, în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. '
-note: |-
-  一幅 1488 年的湿壁画：沃罗内茨修道院外墙上的《最后的审判》，画面尺度与构图详见现场图像著录。记录署名 Ion Petcu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放，注明原作于壁画现场。
-  
+description_en: 'A fresco from 1488: "The Last Judgment" on the outer wall of Voronets Monastery. Details of the scale and
+  composition of the painting can be found in the on-site image description. The record is signed by Ion Petcu, the image
+  was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0, indicating that the original work
+  was on the mural site.
+
+  The Last Judgment is one of the most typical themes on the exterior walls of Orthodox monasteries: the resurrection of the
+  dead, Christ riding the judge, the righteous entering heaven and the wicked falling to hell are on both'
+note: '一幅 1488 年的湿壁画：沃罗内茨修道院外墙上的《最后的审判》，画面尺度与构图详见现场图像著录。记录署名 Ion Petcu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放，注明原作于壁画现场。
+
+
   最后的审判是东正教修道院外墙最典型的题材之一：死者复活、基督坐驾裁判、义人入天国与恶人坠地狱分列两侧，为中世纪晚期的朝圣者与信众提供一堵可读的末日图像。沃罗内茨修道院建于十五世纪末的摩尔达维亚（今罗马尼亚东北部），与摩尔达维亚其他彩绘修道院同属一个传统。
-  
-  1488 年的题记让此件成为该群有明确纪年的早期作品。看这类壁画先分清三层：中央的基督、两侧的分组人群、下缘的地狱口——再注意湿壁画颜料与灰泥同体的哑光表面，那是壁画与板上画最大的分别。
-note_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele, în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. '
+
+
+  1488 年的题记让此件成为该群有明确纪年的早期作品。看这类壁画先分清三层：中央的基督、两侧的分组人群、下缘的地狱口——再注意湿壁画颜料与灰泥同体的哑光表面，那是壁画与板上画最大的分别。'
+note_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una
+  dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele,
+  în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a
+  Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. '
 evidence:
   claim: '1488，Biserica Voroneț (sec XV) - Fresca: Judecata de apoi，Ion Petcu (fotograf)，罗马尼亚遗产研究院（CIMEC）；Europeana 开放数据著录。'
   basis: Europeana 聚合记录（题名、年代、馆藏与权利逐项核对）
@@ -118,6 +130,37 @@ audit:
   reason: Europeana 开放数据；题名、年代、馆藏、权利与图像逐项核对
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- light
+technique_tags:
+- mural
+key_facts_zh:
+- 题名/署名：沃罗内茨修道院：最后的审判，Ion Petcu
+- 年代/地区：1488，欧洲
+- 媒介/来源：湿壁画，National Heritage Institu
+key_facts_en:
+- 'Title/creator: Biserica Voroneț (sec XV) - Fresca: Judecata de ap — Ion Petcu'
+- 'Date/region: 1488 — 欧洲'
+- 'Medium/source: fresco (exterior wall) — National Heritage Institu'
+sources_extra:
+- title: National Heritage Institute, Bucharest (CIMEC), Europeana source page
+  url: https://www.europeana.eu/item/1190/INP_postcards_6019
+- title: License / rights reference
+  url: http://cartipostale.cimec.ro/Detaliu.php?id=6019
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《沃罗内茨修道院：最后的审判》（Ion Petcu，1488）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Biserica Voroneț (sec XV) - Fresca: Judecata de apoi (Ion Petcu, 1488) adds a fresco (exterior wall) sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a fresco (exterior wall) sample to the 欧洲 sequence, dated 1488, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1488，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 ![沃罗内茨修道院：最后的审判，湿壁画（外墙），1488年](https://pre19century.chenhua.net/paintings/1480s/inp-voronet-1488-785797ce.jpg)
 
@@ -126,3 +169,9 @@ audit:
 最后的审判是东正教修道院外墙最典型的题材之一：死者复活、基督坐驾裁判、义人入天国与恶人坠地狱分列两侧，为中世纪晚期的朝圣者与信众提供一堵可读的末日图像。沃罗内茨修道院建于十五世纪末的摩尔达维亚（今罗马尼亚东北部），与摩尔达维亚其他彩绘修道院同属一个传统。
 
 1488 年的题记让此件成为该群有明确纪年的早期作品。看这类壁画先分清三层：中央的基督、两侧的分组人群、下缘的地狱口——再注意湿壁画颜料与灰泥同体的哑光表面，那是壁画与板上画最大的分别。
+
+## English
+
+A fresco from 1488: "The Last Judgment" on the outer wall of Voronets Monastery. Details of the scale and composition of the painting can be found in the on-site image description. The record is signed by Ion Petcu, the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0, indicating that the original work was on the mural site.
+The Last Judgment is one of the most typical themes on the exterior walls of Orthodox monasteries: the resurrection of the dead, Christ riding the judge, the righteous entering heaven and the wicked falling to hell are on both sides, providing a wall of readable doomsday images for pilgrims and believers in the late Middle Ages. Voronec Monastery was built in Moldavia (now northeastern Romania) at the end of the fifteenth century and belongs to the same tradition as other painted monasteries in Moldavia.
+An inscription from 1488 makes this an early and clearly dated work from the group. When looking at this type of mural, first distinguish three layers: Christ in the center, groups of people on both sides, and the mouth of hell on the lower edge - then pay attention to the matte surface of the fresco paint and plaster, which is the biggest difference between murals and panel paintings.

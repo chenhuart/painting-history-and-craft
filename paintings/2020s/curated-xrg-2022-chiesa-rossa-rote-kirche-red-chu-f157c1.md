@@ -154,6 +154,18 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Threecharlie
+  date_original: '2022-04-24 17:54:16'
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Chiesa rossa (Rote Kirche, Red Church) (Wassily Kandinsky, 1901-1903) in mostra al Palazzo Roverella, Rovigo,
+    aprile 2022
+  description: Chiesa rossa (Rote Kirche, Red Church), opera olio su compensato di Vasilij Vasil'evič Kandinskij datata tra
+    il 1901 e il 1903 (come da pannello informativo), esposto all'omonima mostra del 2022 a Palazzo Roverella, Rovigo, di
+    provenienza M
 ---
 
 ## 中文

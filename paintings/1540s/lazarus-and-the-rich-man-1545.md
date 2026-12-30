@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 圣经中关于拉撒路和财主的比喻（路加福音16:19-21）讲述了一个人每天大宴豪饮，而一个名叫拉撒路的乞丐却饿着肚子坐在附近。
-description_en: The Biblical parable of Lazarus and the Rich Man (Luke 16:19-21) tells of a man who feasted and celebrated every day, while a beggar named Lazarus sat starving nearby.
-note: |-
-  一幅约 1550 年的巨幅油画：《拉撒路和财主》。画心 146×221 厘米（含框 176×251 厘米），记录署名雅科波·巴萨诺（Jacopo Bassano），现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden 基金入藏，CC0 开放。
-  
+description_en: 'A large oil painting from around 1550: Lazarus and the Rich Man. Center 146 x 221 cm (framed 176 x 251 cm),
+  signed Jacopo Bassano, now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden
+  Fund, open to CC0.
+
+  The source notes record a parable: The rich man feasted and drank heavily every day, and the beggar Lazarus sat near him
+  hungry. This parable in the Gospel of Luke ended with a posthumous reversal: Lazarus was carried by angels to Abraham''s
+  arms, and the rich man woke up in the flames. The picture usually juxtaposes two worlds: on one side is the ba'
+note: '一幅约 1550 年的巨幅油画：《拉撒路和财主》。画心 146×221 厘米（含框 176×251 厘米），记录署名雅科波·巴萨诺（Jacopo Bassano），现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L.
+  E. Holden 基金入藏，CC0 开放。
+
+
   源注著录了比喻：财主每天大宴豪饮，乞丐拉撒路饿着肚子坐在他附近——《路加福音》的这则比喻以死后翻转收束：拉撒路被天使带去亚伯拉罕的怀里，财主在火焰中清醒。画面通常把两个世界并置：一侧是宴席、狗与仆人的享乐，一侧是拉撒路身上的疮与狗舔伤口——两幅生活同画共存。巴萨诺以夜间光线与农民题材著称，此件的横宽近两米二，正适合把两个场景横向铺开。
-  
-  看这幅画先找那只狗：财主席下与拉撒路身上的狗是同一个母题的两半——忠诚与苦难共用一个形象；再看光线：一侧的灯火通明与另一侧的暮色，就是比喻的明暗。
-note_en: 'The Biblical parable of Lazarus and the Rich Man (Luke 16:19-21) tells of a man who feasted and celebrated every day, while a beggar named Lazarus sat starving nearby.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  看这幅画先找那只狗：财主席下与拉撒路身上的狗是同一个母题的两半——忠诚与苦难共用一个形象；再看光线：一侧的灯火通明与另一侧的暮色，就是比喻的明暗。'
+note_en: 'The Biblical parable of Lazarus and the Rich Man (Luke 16:19-21) tells of a man who feasted and celebrated every
+  day, while a beggar named Lazarus sat starving nearby.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1550，Lazarus and the Rich Man，Jacopo Bassano，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -108,6 +118,36 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- light
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：拉撒路和财主，Jacopo Bassano
+- 年代/地区：c. 1550，欧洲
+- 媒介/来源：油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Lazarus and the Rich Man — Jacopo Bassano'
+- 'Date/region: c. 1550 — 欧洲'
+- 'Medium/source: oil on canvas — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1939.68
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《拉撒路和财主》（Jacopo Bassano，c. 1550）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lazarus and the Rich Man (Jacopo Bassano, c. 1550) adds a oil on canvas sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1550, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1550，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![拉撒路和财主，油画，c. 1550](https://pre19century.chenhua.net/paintings/1540s/lazarus-and-the-rich-man-1545-b7cb997d.jpg)
@@ -117,3 +157,9 @@ audit:
 源注著录了比喻：财主每天大宴豪饮，乞丐拉撒路饿着肚子坐在他附近——《路加福音》的这则比喻以死后翻转收束：拉撒路被天使带去亚伯拉罕的怀里，财主在火焰中清醒。画面通常把两个世界并置：一侧是宴席、狗与仆人的享乐，一侧是拉撒路身上的疮与狗舔伤口——两幅生活同画共存。巴萨诺以夜间光线与农民题材著称，此件的横宽近两米二，正适合把两个场景横向铺开。
 
 看这幅画先找那只狗：财主席下与拉撒路身上的狗是同一个母题的两半——忠诚与苦难共用一个形象；再看光线：一侧的灯火通明与另一侧的暮色，就是比喻的明暗。
+
+## English
+
+A large oil painting from around 1550: Lazarus and the Rich Man. Center 146 x 221 cm (framed 176 x 251 cm), signed Jacopo Bassano, now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden Fund, open to CC0.
+The source notes record a parable: The rich man feasted and drank heavily every day, and the beggar Lazarus sat near him hungry. This parable in the Gospel of Luke ended with a posthumous reversal: Lazarus was carried by angels to Abraham's arms, and the rich man woke up in the flames. The picture usually juxtaposes two worlds: on one side is the banquet, the enjoyment of dogs and servants, and on the other side is the sores on Lazarus and the dogs licking the wounds - two scenes of life coexisting in the same painting. Bassano is famous for his nighttime light and peasant themes. The width of this piece is nearly two meters, which is suitable for spreading two scenes horizontally.
+When looking at this painting, first look for the dog: His Majesty the Treasurer and the dog on Lazarus are two halves of the same motif - loyalty and suffering share the same image; then look at the light: the bright lights on one side and the twilight on the other side are the metaphorical light and dark.

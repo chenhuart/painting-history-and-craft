@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '2012-10-17 13:47:02'
+  source_year: 2012
+  license: Public domain
+  object_name: Untitled title QS:P1476,en:"Untitled" label QS:Len,"Untitled"
+  description: ''
 ---
 
 ## 中文

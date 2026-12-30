@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅冬景图是理想主义巨幅绘画的生动范例：水墨晕染与勾勒轮廓的笔触形成鲜明对比；岩石轮廓的大胆勾勒
-description_en: 'This wintry vista is a vivid example of idealistic monumental painting: the strong contrasts of ink washes and contouring brush lines; the bold outlining of rock shapes and tree tr'
-note: |-
-  一幅十六世纪的绢本设色立轴：《雪中猎人》——冬景山水。画心 92.4×52.7 厘米，装裱后通幅 195.6×74.9 厘米，记录署名 Yeoseol（源注未展开其名），现藏克利夫兰艺术博物馆，经 John L. Severance 基金入藏，CC0 开放。源注在「岩石轮廓的大胆勾勒」处截断，此处按可见著录概述。
-  
+description_en: 'A sixteenth-century hanging scroll with color on silk: "Hunters in the Snow" - a winter landscape. The center
+  of the painting is 92.4 × 52.7 cm, and the full width after mounting is 195.6 × 74.9 cm. The signature is recorded as Yeoseol
+  (the name is not disclosed in the source note). It is now in the collection of the Cleveland Museum of Art, acquired by
+  the John L. Severance Foundation, and is open to CC0. The source note is cut off at the "bold outline of the rock outline",
+  and the description summary is as follows here.
+
+  Source Note: This winter landscape is a vivid example of idealistic larg'
+note: '一幅十六世纪的绢本设色立轴：《雪中猎人》——冬景山水。画心 92.4×52.7 厘米，装裱后通幅 195.6×74.9 厘米，记录署名 Yeoseol（源注未展开其名），现藏克利夫兰艺术博物馆，经 John L. Severance
+  基金入藏，CC0 开放。源注在「岩石轮廓的大胆勾勒」处截断，此处按可见著录概述。
+
+
   源注著录：这幅冬景图是理想主义巨幅绘画的生动范例——水墨晕染与勾勒轮廓的笔触形成鲜明对比，岩石轮廓的勾勒大胆。雪景山水在东亚绘画传统里是「寒林」「雪山」一路的变体：留白即雪，墨的浓淡决定天与地的远近；晕染画出雾气弥漫的空间，勾勒立出石骨的硬边——一柔一刚，正是此画的技法对位。巨幅立轴的形式提示它悬挂于厅堂，雪景的「冷」在室内反而更醒。
-  
-  看这幅画先找留白：雪在哪里，山在哪里断开；再看岩石的勾勒线——与晕染的柔对比，硬边立在哪几块石头上，那就是「大胆勾勒」的落点。
-note_en: 'This wintry vista is a vivid example of idealistic monumental painting: the strong contrasts of ink washes and contouring brush lines; the bold outlining of rock shapes and tree tr
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  看这幅画先找留白：雪在哪里，山在哪里断开；再看岩石的勾勒线——与晕染的柔对比，硬边立在哪几块石头上，那就是「大胆勾勒」的落点。'
+note_en: 'This wintry vista is a vivid example of idealistic monumental painting: the strong contrasts of ink washes and contouring
+  brush lines; the bold outlining of rock shapes and tree tr
+
+
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1500s，Winter Landscape，Yeoseol，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 650
   height: 1600
   sha256: fb2811402fdbbdfba374af4f77a03cac4d6dd87dd5f99c9f8ee63bd6764ea8fa
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：雪中猎人，Yeoseol
+- 年代/地区：1500s，东亚
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Winter Landscape — Yeoseol'
+- 'Date/region: 1500s — 东亚'
+- 'Medium/source: hanging scroll; ink and s — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1986.45
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《雪中猎人》（Yeoseol，1500s）为东亚序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Winter Landscape (Yeoseol, 1500s) adds a hanging scroll; ink and slight sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink and slight color on silk sample to the 东亚 sequence, dated 1500s, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件绢本设色样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![雪中猎人，绢本设色，1500s](https://pre19century.chenhua.net/paintings/1500s/winter-landscape-1500-f22791e1.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录：这幅冬景图是理想主义巨幅绘画的生动范例——水墨晕染与勾勒轮廓的笔触形成鲜明对比，岩石轮廓的勾勒大胆。雪景山水在东亚绘画传统里是「寒林」「雪山」一路的变体：留白即雪，墨的浓淡决定天与地的远近；晕染画出雾气弥漫的空间，勾勒立出石骨的硬边——一柔一刚，正是此画的技法对位。巨幅立轴的形式提示它悬挂于厅堂，雪景的「冷」在室内反而更醒。
 
 看这幅画先找留白：雪在哪里，山在哪里断开；再看岩石的勾勒线——与晕染的柔对比，硬边立在哪几块石头上，那就是「大胆勾勒」的落点。
+
+## English
+
+A sixteenth-century hanging scroll with color on silk: "Hunters in the Snow" - a winter landscape. The center of the painting is 92.4 × 52.7 cm, and the full width after mounting is 195.6 × 74.9 cm. The signature is recorded as Yeoseol (the name is not disclosed in the source note). It is now in the collection of the Cleveland Museum of Art, acquired by the John L. Severance Foundation, and is open to CC0. The source note is cut off at the "bold outline of the rock outline", and the description summary is as follows here.
+Source Note: This winter landscape is a vivid example of idealistic large-scale painting—the ink wash contrasts sharply with the contouring brushstrokes, and the rocky outlines are boldly outlined. In the East Asian painting tradition, snowy landscapes are variations of "cold forests" and "snowy mountains": white space represents snow, and the shade of ink determines the distance between heaven and earth; sfumato creates a mist-filled space, and outlines the hard edges of stone bones - one soft and one hard, which is the counterpoint of techniques in this painting. The form of the huge vertical axis suggests that it is hung in the hall, and the "coldness" of the snow scene is more awakening indoors.
+When looking at this painting, first look for the blank space: where the snow is, where the mountains are disconnected; then look at the outlines of the rocks - the soft contrast with the smudged colors, and which rocks the hard edges stand on, that is where the "bold outline" comes into play.

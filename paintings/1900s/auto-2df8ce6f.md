@@ -96,12 +96,44 @@ note: '乔治·本杰明·卢克斯约 1900 年的油画，题为《男孩肖像
 
   此件未著录馆藏与尺寸，观看以画面为准。在垃圾箱画派的传统里，卢克斯把肖像画成一种社会记录：男孩的脸不是理想化的美，而是纽约街头一张具体的、未被磨平的脸。这张画因此有了档案价值：一个世纪之交的男孩，被一双画家的眼睛认真看过。'
 description_zh: 本页是一件收录于跨地域图像序列的油画文献《男孩肖像》，作者或署名为George Benjamin Luks，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by George Benjamin Luks, Portrait of a Boy belongs to the visual tradition of transregional
-  contexts and is rendered in oil painting. It can be read as a selected themes image within Ashcan School: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of a Boy (George Benjamin Luks, 1900) serves as a oil painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'George Benjamin Lukes'' circa 1900 oil painting, titled Portrait of a Boy, belongs to the Garbage Can School
+  tradition and is currently undocumented. The image is in the public domain.
+
+  Lukes is a representative figure of American realistic painting. He is famous for his paintings of street figures, bars
+  and slums. He was later classified as a "dustbin school". His portraits are not retouched: the faces are painted roughly,
+  the colors are thick and firm, and the figures carry the stubbornness of a laborer.
+
+  When looking at this type of portrait, first look for the eyes: the characters in Lukes'' p'
+why_here_zh: 《男孩肖像》（George Benjamin Luks，1900）为跨地域序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Boy (George Benjamin Luks, 1900) adds a 油画 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：男孩肖像，George Benjamin Luks
+- 年代/地区：1900，跨地域
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait of a Boy — George Benjamin Luks'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Boy,_by_George_Benjamin_Luks.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件油画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of a Boy, by George Benjamin Luks](https://paint20c.chenhua.net/paintings/1900s/auto-2df8ce6f-c63d1c32.png)
@@ -116,6 +148,7 @@ why_here_en: In the transregional contexts sequence, Portrait of a Boy (George B
 
 ## English
 
-Created around 1900 by George Benjamin Luks, Portrait of a Boy belongs to the visual tradition of transregional contexts and is rendered in oil painting. It can be read as a selected themes image within Ashcan School: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Portrait of a Boy (George Benjamin Luks, 1900) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+George Benjamin Lukes' circa 1900 oil painting, titled Portrait of a Boy, belongs to the Garbage Can School tradition and is currently undocumented. The image is in the public domain.
+Lukes is a representative figure of American realistic painting. He is famous for his paintings of street figures, bars and slums. He was later classified as a "dustbin school". His portraits are not retouched: the faces are painted roughly, the colors are thick and firm, and the figures carry the stubbornness of a laborer.
+When looking at this type of portrait, first look for the eyes: the characters in Lukes' paintings usually look directly at the viewer, with the whites and pupils of the eyes highlighted with thick colors; then look at the background color: the background is mostly dark brown or gray-green, allowing the characters to emerge from the shadows.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. In the tradition of the Dustbin School, Lukes painted the portrait as a social record: the boy's face is not an idealized beauty, but a concrete, unsmoothed face on a New York street. This painting therefore has archival value: a boy at the turn of the century, carefully looked at by a pair of painter's eyes.

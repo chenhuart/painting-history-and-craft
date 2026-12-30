@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Utagawa Hiroshige
+  date_original: '1858'
+  source_year: 1858
+  license: Public domain
+  object_name: Hiroshige, Inume Pass in Kai Province, 1858
+  description: Kai inume tōge (Inume Pass in Kai Province). Ukiyo-e print shows travelers on a mountain pass along a steep
+    canyon and river, with mountains and a view of Mount Fuji in the background. No. 32 in the series Fuji sanjūrokkei (Thirty-six
+    views
 ---
 
 ## 中文

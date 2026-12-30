@@ -80,16 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这里的花鸟题材以工笔手法描绘，呼应了学院派的传统，但将惯常的彩色图像转化为纯粹的单色。
-description_en: The flower-and-bird subjects here are depicted in a meticulous manner, echoing the academic tradition but translating the customarily colored images to plain monochrome.
-note: |-
-  一幅 1347 年的纸本水墨：秋景中的鹌鹑与麻雀。源注著录其画法：花鸟题材以工笔手法描绘，呼应学院派传统，却把惯常的彩色转化为纯粹的单色。画心 114.3×56 厘米，连同轴头通高 267.5×85 厘米，记录署名王淵，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
+description_en: 'An ink on paper from 1347: Quail and sparrows in an autumn landscape. The source note describes his painting
+  method: the flower and bird themes are painted with meticulous techniques, echoing the academic tradition, but transforming
+  the usual colors into pure monochrome. The center of the painting is 114.3×56 cm, and the total height including the axis
+  head is 267.5×85 cm. It is signed by Wang Yuan and is now in the collection of the Cleveland Museum of Art. It was acquired
+  through the bequest of Mrs. A. Dean Perry and is open under CC0.
+
+  The ink painting of flowers and birds is the result of t'
+note: '一幅 1347 年的纸本水墨：秋景中的鹌鹑与麻雀。源注著录其画法：花鸟题材以工笔手法描绘，呼应学院派传统，却把惯常的彩色转化为纯粹的单色。画心 114.3×56 厘米，连同轴头通高 267.5×85 厘米，记录署名王淵，现藏克利夫兰艺术博物馆，经
+  A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
+
   水墨花鸟是宋代院体与文人审美合流的结果：以墨代色，把「随类赋彩」换成「墨分五色」，要求画家把对结构、羽毛质感与季节气氛的全部判断都压进浓淡干湿里。鹌鹑与麻雀都是秋田野鸟，体小、羽纹繁密，正是水墨的试验场。
+
   看这幅画先找墨色最浓的位置——通常在鸟眼与背羽；再看淡墨的留白，那是秋气的来处。单色不是少色，而是把颜色全部换算成了层次。
-  补充：画面为秋景中的鹌鹑与麻雀，纸本水墨的单色花鸟构成主体；观看时先找鸟的位置，再看草木的笔法。
-note_en: 'The flower-and-bird subjects here are depicted in a meticulous manner, echoing the academic tradition but translating the customarily colored images to plain monochrome.
+
+  补充：画面为秋景中的鹌鹑与麻雀，纸本水墨的单色花鸟构成主体；观看时先找鸟的位置，再看草木的笔法。'
+note_en: 'The flower-and-bird subjects here are depicted in a meticulous manner, echoing the academic tradition but translating
+  the customarily colored images to plain monochrome.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1347，Quails and Sparrows in an Autumn Scene，王淵，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +128,37 @@ images:
   width: 1600
   height: 1267
   sha256: 4bf2e721d2208b7c245761d52fed23e9239b0f172fdbceaab05adba6184de683
+story_routes:
+- baroque-global
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：秋景中的鹌鹑和麻雀，王淵
+- 年代/地区：1347，中国
+- 媒介/来源：纸本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Quails and Sparrows in an Autumn Scene — Wang Yuan'
+- 'Date/region: 1347 — 中国'
+- 'Medium/source: hanging scroll, ink on pa — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1997.91
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《秋景中的鹌鹑和麻雀》（王淵，1347）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Quails and Sparrows in an Autumn Scene (Wang Yuan, 1347) adds a hanging scroll, ink on paper sample to the 中国
+  sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll, ink on paper sample to the 中国 sequence, dated 1347, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1347，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![秋景中的鹌鹑和麻雀，纸本水墨，1347](https://pre19century.chenhua.net/paintings/1340s/quails-and-sparrows-in-an-autumn-scene-1347-73b93182.jpg)
@@ -127,3 +169,10 @@ images:
 
 看这幅画先找墨色最浓的位置——通常在鸟眼与背羽；再看淡墨的留白，那是秋气的来处。单色不是少色，而是把颜色全部换算成了层次。
 补充：画面为秋景中的鹌鹑与麻雀，纸本水墨的单色花鸟构成主体；观看时先找鸟的位置，再看草木的笔法。
+
+## English
+
+An ink on paper from 1347: Quail and sparrows in an autumn landscape. The source note describes his painting method: the flower and bird themes are painted with meticulous techniques, echoing the academic tradition, but transforming the usual colors into pure monochrome. The center of the painting is 114.3×56 cm, and the total height including the axis head is 267.5×85 cm. It is signed by Wang Yuan and is now in the collection of the Cleveland Museum of Art. It was acquired through the bequest of Mrs. A. Dean Perry and is open under CC0.
+The ink painting of flowers and birds is the result of the fusion of the Song Dynasty's academic style and the literati's aesthetics: using ink to replace color, replacing "applying colors according to genre" to "ink is divided into five colors", requiring the painter to put all his judgments on structure, feather texture and seasonal atmosphere into shades of dryness and wetness. Quails and sparrows are both autumn field birds. They are small and have densely patterned feathers. They are the testing ground for ink painting.
+When looking at this painting, first look for the spots with the thickest ink - usually at the bird's eyes and back feathers; then look at the white space of light ink, which is where the autumn atmosphere comes from. Monochrome does not mean a lack of color, but converts all colors into levels.
+Supplement: The picture shows quails and sparrows in an autumn landscape. Monochrome flowers and birds in ink on paper form the main body. When viewing, first look for the position of the birds, and then look at the brushwork of the vegetation.

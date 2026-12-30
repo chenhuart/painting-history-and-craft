@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Meister des Codex 167
+  date_original: 2nd half of 10th century
+  source_year: null
+  license: Public domain
+  object_name: 'Isidori libri originum, Szene: Bischof Braulio und Isidor von Sevilla'
+  description: ''
 ---
 
 ## 中文

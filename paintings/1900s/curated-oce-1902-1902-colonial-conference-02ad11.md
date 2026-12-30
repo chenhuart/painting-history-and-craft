@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown photographer
+  date_original: 1902-08
+  source_year: 1902
+  license: Public domain
+  object_name: 1902 Colonial Conference
+  description: 'Delegates attending the 1902 Colonial Conference in London. Front row left-right: Sir Robert Bond (Premier
+    of Newfoundland), Richard Seddon (Prime Minister of New Zealand), Sir Wilfrid Laurier (Prime Minister of Canada), Joseph
+    Chamberlain '
 ---
 
 ## 中文

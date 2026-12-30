@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: Uploaded 19/07/2006; medieval art
+  source_year: 2006
+  license: Public domain
+  object_name: Coronacionvirgenpino
+  description: Perspectiva del cuadro de la Coronación Canónica Pontificia de la Virgen del Pino
 ---
 
 ## 中文

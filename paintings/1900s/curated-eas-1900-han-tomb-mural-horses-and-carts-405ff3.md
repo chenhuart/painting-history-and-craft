@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Han Dynasty artist
+  date_original: 25–220 CE
+  source_year: null
+  license: Public domain
+  object_name: Han Tomb Mural, Horses and Carts
+  description: Carts and horses going out, 137cm x 201 cm, Eastern Han Dynasty, China; one of 57 murals from the Nei Menggu
+    Helingeer (or Holingor) Tomb in Inner Mongolia. Buried at the tomb as a prominent official, landowner, and colonel of
+    the Wuhuan Ar
 ---
 
 ## 中文

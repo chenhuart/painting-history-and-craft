@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Montagu Scott (1835-1909)
+  date_original: 1870 date QS:P571,+1870-00-00T00:00:00Z/9
+  source_year: 1870
+  license: Public domain
+  object_name: A day's picnic on Clark Island, Sydney Harbour
+  description: ''
 ---
 
 ## 中文

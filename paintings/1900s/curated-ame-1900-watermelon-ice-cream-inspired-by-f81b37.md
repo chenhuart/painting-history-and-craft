@@ -141,6 +141,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bex Walton
+  date_original: '2026-07-18 19:34:47'
+  source_year: 2026
+  license: CC BY 4.0
+  object_name: '''Watermelon'' ice cream inspired by Frida Kahlo''s last painting'
+  description: Tate Modern Restaurant
 ---
 
 ## 中文

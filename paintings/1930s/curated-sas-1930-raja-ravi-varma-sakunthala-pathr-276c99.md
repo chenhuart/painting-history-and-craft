@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Raja Ravi Varma
+  date_original: circa 1930 date QS:P571,+1930-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1930
+  license: Public domain
+  object_name: Sakunthala Pathralekhan
+  description: Shakuntala writing a letter to Dushyanta . Shakuntala grows up in the hermitage of Kanva maharishi. While Kanva
+    and the other elders of the hermitage are away on a pilgrimage, Dushyanta, the king of Hastinapura comes hunting in the
+    forest a
 ---
 
 ## 中文

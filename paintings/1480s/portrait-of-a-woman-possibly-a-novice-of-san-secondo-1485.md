@@ -80,17 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 最近，学者们推测，这幅作品实际上描绘的并不是修女，尽管自1543年以来它一直被描述为修女像。
-description_en: Scholars have recently speculated that this work does not actually depict a nun, although it has been described as such since 1543.
-note: |-
-  一幅约 1490 年的木板油画：一位年轻女子的半身像，深色背景前，面容与手被仔细刻画。画心 24×17.5 厘米（含框 30.5×24 厘米），记录署名威尼斯画家 Jacometto Veneziano，现藏克利夫兰艺术博物馆，经 Marlatt 夫妇基金入藏，CC0 开放。
-  
+description_en: 'Oil on wood panel, circa 1490: bust of a young woman, face and hands carefully carved against a dark background.
+  Center 24 × 17.5 cm (with frame 30.5 × 24 cm), signed by the Venetian painter Jacometto Veneziano, now in the collection
+  of the Cleveland Museum of Art, acquired through the Marlatt and Marlatt Foundation, open to CC0.
+
+  The painting''s long-term identity is a mystery: source notes have described it since 1543 as a portrait of a novitiate
+  at the convent of San Secondo, but recent scholars have speculated that it may not depict a nun. Traditionally, this small
+  wooden portrait of a woman'
+note: '一幅约 1490 年的木板油画：一位年轻女子的半身像，深色背景前，面容与手被仔细刻画。画心 24×17.5 厘米（含框 30.5×24 厘米），记录署名威尼斯画家 Jacometto Veneziano，现藏克利夫兰艺术博物馆，经
+  Marlatt 夫妇基金入藏，CC0 开放。
+
+
   此画的长期身份是个悬案：源注著录，自 1543 年以来它一直被描述为圣塞孔多修院见习修女的肖像，但最近学者推测，画中描绘的很可能并非修女。题材传统上，这种小幅木板女性肖像常与修道院奉献或家族纪念相连；画中人的服饰与手势按文艺复兴肖像惯例，承担「说明此人是谁」的功能。
-  
-  Jacometto 是十五世纪威尼斯以肖像与细笔著称的画家。看这幅画先看目光与手：画家用这两处定身份——至于她是不是修女，或许不如她怎样被看见重要——身份存疑，画法不存疑。
-note_en: 'Scholars have recently speculated that this work does not actually depict a nun, although it has been described as such since 1543.
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  Jacometto 是十五世纪威尼斯以肖像与细笔著称的画家。看这幅画先看目光与手：画家用这两处定身份——至于她是不是修女，或许不如她怎样被看见重要——身份存疑，画法不存疑。'
+note_en: 'Scholars have recently speculated that this work does not actually depict a nun, although it has been described
+  as such since 1543.
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: c. 1490，Portrait of a Woman, Possibly a Novice of San Secondo，Jacometto Veneziano，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,36 @@ images:
   width: 1215
   height: 1600
   sha256: d079c00066396501a76e3ba4bcece2d76e267b7859d67be08107750fff99f502
+story_routes:
+- renaissance-world
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：妇女肖像，可能是圣塞孔多的一名见习修女，Jacometto Veneziano
+- 年代/地区：c. 1490，欧洲
+- 媒介/来源：木板油画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Portrait of a Woman, Possibly a Novice of San Seco — Jacometto Veneziano'
+- 'Date/region: c. 1490 — 欧洲'
+- 'Medium/source: oil on wood — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1976.9
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《妇女肖像，可能是圣塞孔多的一名见习修女》（Jacometto Veneziano，c. 1490）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman, Possibly a Novice of San Secondo (Jacometto Veneziano, c. 1490) adds a oil on wood sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1490, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1490，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![妇女肖像，可能是圣塞孔多的一名见习修女，木板油画，c. 1490](https://pre19century.chenhua.net/paintings/1480s/portrait-of-a-woman-possibly-a-novice-of-san-secondo-1485-366a219f.jpg)
@@ -127,3 +167,9 @@ images:
 此画的长期身份是个悬案：源注著录，自 1543 年以来它一直被描述为圣塞孔多修院见习修女的肖像，但最近学者推测，画中描绘的很可能并非修女。题材传统上，这种小幅木板女性肖像常与修道院奉献或家族纪念相连；画中人的服饰与手势按文艺复兴肖像惯例，承担「说明此人是谁」的功能。
 
 Jacometto 是十五世纪威尼斯以肖像与细笔著称的画家。看这幅画先看目光与手：画家用这两处定身份——至于她是不是修女，或许不如她怎样被看见重要——身份存疑，画法不存疑。
+
+## English
+
+Oil on wood panel, circa 1490: bust of a young woman, face and hands carefully carved against a dark background. Center 24 × 17.5 cm (with frame 30.5 × 24 cm), signed by the Venetian painter Jacometto Veneziano, now in the collection of the Cleveland Museum of Art, acquired through the Marlatt and Marlatt Foundation, open to CC0.
+The painting's long-term identity is a mystery: source notes have described it since 1543 as a portrait of a novitiate at the convent of San Secondo, but recent scholars have speculated that it may not depict a nun. Traditionally, this small wooden portrait of a woman is often associated with monastery dedications or family commemorations; the clothes and gestures of the person in the painting follow the conventions of Renaissance portraits and serve the function of "illustrating who this person is."
+Jacometto was a fifteenth-century Venetian painter famous for his portraits and fine brushwork. When looking at this painting, first look at the eyes and hands: the artist uses these two points to determine her identity - whether she is a nun may not be as important as how she is seen - her identity is doubtful, but her painting method is not.

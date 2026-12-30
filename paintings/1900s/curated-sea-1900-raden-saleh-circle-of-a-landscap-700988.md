@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Circle of Raden Saleh
+  date_original: '2026-02-26 04:47:46'
+  source_year: 2026
+  license: Public domain
+  object_name: A landscape in the Dutch East Indies label QS:Len,"A landscape in the Dutch East Indies" label QS:Lid,"Pemandangan
+    di Hindia Belanda"
+  description: ''
 ---
 
 ## 中文

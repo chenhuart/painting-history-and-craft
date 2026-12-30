@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: LarryStevens
+  date_original: '2012-03-15 11:16:09'
+  source_year: 2012
+  license: Public domain
+  object_name: AE Backus
+  description: A picture of a painting that I own by A. E. Backus
 ---
 
 ## 中文

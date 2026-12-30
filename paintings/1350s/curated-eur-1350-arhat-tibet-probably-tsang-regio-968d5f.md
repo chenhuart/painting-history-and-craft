@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: '2009-10-28 09:30:31'
+  source_year: 2009
+  license: Public domain
+  object_name: Arhat. Tibet, probably Tsang region. Mid. 14th century. LACMA
+  description: Arhat. Tibet, probably Tsang region. Mid. 14th century. LACMA
 ---
 
 ## 中文

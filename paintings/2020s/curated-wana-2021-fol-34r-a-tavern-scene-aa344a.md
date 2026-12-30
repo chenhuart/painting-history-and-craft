@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pernille Klemp/Davids Samling (photographer)
+  date_original: '2021-06-28 12:10:37'
+  source_year: 2021
+  license: Public domain
+  object_name: (Fol. 34r) A Tavern Scene
+  description: 'Ottoman Empire; between 1799 and 1817 Each leaf: 32.2 x 20.5 cm Inventory number 8/2018'
 ---
 
 ## 中文

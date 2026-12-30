@@ -92,12 +92,44 @@ note: '弗兰斯·奥尔德 1900 年的油画，题为《静物》，经 Google 
 
   奥尔德1900年的静物把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。在南非艺术史里，这类静物记录了殖民时代日常物的光泽，也记录了本地画家对欧洲静物传统的吸收。'
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的油画文献《静物》，作者或署名为弗兰斯·奥尔德，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Frans Oerder, Still-life uses oil painting to address selected themes
-  imagery in the visual culture of Sub-Saharan Africa. Read it as part of South African Still Life, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Still-life (Frans Oerder, 1900) serves as a oil painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Auld''s 1900 still life arranges objects into a miniature stage; the reflection of the tabletop is seen before
+  the object itself.
+
+  Frans Auld''s 1900 oil painting titled Still Life is in the public domain and is included in the Google Art Project. The
+  objects are arranged into a small stage; the reflection of the tabletop is seen before the objects themselves.
+
+  Auld was an exponent of the early South African oil painting tradition and this still life was painted around 1900. Still
+  life painting was the basic training in studios during the colonial period in South Africa. The combination of fruits,'
+why_here_zh: 《静物》（弗兰斯·奥尔德，1900）为撒哈拉以南非洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Still-life (Frans Oerder, 1900) adds a 油画 sample to the 撒哈拉以南非洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：静物，弗兰斯·奥尔德
+- 年代/地区：1900，撒哈拉以南非洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Still-life — Frans Oerder'
+- 'Date/region: 1900 — 撒哈拉以南非洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1248-icon-triptych-ewostatewos-and-ei-a2ff98
+- walters-ethiopian-diptych-st-george-1420
+- curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265
+purpose_en: Adds a 油画 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件油画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 奥尔德1900年的静物把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。
@@ -112,6 +144,8 @@ why_here_en: In the Sub-Saharan Africa sequence, Still-life (Frans Oerder, 1900)
 
 ## English
 
-Dated around 1900 and attributed to Frans Oerder, Still-life uses oil painting to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of South African Still Life, comparing its composition and surface with related works from the same region and period.
-
-In the Sub-Saharan Africa sequence, Still-life (Frans Oerder, 1900) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Auld's 1900 still life arranges objects into a miniature stage; the reflection of the tabletop is seen before the object itself.
+Frans Auld's 1900 oil painting titled Still Life is in the public domain and is included in the Google Art Project. The objects are arranged into a small stage; the reflection of the tabletop is seen before the objects themselves.
+Auld was an exponent of the early South African oil painting tradition and this still life was painted around 1900. Still life painting was the basic training in studios during the colonial period in South Africa. The combination of fruits, utensils and tablecloths tested the painter's control of light and texture.
+When looking at this painting, first look for reflections: the table top is usually painted brighter than the objects, and the highlights fall on the curved surfaces of the table edge and utensils; then look at the composition: the objects are arranged diagonally, and the background sinks into darkness, leaving the fruits and utensils as the only bright parts.
+Auld's 1900 still life arranges objects into a miniature stage; the reflection of the tabletop is seen before the object itself. In the history of South African art, this type of still life records the luster of everyday objects in the colonial era, and also records the absorption of European still life traditions by local painters.

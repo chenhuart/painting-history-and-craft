@@ -49,15 +49,23 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Wassily_Kandinsky_Composition_VIII.jpg/1280px-Wassily_Kandinsky_Composition_VIII.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Wassily_Kandinsky_Composition_VIII.jpg"
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Wassily_Kandinsky_Composition_VIII.jpg/1280px-Wassily_Kandinsky_Composition_VIII.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Wassily_Kandinsky_Composition_VIII.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
 description_zh: 康定斯基 1923 年的油画，140.3 × 200.7 厘米，古根海姆博物馆藏。圆圈、三角、直线和色块在浅色底上分布，左上一个紫色大圆最重，右上的锐角最响；画面没有透视，只有比例和位置。
-description_en: Kandinsky's 1923 oil, 140.3 × 200.7 cm, Guggenheim Museum. Circles, triangles, lines and colour patches spread across a pale ground; a large purple circle at the upper left carries the most weight, a sharp angle at the upper right makes the loudest sound. There is no perspective, only proportion and position.
+description_en: 'There is no object and it is not like music. Circles, lines, and angles each have their own weight, and whoever
+  touches another changes their meaning; this is a map that uses location to speak.
+
+  Kandinsky''s 1923 oil painting, 140.3 × 200.7 cm, entitled Composition No. 8, Guggenheim Museum, New York, public domain.
+  Circles, triangles, straight lines and color blocks are distributed on a light-colored background. The large purple circle
+  on the upper left is the heaviest, and the sharp angle on the upper right is the loudest. There is no perspective in the
+  picture, only proportion and position.
+
+  Co'
 evidence:
   claim: 1923，Composition 8，瓦西里·康定斯基，古根海姆博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -74,15 +82,45 @@ audit:
   reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  康定斯基 1923 年的油画，140.3 × 200.7 厘米，题为《构成第八号》，纽约古根海姆博物馆藏，属公有领域。圆圈、三角、直线和色块在浅色底上分布，左上一个紫色大圆最重，右上的锐角最响；画面没有透视，只有比例和位置。
-  
+note: '康定斯基 1923 年的油画，140.3 × 200.7 厘米，题为《构成第八号》，纽约古根海姆博物馆藏，属公有领域。圆圈、三角、直线和色块在浅色底上分布，左上一个紫色大圆最重，右上的锐角最响；画面没有透视，只有比例和位置。
+
+
   《构成第八号》作于康定斯基在包豪斯任教的时期。他这时把抽象画成一张关系图：大圆与小三角、直线与色块按力的平衡排布，紫色大圆在左上，锐角在右上，画面没有透视，只有比例和位置。
-  
+
+
   看这张画先找重量：紫色大圆是最大的形状，视线最先被它吸住；再看方向：右上的锐角与左下的圆弧形成对角，力在画面上互相抵住。
-  
-  没有对象，也不像音乐。圆、线、角各自有重量，谁挨着谁，谁就改变意思；这是一张用位置说话的地图。包豪斯的教学强调形状与色彩的“构成”，这张画正是构成主义课堂里最完整的示范之一。
+
+
+  没有对象，也不像音乐。圆、线、角各自有重量，谁挨着谁，谁就改变意思；这是一张用位置说话的地图。包豪斯的教学强调形状与色彩的“构成”，这张画正是构成主义课堂里最完整的示范之一。'
 image_sha256: f8b0b5e565ad8b210d8280e6562dc2a50a81384cde4d69946a0e00601a0e5de9
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：构成第八号，瓦西里·康定斯基
+- 年代/地区：1923 年 7 月，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Composition 8 — Vasily Kandinsky'
+- 'Date/region: 1923 年 7 月 — 欧洲'
+- 'Medium/source: Oil on canvas — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg
+- title: License / rights reference
+  url: https://www.guggenheim.org/artwork/1924
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+why_here_zh: 《构成第八号》（瓦西里·康定斯基，1923 年 7 月）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Composition 8 (Vasily Kandinsky, 1923 年 7 月) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1923 年 7 月, for comparison with related works across periods.
+record_class: painting
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 没有对象，也不像音乐。圆、线、角各自有重量，谁挨着谁，谁就改变意思；这是一张用位置说话的地图。
@@ -94,3 +132,11 @@ image_sha256: f8b0b5e565ad8b210d8280e6562dc2a50a81384cde4d69946a0e00601a0e5de9
 看这张画先找重量：紫色大圆是最大的形状，视线最先被它吸住；再看方向：右上的锐角与左下的圆弧形成对角，力在画面上互相抵住。
 
 没有对象，也不像音乐。圆、线、角各自有重量，谁挨着谁，谁就改变意思；这是一张用位置说话的地图。包豪斯的教学强调形状与色彩的“构成”，这张画正是构成主义课堂里最完整的示范之一。
+
+## English
+
+There is no object and it is not like music. Circles, lines, and angles each have their own weight, and whoever touches another changes their meaning; this is a map that uses location to speak.
+Kandinsky's 1923 oil painting, 140.3 × 200.7 cm, entitled Composition No. 8, Guggenheim Museum, New York, public domain. Circles, triangles, straight lines and color blocks are distributed on a light-colored background. The large purple circle on the upper left is the heaviest, and the sharp angle on the upper right is the loudest. There is no perspective in the picture, only proportion and position.
+Composition No. 8 was composed while Kandinsky was teaching at the Bauhaus. At this time, he drew abstraction into a relationship diagram: large circles and small triangles, straight lines and color blocks are arranged in a balanced manner. The large purple circle is on the upper left and the acute angle is on the upper right. There is no perspective in the picture, only proportion and position.
+When looking at this painting, first look for the weight: the big purple circle is the largest shape, and the eye is attracted to it first; then look at the direction: the acute angle on the upper right and the arc on the lower left form a diagonal, and the forces resist each other on the painting.
+There is no object and it is not like music. Circles, lines, and angles each have their own weight, and whoever touches another changes their meaning; this is a map that uses location to speak. Bauhaus teaching emphasized the "composition" of shapes and colors, and this painting is one of the most complete demonstrations in the constructivist classroom.

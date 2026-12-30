@@ -97,13 +97,45 @@ note: '维尔赫尔姆·阿内森约 1900 年的油画，原题 Dampskibet Annam
 
   此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，汽船题材记录了 19 世纪末水运的现代化：帆被烟取代，河道成为殖民贸易的动脉。安南号是这条河上法国的蒸汽船，画面因此也是殖民水路的图像档案。'
 description_zh: 本页是一件收录于东南亚图像序列的油画文献《湄公河上的“安南号”》，作者或署名为Vilhelm Arnesen，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Vilhelm Arnesen, The Steamer Annam on the Mekong near Saigon belongs to the visual
-  tradition of Southeast Asia and is rendered in oil painting. It can be read as a landscape image within Marine painting:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东南亚序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) serves as
-  a oil painting example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'Vilhelm Arnesen''s circa 1900 oil painting, originally titled Dampskibet Annam på Mekongfloden ved Saigon
+  (Steamboat Annam on the Mekong River in Saigon), belongs to the maritime painting tradition and is currently unrecorded.
+  The image is in the public domain.
+
+  Arnesen is a Danish marine painter whose works focus on ports, steamships and tropical waters. Around 1900, Saigon on the
+  Mekong River was the hub of French colonial trade. Steamboats were the most modern presence on the river and a common subject
+  for painters documenting waterways in the colonial era.
+
+  When looking at this type of harbor'
+why_here_zh: 《湄公河上的“安南号”》（Vilhelm Arnesen，1900）为东南亚序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) adds a 油画 sample to the 东南亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：湄公河上的“安南号”，Vilhelm Arnesen
+- 年代/地区：1900，东南亚
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Steamer Annam on the Mekong near Saigon — Vilhelm Arnesen'
+- 'Date/region: 1900 — 东南亚'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vilhelm_Arnesen_-_Dampskibet_Annam_p%C3%A5_Mekongfloden_ved_Saigon_-_1900.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- angkor-wat-relief-1150ce
+- curated-sea-1802-johann-moritz-rugendas-1802-1858-b59e7f
+- curated-sea-1803-edward-walsh-queenstown-upper-ca-74a47e
+purpose_en: Adds a 油画 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件油画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png)
@@ -118,6 +150,7 @@ why_here_en: In the Southeast Asia sequence, The Steamer Annam on the Mekong nea
 
 ## English
 
-Created around 1900 by Vilhelm Arnesen, The Steamer Annam on the Mekong near Saigon belongs to the visual tradition of Southeast Asia and is rendered in oil painting. It can be read as a landscape image within Marine painting: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Vilhelm Arnesen's circa 1900 oil painting, originally titled Dampskibet Annam på Mekongfloden ved Saigon (Steamboat Annam on the Mekong River in Saigon), belongs to the maritime painting tradition and is currently unrecorded. The image is in the public domain.
+Arnesen is a Danish marine painter whose works focus on ports, steamships and tropical waters. Around 1900, Saigon on the Mekong River was the hub of French colonial trade. Steamboats were the most modern presence on the river and a common subject for painters documenting waterways in the colonial era.
+When looking at this type of harbor painting, first look for the ship: the steamboat's chimney and mast are the tallest vertical lines in the painting, and the hull casts a reflection on the water; then look at the shore: Saigon's riverbanks usually have docks, houses and tree shadows, and the tropical sky light suppresses the distant view into a layer of blue-grey.
+The collection and size of this piece are not recorded, please refer to the picture for viewing. In the tradition of marine painting, steamboat subjects record the modernization of water transport at the end of the 19th century: sails were replaced by smoke, and riverways became the arteries of colonial trade. The Annan was a French steamship on the river, and the image is therefore an image archive of the colonial waterway.

@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: df96d5a3a5947f5824ae31e80323638e8e705cdf34941582d41f01c62c08b897
 image_processing: long-edge-1600-q82
 image_alt_zh: 女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560
-image_alt_en: 'The handmaiden again pleads for the death of the prince, from a Tuti-nama (Tales of a Parrot): Eighth Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The handmaiden again pleads for the death of the prince, from a Tuti-nama (Tales of a Parrot): Eighth Night,
+  gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +81,30 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。
-description_en: This early Mughal court scene is the last of the series in which the handmaiden lies about how the prince raped her, and she threatens to burn herself to death if he is not execute
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.1×10.3 厘米，整页 20.3×14 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.1 x 10.3 cm, full page 20.3
+  x 14 cm. Attribution to Lalu, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum
+  of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+
+  Source Note: This final painting in the series depicts an early Mughal court scene, in which the maid lies that the prince
+  raped her and threatens to burn herself to death if the prince does not marry her. Palace scenes and character postures
+  are the basic skills of Mughal miniature painting - the lies and threats'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.1×10.3 厘米，整页 20.3×14 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
+  捐赠入藏，以 CC0 开放。
+
+
   源注著录：这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。宫廷场景与人物姿态是莫卧儿细密画的基本功——第八夜的谎言与威胁在画面里由手势与视线承担。
-  
+
+
   看这页先找人物之间的距离与朝向：告状者的手势指向谁，听者的身体偏向谁——宫廷戏的张力全在位置关系里。
-  
-  侍女以自焚相逼的指控是第八夜最险恶的转折：谎言与威胁同场，画面里的宫廷等级感由此成立——跪告者、听审者与旁观者各就其位。莫卧儿早期宫廷场景的细节，让这则寓言有了可核对的制度背景。
-note_en: 'This early Mughal court scene is the last of the series in which the handmaiden lies about how the prince raped her, and she threatens to burn herself to death if he is not execute
 
 
-  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely record a face; it stages how a person is to be seen.'
+  侍女以自焚相逼的指控是第八夜最险恶的转折：谎言与威胁同场，画面里的宫廷等级感由此成立——跪告者、听审者与旁观者各就其位。莫卧儿早期宫廷场景的细节，让这则寓言有了可核对的制度背景。'
+note_en: 'This early Mughal court scene is the last of the series in which the handmaiden lies about how the prince raped
+  her, and she threatens to burn herself to death if he is not execute
+
+
+  The figure is placed in a readable pose: dress, gesture and gaze together declare an identity. A portrait does not merely
+  record a face; it stages how a person is to be seen.'
 evidence:
   claim: 'c. 1560，The handmaiden again pleads for the death of the prince, from a Tuti-nama (Tales of a Parrot): Eighth Night，Lalu，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -110,6 +122,37 @@ audit:
   reason: 开放数据公版图像；题名、年代、材质、馆藏逐项核对；不代替馆藏研究
   checks_passed: 6
   checks_applicable: 6
+story_routes:
+- myth-epic-fable
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜，Lalu
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The handmaiden again pleads for the death of the p — Lalu'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.71.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜》（Lalu，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The handmaiden again pleads for the death of the prince, from a Tuti-n (Lalu, c. 1560) adds a gum tempera, ink,
+  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-handmaiden-again-pleads-for-the-death-of-the-prince-from-a-1555-82d18645.jpg)
@@ -121,3 +164,10 @@ audit:
 看这页先找人物之间的距离与朝向：告状者的手势指向谁，听者的身体偏向谁——宫廷戏的张力全在位置关系里。
 
 侍女以自焚相逼的指控是第八夜最险恶的转折：谎言与威胁同场，画面里的宫廷等级感由此成立——跪告者、听审者与旁观者各就其位。莫卧儿早期宫廷场景的细节，让这则寓言有了可核对的制度背景。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.1 x 10.3 cm, full page 20.3 x 14 cm. Attribution to Lalu, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+Source Note: This final painting in the series depicts an early Mughal court scene, in which the maid lies that the prince raped her and threatens to burn herself to death if the prince does not marry her. Palace scenes and character postures are the basic skills of Mughal miniature painting - the lies and threats of the Eighth Night are borne by gestures and sight in the painting.
+When reading this page, first look for the distance and orientation between the characters: whom the complainer's gesture points to, and who the listener's body leans towards - the tension of the palace drama is all in the positional relationship.
+The accusation that the maid committed self-immolation is the most sinister turn of Night Eight: lies and threats are present together, and the sense of palace hierarchy in the picture is thus established - the kneelers, the listeners and the bystanders all take their places. Details of early Mughal court scenes give the fable a verifiable institutional context.

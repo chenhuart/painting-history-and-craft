@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pedro Américo
+  date_original: '1867'
+  source_year: 1867
+  license: Public domain
+  object_name: 'Portuguese: São Jerônimo São Jerônimo title QS:P1476,pt:"São Jerônimo " label QS:Lpt,"São Jerônimo " label
+    QS:Len,"São Jerônimo" label QS:Lpt-br,"São Jerônimo"'
+  description: ''
 ---
 
 ## 中文

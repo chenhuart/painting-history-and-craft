@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anonymous Unknown author
+  date_original: CIRCA A.D. 138-192
+  source_year: null
+  license: Public domain
+  object_name: Fayum mummy portrait (Sotheby's)
+  description: AN ENCAUSTIC MUMMY PORTRAIT OF A MAN, ANTONINE , CIRCA A.D. 138-192 painted on wood, his head turned to his
+    right, and wearing a white chiton and himation draped high over the nape of the neck, his face with long beard and moustache,
+    full l
 ---
 
 ## 中文

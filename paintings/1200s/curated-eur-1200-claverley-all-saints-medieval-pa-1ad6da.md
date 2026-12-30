@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sjwells53
+  date_original: '2011-07-11'
+  source_year: 2011
+  license: CC BY-SA 3.0
+  object_name: Claverley All Saints medieval paintings 01
+  description: 13th century paintings, thought to represent the Golden Legend, above the nave of All Saints Church, Claverley,
+    Shropshire, England.
 ---
 
 ## 中文

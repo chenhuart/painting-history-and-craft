@@ -71,7 +71,8 @@ image_repo: pre19century
 image_original_sha256: 7acf8857280815f52dfd2d4ba88aa746f2940dc0664cc1ee96f02bc5e95782b7
 image_processing: long-edge-1600-q82
 image_alt_zh: 姑苏台十二景·云岩千顷，纸本设色，after 1490
-image_alt_en: The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou, Album leaf; ink on paper or ink and slight color on paper, after 1490
+image_alt_en: The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou, Album leaf; ink on paper or ink and slight
+  color on paper, after 1490
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,17 +81,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: Views of Tiger Hill depicts a historic site a few miles northwest of Suzhou.
-note: |-
-  一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「云岩千顷」一景。画心 30.8×42.2 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0 开放。
-  
+description_en: 'An album with colors on paper from around 1490: a scene of "Thousands of Areas of Clouds and Rocks" from
+  "Twelve Scenes of Gusu Terrace". The center of the painting is 30.8 × 42.2 cm (with frame 36.5 × 49.9 cm), signed by Shen
+  Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to
+  CC0.
+
+  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Thousands of hectares" refers
+  to the vastness of water or fields, while "yunyan" refers to the mountains of Yunyan Temple and Huqiu. This opening takes
+  th'
+note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「云岩千顷」一景。画心 30.8×42.2 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0
+  开放。
+
+
   源注著录：《虎丘图》描绘的是苏州西北数英里处的一处历史遗迹。「千顷」言水或田的辽阔，「云岩」则回指云岩寺与虎丘的山势——此开当以平远的云水、阡陌为主角，是组册中气象最开阔的一开：山退为背景，云气与水位占据幅面主体。组册十二景中安排这样一开「放」的景，与前面的「剑池」「绝壑」形成收与放的节奏。
-  
-  看这开先分清云、水、田三层：它们的墨色浓度各差一档；再找云脚与山根的接缝——那里的浓淡过渡，就是「千顷」之所以成立的地方；这一开的要诀是「放」，墨色放淡，云水放平，气象反而最大。
+
+
+  看这开先分清云、水、田三层：它们的墨色浓度各差一档；再找云脚与山根的接缝——那里的浓淡过渡，就是「千顷」之所以成立的地方；这一开的要诀是「放」，墨色放淡，云水放平，气象反而最大。'
 note_en: 'Views of Tiger Hill depicts a historic site a few miles northwest of Suzhou.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: after 1490，The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou，沈周，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +129,37 @@ images:
   width: 1600
   height: 1163
   sha256: 76ececf86d90664dcca2f0041c9b1678e686572f9c008770b5739fd0d8c627cb
+story_routes:
+- mountains-landscape
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：姑苏台十二景·云岩千顷，沈周
+- 年代/地区：after 1490，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The Thousand Acres of Clouds, from Twelve Views of — Shen Zhou'
+- 'Date/region: after 1490 — 中国'
+- 'Medium/source: Album leaf; ink on paper  — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1964.371.9
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《姑苏台十二景·云岩千顷》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf;
+  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
+  for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![姑苏台十二景·云岩千顷，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-thousand-acres-of-clouds-from-twelve-views-of-tiger-hill-s-1491-c1257a8b.jpg)
@@ -127,3 +169,9 @@ images:
 源注著录：《虎丘图》描绘的是苏州西北数英里处的一处历史遗迹。「千顷」言水或田的辽阔，「云岩」则回指云岩寺与虎丘的山势——此开当以平远的云水、阡陌为主角，是组册中气象最开阔的一开：山退为背景，云气与水位占据幅面主体。组册十二景中安排这样一开「放」的景，与前面的「剑池」「绝壑」形成收与放的节奏。
 
 看这开先分清云、水、田三层：它们的墨色浓度各差一档；再找云脚与山根的接缝——那里的浓淡过渡，就是「千顷」之所以成立的地方；这一开的要诀是「放」，墨色放淡，云水放平，气象反而最大。
+
+## English
+
+An album with colors on paper from around 1490: a scene of "Thousands of Areas of Clouds and Rocks" from "Twelve Scenes of Gusu Terrace". The center of the painting is 30.8 × 42.2 cm (with frame 36.5 × 49.9 cm), signed by Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to CC0.
+Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Thousands of hectares" refers to the vastness of water or fields, while "yunyan" refers to the mountains of Yunyan Temple and Huqiu. This opening takes the distant clouds, water and roads as the protagonists, and is the most open opening in the album: the mountains recede as the background, and the clouds and water levels occupy the main body of the page. Among the twelve scenes in the album, such an opening and "opening" scene is arranged to form a rhythm of closing and opening with the "Sword Pond" and "Jue Gu" in the front.
+Looking at this opening, first distinguish the three layers of clouds, water and fields: their ink density is one notch different; then look for the joint between the cloud foot and the mountain root - the transition between shades there is where the "thousand hectares" is established; the key to this opening is "release", the ink color is lighter, the clouds and water are flat, and the atmosphere is the largest.

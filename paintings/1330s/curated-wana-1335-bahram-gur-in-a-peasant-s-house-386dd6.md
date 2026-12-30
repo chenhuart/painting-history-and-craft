@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: circa 1335 date QS:P571,+1335-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1335
+  license: Public domain
+  object_name: Bahram Gur in a peasant's house
+  description: Bahram Gur in a peasant's house, Folio from the Great Mongol Shahnama. 40 x 28.6 cm. Tabriz, c. 1335. McGill
+    University Library Ms. Persian 6 "Although the initial use of images of royal power in manuscript illustration appears
+    to have been
 ---
 
 ## 中文

@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: unknown artist, 16th century C.E.
+  date_original: 16th century C.E.
+  source_year: null
+  license: Public domain
+  object_name: A Youthful Musician, Persia, Safavid, Isfahan or Khurasan, late 16th century
+  description: A Youthful Musician, Persia, Safavid, Isfahan or Khurasan, late 16th century Watercolour and gouache on paper
+    Gouache heightened with gold on paper, depicting a youth playing a stringed instrument facing right, a blue tunic over
+    his short g
 ---
 
 ## 中文

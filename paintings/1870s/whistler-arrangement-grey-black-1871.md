@@ -85,12 +85,43 @@ note: '一幅1871年的布面油画：《灰与黑的协奏曲：画家母亲肖
 
   看这幅画先读标题：协奏曲意味着音乐而非叙述，人物只是色调的乐器；再看母亲搭在扶手上的手与膝上的书——那两块灰白的色块，就是整支灰与黑曲子的两个主音，门外的街道是低音部。'
 description_zh: 本页是一件收录于北美图像序列的油画（布面）文献《灰与黑的协奏曲：画家母亲肖像》，作者或署名为詹姆斯·麦克尼尔·惠斯勒，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '灰与黑的协奏曲：画家母亲肖像 by the attributed maker (c. 1871) is a painting work in the Aestheticism tradition of North
-  America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件油画（布面）样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 灰与黑的协奏曲：画家母亲肖像 (the attributed maker, 1871) serves as a painting example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1871: "Concerto in Gray and Black: Portrait of the Painter''s Mother" - the
+  mother is sitting in a gray-toned interior, with white curtains hanging behind her and an open door revealing the street.
+  The record is signed by James McNeill Whistler (1834–1903) - a British painter living in the United States, famous for his
+  nocturnes and concerto-style compositions - now in the Musée d''Orsay, Paris, the painting is 144.3 × 162.4 cm, public domain.
+
+  Whistler titled this painting "Concerto of Gray and Black": the portrait is treated as a composition of tones rather than
+  a'
+why_here_zh: 《灰与黑的协奏曲：画家母亲肖像》（詹姆斯·麦克尼尔·惠斯勒，1871）为北美序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 灰与黑的协奏曲：画家母亲肖像 (詹姆斯·麦克尼尔·惠斯勒, 1871) adds a 油画（布面） sample to the 北美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：灰与黑的协奏曲：画家母亲肖像，詹姆斯·麦克尼尔·惠斯勒
+- 年代/地区：1871，北美
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 灰与黑的协奏曲：画家母亲肖像 — 詹姆斯·麦克尼尔·惠斯勒'
+- 'Date/region: 1871 — 北美'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+purpose_en: Adds a 油画（布面） sample to the 北美 sequence, dated 1871, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件油画（布面）样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《灰与黑的协奏曲：画家母亲肖像》](https://paint19c.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the North America sequence, 灰与黑的协奏曲：画家母亲
 
 ## English
 
-灰与黑的协奏曲：画家母亲肖像 by the attributed maker (c. 1871) is a painting work in the Aestheticism tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, 灰与黑的协奏曲：画家母亲肖像 (the attributed maker, 1871) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1871: "Concerto in Gray and Black: Portrait of the Painter's Mother" - the mother is sitting in a gray-toned interior, with white curtains hanging behind her and an open door revealing the street. The record is signed by James McNeill Whistler (1834–1903) - a British painter living in the United States, famous for his nocturnes and concerto-style compositions - now in the Musée d'Orsay, Paris, the painting is 144.3 × 162.4 cm, public domain.
+Whistler titled this painting "Concerto of Gray and Black": the portrait is treated as a composition of tones rather than a description - the mother's chair, curtains and door form three vertical sections, and the gray tones are arranged like music. This painting received a lukewarm response from the audience when it was exhibited in London. It was not until the 1878 Paris International Exhibition that it was praised by the French Symbolists as a model of tonal painting, which in turn influenced the next generation of France.
+When looking at this painting, first read the title: Concerto means music rather than narrative, and the characters are just musical instruments; then look at the mother’s hands on the armrest and the book on her lap - the two gray and white blocks are the two tones of the entire gray and black piece, and the street outside the door is the bass part.

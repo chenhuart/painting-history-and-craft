@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jogesh Chandra Seal (1895-1926)
+  date_original: 1919 date QS:P571,+1919-00-00T00:00:00Z/9
+  source_year: 1919
+  license: Public domain
+  object_name: Untitled (Disappointed)
+  description: 'Untitled (Disappointed) Signed in English (lower right) Code : SEALJC01 An early artist of the Bengal School,
+    Jogesh Chander Seal today is known mostly for his oil paintings Disappointed (1919) and Lady Lighting a Diya (1921) that
+    appeared '
 ---
 
 ## 中文

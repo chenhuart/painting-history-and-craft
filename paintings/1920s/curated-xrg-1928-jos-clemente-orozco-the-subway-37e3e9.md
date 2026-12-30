@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: José Clemente Orozco
+  date_original: '1928'
+  source_year: 1928
+  license: Public domain
+  object_name: The Subway title QS:P1476,en:"The Subway " label QS:Len,"The Subway " label QS:Lfi,"Metro"
+  description: ''
 ---
 
 ## 中文

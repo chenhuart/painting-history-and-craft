@@ -80,16 +80,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《清泉乔木图》，1326 年。李士行（中国，1283–1328）。
-description_en: Old Trees by a Cool Spring (清泉喬木圖), 1326. Li Shixing (Chinese, 1283–1328).
-note: |-
-  一幅 1326 年的绢本水墨：清泉之畔古树独立。源注著录为《清泉乔木图》，作者李士行（1283–1328）——元代前期以山水名世、与赵孟頫过从密切的画家——作品现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，画心 165.7×108.6 厘米，连同轴头通高 280.5×117.5 厘米，以 CC0 开放。
+description_en: 'An ink on silk from 1326: an ancient tree standing alone by a clear spring. The source notes record it as
+  "Clear Spring Trees" by Li Shixing (1283–1328) - a painter famous for his landscapes in the early Yuan Dynasty and close
+  to Zhao Mengfu. The work is now in the Cleveland Museum of Art. It was acquired through the J. H. Wade Fund. The center
+  of the painting is 165.7 × 108.6 cm, and the height with the axis head is 280.5 × 117.5 cm. It is open to the public as
+  CC0.
+
+  Both clear springs and trees are traditional personified themes: the spring means "source of confusion", and the wood means
+  "tre'
+note: '一幅 1326 年的绢本水墨：清泉之畔古树独立。源注著录为《清泉乔木图》，作者李士行（1283–1328）——元代前期以山水名世、与赵孟頫过从密切的画家——作品现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，画心
+  165.7×108.6 厘米，连同轴头通高 280.5×117.5 厘米，以 CC0 开放。
+
   清泉与乔木都是传统里的人格化题材：泉取「源泉混混」之意，木取「乔木世臣」之典——把两者画在一起，等于把士大夫的出处志向挂在中堂。李士行的山水承赵孟頫一脉的古意取向；水墨在绢上渗化比在纸上更缓，墨色因此多一层含蓄的灰度。
+
   看这幅画先看树干与泉水的黑白关系：树实泉虚，一浓一淡，画面靠这组对立站稳。再看轴头装裱——通高近三米，这是一件中堂级的大幅。
-  补充：画面为清泉乔木图，绢本水墨的古树与清泉构成主体；观看时先找古树的位置，再看泉的走向。
+
+  补充：画面为清泉乔木图，绢本水墨的古树与清泉构成主体；观看时先找古树的位置，再看泉的走向。'
 note_en: 'Old Trees by a Cool Spring (清泉喬木圖), 1326. Li Shixing (Chinese, 1283–1328).
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1326，Old Trees by a Cool Spring，李士行，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +128,37 @@ images:
   width: 1600
   height: 1234
   sha256: 37e0189d256576bf8d5d65750ea795f90ef50f67c596b7c0c2c7bc7110a6ffa9
+story_routes:
+- city-architecture
+technique_tags:
+- ink_wash
+key_facts_zh:
+- 题名/署名：清泉旁的古树，李士行
+- 年代/地区：1326，中国
+- 媒介/来源：绢本水墨，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Old Trees by a Cool Spring — Li Shixing'
+- 'Date/region: 1326 — 中国'
+- 'Medium/source: hanging scroll; ink on si — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1970.41
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《清泉旁的古树》（李士行，1326）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Old Trees by a Cool Spring (Li Shixing, 1326) adds a hanging scroll; ink on silk sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink on silk sample to the 中国 sequence, dated 1326, for comparison with related works across
+  periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1326，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![清泉旁的古树，绢本水墨，1326](https://pre19century.chenhua.net/paintings/1320s/old-trees-by-a-cool-spring-1326-aa45a4dc.jpg)
@@ -127,3 +169,10 @@ images:
 
 看这幅画先看树干与泉水的黑白关系：树实泉虚，一浓一淡，画面靠这组对立站稳。再看轴头装裱——通高近三米，这是一件中堂级的大幅。
 补充：画面为清泉乔木图，绢本水墨的古树与清泉构成主体；观看时先找古树的位置，再看泉的走向。
+
+## English
+
+An ink on silk from 1326: an ancient tree standing alone by a clear spring. The source notes record it as "Clear Spring Trees" by Li Shixing (1283–1328) - a painter famous for his landscapes in the early Yuan Dynasty and close to Zhao Mengfu. The work is now in the Cleveland Museum of Art. It was acquired through the J. H. Wade Fund. The center of the painting is 165.7 × 108.6 cm, and the height with the axis head is 280.5 × 117.5 cm. It is open to the public as CC0.
+Both clear springs and trees are traditional personified themes: the spring means "source of confusion", and the wood means "trees and ministers" - painting the two together is equivalent to hanging the origin and aspirations of the scholar-bureaucrats in the central hall. Li Shixing's landscapes inherit the ancient artistic orientation of Zhao Mengfu; ink penetrates more slowly on silk than on paper, giving the ink an extra layer of subtle gray.
+When looking at this painting, first look at the black and white relationship between the tree trunk and the spring water: the tree is solid and the spring is empty, one is thick and the other is light. The painting relies on this set of opposites to stand firm. Let's look at the mounting of the axis head - it is nearly three meters high. This is a large piece of nave-level work.
+Supplement: The picture is a picture of clear springs and trees, with ancient trees and clear springs composed of ink on silk. When viewing, first look for the location of the ancient trees, and then look at the direction of the springs.

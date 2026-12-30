@@ -80,17 +80,26 @@ attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 一位渔夫身穿草编雨披，头戴宽檐帽，坐在小船上。
-description_en: Clad in a straw rain poncho and wide-brimmed hat, a fisherman is seated in a small boat.
-note: |-
-  一幅十七世纪初的绢本设色立轴：水上渔事，画幅窄长，通高 122.2 厘米、宽仅 42.9 厘米。记录署名 Yi Bul-hae，年代标为 1600 年代，馆藏分类将之归入桃山时代绘画一路，现藏克利夫兰艺术博物馆，由 George Gund III 捐赠，以 CC0 开放。
-  
+description_en: 'A vertical scroll with color on silk from the early 17th century: Fishing on the Water. The painting is narrow
+  and long, with a total height of 122.2 cm and a width of only 42.9 cm. The record is signed Yi Bul-hae and dated to the
+  1600s. The collection classification places it in the Momoyama period paintings. It is now in the Cleveland Museum of Art.
+  It was donated by George Gund III and is open under CC0.
+
+  The original description leaves only one character record: a fisherman wearing a straw poncho and a wide-brimmed hat, sitting
+  on a small boat. This is almost the most enduring set of fixtur'
+note: '一幅十七世纪初的绢本设色立轴：水上渔事，画幅窄长，通高 122.2 厘米、宽仅 42.9 厘米。记录署名 Yi Bul-hae，年代标为 1600 年代，馆藏分类将之归入桃山时代绘画一路，现藏克利夫兰艺术博物馆，由 George
+  Gund III 捐赠，以 CC0 开放。
+
+
   源著录只留了一句人物记录：一位渔夫身穿草编雨披、头戴宽檐帽，坐在小船上。这几乎是东亚山水中最持久的一组固定件——箬笠、草衣、一叶扁舟，自唐宋的渔父图以下代代相传，渔夫往往不是劳动记录，而是隐逸的符号：把船放在水上，就是把自己从岸上的秩序里挪出去。窄长的立轴又加一层考验，高度被拉高，水面必须留白，船才显得小。
-  
-  看这幅画先量比例：人与船在整幅里占多小？留白越多，水与天就越宽——这类画的空间不是画出来的，是空出来的。
+
+
+  看这幅画先量比例：人与船在整幅里占多小？留白越多，水与天就越宽——这类画的空间不是画出来的，是空出来的。'
 note_en: 'Clad in a straw rain poncho and wide-brimmed hat, a fisherman is seated in a small boat.
 
 
-  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant peaks, and the landscape becomes a space one can enter.'
+  Nature is not a backdrop here but the armature of the picture. The eye follows paths, pauses between foreground and distant
+  peaks, and the landscape becomes a space one can enter.'
 evidence:
   claim: 1600s，Landscape with Fishermen，Yi Bul-hae，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +127,37 @@ images:
   width: 1208
   height: 1600
   sha256: 2cb87aa60047d713ebfac668061daf5249d8122137a6047b057452ca6128cd89
+story_routes:
+- city-streets
+technique_tags:
+- silk_painting
+key_facts_zh:
+- 题名/署名：渔夫风景，Yi Bul-hae
+- 年代/地区：1600s，东亚
+- 媒介/来源：绢本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Landscape with Fishermen — Yi Bul-hae'
+- 'Date/region: 1600s — 东亚'
+- 'Medium/source: hanging scroll; ink and s — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2015.516
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-eas-1000-travelers-among-mountains-and-st-a94178
+- curated-eas-1000-work-1853a2
+- curated-eas-1000-xsxlt-fankuan-0ca2d4
+why_here_zh: 《渔夫风景》（Yi Bul-hae，1600s）为东亚序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Landscape with Fishermen (Yi Bul-hae, 1600s) adds a hanging scroll; ink and slight sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+purpose_en: Adds a hanging scroll; ink and slight color on silk sample to the 东亚 sequence, dated 1600s, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件绢本设色样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![渔夫风景，绢本设色，1600s](https://pre19century.chenhua.net/paintings/1600s/landscape-with-fishermen-1600-606e20a2.jpg)
@@ -127,3 +167,9 @@ images:
 源著录只留了一句人物记录：一位渔夫身穿草编雨披、头戴宽檐帽，坐在小船上。这几乎是东亚山水中最持久的一组固定件——箬笠、草衣、一叶扁舟，自唐宋的渔父图以下代代相传，渔夫往往不是劳动记录，而是隐逸的符号：把船放在水上，就是把自己从岸上的秩序里挪出去。窄长的立轴又加一层考验，高度被拉高，水面必须留白，船才显得小。
 
 看这幅画先量比例：人与船在整幅里占多小？留白越多，水与天就越宽——这类画的空间不是画出来的，是空出来的。
+
+## English
+
+A vertical scroll with color on silk from the early 17th century: Fishing on the Water. The painting is narrow and long, with a total height of 122.2 cm and a width of only 42.9 cm. The record is signed Yi Bul-hae and dated to the 1600s. The collection classification places it in the Momoyama period paintings. It is now in the Cleveland Museum of Art. It was donated by George Gund III and is open under CC0.
+The original description leaves only one character record: a fisherman wearing a straw poncho and a wide-brimmed hat, sitting on a small boat. This is almost the most enduring set of fixtures in East Asian landscapes - bamboo hats, straw clothes, and a flat boat. It has been passed down from generation to generation since the fisherman's picture in the Tang and Song Dynasties. Fishermen are often not records of labor, but symbols of seclusion: putting the boat on the water means removing yourself from the order on the shore. The long and narrow vertical shaft adds another layer of challenge. The height is increased and the water surface must be left blank to make the boat appear small.
+When looking at this painting, first measure the proportions: How small do the people and the boat occupy in the entire painting? The more white space there is, the wider the water and sky are - the space in this type of painting is not drawn, but empty.

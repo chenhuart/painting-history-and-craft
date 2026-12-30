@@ -153,6 +153,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Aga Khan Museum
+  date_original: between 1573 and 1574 date QS:P,+1573-00-00T00:00:00Z/8,P1319,+1573-00-00T00:00:00Z/9,P1326,+1574-00-00T00:00:00Z/9
+  source_year: 1573
+  license: Public domain
+  object_name: In the Palace of the ‘Abbasid Caliph. Folio from a manuscript of Nigaristan, Iran, probably Shiraz, dated 1573-74
+  description: 'In the Palace of the ‘Abbasid Caliph, Folio from a manuscript of Nigaristan Accession Number:AKM272.f37v Creator:Author:
+    Ahmad b. Muhammad Ghaffari, Persian, died 1567 Scribe: Ahmad al-Shirazi Place:Iran, Shiraz (probably) Dimensions: 38.7 '
 ---
 
 ## 中文

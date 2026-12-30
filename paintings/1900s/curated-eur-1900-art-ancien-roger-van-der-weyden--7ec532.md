@@ -151,6 +151,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Van der Weyden, Rogier (Flemish painter, draughtsman, ca. 1400-1464) (author original work)
+  date_original: date de publication inconnu
+  source_year: null
+  license: Public domain
+  object_name: Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre, GP019095
+  description: Title Art ancien. Roger Van der Weyden. Déposition de Jésus au Sépulcre Contributor Van der Weyden, Rogier
+    (Flemish painter, draughtsman, ca. 1400-1464) (author original work) Date [date de publication inconnu] Publisher [lieu
+    de publicatio
 ---
 
 ## 中文

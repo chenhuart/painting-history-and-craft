@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Company School
+  date_original: 19thC (early)
+  source_year: null
+  license: Public domain
+  object_name: Kalanemi
+  description: A male figure isarmed with a sword shaped like a fish and shield. The man stands on a hilly terrain and wears
+    short red shorts and shoes with up-turned toes. He has a shawl draped over his shoulders and wears a cap on his head.
+    He has jewel
 ---
 
 ## 中文

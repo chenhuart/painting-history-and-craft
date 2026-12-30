@@ -85,12 +85,43 @@ note: '一幅1870–1873年的布面油画：《伏尔加河上的纤夫》—�
 
   看这幅画先数那十一张脸：领头的长者在前，少年押尾——队列的斜线把视线拉进纵深；再看河岸的空旷，除了石头什么也没有，风景的贫瘠与劳作的尊严同框。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《伏尔加河上的纤夫》，作者或署名为伊利亚·列宾，年代著录为1870–1873。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '伏尔加河上的纤夫 by the attributed maker (c. 1873) is a painting work in the Realism tradition of Europe. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1870–1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 伏尔加河上的纤夫 (the attributed maker, 1873) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1870 to 1873: "Trackers on the Volga River" - more than ten trackers pulling
+  boats on the river bank, lined up in a diagonal line, with the leader at the front and the boy at the end each occupying
+  a corner. Record signed by Ilya Repin (1844–1930) - Russian realist painter, core of the traveling exhibition school - now
+  in the Russian Museum, St. Petersburg, painting 131.5 × 281 cm, public domain.
+
+  Repin once went to the Volga River to observe trackers, and he painted this painting from 1870 to 1873: the characters are
+  arranged in a diagonal line, and the tracker a'
+why_here_zh: 《伏尔加河上的纤夫》（伊利亚·列宾，1870–1873）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 伏尔加河上的纤夫 (伊利亚·列宾, 1870–1873) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：伏尔加河上的纤夫，伊利亚·列宾
+- 年代/地区：1870–1873，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 伏尔加河上的纤夫 — 伊利亚·列宾'
+- 'Date/region: 1870–1873 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AIlya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1870–1873, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1870–1873，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《伏尔加河上的纤夫》](https://paint19c.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg)
@@ -103,6 +134,6 @@ why_here_en: In the Europe sequence, 伏尔加河上的纤夫 (the attributed ma
 
 ## English
 
-伏尔加河上的纤夫 by the attributed maker (c. 1873) is a painting work in the Realism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 伏尔加河上的纤夫 (the attributed maker, 1873) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1870 to 1873: "Trackers on the Volga River" - more than ten trackers pulling boats on the river bank, lined up in a diagonal line, with the leader at the front and the boy at the end each occupying a corner. Record signed by Ilya Repin (1844–1930) - Russian realist painter, core of the traveling exhibition school - now in the Russian Museum, St. Petersburg, painting 131.5 × 281 cm, public domain.
+Repin once went to the Volga River to observe trackers, and he painted this painting from 1870 to 1873: the characters are arranged in a diagonal line, and the tracker and the boy form the beginning and end of the narrative; the nearly three-meter-long frame allows the peasant labor to be painted into a monumental procession. After this painting was exhibited at the Traveling Exhibition Association, reviews spread like wildfire for its combination of authenticity and form, and it became a benchmark for social themes in Russian realism.
+When looking at this painting, first count the eleven faces: the elder in the lead, the young man at the end - the diagonal line of the queue pulls the line of sight into depth; then look at the emptiness of the river bank, there is nothing but stones, the barrenness of the scenery and the dignity of labor are framed together.

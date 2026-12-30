@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉》
-title_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (
-title_original: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (
+title_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami
+  (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (
+title_original: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman
+  Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1603
 date_label: Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza
@@ -57,8 +59,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-old-woman-with-joseph-from-a--1603-9d7b4d52.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.315.1/2013.315.1_print.jpg
@@ -70,8 +74,11 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 3222f6f6deb862c39a3725178e89cabec88a296c567fa232c83ebbf4d702032a
 image_processing: long-edge-1600-q82
-image_alt_zh: 潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，蛋彩，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza
-image_alt_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (, Gum tempera, ink, and gold on paper, Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza
+image_alt_zh: 潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，蛋彩，Text copied by Sultan-Ali Mashhadi
+  (Persian, 1453–1520) for Badi al-Zaman Mirza
+image_alt_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami
+  (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (, Gum tempera, ink, and gold on paper, Text copied by
+  Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,19 +87,31 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这张册页的正面描绘了《优素福与祖莱卡的故事》中的两个情节。在第一幕中，祖莱卡在她为他们建造的房子里等待着约瑟。
-description_en: The recto of this album leaf illustrates two episodes from the story of Joseph and Zulaykha. In the first, Zulaykha awaits Joseph in the house she has built for them.
-note: |-
-  一页南亚细密画，同出《潘吉·甘吉》：祖莱卡在宫殿中的形象与她年老时与约瑟夫在一起的场景，蛋彩绘于纸页，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为 1603 年；记录年代字段另著录文本由 Sultan-Ali Mashhadi（1453–1520）为 Badi al-Zaman Mirza 抄写，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
-  
+description_en: 'A page of South Asian miniatures from Panj Ganj: the image of Zuleika in the palace and the scene with Joseph
+  in her old age. Tempera painted on the page. The whole page is 31.6 x 20.4 centimeters. The record is signed Mushfiq and
+  dated 1603; the date field indicates that the text was copied by Sultan-Ali Mashhadi (1453–1520) for Badi al-Zaman Mirza.
+  It is now in the collection of the Cleveland Museum of Art. It has been acquired through donations, bequests, and various
+  funds. It is open under CC0.
+
+  The source description states that this page depicts two scenes on the front: In the first scene'
+note: '一页南亚细密画，同出《潘吉·甘吉》：祖莱卡在宫殿中的形象与她年老时与约瑟夫在一起的场景，蛋彩绘于纸页，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为 1603 年；记录年代字段另著录文本由 Sultan-Ali Mashhadi（1453–1520）为
+  Badi al-Zaman Mirza 抄写，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
+
+
   源著录说明这页正面画了两个情节：第一幕里，祖莱卡在她为他们建造的房子里等待约瑟。同页并置两幕，是细密画处理连续叙事的老办法——不设分隔线，靠建筑、树石与人物朝向切换场景，读者从人物的目光里读出先后。记录同时保留了抄写者与受赠者的信息，这意味着图像的载体本身也有一条来源：文本先被抄成册，画坊再为它配图，两个工序隔着近百年。
-  
-  看这一页先做一件反常识的事：别找分界线。试着只用目光在两个场景之间来回跳一次，看建筑边缘如何替你完成切换——找不到线，恰恰是这类画的画法。
-note_en: 'The recto of this album leaf illustrates two episodes from the story of Joseph and Zulaykha. In the first, Zulaykha awaits Joseph in the house she has built for them.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  看这一页先做一件反常识的事：别找分界线。试着只用目光在两个场景之间来回跳一次，看建筑边缘如何替你完成切换——找不到线，恰恰是这类画的画法。'
+note_en: 'The recto of this album leaf illustrates two episodes from the story of Joseph and Zulaykha. In the first, Zulaykha
+  awaits Joseph in the house she has built for them.
+
+
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
-  claim: Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza，Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (，Mushfiq，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
+  claim: Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza，Zulaykha in her palace and as an
+    old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj
+    Ganj of Abd al-Rahman Jami (，Mushfiq，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 2013.315.1
   reference_url: https://clevelandart.org/art/2013.315.1
@@ -112,12 +131,46 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-old-woman-with-joseph-from-a--1603-de238902-detail.jpg
   alt_zh: 潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，局部
-  alt_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (, detail
+  alt_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman Jami
+    (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami (, detail
   caption_zh: 局部
   caption_en: Detail
   width: 894
   height: 1600
   sha256: de2389027621bd02a04b701aed91e631d0bf78ae1fd8bfec1d6541dfd813095d
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形，Mushfiq
+- 年代/地区：Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Zulaykha in her palace and as an old woman with Jo — Mushfiq'
+- 'Date/region: Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.315.1
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-》（Mushfiq，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520)
+  for Badi al-Zaman Mirza）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ga (Mushfiq, Text copied by Sultan-Ali Mashhadi
+  (Persian, 1453–1520) for Badi al-Zaman Mirza) adds a Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated Text copied by Sultan-Ali Mashhadi
+  (Persian, 1453–1520) for Badi al-Zaman Mirza, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，蛋彩，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-old-woman-with-joseph-from-a--1603-9d7b4d52.jpg)
@@ -127,3 +180,9 @@ images:
 源著录说明这页正面画了两个情节：第一幕里，祖莱卡在她为他们建造的房子里等待约瑟。同页并置两幕，是细密画处理连续叙事的老办法——不设分隔线，靠建筑、树石与人物朝向切换场景，读者从人物的目光里读出先后。记录同时保留了抄写者与受赠者的信息，这意味着图像的载体本身也有一条来源：文本先被抄成册，画坊再为它配图，两个工序隔着近百年。
 
 看这一页先做一件反常识的事：别找分界线。试着只用目光在两个场景之间来回跳一次，看建筑边缘如何替你完成切换——找不到线，恰恰是这类画的画法。
+
+## English
+
+A page of South Asian miniatures from Panj Ganj: the image of Zuleika in the palace and the scene with Joseph in her old age. Tempera painted on the page. The whole page is 31.6 x 20.4 centimeters. The record is signed Mushfiq and dated 1603; the date field indicates that the text was copied by Sultan-Ali Mashhadi (1453–1520) for Badi al-Zaman Mirza. It is now in the collection of the Cleveland Museum of Art. It has been acquired through donations, bequests, and various funds. It is open under CC0.
+The source description states that this page depicts two scenes on the front: In the first scene, Zuleika waits for Joseph in the house she built for them. Juxtaposing two scenes on the same page is an old method of handling continuous narratives in miniature paintings - no dividing lines are set, and the scenes are switched by the direction of buildings, trees, rocks and characters, and the readers can read the sequence from the characters' eyes. The record retains the information of both the copyist and the recipient, which means that the carrier of the image itself also has a source: the text was first copied into a book, and then the painting workshop illustrated it. The two processes were separated by nearly a hundred years.
+Before reading this page, do something counterintuitive: Don’t look for dividing lines. Try jumping back and forth between the two scenes just once with your eyes, and see how the edge of the building completes the switch for you - you can't find the line, which is exactly how this kind of painting is done.

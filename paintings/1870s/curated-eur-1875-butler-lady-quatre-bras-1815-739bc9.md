@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Elizabeth Thompson
+  date_original: 1875 date QS:P571,+1875-00-00T00:00:00Z/9
+  source_year: 1875
+  license: Public domain
+  object_name: The 28th Regiment at Quatre Bras title QS:P1476,en:"The 28th Regiment at Quatre Bras" label QS:Len,"The 28th
+    Regiment at Quatre Bras" label QS:Les,"El Regimient
+  description: ''
 ---
 
 ## 中文

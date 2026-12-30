@@ -95,12 +95,43 @@ note: '一幅巴洛克晚期的圆形油画自画像：《双圆自画像》，�
 
   看这幅双圆像先做一件事：分别看两个圆的边缘。外圆是画框、内圆是脸——两层圆之间的那一圈暗色，是伦勃朗留给观者的呼吸位。'
 description_zh: 本页是一件收录于欧洲图像序列的油画文献《双圆自画像》，作者或署名为伦勃朗，年代著录为约1665–1669。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Self-Portrait with Two Circles by the attributed maker (c. 1669) is a oil painting work in the Baroque tradition
-  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1665–1669，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Self-Portrait with Two Circles (the attributed maker, 1669) serves as a oil painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A late Baroque round oil painting self-portrait: "Self-portrait with Two Circles", 114 points. 3 x 94 centimeters,
+  a composition of two concentric circles superimposed. This work by Rembrandt, circa 1665-1669, is in the public domain at
+  Kenwood House, London.
+
+  The name "Double Circle" points to its shape: the outer layer is a large circular frame composition, and the inner layer
+  is the circular surface of the portrait. The two circles are superimposed on the same picture, like a painted window. Rembrandt
+  left dozens of self-portraits throughout his life, almost continuously from the age of 20 t'
+why_here_zh: 《双圆自画像》（伦勃朗，约1665–1669）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Self-Portrait with Two Circles (伦勃朗, 约1665–1669) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：双圆自画像，伦勃朗
+- 年代/地区：约1665–1669，欧洲
+- 媒介/来源：油画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Self-Portrait with Two Circles — 伦勃朗'
+- 'Date/region: 约1665–1669 — 欧洲'
+- 'Medium/source: 油画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ARembrandt_Self_Portrait_with_Two_Circles.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1665–1669, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1665–1669，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《双圆自画像》](https://pre19century.chenhua.net/paintings/1660s/rembrandt-self-portrait-1669-83b19577.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Self-Portrait with Two Circles (the attribu
 
 ## English
 
-Self-Portrait with Two Circles by the attributed maker (c. 1669) is a oil painting work in the Baroque tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Self-Portrait with Two Circles (the attributed maker, 1669) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A late Baroque round oil painting self-portrait: "Self-portrait with Two Circles", 114 points. 3 x 94 centimeters, a composition of two concentric circles superimposed. This work by Rembrandt, circa 1665-1669, is in the public domain at Kenwood House, London.
+The name "Double Circle" points to its shape: the outer layer is a large circular frame composition, and the inner layer is the circular surface of the portrait. The two circles are superimposed on the same picture, like a painted window. Rembrandt left dozens of self-portraits throughout his life, almost continuously from the age of 20 to over 60 years old. In the self-portraits in his later years, the brush strokes became extremely thick, the paint piled up the weight of the face and clothing, and the color sank into a brownish gold. This work, completed around the time of his death, is therefore both a portrait and a summary of a lifetime of technique - the limitations of the circle give attention nowhere to escape.
+When looking at this image of two circles, do one thing first: look at the edges of the two circles respectively. The outer circle is the frame, and the inner circle is the face—the dark circle between the two circles is the breathing position Rembrandt left for the viewer.

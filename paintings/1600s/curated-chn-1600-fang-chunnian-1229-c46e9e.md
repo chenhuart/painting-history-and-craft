@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 方椿年 Fang Chunnian (Song Dynasty)
+  date_original: 紹定2年（1229年）
+  source_year: 1229
+  license: Public domain
+  object_name: 'Chinese: 《瑶池獻壽圖》 title QS:P1476,zh:"瑶池獻壽圖" label QS:Lzh,"瑶池獻壽圖"'
+  description: ''
 ---
 
 ## 中文

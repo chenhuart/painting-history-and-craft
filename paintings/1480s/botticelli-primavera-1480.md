@@ -95,12 +95,43 @@ note: '一幅约 1480 年的蛋彩画：《春》——一群神话人物在橙�
 
   看这幅画先从左往右读一遍人物序列：每个位置对应一个「爱」的阶段。再看维纳斯头顶的那只手——她在做手势，手势的方向决定全画的叙事方向。波提切利的「春」是一首用颜色写的诗。'
 description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《春》，作者或署名为桑德罗·波提切利，年代著录为约1480。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1480 by the attributed maker, Primavera belongs to the visual tradition of Europe and is rendered
-  in painting. It can be read as a selected themes image within Early Renaissance: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件蛋彩样本，年代著录为约1480，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Primavera (the attributed maker, 1480) serves as a painting example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A tempera painting from about 1480: "Spring" - a group of mythological figures in an orange forest: the Samina
+  dancing, Venus in the center, Mercury skimming the treetops, Flora and Cloris on the left. 203 × 314 cm, signed Sandro Botticelli,
+  now in the Uffizi Gallery, Florence, open to the public domain.
+
+  "Primavera" and "The Birth of Venus" both belong to the "Neo-Platonic" image plan of the Medici circle: from left to right
+  in the picture, the sequence "Cloris → Flora → Venus → Trimena → Mercury" can be read, which is equivalent to painting the
+  philosophical narrative of "from chaos to abunda'
+why_here_zh: 《春》（桑德罗·波提切利，约1480）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Primavera (桑德罗·波提切利, 约1480) adds a 蛋彩 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：春，桑德罗·波提切利
+- 年代/地区：约1480，欧洲
+- 媒介/来源：蛋彩，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Primavera — 桑德罗·波提切利'
+- 'Date/region: 约1480 — 欧洲'
+- 'Medium/source: 蛋彩 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 蛋彩 sample to the 欧洲 sequence, dated 约1480, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为约1480，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《春》](https://pre19century.chenhua.net/paintings/1480s/botticelli-primavera-1480-a3543dda.jpg)
@@ -113,6 +144,6 @@ why_here_en: In the Europe sequence, Primavera (the attributed maker, 1480) serv
 
 ## English
 
-Created around 1480 by the attributed maker, Primavera belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Early Renaissance: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Primavera (the attributed maker, 1480) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A tempera painting from about 1480: "Spring" - a group of mythological figures in an orange forest: the Samina dancing, Venus in the center, Mercury skimming the treetops, Flora and Cloris on the left. 203 × 314 cm, signed Sandro Botticelli, now in the Uffizi Gallery, Florence, open to the public domain.
+"Primavera" and "The Birth of Venus" both belong to the "Neo-Platonic" image plan of the Medici circle: from left to right in the picture, the sequence "Cloris → Flora → Venus → Trimena → Mercury" can be read, which is equivalent to painting the philosophical narrative of "from chaos to abundance to soul" into a forest. Botticelli painted the right species for each plant—the woods are not the background, but the botany of the image.
+When looking at this painting, first read the sequence of characters from left to right: each position corresponds to a stage of "love". Look at the hand above Venus' head - she is making a gesture, and the direction of the gesture determines the narrative direction of the entire painting. Botticelli's "Spring" is a poem written in color.

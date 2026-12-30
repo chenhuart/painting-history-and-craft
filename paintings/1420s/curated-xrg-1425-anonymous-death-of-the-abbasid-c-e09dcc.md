@@ -154,6 +154,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: anonymous
+  date_original: '1425'
+  source_year: 1425
+  license: Public domain
+  object_name: Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, from a
+    Manuscript of Hafiz-i Abru’s Majma’ al-tawarikh title
+  description: ''
 ---
 
 ## 中文

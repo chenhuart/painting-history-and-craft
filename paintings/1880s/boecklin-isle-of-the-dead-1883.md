@@ -85,12 +85,42 @@ note: '一幅1883年的布面油画：《死之岛》——一座岩岛耸立在
 
   看这幅画先找那个白衣人：船夫的白衣与岛上的白墙呼应，是全画仅有的两个生者颜色；再听寂静——海面无风，没有水手的号子，死亡被画得很安静，安静得像一首慢板。'
 description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《死之岛》，作者或署名为阿诺德·勃克林，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1883 and attributed to the attributed maker, 死之岛 uses painting to address landscape imagery in
-  the visual culture of Europe. Read it as part of Symbolism, comparing its composition and surface with related works from
-  the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 死之岛 (the attributed maker, 1883) serves as a painting example of landscape imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'An oil painting on canvas from 1883: "Island of the Dead" - a rock island stands on the still sea, with a
+  boatman in white punting a boat to the shore. The island is covered with dark cypress trees and white tombs. The record
+  is signed by Arnold Böcklin (1827–1901) - a Swiss Symbolist painter who painted this subject repeatedly - now in the Alte
+  Nationalgalerie, Berlin. The painting is 80 x 150 cm and is in the public domain.
+
+  The composition of "Island of the Dead" is based on the classical theme of boatman''s rendition: the rocky island is like
+  a sarcophagus, the cypress trees and tombs are sy'
+why_here_zh: 《死之岛》（阿诺德·勃克林，1883）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 死之岛 (阿诺德·勃克林, 1883) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：死之岛，阿诺德·勃克林
+- 年代/地区：1883，欧洲
+- 媒介/来源：油画（布面），Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 死之岛 — 阿诺德·勃克林'
+- 'Date/region: 1883 — 欧洲'
+- 'Medium/source: 油画（布面） — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File%3AArnold_B%C3%B6cklin_-_The_Isle_of_the_Dead_-_WGA3029.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-eur-1050-11th-century-unknown-painters-fr-432060
+- curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
+- curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
+purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1883, for comparison with related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![《死之岛》](https://paint19c.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the Europe sequence, 死之岛 (the attributed maker, 1883) serv
 
 ## English
 
-Dated around 1883 and attributed to the attributed maker, 死之岛 uses painting to address landscape imagery in the visual culture of Europe. Read it as part of Symbolism, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 死之岛 (the attributed maker, 1883) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An oil painting on canvas from 1883: "Island of the Dead" - a rock island stands on the still sea, with a boatman in white punting a boat to the shore. The island is covered with dark cypress trees and white tombs. The record is signed by Arnold Böcklin (1827–1901) - a Swiss Symbolist painter who painted this subject repeatedly - now in the Alte Nationalgalerie, Berlin. The painting is 80 x 150 cm and is in the public domain.
+The composition of "Island of the Dead" is based on the classical theme of boatman's rendition: the rocky island is like a sarcophagus, the cypress trees and tombs are symbols of death, and the still sea is a modern variation of the Styx. Böcklin painted many versions throughout his life, and this one in 1883 is the most famous one, where the atmosphere and musicality of symbolism reached its peak; it is said that Böcklin himself said that this painting should be hung on the wall of the ward - death is painted so quietly precisely because it is painted like music.
+When looking at this painting, first look for the man in white: the boatman's white clothes echo the white walls of the island, being the only two colors of the living in the whole painting; then listen to the silence - there is no wind on the sea, there is no sailor's chant, and death is painted very quietly, as quiet as an adagio.

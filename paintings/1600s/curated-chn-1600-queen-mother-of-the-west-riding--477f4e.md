@@ -141,6 +141,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anton biederwolf
+  date_original: '2016-08-09 12:21:41'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: '" QUEEN MOTHER OF THE WEST RIDING FOO DOG "'
+  description: 'Immortal painting (detail) of Xi Wangmu Queen Mother of the West riding tiger or foo dog , the crown decorated
+    with black heaven cloud and blue-greyish plants, rising flames with colored water droplet in almond forms, red green blue
+    and in '
 ---
 
 ## 中文

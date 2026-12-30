@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: '"Unknown Mughal-era artist"'
+  date_original: '1708-09-13'
+  source_year: 1708
+  license: Public domain
+  object_name: Portrait of Abd Manaf ibn Qusai from a 17th-century album
+  description: Imagined portrait of Abd Manaf ibn Qusai, great-great-grandfather of the Prophet Muhammad, from a 17th-century
+    album painting
 ---
 
 ## 中文

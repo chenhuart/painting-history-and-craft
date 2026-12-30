@@ -153,6 +153,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author or not provided
+  date_original: between circa 1900 and circa 1982 date QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1982-00-00T0
+  source_year: 1900
+  license: Public domain
+  object_name: Battle of Resaca de la Palma. May 1846. Copy of lithograph by James Baillie, 1846., ca. 1900 - 1982
+  description: 'General notes: Use War and Conflict Number 98 when ordering a reproduction or requesting information about
+    this image.'
 ---
 
 ## 中文

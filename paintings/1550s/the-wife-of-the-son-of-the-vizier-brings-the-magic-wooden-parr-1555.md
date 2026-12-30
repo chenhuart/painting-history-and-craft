@@ -5,8 +5,10 @@ content_type: painting
 type_evidence: 馆藏开放数据将作品类型标为 Painting；题名、年代、材质与馆藏记录一致。
 review_status: clean
 title: 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》
-title_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night'
-title_original: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night'
+title_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the
+  replica, from a Tuti-nama (Tales of a Parrot): Tenth Night'
+title_original: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it
+  for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night'
 title_note: 中文题名按英文馆藏著录意译；英文题名依馆藏原文。
 year: 1555
 date_label: c. 1560
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: ac781067377ff34cb787052984dddb72777bba9082da405c8ed0768b4ad6865e
 image_processing: long-edge-1600-q82
 image_alt_zh: 宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：，蛋彩，c. 1560
-image_alt_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night, gum tempera, ink, and gold on paper, c. 1560'
+image_alt_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for
+  the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night, gum tempera, ink, and gold on paper, c. 1560'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,21 +83,33 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 宰相儿子的妻子与僧侣有染，僧侣坐在虎皮上，身着苦行僧的蓝色长袍。
-description_en: The wife of the vizier’s son is having an affair with the monk, who is seated on tiger skins and wearing the blue robes of a dervish.
-note: |-
-  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 7.4×10.2 厘米，整页 20×13.2 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
-  
+description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 7.4 x 10.2 cm, full page 20 x
+  13.2 cm. Attribution to Lalu, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum
+  of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+
+  The source notes record: The wife of the prime minister''s son had an affair with a monk, who was sitting on a tiger skin
+  and wearing the blue robe of an ascetic. This page shows the wife of the prime minister''s son bringing the magical wooden
+  parrot to his lover, the monk, who exchanges it with her for a replica. Th'
+note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 7.4×10.2 厘米，整页 20×13.2 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
+  捐赠入藏，以 CC0 开放。
+
+
   源注著录：宰相儿子的妻子与僧侣有染，僧侣坐在虎皮上，身着苦行僧的蓝色长袍。此页画宰相之子的妻子把神奇的木鹦鹉带给情人——僧侣，而僧侣以仿制品与她交换。虎皮与蓝色长袍是苦行僧的符号，画面里的道具就是人物身份的注脚。
-  
+
+
   看这页先找木鹦鹉：真与假的交换是这夜故事的机关；再看虎皮——它出现在画面里，就是僧侣身份的声明。
-  
-  把焦点放在「手」上：真木鹦鹉被谁握持、被递向谁，仿制品又如何回到谁手里——道具的传递方向就是情节的驱动。一页小画里，真假之辨全靠观者的目光完成；木鹦鹉在细密画里常以「手中物」出现，它的位置就是叙事。
-note_en: 'The wife of the vizier’s son is having an affair with the monk, who is seated on tiger skins and wearing the blue robes of a dervish.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  把焦点放在「手」上：真木鹦鹉被谁握持、被递向谁，仿制品又如何回到谁手里——道具的传递方向就是情节的驱动。一页小画里，真假之辨全靠观者的目光完成；木鹦鹉在细密画里常以「手中物」出现，它的位置就是叙事。'
+note_en: 'The wife of the vizier’s son is having an affair with the monk, who is seated on tiger skins and wearing the blue
+  robes of a dervish.
+
+
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
-  claim: 'c. 1560，The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night，Lalu，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
+  claim: 'c. 1560，The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it
+    for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night，Lalu，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
   catalog_id: 1962.279.83.b
   reference_url: https://clevelandart.org/art/1962.279.83.b
@@ -114,12 +129,44 @@ images:
 - role: detail-left
   path: https://pre19century.chenhua.net/paintings/1550s/the-wife-of-the-son-of-the-vizier-brings-the-magic-wooden-parr-1555-4372cb85-detail.jpg
   alt_zh: 宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：，局部
-  alt_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night, detail'
+  alt_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the
+    replica, from a Tuti-nama (Tales of a Parrot): Tenth Night, detail'
   caption_zh: 局部
   caption_en: Detail
   width: 1034
   height: 1600
   sha256: 4372cb8542ee72a2269a844602365bc715c9ef6ca73a75d93543918a6a6dab8e
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉，Lalu
+- 年代/地区：c. 1560，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: The wife of the son of the vizier brings the magic — Lalu'
+- 'Date/region: c. 1560 — 南亚'
+- 'Medium/source: gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1962.279.83.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》（Lalu，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The wife of the son of the vizier brings the magic wooden parrot to he (Lalu, c. 1560) adds a gum tempera, ink,
+  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-wife-of-the-son-of-the-vizier-brings-the-magic-wooden-parr-1555-aa4e88fa.jpg)
@@ -131,3 +178,10 @@ images:
 看这页先找木鹦鹉：真与假的交换是这夜故事的机关；再看虎皮——它出现在画面里，就是僧侣身份的声明。
 
 把焦点放在「手」上：真木鹦鹉被谁握持、被递向谁，仿制品又如何回到谁手里——道具的传递方向就是情节的驱动。一页小画里，真假之辨全靠观者的目光完成；木鹦鹉在细密画里常以「手中物」出现，它的位置就是叙事。
+
+## English
+
+A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 7.4 x 10.2 cm, full page 20 x 13.2 cm. Attribution to Lalu, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
+The source notes record: The wife of the prime minister's son had an affair with a monk, who was sitting on a tiger skin and wearing the blue robe of an ascetic. This page shows the wife of the prime minister's son bringing the magical wooden parrot to his lover, the monk, who exchanges it with her for a replica. The tiger skin and blue robe are the symbols of ascetics, and the props in the painting are footnotes to the identity of the characters.
+When reading this page, first look for the wooden parrot: the exchange of truth and falsehood is the key to this night's story; then look at the tiger skin - its appearance in the picture is a statement of the monk's identity.
+Focus on the "hand": who is holding the real wooden parrot, to whom it is handed, and how the imitation is returned to whose hands - the direction of props delivery is what drives the plot. In a small painting, the distinction between true and false depends entirely on the viewer's gaze; wooden parrots often appear as "objects in hands" in miniature paintings, and their position is the narrative.

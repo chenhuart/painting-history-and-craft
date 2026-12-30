@@ -80,17 +80,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 罗汉（仙人），17世纪。西藏，汉藏风格，17世纪。
-description_en: Lohan (Immortal), 1600s. Tibet, Sino-Tibetan style, 17th century.
-note: |-
-  一幅十七世纪的唐卡：罗汉（仙人）像，西藏地区汉藏风格，画心 84.4×52.2 厘米，连外缘通高 111.1×69.5 厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Lillian M. Kern 遗赠，以 CC0 开放。
-  
+description_en: 'A thangka from the seventeenth century: a portrait of an Arhat (immortal), Sino-Tibetan style in Tibet. The
+  center of the painting is 84.4×52.2 cm, and the height with the outer edge is 111.1×69.5 cm. Author not cited, Cleveland
+  Museum of Art, bequest of Lillian M. Kern, open under CC0.
+
+  The source description states both the region and the style: Tibet, Sino-Tibetan style, seventeenth century. The Sino-Tibetan
+  style was the mainstream style in Tibetan painting studios in the 17th century. The landscape background, green coloring
+  and courtyard tree and stone method of Han paintings in the Ming'
+note: '一幅十七世纪的唐卡：罗汉（仙人）像，西藏地区汉藏风格，画心 84.4×52.2 厘米，连外缘通高 111.1×69.5 厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Lillian M. Kern 遗赠，以 CC0 开放。
+
+
   源著录把地域与风格一并写明：西藏、汉藏风格、十七世纪。汉藏风格是十七世纪西藏画坊的主流样式，明代汉地绘画的山水背景、青绿设色与院体树石法进入西藏粉本，与藏地的佛像量度、莲花座与云纹并行使用，一尊罗汉因此可以同时带着汉地的林泉和藏地的金饰。唐卡的形制也决定用法：画心之外加装布边与帷幔，是为了携带与悬挂——它不是墙面绘画，而是可以卷起来随僧侣移动的圣像。
-  
-  看这幅像先看边缘与内芯的关系：外框尺寸比画心大出一截，那多出来的部分不是装饰余量，而是这件作品作为法器被使用的痕迹。
+
+
+  看这幅像先看边缘与内芯的关系：外框尺寸比画心大出一截，那多出来的部分不是装饰余量，而是这件作品作为法器被使用的痕迹。'
 note_en: 'Lohan (Immortal), 1600s. Tibet, Sino-Tibetan style, 17th century.
 
 
-  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at the material first, then at the brushwork.'
+  Material determines the surface: gold, ink, pigment and paper, silk or panel change how light and colour travel. Look at
+  the material first, then at the brushwork.'
 evidence:
   claim: 1600s，Lohan (Immortal)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +126,37 @@ images:
   width: 1000
   height: 1600
   sha256: fc0adce04fab36e05602828a057b068b2e0b8642436cc9a8e1a80953f1c78999
+story_routes:
+- city-streets
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：罗汉（仙人），作者不详（源站未著录）
+- 年代/地区：1600s，跨地域
+- 媒介/来源：绘画，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Lohan (Immortal) — 作者不详（源站未著录）'
+- 'Date/region: 1600s — 跨地域'
+- 'Medium/source: ink and slight color on c — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1997.306
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
+- curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
+why_here_zh: 《罗汉（仙人）》（作者不详（源站未著录），1600s）为跨地域序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Lohan (Immortal) (作者不详（源站未著录）, 1600s) adds a ink and slight color on cotton sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+purpose_en: Adds a ink and slight color on cotton sample to the 跨地域 sequence, dated 1600s, for comparison with related works
+  across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![罗汉（仙人），绘画，1600s](https://pre19century.chenhua.net/paintings/1600s/lohan-immortal-1600-81c4e5fb.jpg)
@@ -127,3 +166,9 @@ images:
 源著录把地域与风格一并写明：西藏、汉藏风格、十七世纪。汉藏风格是十七世纪西藏画坊的主流样式，明代汉地绘画的山水背景、青绿设色与院体树石法进入西藏粉本，与藏地的佛像量度、莲花座与云纹并行使用，一尊罗汉因此可以同时带着汉地的林泉和藏地的金饰。唐卡的形制也决定用法：画心之外加装布边与帷幔，是为了携带与悬挂——它不是墙面绘画，而是可以卷起来随僧侣移动的圣像。
 
 看这幅像先看边缘与内芯的关系：外框尺寸比画心大出一截，那多出来的部分不是装饰余量，而是这件作品作为法器被使用的痕迹。
+
+## English
+
+A thangka from the seventeenth century: a portrait of an Arhat (immortal), Sino-Tibetan style in Tibet. The center of the painting is 84.4×52.2 cm, and the height with the outer edge is 111.1×69.5 cm. Author not cited, Cleveland Museum of Art, bequest of Lillian M. Kern, open under CC0.
+The source description states both the region and the style: Tibet, Sino-Tibetan style, seventeenth century. The Sino-Tibetan style was the mainstream style in Tibetan painting studios in the 17th century. The landscape background, green coloring and courtyard tree and stone method of Han paintings in the Ming Dynasty entered the Tibetan powder book, and were used in parallel with the Tibetan Buddha statue measurements, lotus seats and cloud patterns. Therefore, an Arhat can carry both the forests and springs of the Han and the gold ornaments of the Tibetan. The shape of the thangka also determines its usage: cloth edges and curtains are added to the center of the painting for carrying and hanging - it is not a wall painting, but a sacred image that can be rolled up and moved with the monks.
+When looking at this image, first look at the relationship between the edge and the inner core: the size of the outer frame is a bit larger than the center of the painting. The extra part is not a decorative margin, but a trace of the work being used as a magical instrument.

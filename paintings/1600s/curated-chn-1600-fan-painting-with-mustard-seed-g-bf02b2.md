@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown artist Unknown artist
+  date_original: between 1850 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1850-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9
+  source_year: 1850
+  license: Public domain
+  object_name: Fan Painting (with mustard seed garden)
+  description: ''
 ---
 
 ## 中文

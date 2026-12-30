@@ -151,6 +151,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: James Gordon from Los Angeles, California, USA
+  date_original: 2009-01-25 11:54
+  source_year: 2009
+  license: CC BY 2.0
+  object_name: The Great Umayyed Mosque of Damascus, Syria western portico, mosaic depicting a continuous landscape
+  description: 'The Umayyad Mosque, also known as the Great Mosque of Damascus (Arabic transliteration: Ğām'' Banī ''Umayya
+    al-Kabīr) or formerly the Basilica of Saint John the Baptist (Greek transliteration: Vasilikí tou Agíou Ioánni tou Vaptistí),
+    located '
 ---
 
 ## 中文

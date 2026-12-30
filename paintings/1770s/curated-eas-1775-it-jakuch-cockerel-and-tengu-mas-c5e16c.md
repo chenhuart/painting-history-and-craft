@@ -143,6 +143,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Itō Jakuchū
+  date_original: '1775'
+  source_year: 1775
+  license: Public domain
+  object_name: Cockerel and Tengu-Mask title QS:P1476,en:"Cockerel and Tengu-Mask " label QS:Len,"Cockerel and Tengu-Mask
+    "
+  description: ''
 ---
 
 ## 中文

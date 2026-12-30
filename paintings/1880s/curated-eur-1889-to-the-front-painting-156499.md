@@ -140,6 +140,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Elizabeth Thompson (Life time: 1846-1933)'
+  date_original: '1889'
+  source_year: 1889
+  license: Public domain
+  object_name: To the Front (painting)
+  description: '1889 painting To the Front: French Cavalry Leaving a Breton city on the Declaration of War by the British
+    artist Elizabeth Thompson'
 ---
 
 ## 中文

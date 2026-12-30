@@ -57,8 +57,10 @@ commercial_ok: true
 fetched_at: '2026-11-23'
 upstream: cleveland
 classification: 开放数据策展
-credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
-credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
+credit_line_en: Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper;
+  Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Col
 dimensions_note: 馆藏著录尺寸
 image: https://pre19century.chenhua.net/paintings/1500s/calligraphy-of-chaghatai-turkish-poems-in-praise-of-wine-verso-1500-e5d8a6ab.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2013.292.b/2013.292.b_print.jpg
@@ -80,17 +82,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这页来自莫卧儿帝国之前的精美彩绘书法被装裱进了一本莫卧儿帝国时期的画册中。
-description_en: This page of delicately illuminated calligraphy from the pre-Mughal period was mounted into a Mughal album.
-note: |-
-  一页约 1500–1520 年的彩绘书法：以察合台突厥语诗歌赞美酒。整页 36.2×24.3 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经多项捐赠与基金联合入藏，CC0 开放。
-  
+description_en: 'A page of illuminated calligraphy circa 1500–1520: Praising wine in Chagatai Turkic poetry. The full page
+  is 36.2 × 24.3 cm. The author is unknown (the source site is not recorded). It is now in the collection of the Cleveland
+  Museum of Art. It was jointly collected by multiple donations and funds. It is open to CC0.
+
+  Source Note: This page of exquisite painted calligraphy before the Mughal Empire was later framed in a picture album from
+  the Mughal Empire. Chagatai Turkic was the language of court poetry in Central Asia and Mongolia from the 15th to 16th centuries.
+  Poems praising wine are of th'
+note: '一页约 1500–1520 年的彩绘书法：以察合台突厥语诗歌赞美酒。整页 36.2×24.3 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经多项捐赠与基金联合入藏，CC0 开放。
+
+
   源注著录：这页莫卧儿帝国之前的精美彩绘书法，后来被装裱进一本莫卧儿帝国时期的画册中。察合台突厥语是十五至十六世纪中亚与蒙元利亚宫廷诗歌的语言，赞美酒的诗在波斯—突厥诗歌传统里自成一脉：酒是忘忧与狂喜的隐喻，诗行被书成图案，字与花蔓互文。彩绘书法的难点在于让文字本身成为画面主体——每个字母的弧线与粗细都是设计。
-  
-  这页的经历也值得一提：它先是一张独立的书法页，后被收入更晚的画册装裱——一页之上叠着两个时代的趣味。看这页先找字母的骨线如何弯成图案，再看金色与颜料在字里行间的分布：读它先当画看，再当诗读。
+
+
+  这页的经历也值得一提：它先是一张独立的书法页，后被收入更晚的画册装裱——一页之上叠着两个时代的趣味。看这页先找字母的骨线如何弯成图案，再看金色与颜料在字里行间的分布：读它先当画看，再当诗读。'
 note_en: 'This page of delicately illuminated calligraphy from the pre-Mughal period was mounted into a Mughal album.
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: c. 1500–1520，Calligraphy of Chaghatai Turkish Poems in Praise of Wine (verso)，佚名，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -118,6 +128,37 @@ images:
   width: 1109
   height: 1600
   sha256: b5894e97cc16a9a91e90d27a5a93066e406c1f63a54f8ec3fe0b9b252e9d066e
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- tempera
+key_facts_zh:
+- 题名/署名：赞美酒的察合台突厥语诗歌书法（背面），作者不详（源站未著录）
+- 年代/地区：c. 1500–1520，南亚
+- 媒介/来源：蛋彩，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Calligraphy of Chaghatai Turkish Poems in Praise o — 作者不详（源站未著录）'
+- 'Date/region: c. 1500–1520 — 南亚'
+- 'Medium/source: Gum tempera, ink, and gol — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/2013.292.b
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- alchi-monastery-mural-1100ce
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
+- curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
+why_here_zh: 《赞美酒的察合台突厥语诗歌书法（背面）》（作者不详（源站未著录），c. 1500–1520）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Calligraphy of Chaghatai Turkish Poems in Praise of Wine (verso) (作者不详（源站未著录）, c. 1500–1520) adds a Gum tempera,
+  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1500–1520, for comparison with
+  related works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1500–1520，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![赞美酒的察合台突厥语诗歌书法（背面），蛋彩，c. 1500–1520](https://pre19century.chenhua.net/paintings/1500s/calligraphy-of-chaghatai-turkish-poems-in-praise-of-wine-verso-1500-e5d8a6ab.jpg)
@@ -127,3 +168,9 @@ images:
 源注著录：这页莫卧儿帝国之前的精美彩绘书法，后来被装裱进一本莫卧儿帝国时期的画册中。察合台突厥语是十五至十六世纪中亚与蒙元利亚宫廷诗歌的语言，赞美酒的诗在波斯—突厥诗歌传统里自成一脉：酒是忘忧与狂喜的隐喻，诗行被书成图案，字与花蔓互文。彩绘书法的难点在于让文字本身成为画面主体——每个字母的弧线与粗细都是设计。
 
 这页的经历也值得一提：它先是一张独立的书法页，后被收入更晚的画册装裱——一页之上叠着两个时代的趣味。看这页先找字母的骨线如何弯成图案，再看金色与颜料在字里行间的分布：读它先当画看，再当诗读。
+
+## English
+
+A page of illuminated calligraphy circa 1500–1520: Praising wine in Chagatai Turkic poetry. The full page is 36.2 × 24.3 cm. The author is unknown (the source site is not recorded). It is now in the collection of the Cleveland Museum of Art. It was jointly collected by multiple donations and funds. It is open to CC0.
+Source Note: This page of exquisite painted calligraphy before the Mughal Empire was later framed in a picture album from the Mughal Empire. Chagatai Turkic was the language of court poetry in Central Asia and Mongolia from the 15th to 16th centuries. Poems praising wine are of their own in the Persian-Turkic poetry tradition: wine is a metaphor for forgetfulness and ecstasy. The lines of poetry are written into patterns, and the words and flowers are intertextual. The difficulty of painted calligraphy is to make the text itself become the main body of the picture - the arc and thickness of each letter are the design.
+The experience of this page is also worth mentioning: it was first an independent calligraphy page, and then was included in a later framed album - the interests of two eras are stacked on one page. When looking at this page, first look for how the bones of the letters bend into patterns, and then look at the distribution of gold and paint between the lines: read it first as a painting, and then as a poem.

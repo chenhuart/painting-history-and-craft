@@ -145,6 +145,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  source_year: 1850
+  license: Public domain
+  object_name: Sorenkō by an unidentified artist, 19th century, Honolulu Museum of Art 2008.0015
+  description: Sorenkō by an unidentified artist, Edo period, 19th century, ink and color on silk, Richard Lane Collection,
+    Honolulu Museum of Art, accession 2008.0015
 ---
 
 ## 中文

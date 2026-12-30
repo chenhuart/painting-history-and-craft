@@ -34,8 +34,10 @@ creator_en: Hua Yan
 creator_status: named
 movement: 清代绘画
 movement_en: Qing painting
-dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
-dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5 3/16 in.)'
+dimensions: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x 5
+  3/16 in.)'
+dimensions_en: 'Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.); Each painting: 11.2 x 13.1 cm (4 7/16 x
+  5 3/16 in.)'
 holding: 克利夫兰艺术博物馆
 holding_en: Cleveland Museum of Art
 source: Cleveland Museum of Art Open Access
@@ -71,7 +73,8 @@ image_repo: pre19century
 image_original_sha256: 853a944c24b21f3ffe25c257f63705956e3f99553a2f174b6a1dcff5f40c66f2
 image_processing: long-edge-1600-q82
 image_alt_zh: 仿古诗意册页：倚杖观菊，纸本设色，1745
-image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence, Album leaf; ink and light color on paper, 1745'
+image_alt_en: 'Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence, Album
+  leaf; ink and light color on paper, 1745'
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
@@ -80,16 +83,27 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 华岩的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年—
-description_en: 'Hua Yan’s painting of a gentleman admiring orange chrysanthemums evokes a quote from the poem Drinking Wine by poet and recluse Tao Qian (also called Tao Yuanming, AD 365–427): "I'
-note: |-
-  一册1745年的中国纸本设色册页：《仿古诗意册页：倚杖观菊》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年起）；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
+description_en: 'A 1745 Chinese album with colors on paper: "Anti-Antique Poetic Album: Viewing the Chrysanthemums Leaning
+  on a Stick", each opening is 11.2 × 13.1 cm, and the album is 15.4 × 18.5 cm in total. Source station records: Hua Yan''s
+  "Scholars Appreciating Chrysanthemums" is reminiscent of the hermit poet Tao Qian (also known as Tao Yuanming, from 365
+  AD); acquired by the Cleveland Museum of Art with the Perkins Memorial Fund, open to CC0.
+
+  Leaning on a stick to view chrysanthemums is directly derived from Tao Yuanming''s allusion - "Picking chrysanthemums under
+  the eastern fence, leisurely seeing the'
+note: '一册1745年的中国纸本设色册页：《仿古诗意册页：倚杖观菊》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年起）；克利夫兰艺术博物馆以
+  Perkins 纪念基金入藏，CC0 开放。
+
   倚杖观菊直取陶渊明的典故——「采菊东篱下，悠然见南山」之后，赏菊就成了隐逸题材的视觉代码：高士、杖、菊三样东西凑在一起，画面就把「不为五斗米折腰」的姿态画完了。华喦以设色写士人小景，菊的设色要艳而不俗。画面细节以著录为准。
+
   看这开先找菊：几丛、何色、放在人物哪一侧——菊在画上是位置的符号，士人倚杖看菊的方向决定画面的叙事；再看衣纹与杖的粗细对比，人的存在感靠道具撑。
-  补充：画面为倚杖观菊的士人与菊丛，让人联想到陶潜赏菊的典故；观看时先找士人与菊的相对位置，再看杖的斜势。
-note_en: 'Hua Yan’s painting of a gentleman admiring orange chrysanthemums evokes a quote from the poem Drinking Wine by poet and recluse Tao Qian (also called Tao Yuanming, AD 365–427): "I
+
+  补充：画面为倚杖观菊的士人与菊丛，让人联想到陶潜赏菊的典故；观看时先找士人与菊的相对位置，再看杖的斜势。'
+note_en: 'Hua Yan’s painting of a gentleman admiring orange chrysanthemums evokes a quote from the poem Drinking Wine by poet
+  and recluse Tao Qian (also called Tao Yuanming, AD 365–427): "I
 
 
-  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order of reading is both verbal and visual.'
+  Text and image share one sheet: calligraphy, borders, illustration and blank space press against one another. The order
+  of reading is both verbal and visual.'
 evidence:
   claim: '1745，Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence，華喦，克利夫兰艺术博物馆；克利夫兰艺术博物馆开放数据著录。'
   basis: 馆藏开放数据记录（题名、年代、材质、尺寸、馆藏编号逐项核对）
@@ -117,6 +131,37 @@ images:
   width: 1600
   height: 1366
   sha256: de660495b1749f7957bd81019c41a35032798c978ec4746a3b451658913063b6
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- oil_on_canvas
+key_facts_zh:
+- 题名/署名：仿古诗意册页：倚杖观菊，華喦
+- 年代/地区：1745，中国
+- 媒介/来源：纸本设色，Cleveland Museum of Art O
+key_facts_en:
+- 'Title/creator: Album of Landscape Paintings Illustrating Old Poem — Hua Yan'
+- 'Date/region: 1745 — 中国'
+- 'Medium/source: Album leaf; ink and light — Cleveland Museum of Art O'
+sources_extra:
+- title: Cleveland Museum of Art Open Access source page
+  url: https://clevelandart.org/art/1982.68.3
+- title: License / rights reference
+  url: https://www.clevelandart.org/open-access
+related:
+- curated-chn-1368-qingming-in-brief-3024ae
+- curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
+- curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
+why_here_zh: 《仿古诗意册页：倚杖观菊》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Man with a Staff  (Hua Yan, 1745) adds a Album leaf; ink
+  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
+purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
+  works across periods.
+record_class: painting
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![仿古诗意册页：倚杖观菊，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-man-with-a-1745-fe10ce1d.jpg)
@@ -127,3 +172,10 @@ images:
 
 看这开先找菊：几丛、何色、放在人物哪一侧——菊在画上是位置的符号，士人倚杖看菊的方向决定画面的叙事；再看衣纹与杖的粗细对比，人的存在感靠道具撑。
 补充：画面为倚杖观菊的士人与菊丛，让人联想到陶潜赏菊的典故；观看时先找士人与菊的相对位置，再看杖的斜势。
+
+## English
+
+A 1745 Chinese album with colors on paper: "Anti-Antique Poetic Album: Viewing the Chrysanthemums Leaning on a Stick", each opening is 11.2 × 13.1 cm, and the album is 15.4 × 18.5 cm in total. Source station records: Hua Yan's "Scholars Appreciating Chrysanthemums" is reminiscent of the hermit poet Tao Qian (also known as Tao Yuanming, from 365 AD); acquired by the Cleveland Museum of Art with the Perkins Memorial Fund, open to CC0.
+Leaning on a stick to view chrysanthemums is directly derived from Tao Yuanming's allusion - "Picking chrysanthemums under the eastern fence, leisurely seeing the southern mountains". After that, appreciating chrysanthemums has become the visual code of the hermit theme: the three things of Taoist, staff and chrysanthemums are put together, and the picture completes the posture of "not bending down for five buckets of rice". Huayan uses color to describe the small scenes of scholars, and the color of chrysanthemum should be bright but not vulgar. Picture details are subject to description.
+When looking at this, first look for the chrysanthemums: how many clusters, what color, and which side of the figure are placed - chrysanthemums are symbols of position in the painting. The direction in which the scholar leans on the staff to look at the chrysanthemums determines the narrative of the painting; then look at the contrast between the clothing pattern and the thickness of the staff. The person's sense of presence is supported by props.
+Supplement: The picture shows a scholar and a chrysanthemum bush leaning on a staff, which is reminiscent of Tao Qian's allusion to admiring chrysanthemums. When viewing, first look for the relative positions of the scholar and the chrysanthemums, and then look at the tilt of the staff.

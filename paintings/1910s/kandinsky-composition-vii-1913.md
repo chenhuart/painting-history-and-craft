@@ -77,14 +77,23 @@ image_original_sha256: c7fb3345940fb517102da208c7a6c67d98ab8a5ee28e92b079583977d
 image_processing: long-edge-1600-q82
 title_original: File:Composition VII - Wassily Kandinsky, GAC.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  瓦西里·康定斯基 1913 年的布面油画，200.5 × 302 厘米，题为《构成第七号》，莫斯科特列季亚科夫画廊藏，属公有领域。
-  
+note: '瓦西里·康定斯基 1913 年的布面油画，200.5 × 302 厘米，题为《构成第七号》，莫斯科特列季亚科夫画廊藏，属公有领域。
+
+
   《构成第七号》是康定斯基抽象画的巅峰之作。画中没有可辨认的物体，只有巨大的色块、弧线、黑色线条和密集的旋转笔触；中心像一次爆炸，边缘则像碎片被吸引进来。颜色相互碰撞；红、蓝、黄、绿在同一空间中争论又和解。
-  
+
+
   看这张画先找中心：画面中部是笔触最密、颜色最冲的区域，像一场正在发生的冲突；再看边缘：线条向四方放射，把视线带回中心。康定斯基为这幅画做了数十幅研究，把末日与重生同时画进一张 canvas。
-  
-  康定斯基把绘画比作音乐：不是描述世界，而是直接作用于感情。在抽象艺术的历史里，《构成第七号》常被当作第一张“纯音乐”的画。
+
+
+  康定斯基把绘画比作音乐：不是描述世界，而是直接作用于感情。在抽象艺术的历史里，《构成第七号》常被当作第一张“纯音乐”的画。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《构成第七号》，作者或署名为瓦西里·康定斯基，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 构成第七号 (the attributed maker, c. 1913) is a painting work from Europe, placed within Abstract art / Der Blaue
+  Reiter and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 构成第七号 (the attributed maker, 1913) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《构成第七号》](https://paint20c.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这张画先找中心：画面中部是笔触最密、颜色最冲的区域，像一场正在发生的冲突；再看边缘：线条向四方放射，把视线带回中心。康定斯基为这幅画做了数十幅研究，把末日与重生同时画进一张 canvas。
 
 康定斯基把绘画比作音乐：不是描述世界，而是直接作用于感情。在抽象艺术的历史里，《构成第七号》常被当作第一张“纯音乐”的画。
+
+## English
+
+构成第七号 (the attributed maker, c. 1913) is a painting work from Europe, placed within Abstract art / Der Blaue Reiter and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 构成第七号 (the attributed maker, 1913) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

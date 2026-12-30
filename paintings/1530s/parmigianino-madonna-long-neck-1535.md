@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（木板）
 title_en: Madonna with the Long Neck
-note: |-
-  一幅约 1534–1540 年的油画：《长颈圣母》。画心 216×132 厘米，记录署名帕米贾尼诺，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。源站未提供画面描述，此处以公认艺术史知识概述。
-  
+note: '一幅约 1534–1540 年的油画：《长颈圣母》。画心 216×132 厘米，记录署名帕米贾尼诺，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。源站未提供画面描述，此处以公认艺术史知识概述。
+
+
   此件是矫饰主义的标志性作品：圣母的脖颈被拉长到不合解剖的比例，手指与肩线同样纤细超常——拉长不是为了写实，而是为了「优雅」（grazia）：矫饰主义者认为艺术应当超越自然，抵达一种人工的完满。构图为严格的对称金字塔，圣母端坐于拱顶之下，圣婴在前景把持十字架，约瑟在暗处张望，另有圣徒侍立两侧。油画的细腻罩染让丝绸、大理石与皮肤的质感各得其所。
-  
-  看这幅画先看比例：从圣母的肩到下巴有几倍于常人的长度——先接受它，再看它如何把视线引向圣婴；再看背景的拱与透视：对称的秩序是矫饰主义的信仰。
+
+
+  看这幅画先看比例：从圣母的肩到下巴有几倍于常人的长度——先接受它，再看它如何把视线引向圣婴；再看背景的拱与透视：对称的秩序是矫饰主义的信仰。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《长颈圣母》，作者或署名为帕米贾尼诺，年代著录为约1534–1540。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Madonna with the Long Neck by the attributed maker (c. 1535) is a oil painting work in the Mannerism tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1534–1540，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Madonna with the Long Neck (the attributed maker, 1535) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《长颈圣母》](https://pre19century.chenhua.net/paintings/1530s/parmigianino-madonna-long-neck-1535-192c94b4.jpg)
@@ -102,3 +110,9 @@ note: |-
 此件是矫饰主义的标志性作品：圣母的脖颈被拉长到不合解剖的比例，手指与肩线同样纤细超常——拉长不是为了写实，而是为了「优雅」（grazia）：矫饰主义者认为艺术应当超越自然，抵达一种人工的完满。构图为严格的对称金字塔，圣母端坐于拱顶之下，圣婴在前景把持十字架，约瑟在暗处张望，另有圣徒侍立两侧。油画的细腻罩染让丝绸、大理石与皮肤的质感各得其所。
 
 看这幅画先看比例：从圣母的肩到下巴有几倍于常人的长度——先接受它，再看它如何把视线引向圣婴；再看背景的拱与透视：对称的秩序是矫饰主义的信仰。
+
+## English
+
+Madonna with the Long Neck by the attributed maker (c. 1535) is a oil painting work in the Mannerism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Madonna with the Long Neck (the attributed maker, 1535) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

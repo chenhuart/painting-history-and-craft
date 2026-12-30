@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（木板）
 title_en: The Descent from the Cross
-note: |-
-  一幅约 1435 年的油画：《下十字架》——基督的遗体被从十字架上请下，由哀悼者环绕。画幅 220×262 厘米，记录署名罗希尔·凡·德·魏登，现藏马德里普拉多博物馆，公有领域开放。
+note: '一幅约 1435 年的油画：《下十字架》——基督的遗体被从十字架上请下，由哀悼者环绕。画幅 220×262 厘米，记录署名罗希尔·凡·德·魏登，现藏马德里普拉多博物馆，公有领域开放。
+
   凡·德·魏登是十五世纪尼德兰最重要的画家之一，与凡·艾克同代而风格互补：凡·艾克以光与细节著称，魏登则以人物的悲恸与构图的戏剧张力见长。《下十字架》把「圣母领受儿子遗体」的瞬间画成整个画面的中心——哀悼者的身体语言（张口的、昏厥的、支撑的）构成一组群像的合唱。
+
   看这幅画先找基督的遗体：它被画成全图最白、最平的一条——死亡在画里被处理成「静物」。再看哀悼者的脸：每一张脸都是一张独立的悲恸肖像，这是魏登的签名。
-  补充：画面为下十字架，油画的人物群与十字架构成主体；观看时先找基督的位置，再看哀悼者的排布。
+
+  补充：画面为下十字架，油画的人物群与十字架构成主体；观看时先找基督的位置，再看哀悼者的排布。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《下十字架》，作者或署名为罗希尔·凡·德·魏登，年代著录为约1435。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Descent from the Cross (the attributed maker, c. 1435) is a oil painting work from Europe, placed within
+  Northern Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the
+  handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1435，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Descent from the Cross (the attributed maker, 1435) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《下十字架》](https://pre19century.chenhua.net/paintings/1430s/weyden-descent-from-cross-1435-f125f605.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这幅画先找基督的遗体：它被画成全图最白、最平的一条——死亡在画里被处理成「静物」。再看哀悼者的脸：每一张脸都是一张独立的悲恸肖像，这是魏登的签名。
 补充：画面为下十字架，油画的人物群与十字架构成主体；观看时先找基督的位置，再看哀悼者的排布。
+
+## English
+
+The Descent from the Cross (the attributed maker, c. 1435) is a oil painting work from Europe, placed within Northern Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Descent from the Cross (the attributed maker, 1435) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

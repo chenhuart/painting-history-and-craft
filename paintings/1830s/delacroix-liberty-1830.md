@@ -77,12 +77,20 @@ image_original_sha256: 6ea9fb954a13aba5330df69367bdd97b98725c02ba0ba43259f62d791
 image_processing: long-edge-1600-q82
 title_original: File:Eugène Delacroix - La liberté guidant le peuple.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1830年的布面油画：《自由引导人民》——袒露上身的自由女神高举三色旗，引领街垒后的民众向前。记录署名欧仁·德拉克罗瓦——法国浪漫主义的主将、色彩与笔触的解放者——现藏巴黎卢浮宫，画幅260×325厘米，公有领域。
-  
+note: '一幅1830年的布面油画：《自由引导人民》——袒露上身的自由女神高举三色旗，引领街垒后的民众向前。记录署名欧仁·德拉克罗瓦——法国浪漫主义的主将、色彩与笔触的解放者——现藏巴黎卢浮宫，画幅260×325厘米，公有领域。
+
+
   1830年7月，查理十世颁布敕令、解散议会并压制出版自由，巴黎人起义三天推翻波旁复辟王朝，史称「光荣三日」。德拉克罗瓦并未亲历街垒，却把新闻里的市民画成寓言：自由女神是寓意与真人同框，倒下的起义者、举枪的少年与翻倒的尸首层层推进，构成一次色彩与构图的实验——整体色调压住局部色块，让寓意与实景互相印证。
-  
-  临这幅画先找三色旗：旗在画面中上部，红白蓝正压在人群之上——构图的中心不是女神的脸，是旗；再看前景那个举枪的少年，他的姿势几乎要把观者一起卷进街垒。
+
+
+  临这幅画先找三色旗：旗在画面中上部，红白蓝正压在人群之上——构图的中心不是女神的脸，是旗；再看前景那个举枪的少年，他的姿势几乎要把观者一起卷进街垒。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《自由引导人民》，作者或署名为欧仁·德拉克罗瓦，年代著录为1830。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1830 by the attributed maker, 自由引导人民 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a selected themes image within Romanticism: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1830，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 自由引导人民 (the attributed maker, 1830) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《自由引导人民》](https://paint19c.chenhua.net/paintings/1830s/delacroix-liberty-1830-6ea9fb95.jpg)
@@ -92,3 +100,9 @@ note: |-
 1830年7月，查理十世颁布敕令、解散议会并压制出版自由，巴黎人起义三天推翻波旁复辟王朝，史称「光荣三日」。德拉克罗瓦并未亲历街垒，却把新闻里的市民画成寓言：自由女神是寓意与真人同框，倒下的起义者、举枪的少年与翻倒的尸首层层推进，构成一次色彩与构图的实验——整体色调压住局部色块，让寓意与实景互相印证。
 
 临这幅画先找三色旗：旗在画面中上部，红白蓝正压在人群之上——构图的中心不是女神的脸，是旗；再看前景那个举枪的少年，他的姿势几乎要把观者一起卷进街垒。
+
+## English
+
+Created around 1830 by the attributed maker, 自由引导人民 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Romanticism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 自由引导人民 (the attributed maker, 1830) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

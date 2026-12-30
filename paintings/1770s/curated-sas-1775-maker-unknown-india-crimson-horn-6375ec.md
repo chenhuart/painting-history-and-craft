@@ -55,43 +55,34 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: b935b34ca32f9a8d29ec006a21a7c3d9f16fcdc0e466373eebaacffa0f5c5ba1
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》（Artist/maker
-  unknown, India – Artist/Maker (India)，1775）
-image_alt_en: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (Artist/maker
-  unknown, India – Artist/Maker (India), 1775)
+image_alt_zh: 《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》（Artist/maker unknown,
+  India – Artist/Maker (India)，1775）
+image_alt_en: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (Artist/maker unknown,
+  India – Artist/Maker (India), 1775)
 image_credit: 维基共享资源，Public domain；原作：Artist/maker unknown, India – Artist/Maker (India)；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: Artist/maker unknown, India – Artist/Maker (India); file
-  page checked 2026-12-29'
+image_credit_en: 'Wikimedia Commons, Public domain; maker: Artist/maker unknown, India – Artist/Maker (India); file page checked
+  2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project.jpg；Public
   domain；数字复制件。
-description_zh: 《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》是南亚的一件水彩作品，来源页著录创作年代约为1775年，作者为Artist/maker
-  unknown, India – Artist/Maker (India)。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project is a watercolour
-  from South Asia, dated around 1775; see the Wikimedia Commons file page for cataloguing.
-note: '《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》是南亚的一件水彩作品，来源页著录创作年代约为1775年，作者为Artist/maker
-  unknown, India – Artist/Maker (India)。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  南亚的图像历史跨越多种媒介、语言与政治共同体。水彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的水彩样本，用于完成区域配额并扩展该地区在1775年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的水彩样本，用于完成区域配额并扩展该地区在1775年前后图像脉络中的覆盖。
-purpose_en: Adds a watercolour sample from South Asia to complete the regional quota and broaden coverage around
-  1775.
-why_here_zh: 《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》（Artist/maker
-  unknown, India – Artist/Maker (India)，约1775年）补入南亚序列，以水彩题材扩展该区域在1775年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (Artist/maker
-  unknown, India – Artist/Maker (India), c. 1775) joins the South Asia sequence as a watercolour, broadening the
-  region's coverage around 1775 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+description_zh: 在南亚的南亚传统绘画脉络里，《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》（Artist/maker
+  unknown, India – Artist/Maker (India)，约1775年）是一件以水彩完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，水彩的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (Artist/maker unknown,
+  India – Artist/Maker (India), c. 1775) is a Watercolour work from South Asia, placed within Traditional painting of South
+  Asia and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+note: 在南亚的南亚传统绘画脉络里，《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》（Artist/maker unknown,
+  India – Artist/Maker (India)，约1775年）是一件以水彩完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，水彩的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为南亚序列补充一件水彩样本，扩展该地区在1775年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Watercolour sample to the South Asia sequence, broadening the region's visual record around 1775 and supporting
+  comparison with related works.
+why_here_zh: 《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragap》（Artist/maker unknown, India – ，约1775年）纳入南亚图像序列，作为水彩与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the South Asia sequence, Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Pro
+  (Artist/maker unknown, India – Artist/Mak, 1775) serves as a Watercolour example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -134,15 +125,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: xAG8hnjQrY8FUw at Google Cultural Institute  maximum zoom level
-  description: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project is a watercolour
-    from South Asia, dated around 1775; see the Wikimedia Commons file page for cataloguing.
+  description: Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project is a watercolour from
+    South Asia, dated around 1775; see the Wikimedia Commons file page for cataloguing.
   date_original: '1775'
   source_ref: File:Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project.jpg
   file_or_record: File:Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project.jpg
 evidence:
-  claim: 'Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (1775), Artist/maker
-    unknown, India – Artist/Maker (India); Source collection (see Wikimedia Commons file page); source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (1775), Artist/maker unknown,
+    India – Artist/Maker (India); Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Maker_unknown,_India_-_Crimson_Horned_Pheasant_(Satyr_Tragapan)_-_Google_Art_Project.jpg
@@ -164,19 +155,19 @@ audit:
 
 ![《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》](https://pre19century.chenhua.net/paintings/1770s/curated-sas-1775-maker-unknown-india-crimson-horn-6375ec-a1a9e106.jpg)
 
-《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》是南亚的一件水彩作品，来源页著录创作年代约为1775年，作者为Artist/maker unknown, India – Artist/Maker (India)。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+在南亚的南亚传统绘画脉络里，《Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project》（Artist/maker unknown, India – Artist/Maker (India)，约1775年）是一件以水彩完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，水彩的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。水彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的水彩样本，用于完成区域配额并扩展该地区在1775年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的水彩样本，用于扩展该地区在1775年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project](https://pre19century.chenhua.net/paintings/1770s/curated-sas-1775-maker-unknown-india-crimson-horn-6375ec-a1a9e106.jpg)
 
-Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project is a watercolour from South Asia, dated around 1775; see the Wikimedia Commons file page for cataloguing.
+Maker unknown, India - Crimson Horned Pheasant (Satyr Tragapan) - Google Art Project (Artist/maker unknown, India – Artist/Maker (India), c. 1775) is a Watercolour work from South Asia, placed within Traditional painting of South Asia and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of South Asia spans many media, languages and political communities. Watercolour works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

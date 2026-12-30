@@ -89,12 +89,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 版画
-note: |-
-  一幅 1514 年的铜版画：《忧郁 I》。刻线版 23.8×18.9 厘米，记录署名阿尔布雷希特·丢勒，现藏克利夫兰艺术博物馆，CC0 开放。源站未提供画面描述，此处以公认艺术史知识概述。
-  
+note: '一幅 1514 年的铜版画：《忧郁 I》。刻线版 23.8×18.9 厘米，记录署名阿尔布雷希特·丢勒，现藏克利夫兰艺术博物馆，CC0 开放。源站未提供画面描述，此处以公认艺术史知识概述。
+
+
   画面是一位带翼的沉思者坐在工具与几何器物之间：圆规、锯、凿、沙漏、多面体与一架梯子散布四周，背景透出彩虹与城市的远景。此画常被艺术史家读作「创作心灵的肖像」——几何与算术的工具指向天文与数学，而人物的停摆与出神则点出「忧郁」的主题：文艺复兴把忧郁（melancolia）从传统四体液说里的悲观气质，翻转为创造力与知识的标志。丢勒本人与人文主义者圈子往还密切，此画的含义至今仍有多种解读。
-  
-  看这幅版先找那个多面体：它出现在画面下缘，从下方角度看会变成一个不规则的「变形」——数学的谜题就藏在版画里；再看人物的手：圆规在握，思想却停在半空。
+
+
+  看这幅版先找那个多面体：它出现在画面下缘，从下方角度看会变成一个不规则的「变形」——数学的谜题就藏在版画里；再看人物的手：圆规在握，思想却停在半空。'
+description_zh: 本页是一件收录于欧洲图像序列的版画文献《忧郁 I》，作者或署名为阿尔布雷希特·丢勒，年代著录为1514。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Melencolia I (Albrecht Dürer, c. 1514) is a print work from Europe, placed within Northern Renaissance and
+  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
+  return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件版画样本，年代著录为1514，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Melencolia I (Albrecht Dürer, 1514) serves as a print example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 ![《忧郁 I》](https://pre19century.chenhua.net/paintings/1510s/durer-melencolia-i-1514-1e585170.jpg)
 
@@ -103,3 +111,9 @@ note: |-
 画面是一位带翼的沉思者坐在工具与几何器物之间：圆规、锯、凿、沙漏、多面体与一架梯子散布四周，背景透出彩虹与城市的远景。此画常被艺术史家读作「创作心灵的肖像」——几何与算术的工具指向天文与数学，而人物的停摆与出神则点出「忧郁」的主题：文艺复兴把忧郁（melancolia）从传统四体液说里的悲观气质，翻转为创造力与知识的标志。丢勒本人与人文主义者圈子往还密切，此画的含义至今仍有多种解读。
 
 看这幅版先找那个多面体：它出现在画面下缘，从下方角度看会变成一个不规则的「变形」——数学的谜题就藏在版画里；再看人物的手：圆规在握，思想却停在半空。
+
+## English
+
+Melencolia I (Albrecht Dürer, c. 1514) is a print work from Europe, placed within Northern Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Melencolia I (Albrecht Dürer, 1514) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

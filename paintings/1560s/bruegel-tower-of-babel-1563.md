@@ -87,14 +87,23 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（木板）
 title_en: The Tower of Babel
-note: |-
-  一幅 1563 年的木板油画：《巴别塔》，114×155 厘米。记录署名老彼得·勃鲁盖尔；现藏维也纳·艺术史博物馆，公有领域开放。源站未提供画面描述，此处按题材传统与勃鲁盖尔公认风格概述。
-  
+note: '一幅 1563 年的木板油画：《巴别塔》，114×155 厘米。记录署名老彼得·勃鲁盖尔；现藏维也纳·艺术史博物馆，公有领域开放。源站未提供画面描述，此处按题材传统与勃鲁盖尔公认风格概述。
+
+
   巴别塔取自《创世记》：人类联合建塔通天，上帝变乱语言，工程中止。勃鲁盖尔把这座未完成的巨塔画成大规模建筑工地——拱门、脚手架、石材与人力层层堆叠，塔越高，画面越拥挤，失序越明显。十六世纪的安特卫普正值建设与贸易的扩张期，工地题材在尼德兰绘画里并不陌生；把圣经故事画成当代工地，是勃鲁盖尔的惯用手法。
-  
+
+
   看这幅画先找工地：脚手架与石材的分布就是「未完工」的证据；再看人群分工——建塔的故事最终讲的是沟通的失败。
-  
-  把视线交给脚手架：石材的堆放、人力的分工与拱门的层叠，让「未完工」有了社会学的意味。一座塔的倒塌，先从语言的断裂开始——画面里那些看不清面孔的工人，就是变乱之后的众生。
+
+
+  把视线交给脚手架：石材的堆放、人力的分工与拱门的层叠，让「未完工」有了社会学的意味。一座塔的倒塌，先从语言的断裂开始——画面里那些看不清面孔的工人，就是变乱之后的众生。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《巴别塔》，作者或署名为老彼得·勃鲁盖尔，年代著录为1563。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Tower of Babel by the attributed maker (c. 1563) is a oil painting work in the Northern Renaissance tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1563，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Tower of Babel (the attributed maker, 1563) serves as a oil painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《巴别塔》](https://pre19century.chenhua.net/paintings/1560s/bruegel-tower-of-babel-1563-8d7238dc.jpg)
@@ -106,3 +115,9 @@ note: |-
 看这幅画先找工地：脚手架与石材的分布就是「未完工」的证据；再看人群分工——建塔的故事最终讲的是沟通的失败。
 
 把视线交给脚手架：石材的堆放、人力的分工与拱门的层叠，让「未完工」有了社会学的意味。一座塔的倒塌，先从语言的断裂开始——画面里那些看不清面孔的工人，就是变乱之后的众生。
+
+## English
+
+The Tower of Babel by the attributed maker (c. 1563) is a oil painting work in the Northern Renaissance tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, The Tower of Babel (the attributed maker, 1563) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

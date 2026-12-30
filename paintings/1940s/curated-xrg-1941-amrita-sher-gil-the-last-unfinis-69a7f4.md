@@ -64,27 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore.jpg；Public domain；数字复制件。
-description_zh: 《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》是跨地域的一件油画作品，来源页著录创作年代约为1941年，作者为Amrita
-  Sher-Gil。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore is a oil painting from Transregional, dated
-  around 1941; see the Wikimedia Commons file page for cataloguing.
-note: '《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》是跨地域的一件油画作品，来源页著录创作年代约为1941年，作者为Amrita Sher-Gil。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入跨地域的油画样本，用于完成区域配额并扩展该地区在1941年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入跨地域的油画样本，用于完成区域配额并扩展该地区在1941年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Transregional to complete the regional quota and broaden coverage around
-  1941.
-why_here_zh: 《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》（Amrita Sher-Gil，约1941年）补入跨地域序列，以油画题材扩展该区域在1941年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore (Amrita Sher-Gil, c. 1941) joins the Transregional
-  sequence as a oil painting, broadening the region's coverage around 1941 and providing a verifiable visual record
-  for comparison with neighbouring and cross-regional entries.
+description_zh: 《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》由Amrita Sher-Gil创作于约1941年，出自跨地域的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
+description_en: Dated around 1941 and attributed to Amrita Sher-Gil, Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore
+  uses Oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Traditional
+  painting of Transregional, comparing its composition and surface with related works from the same region and period.
+note: 《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》由Amrita Sher-Gil创作于约1941年，出自跨地域的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
+purpose_zh: 为跨地域序列补充一件油画样本，扩展该地区在1941年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the transregional contexts sequence, broadening the region's visual record around
+  1941 and supporting comparison with related works.
+why_here_zh: 《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》（Amrita Sher-Gil，约1941年）纳入跨地域图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the transregional contexts sequence, Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore (Amrita Sher-Gil,
+  1941) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -126,16 +117,16 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: 'Sundaram, Vivan (2010). Amrita Sher-Gil: A Self-Portrait in Letters and Writings. Vol. 2. New Delhi:
-    Tulika Books. pp. 774, 811.    ISBN     978-81-89487-59-1 .'
-  description: Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore is a oil painting from Transregional, dated
-    around 1941; see the Wikimedia Commons file page for cataloguing.
+  credit: 'Sundaram, Vivan (2010). Amrita Sher-Gil: A Self-Portrait in Letters and Writings. Vol. 2. New Delhi: Tulika Books.
+    pp. 774, 811.    ISBN     978-81-89487-59-1 .'
+  description: Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore is a oil painting from Transregional, dated around
+    1941; see the Wikimedia Commons file page for cataloguing.
   date_original: '1941'
   source_ref: File:Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore.jpg
   file_or_record: File:Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore.jpg
 evidence:
-  claim: 'Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore (1941), Amrita Sher-Gil; Source collection (see
-    Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore (1941), Amrita Sher-Gil; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_The_Last_Unfinished_Painting_1941_Lahore.jpg
@@ -157,19 +148,19 @@ audit:
 
 ![《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》](https://paint20c.chenhua.net/paintings/1940s/curated-xrg-1941-amrita-sher-gil-the-last-unfinis-69a7f4-bb2b6f43.jpg)
 
-《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》是跨地域的一件油画作品，来源页著录创作年代约为1941年，作者为Amrita Sher-Gil。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore》由Amrita Sher-Gil创作于约1941年，出自跨地域的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入跨地域的油画样本，用于完成区域配额并扩展该地区在1941年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的油画样本，用于扩展该地区在1941年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore](https://paint20c.chenhua.net/paintings/1940s/curated-xrg-1941-amrita-sher-gil-the-last-unfinis-69a7f4-bb2b6f43.jpg)
 
-Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore is a oil painting from Transregional, dated around 1941; see the Wikimedia Commons file page for cataloguing.
+Dated around 1941 and attributed to Amrita Sher-Gil, Amrita Sher-Gil The Last Unfinished Painting 1941 Lahore uses Oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Traditional painting of Transregional, comparing its composition and surface with related works from the same region and period.
 
 The visual history of Transregional spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -77,14 +77,23 @@ image_original_sha256: 0832eeb6d92263dc7362ccadd4da9d61c245a6669745020209d899bd4
 image_processing: long-edge-1600-q82
 title_original: File:Camille Pissarro, The Boulevard Montmartre at Night, 1897.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  卡米耶·毕沙罗 1897 年的布面油画，53.3 × 64.8 厘米，题为《蒙马特大道·夜色》，藏伦敦国家美术馆，属公有领域。
-  
+note: '卡米耶·毕沙罗 1897 年的布面油画，53.3 × 64.8 厘米，题为《蒙马特大道·夜色》，藏伦敦国家美术馆，属公有领域。
+
+
   毕沙罗晚年从巴黎一家酒店的窗口俯视蒙马特大道，画下一组城市夜景：大街斜向右延伸，路灯把湿漉漉的柏油路照成金色的线条，马车、行人和商店橱窗被压缩成短短的笔触。他这时已受眼疾困扰，却在这组城市题材里找到了新的自由。
-  
+
+
   看这张画先找斜线：街道从左下角斜插向右上，两侧的楼房向中间倾斜，形成俯瞰的纵深；再看光点：车窗、橱窗与路灯是画面最亮的部分，其余全部沉入蓝黑的夜色。
-  
-  毕沙罗不再画乡村风景，而是描绘现代城市的节奏与光影。印象派的“瞬间”变成了大都市的夜脉动，这张画是其中较早的一张。
+
+
+  毕沙罗不再画乡村风景，而是描绘现代城市的节奏与光影。印象派的“瞬间”变成了大都市的夜脉动，这张画是其中较早的一张。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《蒙马特大道·夜色》，作者或署名为卡米耶·毕沙罗，年代著录为1897。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1897 and attributed to the attributed maker, 蒙马特大道·夜色 uses painting to address selected themes
+  imagery in the visual culture of Europe. Read it as part of Impressionism, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 蒙马特大道·夜色 (the attributed maker, 1897) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《蒙马特大道·夜色》](https://paint19c.chenhua.net/paintings/1890s/pissarro-boulevard-montmartre-night-1897-0832eeb6.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这张画先找斜线：街道从左下角斜插向右上，两侧的楼房向中间倾斜，形成俯瞰的纵深；再看光点：车窗、橱窗与路灯是画面最亮的部分，其余全部沉入蓝黑的夜色。
 
 毕沙罗不再画乡村风景，而是描绘现代城市的节奏与光影。印象派的“瞬间”变成了大都市的夜脉动，这张画是其中较早的一张。
+
+## English
+
+Dated around 1897 and attributed to the attributed maker, 蒙马特大道·夜色 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Impressionism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 蒙马特大道·夜色 (the attributed maker, 1897) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

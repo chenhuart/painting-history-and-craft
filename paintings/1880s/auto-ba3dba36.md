@@ -51,9 +51,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:12:02'
   raw_license: Public domain
   credit: Giovanni Battista Castagneto
-  description: 'The port of Rio de Janeiro label QS:Lpt,"Porto do Rio de Janeiro"
-    label QS:Len,"The port of Rio de Janeiro" | Scan: MNBA/Banco Santos catalogue,
-    São Paulo, 2002. | 1884 date QS:P571,+1884-00-00T00:00:00Z/9'
+  description: 'The port of Rio de Janeiro label QS:Lpt,"Porto do Rio de Janeiro" label QS:Len,"The port of Rio de Janeiro"
+    | Scan: MNBA/Banco Santos catalogue, São Paulo, 2002. | 1884 date QS:P571,+1884-00-00T00:00:00Z/9'
   date_original: '1884'
   source_ref: File:Giovanni Battista Castagneto - Porto do Rio de Janeiro (2).jpg
   file_or_record: File:Giovanni Battista Castagneto - Porto do Rio de Janeiro (2).jpg
@@ -86,12 +85,21 @@ image_original_sha256: 9cc30217573f41ca198f5abb5db22b9fa3d5c2bfe003a211fd990c5b3
 image_processing: long-edge-1600-q82
 title_original: Giovanni Battista Castagneto - Porto d
 title_note: 按源站文件名/题名补全
-note: |-
-  一幅约1884年的油画：《里约热内卢港（第二幅）》。记录署名 Giovanni Battista Castagneto（乔瓦尼·巴蒂斯塔·卡斯塔涅托）——在巴西活动的意大利裔画家，印象主义倾向——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
-  
+note: '一幅约1884年的油画：《里约热内卢港（第二幅）》。记录署名 Giovanni Battista Castagneto（乔瓦尼·巴蒂斯塔·卡斯塔涅托）——在巴西活动的意大利裔画家，印象主义倾向——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
+
+
   卡斯塔涅托有意大利训练背景，1880年代在里约画港口与城市风景；里约港系列记录里约作为巴西首都的港口景观，第二幅的标号说明他对同一题材的反复描绘——组景是十九世纪风景画家的常规操作，同一机位的多幅写生让港口在不同天气与光线下各成一张档案。
-  
-  看这幅画先找水面与船只：港口场景是水上的船，倒影是关键；再看岸线与建筑——港口景观的深度由水到岸的层次叠加而成，数一数帆影有几重。
+
+
+  看这幅画先找水面与船只：港口场景是水上的船，倒影是关键；再看岸线与建筑——港口景观的深度由水到岸的层次叠加而成，数一数帆影有几重。'
+description_zh: 本页是一件收录于中南美图像序列的油画文献《里约港（其二）》，作者或署名为Giovanni Battista Castagneto，年代著录为1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Port of Rio de Janeiro II (Giovanni Battista Castagneto, c. 1884) is a oil painting work from transregional
+  contexts, placed within Impressionism and centred on the theme of landscape. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件油画样本，年代著录为1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Port of Rio de Janeiro II (Giovanni Battista Castagneto, 1884) serves
+  as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Giovanni Battista Castagneto - Porto do Rio de Janeiro (2)](https://paint19c.chenhua.net/paintings/1880s/auto-ba3dba36-9cc30217.jpg)
@@ -101,3 +109,9 @@ note: |-
 卡斯塔涅托有意大利训练背景，1880年代在里约画港口与城市风景；里约港系列记录里约作为巴西首都的港口景观，第二幅的标号说明他对同一题材的反复描绘——组景是十九世纪风景画家的常规操作，同一机位的多幅写生让港口在不同天气与光线下各成一张档案。
 
 看这幅画先找水面与船只：港口场景是水上的船，倒影是关键；再看岸线与建筑——港口景观的深度由水到岸的层次叠加而成，数一数帆影有几重。
+
+## English
+
+Port of Rio de Janeiro II (Giovanni Battista Castagneto, c. 1884) is a oil painting work from transregional contexts, placed within Impressionism and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Port of Rio de Janeiro II (Giovanni Battista Castagneto, 1884) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

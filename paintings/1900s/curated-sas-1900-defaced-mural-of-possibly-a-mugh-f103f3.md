@@ -4,12 +4,12 @@ collection: paintings
 content_type: painting
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
-  Fort, Punjab, circa 17th century》
-title_en: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+title: 《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort, Punjab,
+  circa 17th century》
+title_en: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort,
+  Punjab, circa 17th century
+title_original: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
   Fort, Punjab, circa 17th century
-title_original: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-  of Lahore Fort, Punjab, circa 17th century
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1900
 date_label: '1900'
@@ -58,44 +58,33 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 84661707245e4d2f69eea56849d39067810362b8f4c9599802aefe1deb4fe9e9
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-  of Lahore Fort, Punjab, circa 17th century》（Mughal muralists，1900）
-image_alt_en: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of
-  Lahore Fort, Punjab, circa 17th century (Mughal muralists, 1900)
+image_alt_zh: 《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+  Fort, Punjab, circa 17th century》（Mughal muralists，1900）
+image_alt_en: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort,
+  Punjab, circa 17th century (Mughal muralists, 1900)
 image_credit: 维基共享资源，Public domain；原作：Mughal muralists；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Mughal muralists; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on
-  the north wall of Lahore Fort, Punjab, circa 17th century.jpg；Public domain；数字复制件。
-description_zh: 《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-  of Lahore Fort, Punjab, circa 17th century》是南亚的一件细密画作品，来源页著录创作年代约为1900年，作者为Mughal muralists。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-  of Lahore Fort, Punjab, circa 17th century. It is proposed that the mural was deliberately damaged by musket fire.
-  The mural is located in a little Sedari pavilion that stands on the North Wall and has a little dome at either
-  end and a Bengal arch in-between. Its ceiling bears a patch of floral work in
-note: '《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
-  Fort, Punjab, circa 17th century》是南亚的一件细密画作品，来源页著录创作年代约为1900年，作者为Mughal muralists。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  南亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a miniature painting sample from South Asia to complete the regional quota and broaden coverage
-  around 1900.
-why_here_zh: 《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of
-  Lahore Fort, Punjab, circa 17th century》（Mughal muralists，约1900年）补入南亚序列，以细密画题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of
-  Lahore Fort, Punjab, circa 17th century (Mughal muralists, c. 1900) joins the South Asia sequence as a miniature
-  painting, broadening the region's coverage around 1900 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north
+  wall of Lahore Fort, Punjab, circa 17th century.jpg；Public domain；数字复制件。
+description_zh: 约1900年前后，Mughal muralists以细密画完成了《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari
+  on the nort》，这件作品被归入南亚的南亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: Dated around 1900 and attributed to Mughal muralists, Defaced mural of possibly a Mughal prince, likely Dara
+  Shikoh, from the Sedari on the nort uses Miniature painting to address selected themes imagery in the visual culture of
+  South Asia. Read it as part of Traditional painting of South Asia, comparing its composition and surface with related works
+  from the same region and period.
+note: 约1900年前后，Mughal muralists以细密画完成了《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the
+  nort》，这件作品被归入南亚的南亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为南亚序列补充一件细密画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Miniature painting sample to the South Asia sequence, broadening the region's visual record around 1900
+  and supporting comparison with related works.
+why_here_zh: 《Defaced mural of possibly a Mughal prince, likely Dara Shiko》（Mughal muralists，约1900年）纳入南亚图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the South Asia sequence, Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari o
+  (Mughal muralists, 1900) serves as a Miniature painting example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -138,22 +127,22 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: '[3]'
-  description: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-    of Lahore Fort, Punjab, circa 17th century. It is proposed that the mural was deliberately damaged by musket
-    fire. The mural is located in a little Sedari pavilion that stands on the North Wall and has a little dome at
-    either end and a Bengal arch in-between. Its ceiling bears a patch of floral work in
+  description: Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+    Fort, Punjab, circa 17th century. It is proposed that the mural was deliberately damaged by musket fire. The mural is
+    located in a little Sedari pavilion that stands on the North Wall and has a little dome at either end and a Bengal arch
+    in-between. Its ceiling bears a patch of floral work in
   date_original: '1900'
-  source_ref: File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-    of Lahore Fort, Punjab, circa 17th century.jpg
-  file_or_record: File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north
-    wall of Lahore Fort, Punjab, circa 17th century.jpg
+  source_ref: File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+    Fort, Punjab, circa 17th century.jpg
+  file_or_record: File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of
+    Lahore Fort, Punjab, circa 17th century.jpg
 evidence:
-  claim: 'Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
-    Fort, Punjab, circa 17th century (1900), Mughal muralists; Source collection (see Wikimedia Commons file page);
-    source: Wikimedia Commons file page and license metadata.'
+  claim: 'Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort,
+    Punjab, circa 17th century (1900), Mughal muralists; Source collection (see Wikimedia Commons file page); source: Wikimedia
+    Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall
-    of Lahore Fort, Punjab, circa 17th century.jpg
+  catalog_id: File:Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore
+    Fort, Punjab, circa 17th century.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Defaced_mural_of_possibly_a_Mughal_prince,_likely_Dara_Shikoh,_from_the_Sedari_on_the_north_wall_of_Lahore_Fort,_Punjab,_circa_17th_century.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -173,19 +162,19 @@ audit:
 
 ![《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort, Punjab, circa 17th century》](https://paint20c.chenhua.net/paintings/1900s/curated-sas-1900-defaced-mural-of-possibly-a-mugh-f103f3-9da65fb8.jpg)
 
-《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort, Punjab, circa 17th century》是南亚的一件细密画作品，来源页著录创作年代约为1900年，作者为Mughal muralists。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约1900年前后，Mughal muralists以细密画完成了《Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the nort》，这件作品被归入南亚的南亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的细密画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort, Punjab, circa 17th century](https://paint20c.chenhua.net/paintings/1900s/curated-sas-1900-defaced-mural-of-possibly-a-mugh-f103f3-9da65fb8.jpg)
 
-Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the north wall of Lahore Fort, Punjab, circa 17th century. It is proposed that the mural was deliberately damaged by musket fire. The mural is located in a little Sedari pavilion that stands on the North Wall and has a little dome at either end and a Bengal arch in-between. Its ceiling bears a patch of floral work in
+Dated around 1900 and attributed to Mughal muralists, Defaced mural of possibly a Mughal prince, likely Dara Shikoh, from the Sedari on the nort uses Miniature painting to address selected themes imagery in the visual culture of South Asia. Read it as part of Traditional painting of South Asia, comparing its composition and surface with related works from the same region and period.
 
 The visual history of South Asia spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

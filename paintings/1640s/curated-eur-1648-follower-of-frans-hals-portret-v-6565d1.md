@@ -64,26 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Follower of Frans Hals - Portret van Frans Hals (RKD B17b).jpg；Public domain；数字复制件。
-description_zh: 《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》是欧洲的一件油画作品，来源页著录创作年代约为1648年，作者为After
-  Frans Hals。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Follower of Frans Hals - Portret van Frans Hals (RKD B17b) is a oil painting from Europe, dated
-  around 1648; see the Wikimedia Commons file page for cataloguing.
-note: '《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》是欧洲的一件油画作品，来源页著录创作年代约为1648年，作者为After Frans Hals。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的油画样本，用于完成区域配额并扩展该地区在1648年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入欧洲的油画样本，用于完成区域配额并扩展该地区在1648年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Europe to complete the regional quota and broaden coverage around 1648.
-why_here_zh: 《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》（After Frans Hals，约1648年）补入欧洲序列，以油画题材扩展该区域在1648年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Follower of Frans Hals - Portret van Frans Hals (RKD B17b) (After Frans Hals, c. 1648) joins the Europe
-  sequence as a oil painting, broadening the region's coverage around 1648 and providing a verifiable visual record
-  for comparison with neighbouring and cross-regional entries.
+description_zh: 约1648年前后，After Frans Hals以油画完成了《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》，这件作品被归入欧洲的欧洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: Dated around 1648 and attributed to After Frans Hals, Follower of Frans Hals - Portret van Frans Hals (RKD
+  B17b) uses Oil painting to address landscape imagery in the visual culture of Europe. Read it as part of Traditional painting
+  of Europe, comparing its composition and surface with related works from the same region and period.
+note: 约1648年前后，After Frans Hals以油画完成了《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》，这件作品被归入欧洲的欧洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1648年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1648 and supporting
+  comparison with related works.
+why_here_zh: 《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》（After Frans Hals，约1648年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, Follower of Frans Hals - Portret van Frans Hals (RKD B17b) (After Frans Hals, 1648) serves
+  as a Oil painting example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -126,14 +118,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://research.rkd.nl/nl/detail/https%3A%2f%2fdata.rkd.nl%2fimages%2f30638
-  description: Follower of Frans Hals - Portret van Frans Hals (RKD B17b) is a oil painting from Europe, dated around
-    1648; see the Wikimedia Commons file page for cataloguing.
+  description: Follower of Frans Hals - Portret van Frans Hals (RKD B17b) is a oil painting from Europe, dated around 1648;
+    see the Wikimedia Commons file page for cataloguing.
   date_original: '1648'
   source_ref: File:Follower of Frans Hals - Portret van Frans Hals (RKD B17b).jpg
   file_or_record: File:Follower of Frans Hals - Portret van Frans Hals (RKD B17b).jpg
 evidence:
-  claim: 'Follower of Frans Hals - Portret van Frans Hals (RKD B17b) (1648), After Frans Hals; Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Follower of Frans Hals - Portret van Frans Hals (RKD B17b) (1648), After Frans Hals; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Follower of Frans Hals - Portret van Frans Hals (RKD B17b).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Follower_of_Frans_Hals_-_Portret_van_Frans_Hals_(RKD_B17b).jpg
@@ -155,19 +147,19 @@ audit:
 
 ![《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》](https://pre19century.chenhua.net/paintings/1640s/curated-eur-1648-follower-of-frans-hals-portret-v-6565d1-188e1a7d.jpg)
 
-《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》是欧洲的一件油画作品，来源页著录创作年代约为1648年，作者为After Frans Hals。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约1648年前后，After Frans Hals以油画完成了《Follower of Frans Hals - Portret van Frans Hals (RKD B17b)》，这件作品被归入欧洲的欧洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的油画样本，用于完成区域配额并扩展该地区在1648年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1648年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Follower of Frans Hals - Portret van Frans Hals (RKD B17b)](https://pre19century.chenhua.net/paintings/1640s/curated-eur-1648-follower-of-frans-hals-portret-v-6565d1-188e1a7d.jpg)
 
-Follower of Frans Hals - Portret van Frans Hals (RKD B17b) is a oil painting from Europe, dated around 1648; see the Wikimedia Commons file page for cataloguing.
+Dated around 1648 and attributed to After Frans Hals, Follower of Frans Hals - Portret van Frans Hals (RKD B17b) uses Oil painting to address landscape imagery in the visual culture of Europe. Read it as part of Traditional painting of Europe, comparing its composition and surface with related works from the same region and period.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

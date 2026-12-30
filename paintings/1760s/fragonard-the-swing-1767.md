@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: The Swing
-note: |-
-  一幅约1767至1768年的油画：《秋千》，81×64.2厘米。记录署名让-奥诺雷·弗拉戈纳尔——洛可可晚期的代表画家；现藏伦敦华莱士收藏馆，公有领域开放。
+note: '一幅约1767至1768年的油画：《秋千》，81×64.2厘米。记录署名让-奥诺雷·弗拉戈纳尔——洛可可晚期的代表画家；现藏伦敦华莱士收藏馆，公有领域开放。
+
   《秋千》是洛可可最著名的图像之一：花园深处，少妇坐在秋千上踢飞一只鞋，画面外的阴影里一位老者拉着绳子；丘比特雕像在树影中「嘘声」。整个画面是一场游戏——轻佻、甜美、带一点挑逗，是华托之后洛可可欢愉题材的极致。弗拉戈纳尔以快速的碎笔与粉绿堆出花园的空气感，笔触比华托更快、颜色更亮。画面细节以公认艺术史知识为准。
+
   看这幅画先找那只飞出去的鞋：它把视线引向画外的摇绳人——情节在画框之外完成；再看丘比特雕像的手指，那是画师给观者的一个「保密」手势。
-  补充：画面为荡秋千的少女，裙摆与树影构成动势，洛可可的轻快笔触；观看时先找裙摆的位置，再看树影的呼应。
+
+  补充：画面为荡秋千的少女，裙摆与树影构成动势，洛可可的轻快笔触；观看时先找裙摆的位置，再看树影的呼应。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《秋千》，作者或署名为让-奥诺雷·弗拉戈纳尔，年代著录为约1767–1768。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1767 and attributed to the attributed maker, The Swing uses oil painting to address selected
+  themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1767–1768，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Swing (the attributed maker, 1767) serves as a oil painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《秋千》](https://pre19century.chenhua.net/paintings/1760s/fragonard-the-swing-1767-29b54f65.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这幅画先找那只飞出去的鞋：它把视线引向画外的摇绳人——情节在画框之外完成；再看丘比特雕像的手指，那是画师给观者的一个「保密」手势。
 补充：画面为荡秋千的少女，裙摆与树影构成动势，洛可可的轻快笔触；观看时先找裙摆的位置，再看树影的呼应。
+
+## English
+
+Dated around 1767 and attributed to the attributed maker, The Swing uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Swing (the attributed maker, 1767) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

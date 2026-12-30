@@ -4,12 +4,12 @@ collection: paintings
 content_type: painting
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the
-  Hyksos" in hieroglyphs)》
-title_en: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs)
-title_original: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs)
+title: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos"
+  in hieroglyphs)》
+title_en: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos"
+  in hieroglyphs)
+title_original: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the
+  Hyksos" in hieroglyphs)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 2020
 date_label: '2020'
@@ -58,42 +58,31 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 8ee045e4b0c1f129a9e766ecc29d19d52ff6224fdc306ef0a929acf9018ad9f6
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs)》（Macquarie University，2020）
-image_alt_en: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs) (Macquarie University, 2020)
+image_alt_zh: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos"
+  in hieroglyphs)》（Macquarie University，2020）
+image_alt_en: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos"
+  in hieroglyphs) (Macquarie University, 2020)
 image_credit: 维基共享资源，Public domain；原作：Macquarie University；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Macquarie University; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail
-  mentioning "Abisha the Hyksos" in hieroglyphs).jpg；Public domain；数字复制件。
-description_zh: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs)》是西亚·北非的一件灰泥壁画作品，来源页著录创作年代约为2020年，作者为Macquarie University。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (detail of "Abisha the
-  Hyksos")
-note: '《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the
-  Hyksos" in hieroglyphs)》是西亚·北非的一件灰泥壁画作品，来源页著录创作年代约为2020年，作者为Macquarie University。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  西亚·北非的图像历史跨越多种媒介、语言与政治共同体。灰泥壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的灰泥壁画样本，用于完成区域配额并扩展该地区在2020年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入西亚·北非的灰泥壁画样本，用于完成区域配额并扩展该地区在2020年前后图像脉络中的覆盖。
-purpose_en: Adds a stucco wall painting sample from West Asia and North Africa to complete the regional quota and
-  broaden coverage around 2020.
-why_here_zh: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs)》（Macquarie University，约2020年）补入西亚·北非序列，以灰泥壁画题材扩展该区域在2020年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-  the Hyksos" in hieroglyphs) (Macquarie University, c. 2020) joins the West Asia and North Africa sequence as a
-  stucco wall painting, broadening the region's coverage around 2020 and providing a verifiable visual record for
-  comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning
+  "Abisha the Hyksos" in hieroglyphs).jpg；Public domain；数字复制件。
+description_zh: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mention》（Macquarie University，约2020年）以灰泥壁画创作，属于西亚·北非的信仰题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 2020 and attributed to Macquarie University, Painting of foreign delegation in the tomb of Khnumhotep
+  II circa 1900 BCE (Detail mention uses Stucco wall painting to address selected themes imagery in the visual culture of
+  West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition
+  and surface with related works from the same region and period.
+note: 《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mention》（Macquarie University，约2020年）以灰泥壁画创作，属于西亚·北非的信仰题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为西亚·北非序列补充一件灰泥壁画样本，扩展该地区在2020年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Stucco wall painting sample to the West Asia and North Africa sequence, broadening the region's visual
+  record around 2020 and supporting comparison with related works.
+why_here_zh: 《Painting of foreign delegation in the tomb of Khnumhotep II 》（Macquarie University，约2020年）纳入西亚·北非图像序列，作为灰泥壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the West Asia and North Africa sequence, Painting of foreign delegation in the tomb of Khnumhotep II circa
+  1900 BCE (Deta (Macquarie University, 2020) serves as a Stucco wall painting example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -135,22 +124,20 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: "Benihassan Project  \n \nPhotograph of a 2-Dimentional object which is in the Public Domain, hence PD-Art\
-    \ applies"
-  description: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (detail of "Abisha the
-    Hyksos")
+  credit: "Benihassan Project  \n \nPhotograph of a 2-Dimentional object which is in the Public Domain, hence PD-Art applies"
+  description: Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (detail of "Abisha the Hyksos")
   date_original: '2020'
-  source_ref: File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning
-    "Abisha the Hyksos" in hieroglyphs).jpg
-  file_or_record: File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning
-    "Abisha the Hyksos" in hieroglyphs).jpg
+  source_ref: File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the
+    Hyksos" in hieroglyphs).jpg
+  file_or_record: File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
+    the Hyksos" in hieroglyphs).jpg
 evidence:
-  claim: 'Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha
-    the Hyksos" in hieroglyphs) (2020), Macquarie University; Source collection (see Wikimedia Commons file page);
-    source: Wikimedia Commons file page and license metadata.'
+  claim: 'Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos"
+    in hieroglyphs) (2020), Macquarie University; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
+    file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning
-    "Abisha the Hyksos" in hieroglyphs).jpg
+  catalog_id: File:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the
+    Hyksos" in hieroglyphs).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Painting_of_foreign_delegation_in_the_tomb_of_Khnumhotep_II_circa_1900_BCE_(Detail_mentioning_%22Abisha_the_Hyksos%22_in_hieroglyphs).jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -170,19 +157,19 @@ audit:
 
 ![《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos" in hieroglyphs)》](https://paint21c.chenhua.net/paintings/2020s/curated-wana-2020-painting-of-foreign-delegation-i-883c70-fe1f91f2.jpg)
 
-《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos" in hieroglyphs)》是西亚·北非的一件灰泥壁画作品，来源页著录创作年代约为2020年，作者为Macquarie University。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mention》（Macquarie University，约2020年）以灰泥壁画创作，属于西亚·北非的信仰题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。灰泥壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的灰泥壁画样本，用于完成区域配额并扩展该地区在2020年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入西亚·北非的灰泥壁画样本，用于扩展该地区在2020年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos" in hieroglyphs)](https://paint21c.chenhua.net/paintings/2020s/curated-wana-2020-painting-of-foreign-delegation-i-883c70-fe1f91f2.jpg)
 
-Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (detail of "Abisha the Hyksos")
+Dated around 2020 and attributed to Macquarie University, Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mention uses Stucco wall painting to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Stucco wall painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -99,14 +99,23 @@ audit:
   reason: CC0 开放图像；题名、年代、许可与文件页著录核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  丰斯·海恩斯布鲁克 1990 年的布面丙烯，题为《有太阳的抽象风景》，由艺术家自行发布，以 CC0 开放。绿色和黄色为主。标题仍叫“风景”，但画面没有可辨认的山、树或路；太阳变成一块色域，地景被压缩成颜色之间的关系。
-  
+note: '丰斯·海恩斯布鲁克 1990 年的布面丙烯，题为《有太阳的抽象风景》，由艺术家自行发布，以 CC0 开放。绿色和黄色为主。标题仍叫“风景”，但画面没有可辨认的山、树或路；太阳变成一块色域，地景被压缩成颜色之间的关系。
+
+
   1990 年的这件作品里，绿色和黄色被推到画面上方，太阳不再是天体，而是一块让地景失重的颜色。标题仍叫“风景”，但画面没有可辨认的山、树或路；地景被压缩成颜色之间的关系。
-  
+
+
   看这张画先找色域：绿与黄的大块互相渗透，太阳是其中一块更亮的黄；再看边缘：色域之间没有轮廓线，靠色温分开。
-  
-  绿色和黄色被推到画面上方，太阳不再是天体，而是一块让地景失重的颜色。它说明 1990 年代的风景画可以不依赖地平线，仍然让人感到“在外面”。
+
+
+  绿色和黄色被推到画面上方，太阳不再是天体，而是一块让地景失重的颜色。它说明 1990 年代的风景画可以不依赖地平线，仍然让人感到“在外面”。'
+description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《有太阳的抽象风景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1990。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Abstract Landscape with Sun (Fons Heijnsbroek, c. 1990) is a acrylic on canvas work from Europe, placed within
+  Abstract art and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件布面丙烯样本，年代著录为1990，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Abstract Landscape with Sun (Fons Heijnsbroek, 1990) serves as a acrylic on canvas example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -121,3 +130,9 @@ note: |-
 看这张画先找色域：绿与黄的大块互相渗透，太阳是其中一块更亮的黄；再看边缘：色域之间没有轮廓线，靠色温分开。
 
 绿色和黄色被推到画面上方，太阳不再是天体，而是一块让地景失重的颜色。它说明 1990 年代的风景画可以不依赖地平线，仍然让人感到“在外面”。
+
+## English
+
+Abstract Landscape with Sun (Fons Heijnsbroek, c. 1990) is a acrylic on canvas work from Europe, placed within Abstract art and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Abstract Landscape with Sun (Fons Heijnsbroek, 1990) serves as a acrylic on canvas example of landscape imagery and a point of comparison with related works from the same region and across regions.

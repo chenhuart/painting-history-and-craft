@@ -77,12 +77,20 @@ image_original_sha256: cf782d138a89fa250ab628ad4442e346155eb9373b4c2e6675b37c35e
 image_processing: long-edge-1600-q82
 title_original: File:Courbet LAtelier du peintre.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1855年的布面油画：库尔贝的画室全景——他把自己七年的艺术生活与周围的人群一起画进一间屋子。记录署名居斯塔夫·库尔贝——现实主义旗手——现藏巴黎奥赛博物馆，画幅361×598厘米，公有领域。源站著录未附画面细述，画面依画史通例收敛描述。
-  
+note: '一幅1855年的布面油画：库尔贝的画室全景——他把自己七年的艺术生活与周围的人群一起画进一间屋子。记录署名居斯塔夫·库尔贝——现实主义旗手——现藏巴黎奥赛博物馆，画幅361×598厘米，公有领域。源站著录未附画面细述，画面依画史通例收敛描述。
+
+
   1855年库尔贝在官方沙龙之外自建现实主义展馆，这幅画室就是展馆的门面：画面中央是画家本人作画，两侧是模特、工人、收藏者与缪斯——他把社会左右两端布置进一个寓言，用画室作宣言。此画后在1892年被毁，今存版本系据照片与草图重构——重构本身已成画史的一段公案。
-  
-  看这幅画先找中央的画架：库尔贝的背影挡住了他正在画的内容——他拒绝天才自画像，让劳动与旁观者平分画面；再看左边的人群与右边的梦境，那是他立场的两极。
+
+
+  看这幅画先找中央的画架：库尔贝的背影挡住了他正在画的内容——他拒绝天才自画像，让劳动与旁观者平分画面；再看左边的人群与右边的梦境，那是他立场的两极。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《画室》，作者或署名为居斯塔夫·库尔贝，年代著录为1855。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 画室 (the attributed maker, c. 1855) is a painting work from Europe, placed within Realism and centred on the
+  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 画室 (the attributed maker, 1855) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《画室》](https://paint19c.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg)
@@ -92,3 +100,9 @@ note: |-
 1855年库尔贝在官方沙龙之外自建现实主义展馆，这幅画室就是展馆的门面：画面中央是画家本人作画，两侧是模特、工人、收藏者与缪斯——他把社会左右两端布置进一个寓言，用画室作宣言。此画后在1892年被毁，今存版本系据照片与草图重构——重构本身已成画史的一段公案。
 
 看这幅画先找中央的画架：库尔贝的背影挡住了他正在画的内容——他拒绝天才自画像，让劳动与旁观者平分画面；再看左边的人群与右边的梦境，那是他立场的两极。
+
+## English
+
+画室 (the attributed maker, c. 1855) is a painting work from Europe, placed within Realism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 画室 (the attributed maker, 1855) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

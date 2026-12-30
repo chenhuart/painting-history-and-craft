@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 纸本水墨
 title_en: Woods and Valleys of Mount Yu
-note: |-
-  一幅 1355 年的纸本水墨：《渔庄秋霁图》——倪瓒晚年代表作。画心 96.1×46.9 厘米，现藏上海博物馆，公有领域开放。
+note: '一幅 1355 年的纸本水墨：《渔庄秋霁图》——倪瓒晚年代表作。画心 96.1×46.9 厘米，现藏上海博物馆，公有领域开放。
+
   这幅画的构图是倪瓒的标准式：一河两岸，近坡疏树，中景大片空白为水，对岸远山平铺——中间的空不画一笔，却是整幅画的呼吸。倪瓒（1301–1374）出身无锡富室，元末散尽家财、扁舟太湖，晚年定居淀山湖畔；他的画被称为「天真幽淡」，等于把人品直接画进了构图。画上的题跋常自述此景乃秋日初晴、渔庄远望所见——画题与画法在此合一。
+
   看这幅画先找中间那片空白：那不是没有东西，而是水、是空气、是秋霁后的天光。倪瓒的留白是实有的空——看懂了空，才看懂了他。
-  补充：画面为渔庄秋霁图，倪瓒晚年的一河两岸构图构成主体；观看时先找两岸的树，再看水面的留白。
+
+  补充：画面为渔庄秋霁图，倪瓒晚年的一河两岸构图构成主体；观看时先找两岸的树，再看水面的留白。'
+description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《渔庄秋霁图》，作者或署名为倪瓒，年代著录为1355。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1355 by the attributed maker, Woods and Valleys of Mount Yu belongs to the visual tradition
+  of China and is rendered in painting. It can be read as a landscape image within Yuan literati landscape: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纸本水墨样本，年代著录为1355，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Woods and Valleys of Mount Yu (the attributed maker, 1355) serves as a painting example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《渔庄秋霁图》](https://pre19century.chenhua.net/paintings/1350s/ni-zan-woods-valleys-1355-55ad7cb4.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这幅画先找中间那片空白：那不是没有东西，而是水、是空气、是秋霁后的天光。倪瓒的留白是实有的空——看懂了空，才看懂了他。
 补充：画面为渔庄秋霁图，倪瓒晚年的一河两岸构图构成主体；观看时先找两岸的树，再看水面的留白。
+
+## English
+
+Created around 1355 by the attributed maker, Woods and Valleys of Mount Yu belongs to the visual tradition of China and is rendered in painting. It can be read as a landscape image within Yuan literati landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Woods and Valleys of Mount Yu (the attributed maker, 1355) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

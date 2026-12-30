@@ -51,12 +51,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:29:13'
   raw_license: Public domain
   credit: Wilhelm Leibl (Germany, Cologne, 1844-1900)
-  description: 'Portrait of an old woman | Germany, circa 1865 Alternate Title: Bildnis
-    einer alten Frau Volume, number, page: 3, no. 2 (1897); following page 94 Prints;
-    etchings Etching on wove paper Plate: 8 1/4 x 6 1/4 in. (20.95 x 15.87 cm) The
-    Robert Gore Rifkind Center for German Expressionist Studies, purchased with funds
-    provided by Anna Bing Arnold, Museum Associates Acquisition Fund, and deaccession
-    funds (83.1.1354c) German Expressionism | Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31936930-O3.jpg
+  description: 'Portrait of an old woman | Germany, circa 1865 Alternate Title: Bildnis einer alten Frau Volume, number, page:
+    3, no. 2 (1897); following page 94 Prints; etchings Etching on wove paper Plate: 8 1/4 x 6 1/4 in. (20.95 x 15.87 cm)
+    The Robert Gore Rifkind Center for German Expressionist Studies, purchased with funds provided by Anna Bing Arnold, Museum
+    Associates Acquisition Fund, and deaccession funds (83.1.1354c) German Expressionism | Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31936930-O3.jpg
     Gallery: http://collections.lacma.org/node/197456 archive copy a'
   date_original: '1865'
   source_ref: File:Portrait of an old woman LACMA 83.1.1354c.jpg
@@ -88,12 +86,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1001ca468eb14a1b8ec2cce6ccd717e99d1d8d94289f492e5527fe020eceeb3c
 image_processing: long-edge-1600-q82
-note: |-
-  一幅约1865年的版画：《老妇肖像》。记录署名 Wilhelm Leibl（威廉·莱布尔，1844–1900）——德国现实主义画家，以农民与市民肖像著称——现藏洛杉矶郡立美术馆，版画；源站未著录尺寸与画面细节，公有领域，此条依字段与题材通例收敛为档案卡正文。
-  
+note: '一幅约1865年的版画：《老妇肖像》。记录署名 Wilhelm Leibl（威廉·莱布尔，1844–1900）——德国现实主义画家，以农民与市民肖像著称——现藏洛杉矶郡立美术馆，版画；源站未著录尺寸与画面细节，公有领域，此条依字段与题材通例收敛为档案卡正文。
+
+
   莱布尔在慕尼黑一带画农民与市民，人物正面、厚重、光线平实，被同时代人称为德国的现实主义；版画复制让他的油画走进普通家庭，老妇肖像是他农民面孔谱系的一环——皱纹、头巾与手都被如实记录而非美化。十九世纪六十年代的德国，现实主义正从法国输入本地画坛，肖像成为检验「不美化」立场的试金石。
-  
-  看这幅版画先找脸：老妇的皱纹如何用线与色调分层——莱布尔的版画不回避皮肤；再看头巾与衣领，那是身份的坐标。
+
+
+  看这幅版画先找脸：老妇的皱纹如何用线与色调分层——莱布尔的版画不回避皮肤；再看头巾与衣领，那是身份的坐标。'
+description_zh: 本页是一件收录于跨地域图像序列的版画文献《老妇肖像》，作者或署名为Wilhelm Leibl，年代著录为1865。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait of an Old Woman by Wilhelm Leibl (c. 1865) is a print work in the Realism tradition of transregional
+  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件版画样本，年代著录为1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of an Old Woman (Wilhelm Leibl, 1865) serves as a print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
@@ -103,3 +109,9 @@ note: |-
 莱布尔在慕尼黑一带画农民与市民，人物正面、厚重、光线平实，被同时代人称为德国的现实主义；版画复制让他的油画走进普通家庭，老妇肖像是他农民面孔谱系的一环——皱纹、头巾与手都被如实记录而非美化。十九世纪六十年代的德国，现实主义正从法国输入本地画坛，肖像成为检验「不美化」立场的试金石。
 
 看这幅版画先找脸：老妇的皱纹如何用线与色调分层——莱布尔的版画不回避皮肤；再看头巾与衣领，那是身份的坐标。
+
+## English
+
+Portrait of an Old Woman by Wilhelm Leibl (c. 1865) is a print work in the Realism tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait of an Old Woman (Wilhelm Leibl, 1865) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

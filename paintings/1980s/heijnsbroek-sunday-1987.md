@@ -99,14 +99,23 @@ audit:
   reason: CC0 开放图像；题名、年代、许可与文件页著录核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  丰斯·海恩斯布鲁克 1987 年的布面丙烯，约 66 × 50 厘米，题为《一个星期日下午》，由艺术家自行发布，以 CC0 开放。画面是艺术家在冯德尔公园散步时的自画像式记录；颜色比形体更先到达，人物被留在公园的光线和人群中。
-  
+note: '丰斯·海恩斯布鲁克 1987 年的布面丙烯，约 66 × 50 厘米，题为《一个星期日下午》，由艺术家自行发布，以 CC0 开放。画面是艺术家在冯德尔公园散步时的自画像式记录；颜色比形体更先到达，人物被留在公园的光线和人群中。
+
+
   海恩斯布鲁克是荷兰当代画家，长期以散步与风景为题材。这张 1987 年的作品记录他在阿姆斯特丹冯德尔公园的一个星期日下午：人物、树影和颜色一起倾斜，颜色比形体更先到达，人物被留在公园的光线和人群中。
-  
+
+
   看这张画先找色：下午的光把画面染成暖黄与绿的混合，人物只是色块中的一个暗点；再看笔触：丙烯的平涂与干笔交替，公园的树影被画成一团团松动的色。
-  
-  在“人物与自我”的开放许可线索里，一张带自画像性质的画：艺术家把自己放进公园的星期日下午，把“战后绘画”从宏大叙事拉回到一个人的散步。
+
+
+  在“人物与自我”的开放许可线索里，一张带自画像性质的画：艺术家把自己放进公园的星期日下午，把“战后绘画”从宏大叙事拉回到一个人的散步。'
+description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《一个星期日下午》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1987。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1987 and attributed to Fons Heijnsbroek, A Sunday Afternoon uses acrylic on canvas to address
+  selected themes imagery in the visual culture of Europe. Read it as part of Expressionism, comparing its composition and
+  surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件布面丙烯样本，年代著录为1987，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, A Sunday Afternoon (Fons Heijnsbroek, 1987) serves as a acrylic on canvas example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -121,3 +130,9 @@ note: |-
 看这张画先找色：下午的光把画面染成暖黄与绿的混合，人物只是色块中的一个暗点；再看笔触：丙烯的平涂与干笔交替，公园的树影被画成一团团松动的色。
 
 在“人物与自我”的开放许可线索里，一张带自画像性质的画：艺术家把自己放进公园的星期日下午，把“战后绘画”从宏大叙事拉回到一个人的散步。
+
+## English
+
+Dated around 1987 and attributed to Fons Heijnsbroek, A Sunday Afternoon uses acrylic on canvas to address selected themes imagery in the visual culture of Europe. Read it as part of Expressionism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, A Sunday Afternoon (Fons Heijnsbroek, 1987) serves as a acrylic on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.

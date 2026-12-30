@@ -77,12 +77,20 @@ image_original_sha256: 4f7cdbc1da4cc4a2a9920ae6528c08f1eacf8b1535119554b407dd836
 image_processing: long-edge-1600-q82
 title_original: File:Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1876年的布面油画：《煎饼磨坊的舞会》——蒙马特露天舞会上，阳光透过树叶洒下光斑，人群在光斑里跳舞、交谈。记录署名皮埃尔-奥古斯特·雷诺阿（1841–1919）——法国印象派画家，以舞会与沐浴题材著称——现藏巴黎奥赛博物馆，画幅131×175厘米，公有领域。
-  
+note: '一幅1876年的布面油画：《煎饼磨坊的舞会》——蒙马特露天舞会上，阳光透过树叶洒下光斑，人群在光斑里跳舞、交谈。记录署名皮埃尔-奥古斯特·雷诺阿（1841–1919）——法国印象派画家，以舞会与沐浴题材著称——现藏巴黎奥赛博物馆，画幅131×175厘米，公有领域。
+
+
   1876年雷诺阿画出此幅，是印象派社会场景画的顶点：光斑是主角而非配角，人物被光揉进空气；舞会的欢乐与斑驳的树影互相放大，连裙摆都成了光的容器。此画与莫奈同年的车站组画恰好构成「现代生活」的两副面孔：一边是工业的烟，一边是丘上的光，印象派最核心的城市经验尽在其中。
-  
-  看这幅画先找光斑：太阳透过树叶滤成碎点，裙子、面孔与地面都被穿透；再看前景交谈的两人——对话被画成色彩的交换，声音不在画里，光的节奏就是节奏。
+
+
+  看这幅画先找光斑：太阳透过树叶滤成碎点，裙子、面孔与地面都被穿透；再看前景交谈的两人——对话被画成色彩的交换，声音不在画里，光的节奏就是节奏。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《煎饼磨坊的舞会》，作者或署名为皮埃尔-奥古斯特·雷诺阿，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 煎饼磨坊的舞会 (the attributed maker, c. 1876) is a painting work from Europe, placed within Impressionism and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 煎饼磨坊的舞会 (the attributed maker, 1876) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《煎饼磨坊的舞会》](https://paint19c.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg)
@@ -92,3 +100,9 @@ note: |-
 1876年雷诺阿画出此幅，是印象派社会场景画的顶点：光斑是主角而非配角，人物被光揉进空气；舞会的欢乐与斑驳的树影互相放大，连裙摆都成了光的容器。此画与莫奈同年的车站组画恰好构成「现代生活」的两副面孔：一边是工业的烟，一边是丘上的光，印象派最核心的城市经验尽在其中。
 
 看这幅画先找光斑：太阳透过树叶滤成碎点，裙子、面孔与地面都被穿透；再看前景交谈的两人——对话被画成色彩的交换，声音不在画里，光的节奏就是节奏。
+
+## English
+
+煎饼磨坊的舞会 (the attributed maker, c. 1876) is a painting work from Europe, placed within Impressionism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 煎饼磨坊的舞会 (the attributed maker, 1876) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

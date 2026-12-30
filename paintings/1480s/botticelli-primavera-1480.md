@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 蛋彩画（木板）
 title_en: Primavera
-note: |-
-  一幅约 1480 年的蛋彩画：《春》——一群神话人物在橙色树林里：三美娜起舞、维纳斯居中、墨丘利掠过树梢、花神与克洛里斯在左侧。画幅 203×314 厘米，记录署名桑德罗·波提切利，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。
-  
+note: '一幅约 1480 年的蛋彩画：《春》——一群神话人物在橙色树林里：三美娜起舞、维纳斯居中、墨丘利掠过树梢、花神与克洛里斯在左侧。画幅 203×314 厘米，记录署名桑德罗·波提切利，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。
+
+
   《春》与《维纳斯的诞生》同属美第奇圈子的「新柏拉图」图像计划：画面从左到右可读出「克洛里斯→花神→维纳斯→三美娜→墨丘利」的序列，等于把「从混沌到丰盛再到心灵」的哲学叙事画进一片树林。波提切利为每株植物都画对了品种——树林不是背景，是图像的植物学。
-  
-  看这幅画先从左往右读一遍人物序列：每个位置对应一个「爱」的阶段。再看维纳斯头顶的那只手——她在做手势，手势的方向决定全画的叙事方向。波提切利的「春」是一首用颜色写的诗。
+
+
+  看这幅画先从左往右读一遍人物序列：每个位置对应一个「爱」的阶段。再看维纳斯头顶的那只手——她在做手势，手势的方向决定全画的叙事方向。波提切利的「春」是一首用颜色写的诗。'
+description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《春》，作者或署名为桑德罗·波提切利，年代著录为约1480。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1480 by the attributed maker, Primavera belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a selected themes image within Early Renaissance: begin with composition, light and surface,
+  then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件蛋彩样本，年代著录为约1480，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Primavera (the attributed maker, 1480) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《春》](https://pre19century.chenhua.net/paintings/1480s/botticelli-primavera-1480-a3543dda.jpg)
@@ -102,3 +110,9 @@ note: |-
 《春》与《维纳斯的诞生》同属美第奇圈子的「新柏拉图」图像计划：画面从左到右可读出「克洛里斯→花神→维纳斯→三美娜→墨丘利」的序列，等于把「从混沌到丰盛再到心灵」的哲学叙事画进一片树林。波提切利为每株植物都画对了品种——树林不是背景，是图像的植物学。
 
 看这幅画先从左往右读一遍人物序列：每个位置对应一个「爱」的阶段。再看维纳斯头顶的那只手——她在做手势，手势的方向决定全画的叙事方向。波提切利的「春」是一首用颜色写的诗。
+
+## English
+
+Created around 1480 by the attributed maker, Primavera belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Early Renaissance: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Primavera (the attributed maker, 1480) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

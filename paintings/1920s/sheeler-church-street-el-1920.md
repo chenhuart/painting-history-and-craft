@@ -25,7 +25,13 @@ themes_secondary: []
 why_included: 用精确主义的几何切面，把高架铁路和摩天楼压成同一套城市节奏。
 why_included_en: Church Street El
 summary: 希勒从电影《曼哈顿》的画面出发，把百老汇、华尔街与教堂街高架铁路简化为明暗和形状的节奏。
-summary_en: Capturing the soaring heights of New York City, this painting is a dramatic bird's-eye view of Broadway and Wall Street, showing a conglomeration of buildings at left and center, and the Church Street elevated train at right. Sheeler based his composition on an image from the short movie <em>Manhatta</em> (1920-21), which he made with the photographer Paul Strand. One of the first avant-garde American films, <em>Manhatta</em> celebrates the dynamic metropolis through a series of carefully composed shots of Lower Manhattan. As typical with Sheeler's work, the artist simplified forms and eliminated textures in <em>Church Street El</em> to concentrate on rhythmic interplay of shapes and color, and patterns of light and shadow.
+summary_en: Capturing the soaring heights of New York City, this painting is a dramatic bird's-eye view of Broadway and Wall
+  Street, showing a conglomeration of buildings at left and center, and the Church Street elevated train at right. Sheeler
+  based his composition on an image from the short movie <em>Manhatta</em> (1920-21), which he made with the photographer
+  Paul Strand. One of the first avant-garde American films, <em>Manhatta</em> celebrates the dynamic metropolis through a
+  series of carefully composed shots of Lower Manhattan. As typical with Sheeler's work, the artist simplified forms and eliminated
+  textures in <em>Church Street El</em> to concentrate on rhythmic interplay of shapes and color, and patterns of light and
+  shadow.
 visual_motifs:
 - 布面油画
 - 铁路
@@ -95,14 +101,23 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  查尔斯·希勒 1920 年的布面油画，41 × 48.5 厘米，题为《教堂街高架铁路》，藏克利夫兰艺术博物馆，由 Mr. and Mrs. William H. Marlatt Fund 资助购藏，以 CC0 开放。
-  
+note: '查尔斯·希勒 1920 年的布面油画，41 × 48.5 厘米，题为《教堂街高架铁路》，藏克利夫兰艺术博物馆，由 Mr. and Mrs. William H. Marlatt Fund 资助购藏，以 CC0 开放。
+
+
   希勒从电影《曼哈顿》的画面出发，把百老汇、华尔街与教堂街高架铁路简化为明暗和形状的节奏。他是精确主义的代表人物：城市被画成几何，光被画成硬边，摩天楼与高架铁路共用一套工业语法。
-  
+
+
   看这张画先找形状：高架铁路的钢架与摩天楼的轮廓被简化成黑白的三角与梯形；再看光：光从一侧压进来，把城市切成明暗两块。
-  
-  在“城市与日常”的铁路线索里，希勒用精确主义的几何切面，把高架铁路和摩天楼压成同一套城市节奏：铁路不是风景的例外，而是风景的新骨架。希勒的精确主义把城市画成乐谱：明暗是音高，形状是节拍。
+
+
+  在“城市与日常”的铁路线索里，希勒用精确主义的几何切面，把高架铁路和摩天楼压成同一套城市节奏：铁路不是风景的例外，而是风景的新骨架。希勒的精确主义把城市画成乐谱：明暗是音高，形状是节拍。'
+description_zh: 本页是一件收录于北美图像序列的布面油画文献《教堂街高架铁路》，作者或署名为查尔斯·希勒，年代著录为1920。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by Charles Sheeler, Church Street El belongs to the visual tradition of North America
+  and is rendered in oil on canvas. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件布面油画样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Church Street El (Charles Sheeler, 1920) serves as a oil on canvas example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -117,3 +132,9 @@ note: |-
 看这张画先找形状：高架铁路的钢架与摩天楼的轮廓被简化成黑白的三角与梯形；再看光：光从一侧压进来，把城市切成明暗两块。
 
 在“城市与日常”的铁路线索里，希勒用精确主义的几何切面，把高架铁路和摩天楼压成同一套城市节奏：铁路不是风景的例外，而是风景的新骨架。希勒的精确主义把城市画成乐谱：明暗是音高，形状是节拍。
+
+## English
+
+Created around 1920 by Charles Sheeler, Church Street El belongs to the visual tradition of North America and is rendered in oil on canvas. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Church Street El (Charles Sheeler, 1920) serves as a oil on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.

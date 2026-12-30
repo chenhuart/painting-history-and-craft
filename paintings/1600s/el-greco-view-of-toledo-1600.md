@@ -87,14 +87,23 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: View of Toledo
-note: |-
-  一幅约 1599–1600 年的布面油画：《托莱多风景》，121.3×108.6 厘米。记录署名埃尔·格列柯；现藏纽约·大都会艺术博物馆，公有领域开放。源站未提供画面描述，此处按题材传统与格列柯公认风格概述。
-  
+note: '一幅约 1599–1600 年的布面油画：《托莱多风景》，121.3×108.6 厘米。记录署名埃尔·格列柯；现藏纽约·大都会艺术博物馆，公有领域开放。源站未提供画面描述，此处按题材传统与格列柯公认风格概述。
+
+
   托莱多风景是西方艺术史上第一幅独立的风景画之一：城市、山岩与雷雨天空在画面里对峙——风景不是背景，而是主题本身。格列柯以托莱多为题材，把这座古城画成风暴下的精神图景；天空的动势与山岩的静止构成张力。
-  
+
+
   看这幅画先找天空：风暴云的处理是格列柯风景的标志。再看城市与山的位置——托莱多在画面里的布局就是「圣城」的构图。
-  
-  读这幅画先找云层的走向：天空的动势决定画面的节奏；再看托莱多城墙的轮廓——城市与山岩的轮廓线，就是这幅画的骨架。
+
+
+  读这幅画先找云层的走向：天空的动势决定画面的节奏；再看托莱多城墙的轮廓——城市与山岩的轮廓线，就是这幅画的骨架。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《托莱多风景》，作者或署名为埃尔·格列柯，年代著录为约1599–1600。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: View of Toledo (the attributed maker, c. 1600) is a oil painting work from Europe, placed within Mannerism
+  and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then
+  return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1599–1600，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, View of Toledo (the attributed maker, 1600) serves as a oil painting example of landscape
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《托莱多风景》](https://pre19century.chenhua.net/paintings/1600s/el-greco-view-of-toledo-1600-efe0ef1b.jpg)
@@ -106,3 +115,9 @@ note: |-
 看这幅画先找天空：风暴云的处理是格列柯风景的标志。再看城市与山的位置——托莱多在画面里的布局就是「圣城」的构图。
 
 读这幅画先找云层的走向：天空的动势决定画面的节奏；再看托莱多城墙的轮廓——城市与山岩的轮廓线，就是这幅画的骨架。
+
+## English
+
+View of Toledo (the attributed maker, c. 1600) is a oil painting work from Europe, placed within Mannerism and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, View of Toledo (the attributed maker, 1600) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

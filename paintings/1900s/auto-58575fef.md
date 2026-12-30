@@ -51,21 +51,16 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:48'
   raw_license: Public domain
   credit: Vilhelm Arnesen
-  description: 'The steamship Annam on the Mekong River at Saigon. | From the auction
-    notes: Vilhelm Arnesen was in East Asia in 1899–1900. The steamer Annam was built
-    in 1899 and was the East Asiatic Company''s third steamship in operation in the
-    East. It was then Denmark''s largest and fastest ship. | bruun-rasmussen.dk |
-    1900 date QS:P571,+1900-00-00T00:00:00Z/9'
+  description: 'The steamship Annam on the Mekong River at Saigon. | From the auction notes: Vilhelm Arnesen was in East Asia
+    in 1899–1900. The steamer Annam was built in 1899 and was the East Asiatic Company''s third steamship in operation in
+    the East. It was then Denmark''s largest and fastest ship. | bruun-rasmussen.dk | 1900 date QS:P571,+1900-00-00T00:00:00Z/9'
   date_original: '1900'
-  source_ref: File:Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon -
-    1900.png
-  file_or_record: File:Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon
-    - 1900.png
+  source_ref: File:Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900.png
+  file_or_record: File:Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900.png
 evidence:
   claim: 1900 《Vilhelm Arnesen - Dampskibet Annam på 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon -
-    1900.png
+  catalog_id: File:Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900.png
   reference_url: https://commons.wikimedia.org/wiki/File:Vilhelm_Arnesen_-_Dampskibet_Annam_p%C3%A5_Mekongfloden_ved_Saigon_-_1900.png
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -91,14 +86,24 @@ image_original_sha256: 2397eb142d875707cf16f4fa0fc4303ac41b73a4b50b6d35cc37c5f14
 image_processing: long-edge-1600-q82
 title_original: Vilhelm Arnesen - Dampskibet Annam på
 title_note: 按源站文件名/题名补全
-note: |-
-  维尔赫尔姆·阿内森约 1900 年的油画，原题 Dampskibet Annam på Mekongfloden ved Saigon（湄公河畔西贡的“安南号”汽船），归入海洋画传统，现藏信息未著录，图像属公有领域。
-  
+note: '维尔赫尔姆·阿内森约 1900 年的油画，原题 Dampskibet Annam på Mekongfloden ved Saigon（湄公河畔西贡的“安南号”汽船），归入海洋画传统，现藏信息未著录，图像属公有领域。
+
+
   阿内森是丹麦海洋画家，作品以港口、汽船与热带水域为主。1900 年前后，湄公河上的西贡是法国殖民贸易的枢纽，汽船是这条河上最现代的存在，也是画家记录殖民时代水路的常见题材。
-  
+
+
   看这类海港画先找船：汽船的烟囱与桅杆是画面最高的竖线，船体在水面投下倒影；再看岸：西贡的河岸通常有码头、屋舍与树影，热带的天光把远景压成一层蓝灰。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，汽船题材记录了 19 世纪末水运的现代化：帆被烟取代，河道成为殖民贸易的动脉。安南号是这条河上法国的蒸汽船，画面因此也是殖民水路的图像档案。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，汽船题材记录了 19 世纪末水运的现代化：帆被烟取代，河道成为殖民贸易的动脉。安南号是这条河上法国的蒸汽船，画面因此也是殖民水路的图像档案。'
+description_zh: 本页是一件收录于东南亚图像序列的油画文献《湄公河上的“安南号”》，作者或署名为Vilhelm Arnesen，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Vilhelm Arnesen, The Steamer Annam on the Mekong near Saigon belongs to the visual
+  tradition of Southeast Asia and is rendered in oil painting. It can be read as a landscape image within Marine painting:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东南亚序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) serves as
+  a oil painting example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png)
@@ -110,3 +115,9 @@ note: |-
 看这类海港画先找船：汽船的烟囱与桅杆是画面最高的竖线，船体在水面投下倒影；再看岸：西贡的河岸通常有码头、屋舍与树影，热带的天光把远景压成一层蓝灰。
 
 此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，汽船题材记录了 19 世纪末水运的现代化：帆被烟取代，河道成为殖民贸易的动脉。安南号是这条河上法国的蒸汽船，画面因此也是殖民水路的图像档案。
+
+## English
+
+Created around 1900 by Vilhelm Arnesen, The Steamer Annam on the Mekong near Saigon belongs to the visual tradition of Southeast Asia and is rendered in oil painting. It can be read as a landscape image within Marine painting: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

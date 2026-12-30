@@ -56,39 +56,28 @@ image_repo: 20century
 image_original_sha256: 06ee4cff23dc1fc5795d108fa0501f95a9f1d842b54edc4332086508156f41b1
 image_processing: long-edge-1600-q82
 image_alt_zh: 《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》（Artcurial，1900）
-image_alt_en: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) (Artcurial,
-  1900)
+image_alt_en: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) (Artcurial, 1900)
 image_credit: 维基共享资源，Public domain；原作：Artcurial；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Artcurial; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions
-  (1).jpg；Public domain；数字复制件。
-description_zh: 《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》是中亚/伊朗高原—中亚文化圈的一件细密画作品，来源页著录创作年代约为1900年，作者为Artcurial。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions Persian manuscript
-  on paper of 531 leaves, containing 88 illustrations by several hands, the majority dating from the 17th century,
-  others probably added in the 18th and 19th centuries, text in black nasta'liq of 22 lines arranged in four columns,
-  framed by several polychrome and gilt borders, cartouches with titles
-note: '《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》是中亚/伊朗高原—中亚文化圈的一件细密画作品，来源页著录创作年代约为1900年，作者为Artcurial。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  中亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入中亚的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a miniature painting sample from Central Asia and the Irano-Central Asian sphere to complete the
-  regional quota and broaden coverage around 1900.
-why_here_zh: 《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》（Artcurial，约1900年）补入中亚序列，以细密画题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) (Artcurial,
-  c. 1900) joins the Central Asia and the Irano-Central Asian sphere sequence as a miniature painting, broadening
-  the region's coverage around 1900 and providing a verifiable visual record for comparison with neighbouring and
-  cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1).jpg；Public
+  domain；数字复制件。
+description_zh: 在中亚的中亚传统绘画脉络里，《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》（Artcurial，约1900年）是一件以细密画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，细密画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: 'Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) by Artcurial (c. 1900)
+  is a Miniature painting work in the Traditional painting of Central Asia and the Irano-Central A tradition of Central Asia.
+  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
+  how the source record documents the object.'
+note: 在中亚的中亚传统绘画脉络里，《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》（Artcurial，约1900年）是一件以细密画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，细密画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为中亚序列补充一件细密画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Miniature painting sample to the Central Asia sequence, broadening the region's visual record around 1900
+  and supporting comparison with related works.
+why_here_zh: 《Shahnameh followed by Bahmannameh, Safavid Iran, 17th centur》（Artcurial，约1900年）纳入中亚图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Central Asia sequence, Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additio
+  (Artcurial, 1900) serves as a Miniature painting example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -131,16 +120,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.invaluable.com/v2/auction-lot/firdawsi-m-1010-livre-des-rois-shahnama-suivi-du--119-c-3f74633b70?objectID=179359848&amp;algIndex=upcoming_lots_prod&amp;queryID=75321611cb73c610e6b49fc4c78bbe1a
-  description: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions Persian manuscript
-    on paper of 531 leaves, containing 88 illustrations by several hands, the majority dating from the 17th century,
-    others probably added in the 18th and 19th centuries, text in black nasta'liq of 22 lines arranged in four columns,
-    framed by several polychrome and gilt borders, cartouches with titles
+  description: Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions Persian manuscript on paper
+    of 531 leaves, containing 88 illustrations by several hands, the majority dating from the 17th century, others probably
+    added in the 18th and 19th centuries, text in black nasta'liq of 22 lines arranged in four columns, framed by several
+    polychrome and gilt borders, cartouches with titles
   date_original: '1900'
   source_ref: File:Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1).jpg
   file_or_record: File:Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1).jpg
 evidence:
-  claim: 'Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) (1900), Artcurial;
-    Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) (1900), Artcurial; Source
+    collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Shahnameh_followed_by_Bahmannameh,_Safavid_Iran,_17th_century_with_later_additions_(1).jpg
@@ -162,19 +151,19 @@ audit:
 
 ![《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》](https://paint20c.chenhua.net/paintings/1900s/curated-ca-1900-shahnameh-followed-by-bahmanname-2fb9bd-3b1c0b84.jpg)
 
-《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》是中亚/伊朗高原—中亚文化圈的一件细密画作品，来源页著录创作年代约为1900年，作者为Artcurial。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+在中亚的中亚传统绘画脉络里，《Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)》（Artcurial，约1900年）是一件以细密画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，细密画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的细密画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1)](https://paint20c.chenhua.net/paintings/1900s/curated-ca-1900-shahnameh-followed-by-bahmanname-2fb9bd-3b1c0b84.jpg)
 
-Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions Persian manuscript on paper of 531 leaves, containing 88 illustrations by several hands, the majority dating from the 17th century, others probably added in the 18th and 19th centuries, text in black nasta'liq of 22 lines arranged in four columns, framed by several polychrome and gilt borders, cartouches with titles
+Shahnameh followed by Bahmannameh, Safavid Iran, 17th century with later additions (1) by Artcurial (c. 1900) is a Miniature painting work in the Traditional painting of Central Asia and the Irano-Central A tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Central Asia and the Irano-Central Asian sphere spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

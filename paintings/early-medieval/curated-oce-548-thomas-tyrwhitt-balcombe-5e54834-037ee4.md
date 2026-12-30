@@ -64,28 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Tyrwhitt Balcombe - 5e54834be1.jpg；Public domain；数字复制件。
-description_zh: 《Thomas Tyrwhitt Balcombe - 5e54834be1》是大洋洲的一件树皮画作品，来源页著录创作年代约为548年，作者为Thomas Tyrwhitt Balcombe。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'THOMAS BALCOMBE (1810 - 1861) ABORIGINAL ENCAMPMENT, 1847 oil on canvas 33.0 x 45.5 cm signed and
-  dated lower left: T. Balcombe / 1847 PROVENANCE Private collection, United Kingdom Christie’s, London, 25 May
-  1983, lot 177 (as ,A Group of Aborigines Gathered Around a Camp Fire,) Private collection, Melbourne EXHIBITED
-  Australian Paintings Colonial/Contemporary, Deutscher Fine Art, Melbourne, 2 – 19'
-note: '《Thomas Tyrwhitt Balcombe - 5e54834be1》是大洋洲的一件树皮画作品，来源页著录创作年代约为548年，作者为Thomas Tyrwhitt Balcombe。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  大洋洲的图像历史跨越多种媒介、语言与政治共同体。树皮画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的树皮画样本，用于完成区域配额并扩展该地区在548年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入大洋洲的树皮画样本，用于完成区域配额并扩展该地区在548年前后图像脉络中的覆盖。
-purpose_en: Adds a bark painting sample from Oceania to complete the regional quota and broaden coverage around
-  548.
-why_here_zh: 《Thomas Tyrwhitt Balcombe - 5e54834be1》（Thomas Tyrwhitt Balcombe，约548年）补入大洋洲序列，以树皮画题材扩展该区域在548年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Thomas Tyrwhitt Balcombe - 5e54834be1 (Thomas Tyrwhitt Balcombe, c. 548) joins the Oceania sequence
-  as a bark painting, broadening the region's coverage around 548 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+description_zh: 约548年前后，Thomas Tyrwhitt Balcombe以树皮画完成了《Thomas Tyrwhitt Balcombe - 5e54834be1》，这件作品被归入大洋洲的大洋洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: Thomas Tyrwhitt Balcombe - 5e54834be1 (Thomas Tyrwhitt Balcombe, c. 548) is a Bark painting work from Oceania,
+  placed within Traditional painting of Oceania and centred on the theme of landscape. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+note: 约548年前后，Thomas Tyrwhitt Balcombe以树皮画完成了《Thomas Tyrwhitt Balcombe - 5e54834be1》，这件作品被归入大洋洲的大洋洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为大洋洲序列补充一件树皮画样本，扩展该地区在548年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Bark painting sample to the Oceania sequence, broadening the region's visual record around 548 and supporting
+  comparison with related works.
+why_here_zh: 《Thomas Tyrwhitt Balcombe - 5e54834be1》（Thomas Tyrwhitt Balcombe，约548年）纳入大洋洲图像序列，作为树皮画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Oceania sequence, Thomas Tyrwhitt Balcombe - 5e54834be1 (Thomas Tyrwhitt Balcombe, 548) serves as a Bark
+  painting example of landscape imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -128,16 +117,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.invaluable.com/artist/q88nr45iv9/
-  description: 'THOMAS BALCOMBE (1810 - 1861) ABORIGINAL ENCAMPMENT, 1847 oil on canvas 33.0 x 45.5 cm signed and
-    dated lower left: T. Balcombe / 1847 PROVENANCE Private collection, United Kingdom Christie’s, London, 25 May
-    1983, lot 177 (as ,A Group of Aborigines Gathered Around a Camp Fire,) Private collection, Melbourne EXHIBITED
-    Australian Paintings Colonial/Contemporary, Deutscher Fine Art, Melbourne, 2 – 19'
+  description: 'THOMAS BALCOMBE (1810 - 1861) ABORIGINAL ENCAMPMENT, 1847 oil on canvas 33.0 x 45.5 cm signed and dated lower
+    left: T. Balcombe / 1847 PROVENANCE Private collection, United Kingdom Christie’s, London, 25 May 1983, lot 177 (as ,A
+    Group of Aborigines Gathered Around a Camp Fire,) Private collection, Melbourne EXHIBITED Australian Paintings Colonial/Contemporary,
+    Deutscher Fine Art, Melbourne, 2 – 19'
   date_original: '548'
   source_ref: File:Thomas Tyrwhitt Balcombe - 5e54834be1.jpg
   file_or_record: File:Thomas Tyrwhitt Balcombe - 5e54834be1.jpg
 evidence:
-  claim: 'Thomas Tyrwhitt Balcombe - 5e54834be1 (548), Thomas Tyrwhitt Balcombe; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Thomas Tyrwhitt Balcombe - 5e54834be1 (548), Thomas Tyrwhitt Balcombe; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Tyrwhitt Balcombe - 5e54834be1.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Tyrwhitt_Balcombe_-_5e54834be1.jpg
@@ -159,19 +148,19 @@ audit:
 
 ![《Thomas Tyrwhitt Balcombe - 5e54834be1》](https://pre19century.chenhua.net/paintings/early-medieval/curated-oce-548-thomas-tyrwhitt-balcombe-5e54834-037ee4-87e0ebdc.jpg)
 
-《Thomas Tyrwhitt Balcombe - 5e54834be1》是大洋洲的一件树皮画作品，来源页著录创作年代约为548年，作者为Thomas Tyrwhitt Balcombe。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约548年前后，Thomas Tyrwhitt Balcombe以树皮画完成了《Thomas Tyrwhitt Balcombe - 5e54834be1》，这件作品被归入大洋洲的大洋洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。树皮画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的树皮画样本，用于完成区域配额并扩展该地区在548年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的树皮画样本，用于扩展该地区在548年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Thomas Tyrwhitt Balcombe - 5e54834be1](https://pre19century.chenhua.net/paintings/early-medieval/curated-oce-548-thomas-tyrwhitt-balcombe-5e54834-037ee4-87e0ebdc.jpg)
 
-THOMAS BALCOMBE (1810 - 1861) ABORIGINAL ENCAMPMENT, 1847 oil on canvas 33.0 x 45.5 cm signed and dated lower left: T. Balcombe / 1847 PROVENANCE Private collection, United Kingdom Christie’s, London, 25 May 1983, lot 177 (as ,A Group of Aborigines Gathered Around a Camp Fire,) Private collection, Melbourne EXHIBITED Australian Paintings Colonial/Contemporary, Deutscher Fine Art, Melbourne, 2 – 19
+Thomas Tyrwhitt Balcombe - 5e54834be1 (Thomas Tyrwhitt Balcombe, c. 548) is a Bark painting work from Oceania, placed within Traditional painting of Oceania and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Oceania spans many media, languages and political communities. Bark painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

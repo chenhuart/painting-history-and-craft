@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（椴木板）
 title_en: Self-Portrait at the Age of 28
-note: |-
-  一幅 1500 年的木板油画：丢勒的自画像，画心 67.1×48.9 厘米。记录署名阿尔布雷希特·丢勒，现藏慕尼黑老绘画陈列馆，公有领域开放。
-  
+note: '一幅 1500 年的木板油画：丢勒的自画像，画心 67.1×48.9 厘米。记录署名阿尔布雷希特·丢勒，现藏慕尼黑老绘画陈列馆，公有领域开放。
+
+
   此画在艺术史上地位特殊：丢勒时年二十八岁，正面半身像，长发垂肩，手抚胸前衣襟，构图与比例近乎数学般精确——他后来把这种直面观者、近似神性正面的处理方式称为属神的形象样式，此件常被视为他实践该构图的开端。油画技法在尼德兰传统下以透明罩染堆叠出皮肤与织物的质感，背景深暗，人物如从黑暗中显出。源站未提供画面描述，此处以公认艺术史知识概述。
-  
-  这是欧洲艺术史上第一幅以如此方式呈现的独立自画像之一：文艺复兴的人开始把「我」当作值得画的主题。看这幅画先看眼睛——视线直直落在观者身上，五百年不变；再看右手抬起的位置：它既像祝福的手势，也像宣誓。
+
+
+  这是欧洲艺术史上第一幅以如此方式呈现的独立自画像之一：文艺复兴的人开始把「我」当作值得画的主题。看这幅画先看眼睛——视线直直落在观者身上，五百年不变；再看右手抬起的位置：它既像祝福的手势，也像宣誓。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《自画像（二十八岁）》，作者或署名为阿尔布雷希特·丢勒，年代著录为1500。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1500 by the attributed maker, Self-Portrait at the Age of 28 belongs to the visual tradition
+  of Europe and is rendered in oil painting. It can be read as a selected themes image within Northern Renaissance: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1500，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Self-Portrait at the Age of 28 (the attributed maker, 1500) serves as a oil painting
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《自画像（二十八岁）》](https://pre19century.chenhua.net/paintings/1500s/durer-self-portrait-1500-4067ccb1.jpg)
@@ -102,3 +110,9 @@ note: |-
 此画在艺术史上地位特殊：丢勒时年二十八岁，正面半身像，长发垂肩，手抚胸前衣襟，构图与比例近乎数学般精确——他后来把这种直面观者、近似神性正面的处理方式称为属神的形象样式，此件常被视为他实践该构图的开端。油画技法在尼德兰传统下以透明罩染堆叠出皮肤与织物的质感，背景深暗，人物如从黑暗中显出。源站未提供画面描述，此处以公认艺术史知识概述。
 
 这是欧洲艺术史上第一幅以如此方式呈现的独立自画像之一：文艺复兴的人开始把「我」当作值得画的主题。看这幅画先看眼睛——视线直直落在观者身上，五百年不变；再看右手抬起的位置：它既像祝福的手势，也像宣誓。
+
+## English
+
+Created around 1500 by the attributed maker, Self-Portrait at the Age of 28 belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Northern Renaissance: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Self-Portrait at the Age of 28 (the attributed maker, 1500) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

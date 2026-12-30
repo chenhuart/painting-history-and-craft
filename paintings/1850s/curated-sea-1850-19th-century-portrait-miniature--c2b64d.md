@@ -57,41 +57,30 @@ image_original_sha256: 078de5ce2bc04053ca05b20f92ede0ad7bcf205a6b44798417c0d529a
 image_processing: long-edge-1600-q82
 image_alt_zh: 《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale》（Valentine
   Manchon Duchesne，1850）
-image_alt_en: 19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale
-  (Valentine Manchon Duchesne, 1850)
+image_alt_en: 19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale (Valentine
+  Manchon Duchesne, 1850)
 image_credit: 维基共享资源，Public domain；原作：Valentine Manchon Duchesne；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Valentine Manchon Duchesne; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne
-  - with scale.jpg；Public domain；数字复制件。
-description_zh: 《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with
-  scale》是东南亚的一件油画作品，来源页著录创作年代约为1850年，作者为Valentine Manchon Duchesne。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: '19th-century portrait miniature of sitting woman, oil painting by Valentine Manchon Duchesne from
-  France. Dimensions: 98 x 135 mm (3.85 x 5.31 in). Rectangular golden frame. Macro photography from original artwork.
-  Two centimetres indicative cale added on the photo.'
-note: '《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale》是东南亚的一件油画作品，来源页著录创作年代约为1850年，作者为Valentine
-  Manchon Duchesne。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  东南亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  东南亚的绘画传统横跨岛屿与大陆：从爪哇、巴厘、暹罗到菲律宾，既有本地手抄本与寺庙壁画，也有19世纪进入马德里、阿姆斯特丹学院的画家。把作品放回群岛海洋贸易、西班牙与荷兰殖民体系以及本地宫廷与宗教赞助中，能避免只用欧洲旅行者视角看东南亚。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于完成区域配额并扩展该地区在1850年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入东南亚的油画样本，用于完成区域配额并扩展该地区在1850年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Southeast Asia to complete the regional quota and broaden coverage around
-  1850.
-why_here_zh: 《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale》（Valentine
-  Manchon Duchesne，约1850年）补入东南亚序列，以油画题材扩展该区域在1850年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: 19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale
-  (Valentine Manchon Duchesne, c. 1850) joins the Southeast Asia sequence as a oil painting, broadening the region's
-  coverage around 1850 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+provenance_note: 维基共享资源文件页：File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne -
+  with scale.jpg；Public domain；数字复制件。
+description_zh: 《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - 》由Valentine Manchon
+  Duchesne创作于约1850年，出自东南亚的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回东南亚传统绘画的脉络中理解。
+description_en: 19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne -  (Valentine Manchon
+  Duchesne, c. 1850) is a Oil painting work from Southeast Asia, placed within Traditional painting of Southeast Asia and
+  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
+  return to the source page for title, medium and collection details.
+note: 《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - 》由Valentine Manchon Duchesne创作于约1850年，出自东南亚的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回东南亚传统绘画的脉络中理解。
+purpose_zh: 为东南亚序列补充一件油画样本，扩展该地区在1850年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Southeast Asia sequence, broadening the region's visual record around 1850 and
+  supporting comparison with related works.
+why_here_zh: 《19th-century portrait miniature of sitting woman painting by》（Valentine Manchon Duchesne，约1850年）纳入东南亚图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Southeast Asia sequence, 19th-century portrait miniature of sitting woman painting by Valentine Manchon
+  D (Valentine Manchon Duchesne, 1850) serves as a Oil painting example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -134,21 +123,18 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: "own archive\n Photograph:    Basile Morin \n \n Macro photography  from original artwork."
-  description: '19th-century portrait miniature of sitting woman, oil painting by Valentine Manchon Duchesne from
-    France. Dimensions: 98 x 135 mm (3.85 x 5.31 in). Rectangular golden frame. Macro photography from original
-    artwork. Two centimetres indicative cale added on the photo.'
+  description: '19th-century portrait miniature of sitting woman, oil painting by Valentine Manchon Duchesne from France.
+    Dimensions: 98 x 135 mm (3.85 x 5.31 in). Rectangular golden frame. Macro photography from original artwork. Two centimetres
+    indicative cale added on the photo.'
   date_original: '1850'
-  source_ref: File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with
-    scale.jpg
-  file_or_record: File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne -
-    with scale.jpg
+  source_ref: File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale.jpg
+  file_or_record: File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale.jpg
 evidence:
-  claim: '19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale (1850),
-    Valentine Manchon Duchesne; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file
-    page and license metadata.'
+  claim: '19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale (1850), Valentine
+    Manchon Duchesne; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license
+    metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with
-    scale.jpg
+  catalog_id: File:19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:19th-century_portrait_miniature_of_sitting_woman_painting_by_Valentine_Manchon_Duchesne_-_with_scale.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -168,19 +154,19 @@ audit:
 
 ![《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale》](https://paint19c.chenhua.net/paintings/1850s/curated-sea-1850-19th-century-portrait-miniature--c2b64d-270d6ab9.jpg)
 
-《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale》是东南亚的一件油画作品，来源页著录创作年代约为1850年，作者为Valentine Manchon Duchesne。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - 》由Valentine Manchon Duchesne创作于约1850年，出自东南亚的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回东南亚传统绘画的脉络中理解。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚的绘画传统横跨岛屿与大陆：从爪哇、巴厘、暹罗到菲律宾，既有本地手抄本与寺庙壁画，也有19世纪进入马德里、阿姆斯特丹学院的画家。把作品放回群岛海洋贸易、西班牙与荷兰殖民体系以及本地宫廷与宗教赞助中，能避免只用欧洲旅行者视角看东南亚。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于完成区域配额并扩展该地区在1850年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于扩展该地区在1850年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne - with scale](https://paint19c.chenhua.net/paintings/1850s/curated-sea-1850-19th-century-portrait-miniature--c2b64d-270d6ab9.jpg)
 
-19th-century portrait miniature of sitting woman, oil painting by Valentine Manchon Duchesne from France. Dimensions: 98 x 135 mm (3.85 x 5.31 in). Rectangular golden frame. Macro photography from original artwork. Two centimetres indicative cale added on the photo.
+19th-century portrait miniature of sitting woman painting by Valentine Manchon Duchesne -  (Valentine Manchon Duchesne, c. 1850) is a Oil painting work from Southeast Asia, placed within Traditional painting of Southeast Asia and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

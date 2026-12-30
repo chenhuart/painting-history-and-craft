@@ -95,14 +95,23 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  詹姆斯·麦克尼尔·惠斯勒 1896 年的石版画，题为《查令十字铁路桥》，藏克利夫兰艺术博物馆，由 Mr. and Mrs. Ralph King 捐赠，以 CC0 开放。
-  
+note: '詹姆斯·麦克尼尔·惠斯勒 1896 年的石版画，题为《查令十字铁路桥》，藏克利夫兰艺术博物馆，由 Mr. and Mrs. Ralph King 捐赠，以 CC0 开放。
+
+
   惠斯勒的石版画把查令十字铁路桥压缩为河面上的一道深色水平线，铁路因此进入城市景观。他把桥画成泰晤士河上的黑色剪影，工程结构同时是城市风景：桥洞、钢架与烟雾在灰调里化成一片。
-  
+
+
   看这张画先找水平线：河面、桥身与远处的天际被压成几道平行的横带，桥的钢铁只剩轮廓；再看雾：泰晤士河的雾气把远近揉在一起，最深的黑集中在桥体，最浅的灰留在天上。
-  
-  在“城市与日常”的铁路线索里，惠斯勒没有画桥的工程细节，而是画桥作为一种新风景的诞生。铁路桥与河、船、城市共用同一种灰，工业与诗意在这张画里互相妥协。
+
+
+  在“城市与日常”的铁路线索里，惠斯勒没有画桥的工程细节，而是画桥作为一种新风景的诞生。铁路桥与河、船、城市共用同一种灰，工业与诗意在这张画里互相妥协。'
+description_zh: 本页是一件收录于欧洲图像序列的石版画文献《查令十字铁路桥》，作者或署名为詹姆斯·麦克尼尔·惠斯勒，年代著录为1896。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Charing Cross Railway Bridge (James McNeill Whistler, c. 1896) is a lithograph work from Europe, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件石版画样本，年代著录为1896，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Charing Cross Railway Bridge (James McNeill Whistler, 1896) serves as a lithograph example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -117,3 +126,9 @@ note: |-
 看这张画先找水平线：河面、桥身与远处的天际被压成几道平行的横带，桥的钢铁只剩轮廓；再看雾：泰晤士河的雾气把远近揉在一起，最深的黑集中在桥体，最浅的灰留在天上。
 
 在“城市与日常”的铁路线索里，惠斯勒没有画桥的工程细节，而是画桥作为一种新风景的诞生。铁路桥与河、船、城市共用同一种灰，工业与诗意在这张画里互相妥协。
+
+## English
+
+Charing Cross Railway Bridge (James McNeill Whistler, c. 1896) is a lithograph work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Charing Cross Railway Bridge (James McNeill Whistler, 1896) serves as a lithograph example of selected themes imagery and a point of comparison with related works from the same region and across regions.

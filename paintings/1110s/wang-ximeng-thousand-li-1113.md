@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 绢本设色
 title_en: A Thousand Li of Rivers and Mountains
-note: |-
-  一幅作于北宋政和三年（1113年）的绢本设色长卷：《千里江山图》，高51.5厘米、全长1191.5厘米——近十二米的青绿巨制，是中国青绿山水的巅峰。记录署名王希孟——据卷后蔡京跋，希孟为画学学生，十八岁而就此卷，「未踰年而死」，传为早夭天才。现藏北京故宫博物院，公有领域。
-  
+note: '一幅作于北宋政和三年（1113年）的绢本设色长卷：《千里江山图》，高51.5厘米、全长1191.5厘米——近十二米的青绿巨制，是中国青绿山水的巅峰。记录署名王希孟——据卷后蔡京跋，希孟为画学学生，十八岁而就此卷，「未踰年而死」，传为早夭天才。现藏北京故宫博物院，公有领域。
+
+
   全卷以石青、石绿层层罩染，峰峦、江河、庄院、渔村落于十米余的绢素上，青绿与赭色互映，被誉为「独步千载」。王希孟仅此一迹，画史记载极简，此卷因此成为宋代画学教育（徽宗朝设画学、以山水取士）与宫廷品味的实物见证。长卷可分段展看：每段以水面或烟波隔开，如十二章风景组曲。公有领域使全卷可自由高清下载。
-  
-  看这卷画，先看石青石绿的层积——青绿不是平涂，是矿物颜料的多次罩染，色面之下仍有墨骨；再看水面的分段，十二米长卷的节奏，全靠水与烟来断。
+
+
+  看这卷画，先看石青石绿的层积——青绿不是平涂，是矿物颜料的多次罩染，色面之下仍有墨骨；再看水面的分段，十二米长卷的节奏，全靠水与烟来断。'
+description_zh: 本页是一件收录于中国图像序列的绢本设色文献《千里江山图》，作者或署名为王希孟，年代著录为1113。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1113 by the attributed maker, A Thousand Li of Rivers and Mountains belongs to the visual
+  tradition of China and is rendered in colour on silk. It can be read as a landscape image within Northern Song blue-and-green
+  landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为1113，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, A Thousand Li of Rivers and Mountains (the attributed maker, 1113) serves as a colour
+  on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《千里江山图》](https://pre19century.chenhua.net/paintings/1110s/wang-ximeng-thousand-li-1113-dab1fcaf.jpg)
@@ -102,3 +110,9 @@ note: |-
 全卷以石青、石绿层层罩染，峰峦、江河、庄院、渔村落于十米余的绢素上，青绿与赭色互映，被誉为「独步千载」。王希孟仅此一迹，画史记载极简，此卷因此成为宋代画学教育（徽宗朝设画学、以山水取士）与宫廷品味的实物见证。长卷可分段展看：每段以水面或烟波隔开，如十二章风景组曲。公有领域使全卷可自由高清下载。
 
 看这卷画，先看石青石绿的层积——青绿不是平涂，是矿物颜料的多次罩染，色面之下仍有墨骨；再看水面的分段，十二米长卷的节奏，全靠水与烟来断。
+
+## English
+
+Created around 1113 by the attributed maker, A Thousand Li of Rivers and Mountains belongs to the visual tradition of China and is rendered in colour on silk. It can be read as a landscape image within Northern Song blue-and-green landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, A Thousand Li of Rivers and Mountains (the attributed maker, 1113) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.

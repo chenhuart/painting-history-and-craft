@@ -51,12 +51,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:29:07'
   raw_license: Public domain
   credit: Ivan Žabota
-  description: Portrait of an Old Man label QS:Les,"Retrato de un hombre mayor" label
-    QS:Lhu,"Idős férfi portréja" label QS:Lpl,"Portret starca" label QS:Lnl,"Portret
-    van een oude man" label QS:Lru,"Портрет пожилой мужчина" label QS:Lde,"Bildnis
-    eines älteren Mannes" label QS:Lpt,"Retrato de um homem mais velho" label QS:Len,"Portrait
-    of an Old Man" label QS:Lsl,"Portret starca" label QS:Lfr,"Portrait d'un homme
-    âgé" | http://www.webumenia.sk/dielo/SVK:SNG.O_6311 | circa 1920 date QS:P571,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Portrait of an Old Man label QS:Les,"Retrato de un hombre mayor" label QS:Lhu,"Idős férfi portréja" label QS:Lpl,"Portret
+    starca" label QS:Lnl,"Portret van een oude man" label QS:Lru,"Портрет пожилой мужчина" label QS:Lde,"Bildnis eines älteren
+    Mannes" label QS:Lpt,"Retrato de um homem mais velho" label QS:Len,"Portrait of an Old Man" label QS:Lsl,"Portret starca"
+    label QS:Lfr,"Portrait d'un homme âgé" | http://www.webumenia.sk/dielo/SVK:SNG.O_6311 | circa 1920 date QS:P571,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
   source_ref: File:Ivan Žabota - Portret starca.jpg
   file_or_record: File:Ivan Žabota - Portret starca.jpg
@@ -88,14 +86,23 @@ image_repo: 20century
 image_original_sha256: 4c865374557492e672a68a1f44b39354040d772a7e1639188a5cecc9ed114476
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  伊万·扎博塔约 1920 年的油画，题为《老人肖像》，归入现实主义传统，现藏信息未著录，图像属公有领域。
-  
+note: '伊万·扎博塔约 1920 年的油画，题为《老人肖像》，归入现实主义传统，现藏信息未著录，图像属公有领域。
+
+
   扎博塔是 20 世纪上半叶的现实主义肖像画家，这张《老人肖像》约作于 1920 年。老人肖像是最考验画家的题材：皱纹、皮肤的颜色与眼神都被如实记录，没有修饰的余地。
-  
+
+
   看这张画先找脸：老人脸上的沟壑用暗色提出来，亮部只在额头与颧骨；再看眼神：眼睛通常画得最实，是整张画的焦点。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，这张老人肖像的记录价值大于美学价值：它保存的是一个普通老人在世纪之交的面貌。1920 年的中欧经历战争与动荡，老人脸上的皱纹因此不只属于一个人，也属于一个时代。扎博塔的肖像以暗色为底，脸部的亮部集中在额头与颧骨，是东欧现实主义常见的手法。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，这张老人肖像的记录价值大于美学价值：它保存的是一个普通老人在世纪之交的面貌。1920 年的中欧经历战争与动荡，老人脸上的皱纹因此不只属于一个人，也属于一个时代。扎博塔的肖像以暗色为底，脸部的亮部集中在额头与颧骨，是东欧现实主义常见的手法。'
+description_zh: 本页是一件收录于跨地域图像序列的油画文献《老人肖像》，作者或署名为Ivan Žabota，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait of an Old Man by Ivan Žabota (c. 1920) is a oil painting work in the Realism tradition of transregional
+  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of an Old Man (Ivan Žabota, 1920) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Ivan Žabota - Portret starca](https://paint20c.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg)
@@ -107,3 +114,9 @@ note: |-
 看这张画先找脸：老人脸上的沟壑用暗色提出来，亮部只在额头与颧骨；再看眼神：眼睛通常画得最实，是整张画的焦点。
 
 此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，这张老人肖像的记录价值大于美学价值：它保存的是一个普通老人在世纪之交的面貌。1920 年的中欧经历战争与动荡，老人脸上的皱纹因此不只属于一个人，也属于一个时代。扎博塔的肖像以暗色为底，脸部的亮部集中在额头与颧骨，是东欧现实主义常见的手法。
+
+## English
+
+Portrait of an Old Man by Ivan Žabota (c. 1920) is a oil painting work in the Realism tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait of an Old Man (Ivan Žabota, 1920) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

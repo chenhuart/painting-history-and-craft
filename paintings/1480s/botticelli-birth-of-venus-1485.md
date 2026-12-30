@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 蛋彩画（布面）
 title_en: The Birth of Venus
-note: |-
-  一幅约 1485 年的蛋彩画：《维纳斯的诞生》——维纳斯从海中诞生，站在贝壳上，风神将她吹向岸边，花神在岸边迎接。画幅 172.5×278.9 厘米，记录署名桑德罗·波提切利，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。
-  
+note: '一幅约 1485 年的蛋彩画：《维纳斯的诞生》——维纳斯从海中诞生，站在贝壳上，风神将她吹向岸边，花神在岸边迎接。画幅 172.5×278.9 厘米，记录署名桑德罗·波提切利，现藏佛罗伦萨乌菲齐美术馆，公有领域开放。
+
+
   这幅画是美第奇圈子里的「新柏拉图主义」图像：维纳斯不是肉欲的女神，而是「天上之爱」降入「地上之爱」的象征。波提切利放弃了完全的透视写实，用线条的优雅与人物的修长取代体积——他的维纳斯头颈过度前倾、身体比例拉长，不是不会画解剖，而是选择了一种「诗的身体」。蛋彩在画布上给出哑光、近乎浮雕的表面。
-  
-  看这幅画先找维纳斯的姿态：她不是站立的，而是「站立中的失衡」——身体的重心、头的角度、头发的风向，全画都靠这一处「动」来维持平衡。这是波提切利的语法：优雅即张力。
+
+
+  看这幅画先找维纳斯的姿态：她不是站立的，而是「站立中的失衡」——身体的重心、头的角度、头发的风向，全画都靠这一处「动」来维持平衡。这是波提切利的语法：优雅即张力。'
+description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《维纳斯的诞生》，作者或署名为桑德罗·波提切利，年代著录为约1485。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1485 and attributed to the attributed maker, The Birth of Venus uses painting to address selected
+  themes imagery in the visual culture of Europe. Read it as part of Early Renaissance, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件蛋彩样本，年代著录为约1485，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Birth of Venus (the attributed maker, 1485) serves as a painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《维纳斯的诞生》](https://pre19century.chenhua.net/paintings/1480s/botticelli-birth-of-venus-1485-341b61ba.jpg)
@@ -102,3 +110,9 @@ note: |-
 这幅画是美第奇圈子里的「新柏拉图主义」图像：维纳斯不是肉欲的女神，而是「天上之爱」降入「地上之爱」的象征。波提切利放弃了完全的透视写实，用线条的优雅与人物的修长取代体积——他的维纳斯头颈过度前倾、身体比例拉长，不是不会画解剖，而是选择了一种「诗的身体」。蛋彩在画布上给出哑光、近乎浮雕的表面。
 
 看这幅画先找维纳斯的姿态：她不是站立的，而是「站立中的失衡」——身体的重心、头的角度、头发的风向，全画都靠这一处「动」来维持平衡。这是波提切利的语法：优雅即张力。
+
+## English
+
+Dated around 1485 and attributed to the attributed maker, The Birth of Venus uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Early Renaissance, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Birth of Venus (the attributed maker, 1485) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 湿壁画
 title_en: The Creation of Adam
-note: |-
-  一幅 1511–1512 年的湿壁画：《创造亚当》，画心 280×570 厘米——西斯廷礼拜堂天顶画《创世纪》组画中的核心一幕。记录署名米开朗基罗，现藏梵蒂冈西斯廷礼拜堂原址，公有领域开放。源站未提供画面描述，此处以公认艺术史知识概述。
-  
+note: '一幅 1511–1512 年的湿壁画：《创造亚当》，画心 280×570 厘米——西斯廷礼拜堂天顶画《创世纪》组画中的核心一幕。记录署名米开朗基罗，现藏梵蒂冈西斯廷礼拜堂原址，公有领域开放。源站未提供画面描述，此处以公认艺术史知识概述。
+
+
   画面取题于《创世记》中上帝以生气吹入亚当鼻孔的一刻：左侧上帝与天使群像裹斗篷自空中飞来，右侧亚当斜倚山坡、手指微垂，两个形象之间留出一段空隙——指尖将触未触的距离，成为西方艺术最著名的「空白」之一。米开朗基罗以雕塑家的方式画人体：肌肉的扭转与重量感让人物如从石中走出；据传其人体模型多以真人摆位写生，画面因此带着解剖学级的可信。
-  
-  看这幅画先盯住那双手：间隙多大、角度如何——所有的情绪都压在这几厘米里；再退远看天顶的整体：单幕的力量来自它与周围组画的呼应。
+
+
+  看这幅画先盯住那双手：间隙多大、角度如何——所有的情绪都压在这几厘米里；再退远看天顶的整体：单幕的力量来自它与周围组画的呼应。'
+description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《创造亚当》，作者或署名为米开朗基罗，年代著录为1511–1512。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1511 and attributed to the attributed maker, The Creation of Adam uses fresco to address selected
+  themes imagery in the visual culture of Europe. Read it as part of High Renaissance, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为1511–1512，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Creation of Adam (the attributed maker, 1511) serves as a fresco example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《创造亚当》](https://pre19century.chenhua.net/paintings/1510s/michelangelo-creation-of-adam-1511-52d393f2.jpg)
@@ -102,3 +110,9 @@ note: |-
 画面取题于《创世记》中上帝以生气吹入亚当鼻孔的一刻：左侧上帝与天使群像裹斗篷自空中飞来，右侧亚当斜倚山坡、手指微垂，两个形象之间留出一段空隙——指尖将触未触的距离，成为西方艺术最著名的「空白」之一。米开朗基罗以雕塑家的方式画人体：肌肉的扭转与重量感让人物如从石中走出；据传其人体模型多以真人摆位写生，画面因此带着解剖学级的可信。
 
 看这幅画先盯住那双手：间隙多大、角度如何——所有的情绪都压在这几厘米里；再退远看天顶的整体：单幕的力量来自它与周围组画的呼应。
+
+## English
+
+Dated around 1511 and attributed to the attributed maker, The Creation of Adam uses fresco to address selected themes imagery in the visual culture of Europe. Read it as part of High Renaissance, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Creation of Adam (the attributed maker, 1511) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.

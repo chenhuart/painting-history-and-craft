@@ -63,30 +63,20 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865).jpg；Public
-  domain；数字复制件。
-description_zh: 《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》是东南亚的一件油画作品，来源页著录创作年代约为1865年，作者为Raden
-  Saleh。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) is a oil painting from Southeast
-  Asia, dated around 1865; see the Wikimedia Commons file page for cataloguing.
-note: '《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》是东南亚的一件油画作品，来源页著录创作年代约为1865年，作者为Raden
-  Saleh。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  东南亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  东南亚的绘画传统横跨岛屿与大陆：从爪哇、巴厘、暹罗到菲律宾，既有本地手抄本与寺庙壁画，也有19世纪进入马德里、阿姆斯特丹学院的画家。把作品放回群岛海洋贸易、西班牙与荷兰殖民体系以及本地宫廷与宗教赞助中，能避免只用欧洲旅行者视角看东南亚。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于完成区域配额并扩展该地区在1865年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入东南亚的油画样本，用于完成区域配额并扩展该地区在1865年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Southeast Asia to complete the regional quota and broaden coverage around
-  1865.
-why_here_zh: 《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》（Raden Saleh，约1865年）补入东南亚序列，以油画题材扩展该区域在1865年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) (Raden Saleh, c. 1865) joins
-  the Southeast Asia sequence as a oil painting, broadening the region's coverage around 1865 and providing a verifiable
-  visual record for comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865).jpg；Public domain；数字复制件。
+description_zh: 约1865年前后，Raden Saleh以油画完成了《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》，这件作品被归入东南亚的东南亚传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) (Raden Saleh, c. 1865) is a Oil painting
+  work from Southeast Asia, placed within Traditional painting of Southeast Asia and centred on the theme of landscape. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+note: 约1865年前后，Raden Saleh以油画完成了《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》，这件作品被归入东南亚的东南亚传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为东南亚序列补充一件油画样本，扩展该地区在1865年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Southeast Asia sequence, broadening the region's visual record around 1865 and
+  supporting comparison with related works.
+why_here_zh: 《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by 》（Raden Saleh，约1865年）纳入东南亚图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Southeast Asia sequence, Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) (Raden
+  Saleh, 1865) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -129,14 +119,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Sotheby's, Singapore, 25 January 2026, lot 641
-  description: Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) is a oil painting from Southeast
-    Asia, dated around 1865; see the Wikimedia Commons file page for cataloguing.
+  description: Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) is a oil painting from Southeast Asia,
+    dated around 1865; see the Wikimedia Commons file page for cataloguing.
   date_original: '1865'
   source_ref: File:Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865).jpg
   file_or_record: File:Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865).jpg
 evidence:
-  claim: 'Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) (1865), Raden Saleh; Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) (1865), Raden Saleh; Source collection (see
+    Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi,_by_Day_(1865).jpg
@@ -158,19 +148,19 @@ audit:
 
 ![《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》](https://paint19c.chenhua.net/paintings/1860s/curated-sea-1865-raden-sarief-bustaman-saleh-the--879158-76a57ced.jpg)
 
-《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》是东南亚的一件油画作品，来源页著录创作年代约为1865年，作者为Raden Saleh。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约1865年前后，Raden Saleh以油画完成了《Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)》，这件作品被归入东南亚的东南亚传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚的绘画传统横跨岛屿与大陆：从爪哇、巴厘、暹罗到菲律宾，既有本地手抄本与寺庙壁画，也有19世纪进入马德里、阿姆斯特丹学院的画家。把作品放回群岛海洋贸易、西班牙与荷兰殖民体系以及本地宫廷与宗教赞助中，能避免只用欧洲旅行者视角看东南亚。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于完成区域配额并扩展该地区在1865年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于扩展该地区在1865年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865)](https://paint19c.chenhua.net/paintings/1860s/curated-sea-1865-raden-sarief-bustaman-saleh-the--879158-76a57ced.jpg)
 
-Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) is a oil painting from Southeast Asia, dated around 1865; see the Wikimedia Commons file page for cataloguing.
+Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865) (Raden Saleh, c. 1865) is a Oil painting work from Southeast Asia, placed within Traditional painting of Southeast Asia and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

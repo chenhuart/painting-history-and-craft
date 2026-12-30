@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: Oath of the Horatii
-note: |-
-  一幅1784年的巨幅油画：三名荷拉斯兄弟在父亲与战士之间举手立誓，右侧阴影里立着悲恸的妇女，背景是拱廊与战利品。记录署名雅克-路易·大卫——法国新古典主义的领袖、后来受命为拿破仑宫廷服务的画家——作品作于1784年，现藏巴黎卢浮宫，画幅330×425厘米，公有领域。
-  
+note: '一幅1784年的巨幅油画：三名荷拉斯兄弟在父亲与战士之间举手立誓，右侧阴影里立着悲恸的妇女，背景是拱廊与战利品。记录署名雅克-路易·大卫——法国新古典主义的领袖、后来受命为拿破仑宫廷服务的画家——作品作于1784年，现藏巴黎卢浮宫，画幅330×425厘米，公有领域。
+
+
   题材取自罗马传说：荷拉斯兄弟代表城邦、敌方的库里亚斯兄弟代表另一城，两族以决斗决定阿尔贝城的归属。大卫以古典的硬朗轮廓与戏剧性用光把「公义高于亲情」画成一场仪式，几何化的构图与冷峻的明暗对照，正是新古典主义对抗洛可可纤巧的宣言。此画作于法国旧制度行将崩塌之际，公民美德的题材因此被读作时代的号角。
-  
-  临到这幅画，先数前景并立的手臂——三兄弟举起的手构成全画的支点；再把视线移到右侧暗处低头的女子，个人哀伤与公共誓言的对照就落在这一步上。
+
+
+  临到这幅画，先数前景并立的手臂——三兄弟举起的手构成全画的支点；再把视线移到右侧暗处低头的女子，个人哀伤与公共誓言的对照就落在这一步上。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《荷拉斯兄弟之誓》，作者或署名为雅克-路易·大卫，年代著录为1784。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1784 and attributed to the attributed maker, Oath of the Horatii uses oil painting to address
+  selected themes imagery in the visual culture of Europe. Read it as part of Neoclassicism, comparing its composition and
+  surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1784，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Oath of the Horatii (the attributed maker, 1784) serves as a oil painting example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《荷拉斯兄弟之誓》](https://pre19century.chenhua.net/paintings/1780s/david-oath-of-horatii-1784-d2f088b0.jpg)
@@ -102,3 +110,9 @@ note: |-
 题材取自罗马传说：荷拉斯兄弟代表城邦、敌方的库里亚斯兄弟代表另一城，两族以决斗决定阿尔贝城的归属。大卫以古典的硬朗轮廓与戏剧性用光把「公义高于亲情」画成一场仪式，几何化的构图与冷峻的明暗对照，正是新古典主义对抗洛可可纤巧的宣言。此画作于法国旧制度行将崩塌之际，公民美德的题材因此被读作时代的号角。
 
 临到这幅画，先数前景并立的手臂——三兄弟举起的手构成全画的支点；再把视线移到右侧暗处低头的女子，个人哀伤与公共誓言的对照就落在这一步上。
+
+## English
+
+Dated around 1784 and attributed to the attributed maker, Oath of the Horatii uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Neoclassicism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Oath of the Horatii (the attributed maker, 1784) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -77,12 +77,20 @@ image_original_sha256: a651a57860926f22fd4c8b09010daceb828776a7e608803c571afc03a
 image_processing: long-edge-1600-q82
 title_original: File:Hiroshige, Sudden shower over Shin-Ōhashi bridge and Atake, 1857.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1857年的木版画：《大桥骤雨》——江户大桥（今日本桥）上暴雨突至，行人奔跑躲藏，桥下船只急转。记录署名歌川广重（1797–1858）——江户后期浮世绘师、《名所江户百景》作者——版画多版，多馆均有收藏，画幅36.6×24.4厘米，公有领域。
-  
+note: '一幅1857年的木版画：《大桥骤雨》——江户大桥（今日本桥）上暴雨突至，行人奔跑躲藏，桥下船只急转。记录署名歌川广重（1797–1858）——江户后期浮世绘师、《名所江户百景》作者——版画多版，多馆均有收藏，画幅36.6×24.4厘米，公有领域。
+
+
   广重画雨从不靠线条：他用留白与渐变墨色压出雨幕，以人物姿态与翻折的伞构成节奏；大桥是江户水运的枢纽，骤雨既是夏日雷阵的日常，也是一场天象的戏剧。此幅与他早年的《庄野骤雨》一山一桥，恰好凑成「雨的两副面孔」——山雨来自天空，桥雨来自河面，而广重让两种雨都成了情绪。
-  
-  看这幅画先找留白：雨丝处反而空出来，衬得云更黑、人更急；再看伞被风掀翻的角度与桥身的斜线——广重的雨不是画出来的，是感觉出来的，人物倾斜的方向就是风向。
+
+
+  看这幅画先找留白：雨丝处反而空出来，衬得云更黑、人更急；再看伞被风掀翻的角度与桥身的斜线——广重的雨不是画出来的，是感觉出来的，人物倾斜的方向就是风向。'
+description_zh: 本页是一件收录于东亚图像序列的木版画文献《大桥骤雨》，作者或署名为歌川广重，年代著录为1857。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '大桥骤雨 by the attributed maker (c. 1857) is a painting work in the Ukiyo-e tradition of East Asia. The image
+  opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为东亚序列补充一件木版画样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, 大桥骤雨 (the attributed maker, 1857) serves as a painting example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《大桥骤雨》](https://paint19c.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg)
@@ -92,3 +100,9 @@ note: |-
 广重画雨从不靠线条：他用留白与渐变墨色压出雨幕，以人物姿态与翻折的伞构成节奏；大桥是江户水运的枢纽，骤雨既是夏日雷阵的日常，也是一场天象的戏剧。此幅与他早年的《庄野骤雨》一山一桥，恰好凑成「雨的两副面孔」——山雨来自天空，桥雨来自河面，而广重让两种雨都成了情绪。
 
 看这幅画先找留白：雨丝处反而空出来，衬得云更黑、人更急；再看伞被风掀翻的角度与桥身的斜线——广重的雨不是画出来的，是感觉出来的，人物倾斜的方向就是风向。
+
+## English
+
+大桥骤雨 by the attributed maker (c. 1857) is a painting work in the Ukiyo-e tradition of East Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, 大桥骤雨 (the attributed maker, 1857) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

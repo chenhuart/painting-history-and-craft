@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 湿壁画
 title_en: Lamentation
-note: |-
-  一幅约 1305 年的湿壁画：基督的遗体被从十字架上请下、由哀悼者围护。画幅 200×185 厘米。记录署名乔托，约作于 1305 年，现藏意大利帕多瓦斯克罗维尼礼拜堂（俗称哀悼礼拜堂），公有领域开放。
-  
+note: '一幅约 1305 年的湿壁画：基督的遗体被从十字架上请下、由哀悼者围护。画幅 200×185 厘米。记录署名乔托，约作于 1305 年，现藏意大利帕多瓦斯克罗维尼礼拜堂（俗称哀悼礼拜堂），公有领域开放。
+
+
   这面墙属于乔托约 1303–1305 年为斯克罗维尼家族绘制的系列壁画：画面以基督的遗体为中心，哀悼者的身体与目光围拢成一个沉重的环。湿壁画是颜料趁灰泥未干时渗入灰层的工艺——颜色因此沉稳耐久，但无法回头修改，一笔一画都是单程。
-  
-  乔托被后世视为西方绘画走出中世纪平面传统的关键：他让人物有重量、空间有纵深，这铺壁画正是转变最早的现场证据之一。看这幅画先找人的身体——衣褶之下隆起的腿与肩；「人」回到画面之后，悲伤才第一次有了分量。
+
+
+  乔托被后世视为西方绘画走出中世纪平面传统的关键：他让人物有重量、空间有纵深，这铺壁画正是转变最早的现场证据之一。看这幅画先找人的身体——衣褶之下隆起的腿与肩；「人」回到画面之后，悲伤才第一次有了分量。'
+description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《哀悼基督》，作者或署名为乔托，年代著录为约1305。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1305 and attributed to the attributed maker, Lamentation uses fresco to address selected themes
+  imagery in the visual culture of Europe. Read it as part of Early Renaissance, comparing its composition and surface with
+  related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为约1305，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Lamentation (the attributed maker, 1305) serves as a fresco example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《哀悼基督》](https://pre19century.chenhua.net/paintings/1300s/giotto-lamentation-1305-58832b23.jpg)
@@ -102,3 +110,9 @@ note: |-
 这面墙属于乔托约 1303–1305 年为斯克罗维尼家族绘制的系列壁画：画面以基督的遗体为中心，哀悼者的身体与目光围拢成一个沉重的环。湿壁画是颜料趁灰泥未干时渗入灰层的工艺——颜色因此沉稳耐久，但无法回头修改，一笔一画都是单程。
 
 乔托被后世视为西方绘画走出中世纪平面传统的关键：他让人物有重量、空间有纵深，这铺壁画正是转变最早的现场证据之一。看这幅画先找人的身体——衣褶之下隆起的腿与肩；「人」回到画面之后，悲伤才第一次有了分量。
+
+## English
+
+Dated around 1305 and attributed to the attributed maker, Lamentation uses fresco to address selected themes imagery in the visual culture of Europe. Read it as part of Early Renaissance, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Lamentation (the attributed maker, 1305) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -55,44 +55,32 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 22a6d965a2f473269f5817c6b676440743feb62f65ec94e368dfeee391072984
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1853). Reproduction
-  by the Allport Library and Muse，1832）
-image_alt_en: Still life, fruit - William Buelow Gould, 1832 edit (William Buelow Gould (1801 - 1853). Reproduction
-  by the Allport Library and Muse, 1832)
-image_credit: 维基共享资源，Public domain；原作：William Buelow Gould (1801 - 1853). Reproduction by the Allport Library and
-  Muse；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: William Buelow Gould (1801 - 1853). Reproduction by the
-  Allport Library and Muse; file page checked 2026-12-29'
+image_alt_zh: 《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1853). Reproduction by the
+  Allport Library and Muse，1832）
+image_alt_en: Still life, fruit - William Buelow Gould, 1832 edit (William Buelow Gould (1801 - 1853). Reproduction by the
+  Allport Library and Muse, 1832)
+image_credit: 维基共享资源，Public domain；原作：William Buelow Gould (1801 - 1853). Reproduction by the Allport Library and Muse；文件页核对
+  2026-12-29
+image_credit_en: 'Wikimedia Commons, Public domain; maker: William Buelow Gould (1801 - 1853). Reproduction by the Allport
+  Library and Muse; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Still life, fruit - William Buelow Gould, 1832 edit.jpg；Public domain；数字复制件。
-description_zh: 《Still life, fruit - William Buelow Gould, 1832 edit》是大洋洲的一件油画作品，来源页著录创作年代约为1832年，作者为William Buelow
-  Gould (1801 - 1853). Reproduction by the Allport Library and Muse。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Still life, fruit oil on canvas painting by Van Diemonian (Tasmanian) artist and convict William
-  Buelow Gould (1801 - 1853). Painted in 1832 either while Gould was working as house servant for the colonial surgeon
-  Dr James Scott, or after being sent to Macquarie Harbour Penal Station and working as house servant for Dr William
-  de Little. Given the materials used, it was probably done for Scott in
-note: '《Still life, fruit - William Buelow Gould, 1832 edit》是大洋洲的一件油画作品，来源页著录创作年代约为1832年，作者为William Buelow Gould
-  (1801 - 1853). Reproduction by the Allport Library and Muse。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  大洋洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的油画样本，用于完成区域配额并扩展该地区在1832年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入大洋洲的油画样本，用于完成区域配额并扩展该地区在1832年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Oceania to complete the regional quota and broaden coverage around 1832.
-why_here_zh: 《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1853). Reproduction
-  by the Allport Library and Muse，约1832年）补入大洋洲序列，以油画题材扩展该区域在1832年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Still life, fruit - William Buelow Gould, 1832 edit (William Buelow Gould (1801 - 1853). Reproduction
-  by the Allport Library and Muse, c. 1832) joins the Oceania sequence as a oil painting, broadening the region's
-  coverage around 1832 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+description_zh: 《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1853). Reproduction b，约1832年）以油画创作，属于大洋洲的风景题材。它可作为理解大洋洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Still life, fruit - William Buelow Gould, 1832 edit (William Buelow Gould (1801 - 1853). Reproduction b, c.
+  1832) is a Oil painting work from Oceania, placed within Traditional painting of Oceania and centred on the theme of landscape.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+note: 《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1853). Reproduction b，约1832年）以油画创作，属于大洋洲的风景题材。它可作为理解大洋洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为大洋洲序列补充一件油画样本，扩展该地区在1832年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Oceania sequence, broadening the region's visual record around 1832 and supporting
+  comparison with related works.
+why_here_zh: 《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1，约1832年）纳入大洋洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Oceania sequence, Still life, fruit - William Buelow Gould, 1832 edit (William Buelow Gould (1801 - 1853).
+  Repr, 1832) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -134,19 +122,19 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: Reproduced with kind permission of the  Allport Library and Museum of Fine Arts, Tasmanian Archive and
-    Heritage Office . The original may be found at  http://catalogue.statelibrary.tas.gov.au/item/?id=688509 .
-  description: Still life, fruit oil on canvas painting by Van Diemonian (Tasmanian) artist and convict William
-    Buelow Gould (1801 - 1853). Painted in 1832 either while Gould was working as house servant for the colonial
-    surgeon Dr James Scott, or after being sent to Macquarie Harbour Penal Station and working as house servant
-    for Dr William de Little. Given the materials used, it was probably done for Scott in
+  credit: Reproduced with kind permission of the  Allport Library and Museum of Fine Arts, Tasmanian Archive and Heritage
+    Office . The original may be found at  http://catalogue.statelibrary.tas.gov.au/item/?id=688509 .
+  description: Still life, fruit oil on canvas painting by Van Diemonian (Tasmanian) artist and convict William Buelow Gould
+    (1801 - 1853). Painted in 1832 either while Gould was working as house servant for the colonial surgeon Dr James Scott,
+    or after being sent to Macquarie Harbour Penal Station and working as house servant for Dr William de Little. Given the
+    materials used, it was probably done for Scott in
   date_original: '1832'
   source_ref: File:Still life, fruit - William Buelow Gould, 1832 edit.jpg
   file_or_record: File:Still life, fruit - William Buelow Gould, 1832 edit.jpg
 evidence:
-  claim: 'Still life, fruit - William Buelow Gould, 1832 edit (1832), William Buelow Gould (1801 - 1853). Reproduction
-    by the Allport Library and Muse; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
-    file page and license metadata.'
+  claim: 'Still life, fruit - William Buelow Gould, 1832 edit (1832), William Buelow Gould (1801 - 1853). Reproduction by
+    the Allport Library and Muse; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Still life, fruit - William Buelow Gould, 1832 edit.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Still_life,_fruit_-_William_Buelow_Gould,_1832_edit.jpg
@@ -168,19 +156,19 @@ audit:
 
 ![《Still life, fruit - William Buelow Gould, 1832 edit》](https://paint19c.chenhua.net/paintings/1830s/curated-oce-1832-still-life-fruit-william-buelow--96571f-1da4188e.jpg)
 
-《Still life, fruit - William Buelow Gould, 1832 edit》是大洋洲的一件油画作品，来源页著录创作年代约为1832年，作者为William Buelow Gould (1801 - 1853). Reproduction by the Allport Library and Muse。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Still life, fruit - William Buelow Gould, 1832 edit》（William Buelow Gould (1801 - 1853). Reproduction b，约1832年）以油画创作，属于大洋洲的风景题材。它可作为理解大洋洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的油画样本，用于完成区域配额并扩展该地区在1832年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的油画样本，用于扩展该地区在1832年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Still life, fruit - William Buelow Gould, 1832 edit](https://paint19c.chenhua.net/paintings/1830s/curated-oce-1832-still-life-fruit-william-buelow--96571f-1da4188e.jpg)
 
-Still life, fruit oil on canvas painting by Van Diemonian (Tasmanian) artist and convict William Buelow Gould (1801 - 1853). Painted in 1832 either while Gould was working as house servant for the colonial surgeon Dr James Scott, or after being sent to Macquarie Harbour Penal Station and working as house servant for Dr William de Little. Given the materials used, it was probably done for Scott in
+Still life, fruit - William Buelow Gould, 1832 edit (William Buelow Gould (1801 - 1853). Reproduction b, c. 1832) is a Oil painting work from Oceania, placed within Traditional painting of Oceania and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Oceania spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

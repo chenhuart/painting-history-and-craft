@@ -87,12 +87,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 版画（蚀刻）
-note: |-
-  一幅 1529–1530 年的版画：《下葬》。整页 27.1×20.4 厘米，记录署名帕米贾尼诺（Parmigianino），现藏克利夫兰艺术博物馆，CC0 开放。源站未提供画面描述，此处以公认艺术史知识概述。
-  
+note: '一幅 1529–1530 年的版画：《下葬》。整页 27.1×20.4 厘米，记录署名帕米贾尼诺（Parmigianino），现藏克利夫兰艺术博物馆，CC0 开放。源站未提供画面描述，此处以公认艺术史知识概述。
+
+
   「下葬」是基督受难叙事的收尾一幕：遗体被抬离十字、安置于墓穴，哀悼者环绕——与《皮埃塔》的怀中抱不同，「下葬」把死亡处理成安顿。帕米贾尼诺是矫饰主义的代表：拉长的人体、封闭的空间、冷调的光线，哀悼者的姿态被安排得如舞蹈般优雅而不安。版画媒介在此发挥所长——细线勾出衣褶的波纹，人物如提线木偶般精确。
-  
-  看这幅版先找人体比例：帕米贾尼诺的人物比真人长出四分之一——注意腿与躯干的比；再看构图的高与窄：纵向的画幅把悲伤压成一个竖直的通道，观者的视线只能顺着往下走，直到墓口。
+
+
+  看这幅版先找人体比例：帕米贾尼诺的人物比真人长出四分之一——注意腿与躯干的比；再看构图的高与窄：纵向的画幅把悲伤压成一个竖直的通道，观者的视线只能顺着往下走，直到墓口。'
+description_zh: 本页是一件收录于欧洲图像序列的版画文献《下葬》，作者或署名为帕米贾尼诺，年代著录为1529–30。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Entombment (the attributed maker, c. 1529) is a print work from Europe, placed within Mannerism and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件版画样本，年代著录为1529–30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Entombment (the attributed maker, 1529) serves as a print example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 ![《下葬》](https://pre19century.chenhua.net/paintings/1520s/parmigianino-entombment-1529-9df74760.jpg)
 
@@ -101,3 +109,9 @@ note: |-
 「下葬」是基督受难叙事的收尾一幕：遗体被抬离十字、安置于墓穴，哀悼者环绕——与《皮埃塔》的怀中抱不同，「下葬」把死亡处理成安顿。帕米贾尼诺是矫饰主义的代表：拉长的人体、封闭的空间、冷调的光线，哀悼者的姿态被安排得如舞蹈般优雅而不安。版画媒介在此发挥所长——细线勾出衣褶的波纹，人物如提线木偶般精确。
 
 看这幅版先找人体比例：帕米贾尼诺的人物比真人长出四分之一——注意腿与躯干的比；再看构图的高与窄：纵向的画幅把悲伤压成一个竖直的通道，观者的视线只能顺着往下走，直到墓口。
+
+## English
+
+The Entombment (the attributed maker, c. 1529) is a print work from Europe, placed within Mannerism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Entombment (the attributed maker, 1529) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

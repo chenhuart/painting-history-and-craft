@@ -28,27 +28,27 @@ holding: Google Art Project
 holding_en: Google Art Project
 source: Wikimedia Commons
 source_short: 维基共享资源
-source_url: "https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg"
-page_url: "https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg"
+source_url: https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg
 page_url_basis: 维基共享资源文件页
 license: Public domain
 license_status: pd
 license_raw: Public domain
-license_url: "https://commons.wikimedia.org/wiki/Commons:Licensing"
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
 tier: L0
 curation_tier: extension
 rights_status: PD
 commercial_ok: true
 usage_code: U1
-fetched_at: "2026-11-23T09:40:00"
+fetched_at: '2026-11-23T09:40:00'
 upstream: commons
 classification: P3 补画（共享资源开放数据，AI 辅助核对）
 title_original: Still-life
 title_en: Still-life
 creator_en: Frans Oerder
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://paint20c.chenhua.net/paintings/1900s/oerder-still-life-1900-5ef5a3fd.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image: https://paint20c.chenhua.net/paintings/1900s/oerder-still-life-1900-5ef5a3fd.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/5/59/Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: 3790c58c9e66700acd4de865f97bf7060a9e2c16cd4736c45b14786b8e3eb186
 image_width: 1280
 image_height: 1009
@@ -58,7 +58,7 @@ image_repo: 20century
 image_processing: long-edge-1600-q82
 image_original_sha256: 5ef5a3fd1e59935e7046ef910b00965a1d1f198fa92d3fc525ff4f2658ca4ae7
 license_snapshot:
-  fetched_at: "2026-11-23T09:40:00"
+  fetched_at: '2026-11-23T09:40:00'
   raw_license: Public domain
   credit: Frans Oerder (1867 - 1944)
   description: Still-life
@@ -68,27 +68,36 @@ evidence:
   claim: 1900，Still-life，弗兰斯·奥尔德，维基共享资源文件页著录
   basis: 维基共享资源文件页（题名、年代、许可逐项核对）
   catalog_id: Frans Oerder - Still-life - Google Art Project.jpg
-  reference_url: "https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg"
+  reference_url: https://commons.wikimedia.org/wiki/File:Frans_Oerder_-_Still-life_-_Google_Art_Project.jpg
   checked_at: '2026-11-23'
   status: 已核对源站著录
 audit:
   run_id: p3-20261123
   reviewer: AI 辅助核对共享资源文件页
   human_review: false
-  checked_at: "2026-11-23T09:40:00"
+  checked_at: '2026-11-23T09:40:00'
   status: accepted
   rules_version: chenhua-audit-rules/1.3
   reason: P3 结构性补画，PD/CC0 文件页，图像与著录可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  弗兰斯·奥尔德 1900 年的油画，题为《静物》，经 Google Art Project 收录，属公有领域。画面把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。
-  
+note: '弗兰斯·奥尔德 1900 年的油画，题为《静物》，经 Google Art Project 收录，属公有领域。画面把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。
+
+
   奥尔德是南非早期油画传统的代表人物，这件静物约作于 1900 年。静物画在南非殖民时期的画室里是基本训练，水果、器皿与桌布的组合，测试的是画家对光与质地的控制。
-  
+
+
   看这张画先找反光：桌面通常被画得比物件更亮，高光落在桌沿与器物的弧面上；再看构图：物件沿对角线排开，背景沉入暗部，让果实与器皿成为唯一的亮部。
-  
-  奥尔德1900年的静物把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。在南非艺术史里，这类静物记录了殖民时代日常物的光泽，也记录了本地画家对欧洲静物传统的吸收。
+
+
+  奥尔德1900年的静物把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。在南非艺术史里，这类静物记录了殖民时代日常物的光泽，也记录了本地画家对欧洲静物传统的吸收。'
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的油画文献《静物》，作者或署名为弗兰斯·奥尔德，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Frans Oerder, Still-life uses oil painting to address selected themes
+  imagery in the visual culture of Sub-Saharan Africa. Read it as part of South African Still Life, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Still-life (Frans Oerder, 1900) serves as a oil painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 奥尔德1900年的静物把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。
@@ -100,3 +109,9 @@ note: |-
 看这张画先找反光：桌面通常被画得比物件更亮，高光落在桌沿与器物的弧面上；再看构图：物件沿对角线排开，背景沉入暗部，让果实与器皿成为唯一的亮部。
 
 奥尔德1900年的静物把器物摆成一座小型舞台；桌面的反光比物件本身更先被看见。在南非艺术史里，这类静物记录了殖民时代日常物的光泽，也记录了本地画家对欧洲静物传统的吸收。
+
+## English
+
+Dated around 1900 and attributed to Frans Oerder, Still-life uses oil painting to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of South African Still Life, comparing its composition and surface with related works from the same region and period.
+
+In the Sub-Saharan Africa sequence, Still-life (Frans Oerder, 1900) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

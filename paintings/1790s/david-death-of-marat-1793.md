@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: The Death of Marat
-note: |-
-  一幅1793年的油画：马拉之死——法国革命家让-保尔·马拉在浴缸中被刺后，垂首浴盆、手持手稿，案上留着刺客的通信。记录署名雅克-路易·大卫——新古典主义的领袖，马拉的挚友——作品作于1793年马拉被刺后翌日，现藏布鲁塞尔比利时皇家美术馆，画幅165×128厘米，公有领域。
-  
+note: '一幅1793年的油画：马拉之死——法国革命家让-保尔·马拉在浴缸中被刺后，垂首浴盆、手持手稿，案上留着刺客的通信。记录署名雅克-路易·大卫——新古典主义的领袖，马拉的挚友——作品作于1793年马拉被刺后翌日，现藏布鲁塞尔比利时皇家美术馆，画幅165×128厘米，公有领域。
+
+
   马拉是雅各宾派的核心人物，1793年7月13日被吉利·科黛刺杀于浴缸中；大卫闻讯赶去描绘现场，把一场政治谋杀画成了古典的殉道：下沉的手臂、滑落的笔、盆边的血迹都被简化成清晰的几何，背景沉入黑暗，只留尸身如雕像般被光打出。这幅画因此被称为马拉之死的图像纪念碑，也成了法国大革命最重要的视觉证词。
-  
-  临这幅画先看那条垂下的手臂：笔从指间滑落、手稿摊在箱沿——死者被画成静止的，凶手留下的字条却是活的；一静一动之间，整幅画的叙事就立住了。
+
+
+  临这幅画先看那条垂下的手臂：笔从指间滑落、手稿摊在箱沿——死者被画成静止的，凶手留下的字条却是活的；一静一动之间，整幅画的叙事就立住了。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《马拉之死》，作者或署名为雅克-路易·大卫，年代著录为1793。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Death of Marat by the attributed maker (c. 1793) is a oil painting work in the Neoclassicism tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1793，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Death of Marat (the attributed maker, 1793) serves as a oil painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《马拉之死》](https://pre19century.chenhua.net/paintings/1790s/david-death-of-marat-1793-71a5fa31.jpg)
@@ -102,3 +110,9 @@ note: |-
 马拉是雅各宾派的核心人物，1793年7月13日被吉利·科黛刺杀于浴缸中；大卫闻讯赶去描绘现场，把一场政治谋杀画成了古典的殉道：下沉的手臂、滑落的笔、盆边的血迹都被简化成清晰的几何，背景沉入黑暗，只留尸身如雕像般被光打出。这幅画因此被称为马拉之死的图像纪念碑，也成了法国大革命最重要的视觉证词。
 
 临这幅画先看那条垂下的手臂：笔从指间滑落、手稿摊在箱沿——死者被画成静止的，凶手留下的字条却是活的；一静一动之间，整幅画的叙事就立住了。
+
+## English
+
+The Death of Marat by the attributed maker (c. 1793) is a oil painting work in the Neoclassicism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, The Death of Marat (the attributed maker, 1793) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

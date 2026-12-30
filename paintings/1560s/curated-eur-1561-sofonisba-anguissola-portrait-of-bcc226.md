@@ -55,42 +55,29 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 61f4e9a75f97e923fc9177bca2048f79334a4d3ddc29f76eec8cb5d938c08f60
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》（Attributed to Sofonisba
-  Anguissola，1561）
-image_alt_en: Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 (Attributed to Sofonisba
-  Anguissola, 1561)
+image_alt_zh: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》（Attributed to Sofonisba Anguissola，1561）
+image_alt_en: Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 (Attributed to Sofonisba Anguissola,
+  1561)
 image_credit: 维基共享资源，Public domain；原作：Attributed to Sofonisba Anguissola；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: Attributed to Sofonisba Anguissola; file page checked
-  2026-12-29'
+image_credit_en: 'Wikimedia Commons, Public domain; maker: Attributed to Sofonisba Anguissola; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561.jpg；Public
-  domain；数字复制件。
-description_zh: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》是欧洲的一件油画作品，来源页著录创作年代约为1561年，作者为Attributed
-  to Sofonisba Anguissola。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Retrato de Juana de Austria (1535-1573), que fue infanta de España y archiduquesa de Austria y era
-  hija del emperador Carlos I de España y de la reina Isabel de Portugal y también hermana del rey Felipe II de
-  España .
-note: '《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》是欧洲的一件油画作品，来源页著录创作年代约为1561年，作者为Attributed
-  to Sofonisba Anguissola。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的油画样本，用于完成区域配额并扩展该地区在1561年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入欧洲的油画样本，用于完成区域配额并扩展该地区在1561年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Europe to complete the regional quota and broaden coverage around 1561.
-why_here_zh: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》（Attributed to Sofonisba
-  Anguissola，约1561年）补入欧洲序列，以油画题材扩展该区域在1561年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 (Attributed to Sofonisba
-  Anguissola, c. 1561) joins the Europe sequence as a oil painting, broadening the region's coverage around 1561
-  and providing a verifiable visual record for comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561.jpg；Public domain；数字复制件。
+description_zh: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》由Attributed to Sofonisba Anguissola创作于约1561年，出自欧洲的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
+description_en: 'Created around 1561 by Attributed to Sofonisba Anguissola, Sofonisba Anguissola - Portrait of Juana of Austria
+  with a Young Girl, 1561 belongs to the visual tradition of Europe and is rendered in Oil painting. It can be read as a selected
+  themes image within Traditional painting of Europe: begin with composition, light and surface, then check the source page
+  for cataloguing and rights.'
+note: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》由Attributed to Sofonisba Anguissola创作于约1561年，出自欧洲的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1561年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1561 and supporting
+  comparison with related works.
+why_here_zh: 《Sofonisba Anguissola - Portrait of Juana of Austria with a Y》（Attributed to Sofonisba Anguis，约1561年）纳入欧洲图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 (Attributed
+  to Sofonisba Anguissola, 1561) serves as a Oil painting example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -133,16 +120,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: http://www.gardnermuseum.org/collection/browse?filter=artist:3155
-  description: Retrato de Juana de Austria (1535-1573), que fue infanta de España y archiduquesa de Austria y era
-    hija del emperador Carlos I de España y de la reina Isabel de Portugal y también hermana del rey Felipe II de
-    España .
+  description: Retrato de Juana de Austria (1535-1573), que fue infanta de España y archiduquesa de Austria y era hija del
+    emperador Carlos I de España y de la reina Isabel de Portugal y también hermana del rey Felipe II de España .
   date_original: '1561'
   source_ref: File:Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561.jpg
   file_or_record: File:Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561.jpg
 evidence:
-  claim: 'Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 (1561), Attributed to Sofonisba
-    Anguissola; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license
-    metadata.'
+  claim: 'Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 (1561), Attributed to Sofonisba Anguissola;
+    Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Sofonisba_Anguissola_-_Portrait_of_Juana_of_Austria_with_a_Young_Girl,_1561.jpg
@@ -164,19 +149,19 @@ audit:
 
 ![《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》](https://pre19century.chenhua.net/paintings/1560s/curated-eur-1561-sofonisba-anguissola-portrait-of-bcc226-4512554e.jpg)
 
-《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》是欧洲的一件油画作品，来源页著录创作年代约为1561年，作者为Attributed to Sofonisba Anguissola。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561》由Attributed to Sofonisba Anguissola创作于约1561年，出自欧洲的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的油画样本，用于完成区域配额并扩展该地区在1561年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1561年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561](https://pre19century.chenhua.net/paintings/1560s/curated-eur-1561-sofonisba-anguissola-portrait-of-bcc226-4512554e.jpg)
 
-Retrato de Juana de Austria (1535-1573), que fue infanta de España y archiduquesa de Austria y era hija del emperador Carlos I de España y de la reina Isabel de Portugal y también hermana del rey Felipe II de España .
+Created around 1561 by Attributed to Sofonisba Anguissola, Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561 belongs to the visual tradition of Europe and is rendered in Oil painting. It can be read as a selected themes image within Traditional painting of Europe: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

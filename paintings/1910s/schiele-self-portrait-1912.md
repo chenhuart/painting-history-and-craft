@@ -77,14 +77,23 @@ image_original_sha256: 20fc522b7558f796dda366d035cd2939b72c498e6c84d6c52eea0c3a9
 image_processing: long-edge-1600-q82
 title_original: File:Egon Schiele - Self-Portrait with Physalis - Google Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  埃贡·席勒 1912 年的木板油画，32.2 × 39.8 厘米，题为《与中国灯笼花自画像》，维也纳利奥波德博物馆藏，属公有领域。
-  
+note: '埃贡·席勒 1912 年的木板油画，32.2 × 39.8 厘米，题为《与中国灯笼花自画像》，维也纳利奥波德博物馆藏，属公有领域。
+
+
   1912 年席勒画出多张自画像与花卉的组合，这张把年轻的自己与中国灯笼花放在同一块木板上：脸被画得苍白而警觉，花用红与绿的色点排开，背景是深色的平面。席勒此时刚离开新艺术运动的影响，形成自己的线与色语法。
-  
+
+
   看这张画先找线：脸的轮廓用细线勾住，颧骨与下颌的结构靠线的位置说明；再看花：灯笼花的红与绿在深色背景里发亮，像贴在画上的标本。
-  
-  这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的自画像不是记录容貌，而是记录一种观看自己的方式：脸是花，花也是脸。1912 年席勒的木板油画尺寸普遍偏小，这张 32.2 × 39.8 厘米正属于他的小幅阶段。
+
+
+  这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的自画像不是记录容貌，而是记录一种观看自己的方式：脸是花，花也是脸。1912 年席勒的木板油画尺寸普遍偏小，这张 32.2 × 39.8 厘米正属于他的小幅阶段。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（木板）文献《与中国灯笼花自画像》，作者或署名为埃贡·席勒，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by the attributed maker, 与中国灯笼花自画像 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a selected themes image within Expressionism: begin with composition, light and surface,
+  then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（木板）样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 与中国灯笼花自画像 (the attributed maker, 1912) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《与中国灯笼花自画像》](https://paint20c.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这张画先找线：脸的轮廓用细线勾住，颧骨与下颌的结构靠线的位置说明；再看花：灯笼花的红与绿在深色背景里发亮，像贴在画上的标本。
 
 这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的自画像不是记录容貌，而是记录一种观看自己的方式：脸是花，花也是脸。1912 年席勒的木板油画尺寸普遍偏小，这张 32.2 × 39.8 厘米正属于他的小幅阶段。
+
+## English
+
+Created around 1912 by the attributed maker, 与中国灯笼花自画像 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Expressionism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 与中国灯笼花自画像 (the attributed maker, 1912) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

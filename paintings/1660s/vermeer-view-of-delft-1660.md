@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: View of Delft
-note: |-
-  一幅巴洛克早期的城市风景油画：《代尔夫特风景》，九六点.五×一一七.五厘米。这是约翰内斯·维米尔约 1659 至 1661 年的作品，现藏海牙莫瑞泰斯皇家美术馆，属公有领域。
-  
+note: '一幅巴洛克早期的城市风景油画：《代尔夫特风景》，九六点.五×一一七.五厘米。这是约翰内斯·维米尔约 1659 至 1661 年的作品，现藏海牙莫瑞泰斯皇家美术馆，属公有领域。
+
+
   画面是代尔夫特的城景：城墙、教堂塔楼、运河与在河边劳作的居民，天空占据画面的上半。维米尔一生大部分时间住在代尔夫特，这幅城市视图是他极少数不以室内人物为主题的作品之一；十七世纪的荷兰城市风景已经是一门独立行业，市民购买城景挂在屋里，等于把城市的体面收进家中。城墙上与河边的细节被画得具体，天空的云却带着普遍性——近处的砖与远处的光，分工明确。
-  
-  看这幅城景先做一件事：把视线沿城墙走一遍，找到塔楼。荷兰城景的构图靠水平线稳住，塔楼是唯一的垂直打断——先读平面，再读那个打破平面的人。
+
+
+  看这幅城景先做一件事：把视线沿城墙走一遍，找到塔楼。荷兰城景的构图靠水平线稳住，塔楼是唯一的垂直打断——先读平面，再读那个打破平面的人。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《代尔夫特风景》，作者或署名为约翰内斯·维米尔，年代著录为约1659–1661。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1660 and attributed to the attributed maker, View of Delft uses oil painting to address landscape
+  imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1659–1661，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, View of Delft (the attributed maker, 1660) serves as a oil painting example of landscape
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《代尔夫特风景》](https://pre19century.chenhua.net/paintings/1660s/vermeer-view-of-delft-1660-bc517e12.jpg)
@@ -102,3 +110,9 @@ note: |-
 画面是代尔夫特的城景：城墙、教堂塔楼、运河与在河边劳作的居民，天空占据画面的上半。维米尔一生大部分时间住在代尔夫特，这幅城市视图是他极少数不以室内人物为主题的作品之一；十七世纪的荷兰城市风景已经是一门独立行业，市民购买城景挂在屋里，等于把城市的体面收进家中。城墙上与河边的细节被画得具体，天空的云却带着普遍性——近处的砖与远处的光，分工明确。
 
 看这幅城景先做一件事：把视线沿城墙走一遍，找到塔楼。荷兰城景的构图靠水平线稳住，塔楼是唯一的垂直打断——先读平面，再读那个打破平面的人。
+
+## English
+
+Dated around 1660 and attributed to the attributed maker, View of Delft uses oil painting to address landscape imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, View of Delft (the attributed maker, 1660) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -64,27 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Han Tomb Mural, Horses and Carts.jpg；Public domain；数字复制件。
-description_zh: 《Han Tomb Mural, Horses and Carts》是东亚的一件墓室壁画作品，来源页著录创作年代约为1900年，作者为Anonymous Han Dynasty artist。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Carts and horses going out, 137cm x 201 cm, Eastern Han Dynasty, China; one of 57 murals from the
-  Nei Menggu Helingeer (or Holingor) Tomb in Inner Mongolia. Buried at the tomb as a prominent official, landowner,
-  and colonel of the Wuhuan Army. This mural is one of many found at the site, including murals depicting agrarian
-  labor at his wealthy manor home.
-note: '《Han Tomb Mural, Horses and Carts》是东亚的一件墓室壁画作品，来源页著录创作年代约为1900年，作者为Anonymous Han Dynasty artist。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  东亚的图像历史跨越多种媒介、语言与政治共同体。墓室壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东亚的墓室壁画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入东亚的墓室壁画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a tomb mural sample from East Asia to complete the regional quota and broaden coverage around 1900.
-why_here_zh: 《Han Tomb Mural, Horses and Carts》（Anonymous Han Dynasty artist，约1900年）补入东亚序列，以墓室壁画题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Han Tomb Mural, Horses and Carts (Anonymous Han Dynasty artist, c. 1900) joins the East Asia sequence
-  as a tomb mural, broadening the region's coverage around 1900 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+description_zh: 约1900年前后，Anonymous Han Dynasty artist以墓室壁画完成了《Han Tomb Mural, Horses and Carts》，这件作品被归入东亚的东亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: Han Tomb Mural, Horses and Carts (Anonymous Han Dynasty artist, c. 1900) is a Tomb mural work from East Asia,
+  placed within Traditional painting of East Asia and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+note: 约1900年前后，Anonymous Han Dynasty artist以墓室壁画完成了《Han Tomb Mural, Horses and Carts》，这件作品被归入东亚的东亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为东亚序列补充一件墓室壁画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Tomb mural sample to the East Asia sequence, broadening the region's visual record around 1900 and supporting
+  comparison with related works.
+why_here_zh: 《Han Tomb Mural, Horses and Carts》（Anonymous Han Dynasty artist，约1900年）纳入东亚图像序列，作为墓室壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the East Asia sequence, Han Tomb Mural, Horses and Carts (Anonymous Han Dynasty artist, 1900) serves as a
+  Tomb mural example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -127,16 +118,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: http://library.thinkquest.org/C005742/PaintHist_1pictgallery.htm
-  description: Carts and horses going out, 137cm x 201 cm, Eastern Han Dynasty, China; one of 57 murals from the
-    Nei Menggu Helingeer (or Holingor) Tomb in Inner Mongolia. Buried at the tomb as a prominent official, landowner,
-    and colonel of the Wuhuan Army. This mural is one of many found at the site, including murals depicting agrarian
-    labor at his wealthy manor home.
+  description: Carts and horses going out, 137cm x 201 cm, Eastern Han Dynasty, China; one of 57 murals from the Nei Menggu
+    Helingeer (or Holingor) Tomb in Inner Mongolia. Buried at the tomb as a prominent official, landowner, and colonel of
+    the Wuhuan Army. This mural is one of many found at the site, including murals depicting agrarian labor at his wealthy
+    manor home.
   date_original: '1900'
   source_ref: File:Han Tomb Mural, Horses and Carts.jpg
   file_or_record: File:Han Tomb Mural, Horses and Carts.jpg
 evidence:
-  claim: 'Han Tomb Mural, Horses and Carts (1900), Anonymous Han Dynasty artist; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Han Tomb Mural, Horses and Carts (1900), Anonymous Han Dynasty artist; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Han Tomb Mural, Horses and Carts.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Han_Tomb_Mural,_Horses_and_Carts.jpg
@@ -158,19 +149,19 @@ audit:
 
 ![《Han Tomb Mural, Horses and Carts》](https://paint20c.chenhua.net/paintings/1900s/curated-eas-1900-han-tomb-mural-horses-and-carts-405ff3-f0888b81.jpg)
 
-《Han Tomb Mural, Horses and Carts》是东亚的一件墓室壁画作品，来源页著录创作年代约为1900年，作者为Anonymous Han Dynasty artist。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约1900年前后，Anonymous Han Dynasty artist以墓室壁画完成了《Han Tomb Mural, Horses and Carts》，这件作品被归入东亚的东亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 东亚的图像历史跨越多种媒介、语言与政治共同体。墓室壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东亚的墓室壁画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东亚的墓室壁画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Han Tomb Mural, Horses and Carts](https://paint20c.chenhua.net/paintings/1900s/curated-eas-1900-han-tomb-mural-horses-and-carts-405ff3-f0888b81.jpg)
 
-Carts and horses going out, 137cm x 201 cm, Eastern Han Dynasty, China; one of 57 murals from the Nei Menggu Helingeer (or Holingor) Tomb in Inner Mongolia. Buried at the tomb as a prominent official, landowner, and colonel of the Wuhuan Army. This mural is one of many found at the site, including murals depicting agrarian labor at his wealthy manor home.
+Han Tomb Mural, Horses and Carts (Anonymous Han Dynasty artist, c. 1900) is a Tomb mural work from East Asia, placed within Traditional painting of East Asia and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of East Asia spans many media, languages and political communities. Tomb mural works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

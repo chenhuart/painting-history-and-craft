@@ -48,8 +48,7 @@ license_snapshot:
   source_ref: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
   file_or_record: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
 evidence:
-  claim: 1911; oil on canvas; 202.6 × 138.4 cm; Solomon R. Guggenheim Museum, New
-    York
+  claim: 1911; oil on canvas; 202.6 × 138.4 cm; Solomon R. Guggenheim Museum, New York
   basis: Wikimedia Commons 文件页与馆藏通行著录（题名、作者、年代、材质、尺寸、馆藏逐项核对）
   catalog_id: File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
@@ -77,14 +76,23 @@ image_original_sha256: e292fc0eb21f05eeb23326372b4c86f086372e79cc2d2965147407a1f
 image_processing: long-edge-1600-q82
 title_original: File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  罗贝尔·德劳内 1911 年的布面油画，202.6 × 138.4 厘米，题为《埃菲尔铁塔》，纽约古根海姆博物馆藏，属公有领域。
-  
+note: '罗贝尔·德劳内 1911 年的布面油画，202.6 × 138.4 厘米，题为《埃菲尔铁塔》，纽约古根海姆博物馆藏，属公有领域。
+
+
   德劳内把埃菲尔铁塔变成了一根旋转的彩色柱子。铁质结构被分解成红棕色、橙色和灰蓝色的面；云层以环形爆开，周围的公寓楼向铁塔倾斜。他没有使用立体主义的单色分析，颜色本身就创造了空间——暖色面向前推进，冷色面后退，铁质格子在其中若隐若现。
-  
+
+
   看这张画先找环：云层与塔身由同心弧线组织，红、蓝、黄在弧线上交替；再看边缘：塔与天、楼与塔的边界被色彩互相啃噬，没有一条直线。
-  
-  1911 年的巴黎是一个充满飞机、海报、地铁和电灯的城市。这幅画让“同时性”变成了视觉体验：你无法一次看到整座铁塔，只能同时感受到它的几个面。德劳内由此走向奥费主义。
+
+
+  1911 年的巴黎是一个充满飞机、海报、地铁和电灯的城市。这幅画让“同时性”变成了视觉体验：你无法一次看到整座铁塔，只能同时感受到它的几个面。德劳内由此走向奥费主义。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《埃菲尔铁塔》，作者或署名为罗贝尔·德劳内，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 埃菲尔铁塔 (the attributed maker, c. 1911) is a painting work from Europe, placed within Orphism and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 埃菲尔铁塔 (the attributed maker, 1911) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《埃菲尔铁塔》](https://paint20c.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg)
@@ -96,3 +104,9 @@ note: |-
 看这张画先找环：云层与塔身由同心弧线组织，红、蓝、黄在弧线上交替；再看边缘：塔与天、楼与塔的边界被色彩互相啃噬，没有一条直线。
 
 1911 年的巴黎是一个充满飞机、海报、地铁和电灯的城市。这幅画让“同时性”变成了视觉体验：你无法一次看到整座铁塔，只能同时感受到它的几个面。德劳内由此走向奥费主义。
+
+## English
+
+埃菲尔铁塔 (the attributed maker, c. 1911) is a painting work from Europe, placed within Orphism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 埃菲尔铁塔 (the attributed maker, 1911) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -7,7 +7,7 @@ review_status: clean
 title: 《雾海上的漫游者》
 image_alt_zh: 《雾海上的漫游者》
 year: 1818
-date_label: "约1818"
+date_label: 约1818
 era: 19世纪
 kind: 尘世
 theme: 天地
@@ -77,12 +77,20 @@ image_original_sha256: 07b2a4d84844d571f00a57cce7ca662d0381c13e710a9f134d72a5b70
 image_processing: long-edge-1600-q82
 title_original: File:Caspar David Friedrich - Wanderer above the Sea of Fog.jpeg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅约1818年的布面油画：《雾海上的漫游者》——黑衣男子背对观者，立于嶙峋岩顶，俯瞰漫过群山的云海。记录署名卡斯帕·大卫·弗里德里希——德国浪漫主义风景画的奠基者——现藏汉堡汉堡美术馆，画幅94.8×74.8厘米，公有领域。
-  
+note: '一幅约1818年的布面油画：《雾海上的漫游者》——黑衣男子背对观者，立于嶙峋岩顶，俯瞰漫过群山的云海。记录署名卡斯帕·大卫·弗里德里希——德国浪漫主义风景画的奠基者——现藏汉堡汉堡美术馆，画幅94.8×74.8厘米，公有领域。
+
+
   弗里德里希深受路德宗虔敬与启蒙自然哲学影响，把风景画成「内心的镜子」：山、雾、光都是精神的路标。背对观者的背影人物是他发明的观看装置——画中人替你看，你也替他看，观者于是站进了画里。此画约作于浪漫主义运动在德意志兴起的年代，常与「无限」「对自然的敬畏」等题旨相连，是德语世界被复制最多的一幅画。
-  
-  看这幅画先走一遍层次：近景的岩、中景的树与雾、远景的山尖，三层之间只隔着云；再想那个背影——他站的地方，正是你此刻站的地方。
+
+
+  看这幅画先走一遍层次：近景的岩、中景的树与雾、远景的山尖，三层之间只隔着云；再想那个背影——他站的地方，正是你此刻站的地方。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《雾海上的漫游者》，作者或署名为卡斯帕·大卫·弗里德里希，年代著录为约1818。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1818 by the attributed maker, 雾海上的漫游者 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a landscape image within Romanticism: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为约1818，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 雾海上的漫游者 (the attributed maker, 1818) serves as a painting example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《雾海上的漫游者》](https://paint19c.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg)
@@ -92,3 +100,9 @@ note: |-
 弗里德里希深受路德宗虔敬与启蒙自然哲学影响，把风景画成「内心的镜子」：山、雾、光都是精神的路标。背对观者的背影人物是他发明的观看装置——画中人替你看，你也替他看，观者于是站进了画里。此画约作于浪漫主义运动在德意志兴起的年代，常与「无限」「对自然的敬畏」等题旨相连，是德语世界被复制最多的一幅画。
 
 看这幅画先走一遍层次：近景的岩、中景的树与雾、远景的山尖，三层之间只隔着云；再想那个背影——他站的地方，正是你此刻站的地方。
+
+## English
+
+Created around 1818 by the attributed maker, 雾海上的漫游者 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a landscape image within Romanticism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 雾海上的漫游者 (the attributed maker, 1818) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

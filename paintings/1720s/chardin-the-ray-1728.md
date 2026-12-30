@@ -86,11 +86,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: The Ray (La Raie)
-note: |-
-  一幅1728年的油画：《鳐鱼》，114.5×146厘米。记录署名让-巴蒂斯特-西梅翁·夏尔丹——十八世纪法国静物画大师；现藏巴黎卢浮宫，公有领域开放。
+note: '一幅1728年的油画：《鳐鱼》，114.5×146厘米。记录署名让-巴蒂斯特-西梅翁·夏尔丹——十八世纪法国静物画大师；现藏巴黎卢浮宫，公有领域开放。
+
   夏尔丹一生画过数幅鳐鱼题材：挂在墙上的鳐鱼、剖开的鱼与果蔬——静物在他手里不是摆设而是尊严。这幅是其中尺幅较大的一幅，鱼身斜挂、菜蔬散落，灰蓝色调安静克制。十八世纪法国的静物画正从 Flemish 传统的繁富走向朴素的诗意，夏尔丹是这条路上的关键人物。画面细节以公认艺术史知识为准。
+
   看这幅画先盯住那面鱼墙：夏尔丹让死物发光的办法，是把光画得均匀而低语；再看笔触——他的厚涂让鱼鳞与菜叶有了触感，静物的力量在克制里，不在排场里。
-  补充：画面为悬挂的鳐鱼与猎物，光影对比强烈，质感刻画细致；观看时先找鱼体的反光，再看悬挂方式与背景明暗。
+
+  补充：画面为悬挂的鳐鱼与猎物，光影对比强烈，质感刻画细致；观看时先找鱼体的反光，再看悬挂方式与背景明暗。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《鳐鱼》，作者或署名为让-巴蒂斯特-西梅翁·夏尔丹，年代著录为1728。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1728 and attributed to the attributed maker, The Ray (La Raie) uses oil painting to address everyday
+  life imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1728，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Ray (La Raie) (the attributed maker, 1728) serves as a oil painting example of everyday
+  life imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《鳐鱼》](https://pre19century.chenhua.net/paintings/1720s/chardin-the-ray-1728-e5aff698.jpg)
@@ -101,3 +110,9 @@ note: |-
 
 看这幅画先盯住那面鱼墙：夏尔丹让死物发光的办法，是把光画得均匀而低语；再看笔触——他的厚涂让鱼鳞与菜叶有了触感，静物的力量在克制里，不在排场里。
 补充：画面为悬挂的鳐鱼与猎物，光影对比强烈，质感刻画细致；观看时先找鱼体的反光，再看悬挂方式与背景明暗。
+
+## English
+
+Dated around 1728 and attributed to the attributed maker, The Ray (La Raie) uses oil painting to address everyday life imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Ray (La Raie) (the attributed maker, 1728) serves as a oil painting example of everyday life imagery and a point of comparison with related works from the same region and across regions.

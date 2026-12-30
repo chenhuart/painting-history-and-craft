@@ -77,14 +77,23 @@ image_original_sha256: d7eb6729f68f007b31877d682200c680d6b2c67801e0620b86db11c5b
 image_processing: long-edge-1600-q82
 title_original: File:Grant Wood - American Gothic - Google Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  格兰特·伍德 1930 年的纤维板油画，78 × 65.3 厘米，题为《美国哥特式》，芝加哥艺术博物馆藏，属公有领域。
-  
+note: '格兰特·伍德 1930 年的纤维板油画，78 × 65.3 厘米，题为《美国哥特式》，芝加哥艺术博物馆藏，属公有领域。
+
+
   《美国哥特式》展示了一位父亲和女儿站在爱荷华州一栋白色木屋前。男人穿着黑色外套，戴着眼镜，手里拿着一把干草叉；女人稍微站在他身后，围裙上有图案，头发梳得很紧。房子的尖形窗户是木匠哥特式的，看起来像一座小教堂。
-  
+
+
   看这张画先找对称：两人一前一后，脸都朝向观者，像被钉在画面上；再看窗：背景的尖拱窗是哥特式的，把农舍画成教堂，人物因此有了宗教画的庄严。
-  
-  格兰特·伍德把中西部的本地人物变成了几乎宗教般的肖像：严肃、封闭，又带着一种防御性的尊严。这幅画成了美国画作里最容易被误解的作品——有人看到坚忍不拔，有人看到压抑，两种解读都成立。
+
+
+  格兰特·伍德把中西部的本地人物变成了几乎宗教般的肖像：严肃、封闭，又带着一种防御性的尊严。这幅画成了美国画作里最容易被误解的作品——有人看到坚忍不拔，有人看到压抑，两种解读都成立。'
+description_zh: 本页是一件收录于北美图像序列的油画（纤维板）文献《美国哥特式》，作者或署名为格兰特·伍德，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '美国哥特式 by the attributed maker (c. 1930) is a painting work in the American Regionalism tradition of North
+  America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件油画（纤维板）样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 美国哥特式 (the attributed maker, 1930) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《美国哥特式》](https://paint20c.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这张画先找对称：两人一前一后，脸都朝向观者，像被钉在画面上；再看窗：背景的尖拱窗是哥特式的，把农舍画成教堂，人物因此有了宗教画的庄严。
 
 格兰特·伍德把中西部的本地人物变成了几乎宗教般的肖像：严肃、封闭，又带着一种防御性的尊严。这幅画成了美国画作里最容易被误解的作品——有人看到坚忍不拔，有人看到压抑，两种解读都成立。
+
+## English
+
+美国哥特式 by the attributed maker (c. 1930) is a painting work in the American Regionalism tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, 美国哥特式 (the attributed maker, 1930) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

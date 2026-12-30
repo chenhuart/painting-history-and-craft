@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（橡木板）
 title_en: The Arnolfini Portrait
-note: |-
-  一幅 1434 年的木板油画：《阿尔诺芬尼夫妇像》——一对意大利夫妇在室内并肩而立。画幅 82.2×60 厘米，记录署名扬·凡·艾克，现藏伦敦国家美术馆，公有领域开放。
-  
+note: '一幅 1434 年的木板油画：《阿尔诺芬尼夫妇像》——一对意大利夫妇在室内并肩而立。画幅 82.2×60 厘米，记录署名扬·凡·艾克，现藏伦敦国家美术馆，公有领域开放。
+
+
   凡·艾克常被称作油画技法的改良者与推广者：以油性颜料层层薄涂，让光在颜料层之间反射，织物的质感、金属的光泽与皮肤的湿度因此第一次被画得「可以触摸」。这幅画里，凸面镜、念珠、橙子与小狗各自承担象征——镜中反射的整个房间说明画家对空间的计算已经超越直观。画中人是谁、画的是否为婚礼，至今仍是艺术史争论题。
-  
-  看这幅画先找那面凸面镜：镜里映出夫妇的背影与房间的另一侧——凡·艾克把「观看」本身画进了画里。这是西方绘画史上第一次，镜子成为构图的角色。
+
+
+  看这幅画先找那面凸面镜：镜里映出夫妇的背影与房间的另一侧——凡·艾克把「观看」本身画进了画里。这是西方绘画史上第一次，镜子成为构图的角色。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《阿尔诺芬尼夫妇像》，作者或署名为扬·凡·艾克，年代著录为1434。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Arnolfini Portrait by the attributed maker (c. 1434) is a oil painting work in the Northern Renaissance
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1434，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Arnolfini Portrait (the attributed maker, 1434) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《阿尔诺芬尼夫妇像》](https://pre19century.chenhua.net/paintings/1430s/van-eyck-arnolfini-1434-41c57660.jpg)
@@ -102,3 +110,9 @@ note: |-
 凡·艾克常被称作油画技法的改良者与推广者：以油性颜料层层薄涂，让光在颜料层之间反射，织物的质感、金属的光泽与皮肤的湿度因此第一次被画得「可以触摸」。这幅画里，凸面镜、念珠、橙子与小狗各自承担象征——镜中反射的整个房间说明画家对空间的计算已经超越直观。画中人是谁、画的是否为婚礼，至今仍是艺术史争论题。
 
 看这幅画先找那面凸面镜：镜里映出夫妇的背影与房间的另一侧——凡·艾克把「观看」本身画进了画里。这是西方绘画史上第一次，镜子成为构图的角色。
+
+## English
+
+The Arnolfini Portrait by the attributed maker (c. 1434) is a oil painting work in the Northern Renaissance tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, The Arnolfini Portrait (the attributed maker, 1434) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

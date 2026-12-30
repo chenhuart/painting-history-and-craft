@@ -99,14 +99,24 @@ audit:
   reason: CC0 开放图像；题名、年代、许可与文件页著录核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  丰斯·海恩斯布鲁克 1984 年的作品，媒材未载，题为《荷兰东部冬景》，由艺术家自行发布，以 CC0 开放。
-  
+note: '丰斯·海恩斯布鲁克 1984 年的作品，媒材未载，题为《荷兰东部冬景》，由艺术家自行发布，以 CC0 开放。
+
+
   1984 年冬天在德阿赫特霍克地区画的风景。艺术家后来把同一片地景拆成抽象色块；这张早期作品保留了他走向抽象之前的观看方式：先记住地平线，再让它消失。
-  
+
+
   看这张画先找地平线：雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块；再看色：冬景的灰白、褐与淡蓝被并置，天空与雪地的边界被笔触咬开。
-  
-  雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块。在“山水与自然”的开放许可线索里，这是海恩斯布鲁克早期少数直接面对地景的画：一张画记录了观看方式转变前的最后一眼。1984 年的东荷兰冬景因此是海恩斯布鲁克作品系谱里的分水岭：此后同一片地景被拆成抽象色块，这张画保留了地平线最后的形状。
+
+
+  雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块。在“山水与自然”的开放许可线索里，这是海恩斯布鲁克早期少数直接面对地景的画：一张画记录了观看方式转变前的最后一眼。1984 年的东荷兰冬景因此是海恩斯布鲁克作品系谱里的分水岭：此后同一片地景被拆成抽象色块，这张画保留了地平线最后的形状。'
+description_zh: 本页是一件收录于欧洲图像序列的绘画（媒材未载）文献《荷兰东部冬景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1984。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Winter Landscape in the East of the Netherlands by Fons Heijnsbroek (c. 1984) is a painting (medium not stated)
+  work in the Abstract art tradition of Europe. The image opens a landscape theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件绘画（媒材未载）样本，年代著录为1984，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) serves as a
+  painting (medium not stated) example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -121,3 +131,9 @@ note: |-
 看这张画先找地平线：雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块；再看色：冬景的灰白、褐与淡蓝被并置，天空与雪地的边界被笔触咬开。
 
 雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块。在“山水与自然”的开放许可线索里，这是海恩斯布鲁克早期少数直接面对地景的画：一张画记录了观看方式转变前的最后一眼。1984 年的东荷兰冬景因此是海恩斯布鲁克作品系谱里的分水岭：此后同一片地景被拆成抽象色块，这张画保留了地平线最后的形状。
+
+## English
+
+Winter Landscape in the East of the Netherlands by Fons Heijnsbroek (c. 1984) is a painting (medium not stated) work in the Abstract art tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) serves as a painting (medium not stated) example of landscape imagery and a point of comparison with related works from the same region and across regions.

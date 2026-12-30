@@ -77,12 +77,20 @@ image_original_sha256: 819edf08694087ef896081e2abaa5dd4a662e3c95a77c348004ef4bc4
 image_processing: long-edge-1600-q82
 title_original: File:Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1888年的布面油画：《向日葵》——瓶插向日葵十余朵，黄色在黄色里层叠，背景同为暖调。记录署名文森特·梵高——荷兰后印象主义画家——现藏伦敦国家美术馆，画幅92.1×73厘米，公有领域。
-  
+note: '一幅1888年的布面油画：《向日葵》——瓶插向日葵十余朵，黄色在黄色里层叠，背景同为暖调。记录署名文森特·梵高——荷兰后印象主义画家——现藏伦敦国家美术馆，画幅92.1×73厘米，公有领域。
+
+
   1888年梵高在阿尔勒为迎接高更的到来画装饰画廊；此幅属系列中的名作之一；黄色在他手中是阳光与友谊的标志——他曾说要用一束向日葵为高更的房间配上蓝的标志，让黄与蓝对话。
-  
-  看这幅画先数花：十五朵花各有向背，有的朝阳、有的回头、有的已经谢了——一束花被画成一生；再看黄与黄的层叠——厚涂让花瓣有雕塑感；最后看背景：同样的黄让花不靠轮廓、靠明暗站住，这就是梵高的黄的交响乐；再想一想这束花的命运——它是为等待一个朋友而画的，而那次相遇只有短短一段日子。
+
+
+  看这幅画先数花：十五朵花各有向背，有的朝阳、有的回头、有的已经谢了——一束花被画成一生；再看黄与黄的层叠——厚涂让花瓣有雕塑感；最后看背景：同样的黄让花不靠轮廓、靠明暗站住，这就是梵高的黄的交响乐；再想一想这束花的命运——它是为等待一个朋友而画的，而那次相遇只有短短一段日子。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《向日葵》，作者或署名为文森特·梵高，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 向日葵 (the attributed maker, c. 1888) is a painting work from Europe, placed within Post-Impressionism and centred
+  on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 向日葵 (the attributed maker, 1888) serves as a painting example of landscape imagery and
+  a point of comparison with related works from the same region and across regions.
 ---
 
 ![《向日葵》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg)
@@ -92,3 +100,9 @@ note: |-
 1888年梵高在阿尔勒为迎接高更的到来画装饰画廊；此幅属系列中的名作之一；黄色在他手中是阳光与友谊的标志——他曾说要用一束向日葵为高更的房间配上蓝的标志，让黄与蓝对话。
 
 看这幅画先数花：十五朵花各有向背，有的朝阳、有的回头、有的已经谢了——一束花被画成一生；再看黄与黄的层叠——厚涂让花瓣有雕塑感；最后看背景：同样的黄让花不靠轮廓、靠明暗站住，这就是梵高的黄的交响乐；再想一想这束花的命运——它是为等待一个朋友而画的，而那次相遇只有短短一段日子。
+
+## English
+
+向日葵 (the attributed maker, c. 1888) is a painting work from Europe, placed within Post-Impressionism and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 向日葵 (the attributed maker, 1888) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

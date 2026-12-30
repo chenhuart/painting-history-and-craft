@@ -7,7 +7,7 @@ review_status: clean
 title: 《我们从何处来？我们是谁？我们向何处去？》
 image_alt_zh: 《我们从何处来？我们是谁？我们向何处去？》
 year: 1898
-date_label: "1897–1898"
+date_label: 1897–1898
 era: 19世纪
 kind: 尘世
 theme: 人间
@@ -77,14 +77,23 @@ image_original_sha256: e5db7c1c7ab8301908be053a1a5b779b60da0055db5393a36a50da9d7
 image_processing: long-edge-1600-q82
 title_original: File:Paul Gauguin - D'ou venons-nous.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  高更 1897 至 1898 年的布面油画，139.1 × 374.6 厘米，波士顿美术馆藏，属公有领域。全题是《我们从何处来？我们是谁？我们向何处去？》，是他在塔希提岛完成的巨幅三联式作品。
-  
+note: '高更 1897 至 1898 年的布面油画，139.1 × 374.6 厘米，波士顿美术馆藏，属公有领域。全题是《我们从何处来？我们是谁？我们向何处去？》，是他在塔希提岛完成的巨幅三联式作品。
+
+
   画面从右到左读：三个婴儿、一个中年男人、一个垂老的妇人，分别对应生命的三个时刻；远处海面立着一座神像，果树上落着小鸟。高更用平涂的大色块与热带植物组织画面，颜色浓而哑光，不追求立体。
-  
+
+
   看这幅画先量比例：横幅近四米，人物大小并不按透视缩放，而是按叙事位置分配；再看色面：红、黄、蓝的大块互相切割，树的轮廓被简化成图案。整张画的节奏像一首诗，三段人生在一条水平线上展开。
-  
-  高更于 1897 年在塔希提完成此画，那时他已贫病交加。题目借自他的疑问，答案留给画面：出生、生活、死亡，是任何人都要读完的一幅画。
+
+
+  高更于 1897 年在塔希提完成此画，那时他已贫病交加。题目借自他的疑问，答案留给画面：出生、生活、死亡，是任何人都要读完的一幅画。'
+description_zh: 本页是一件收录于大洋洲图像序列的油画（布面）文献《我们从何处来？我们是谁？我们向何处去？》，作者或署名为保罗·高更，年代著录为1897–1898。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '我们从何处来？我们是谁？我们向何处去？ by the attributed maker (c. 1898) is a painting work in the Post-Impressionism tradition
+  of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为大洋洲序列补充一件油画（布面）样本，年代著录为1897–1898，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, 我们从何处来？我们是谁？我们向何处去？ (the attributed maker, 1898) serves as a painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《我们从何处来？我们是谁？我们向何处去？》](https://paint19c.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这幅画先量比例：横幅近四米，人物大小并不按透视缩放，而是按叙事位置分配；再看色面：红、黄、蓝的大块互相切割，树的轮廓被简化成图案。整张画的节奏像一首诗，三段人生在一条水平线上展开。
 
 高更于 1897 年在塔希提完成此画，那时他已贫病交加。题目借自他的疑问，答案留给画面：出生、生活、死亡，是任何人都要读完的一幅画。
+
+## English
+
+我们从何处来？我们是谁？我们向何处去？ by the attributed maker (c. 1898) is a painting work in the Post-Impressionism tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Oceania sequence, 我们从何处来？我们是谁？我们向何处去？ (the attributed maker, 1898) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

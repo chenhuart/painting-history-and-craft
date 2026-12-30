@@ -77,12 +77,20 @@ image_original_sha256: 996d806a54d7474a4572a470583cb0c3f413f5b7a70f734b95d0cef1d
 image_processing: long-edge-1600-q82
 title_original: File:Jean-François Millet - Gleaners - Google Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1857年的布面油画：《拾穗者》——三名农妇在收割后的麦田里弯腰拾取遗穗，背景是满载的马车与监工。记录署名让-弗朗索瓦·米勒——巴比松画派代表、法国农民题材的定名人——现藏巴黎奥赛博物馆，画幅83.5×110厘米，公有领域。
-  
+note: '一幅1857年的布面油画：《拾穗者》——三名农妇在收割后的麦田里弯腰拾取遗穗，背景是满载的马车与监工。记录署名让-弗朗索瓦·米勒——巴比松画派代表、法国农民题材的定名人——现藏巴黎奥赛博物馆，画幅83.5×110厘米，公有领域。
+
+
   「拾穗」典出《圣经·路得记》：拾遗穗是穷人合法的生存方式，题材在法国绘画里自古有之，米勒却把它画成纪念碑式的三人像——背对观者、弯腰的弧线几乎与大地同形。1857年沙龙展出时，有批评者说农民被画成了女神；此幅与《晚祷》《播种者》并立，构成米勒农村题材的社会视野：丰收的背景与弯腰的前景同框，富与穷各自完整，互不解释。
-  
-  看这幅画先看三个背影：她们占满画面下半，弯腰的动作重复成节奏，像一组雕刻；再看背景——满载的马车与监督的人站在高处，拾穗者离他们只有几步，这几步就是米勒的全部立场。
+
+
+  看这幅画先看三个背影：她们占满画面下半，弯腰的动作重复成节奏，像一组雕刻；再看背景——满载的马车与监督的人站在高处，拾穗者离他们只有几步，这几步就是米勒的全部立场。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《拾穗者》，作者或署名为让-弗朗索瓦·米勒，年代著录为1857。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1857 and attributed to the attributed maker, 拾穗者 uses painting to address selected themes imagery
+  in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related works from
+  the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 拾穗者 (the attributed maker, 1857) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《拾穗者》](https://paint19c.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg)
@@ -92,3 +100,9 @@ note: |-
 「拾穗」典出《圣经·路得记》：拾遗穗是穷人合法的生存方式，题材在法国绘画里自古有之，米勒却把它画成纪念碑式的三人像——背对观者、弯腰的弧线几乎与大地同形。1857年沙龙展出时，有批评者说农民被画成了女神；此幅与《晚祷》《播种者》并立，构成米勒农村题材的社会视野：丰收的背景与弯腰的前景同框，富与穷各自完整，互不解释。
 
 看这幅画先看三个背影：她们占满画面下半，弯腰的动作重复成节奏，像一组雕刻；再看背景——满载的马车与监督的人站在高处，拾穗者离他们只有几步，这几步就是米勒的全部立场。
+
+## English
+
+Dated around 1857 and attributed to the attributed maker, 拾穗者 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 拾穗者 (the attributed maker, 1857) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

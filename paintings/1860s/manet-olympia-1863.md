@@ -77,12 +77,20 @@ image_original_sha256: 79c369d759ba02dfd2e4a06d89d782685ed6f01eea1f8d010eeca9c4f
 image_processing: long-edge-1600-q82
 title_original: File:Edouard Manet - Olympia - Google Art ProjectFXD.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1863年的布面油画：《奥林匹亚》——裸女斜倚床上直视观者，黑人女侍上前献花，背景男影模糊。记录署名爱德华·马奈——法国现代绘画的起点人物——现藏巴黎奥赛博物馆，画幅130×190厘米，公有领域。
-  
+note: '一幅1863年的布面油画：《奥林匹亚》——裸女斜倚床上直视观者，黑人女侍上前献花，背景男影模糊。记录署名爱德华·马奈——法国现代绘画的起点人物——现藏巴黎奥赛博物馆，画幅130×190厘米，公有领域。
+
+
   此画与《草地上的午餐》同在1863年落选者沙龙展出，丑闻加倍：裸女平涂、苍白、目光直视，没有神话借口；黑女侍与黑猫是风俗细节，背景男影暗示交易。马奈拒绝理想化，这幅画是「现代女性」的不加修饰的肖像——评论界当年称之为亵渎，说画家用平涂谋杀了人体；今天它被读作现代艺术的分水岭，那平涂的白皮肤与黑猫一起，成了二十世纪绘画的签名。
-  
-  看这幅画先迎上那道目光：她的眼睛不躲，平涂的光不塑造身体——立体感被压平成剪纸；再看女侍手中的卡片，那是小费的记录，交易被画得明白无误。
+
+
+  看这幅画先迎上那道目光：她的眼睛不躲，平涂的光不塑造身体——立体感被压平成剪纸；再看女侍手中的卡片，那是小费的记录，交易被画得明白无误。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《奥林匹亚》，作者或署名为爱德华·马奈，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by the attributed maker, 奥林匹亚 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a selected themes image within Realism: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 奥林匹亚 (the attributed maker, 1863) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《奥林匹亚》](https://paint19c.chenhua.net/paintings/1860s/manet-olympia-1863-79c369d7.jpg)
@@ -92,3 +100,9 @@ note: |-
 此画与《草地上的午餐》同在1863年落选者沙龙展出，丑闻加倍：裸女平涂、苍白、目光直视，没有神话借口；黑女侍与黑猫是风俗细节，背景男影暗示交易。马奈拒绝理想化，这幅画是「现代女性」的不加修饰的肖像——评论界当年称之为亵渎，说画家用平涂谋杀了人体；今天它被读作现代艺术的分水岭，那平涂的白皮肤与黑猫一起，成了二十世纪绘画的签名。
 
 看这幅画先迎上那道目光：她的眼睛不躲，平涂的光不塑造身体——立体感被压平成剪纸；再看女侍手中的卡片，那是小费的记录，交易被画得明白无误。
+
+## English
+
+Created around 1863 by the attributed maker, 奥林匹亚 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Realism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 奥林匹亚 (the attributed maker, 1863) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

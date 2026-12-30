@@ -76,14 +76,23 @@ image_original_sha256: fb9ecdd196a45c04f0549be6c290598ee6bcfd27425a3a6ee9516b7d3
 image_processing: long-edge-1600-q82
 title_original: File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  胡安·格里斯 1912 年的布面油画，93.5 × 74.3 厘米，题为《毕加索肖像》，芝加哥艺术博物馆藏，属公有领域。
-  
+note: '胡安·格里斯 1912 年的布面油画，93.5 × 74.3 厘米，题为《毕加索肖像》，芝加哥艺术博物馆藏，属公有领域。
+
+
   1912 年，格里斯画了他朋友圈里最著名的肖像：毕加索。面部被切成不同的面，从正面、侧面和顶部同时呈现；灰蓝色、赭色和冷白色被压成几乎单色的和弦。格里斯不仅仅是在“打破”毕加索，他是以几何方式重建表情——眼睛像两道斜坡，鼻子是折叠的线条，手像一张纸。
-  
+
+
   看这张画先找面：毕加索的脸由几个倾斜的平面拼成，每一面给出一个角度；再看色：灰蓝、赭与冷白几乎无彩度，只有手与衣领的一点暖色提亮。
-  
-  背景中的对角线与衣领的三角形相互交错，把肖像变成了建筑。这标志着分析立体主义从拆解物体转向构建画面，同时格里斯也不再仅仅是追随者。
+
+
+  背景中的对角线与衣领的三角形相互交错，把肖像变成了建筑。这标志着分析立体主义从拆解物体转向构建画面，同时格里斯也不再仅仅是追随者。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《毕加索肖像》，作者或署名为胡安·格里斯，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 毕加索肖像 (the attributed maker, c. 1912) is a painting work from Europe, placed within Cubism and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 毕加索肖像 (the attributed maker, 1912) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《毕加索肖像》](https://paint20c.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg)
@@ -95,3 +104,9 @@ note: |-
 看这张画先找面：毕加索的脸由几个倾斜的平面拼成，每一面给出一个角度；再看色：灰蓝、赭与冷白几乎无彩度，只有手与衣领的一点暖色提亮。
 
 背景中的对角线与衣领的三角形相互交错，把肖像变成了建筑。这标志着分析立体主义从拆解物体转向构建画面，同时格里斯也不再仅仅是追随者。
+
+## English
+
+毕加索肖像 (the attributed maker, c. 1912) is a painting work from Europe, placed within Cubism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 毕加索肖像 (the attributed maker, 1912) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

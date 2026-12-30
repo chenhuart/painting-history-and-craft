@@ -51,8 +51,7 @@ license_snapshot:
   fetched_at: '2026-11-09T12:26:03'
   raw_license: Public domain
   credit: Raphaelle Peale
-  description: 'Still Life with Orange and Book | The Peale Family: Creation of a
-    Legacy 1770-1870 | 1815 date QS:P571,+1815-00-00T00:00:00Z/9'
+  description: 'Still Life with Orange and Book | The Peale Family: Creation of a Legacy 1770-1870 | 1815 date QS:P571,+1815-00-00T00:00:00Z/9'
   date_original: '1815'
   source_ref: File:Still life with orange and book-raphaelle peale.JPG
   file_or_record: File:Still life with orange and book-raphaelle peale.JPG
@@ -85,12 +84,20 @@ image_original_sha256: 31a6f0d2862e60ac130a90213928619a64f1a73b1d2a69f54af1b3fea
 image_processing: long-edge-1600-q82
 title_original: Still life with orange and book-raphae
 title_note: 题名按源站对象页清理
-note: |-
-  一幅1815年的静物画：《橙子与书》。记录署名 Raphaelle Peale（拉斐尔·皮尔，1774–1825）——美国第一位职业静物画家、查尔斯·威尔逊·皮尔之弟——现藏洛杉矶郡立美术馆（LACMA 83.1.13），公有领域；源站未著录尺寸与画面细节，此条依字段与题材通例收敛为档案卡正文。
-  
+note: '一幅1815年的静物画：《橙子与书》。记录署名 Raphaelle Peale（拉斐尔·皮尔，1774–1825）——美国第一位职业静物画家、查尔斯·威尔逊·皮尔之弟——现藏洛杉矶郡立美术馆（LACMA 83.1.13），公有领域；源站未著录尺寸与画面细节，此条依字段与题材通例收敛为档案卡正文。
+
+
   皮尔早年在费城以微型肖像起步，酒精病后期专攻静物，被称为「美国静物画之父」；他的橙子、蛋糕与玻璃器常与书籍、乐器并置，既是「虚空派」静物的近代变体，也是新共和国市民对「富足与学识」的自我描绘。十八、十九世纪之交的美国，静物画是新兴中产家庭墙面上一面体面的镜子。
-  
-  看这幅画先找光源：橙子的高光落在哪一侧、书脊的暗面多深——皮尔的静物以「摸得着」的质感著称；再看橙子与书的位置关系：水果与书并置，是那个年代静物画惯用的「感官与理智」的对话。
+
+
+  看这幅画先找光源：橙子的高光落在哪一侧、书脊的暗面多深——皮尔的静物以「摸得着」的质感著称；再看橙子与书的位置关系：水果与书并置，是那个年代静物画惯用的「感官与理智」的对话。'
+description_zh: 本页是一件收录于跨地域图像序列的绘画文献《橙与书》静物》，作者或署名为Raphaelle Peale，年代著录为1815。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Still Life with Orange and Book by Raphaelle Peale (c. 1815) is a painting work in the American still life
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件绘画样本，年代著录为1815，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Still Life with Orange and Book (Raphaelle Peale, 1815) serves as a painting
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Still life with orange and book](https://paint19c.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg)
@@ -100,3 +107,9 @@ note: |-
 皮尔早年在费城以微型肖像起步，酒精病后期专攻静物，被称为「美国静物画之父」；他的橙子、蛋糕与玻璃器常与书籍、乐器并置，既是「虚空派」静物的近代变体，也是新共和国市民对「富足与学识」的自我描绘。十八、十九世纪之交的美国，静物画是新兴中产家庭墙面上一面体面的镜子。
 
 看这幅画先找光源：橙子的高光落在哪一侧、书脊的暗面多深——皮尔的静物以「摸得着」的质感著称；再看橙子与书的位置关系：水果与书并置，是那个年代静物画惯用的「感官与理智」的对话。
+
+## English
+
+Still Life with Orange and Book by Raphaelle Peale (c. 1815) is a painting work in the American still life tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Still Life with Orange and Book (Raphaelle Peale, 1815) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

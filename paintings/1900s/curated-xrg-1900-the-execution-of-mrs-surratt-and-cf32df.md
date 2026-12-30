@@ -4,12 +4,9 @@ collection: paintings
 content_type: painting
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA -
-  031215131d752b6070d7df9653b5c67f》
-title_en: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA
-  - 031215131d752b6070d7df9653b5c67f
-title_original: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose)
-  - DPLA - 031215131d752b6070d7df9653b5c67f
+title: 《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f》
+title_en: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f
+title_original: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1900
 date_label: '1900'
@@ -58,44 +55,33 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1af9fa337e4eaa7d84dee756c66cfe8e5dc022fe7c69e7639c1d98dab794fed0
 image_processing: long-edge-1600-q82
-image_alt_zh: 《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) -
-  DPLA - 031215131d752b6070d7df9653b5c67f》（Gardner, Alexander, 1821-1882，1900）
-image_alt_en: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) -
-  DPLA - 031215131d752b6070d7df9653b5c67f (Gardner, Alexander, 1821-1882, 1900)
+image_alt_zh: 《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f》（Gardner,
+  Alexander, 1821-1882，1900）
+image_alt_en: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f
+  (Gardner, Alexander, 1821-1882, 1900)
 image_credit: 维基共享资源，Public domain；原作：Gardner, Alexander, 1821-1882；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Gardner, Alexander, 1821-1882; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting
-  the noose) - DPLA - 031215131d752b6070d7df9653b5c67f.jpg；Public domain；数字复制件。
-description_zh: 《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose)
-  - DPLA - 031215131d752b6070d7df9653b5c67f》是跨地域的一件油画作品，来源页著录创作年代约为1900年，作者为Gardner, Alexander, 1821-1882。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'Title from "War Memories" catalog.; Alternative title from Milhollen and Mugridge.; "War Memories"
-  catalog number: 7797; Milhollen and Mugridge number: 836; "War memories, the war for the Union 1861-1865 : catalogue
-  of original photographic war views : photographic history of the war for the Union." Taylor &amp; Huntington,
-  1890, Hartford, Conn.; Milhollen, Hirst D. and Mugridge, Donald H. "Civil'
-note: '《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA -
-  031215131d752b6070d7df9653b5c67f》是跨地域的一件油画作品，来源页著录创作年代约为1900年，作者为Gardner, Alexander, 1821-1882。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入跨地域的油画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入跨地域的油画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Transregional to complete the regional quota and broaden coverage around
-  1900.
-why_here_zh: 《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) -
-  DPLA - 031215131d752b6070d7df9653b5c67f》（Gardner, Alexander, 1821-1882，约1900年）补入跨地域序列，以油画题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA
-  - 031215131d752b6070d7df9653b5c67f (Gardner, Alexander, 1821-1882, c. 1900) joins the Transregional sequence as
-  a oil painting, broadening the region's coverage around 1900 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose)
+  - DPLA - 031215131d752b6070d7df9653b5c67f.jpg；Public domain；数字复制件。
+description_zh: 约1900年前后，Gardner, Alexander, 1821-1882以油画完成了《The execution of Mrs. Surratt and the Lincoln assassination conspirators,
+  (adjusting the n》，这件作品被归入跨地域的跨地域传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: 'The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the n by Gardner, Alexander,
+  1821-1882 (c. 1900) is a Oil painting work in the Traditional painting of Transregional tradition of transregional contexts.
+  The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how
+  the source record documents the object.'
+note: 约1900年前后，Gardner, Alexander, 1821-1882以油画完成了《The execution of Mrs. Surratt and the Lincoln assassination conspirators,
+  (adjusting the n》，这件作品被归入跨地域的跨地域传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为跨地域序列补充一件油画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the transregional contexts sequence, broadening the region's visual record around
+  1900 and supporting comparison with related works.
+why_here_zh: 《The execution of Mrs. Surratt and the Lincoln assassination 》（Gardner, Alexander, 1821-1882，约1900年）纳入跨地域图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the transregional contexts sequence, The execution of Mrs. Surratt and the Lincoln assassination conspirators,
+  (adjus (Gardner, Alexander, 1821-1882, 1900) serves as a Oil painting example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -137,24 +123,24 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: This file was contributed to Wikimedia Commons by   Boston Public Library   as part of a cooperation project.
-    The donation was facilitated by the  Digital Public Library of America , via its partner   Digital Commonwealt
-  description: 'Title from "War Memories" catalog.; Alternative title from Milhollen and Mugridge.; "War Memories"
-    catalog number: 7797; Milhollen and Mugridge number: 836; "War memories, the war for the Union 1861-1865 : catalogue
-    of original photographic war views : photographic history of the war for the Union." Taylor &amp; Huntington,
-    1890, Hartford, Conn.; Milhollen, Hirst D. and Mugridge, Donald H. "Civil'
+  credit: This file was contributed to Wikimedia Commons by   Boston Public Library   as part of a cooperation project. The
+    donation was facilitated by the  Digital Public Library of America , via its partner   Digital Commonwealt
+  description: 'Title from "War Memories" catalog.; Alternative title from Milhollen and Mugridge.; "War Memories" catalog
+    number: 7797; Milhollen and Mugridge number: 836; "War memories, the war for the Union 1861-1865 : catalogue of original
+    photographic war views : photographic history of the war for the Union." Taylor &amp; Huntington, 1890, Hartford, Conn.;
+    Milhollen, Hirst D. and Mugridge, Donald H. "Civil'
   date_original: '1900'
-  source_ref: File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose)
-    - DPLA - 031215131d752b6070d7df9653b5c67f.jpg
-  file_or_record: File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the
-    noose) - DPLA - 031215131d752b6070d7df9653b5c67f.jpg
+  source_ref: File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA
+    - 031215131d752b6070d7df9653b5c67f.jpg
+  file_or_record: File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA
+    - 031215131d752b6070d7df9653b5c67f.jpg
 evidence:
-  claim: 'The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA
-    - 031215131d752b6070d7df9653b5c67f (1900), Gardner, Alexander, 1821-1882; Source collection (see Wikimedia Commons
-    file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f
+    (1900), Gardner, Alexander, 1821-1882; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
+    file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose)
-    - DPLA - 031215131d752b6070d7df9653b5c67f.jpg
+  catalog_id: File:The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA
+    - 031215131d752b6070d7df9653b5c67f.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:The_execution_of_Mrs._Surratt_and_the_Lincoln_assassination_conspirators,_(adjusting_the_noose)_-_DPLA_-_031215131d752b6070d7df9653b5c67f.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -174,19 +160,19 @@ audit:
 
 ![《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f》](https://paint20c.chenhua.net/paintings/1900s/curated-xrg-1900-the-execution-of-mrs-surratt-and-cf32df-d9f1370d.jpg)
 
-《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f》是跨地域的一件油画作品，来源页著录创作年代约为1900年，作者为Gardner, Alexander, 1821-1882。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约1900年前后，Gardner, Alexander, 1821-1882以油画完成了《The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the n》，这件作品被归入跨地域的跨地域传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入跨地域的油画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的油画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the noose) - DPLA - 031215131d752b6070d7df9653b5c67f](https://paint20c.chenhua.net/paintings/1900s/curated-xrg-1900-the-execution-of-mrs-surratt-and-cf32df-d9f1370d.jpg)
 
-Title from "War Memories" catalog.; Alternative title from Milhollen and Mugridge.; "War Memories" catalog number: 7797; Milhollen and Mugridge number: 836; "War memories, the war for the Union 1861-1865 : catalogue of original photographic war views : photographic history of the war for the Union." Taylor &amp; Huntington, 1890, Hartford, Conn.; Milhollen, Hirst D. and Mugridge, Donald H. "Civil
+The execution of Mrs. Surratt and the Lincoln assassination conspirators, (adjusting the n by Gardner, Alexander, 1821-1882 (c. 1900) is a Oil painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Transregional spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

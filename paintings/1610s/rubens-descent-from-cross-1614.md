@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（木板）
 title_en: The Descent from the Cross
-note: |-
-  一幅巴洛克早期的巨型祭坛画：《下十字架》，画心四二一×三一一厘米，高逾四米、宽逾三米，是鲁本斯为安特卫普圣母大教堂主祭坛所作的巨幅油画。年代标为 1612 至 1614 年，现藏安特卫普圣母大教堂，属公有领域。
-  
+note: '一幅巴洛克早期的巨型祭坛画：《下十字架》，画心四二一×三一一厘米，高逾四米、宽逾三米，是鲁本斯为安特卫普圣母大教堂主祭坛所作的巨幅油画。年代标为 1612 至 1614 年，现藏安特卫普圣母大教堂，属公有领域。
+
+
   《下十字架》取自福音传统之外教会艺术的一个经典时刻：基督的身体从十字架上被卸下，由尼哥德慕与约翰接住，圣母与抹大拉的马利亚在旁。鲁本斯在安特卫普圣母大教堂的这组主祭坛三联画是他最著名的委托之一，四米高的画面必须按剧场的距离来设计——人物、动势与光的分配都以「站在中殿里能否看懂」为准。画家的信仰与他的赞助环境在此重合：天主教佛兰德斯在十七世纪初借宗教图像重申身份，教堂的祭坛画因此既是敬拜对象，也是城市共同体的宣言。
-  
-  看这幅画先退到能看清整体的距离：找出基督身体那条从右上落向左下的斜线，再看接住他的人的手臂角度。巨幅祭坛画的构图是给远处的人设计的——凑近看笔触，退远看结构，两者不能同时做到。
+
+
+  看这幅画先退到能看清整体的距离：找出基督身体那条从右上落向左下的斜线，再看接住他的人的手臂角度。巨幅祭坛画的构图是给远处的人设计的——凑近看笔触，退远看结构，两者不能同时做到。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《下十字架》，作者或署名为彼得·保罗·鲁本斯，年代著录为1612–1614。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Descent from the Cross (the attributed maker, c. 1614) is a oil painting work from Europe, placed within
+  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1612–1614，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Descent from the Cross (the attributed maker, 1614) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《下十字架》](https://pre19century.chenhua.net/paintings/1610s/rubens-descent-from-cross-1614-bedb9e27.jpg)
@@ -102,3 +110,9 @@ note: |-
 《下十字架》取自福音传统之外教会艺术的一个经典时刻：基督的身体从十字架上被卸下，由尼哥德慕与约翰接住，圣母与抹大拉的马利亚在旁。鲁本斯在安特卫普圣母大教堂的这组主祭坛三联画是他最著名的委托之一，四米高的画面必须按剧场的距离来设计——人物、动势与光的分配都以「站在中殿里能否看懂」为准。画家的信仰与他的赞助环境在此重合：天主教佛兰德斯在十七世纪初借宗教图像重申身份，教堂的祭坛画因此既是敬拜对象，也是城市共同体的宣言。
 
 看这幅画先退到能看清整体的距离：找出基督身体那条从右上落向左下的斜线，再看接住他的人的手臂角度。巨幅祭坛画的构图是给远处的人设计的——凑近看笔触，退远看结构，两者不能同时做到。
+
+## English
+
+The Descent from the Cross (the attributed maker, c. 1614) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Descent from the Cross (the attributed maker, 1614) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

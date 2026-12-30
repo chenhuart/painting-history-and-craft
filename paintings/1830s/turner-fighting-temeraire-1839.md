@@ -77,11 +77,20 @@ image_original_sha256: 23ed12a1ed9d8d578085148ac9689df6d18362984a90d65ac3932153c
 image_processing: long-edge-1600-q82
 title_original: File:The Fighting Temeraire, JMW Turner, National Gallery.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1839年的布面油画：《被拖去解体的无畏号》——风帆战列舰在夕阳里被拖船拉走，桅杆光秃，船体沉默。记录署名约瑟夫·马洛德·威廉·特纳——英国浪漫主义大师——现藏伦敦国家美术馆，画幅91×122厘米，公有领域。
+note: '一幅1839年的布面油画：《被拖去解体的无畏号》——风帆战列舰在夕阳里被拖船拉走，桅杆光秃，船体沉默。记录署名约瑟夫·马洛德·威廉·特纳——英国浪漫主义大师——现藏伦敦国家美术馆，画幅91×122厘米，公有领域。
+
   无畏号曾在尼罗河口海战中失去双桅，1838年被拖往拆解场；透纳画下它退役的一程：太阳下沉、橘红铺满天与海，拖船的小黑点与巨舰形成尺度对照，帆桁上栖着乌鸦——透纳自题此画「 going to」拆解，把荣耀与遗忘画在同一张落日里。此画是透纳海景成熟期的代表作，光线崇高而不写一人。
+
   看这幅画先找太阳：落日在桅杆顶端的位置几乎与无畏号的残桅重叠——光与船的剪影互相成全；再看拖船的小，越看越觉得那艘巨舰大得孤独。
-  补充：画面中风帆战列舰被拖船拉走，夕阳与光秃桅杆构成主体；观看时先找拖船的位置，再看船体的倾斜。
+
+  补充：画面中风帆战列舰被拖船拉走，夕阳与光秃桅杆构成主体；观看时先找拖船的位置，再看船体的倾斜。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《被拖去解体的无畏号》，作者或署名为约瑟夫·马洛德·威廉·特纳，年代著录为1839。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 被拖去解体的无畏号 (the attributed maker, c. 1839) is a painting work from Europe, placed within Romanticism and centred
+  on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1839，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 被拖去解体的无畏号 (the attributed maker, 1839) serves as a painting example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《被拖去解体的无畏号》](https://paint19c.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg)
@@ -92,3 +101,9 @@ note: |-
 
 看这幅画先找太阳：落日在桅杆顶端的位置几乎与无畏号的残桅重叠——光与船的剪影互相成全；再看拖船的小，越看越觉得那艘巨舰大得孤独。
 补充：画面中风帆战列舰被拖船拉走，夕阳与光秃桅杆构成主体；观看时先找拖船的位置，再看船体的倾斜。
+
+## English
+
+被拖去解体的无畏号 (the attributed maker, c. 1839) is a painting work from Europe, placed within Romanticism and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 被拖去解体的无畏号 (the attributed maker, 1839) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

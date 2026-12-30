@@ -87,12 +87,21 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 绢本水墨
-note: |-
-  一幅约作于十三世纪中后期（约1250–79年）的绢本水墨立轴：《龙图》——水墨写龙，兴云致雨于绢素之间。画心125.2×57.2厘米。记录署名牧溪（法常）——南宋末禅僧画家，水墨龙、虎、猿、鹤皆名世，传世《龙图》《虎》数件分藏美、日，是禅宗绘画东传日本的枢纽人物。现藏克利夫兰艺术博物馆，以 CC0 开放。
-  
+note: '一幅约作于十三世纪中后期（约1250–79年）的绢本水墨立轴：《龙图》——水墨写龙，兴云致雨于绢素之间。画心125.2×57.2厘米。记录署名牧溪（法常）——南宋末禅僧画家，水墨龙、虎、猿、鹤皆名世，传世《龙图》《虎》数件分藏美、日，是禅宗绘画东传日本的枢纽人物。现藏克利夫兰艺术博物馆，以
+  CC0 开放。
+
+
   此幅与同馆《龙虎》同为牧溪水墨动物题材：龙在禅宗与道教传统里是「变化」的象征——能隐能显、能细能粗，禅门以「龙」喻学人「变化气质」；画龙贵在有云无云之间，牧溪的龙以细线立鳞、以淡墨布雾，形隐显于有无，正是禅画的「不即不离」。CC0 使全图可自由下载与引用。
-  
-  看这幅龙，先找龙的首与爪——牧溪画龙，头爪最工、身躯最简，工处在神，简处在势；再看墨色浓淡与绢底的关系，龙身的隐现全在淡墨的层次里。
+
+
+  看这幅龙，先找龙的首与爪——牧溪画龙，头爪最工、身躯最简，工处在神，简处在势；再看墨色浓淡与绢底的关系，龙身的隐现全在淡墨的层次里。'
+description_zh: 本页是一件收录于中国图像序列的绢本水墨文献《龙图》，作者或署名为牧溪（法常），年代著录为c. 1250–79。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1260 and attributed to the attributed maker, Dragon uses ink on silk to address landscape imagery
+  in the visual culture of China. Read it as part of Chan Painting, comparing its composition and surface with related works
+  from the same region and period.
+why_here_zh: 该条目为中国序列补充一件绢本水墨样本，年代著录为c. 1250–79，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Dragon (the attributed maker, 1260) serves as a ink on silk example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 ![《龙图》](https://pre19century.chenhua.net/paintings/1260s/muqi-dragon-1260-62baf32e.jpg)
 
@@ -101,3 +110,9 @@ note: |-
 此幅与同馆《龙虎》同为牧溪水墨动物题材：龙在禅宗与道教传统里是「变化」的象征——能隐能显、能细能粗，禅门以「龙」喻学人「变化气质」；画龙贵在有云无云之间，牧溪的龙以细线立鳞、以淡墨布雾，形隐显于有无，正是禅画的「不即不离」。CC0 使全图可自由下载与引用。
 
 看这幅龙，先找龙的首与爪——牧溪画龙，头爪最工、身躯最简，工处在神，简处在势；再看墨色浓淡与绢底的关系，龙身的隐现全在淡墨的层次里。
+
+## English
+
+Dated around 1260 and attributed to the attributed maker, Dragon uses ink on silk to address landscape imagery in the visual culture of China. Read it as part of Chan Painting, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Dragon (the attributed maker, 1260) serves as a ink on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.

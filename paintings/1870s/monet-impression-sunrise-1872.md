@@ -77,12 +77,20 @@ image_original_sha256: c561a581c8179fe18270e9470e751082502e68e11c7a30007e4329f13
 image_processing: long-edge-1600-q82
 title_original: File:Monet - Impression, Sunrise.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1872年的布面油画：《印象·日出》——勒阿弗尔港的晨雾里，橙色太阳悬在水天之间，几条船影浮在灰蓝的水面。记录署名克劳德·莫奈——法国印象派领袖——现藏巴黎马蒙丹莫奈美术馆，画幅48×63厘米，公有领域。
-  
+note: '一幅1872年的布面油画：《印象·日出》——勒阿弗尔港的晨雾里，橙色太阳悬在水天之间，几条船影浮在灰蓝的水面。记录署名克劳德·莫奈——法国印象派领袖——现藏巴黎马蒙丹莫奈美术馆，画幅48×63厘米，公有领域。
+
+
   1872年莫奈回到家乡勒阿弗尔，画下清晨港口的雾：太阳是画面里唯一清晰的形状，船影、吊臂与烟都化开成笔触。此画在1874年第一次印象派展览展出，评论家勒鲁瓦讥讽其为「印象」式的墙纸草稿——「印象派」这个原本带贬义的称呼由此成了运动的正式名字，一幅小品歪打正着命名了一个时代。
-  
-  看这幅画先找那轮橙红的太阳：它是全画唯一清晰的形状，其余都在雾里化着；再看水面那道倒影的光柱——太阳把路画在海面上，光才是主角，港口只是布景；最后退远一步，问自己是否还记得船的样子——记不住，就对了。
+
+
+  看这幅画先找那轮橙红的太阳：它是全画唯一清晰的形状，其余都在雾里化着；再看水面那道倒影的光柱——太阳把路画在海面上，光才是主角，港口只是布景；最后退远一步，问自己是否还记得船的样子——记不住，就对了。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《印象·日出》，作者或署名为克劳德·莫奈，年代著录为1872。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1872 by the attributed maker, 印象·日出 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a landscape image within Impressionism: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1872，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 印象·日出 (the attributed maker, 1872) serves as a painting example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《印象·日出》](https://paint19c.chenhua.net/paintings/1870s/monet-impression-sunrise-1872-c561a581.jpg)
@@ -92,3 +100,9 @@ note: |-
 1872年莫奈回到家乡勒阿弗尔，画下清晨港口的雾：太阳是画面里唯一清晰的形状，船影、吊臂与烟都化开成笔触。此画在1874年第一次印象派展览展出，评论家勒鲁瓦讥讽其为「印象」式的墙纸草稿——「印象派」这个原本带贬义的称呼由此成了运动的正式名字，一幅小品歪打正着命名了一个时代。
 
 看这幅画先找那轮橙红的太阳：它是全画唯一清晰的形状，其余都在雾里化着；再看水面那道倒影的光柱——太阳把路画在海面上，光才是主角，港口只是布景；最后退远一步，问自己是否还记得船的样子——记不住，就对了。
+
+## English
+
+Created around 1872 by the attributed maker, 印象·日出 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a landscape image within Impressionism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 印象·日出 (the attributed maker, 1872) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

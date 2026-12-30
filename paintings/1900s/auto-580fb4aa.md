@@ -51,9 +51,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:25:36'
   raw_license: Public domain
   credit: Ivan Kazakov
-  description: Leo Tolstoy by I.S.Kazakov (1900, Odessa) | Иван Семенович Казаков.
-    Портрет Льва Толстого. Одесский художественный музей Ж-397 Дар Турецкого консула
-    Фуат-иазет Бея, Одесса, 1932 | Каталог Одесского музея | 1900
+  description: Leo Tolstoy by I.S.Kazakov (1900, Odessa) | Иван Семенович Казаков. Портрет Льва Толстого. Одесский художественный
+    музей Ж-397 Дар Турецкого консула Фуат-иазет Бея, Одесса, 1932 | Каталог Одесского музея | 1900
   date_original: '1900'
   source_ref: File:Leo Tolstoy by I.S.Kazakov (1900, Odessa).jpg
   file_or_record: File:Leo Tolstoy by I.S.Kazakov (1900, Odessa).jpg
@@ -86,14 +85,23 @@ image_original_sha256: 016f1d7f1faefe477510ad359f15690eea7f075f1c6df560f60cb0c80
 image_processing: long-edge-1600-q82
 title_original: Leo Tolstoy by I.S.Kazakov (1900, Odes…
 title_note: 按源站文件名/题名补全
-note: |-
-  伊万·卡扎科夫约 1900 年的作品，题为《列夫·托尔斯泰肖像》，据记录作于 1900 年的敖德萨，归入现实主义传统，现藏信息未著录，图像属公有领域。
-  
+note: '伊万·卡扎科夫约 1900 年的作品，题为《列夫·托尔斯泰肖像》，据记录作于 1900 年的敖德萨，归入现实主义传统，现藏信息未著录，图像属公有领域。
+
+
   列夫·托尔斯泰是俄国文学的旗帜，晚年长须、粗布衣的形象已成为一种公共记忆。1900 年前后，各地画家陆续为这位作家留像，托尔斯泰肖像因此成为世纪之交俄国绘画的重要题材。
-  
+
+
   看这类肖像先找脸：长须与额头是画面的重心，眼窝通常沉在阴影里；再看衣：深色外袍与白衬衫的对比，把头部从背景里推出来。现实主义肖像不美化，皱纹与皮肤的颜色都被如实记录。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，托尔斯泰肖像的记录价值大于美学价值：它保存的是一位作家在世纪之交的面貌，也是一代画家的观看方式。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，托尔斯泰肖像的记录价值大于美学价值：它保存的是一位作家在世纪之交的面貌，也是一代画家的观看方式。'
+description_zh: 本页是一件收录于欧洲图像序列的绘画文献《列夫·托尔斯泰肖像》，作者或署名为Ivan Kazakov，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Leo Tolstoy (Ivan Kazakov, c. 1900) is a painting work from Europe, placed within Realism and centred on the
+  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件绘画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Leo Tolstoy (Ivan Kazakov, 1900) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Leo Tolstoy by I.S. Kazakov (1900, Odessa)](https://paint20c.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg)
@@ -105,3 +113,9 @@ note: |-
 看这类肖像先找脸：长须与额头是画面的重心，眼窝通常沉在阴影里；再看衣：深色外袍与白衬衫的对比，把头部从背景里推出来。现实主义肖像不美化，皱纹与皮肤的颜色都被如实记录。
 
 此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，托尔斯泰肖像的记录价值大于美学价值：它保存的是一位作家在世纪之交的面貌，也是一代画家的观看方式。
+
+## English
+
+Leo Tolstoy (Ivan Kazakov, c. 1900) is a painting work from Europe, placed within Realism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Leo Tolstoy (Ivan Kazakov, 1900) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

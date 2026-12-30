@@ -77,12 +77,20 @@ image_original_sha256: ff222668228f70cf9f103b85682baa2dfaf8ca5984c06ff6986847ed9
 image_processing: long-edge-1600-q82
 title_original: File:El Tres de Mayo, by Francisco de Goya, from Prado (cropped).jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1814年的布面油画：《1808年5月3日》——拿破仑军队在马德里枪杀起义民众的夜景。记录署名弗朗西斯科·戈雅——西班牙宫廷画家、晚期转向黑暗题材的现实主义先驱——现藏马德里普拉多博物馆，画幅268×347厘米，公有领域。
-  
+note: '一幅1814年的布面油画：《1808年5月3日》——拿破仑军队在马德里枪杀起义民众的夜景。记录署名弗朗西斯科·戈雅——西班牙宫廷画家、晚期转向黑暗题材的现实主义先驱——现藏马德里普拉多博物馆，画幅268×347厘米，公有领域。
+
+
   1808年5月2–3日，马德里民众反抗法军占领，失败者被处决；戈雅亲历法军入驻马德里，却迟至1814年才画下这一夜——西班牙光复之后。画面上，一排举臂待死的起义者被广场中央的灯光打亮，背景夜空沉入黑暗，只有提灯的孤影与枪口构成审判般的构图。它开战争图像之先河：没有英雄，只有受害者与暴力的夜。
-  
-  临这幅画先数光：中央那盏灯把画面劈成明暗两半——举臂的人被灯照着，行刑的排枪隐在暗处；再看跪地者的手，那是全画最无辜的一笔。
+
+
+  临这幅画先数光：中央那盏灯把画面劈成明暗两半——举臂的人被灯照着，行刑的排枪隐在暗处；再看跪地者的手，那是全画最无辜的一笔。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《1808年5月3日》，作者或署名为弗朗西斯科·戈雅，年代著录为1814。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 1808年5月3日 (the attributed maker, c. 1814) is a painting work from Europe, placed within Romanticism and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1814，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 1808年5月3日 (the attributed maker, 1814) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《1808年5月3日》](https://paint19c.chenhua.net/paintings/1810s/goya-third-of-may-1814-ff222668.jpg)
@@ -92,3 +100,9 @@ note: |-
 1808年5月2–3日，马德里民众反抗法军占领，失败者被处决；戈雅亲历法军入驻马德里，却迟至1814年才画下这一夜——西班牙光复之后。画面上，一排举臂待死的起义者被广场中央的灯光打亮，背景夜空沉入黑暗，只有提灯的孤影与枪口构成审判般的构图。它开战争图像之先河：没有英雄，只有受害者与暴力的夜。
 
 临这幅画先数光：中央那盏灯把画面劈成明暗两半——举臂的人被灯照着，行刑的排枪隐在暗处；再看跪地者的手，那是全画最无辜的一笔。
+
+## English
+
+1808年5月3日 (the attributed maker, c. 1814) is a painting work from Europe, placed within Romanticism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 1808年5月3日 (the attributed maker, 1814) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

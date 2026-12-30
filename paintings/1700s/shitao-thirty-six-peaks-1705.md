@@ -46,7 +46,8 @@ license_snapshot:
   credit: 石涛
   description: Thirty-six Peaks of Mount Huang Recollected
   source_ref: File:Shitao (Zhu Ruoji) - Thirty-six Peaks of Mount Huang Recollected - 1976.1.1 - Metropolitan Museum of Art.jpg
-  file_or_record: File:Shitao (Zhu Ruoji) - Thirty-six Peaks of Mount Huang Recollected - 1976.1.1 - Metropolitan Museum of Art.jpg
+  file_or_record: File:Shitao (Zhu Ruoji) - Thirty-six Peaks of Mount Huang Recollected - 1976.1.1 - Metropolitan Museum of
+    Art.jpg
 evidence:
   claim: 约1705，《黄山三十六峰图》，石涛，纽约·大都会艺术博物馆；维基共享资源文件页著录
   basis: 维基共享资源文件页与作品通行著录（题名、作者、年代、馆藏逐项核对）
@@ -74,7 +75,8 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: ca3d9dc79b83df2f8c82b72dc02b8f11e6c1a2891994c4a2282422cb4bfa0c4b
 image_processing: long-edge-1600-q82
-title_original: File:Shitao (Zhu Ruoji) - Thirty-six Peaks of Mount Huang Recollected - 1976.1.1 - Metropolitan Museum of Art.jpg
+title_original: File:Shitao (Zhu Ruoji) - Thirty-six Peaks of Mount Huang Recollected - 1976.1.1 - Metropolitan Museum of
+  Art.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
 image_alt_zh: 《黄山三十六峰图》
 image_alt_en: Thirty-six Peaks of Mount Huang Recollected
@@ -87,12 +89,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 纸本水墨
 title_en: Thirty-six Peaks of Mount Huang Recollected
-note: |-
-  一幅约1705年的中国纸本水墨立轴：《黄山三十六峰图》，画心205.9×78.7厘米，两米高的巨幅。记录署名石涛——清初个性派代表、明室后裔、主张「笔墨当随时代」的画家；现藏纽约大都会艺术博物馆，公有领域开放。
-  
+note: '一幅约1705年的中国纸本水墨立轴：《黄山三十六峰图》，画心205.9×78.7厘米，两米高的巨幅。记录署名石涛——清初个性派代表、明室后裔、主张「笔墨当随时代」的画家；现藏纽约大都会艺术博物馆，公有领域开放。
+
+
   黄山是明清山水画家的圣地，徐霞客两度游历后「黄山归来不看岳」名声大噪；石涛一生几度登临，以黄山为师，笔墨纵横恣肆。近两米的立轴以水墨写群峰，靠的是墨块的堆叠与留白的切割，不靠色彩——山结构成画面骨架，云气在峰间留白处呼吸。画面细节以著录为准，不作虚构。
-  
-  看这幅画先退远看整体：两米高的画面要退到能看全的距离，峰峦的动势是石涛用大块墨与空白压出来的；再近看笔触——石涛的线盘曲而松动，与正统派的规整笔法判若两人。
+
+
+  看这幅画先退远看整体：两米高的画面要退到能看全的距离，峰峦的动势是石涛用大块墨与空白压出来的；再近看笔触——石涛的线盘曲而松动，与正统派的规整笔法判若两人。'
+description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《黄山三十六峰图》，作者或署名为石涛，年代著录为约1705。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1705 by the attributed maker, Thirty-six Peaks of Mount Huang Recollected belongs to the visual
+  tradition of China and is rendered in painting. It can be read as a landscape image within Early Qing individualist painting:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纸本水墨样本，年代著录为约1705，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Thirty-six Peaks of Mount Huang Recollected (the attributed maker, 1705) serves as a painting
+  example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《黄山三十六峰图》](https://pre19century.chenhua.net/paintings/1700s/shitao-thirty-six-peaks-1705-ca3d9dc7.jpg)
@@ -102,3 +112,9 @@ note: |-
 黄山是明清山水画家的圣地，徐霞客两度游历后「黄山归来不看岳」名声大噪；石涛一生几度登临，以黄山为师，笔墨纵横恣肆。近两米的立轴以水墨写群峰，靠的是墨块的堆叠与留白的切割，不靠色彩——山结构成画面骨架，云气在峰间留白处呼吸。画面细节以著录为准，不作虚构。
 
 看这幅画先退远看整体：两米高的画面要退到能看全的距离，峰峦的动势是石涛用大块墨与空白压出来的；再近看笔触——石涛的线盘曲而松动，与正统派的规整笔法判若两人。
+
+## English
+
+Created around 1705 by the attributed maker, Thirty-six Peaks of Mount Huang Recollected belongs to the visual tradition of China and is rendered in painting. It can be read as a landscape image within Early Qing individualist painting: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Thirty-six Peaks of Mount Huang Recollected (the attributed maker, 1705) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

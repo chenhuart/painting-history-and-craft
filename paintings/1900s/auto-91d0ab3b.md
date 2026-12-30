@@ -51,8 +51,7 @@ license_snapshot:
   fetched_at: '2026-11-09T10:22:35'
   raw_license: Public domain
   credit: Vilhelm Arnesen
-  description: Fishing boats with outriggers, Ceylon. | christies.com . Saved to png
-    by uploader. | 12 March 1900 date QS:P571,+1900-03-12T00:00:00Z/11
+  description: Fishing boats with outriggers, Ceylon. | christies.com . Saved to png by uploader. | 12 March 1900 date QS:P571,+1900-03-12T00:00:00Z/11
   date_original: '1900'
   source_ref: File:Vilhelm Arnesen - Under Ceylon - 1900.png
   file_or_record: File:Vilhelm Arnesen - Under Ceylon - 1900.png
@@ -83,14 +82,23 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8ed37887d637b4fb8116feb6b2a5cf1ed8a94e0e3ae55ca8db445fc4f201257a
 image_processing: long-edge-1600-q82
-note: |-
-  维尔赫尔姆·阿内森约 1900 年的油画，原题 Under Ceylon（锡兰海域），归入海洋画传统，现藏信息未著录，图像属公有领域。
-  
+note: '维尔赫尔姆·阿内森约 1900 年的油画，原题 Under Ceylon（锡兰海域），归入海洋画传统，现藏信息未著录，图像属公有领域。
+
+
   阿内森是丹麦海洋画家，作品以港口、汽船与热带水域为主。1900 年前后，锡兰（今斯里兰卡）的印度洋航线是欧洲蒸汽船的中转站，海域题材因此成为海洋画的一部分：海面、光线与远处的船影。
-  
+
+
   看这类海景先找水平线：锡兰海域的天际通常平直，海面被分成明暗两片；再看船：远处的帆影或汽船是画面唯一的竖直元素，热带的云低而厚。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，锡兰题材的记录价值在于它标出了航线：海不是风景，而是地图的一部分。锡兰是印度洋航线的补煤站，海面的船影因此比任何文字都更直接地说明航路的繁忙。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，锡兰题材的记录价值在于它标出了航线：海不是风景，而是地图的一部分。锡兰是印度洋航线的补煤站，海面的船影因此比任何文字都更直接地说明航路的繁忙。'
+description_zh: 本页是一件收录于南亚图像序列的油画文献《锡兰海域》，作者或署名为Vilhelm Arnesen，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Under Ceylon by Vilhelm Arnesen (c. 1900) is a oil painting work in the Marine painting tradition of South
+  Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and
+  how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Under Ceylon (Vilhelm Arnesen, 1900) serves as a oil painting example of landscape
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Vilhelm Arnesen - Under Ceylon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png)
@@ -102,3 +110,9 @@ note: |-
 看这类海景先找水平线：锡兰海域的天际通常平直，海面被分成明暗两片；再看船：远处的帆影或汽船是画面唯一的竖直元素，热带的云低而厚。
 
 此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，锡兰题材的记录价值在于它标出了航线：海不是风景，而是地图的一部分。锡兰是印度洋航线的补煤站，海面的船影因此比任何文字都更直接地说明航路的繁忙。
+
+## English
+
+Under Ceylon by Vilhelm Arnesen (c. 1900) is a oil painting work in the Marine painting tradition of South Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Under Ceylon (Vilhelm Arnesen, 1900) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

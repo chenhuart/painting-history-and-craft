@@ -25,7 +25,14 @@ themes_secondary: []
 why_included: 把铁路建设从工程图纸拉回街道：桥墩、围栏、行人同时进入画面。
 why_included_en: 'Construction of an Elevated Railway: Bridge over the Cours de Vincennes'
 summary: 1888 年巴黎万塞讷大道的高架铁路施工现场。铁路既是速度，也是城市必须重新安排的日常空间。
-summary_en: Conceived in 1851, after Napoleon III came to power, the railway encircling Paris was intended to transport merchandise and, eventually, passengers. The railway represented a new convenience, but measures were needed to ensure the safety of other traffic. The numerous railway crossings included in the initial plans turned out to be a source of fatal accidents. To remedy the problem, the platforms and retaining walls were to be raised at the most dangerous spots. The Cours de Vincennes, in the eastern part of Paris, had been one of the deadliest intersections. The work on an elevated railway bridge over this street, which is depicted here, was completed in February 1889. Trouillebert concentrated on portraits until about 1881, when he began to focus on landscapes. He also painted everyday scenes and nudes. He was commissioned by Edme Piot, a public works contractor, to paint this and four related views of the Paris railway construction.
+summary_en: Conceived in 1851, after Napoleon III came to power, the railway encircling Paris was intended to transport merchandise
+  and, eventually, passengers. The railway represented a new convenience, but measures were needed to ensure the safety of
+  other traffic. The numerous railway crossings included in the initial plans turned out to be a source of fatal accidents.
+  To remedy the problem, the platforms and retaining walls were to be raised at the most dangerous spots. The Cours de Vincennes,
+  in the eastern part of Paris, had been one of the deadliest intersections. The work on an elevated railway bridge over this
+  street, which is depicted here, was completed in February 1889. Trouillebert concentrated on portraits until about 1881,
+  when he began to focus on landscapes. He also painted everyday scenes and nudes. He was commissioned by Edme Piot, a public
+  works contractor, to paint this and four related views of the Paris railway construction.
 visual_motifs:
 - 布面油画
 - 铁路
@@ -95,12 +102,23 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  一幅1888年的布面油画：《高架铁路的建造：万塞讷大道桥》——铁架与工人在建设中，桥拱横跨画面。记录署名保罗·德西雷·特鲁耶贝尔（1813–1900）——法国风俗与风景画家——现藏克利夫兰艺术博物馆，画幅38.2×56厘米，Noah L. Butkin 遗赠，CC0 1.0 开放。
-  
+note: '一幅1888年的布面油画：《高架铁路的建造：万塞讷大道桥》——铁架与工人在建设中，桥拱横跨画面。记录署名保罗·德西雷·特鲁耶贝尔（1813–1900）——法国风俗与风景画家——现藏克利夫兰艺术博物馆，画幅38.2×56厘米，Noah
+  L. Butkin 遗赠，CC0 1.0 开放。
+
+
   1880年代巴黎郊区铁路建设热潮，万塞讷大道桥是高架线的一段；特鲁耶贝尔画建设现场是工业题材进入风俗画的例子之一——桥拱的几何与工人的姿态并置，建设被画成现代的景观：钢铁的骨架第一次成了风景本身，而不再是风景里的点缀。
-  
-  看这幅画先找铁架的几何：拱的弧线与支架的直线互相咬合；再看工人与桥的比例——人在桥下小得如蚁，建设的宏大就在这个比例里；最后看天空占了多少——工业时代的风景，天比人多，空气比钢铁更抢戏。
+
+
+  看这幅画先找铁架的几何：拱的弧线与支架的直线互相咬合；再看工人与桥的比例——人在桥下小得如蚁，建设的宏大就在这个比例里；最后看天空占了多少——工业时代的风景，天比人多，空气比钢铁更抢戏。'
+description_zh: 本页是一件收录于欧洲图像序列的布面油画文献《高架铁路的建造：万塞讷大道桥》，作者或署名为保罗·德西雷·特鲁耶贝尔，年代著录为1888。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1888 by Paul Désiré Trouillebert, Construction of an Elevated Railway: Bridge over the Cours
+  de Vincennes belongs to the visual tradition of Europe and is rendered in oil on fabric. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件布面油画样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Construction of an Elevated Railway: Bridge over the Cours de Vincennes (Paul Désiré
+  Trouillebert, 1888) serves as a oil on fabric example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.'
 ---
 
 
@@ -113,3 +131,9 @@ note: |-
 1880年代巴黎郊区铁路建设热潮，万塞讷大道桥是高架线的一段；特鲁耶贝尔画建设现场是工业题材进入风俗画的例子之一——桥拱的几何与工人的姿态并置，建设被画成现代的景观：钢铁的骨架第一次成了风景本身，而不再是风景里的点缀。
 
 看这幅画先找铁架的几何：拱的弧线与支架的直线互相咬合；再看工人与桥的比例——人在桥下小得如蚁，建设的宏大就在这个比例里；最后看天空占了多少——工业时代的风景，天比人多，空气比钢铁更抢戏。
+
+## English
+
+Created around 1888 by Paul Désiré Trouillebert, Construction of an Elevated Railway: Bridge over the Cours de Vincennes belongs to the visual tradition of Europe and is rendered in oil on fabric. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Construction of an Elevated Railway: Bridge over the Cours de Vincennes (Paul Désiré Trouillebert, 1888) serves as a oil on fabric example of selected themes imagery and a point of comparison with related works from the same region and across regions.

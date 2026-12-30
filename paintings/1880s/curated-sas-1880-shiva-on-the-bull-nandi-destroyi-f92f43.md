@@ -64,28 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Shiva on the bull Nandi, destroying demons..jpg；Public domain；数字复制件。
-description_zh: 《Shiva on the bull Nandi, destroying demons.》是南亚的一件水彩作品，来源页著录创作年代约为1880年，作者为Unknown (production)。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: ';Physical description This painting depicts Shiva on the bull Nandi, destroying demons. Place of
-  Origin Jaipur, India (made) Date ca. 1880 (made) Artist/maker Unknown (production) Materials and Techniques Watercolour
-  on ivory Dimensions Length: 8 cm, Width: 7 cm Object history note This painting was purchased at the Colonial
-  and Indian Exhibition, 1886. Descriptive line Painting; Watercolour on iv'
-note: '《Shiva on the bull Nandi, destroying demons.》是南亚的一件水彩作品，来源页著录创作年代约为1880年，作者为Unknown (production)。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  南亚的图像历史跨越多种媒介、语言与政治共同体。水彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的水彩样本，用于完成区域配额并扩展该地区在1880年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的水彩样本，用于完成区域配额并扩展该地区在1880年前后图像脉络中的覆盖。
-purpose_en: Adds a watercolour sample from South Asia to complete the regional quota and broaden coverage around
-  1880.
-why_here_zh: 《Shiva on the bull Nandi, destroying demons.》（Unknown (production)，约1880年）补入南亚序列，以水彩题材扩展该区域在1880年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Shiva on the bull Nandi, destroying demons. (Unknown (production), c. 1880) joins the South Asia sequence
-  as a watercolour, broadening the region's coverage around 1880 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+description_zh: 《Shiva on the bull Nandi, destroying demons.》由Unknown (production)创作于约1880年，出自南亚的图像传统，以水彩呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意水彩在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
+description_en: Shiva on the bull Nandi, destroying demons. (Unknown (production), c. 1880) is a Watercolour work from South
+  Asia, placed within Traditional painting of South Asia and centred on the theme of landscape. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+note: 《Shiva on the bull Nandi, destroying demons.》由Unknown (production)创作于约1880年，出自南亚的图像传统，以水彩呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意水彩在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
+purpose_zh: 为南亚序列补充一件水彩样本，扩展该地区在1880年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Watercolour sample to the South Asia sequence, broadening the region's visual record around 1880 and supporting
+  comparison with related works.
+why_here_zh: 《Shiva on the bull Nandi, destroying demons.》（Unknown (production)，约1880年）纳入南亚图像序列，作为水彩与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the South Asia sequence, Shiva on the bull Nandi, destroying demons. (Unknown (production), 1880) serves as
+  a Watercolour example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -128,16 +118,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://collections.vam.ac.uk/item/O432256/painting-shiva-on-the-bull-nandi/
-  description: ';Physical description This painting depicts Shiva on the bull Nandi, destroying demons. Place of
-    Origin Jaipur, India (made) Date ca. 1880 (made) Artist/maker Unknown (production) Materials and Techniques
-    Watercolour on ivory Dimensions Length: 8 cm, Width: 7 cm Object history note This painting was purchased at
-    the Colonial and Indian Exhibition, 1886. Descriptive line Painting; Watercolour on iv'
+  description: ';Physical description This painting depicts Shiva on the bull Nandi, destroying demons. Place of Origin Jaipur,
+    India (made) Date ca. 1880 (made) Artist/maker Unknown (production) Materials and Techniques Watercolour on ivory Dimensions
+    Length: 8 cm, Width: 7 cm Object history note This painting was purchased at the Colonial and Indian Exhibition, 1886.
+    Descriptive line Painting; Watercolour on iv'
   date_original: '1880'
   source_ref: File:Shiva on the bull Nandi, destroying demons..jpg
   file_or_record: File:Shiva on the bull Nandi, destroying demons..jpg
 evidence:
-  claim: 'Shiva on the bull Nandi, destroying demons. (1880), Unknown (production); Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Shiva on the bull Nandi, destroying demons. (1880), Unknown (production); Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Shiva on the bull Nandi, destroying demons..jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Shiva_on_the_bull_Nandi,_destroying_demons..jpg
@@ -159,19 +149,19 @@ audit:
 
 ![《Shiva on the bull Nandi, destroying demons.》](https://paint19c.chenhua.net/paintings/1880s/curated-sas-1880-shiva-on-the-bull-nandi-destroyi-f92f43-420b3368.jpg)
 
-《Shiva on the bull Nandi, destroying demons.》是南亚的一件水彩作品，来源页著录创作年代约为1880年，作者为Unknown (production)。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Shiva on the bull Nandi, destroying demons.》由Unknown (production)创作于约1880年，出自南亚的图像传统，以水彩呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意水彩在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。水彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的水彩样本，用于完成区域配额并扩展该地区在1880年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的水彩样本，用于扩展该地区在1880年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Shiva on the bull Nandi, destroying demons.](https://paint19c.chenhua.net/paintings/1880s/curated-sas-1880-shiva-on-the-bull-nandi-destroyi-f92f43-420b3368.jpg)
 
-;Physical description This painting depicts Shiva on the bull Nandi, destroying demons. Place of Origin Jaipur, India (made) Date ca. 1880 (made) Artist/maker Unknown (production) Materials and Techniques Watercolour on ivory Dimensions Length: 8 cm, Width: 7 cm Object history note This painting was purchased at the Colonial and Indian Exhibition, 1886. Descriptive line Painting; Watercolour on iv
+Shiva on the bull Nandi, destroying demons. (Unknown (production), c. 1880) is a Watercolour work from South Asia, placed within Traditional painting of South Asia and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of South Asia spans many media, languages and political communities. Watercolour works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

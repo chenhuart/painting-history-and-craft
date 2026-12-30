@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: Judith Beheading Holofernes
-note: |-
-  一幅约 1598–99 年的布面油画：《朱迪斯斩首荷罗孚尼》，145×195 厘米。记录署名卡拉瓦乔——意大利巴洛克绘画的开创者；现藏罗马·巴贝里尼宫，公有领域开放。源站未提供画面描述，此处按题材传统与卡拉瓦乔公认风格概述。
-  
+note: '一幅约 1598–99 年的布面油画：《朱迪斯斩首荷罗孚尼》，145×195 厘米。记录署名卡拉瓦乔——意大利巴洛克绘画的开创者；现藏罗马·巴贝里尼宫，公有领域开放。源站未提供画面描述，此处按题材传统与卡拉瓦乔公认风格概述。
+
+
   朱迪斯斩首荷罗孚尼取自《次经》：寡妇朱迪斯潜入亚述军营，诱杀统帅荷罗孚尼，拯救城池。卡拉瓦乔以强烈的明暗对照法处理这一题材：一人按住挣扎的荷罗孚尼，朱迪斯挥剑，旁侧老妇协助——画面如剧场，光从上方打下，人物的表情与动作毫不修饰；明暗对照法把戏剧性集中在刀锋与脸上。
-  
-  看这幅画先找光：刀锋与脸上。再看三人的位置关系：按压、挥剑、协助，动作的链条就是叙事——朱迪斯的表情是全画最不经修饰的一笔。
+
+
+  看这幅画先找光：刀锋与脸上。再看三人的位置关系：按压、挥剑、协助，动作的链条就是叙事——朱迪斯的表情是全画最不经修饰的一笔。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《朱迪斯斩首荷罗孚尼》，作者或署名为卡拉瓦乔，年代著录为约1598–1599。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1599 by the attributed maker, Judith Beheading Holofernes belongs to the visual tradition
+  of Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1598–1599，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Judith Beheading Holofernes (the attributed maker, 1599) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《朱迪斯斩首荷罗孚尼》](https://pre19century.chenhua.net/paintings/1590s/caravaggio-judith-1599-af594aa0.jpg)
@@ -102,3 +110,9 @@ note: |-
 朱迪斯斩首荷罗孚尼取自《次经》：寡妇朱迪斯潜入亚述军营，诱杀统帅荷罗孚尼，拯救城池。卡拉瓦乔以强烈的明暗对照法处理这一题材：一人按住挣扎的荷罗孚尼，朱迪斯挥剑，旁侧老妇协助——画面如剧场，光从上方打下，人物的表情与动作毫不修饰；明暗对照法把戏剧性集中在刀锋与脸上。
 
 看这幅画先找光：刀锋与脸上。再看三人的位置关系：按压、挥剑、协助，动作的链条就是叙事——朱迪斯的表情是全画最不经修饰的一笔。
+
+## English
+
+Created around 1599 by the attributed maker, Judith Beheading Holofernes belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Judith Beheading Holofernes (the attributed maker, 1599) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

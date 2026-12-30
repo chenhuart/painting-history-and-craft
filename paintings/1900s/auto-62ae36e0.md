@@ -51,19 +51,15 @@ license_snapshot:
   fetched_at: '2026-11-09T07:22:54'
   raw_license: Public domain
   credit: Heinrich Hermann (1842 - 1916)
-  description: Cape Town from the Top of Kloof Street title QS:P1476,en:"Cape Town
-    from the Top of Kloof Street" label QS:Len,"Cape Town from the Top of Kloof Street"
-    | zgEdhD4XH2BwWg at Google Cultural Institute maximum zoom level | 1900 date QS:P571,+1900-00-00T00:00:00Z/9
+  description: Cape Town from the Top of Kloof Street title QS:P1476,en:"Cape Town from the Top of Kloof Street" label QS:Len,"Cape
+    Town from the Top of Kloof Street" | zgEdhD4XH2BwWg at Google Cultural Institute maximum zoom level | 1900 date QS:P571,+1900-00-00T00:00:00Z/9
   date_original: '1900'
-  source_ref: File:Heinrich Hermann - Cape Town from the Top of Kloof Street - Google
-    Art Project.jpg
-  file_or_record: File:Heinrich Hermann - Cape Town from the Top of Kloof Street -
-    Google Art Project.jpg
+  source_ref: File:Heinrich Hermann - Cape Town from the Top of Kloof Street - Google Art Project.jpg
+  file_or_record: File:Heinrich Hermann - Cape Town from the Top of Kloof Street - Google Art Project.jpg
 evidence:
   claim: 1900 《Heinrich Hermann - Cape Town from the 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Heinrich Hermann - Cape Town from the Top of Kloof Street - Google
-    Art Project.jpg
+  catalog_id: File:Heinrich Hermann - Cape Town from the Top of Kloof Street - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Heinrich_Hermann_-_Cape_Town_from_the_Top_of_Kloof_Street_-_Google_Art_Project.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -89,14 +85,24 @@ image_original_sha256: 847e524a728c3b674216c15b25fb3ee19ef4a54fce82e1b95bfc986eb
 image_processing: long-edge-1600-q82
 title_original: Heinrich Hermann - Cape Town from the…
 title_note: 按源站文件名/题名补全
-note: |-
-  海因里希·赫尔曼约 1900 年的水彩，原题 Cape Town from the Top of Kloof Street（从克洛夫街高处看开普敦），归入殖民地地形水彩传统，现藏信息未著录，图像属公有领域。
-  
+note: '海因里希·赫尔曼约 1900 年的水彩，原题 Cape Town from the Top of Kloof Street（从克洛夫街高处看开普敦），归入殖民地地形水彩传统，现藏信息未著录，图像属公有领域。
+
+
   地形水彩是 18 至 19 世纪欧洲记录殖民地城市的通行方式：画家站在城市高点，把街道、港湾与远山按方位画成一幅俯瞰图。开普敦桌山下的城市正是这类题材的经典场地，克洛夫街是通向高处的坡道。
-  
+
+
   看这类俯瞰图先找方位：海面通常在前景或一侧，城市的屋脊排成网格，远处的桌山是压住地平线的背景；再看水彩的透明：天空与海面一层层染上去，屋舍用细线勾出。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。'
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的水彩文献《从克洛夫街高处看开普敦》，作者或署名为Heinrich Hermann，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Heinrich Hermann, Cape Town from the Top of Kloof Street belongs to the visual tradition
+  of Sub-Saharan Africa and is rendered in watercolour. It can be read as a landscape image within Colonial topographical
+  watercolour: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件水彩样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Cape Town from the Top of Kloof Street (Heinrich Hermann, 1900) serves as
+  a watercolour example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Heinrich Hermann - Cape Town from the Top of Kloof Street](https://paint20c.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg)
@@ -108,3 +114,9 @@ note: |-
 看这类俯瞰图先找方位：海面通常在前景或一侧，城市的屋脊排成网格，远处的桌山是压住地平线的背景；再看水彩的透明：天空与海面一层层染上去，屋舍用细线勾出。
 
 此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。
+
+## English
+
+Created around 1900 by Heinrich Hermann, Cape Town from the Top of Kloof Street belongs to the visual tradition of Sub-Saharan Africa and is rendered in watercolour. It can be read as a landscape image within Colonial topographical watercolour: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Sub-Saharan Africa sequence, Cape Town from the Top of Kloof Street (Heinrich Hermann, 1900) serves as a watercolour example of landscape imagery and a point of comparison with related works from the same region and across regions.

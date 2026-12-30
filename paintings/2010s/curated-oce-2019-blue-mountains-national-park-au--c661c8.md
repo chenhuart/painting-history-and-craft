@@ -63,31 +63,19 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg；CC BY-SA
-  4.0；数字复制件。
-description_zh: 《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》是大洋洲的一件岩画作品，来源页著录创作年代约为2019年，作者为Dietmar
-  Rabich。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Three Sisters , Blue Mountains National Park , New South Wales , Australia The Blue Mountains National
-  Park is located west of Sydney and is one of Australia’s most famous natural areas. Its history is closely linked
-  to Aboriginal culture, particularly that of the Gundungurra and Darug peoples, who have inhabited the area for
-  tens of thousands of years and have a spiritual connection to the landsc
-note: '《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》是大洋洲的一件岩画作品，来源页著录创作年代约为2019年，作者为Dietmar
-  Rabich。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  大洋洲的图像历史跨越多种媒介、语言与政治共同体。岩画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  大洋洲不是单一风格区域：澳大利亚原住民岩画、树皮画与丙烯画，波利尼西亚、密克罗尼西亚与美拉尼西亚的树皮布和木雕绘画传统，以及18世纪后欧洲探险版画、殖民风景、近代海德堡画派和太平洋现代主义彼此并存。观看时需区分原住民文化实践与探险、传教和殖民收藏的再再现。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入大洋洲的岩画样本，用于完成区域配额并扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入大洋洲的岩画样本，用于完成区域配额并扩展该地区在2019年前后图像脉络中的覆盖。
-purpose_en: Adds a rock art sample from Oceania to complete the regional quota and broaden coverage around 2019.
-why_here_zh: 《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》（Dietmar Rabich，约2019年）补入大洋洲序列，以岩画题材扩展该区域在2019年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9 (Dietmar Rabich, c. 2019) joins
-  the Oceania sequence as a rock art, broadening the region's coverage around 2019 and providing a verifiable visual
-  record for comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg；CC BY-SA 4.0；数字复制件。
+description_zh: 《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》由Dietmar Rabich创作于约2019年，出自大洋洲的图像传统，以岩画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意岩画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
+description_en: 'Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9 by Dietmar Rabich (c. 2019) is a Rock
+  art work in the Traditional painting of Oceania tradition of Oceania. The image opens a landscape theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+note: 《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》由Dietmar Rabich创作于约2019年，出自大洋洲的图像传统，以岩画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意岩画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
+purpose_zh: 为大洋洲序列补充一件岩画样本，扩展该地区在2019年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Rock art sample to the Oceania sequence, broadening the region's visual record around 2019 and supporting
+  comparison with related works.
+why_here_zh: 《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 》（Dietmar Rabich，约2019年）纳入大洋洲图像序列，作为岩画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Oceania sequence, Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9 (Dietmar Rabich,
+  2019) serves as a Rock art example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -130,16 +118,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Three Sisters , Blue Mountains National Park , New South Wales , Australia The Blue Mountains National
-    Park is located west of Sydney and is one of Australia’s most famous natural areas. Its history is closely linked
-    to Aboriginal culture, particularly that of the Gundungurra and Darug peoples, who have inhabited the area for
-    tens of thousands of years and have a spiritual connection to the landsc
+  description: Three Sisters , Blue Mountains National Park , New South Wales , Australia The Blue Mountains National Park
+    is located west of Sydney and is one of Australia’s most famous natural areas. Its history is closely linked to Aboriginal
+    culture, particularly that of the Gundungurra and Darug peoples, who have inhabited the area for tens of thousands of
+    years and have a spiritual connection to the landsc
   date_original: '2019'
   source_ref: File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg
   file_or_record: File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg
 evidence:
-  claim: 'Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9 (2019), Dietmar Rabich; Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9 (2019), Dietmar Rabich; Source collection (see
+    Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_1987-9.jpg
@@ -161,19 +149,19 @@ audit:
 
 ![《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》](https://paint21c.chenhua.net/paintings/2010s/curated-oce-2019-blue-mountains-national-park-au--c661c8-7756f81d.jpg)
 
-《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》是大洋洲的一件岩画作品，来源页著录创作年代约为2019年，作者为Dietmar Rabich。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9》由Dietmar Rabich创作于约2019年，出自大洋洲的图像传统，以岩画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意岩画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。岩画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲不是单一风格区域：澳大利亚原住民岩画、树皮画与丙烯画，波利尼西亚、密克罗尼西亚与美拉尼西亚的树皮布和木雕绘画传统，以及18世纪后欧洲探险版画、殖民风景、近代海德堡画派和太平洋现代主义彼此并存。观看时需区分原住民文化实践与探险、传教和殖民收藏的再再现。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入大洋洲的岩画样本，用于完成区域配额并扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入大洋洲的岩画样本，用于扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9](https://paint21c.chenhua.net/paintings/2010s/curated-oce-2019-blue-mountains-national-park-au--c661c8-7756f81d.jpg)
 
-Three Sisters , Blue Mountains National Park , New South Wales , Australia The Blue Mountains National Park is located west of Sydney and is one of Australia’s most famous natural areas. Its history is closely linked to Aboriginal culture, particularly that of the Gundungurra and Darug peoples, who have inhabited the area for tens of thousands of years and have a spiritual connection to the landsc
+Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9 by Dietmar Rabich (c. 2019) is a Rock art work in the Traditional painting of Oceania tradition of Oceania. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Oceania spans many media, languages and political communities. Rock art works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

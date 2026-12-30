@@ -86,12 +86,22 @@ version_status: original
 provenance_note: ''
 medium_detail: 蛋彩与金箔（木板）
 title_en: Maestà (Madonna Enthroned with Saints and Angels)
-note: |-
-  一幅作于1308–1311年的巨幅蛋彩祭坛画：《圣母登宝座》（《马埃斯塔》）——锡耶纳大教堂的镇馆之宝，圣母与圣婴登宝座，天使与圣徒环绕。画幅214×412厘米——两米多高、四米余宽的规模，属中世纪意大利最大的祭坛画之一。记录署名杜乔·迪·博宁塞尼亚（Duccio di Buoninsegna，约1255–1319）——锡耶纳画派创始人，哥特式与文艺复兴之间的桥梁。现藏锡耶纳大教堂歌剧博物馆，公有领域。
-  
+note: '一幅作于1308–1311年的巨幅蛋彩祭坛画：《圣母登宝座》（《马埃斯塔》）——锡耶纳大教堂的镇馆之宝，圣母与圣婴登宝座，天使与圣徒环绕。画幅214×412厘米——两米多高、四米余宽的规模，属中世纪意大利最大的祭坛画之一。记录署名杜乔·迪·博宁塞尼亚（Duccio
+  di Buoninsegna，约1255–1319）——锡耶纳画派创始人，哥特式与文艺复兴之间的桥梁。现藏锡耶纳大教堂歌剧博物馆，公有领域。
+
+
   《马埃斯塔》（Maestà，意为「至尊」）是锡耶纳大教堂为庆祝战胜佛罗伦萨（1260年）而委制的还愿祭坛画，1311年抬巡游街，此后成为城市信仰的象征；杜乔以拜占庭「chrismon」传统为骨，以锡耶纳本地的柔和色彩与金底细工为肉，人物衣纹开始有体积感——这正是「从拜占庭到乔托」的关键一环。公有领域使全图可自由高清下载与引用。
-  
-  看这幅巨作，先找圣母宝座的透视——中世纪的「假透视」以台阶与顶篷制造深度；再看天使衣纹的弧线，杜乔的线已开始「包裹」身体，这是哥特式的优雅先于乔托的体积。
+
+
+  看这幅巨作，先找圣母宝座的透视——中世纪的「假透视」以台阶与顶篷制造深度；再看天使衣纹的弧线，杜乔的线已开始「包裹」身体，这是哥特式的优雅先于乔托的体积。'
+description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《圣母登宝座》（《马埃斯塔》）》，作者或署名为杜乔·迪·博宁塞尼亚，年代著录为1308–1311。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1308 by the attributed maker, Maestà (Madonna Enthroned with Saints and Angels) belongs to
+  the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Early Renaissance
+  / Sienese Gothic: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件蛋彩样本，年代著录为1308–1311，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Maestà (Madonna Enthroned with Saints and Angels) (the attributed maker, 1308) serves
+  as a painting example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![《圣母登宝座》（《马埃斯塔》）](https://pre19century.chenhua.net/paintings/1300s/duccio-maesta-1308-3658b927.jpg)
@@ -101,3 +111,9 @@ note: |-
 《马埃斯塔》（Maestà，意为「至尊」）是锡耶纳大教堂为庆祝战胜佛罗伦萨（1260年）而委制的还愿祭坛画，1311年抬巡游街，此后成为城市信仰的象征；杜乔以拜占庭「chrismon」传统为骨，以锡耶纳本地的柔和色彩与金底细工为肉，人物衣纹开始有体积感——这正是「从拜占庭到乔托」的关键一环。公有领域使全图可自由高清下载与引用。
 
 看这幅巨作，先找圣母宝座的透视——中世纪的「假透视」以台阶与顶篷制造深度；再看天使衣纹的弧线，杜乔的线已开始「包裹」身体，这是哥特式的优雅先于乔托的体积。
+
+## English
+
+Created around 1308 by the attributed maker, Maestà (Madonna Enthroned with Saints and Angels) belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Early Renaissance / Sienese Gothic: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Maestà (Madonna Enthroned with Saints and Angels) (the attributed maker, 1308) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

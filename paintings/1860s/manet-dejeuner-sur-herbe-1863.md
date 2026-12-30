@@ -77,12 +77,20 @@ image_original_sha256: 4e606a0953240086213408a84d08a16c4b98b08102bcfcbb4df09e917
 image_processing: long-edge-1600-q82
 title_original: File:Édouard Manet - Le Déjeuner sur l'herbe, 1863.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1863年的布面油画：《草地上的午餐》——两名衣冠楚楚的男子与一名裸女坐在郊外草地上，前景另有一名裸女在水边沐浴。记录署名爱德华·马奈（1832–1883）——法国从现实主义走向现代主义的关键人物——现藏巴黎奥赛博物馆，画幅207×265厘米，公有领域。
-  
+note: '一幅1863年的布面油画：《草地上的午餐》——两名衣冠楚楚的男子与一名裸女坐在郊外草地上，前景另有一名裸女在水边沐浴。记录署名爱德华·马奈（1832–1883）——法国从现实主义走向现代主义的关键人物——现藏巴黎奥赛博物馆，画幅207×265厘米，公有领域。
+
+
   此画在1863年落选者沙龙展出，成为丑闻：裸女的目光直接看向观者，没有神话借口——裸体不再藏在维纳斯的名字后面。马奈压平空间、强化明暗对比，被先锋派读作现代绘画的先声；此画与《奥林匹亚》成对出现，构成马奈「女性凝视」主题的双重变奏，两幅同年落选、同年成名。
-  
-  看这幅画先找那道目光：裸女的眼睛直接对着画外——模特不是女神，是女人；再看前景沐浴者与中景野餐的关系，纵深被压成一个平面舞台，透视让位给了观看。
+
+
+  看这幅画先找那道目光：裸女的眼睛直接对着画外——模特不是女神，是女人；再看前景沐浴者与中景野餐的关系，纵深被压成一个平面舞台，透视让位给了观看。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《草地上的午餐》，作者或署名为爱德华·马奈，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to the attributed maker, 草地上的午餐 uses painting to address selected themes
+  imagery in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 草地上的午餐 (the attributed maker, 1863) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《草地上的午餐》](https://paint19c.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg)
@@ -92,3 +100,9 @@ note: |-
 此画在1863年落选者沙龙展出，成为丑闻：裸女的目光直接看向观者，没有神话借口——裸体不再藏在维纳斯的名字后面。马奈压平空间、强化明暗对比，被先锋派读作现代绘画的先声；此画与《奥林匹亚》成对出现，构成马奈「女性凝视」主题的双重变奏，两幅同年落选、同年成名。
 
 看这幅画先找那道目光：裸女的眼睛直接对着画外——模特不是女神，是女人；再看前景沐浴者与中景野餐的关系，纵深被压成一个平面舞台，透视让位给了观看。
+
+## English
+
+Dated around 1863 and attributed to the attributed maker, 草地上的午餐 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Realism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 草地上的午餐 (the attributed maker, 1863) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

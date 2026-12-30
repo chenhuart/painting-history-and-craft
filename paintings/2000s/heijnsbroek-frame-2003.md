@@ -99,14 +99,23 @@ audit:
   reason: CC0 开放图像；题名、年代、许可与文件页著录核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  丰斯·海恩斯布鲁克 2003 年的纸本水粉，36.4 × 29.5 厘米，题为《Frame（框）》，由艺术家自行发布，以 CC0 开放。黑、灰、绿、黄被组织成一块倾斜的框，画面既不指向具体风景，也不完全脱离地景。
-  
+note: '丰斯·海恩斯布鲁克 2003 年的纸本水粉，36.4 × 29.5 厘米，题为《Frame（框）》，由艺术家自行发布，以 CC0 开放。黑、灰、绿、黄被组织成一块倾斜的框，画面既不指向具体风景，也不完全脱离地景。
+
+
   2003 年的这件作品里，黑、灰、绿、黄被组织成一块倾斜的框：画面既不指向具体风景，也不完全脱离地景，像一扇被拆下来的窗，又像一块被折过的色面。
-  
+
+
   看这张画先找框：倾斜的边界把画面围成一个不规则的缺口；再看色：黑、灰、绿、黄在框内互相渗透，边缘没有轮廓线。
-  
-  把颜色压进一个像窗框的缺口：抽象画仍然在处理“看出去”和“被围住”的空间。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克对“框”这一绘画最古老概念的当代回应。36.4 × 29.5 厘米的小幅让“框”的缺口显得更近，像一扇被推到眼前的窗。
+
+
+  把颜色压进一个像窗框的缺口：抽象画仍然在处理“看出去”和“被围住”的空间。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克对“框”这一绘画最古老概念的当代回应。36.4 × 29.5 厘米的小幅让“框”的缺口显得更近，像一扇被推到眼前的窗。'
+description_zh: 本页是一件收录于欧洲图像序列的纸本水粉文献《Frame（框）》，作者或署名为丰斯·海恩斯布鲁克，年代著录为2003。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Frame (Fons Heijnsbroek, c. 2003) is a gouache on paper work from Europe, placed within Abstract art and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纸本水粉样本，年代著录为2003，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Frame (Fons Heijnsbroek, 2003) serves as a gouache on paper example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -121,3 +130,9 @@ note: |-
 看这张画先找框：倾斜的边界把画面围成一个不规则的缺口；再看色：黑、灰、绿、黄在框内互相渗透，边缘没有轮廓线。
 
 把颜色压进一个像窗框的缺口：抽象画仍然在处理“看出去”和“被围住”的空间。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克对“框”这一绘画最古老概念的当代回应。36.4 × 29.5 厘米的小幅让“框”的缺口显得更近，像一扇被推到眼前的窗。
+
+## English
+
+Frame (Fons Heijnsbroek, c. 2003) is a gouache on paper work from Europe, placed within Abstract art and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Frame (Fons Heijnsbroek, 2003) serves as a gouache on paper example of selected themes imagery and a point of comparison with related works from the same region and across regions.

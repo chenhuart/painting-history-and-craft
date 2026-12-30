@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 纸本设色
 title_en: Lofty Mount Lu
-note: |-
-  一幅 1467 年的纸本设色巨轴：《庐山高图》——为老师陈宽七十岁寿辰绘制的庐山祝寿图。画幅 193.8×98.1 厘米，记录署名沈周，现藏台北国立故宫博物院，公有领域开放。
+note: '一幅 1467 年的纸本设色巨轴：《庐山高图》——为老师陈宽七十岁寿辰绘制的庐山祝寿图。画幅 193.8×98.1 厘米，记录署名沈周，现藏台北国立故宫博物院，公有领域开放。
+
   沈周（1427–1509）是吴门画派的开山人物，这幅《庐山高图》是他四十一岁时的杰作，以王蒙的繁密皴法写庐山五老峰，山间飞瀑直下，章法满而不塞。「庐山高」取意于「庐山高，高哉不可极」的古诗传统——把寿诗的山高，画成道德与学问的高。此轴是沈周传世最重要的作品之一，也是吴门画派成立的标志。
+
   看这幅画先找瀑布：那是全画唯一的「动线」，从上贯到下，把满山的密树与屋宇串成一气。再看题跋的位置——沈周的画常以题诗占满上半，诗与画互相解释，这是文人画的完整格式。
-  补充：画面为庐山高图，纸本设色的巨轴山水构成主体，为祝寿而作；观看时先找瀑布的位置，再看山体的层叠。
+
+  补充：画面为庐山高图，纸本设色的巨轴山水构成主体，为祝寿而作；观看时先找瀑布的位置，再看山体的层叠。'
+description_zh: 本页是一件收录于中国图像序列的纸本设色文献《庐山高图》，作者或署名为沈周，年代著录为1467。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1467 and attributed to the attributed maker, Lofty Mount Lu uses painting to address landscape
+  imagery in the visual culture of China. Read it as part of Ming dynasty Wu School, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件纸本设色样本，年代著录为1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Lofty Mount Lu (the attributed maker, 1467) serves as a painting example of landscape
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《庐山高图》](https://pre19century.chenhua.net/paintings/1460s/shen-zhou-loft-mount-lu-1467-0aca33de.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这幅画先找瀑布：那是全画唯一的「动线」，从上贯到下，把满山的密树与屋宇串成一气。再看题跋的位置——沈周的画常以题诗占满上半，诗与画互相解释，这是文人画的完整格式。
 补充：画面为庐山高图，纸本设色的巨轴山水构成主体，为祝寿而作；观看时先找瀑布的位置，再看山体的层叠。
+
+## English
+
+Dated around 1467 and attributed to the attributed maker, Lofty Mount Lu uses painting to address landscape imagery in the visual culture of China. Read it as part of Ming dynasty Wu School, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Lofty Mount Lu (the attributed maker, 1467) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

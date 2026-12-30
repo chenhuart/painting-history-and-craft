@@ -6,7 +6,7 @@ type_evidence: 克利夫兰艺术博物馆开放数据著录为素描（ink and 
 review_status: clean
 title: 《百世界之花：菊童》
 image_alt_zh: 《百世界之花：菊童》
-image_alt_en: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)"
+image_alt_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)'
 year: 1909
 date_label: '1909'
 era: 20世纪
@@ -28,27 +28,27 @@ holding: 克利夫兰艺术博物馆
 holding_en: The Cleveland Museum of Art
 source: Cleveland Museum of Art (Open Access)
 source_short: 克利夫兰艺术博物馆
-source_url: "https://clevelandart.org/art/1989.85.20"
-page_url: "https://clevelandart.org/art/1989.85.20"
+source_url: https://clevelandart.org/art/1989.85.20
+page_url: https://clevelandart.org/art/1989.85.20
 page_url_basis: 馆方开放数据著录
 license: CC0 1.0
 license_status: cc0
 license_raw: CC0
-license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
 tier: L0
 curation_tier: extension
 rights_status: CC0
 commercial_ok: true
 usage_code: U1
-fetched_at: "2026-11-23T09:40:00"
+fetched_at: '2026-11-23T09:40:00'
 upstream: cleveland
 classification: P3 补画（馆方开放数据，AI 辅助核对）
-title_original: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)"
-title_en: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)"
+title_original: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)'
+title_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)'
 creator_en: Kamisaka Sekka
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://paint20c.chenhua.net/paintings/1900s/kamisaka-chrysanthemum-boy-1909-a420ee9f.jpg"
-source_image: "https://openaccess-cdn.clevelandart.org/1989.85.20/1989.85.20_print.jpg"
+image: https://paint20c.chenhua.net/paintings/1900s/kamisaka-chrysanthemum-boy-1909-a420ee9f.jpg
+source_image: https://openaccess-cdn.clevelandart.org/1989.85.20/1989.85.20_print.jpg
 image_sha256: a7045f9212bfcfd5208008c3a089f934090524d1de720b8b5540087c277da28b
 image_width: 1600
 image_height: 1122
@@ -58,37 +58,47 @@ image_repo: 20century
 image_processing: long-edge-1600-q82
 image_original_sha256: a420ee9fb3cc9563c751769cc8bb10860beed02b8ab6933ead518643c3ed9193
 license_snapshot:
-  fetched_at: "2026-11-23T09:40:00"
+  fetched_at: '2026-11-23T09:40:00'
   raw_license: CC0
   credit: Kamisaka Sekka
-  description: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)"
+  description: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)'
   source_ref: 1989.85.20
   file_or_record: 1989.85.20
 evidence:
   claim: 1909，《百世界之花：菊童》，神坂雪佳，克利夫兰艺术博物馆；馆方开放数据著录
   basis: 克利夫兰艺术博物馆开放数据（题名、作者、年代、馆藏、许可逐项核对）
   catalog_id: 1989.85.20
-  reference_url: "https://clevelandart.org/art/1989.85.20"
+  reference_url: https://clevelandart.org/art/1989.85.20
   checked_at: '2026-11-23'
   status: 已核对馆方开放数据
 audit:
   run_id: p3-20261123
   reviewer: AI 辅助核对馆方开放数据
   human_review: false
-  checked_at: "2026-11-23T09:40:00"
+  checked_at: '2026-11-23T09:40:00'
   status: accepted
   rules_version: chenhua-audit-rules/1.3
   reason: P3 结构性补画，CC0 开放数据，图像与著录可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  神坂雪佳 1909 年的素描，题为《百世界之花：菊童》，藏克利夫兰艺术博物馆，以 CC0 开放。
-  
+note: '神坂雪佳 1909 年的素描，题为《百世界之花：菊童》，藏克利夫兰艺术博物馆，以 CC0 开放。
+
+
   《百世界之花》是神坂雪佳的花卉图案设计集，菊童是其中一页：画一个童子在菊花丛中，线条和图案几乎同等重要。神坂雪佳是明治时期日本画的代表人物，兼营装饰图案与屏风障壁画，把传统大和绘的线描带入现代设计。
-  
+
+
   看这张画先找线：衣纹用均匀的细线勾出，菊瓣用重复的弧线排成图案；再看构图：人物被花包围，画面接近满铺，没有留白让视线休息。
-  
-  1909 年的这件作品属于设计性绘画：它不是为观看而画，而是为图案与装饰而画。在“工艺与图案”的线索里，菊童证明日本画的线描可以怎样变成现代设计的骨架。明治日本的图案设计需要大量可复制的画稿，神坂雪佳的工作正是这一需求的回应。
+
+
+  1909 年的这件作品属于设计性绘画：它不是为观看而画，而是为图案与装饰而画。在“工艺与图案”的线索里，菊童证明日本画的线描可以怎样变成现代设计的骨架。明治日本的图案设计需要大量可复制的画稿，神坂雪佳的工作正是这一需求的回应。'
+description_zh: 本页是一件收录于东亚图像序列的素描文献《百世界之花：菊童》，作者或署名为神坂雪佳，年代著录为1909。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, c. 1909) is a drawing
+  work from East Asia, placed within Nihonga and centred on the theme of selected themes. Look first at the organisation of
+  the picture and the handling of materials, then return to the source page for title, medium and collection details.'
+why_here_zh: 该条目为东亚序列补充一件素描样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the East Asia sequence, Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka
+  Sekka, 1909) serves as a drawing example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.'
 ---
 
 神坂雪佳为《百世界之花》画的菊童，线条和图案几乎同等重要；这是1909年的设计性绘画。
@@ -100,3 +110,9 @@ note: |-
 看这张画先找线：衣纹用均匀的细线勾出，菊瓣用重复的弧线排成图案；再看构图：人物被花包围，画面接近满铺，没有留白让视线休息。
 
 1909 年的这件作品属于设计性绘画：它不是为观看而画，而是为图案与装饰而画。在“工艺与图案”的线索里，菊童证明日本画的线描可以怎样变成现代设计的骨架。明治日本的图案设计需要大量可复制的画稿，神坂雪佳的工作正是这一需求的回应。
+
+## English
+
+Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, c. 1909) is a drawing work from East Asia, placed within Nihonga and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, 1909) serves as a drawing example of selected themes imagery and a point of comparison with related works from the same region and across regions.

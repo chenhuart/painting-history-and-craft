@@ -46,15 +46,13 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T21:48:00'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T21:48:00'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Classroom 19th century English School | A classroom, reverse label
-    “The Fine Art Society, New Bond Street, London”, Oil on canvas, 50.5 x 50.5 cm
-    | Dorotheum : Info about artwork | 19 th century date QS:P,+1850-00-00T00:00:00Z/7'
+  description: 'Classroom 19th century English School | A classroom, reverse label “The Fine Art Society, New Bond Street,
+    London”, Oil on canvas, 50.5 x 50.5 cm | Dorotheum : Info about artwork | 19 th century date QS:P,+1850-00-00T00:00:00Z/7'
   date_original: '1850'
   source_ref: File:Classroom 19th century English School.jpg
   file_or_record: File:Classroom 19th century English School.jpg
@@ -85,12 +83,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 87c143a886c837463062f0808a15c43e38a0f67476baa06afc58bf903c7d677e
 image_processing: long-edge-1600-q82
-note: |-
-  一幅约1850年的油画：《教室》（Classroom），十九世纪英国画派的风俗画。记录作者不详（源站未著录），现藏处与尺寸均未著录，公有领域；源站著录未附画面细节，此条依字段与题材通例收敛为档案卡正文。
-  
+note: '一幅约1850年的油画：《教室》（Classroom），十九世纪英国画派的风俗画。记录作者不详（源站未著录），现藏处与尺寸均未著录，公有领域；源站著录未附画面细节，此条依字段与题材通例收敛为档案卡正文。
+
+
   维多利亚时代的教室是风俗画的常备场景：读写、背诵与体罚构成教育的图像档案，观画者既能看见课堂纪律，也能看见时代阶层——谁会识字、谁在受教，都被画进空间排布。英国画派此时正处拉斐尔前派兴起与风俗画的黄金期，教室题材常与慈善学校的社会议题相连：一间教室，就是一个帝国的识字工程。
-  
-  看这幅画先排座位：座位的疏密与高低说明课堂秩序；再看光线从哪扇窗进来——风俗画的窗总是叙事的方向，光落在谁身上，谁就是主角。
+
+
+  看这幅画先排座位：座位的疏密与高低说明课堂秩序；再看光线从哪扇窗进来——风俗画的窗总是叙事的方向，光落在谁身上，谁就是主角。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《十九世纪英国学校教室》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'A Nineteenth-Century English Classroom by the attributed maker (c. 1850) is a oil painting work in the Genre
+  painting tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, A Nineteenth-Century English Classroom (the attributed maker, 1850) serves as a oil painting
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Classroom 19th century English School](https://paint19c.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg)
@@ -100,3 +106,9 @@ note: |-
 维多利亚时代的教室是风俗画的常备场景：读写、背诵与体罚构成教育的图像档案，观画者既能看见课堂纪律，也能看见时代阶层——谁会识字、谁在受教，都被画进空间排布。英国画派此时正处拉斐尔前派兴起与风俗画的黄金期，教室题材常与慈善学校的社会议题相连：一间教室，就是一个帝国的识字工程。
 
 看这幅画先排座位：座位的疏密与高低说明课堂秩序；再看光线从哪扇窗进来——风俗画的窗总是叙事的方向，光落在谁身上，谁就是主角。
+
+## English
+
+A Nineteenth-Century English Classroom by the attributed maker (c. 1850) is a oil painting work in the Genre painting tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, A Nineteenth-Century English Classroom (the attributed maker, 1850) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

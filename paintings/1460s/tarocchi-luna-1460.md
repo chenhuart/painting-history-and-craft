@@ -25,7 +25,11 @@ themes_secondary: []
 why_included: 月亮被写成驾车穿越天空的女神，夜空有了可叙述的角色。
 why_included_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41)'
 summary: 卢娜手持新月、驾双马战车越过地景；这是前望远镜时代对月亮的图像化理解。
-summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named <em>Firmaments of the Universe</em>. This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn) and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything was originated. <br><br>Here, <em>Luna </em>(Moon) is personified as a female figure steering a chariot drawn by two horses in the sky and above an imaginary landscape. With her right hand, she holds up a crescent moon.
+summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named <em>Firmaments of the Universe</em>.
+  This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn)
+  and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything
+  was originated. <br><br>Here, <em>Luna </em>(Moon) is personified as a female figure steering a chariot drawn by two horses
+  in the sky and above an imaginary landscape. With her right hand, she holds up a crescent moon.
 visual_motifs:
 - 铜版画
 - 太空
@@ -82,7 +86,8 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: e9ed4c6624ea5c42146a94d457b93b3cde1f752bfcf27fd62f9f81806f3fc7a5
 image_alt_zh: 《卢娜（月亮），天球系列第41号》，E 系列塔罗奇大师，before 1467
-image_alt_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41), Master of the E-Series Tarocchi, before 1467'
+image_alt_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41), Master of the E-Series Tarocchi, before
+  1467'
 evidence:
   catalog_id: 1924.432.41
 audit:
@@ -95,13 +100,26 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  卢娜手持新月、驾双马战车越过地景；这是前望远镜时代对月亮的图像化理解。
+note: '卢娜手持新月、驾双马战车越过地景；这是前望远镜时代对月亮的图像化理解。
+
   在「山水与自然」的「太空」线索里，月亮被写成驾车穿越天空的女神，夜空有了可叙述的角色。
+
   一幅 1467 年前的铜版画：《卢娜（月亮），天球系列第 41 号》。记录署名 E 系列塔罗奇大师，现藏克利夫兰艺术博物馆，经 Dudley P. Allen Fund 入藏，以 CC0 开放，尺寸依馆藏著录。
+
   卢娜是罗马神话的月亮女神，在占星传统里对应变化、情感与夜晚。天球系列的每张牌都是一个「天上的人格」：月亮的牌面常画新月或满月的女性形象，配合占星符号。E 系列塔罗奇大师把这套图像做成可批量印刷的铜版画——纸牌是文艺复兴贵族社交的标配，印刷让图像第一次可以成套流通。
+
   看这枚牌先看月相：月亮牌的识别度全在「月」的形状——新月、满月或月轮中的女性侧脸。再看铜版线条：印刷的均匀线条与手画的差异，正是版画的签名。
-  补充：牌面以铜版排线刻出月亮女神与双马战车，新月的形状是画面最显眼的符号；观看时先找卢娜的手持物，再看战车的朝向。
+
+  补充：牌面以铜版排线刻出月亮女神与双马战车，新月的形状是画面最显眼的符号；观看时先找卢娜的手持物，再看战车的朝向。'
+description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《卢娜（月亮），天球系列第41号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Luna (from the Tarocchi, series
+  A: Firmaments of the Universe, #41) uses engraving to address selected themes imagery in the visual culture of Europe. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.'
+why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series
+  Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.'
 ---
 卢娜手持新月、驾双马战车越过地景；这是前望远镜时代对月亮的图像化理解。
 
@@ -113,3 +131,9 @@ note: |-
 
 看这枚牌先看月相：月亮牌的识别度全在「月」的形状——新月、满月或月轮中的女性侧脸。再看铜版线条：印刷的均匀线条与手画的差异，正是版画的签名。
 补充：牌面以铜版排线刻出月亮女神与双马战车，新月的形状是画面最显眼的符号；观看时先找卢娜的手持物，再看战车的朝向。
+
+## English
+
+Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) uses engraving to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.

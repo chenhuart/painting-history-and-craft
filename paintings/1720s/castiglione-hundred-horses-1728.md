@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 绢本设色
 title_en: One Hundred Horses
-note: |-
-  一幅1728年的绢本设色长卷：《百骏图》，高94.5厘米、全长776.2厘米——展开近八米。记录署名郎世宁——意大利来华传教士画家、宫廷画家；现藏台北国立故宫博物院，公有领域开放。
+note: '一幅1728年的绢本设色长卷：《百骏图》，高94.5厘米、全长776.2厘米——展开近八米。记录署名郎世宁——意大利来华传教士画家、宫廷画家；现藏台北国立故宫博物院，公有领域开放。
+
   郎世宁以欧洲的透视、明暗与解剖知识融合中国绢本材料，是清代宫廷绘画中西合璧的代表；《百骏图》以牧马为题，一百匹马姿态各异——站、奔、卧、饮、戏，卷中兼有牧者与草原山水。近八米的长卷要求观者以手卷的形式随展开观看，时间性与叙事性藏在卷轴的打开方式里。画面细节以公认著录为准。
+
   看这卷先注意观看方式：手卷要从右向左一段段展开，每段都是一幅独立画面；再看马的画法——欧洲的体积感叠上中国的线描与设色，两种传统在同一匹马身上握手。
-  补充：长卷展开近八米，百骏姿态各异，马群与树石、坡岸相接，中西画法融合；观看时先找马群的分组，再看树石的穿插。
+
+  补充：长卷展开近八米，百骏姿态各异，马群与树石、坡岸相接，中西画法融合；观看时先找马群的分组，再看树石的穿插。'
+description_zh: 本页是一件收录于中国图像序列的绢本设色文献《百骏图》，作者或署名为郎世宁，年代著录为1728。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1728 and attributed to the attributed maker, One Hundred Horses uses colour on silk to address
+  landscape imagery in the visual culture of China. Read it as part of Qing court painting, comparing its composition and
+  surface with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为1728，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, One Hundred Horses (the attributed maker, 1728) serves as a colour on silk example of
+  landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《百骏图》](https://pre19century.chenhua.net/paintings/1720s/castiglione-hundred-horses-1728-0a759375.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这卷先注意观看方式：手卷要从右向左一段段展开，每段都是一幅独立画面；再看马的画法——欧洲的体积感叠上中国的线描与设色，两种传统在同一匹马身上握手。
 补充：长卷展开近八米，百骏姿态各异，马群与树石、坡岸相接，中西画法融合；观看时先找马群的分组，再看树石的穿插。
+
+## English
+
+Dated around 1728 and attributed to the attributed maker, One Hundred Horses uses colour on silk to address landscape imagery in the visual culture of China. Read it as part of Qing court painting, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, One Hundred Horses (the attributed maker, 1728) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.

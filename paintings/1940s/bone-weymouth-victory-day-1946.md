@@ -25,7 +25,10 @@ themes_secondary: []
 why_included: 战争结束后的海滩人群，让“胜利”落回普通人的一天。
 why_included_en: Weymouth Bay, Victory Day Celebrations
 summary: 博恩作为二战官方战争艺术家，记录胜利一周年时威茅斯湾的海滩人群：彩旗、泳装、拥挤与松弛。
-summary_en: Hundreds of British beachgoers in Weymouth Bay celebrate the first anniversary of Victory Day, marking the Allies' victory against Germany in May 1945. This colorful depiction highlights the electrified mood of the population. Sir Muirhead Bone served as the official war artist during World War II. Having been appointed in 1916, Bone captured this happy moment after having lived through two world wars.
+summary_en: Hundreds of British beachgoers in Weymouth Bay celebrate the first anniversary of Victory Day, marking the Allies'
+  victory against Germany in May 1945. This colorful depiction highlights the electrified mood of the population. Sir Muirhead
+  Bone served as the official war artist during World War II. Having been appointed in 1916, Bone captured this happy moment
+  after having lived through two world wars.
 visual_motifs:
 - 水彩、石墨、钢笔与墨水
 - 战后
@@ -95,14 +98,24 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  缪尔黑德·博恩 1946 年的作品，用水彩、石墨、钢笔与墨水画成，题为《威茅斯湾，胜利日庆典》，藏克利夫兰艺术博物馆，由 John L. Severance Fund 资助购藏，以 CC0 开放。
-  
+note: '缪尔黑德·博恩 1946 年的作品，用水彩、石墨、钢笔与墨水画成，题为《威茅斯湾，胜利日庆典》，藏克利夫兰艺术博物馆，由 John L. Severance Fund 资助购藏，以 CC0 开放。
+
+
   博恩作为二战官方战争艺术家，记录胜利一周年时威茅斯湾的海滩人群：彩旗、泳装、拥挤与松弛。威茅斯是多塞特郡的海滨小镇，胜利日庆典是 1946 年英国的公共事件，海滩是它最集中的舞台。
-  
+
+
   看这张画先找人群：海滩上的人被画成彩色的点与线，泳装的色块在灰蓝的海面里发亮；再看彩旗：旗的斜线把天空切开，像庆典的声浪。
-  
-  战争结束后的海滩人群，让“胜利”落地成具体的日常：泳装、彩旗与拥挤。在“城市与日常”的战后线索里，这张画记录的不是英雄，而是普通人重新学会松弛的那一刻。水彩、石墨、钢笔与墨水四种媒材同用，说明这张画在速写与完成稿之间的中间状态。
+
+
+  战争结束后的海滩人群，让“胜利”落地成具体的日常：泳装、彩旗与拥挤。在“城市与日常”的战后线索里，这张画记录的不是英雄，而是普通人重新学会松弛的那一刻。水彩、石墨、钢笔与墨水四种媒材同用，说明这张画在速写与完成稿之间的中间状态。'
+description_zh: 本页是一件收录于欧洲图像序列的水彩、石墨、钢笔与墨水文献《威茅斯湾，胜利日庆典》，作者或署名为缪尔黑德·博恩，年代著录为1946。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Weymouth Bay, Victory Day Celebrations (Muirhead Bone, c. 1946) is a watercolor, graphite, pen and ink work
+  from Europe, placed within regional visual tradition and centred on the theme of everyday life. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件水彩、石墨、钢笔与墨水样本，年代著录为1946，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) serves as a watercolor,
+  graphite, pen and  example of everyday life imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -117,3 +130,9 @@ note: |-
 看这张画先找人群：海滩上的人被画成彩色的点与线，泳装的色块在灰蓝的海面里发亮；再看彩旗：旗的斜线把天空切开，像庆典的声浪。
 
 战争结束后的海滩人群，让“胜利”落地成具体的日常：泳装、彩旗与拥挤。在“城市与日常”的战后线索里，这张画记录的不是英雄，而是普通人重新学会松弛的那一刻。水彩、石墨、钢笔与墨水四种媒材同用，说明这张画在速写与完成稿之间的中间状态。
+
+## English
+
+Weymouth Bay, Victory Day Celebrations (Muirhead Bone, c. 1946) is a watercolor, graphite, pen and ink work from Europe, placed within regional visual tradition and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) serves as a watercolor, graphite, pen and  example of everyday life imagery and a point of comparison with related works from the same region and across regions.

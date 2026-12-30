@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: Pilgrimage to Cythera
-note: |-
-  一幅1717年的油画：《舟发西苔岛》，129.5×194厘米。记录署名让-安托万·华托——洛可可代表画家；现藏巴黎卢浮宫，公有领域开放。
+note: '一幅1717年的油画：《舟发西苔岛》，129.5×194厘米。记录署名让-安托万·华托——洛可可代表画家；现藏巴黎卢浮宫，公有领域开放。
+
   这幅画是华托艺术生涯的里程碑：1717年他以此画获法兰西皇家绘画雕塑学院院士资格（piece de reception）。题材出自华托的同时代戏剧《舟发西苔岛》：恋爱中的贵族男女成群结队驶向爱神岛西苔岛，出发前的迟疑与眷恋被画成诗意的黄昏。洛可可的轻盈、金黄的树影、戏装的男女，都是这一时期的语言；西苔岛在法国文学里本就是爱情之岛的代称。画面细节以公认艺术史知识为准。
+
   看这幅画先找那艘船与登船的人群：整个画面都在出发与停留之间摆荡——洛可可的甜里藏着一点哀伤，华托的晚年尤其如此。
-  补充：画面为舟发西苔岛，洛可可的人物群与船构成主体；观看时先找船的方位，再看人物群的关系。
+
+  补充：画面为舟发西苔岛，洛可可的人物群与船构成主体；观看时先找船的方位，再看人物群的关系。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《舟发西苔岛》，作者或署名为让-安托万·华托，年代著录为1717。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Pilgrimage to Cythera (the attributed maker, c. 1717) is a oil painting work from Europe, placed within Rococo
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1717，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Pilgrimage to Cythera (the attributed maker, 1717) serves as a oil painting example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《舟发西苔岛》](https://pre19century.chenhua.net/paintings/1710s/watteau-pilgrimage-cythera-1717-1a35288d.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这幅画先找那艘船与登船的人群：整个画面都在出发与停留之间摆荡——洛可可的甜里藏着一点哀伤，华托的晚年尤其如此。
 补充：画面为舟发西苔岛，洛可可的人物群与船构成主体；观看时先找船的方位，再看人物群的关系。
+
+## English
+
+Pilgrimage to Cythera (the attributed maker, c. 1717) is a oil painting work from Europe, placed within Rococo and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Pilgrimage to Cythera (the attributed maker, 1717) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 湿壁画
 title_en: The Expulsion from the Garden of Eden
-note: |-
-  一幅 1425–1427 年的湿壁画：《逐出伊甸园》——亚当与夏娃被天使逐出乐园的场景。画幅 208×88 厘米，记录署名马萨乔，现藏佛罗伦萨布兰卡奇礼拜堂，公有领域开放。
-  
+note: '一幅 1425–1427 年的湿壁画：《逐出伊甸园》——亚当与夏娃被天使逐出乐园的场景。画幅 208×88 厘米，记录署名马萨乔，现藏佛罗伦萨布兰卡奇礼拜堂，公有领域开放。
+
+
   布兰卡奇礼拜堂的壁画系列由马萨乔与马索利纳共同完成，是早期文艺复兴绘画革命的第一现场。《逐出伊甸园》在图像传统里通常画成三联式：中央是天使与亚当夏娃被推出乐园，两侧是劳作与死亡的场景——夏娃的痛苦生产、亚当的汗流满面，都成为「逐出」的注脚。马萨乔的人物以重量与体积著称，这是乔托之后的第一次「人体回归」。
-  
-  看这幅画先找身体的重量：马萨乔的人物脚踩实地、肌肉隆起——与中世纪的扁平图像相比，这是「人」重新获得体积的一刻。湿壁画的哑光表面也让这种重量感更加沉着。
+
+
+  看这幅画先找身体的重量：马萨乔的人物脚踩实地、肌肉隆起——与中世纪的扁平图像相比，这是「人」重新获得体积的一刻。湿壁画的哑光表面也让这种重量感更加沉着。'
+description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《逐出伊甸园》，作者或署名为马萨乔，年代著录为1425–1427。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Expulsion from the Garden of Eden (the attributed maker, c. 1427) is a fresco work from Europe, placed
+  within Early Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为1425–1427，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Expulsion from the Garden of Eden (the attributed maker, 1427) serves as a fresco
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《逐出伊甸园》](https://pre19century.chenhua.net/paintings/1420s/masaccio-expulsion-1427-52f9e37c.jpg)
@@ -102,3 +110,9 @@ note: |-
 布兰卡奇礼拜堂的壁画系列由马萨乔与马索利纳共同完成，是早期文艺复兴绘画革命的第一现场。《逐出伊甸园》在图像传统里通常画成三联式：中央是天使与亚当夏娃被推出乐园，两侧是劳作与死亡的场景——夏娃的痛苦生产、亚当的汗流满面，都成为「逐出」的注脚。马萨乔的人物以重量与体积著称，这是乔托之后的第一次「人体回归」。
 
 看这幅画先找身体的重量：马萨乔的人物脚踩实地、肌肉隆起——与中世纪的扁平图像相比，这是「人」重新获得体积的一刻。湿壁画的哑光表面也让这种重量感更加沉着。
+
+## English
+
+The Expulsion from the Garden of Eden (the attributed maker, c. 1427) is a fresco work from Europe, placed within Early Renaissance and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Expulsion from the Garden of Eden (the attributed maker, 1427) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.

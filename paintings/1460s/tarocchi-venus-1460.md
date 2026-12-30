@@ -25,7 +25,13 @@ themes_secondary: []
 why_included: 金星被写成沐浴的女神，行星与爱欲、自然和神话绑在一起。
 why_included_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43)'
 summary: 维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
-summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named<em> Firmaments of the Universe</em>. This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn) and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything was originated. <br><br>Here, <em>Venus </em>is personified as a nude female figure, in profile, bathing in a small river, and holding a sea shell in her right hand. Doves are flying above her. Venus’s winged son Cupid stands behind her, blindfolded and carrying his bow and arrows. On the other side of the river bank are three naked young girls, symbolizing the three Graces. Venus was believed to be the Goddess of Love, the daughter of Jupiter, and the third in the order of planets.
+summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named<em> Firmaments of the Universe</em>.
+  This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn)
+  and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything
+  was originated. <br><br>Here, <em>Venus </em>is personified as a nude female figure, in profile, bathing in a small river,
+  and holding a sea shell in her right hand. Doves are flying above her. Venus’s winged son Cupid stands behind her, blindfolded
+  and carrying his bow and arrows. On the other side of the river bank are three naked young girls, symbolizing the three
+  Graces. Venus was believed to be the Goddess of Love, the daughter of Jupiter, and the third in the order of planets.
 visual_motifs:
 - 铜版画
 - 太空
@@ -82,7 +88,8 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: da51649e29154b37325e41b5dbb8e103fe4862b21a308d62a5c26db4bb0610cf
 image_alt_zh: 《维纳斯（金星），天球系列第43号》，E 系列塔罗奇大师，before 1467
-image_alt_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43), Master of the E-Series Tarocchi, before 1467'
+image_alt_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43), Master of the E-Series Tarocchi, before
+  1467'
 evidence:
   catalog_id: 1924.432.43
 audit:
@@ -95,13 +102,26 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
+note: '维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
+
   在「山水与自然」的「太空」线索里，金星被写成沐浴的女神，行星与爱欲、自然和神话绑在一起。
+
   一幅 1467 年前的铜版画：《维纳斯（金星），天球系列第 43 号》。记录署名 E 系列塔罗奇大师，现藏克利夫兰艺术博物馆，经 Dudley P. Allen Fund 入藏，以 CC0 开放，尺寸依馆藏著录。
+
   维纳斯是罗马神话的爱与美神，对应爱、美与和谐；天球系列的维纳斯牌常画女性神像与象征物（鸽、贝壳或镜）。在文艺复兴的视觉文化里，维纳斯同时是神话人物与占星符号——她的牌面把「美」画成一种宇宙秩序。E 系列塔罗奇大师的铜版画让这套图像可以成套收藏，纸牌因此成为视觉文化的微型百科。
+
   看这枚牌先找女性形象与她的持物：维纳斯牌的识别度全在「柔」的元素——曲线的身体、温顺的动物。铜版画的排线让皮肤与织物以不同的线距出现，这是印刷术对质感的翻译。
-  补充：牌面以铜版排线刻出维纳斯与沐浴场景，曲线的身体是画面最显眼的元素；观看时先找维纳斯的持物，再看丘比特与三美神的位置。
+
+  补充：牌面以铜版排线刻出维纳斯与沐浴场景，曲线的身体是画面最显眼的元素；观看时先找维纳斯的持物，再看丘比特与三美神的位置。'
+description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《维纳斯（金星），天球系列第43号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Venus (from the Tarocchi, series
+  A: Firmaments of the Universe, #43) uses engraving to address selected themes imagery in the visual culture of Europe. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.'
+why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the
+  E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.'
 ---
 维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
 
@@ -113,3 +133,9 @@ note: |-
 
 看这枚牌先找女性形象与她的持物：维纳斯牌的识别度全在「柔」的元素——曲线的身体、温顺的动物。铜版画的排线让皮肤与织物以不同的线距出现，这是印刷术对质感的翻译。
 补充：牌面以铜版排线刻出维纳斯与沐浴场景，曲线的身体是画面最显眼的元素；观看时先找维纳斯的持物，再看丘比特与三美神的位置。
+
+## English
+
+Dated around before 1467 and attributed to Master of the E-Series Tarocchi, Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) uses engraving to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.

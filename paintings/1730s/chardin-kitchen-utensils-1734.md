@@ -87,12 +87,21 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
-note: |-
-  一幅约1734年的油画：《厨房用具、韭葱、鱼与鸡蛋》，画框内尺寸约52.5×60.5厘米。记录署名让-巴蒂斯特-西梅翁·夏尔丹——十八世纪法国静物画大师；克利夫兰艺术博物馆藏，CC0 开放。
-  
+note: '一幅约1734年的油画：《厨房用具、韭葱、鱼与鸡蛋》，画框内尺寸约52.5×60.5厘米。记录署名让-巴蒂斯特-西梅翁·夏尔丹——十八世纪法国静物画大师；克利夫兰艺术博物馆藏，CC0 开放。
+
+
   厨房用具静物（nature morte）在夏尔丹手里不是陈列而是劳动的痕迹：锅、铜壶、砧板与待处理的鱼、蛋、韭葱并置，日常之物被画得有分量。十八世纪法国静物画正从佛兰德斯传统的繁富走向朴素诗意，夏尔丹以灰调与厚涂著称，让平凡器物发出安静的光。此幅尺幅适中，属他常见的桌上静物规模。画面细节以著录为准，不虚构摆置意图。
-  
-  看这幅画先盯那口铜壶与鱼：夏尔丹画金属靠反光，画鱼鳞靠薄涂；再看笔触的方向——他的厚涂让物件有了触感，静物的力量在克制，不在排场。
+
+
+  看这幅画先盯那口铜壶与鱼：夏尔丹画金属靠反光，画鱼鳞靠薄涂；再看笔触的方向——他的厚涂让物件有了触感，静物的力量在克制，不在排场。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《厨房用具、韭葱、鱼与鸡蛋》，作者或署名为让-巴蒂斯特-西梅翁·夏尔丹，年代著录为c. 1734。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1734 and attributed to the attributed maker, Kitchen Utensils with Leeks, Fish, and Eggs uses
+  oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its
+  composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1734，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Kitchen Utensils with Leeks, Fish, and Eggs (the attributed maker, 1734) serves as a
+  oil painting example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 ![《厨房用具、韭葱、鱼与鸡蛋》](https://pre19century.chenhua.net/paintings/1730s/chardin-kitchen-utensils-1734-28ca0a9a.jpg)
 
@@ -101,3 +110,9 @@ note: |-
 厨房用具静物（nature morte）在夏尔丹手里不是陈列而是劳动的痕迹：锅、铜壶、砧板与待处理的鱼、蛋、韭葱并置，日常之物被画得有分量。十八世纪法国静物画正从佛兰德斯传统的繁富走向朴素诗意，夏尔丹以灰调与厚涂著称，让平凡器物发出安静的光。此幅尺幅适中，属他常见的桌上静物规模。画面细节以著录为准，不虚构摆置意图。
 
 看这幅画先盯那口铜壶与鱼：夏尔丹画金属靠反光，画鱼鳞靠薄涂；再看笔触的方向——他的厚涂让物件有了触感，静物的力量在克制，不在排场。
+
+## English
+
+Dated around 1734 and attributed to the attributed maker, Kitchen Utensils with Leeks, Fish, and Eggs uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Rococo, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Kitchen Utensils with Leeks, Fish, and Eggs (the attributed maker, 1734) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

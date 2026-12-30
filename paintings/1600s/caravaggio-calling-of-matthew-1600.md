@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: The Calling of Saint Matthew
-note: |-
-  一幅 1599–1600 年的布面油画：《圣马太蒙召》，322×340 厘米——三米余的巨幅。记录署名卡拉瓦乔；现藏罗马·圣路易吉·德·弗朗切西教堂，公有领域开放。源站未提供画面描述，此处按题材传统与卡拉瓦乔公认风格概述。
-  
+note: '一幅 1599–1600 年的布面油画：《圣马太蒙召》，322×340 厘米——三米余的巨幅。记录署名卡拉瓦乔；现藏罗马·圣路易吉·德·弗朗切西教堂，公有领域开放。源站未提供画面描述，此处按题材传统与卡拉瓦乔公认风格概述。
+
+
   圣马太蒙召取自《马太福音》：税吏马太坐在税关收税，基督与彼得经过，一手指向他——「你来跟从我」。卡拉瓦乔把这一题材画进当代罗马的酒馆：昏暗的室内，一束光从上方斜切进来，马太抬手指向自己，仿佛在问「我是谁」。明暗对照法在此达到极致——人物从黑暗中浮现，日常场景成为神圣事件的舞台。
-  
-  看的时候先找光：那道斜光就是「召」的视觉化。再看马太的手势：指己之问，是全画的转折，也是人物与观者的连接点——明暗对照法把神圣事件画进当代酒馆。
+
+
+  看的时候先找光：那道斜光就是「召」的视觉化。再看马太的手势：指己之问，是全画的转折，也是人物与观者的连接点——明暗对照法把神圣事件画进当代酒馆。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《圣马太蒙召》，作者或署名为卡拉瓦乔，年代著录为1599–1600。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Calling of Saint Matthew (the attributed maker, c. 1600) is a oil painting work from Europe, placed within
+  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1599–1600，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Calling of Saint Matthew (the attributed maker, 1600) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《圣马太蒙召》](https://pre19century.chenhua.net/paintings/1600s/caravaggio-calling-of-matthew-1600-b15c3300.jpg)
@@ -102,3 +110,9 @@ note: |-
 圣马太蒙召取自《马太福音》：税吏马太坐在税关收税，基督与彼得经过，一手指向他——「你来跟从我」。卡拉瓦乔把这一题材画进当代罗马的酒馆：昏暗的室内，一束光从上方斜切进来，马太抬手指向自己，仿佛在问「我是谁」。明暗对照法在此达到极致——人物从黑暗中浮现，日常场景成为神圣事件的舞台。
 
 看的时候先找光：那道斜光就是「召」的视觉化。再看马太的手势：指己之问，是全画的转折，也是人物与观者的连接点——明暗对照法把神圣事件画进当代酒馆。
+
+## English
+
+The Calling of Saint Matthew (the attributed maker, c. 1600) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Calling of Saint Matthew (the attributed maker, 1600) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

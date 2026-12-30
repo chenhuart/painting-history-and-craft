@@ -7,7 +7,7 @@ review_status: clean
 title: 《神奈川冲浪里》
 image_alt_zh: 《神奈川冲浪里》
 year: 1831
-date_label: "约1831"
+date_label: 约1831
 era: 19世纪
 kind: 尘世
 theme: 天地
@@ -46,12 +46,15 @@ license_snapshot:
   raw_license: Public domain
   credit: 葛饰北斋
   description: The Great Wave off Kanagawa
-  source_ref: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg
-  file_or_record: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg
+  source_ref: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google
+    Art Project.jpg
+  file_or_record: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google
+    Art Project.jpg
 evidence:
   claim: 约1831，《神奈川冲浪里》，葛饰北斋，多馆藏（版画多版）；维基共享资源文件页著录
   basis: 维基共享资源文件页与作品通行著录（题名、作者、年代、馆藏逐项核对）
-  catalog_id: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg
+  catalog_id: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google
+    Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg
   checked_at: '2026-11-18'
   status: 已核对源站著录
@@ -75,14 +78,23 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 64883867c3314fa7d6458417587b390ea366b583e33efcb92773ac45068aeb1d
 image_processing: long-edge-1600-q82
-title_original: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg
+title_original: File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google
+  Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅约1831年的木版画：《神奈川冲浪里》——巨浪如爪，三艘押送船在浪谷里挣扎，远处富士山低低地伏着。记录署名葛饰北斋（1760–1849）——江户后期浮世绘师、画狂老人——出自《富岳三十六景》系列，版画多版，多馆均有收藏，画幅25.7×37.9厘米，公有领域。
-  
+note: '一幅约1831年的木版画：《神奈川冲浪里》——巨浪如爪，三艘押送船在浪谷里挣扎，远处富士山低低地伏着。记录署名葛饰北斋（1760–1849）——江户后期浮世绘师、画狂老人——出自《富岳三十六景》系列，版画多版，多馆均有收藏，画幅25.7×37.9厘米，公有领域。
+
+
   北斋以富岳为题把富士山画进各种天气与视角，此幅约1831年刊行，属系列中「神奈川冲」一路：浪的利爪用普鲁士蓝——当时刚从欧洲进口的合成颜料，让深蓝既不退色又格外鲜亮，也是此画传遍世界的原因之一。画面里人不在浪中心，而是被浪推着走，富士山的安静与浪的暴烈形成尺度对照。
-  
-  看这幅画先找富士山：它在浪与船之后，小得几乎被忽略——北斋的「巨浪」其实是背景里的山；再看浪尖那几只「爪」，白色的飞沫被刻成鹰爪状，暴力被画出了形状。
+
+
+  看这幅画先找富士山：它在浪与船之后，小得几乎被忽略——北斋的「巨浪」其实是背景里的山；再看浪尖那几只「爪」，白色的飞沫被刻成鹰爪状，暴力被画出了形状。'
+description_zh: 本页是一件收录于东亚图像序列的木版画文献《神奈川冲浪里》，作者或署名为葛饰北斋，年代著录为约1831。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1831 and attributed to the attributed maker, 神奈川冲浪里 uses painting to address landscape imagery
+  in the visual culture of East Asia. Read it as part of Ukiyo-e, comparing its composition and surface with related works
+  from the same region and period.
+why_here_zh: 该条目为东亚序列补充一件木版画样本，年代著录为约1831，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, 神奈川冲浪里 (the attributed maker, 1831) serves as a painting example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《神奈川冲浪里》](https://paint19c.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg)
@@ -92,3 +104,9 @@ note: |-
 北斋以富岳为题把富士山画进各种天气与视角，此幅约1831年刊行，属系列中「神奈川冲」一路：浪的利爪用普鲁士蓝——当时刚从欧洲进口的合成颜料，让深蓝既不退色又格外鲜亮，也是此画传遍世界的原因之一。画面里人不在浪中心，而是被浪推着走，富士山的安静与浪的暴烈形成尺度对照。
 
 看这幅画先找富士山：它在浪与船之后，小得几乎被忽略——北斋的「巨浪」其实是背景里的山；再看浪尖那几只「爪」，白色的飞沫被刻成鹰爪状，暴力被画出了形状。
+
+## English
+
+Dated around 1831 and attributed to the attributed maker, 神奈川冲浪里 uses painting to address landscape imagery in the visual culture of East Asia. Read it as part of Ukiyo-e, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, 神奈川冲浪里 (the attributed maker, 1831) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

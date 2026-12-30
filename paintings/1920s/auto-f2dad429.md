@@ -51,9 +51,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:04'
   raw_license: Public domain
   credit: Lesser Ury
-  description: 'Nächtliche Straßenszene, Berlin (Leipziger Straße?) | Christie''s
-    , LotFinder: entry 5402393 (sale 7954, lot 511, London 10 February 2011) | circa
-    1920 date QS:P571,+1920-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Nächtliche Straßenszene, Berlin (Leipziger Straße?) | Christie''s , LotFinder: entry 5402393 (sale 7954, lot
+    511, London 10 February 2011) | circa 1920 date QS:P571,+1920-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1920'
   source_ref: File:Lesser Ury - Nächtliche Strassenszene, Berlin (1920).jpg
   file_or_record: File:Lesser Ury - Nächtliche Strassenszene, Berlin (1920).jpg
@@ -86,14 +85,23 @@ image_original_sha256: cb15b1d56c5a33fb95530067b98b5ed2587638cd581f676b8dbb8df27
 image_processing: long-edge-1600-q82
 title_original: Lesser Ury - Nächtliche Strassenszene…
 title_note: 按源站文件名/题名补全
-note: |-
-  莱塞·乌里约 1920 年的油画，原题 Nächtliche Strassenszene, Berlin（柏林夜间街景），归入印象主义传统，现藏信息未著录，图像属公有领域。
-  
+note: '莱塞·乌里约 1920 年的油画，原题 Nächtliche Strassenszene, Berlin（柏林夜间街景），归入印象主义传统，现藏信息未著录，图像属公有领域。
+
+
   乌里是柏林的印象主义画家，以夜间街景著称：电车灯、橱窗与湿路面在雨夜里发光。这张《柏林夜间街景》约作于 1920 年，战后的柏林正从萧条中恢复，夜生活的灯光是城市重新呼吸的证据。
-  
+
+
   看这张画先找光点：电车灯与橱窗是画面最亮的部分，路面把它们拉成金色的倒影；再看暗部：楼房与行人沉入蓝黑，只留轮廓。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，乌里把柏林的夜画成光的河流：城市不是背景，而是被灯光照亮的主体。乌里一生画了大量夜景，这张 1920 年的柏林街景属于其中成熟的一批。电车灯与橱窗的暖黄在蓝黑的夜里是唯一的高光。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，乌里把柏林的夜画成光的河流：城市不是背景，而是被灯光照亮的主体。乌里一生画了大量夜景，这张 1920 年的柏林街景属于其中成熟的一批。电车灯与橱窗的暖黄在蓝黑的夜里是唯一的高光。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《柏林夜间街景》，作者或署名为Lesser Ury，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Night Street Scene, Berlin by Lesser Ury (c. 1920) is a oil painting work in the Impressionism tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Night Street Scene, Berlin (Lesser Ury, 1920) serves as a oil painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Lesser Ury - Nächtliche Strassenszene, Berlin (1920)](https://paint20c.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg)
@@ -105,3 +113,9 @@ note: |-
 看这张画先找光点：电车灯与橱窗是画面最亮的部分，路面把它们拉成金色的倒影；再看暗部：楼房与行人沉入蓝黑，只留轮廓。
 
 此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，乌里把柏林的夜画成光的河流：城市不是背景，而是被灯光照亮的主体。乌里一生画了大量夜景，这张 1920 年的柏林街景属于其中成熟的一批。电车灯与橱窗的暖黄在蓝黑的夜里是唯一的高光。
+
+## English
+
+Night Street Scene, Berlin by Lesser Ury (c. 1920) is a oil painting work in the Impressionism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Night Street Scene, Berlin (Lesser Ury, 1920) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

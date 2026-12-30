@@ -51,13 +51,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:04:40'
   raw_license: Public domain
   credit: Marius Bauer
-  description: Marius Bauer.'A Street in Cairo'.Etching on paper,28.5cm х 23.1cm |
-    Маріус Бауер. «Вулиця в Каїрі». Гравюра на папері, 28,5 см х 23,1 см | Victoria
-    and Albert Museum | ca. 1890-1910 (drawn), 1912 (published)
+  description: Marius Bauer.'A Street in Cairo'.Etching on paper,28.5cm х 23.1cm | Маріус Бауер. «Вулиця в Каїрі». Гравюра
+    на папері, 28,5 см х 23,1 см | Victoria and Albert Museum | ca. 1890-1910 (drawn), 1912 (published)
   date_original: '1890'
   source_ref: File:Marius Bauer.'A Street in Cairo'.Etching on paper,28.5cm х 23.1cm.jpg
-  file_or_record: File:Marius Bauer.'A Street in Cairo'.Etching on paper,28.5cm х
-    23.1cm.jpg
+  file_or_record: File:Marius Bauer.'A Street in Cairo'.Etching on paper,28.5cm х 23.1cm.jpg
 evidence:
   claim: 1890 《Marius Bauer.'A Street in Cairo'.Etchi》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -87,14 +85,23 @@ image_original_sha256: 62bb30bed0f604dd333b264120403db486d0fa04e0c0744c5535c6e4f
 image_processing: long-edge-1600-q82
 title_original: Marius Bauer.'A Street in Cairo'.Etchi
 title_note: 题名按源站对象页清理
-note: |-
-  一幅约 1890 年的蚀刻版画，原题 A Street in Cairo（开罗街景），作者是荷兰艺术家马里乌斯·鲍尔，馆藏分类将其归入象征主义。记录未著录尺寸与馆藏，图像由维基共享资源提供，属公有领域。
-  
+note: '一幅约 1890 年的蚀刻版画，原题 A Street in Cairo（开罗街景），作者是荷兰艺术家马里乌斯·鲍尔，馆藏分类将其归入象征主义。记录未著录尺寸与馆藏，图像由维基共享资源提供，属公有领域。
+
+
   鲍尔以东方题材的版画闻名，曾游历埃及与土耳其一带，把当地街市、光线与建筑刻成精细的黑白图像。蚀刻能在铜版上保留细密的线条层次，最适合表现北非街巷里帐篷、门帘与人身影交错的密度。
-  
+
+
   看这类街景版画先找纵深：街道通常斜插向远处，人物由近及远逐渐缩小，屋顶与遮阳篷形成明暗节奏。再找光源：光从街的一端压进来，行人成剪影，细节让位给气氛。近景的轮廓最实，远景只剩影子，这是蚀刻排线制造的空气感。
-  
-  此件记录未提供进一步著录，观看以画面本身为准。在“城市与日常”的街巷线索里，开罗街景是 19 世纪末欧洲读者想象东方城市的主要图像之一，它记录的不只是街道，也是一种观看方式。
+
+
+  此件记录未提供进一步著录，观看以画面本身为准。在“城市与日常”的街巷线索里，开罗街景是 19 世纪末欧洲读者想象东方城市的主要图像之一，它记录的不只是街道，也是一种观看方式。'
+description_zh: 本页是一件收录于西亚·北非图像序列的版画文献《开罗街景（蚀刻版画）》，作者或署名为Marius Bauer，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'A Street in Cairo (etching) by Marius Bauer (c. 1890) is a print work in the Symbolism tradition of West
+  Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件版画样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, A Street in Cairo (etching) (Marius Bauer, 1890) serves as a print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
@@ -106,3 +113,9 @@ note: |-
 看这类街景版画先找纵深：街道通常斜插向远处，人物由近及远逐渐缩小，屋顶与遮阳篷形成明暗节奏。再找光源：光从街的一端压进来，行人成剪影，细节让位给气氛。近景的轮廓最实，远景只剩影子，这是蚀刻排线制造的空气感。
 
 此件记录未提供进一步著录，观看以画面本身为准。在“城市与日常”的街巷线索里，开罗街景是 19 世纪末欧洲读者想象东方城市的主要图像之一，它记录的不只是街道，也是一种观看方式。
+
+## English
+
+A Street in Cairo (etching) by Marius Bauer (c. 1890) is a print work in the Symbolism tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, A Street in Cairo (etching) (Marius Bauer, 1890) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

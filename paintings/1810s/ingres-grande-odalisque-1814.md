@@ -77,12 +77,20 @@ image_original_sha256: 8e8ea1cfbb644ec4c692a556b5552910c0c0712c6fc71729757861a9a
 image_processing: long-edge-1600-q82
 title_original: File:Jean Auguste Dominique Ingres, La Grande Odalisque, 1814.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1814年的布面油画：《大宫女》——斜倚的裸女背对观者，侧首回望，身后是土耳其侍者与陈设。记录署名让-奥古斯特-多米尼克·安格尔——大卫的信徒、新古典主义线条的护法——现藏巴黎卢浮宫，画幅88.9×162.5厘米，公有领域。
-  
+note: '一幅1814年的布面油画：《大宫女》——斜倚的裸女背对观者，侧首回望，身后是土耳其侍者与陈设。记录署名让-奥古斯特-多米尼克·安格尔——大卫的信徒、新古典主义线条的护法——现藏巴黎卢浮宫，画幅88.9×162.5厘米，公有领域。
+
+
   「宫女」题材来自十六世纪欧洲对奥斯曼宫廷的想象，安格尔此画最出名的是「多余的一节脊椎」：评论界当年讥其解剖失真，他却答曲线的真实高于骨骼的真实——为线条的流动可以牺牲科学。1814年波旁复辟，安格尔以这幅画在沙龙立足，也从此背上了「重线轻色」的争论：德拉克罗瓦一派恰恰以此反驳他。
-  
-  看这幅画先看那条背：从肩到腰的弧线被刻意拉长，与横躺的姿态构成一个 S；再看背景的织物与侍者——安格尔用「异域」为裸体提供借口，这条借口本身就是东方主义的标本。
+
+
+  看这幅画先看那条背：从肩到腰的弧线被刻意拉长，与横躺的姿态构成一个 S；再看背景的织物与侍者——安格尔用「异域」为裸体提供借口，这条借口本身就是东方主义的标本。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《大宫女》，作者或署名为让-奥古斯特-多米尼克·安格尔，年代著录为1814。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '大宫女 by the attributed maker (c. 1814) is a painting work in the Neoclassicism tradition of Europe. The image
+  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
+  source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1814，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 大宫女 (the attributed maker, 1814) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《大宫女》](https://paint19c.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg)
@@ -92,3 +100,9 @@ note: |-
 「宫女」题材来自十六世纪欧洲对奥斯曼宫廷的想象，安格尔此画最出名的是「多余的一节脊椎」：评论界当年讥其解剖失真，他却答曲线的真实高于骨骼的真实——为线条的流动可以牺牲科学。1814年波旁复辟，安格尔以这幅画在沙龙立足，也从此背上了「重线轻色」的争论：德拉克罗瓦一派恰恰以此反驳他。
 
 看这幅画先看那条背：从肩到腰的弧线被刻意拉长，与横躺的姿态构成一个 S；再看背景的织物与侍者——安格尔用「异域」为裸体提供借口，这条借口本身就是东方主义的标本。
+
+## English
+
+大宫女 by the attributed maker (c. 1814) is a painting work in the Neoclassicism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 大宫女 (the attributed maker, 1814) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

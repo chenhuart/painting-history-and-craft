@@ -87,11 +87,21 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 绢本水墨淡设色
-note: |-
-  一幅 1290–1354 年间的绢本设色山水：夏山图。记录署名黄公望——元代文人山水的领袖画家——画心 131.7×55.6 厘米，现藏克利夫兰艺术博物馆，以 CC0 开放。
+note: '一幅 1290–1354 年间的绢本设色山水：夏山图。记录署名黄公望——元代文人山水的领袖画家——画心 131.7×55.6 厘米，现藏克利夫兰艺术博物馆，以 CC0 开放。
+
   黄公望的山水以富春山为蓝本，把董源、巨然的南方传统改造成披麻皴与浅绛设色的「文人山水」：山石以线积层，墨不掩笔，色不夺墨。他大半生漂泊，四十岁后才开始学画，一画就画到了元的最高处——「夏山」在山水谱系里是一个季节命题，夏山要画出苍润与郁密，与冬山的寒林、秋山的疏淡各成一套语法。
+
   看这幅画先找皴法：黄公望的披麻皴像散开的麻缕，一层层把山石「搭」起来；再看设色的薄——浅绛不是上色，是给水墨加一层温度。
-  补充：画面为夏山图，绢本设色的夏山草木构成主体；观看时先找山势的走向，再看草木的层次。
+
+  补充：画面为夏山图，绢本设色的夏山草木构成主体；观看时先找山势的走向，再看草木的层次。'
+description_zh: 本页是一件收录于中国图像序列的绢本设色文献《夏山图》，作者或署名为黄公望，年代著录为1290–1354。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, c. 1350) is a colour on silk
+  work from China, placed within Yuan Literati Landscape and centred on the theme of landscape. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为1290–1354，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, 1350) serves
+  as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 ![《夏山图》](https://pre19century.chenhua.net/paintings/1350s/huang-gongwang-summer-mountains-1350-ca98d98d.jpg)
 
@@ -101,3 +111,9 @@ note: |-
 
 看这幅画先找皴法：黄公望的披麻皴像散开的麻缕，一层层把山石「搭」起来；再看设色的薄——浅绛不是上色，是给水墨加一层温度。
 补充：画面为夏山图，绢本设色的夏山草木构成主体；观看时先找山势的走向，再看草木的层次。
+
+## English
+
+Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, c. 1350) is a colour on silk work from China, placed within Yuan Literati Landscape and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, Summer Mountains (after Dong Yuan [active c. 937–75]) (the attributed maker, 1350) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.

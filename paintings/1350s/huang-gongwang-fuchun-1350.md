@@ -87,11 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 纸本水墨
 title_en: Dwelling in the Fuchun Mountains
-note: |-
-  一幅长卷：《富春山居图》——元代黄公望为无用师绘制的富春山景色，作于 1347–1350 年间。画心 33×636.9 厘米，近六米四的连续山水。记录署名黄公望，现藏台北国立故宫博物院，公有领域开放。
+note: '一幅长卷：《富春山居图》——元代黄公望为无用师绘制的富春山景色，作于 1347–1350 年间。画心 33×636.9 厘米，近六米四的连续山水。记录署名黄公望，现藏台北国立故宫博物院，公有领域开放。
+
   黄公望（1269–1354）是「元四家」之首，早年习画于赵孟頫门下，晚年以卖画自活，把富春一带的秋山写在长卷里。此卷以披麻皴写土山秋树，人物、屋宇、渔舟与空滩交替出现，六米多的观看距离等于一次可游可居的山行。卷后世流传中曾遭火焚断为两段：前段《剩山图》藏浙江省博物馆，后段《无用师卷》藏台北——两段合看，才是完整的山。
+
   看这幅卷先看空笔处：黄公望故意留下的空白不是没画完，而是云水与空气。长卷的读法是「移步换景」——看卷先学卷的走法。
-  补充：画面为富春山居图长卷，近六米四的连续山水，披麻皴与淡墨构成主体；观看时先找山峦的起伏，再看水面的留白。
+
+  补充：画面为富春山居图长卷，近六米四的连续山水，披麻皴与淡墨构成主体；观看时先找山峦的起伏，再看水面的留白。'
+description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《富春山居图》，作者或署名为黄公望，年代著录为1347–1350。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1350 by the attributed maker, Dwelling in the Fuchun Mountains belongs to the visual tradition
+  of China and is rendered in painting. It can be read as a landscape image within Yuan literati landscape: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纸本水墨样本，年代著录为1347–1350，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Dwelling in the Fuchun Mountains (the attributed maker, 1350) serves as a painting example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《富春山居图》](https://pre19century.chenhua.net/paintings/1350s/huang-gongwang-fuchun-1350-ab181a41.jpg)
@@ -102,3 +111,9 @@ note: |-
 
 看这幅卷先看空笔处：黄公望故意留下的空白不是没画完，而是云水与空气。长卷的读法是「移步换景」——看卷先学卷的走法。
 补充：画面为富春山居图长卷，近六米四的连续山水，披麻皴与淡墨构成主体；观看时先找山峦的起伏，再看水面的留白。
+
+## English
+
+Created around 1350 by the attributed maker, Dwelling in the Fuchun Mountains belongs to the visual tradition of China and is rendered in painting. It can be read as a landscape image within Yuan literati landscape: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Dwelling in the Fuchun Mountains (the attributed maker, 1350) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

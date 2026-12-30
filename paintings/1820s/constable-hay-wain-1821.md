@@ -77,12 +77,20 @@ image_original_sha256: ac37daeb7a35e2acfa43dc75783794af758771861a9ce4bc592135fbc
 image_processing: long-edge-1600-q82
 title_original: File:John-constable-the-hay-wain.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1821年的布面油画：《干草车》——萨福克郡 Flatford 的斯陶尔河边，一辆干草车正趟过水面，农舍、柳树与晚霞依次排开。记录署名约翰·康斯太勃尔——英国风景画的革命者、以「阳光下的乡村」对抗学院惯例——现藏伦敦国家美术馆，画幅130.2×185.4厘米，公有领域。
-  
+note: '一幅1821年的布面油画：《干草车》——萨福克郡 Flatford 的斯陶尔河边，一辆干草车正趟过水面，农舍、柳树与晚霞依次排开。记录署名约翰·康斯太勃尔——英国风景画的革命者、以「阳光下的乡村」对抗学院惯例——现藏伦敦国家美术馆，画幅130.2×185.4厘米，公有领域。
+
+
   康斯太勃尔一生只画故乡的田野：他研究云、水光与露水对色彩的影响，其厚涂点彩先于印象派。《干草车》1821年在巴黎沙龙展出，法国画家为之倾倒，据说德拉克罗瓦正是看了它才改画《自由引导人民》的色调——英国乡村画就这样反哺了法国浪漫主义。画名即干草与马车，是康斯太勃尔对「劳动风景」的礼赞。
-  
-  看这幅画先找水：河面的反光被点成无数白块，那是康斯太勃尔的色调观——光不在颜色里，在眼睛接住的光点里；再看云，天上的云与地上的草是同一套笔法。
+
+
+  看这幅画先找水：河面的反光被点成无数白块，那是康斯太勃尔的色调观——光不在颜色里，在眼睛接住的光点里；再看云，天上的云与地上的草是同一套笔法。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《干草车》，作者或署名为约翰·康斯太勃尔，年代著录为1821。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1821 and attributed to the attributed maker, 干草车 uses painting to address landscape imagery in
+  the visual culture of Europe. Read it as part of Romanticism, comparing its composition and surface with related works from
+  the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1821，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 干草车 (the attributed maker, 1821) serves as a painting example of landscape imagery and
+  a point of comparison with related works from the same region and across regions.
 ---
 
 ![《干草车》](https://paint19c.chenhua.net/paintings/1820s/constable-hay-wain-1821-ac37daeb.jpg)
@@ -92,3 +100,9 @@ note: |-
 康斯太勃尔一生只画故乡的田野：他研究云、水光与露水对色彩的影响，其厚涂点彩先于印象派。《干草车》1821年在巴黎沙龙展出，法国画家为之倾倒，据说德拉克罗瓦正是看了它才改画《自由引导人民》的色调——英国乡村画就这样反哺了法国浪漫主义。画名即干草与马车，是康斯太勃尔对「劳动风景」的礼赞。
 
 看这幅画先找水：河面的反光被点成无数白块，那是康斯太勃尔的色调观——光不在颜色里，在眼睛接住的光点里；再看云，天上的云与地上的草是同一套笔法。
+
+## English
+
+Dated around 1821 and attributed to the attributed maker, 干草车 uses painting to address landscape imagery in the visual culture of Europe. Read it as part of Romanticism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 干草车 (the attributed maker, 1821) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

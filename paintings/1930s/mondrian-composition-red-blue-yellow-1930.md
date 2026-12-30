@@ -76,14 +76,24 @@ image_original_sha256: 00acc9e949bdadc6256f714302a3ca57da65e7a1db060fff26a72a17f
 image_processing: long-edge-1600-q82
 title_original: File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  皮特·蒙德里安 1930 年的布面油画，45 × 45 厘米，题为《红、蓝、黄构图》，苏黎世艺术馆藏，属公有领域。
-  
+note: '皮特·蒙德里安 1930 年的布面油画，45 × 45 厘米，题为《红、蓝、黄构图》，苏黎世艺术馆藏，属公有领域。
+
+
   蒙德里安的《红、蓝、黄构图》只包含黑色线条、白色背景和三个基础色平面。一个大红色矩形占据主导位置；蓝色位于左下角，一个小黄位于右下角；黑色线条不对称移动，这里厚、那里细，追求平衡而不是形成网格。
-  
+
+
   看这张画先找红：大红矩形占住主导位置，其余颜色只是配角；再看线：黑色线条不对称移动，这里厚、那里细，追求平衡而不是形成网格。
-  
-  蒙德里安称这种关系为新造型主义：水平和垂直代表宇宙的两种基本力量，原色代表纯净能量，白色代表空间。没有故事，但画作需要长时间凝视：每次注意力的转移，颜色的重量都会改变。这张 45 × 45 厘米的画与苏黎世美术馆藏的另一张《红、蓝、黄构成 II》同年，是蒙德里安新造型主义成熟期的双生子。
+
+
+  蒙德里安称这种关系为新造型主义：水平和垂直代表宇宙的两种基本力量，原色代表纯净能量，白色代表空间。没有故事，但画作需要长时间凝视：每次注意力的转移，颜色的重量都会改变。这张 45 × 45 厘米的画与苏黎世美术馆藏的另一张《红、蓝、黄构成
+  II》同年，是蒙德里安新造型主义成熟期的双生子。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《红、蓝、黄构图》，作者或署名为皮特·蒙德里安，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 红、蓝、黄构图 (the attributed maker, c. 1930) is a painting work from Europe, placed within De Stijl / Neo-Plasticism
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 红、蓝、黄构图 (the attributed maker, 1930) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《红、蓝、黄构图》](https://paint20c.chenhua.net/paintings/1930s/mondrian-composition-red-blue-yellow-1930-00acc9e9.jpg)
@@ -95,3 +105,9 @@ note: |-
 看这张画先找红：大红矩形占住主导位置，其余颜色只是配角；再看线：黑色线条不对称移动，这里厚、那里细，追求平衡而不是形成网格。
 
 蒙德里安称这种关系为新造型主义：水平和垂直代表宇宙的两种基本力量，原色代表纯净能量，白色代表空间。没有故事，但画作需要长时间凝视：每次注意力的转移，颜色的重量都会改变。这张 45 × 45 厘米的画与苏黎世美术馆藏的另一张《红、蓝、黄构成 II》同年，是蒙德里安新造型主义成熟期的双生子。
+
+## English
+
+红、蓝、黄构图 (the attributed maker, c. 1930) is a painting work from Europe, placed within De Stijl / Neo-Plasticism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 红、蓝、黄构图 (the attributed maker, 1930) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

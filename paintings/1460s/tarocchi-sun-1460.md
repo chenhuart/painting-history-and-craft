@@ -25,7 +25,14 @@ themes_secondary: []
 why_included: 把太阳人格化为驾车的神，天球因此成为一张可读的图像。
 why_included_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44)'
 summary: 塔罗奇《天球》系列把古典天文学的七颗行星人格化；太阳乘四马战车，越过想象的地景。
-summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named <em>Firmaments of the Universe</em>. This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn) and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything was originated. <br><br>Here, <em>Sol </em>(Sun) is personified as a male figure, in profile, steering a chariot drawn by four horses in the sky, and above an imaginary landscape. In his right hand holds up a sun-face, whilst he looks towards a scorpion. Sun appears as <em>Helios</em>, the Greek God of Sun, and father of Phaeton. The latter secretly mounted Helios’ chariot, became frightened once high over the earth, and consequently fell from the sky down into the river Eridanos, as it is shown in this print.
+summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named <em>Firmaments of the Universe</em>.
+  This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn)
+  and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything
+  was originated. <br><br>Here, <em>Sol </em>(Sun) is personified as a male figure, in profile, steering a chariot drawn by
+  four horses in the sky, and above an imaginary landscape. In his right hand holds up a sun-face, whilst he looks towards
+  a scorpion. Sun appears as <em>Helios</em>, the Greek God of Sun, and father of Phaeton. The latter secretly mounted Helios’
+  chariot, became frightened once high over the earth, and consequently fell from the sky down into the river Eridanos, as
+  it is shown in this print.
 visual_motifs:
 - 铜版画
 - 太空
@@ -82,7 +89,8 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: ad29843961bb0d6ce7fa73c793cbebf22b0c4edca47eea41f031b41f4e4f895a
 image_alt_zh: 《索尔（太阳），天球系列第44号》，E 系列塔罗奇大师，before 1467
-image_alt_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44), Master of the E-Series Tarocchi, before 1467'
+image_alt_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44), Master of the E-Series Tarocchi, before
+  1467'
 evidence:
   catalog_id: 1924.432.44
 audit:
@@ -95,13 +103,26 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  塔罗奇《天球》系列把古典天文学的七颗行星人格化；太阳乘四马战车，越过想象的地景。
+note: '塔罗奇《天球》系列把古典天文学的七颗行星人格化；太阳乘四马战车，越过想象的地景。
+
   在「山水与自然」的「太空」线索里，把太阳人格化为驾车的神，天球因此成为一张可读的图像。
+
   一幅 1467 年前的铜版画：《索尔（太阳），天球系列第 44 号》。记录署名 E 系列塔罗奇大师，现藏克利夫兰艺术博物馆，经 Dudley P. Allen Fund 入藏，以 CC0 开放，尺寸依馆藏著录。
+
   索尔即太阳神，在占星传统里对应光明、权威与生命力；天球系列的太阳牌常画放射光芒的太阳轮或阿波罗式人物。文艺复兴的纸牌图像把古典神祇与占星符号并置，等于把「天上」与「人间」画进同一张牌面。E 系列塔罗奇大师的这套版画，是十五世纪意大利视觉文化标准化的例证。
+
   看这枚牌先找光：太阳牌的构图中心永远是「放射」——光线从中心向外，把观者的视线也拉向中心。铜版画里，放射线以排线的方向实现，看线条的角度就是看光的形状。
-  补充：牌面以铜版排线刻出太阳神与四马战车，放射线的方向是画面最显眼的结构；观看时先找太阳轮，再看战车的朝向。
+
+  补充：牌面以铜版排线刻出太阳神与四马战车，放射线的方向是画面最显眼的结构；观看时先找太阳轮，再看战车的朝向。'
+description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《索尔（太阳），天球系列第44号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) by Master of the E-Series Tarocchi (c.
+  before 1467) is a engraving work in the regional visual tradition tradition of Europe. The image opens a selected themes
+  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) (Master of the E-Series
+  Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.'
 ---
 塔罗奇《天球》系列把古典天文学的七颗行星人格化；太阳乘四马战车，越过想象的地景。
 
@@ -113,3 +134,9 @@ note: |-
 
 看这枚牌先找光：太阳牌的构图中心永远是「放射」——光线从中心向外，把观者的视线也拉向中心。铜版画里，放射线以排线的方向实现，看线条的角度就是看光的形状。
 补充：牌面以铜版排线刻出太阳神与四马战车，放射线的方向是画面最显眼的结构；观看时先找太阳轮，再看战车的朝向。
+
+## English
+
+Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) by Master of the E-Series Tarocchi (c. before 1467) is a engraving work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.

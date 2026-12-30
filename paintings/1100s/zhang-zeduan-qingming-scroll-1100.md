@@ -87,12 +87,21 @@ version_status: original
 provenance_note: ''
 medium_detail: 绢本设色
 title_en: Along the River During the Qingming Festival
-note: |-
-  一幅约作于十一世纪末至十二世纪中叶（约1085–1145）的绢本设色长卷：《清明上河图》，高24.8厘米、全长528.7厘米——近六米的虹桥市声，是中国风俗画的巅峰之作。记录署名张择端，北宋画史著录其「尤工舟车、市桥、郭径，自成一家」。现藏北京故宫博物院，公有领域。
-  
+note: '一幅约作于十一世纪末至十二世纪中叶（约1085–1145）的绢本设色长卷：《清明上河图》，高24.8厘米、全长528.7厘米——近六米的虹桥市声，是中国风俗画的巅峰之作。记录署名张择端，北宋画史著录其「尤工舟车、市桥、郭径，自成一家」。现藏北京故宫博物院，公有领域。
+
+
   全卷分段可考：郊野春氛、虹桥漕运、城门街市三段，人物八百余、舟车牲畜无数，从商摊到船工皆各尽其态。张择端以「界画」功夫写建筑，以「白描」功夫写人物，全卷无一情节中心，城市本身即是主角——这是世界艺术史上最早的城市全景画之一。后世摹本（如清宫院本、仇英本）皆各有时代痕迹，原迹为故宫「中国绘画」馆的镇馆级藏品。公有领域使全卷可自由高清下载。
-  
-  看这卷画，建议从虹桥看起：船桅与桥面形成的「交通阻塞」是全卷最戏剧的一幕；再看城门段的驴队与酒旗，市声的细节比情节更耐看。
+
+
+  看这卷画，建议从虹桥看起：船桅与桥面形成的「交通阻塞」是全卷最戏剧的一幕；再看城门段的驴队与酒旗，市声的细节比情节更耐看。'
+description_zh: 本页是一件收录于中国图像序列的绢本设色文献《清明上河图》，作者或署名为张择端，年代著录为约1085–1145。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Along the River During the Qingming Festival (the attributed maker, c. 1100) is a colour on silk work from
+  China, placed within Northern Song genre painting and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为约1085–1145，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Along the River During the Qingming Festival (the attributed maker, 1100) serves as a
+  colour on silk example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![《清明上河图》](https://pre19century.chenhua.net/paintings/1100s/zhang-zeduan-qingming-scroll-1100-9c843a38.jpg)
@@ -102,3 +111,9 @@ note: |-
 全卷分段可考：郊野春氛、虹桥漕运、城门街市三段，人物八百余、舟车牲畜无数，从商摊到船工皆各尽其态。张择端以「界画」功夫写建筑，以「白描」功夫写人物，全卷无一情节中心，城市本身即是主角——这是世界艺术史上最早的城市全景画之一。后世摹本（如清宫院本、仇英本）皆各有时代痕迹，原迹为故宫「中国绘画」馆的镇馆级藏品。公有领域使全卷可自由高清下载。
 
 看这卷画，建议从虹桥看起：船桅与桥面形成的「交通阻塞」是全卷最戏剧的一幕；再看城门段的驴队与酒旗，市声的细节比情节更耐看。
+
+## English
+
+Along the River During the Qingming Festival (the attributed maker, c. 1100) is a colour on silk work from China, placed within Northern Song genre painting and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, Along the River During the Qingming Festival (the attributed maker, 1100) serves as a colour on silk example of selected themes imagery and a point of comparison with related works from the same region and across regions.

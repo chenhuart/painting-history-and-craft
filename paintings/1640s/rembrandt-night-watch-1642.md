@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: The Night Watch
-note: |-
-  一幅巴洛克中期的巨幅油画：《夜巡》，三七九.五×四五三点五厘米，是阿姆斯特丹射击手公会委托的团体肖像，也是伦勃朗 1642 年最著名的委托。现藏阿姆斯特丹国立博物馆，属公有领域。
-  
+note: '一幅巴洛克中期的巨幅油画：《夜巡》，三七九.五×四五三点五厘米，是阿姆斯特丹射击手公会委托的团体肖像，也是伦勃朗 1642 年最著名的委托。现藏阿姆斯特丹国立博物馆，属公有领域。
+
+
   画面按惯例应把每位出资人画成清晰可辨的形象，伦勃朗的处理却打破成例：队长柯克与副队长带人出发，全队从静态的排坐变成一次动态的集结，光把人物从暗部里推出来，又随时准备把他们收回暗部。三百八近四百厘米的画面意味着这不是一张可以被一眼看完的名单，而是一场被光线指挥的行动——有人举旗、有人击鼓、有人装填，队伍在画里走动。委托方当年的不满与后世的盛名之间的落差，正是这幅画的命运。
-  
-  看这幅画先退远再走近：远看找光的节拍，近看找面孔。团体肖像的常规是人人有脸，《夜巡》偏不——先接受它不是一份名单，再决定要不要找齐每个人。
+
+
+  看这幅画先退远再走近：远看找光的节拍，近看找面孔。团体肖像的常规是人人有脸，《夜巡》偏不——先接受它不是一份名单，再决定要不要找齐每个人。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《夜巡》，作者或署名为伦勃朗，年代著录为1642。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1642 and attributed to the attributed maker, The Night Watch uses oil painting to address selected
+  themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1642，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Night Watch (the attributed maker, 1642) serves as a oil painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《夜巡》](https://pre19century.chenhua.net/paintings/1640s/rembrandt-night-watch-1642-22e6717c.jpg)
@@ -102,3 +110,9 @@ note: |-
 画面按惯例应把每位出资人画成清晰可辨的形象，伦勃朗的处理却打破成例：队长柯克与副队长带人出发，全队从静态的排坐变成一次动态的集结，光把人物从暗部里推出来，又随时准备把他们收回暗部。三百八近四百厘米的画面意味着这不是一张可以被一眼看完的名单，而是一场被光线指挥的行动——有人举旗、有人击鼓、有人装填，队伍在画里走动。委托方当年的不满与后世的盛名之间的落差，正是这幅画的命运。
 
 看这幅画先退远再走近：远看找光的节拍，近看找面孔。团体肖像的常规是人人有脸，《夜巡》偏不——先接受它不是一份名单，再决定要不要找齐每个人。
+
+## English
+
+Dated around 1642 and attributed to the attributed maker, The Night Watch uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Night Watch (the attributed maker, 1642) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,25 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd.jpg；Public domain；数字复制件。
-description_zh: 《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》是东亚的一件浮世绘作品，来源页著录创作年代约为1301年，作者为Yoshitoshi。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Ukiyo-e picture album of Tsukioka Yoshitoshi and others.
-note: '《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》是东亚的一件浮世绘作品，来源页著录创作年代约为1301年，作者为Yoshitoshi。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  东亚的图像历史跨越多种媒介、语言与政治共同体。浮世绘作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东亚的浮世绘样本，用于完成区域配额并扩展该地区在1301年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入东亚的浮世绘样本，用于完成区域配额并扩展该地区在1301年前后图像脉络中的覆盖。
-purpose_en: Adds a ukiyo-e woodblock print sample from East Asia to complete the regional quota and broaden coverage
-  around 1301.
-why_here_zh: 《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》（Yoshitoshi，约1301年）补入东亚序列，以浮世绘题材扩展该区域在1301年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd (Yoshitoshi, c. 1301) joins the East Asia sequence
-  as a ukiyo-e woodblock print, broadening the region's coverage around 1301 and providing a verifiable visual record
-  for comparison with neighbouring and cross-regional entries.
+description_zh: 《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》由Yoshitoshi创作于约1301年，出自东亚的图像传统，以浮世绘呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意浮世绘在表面留下的质感与痕迹，并将它放回东亚传统绘画的脉络中理解。
+description_en: 'Created around 1301 by Yoshitoshi, NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd belongs to the visual
+  tradition of East Asia and is rendered in Ukiyo-e woodblock print. It can be read as a landscape image within Traditional
+  painting of East Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+note: 《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》由Yoshitoshi创作于约1301年，出自东亚的图像传统，以浮世绘呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意浮世绘在表面留下的质感与痕迹，并将它放回东亚传统绘画的脉络中理解。
+purpose_zh: 为东亚序列补充一件浮世绘样本，扩展该地区在1301年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Ukiyo-e woodblock print sample to the East Asia sequence, broadening the region's visual record around
+  1301 and supporting comparison with related works.
+why_here_zh: 《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》（Yoshitoshi，约1301年）纳入东亚图像序列，作为浮世绘与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the East Asia sequence, NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd (Yoshitoshi, 1301) serves as a Ukiyo-e
+  woodblock print example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -130,8 +123,8 @@ license_snapshot:
   source_ref: File:NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd.jpg
   file_or_record: File:NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd.jpg
 evidence:
-  claim: 'NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd (1301), Yoshitoshi; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd (1301), Yoshitoshi; Source collection (see Wikimedia Commons file
+    page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:NDL-DC_1301410_03-Tsukioka_Yoshitoshi-%E5%81%90%E7%B4%AB%E7%94%B0%E8%88%8E%E6%BA%90%E6%B0%8F-crd.jpg
@@ -153,19 +146,19 @@ audit:
 
 ![《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》](https://pre19century.chenhua.net/paintings/1300s/curated-eas-1301-ndl-dc-1301410-03-tsukioka-yoshi-853d56-a66612ff.jpg)
 
-《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》是东亚的一件浮世绘作品，来源页著录创作年代约为1301年，作者为Yoshitoshi。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd》由Yoshitoshi创作于约1301年，出自东亚的图像传统，以浮世绘呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意浮世绘在表面留下的质感与痕迹，并将它放回东亚传统绘画的脉络中理解。
 
 东亚的图像历史跨越多种媒介、语言与政治共同体。浮世绘作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东亚的浮世绘样本，用于完成区域配额并扩展该地区在1301年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东亚的浮世绘样本，用于扩展该地区在1301年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd](https://pre19century.chenhua.net/paintings/1300s/curated-eas-1301-ndl-dc-1301410-03-tsukioka-yoshi-853d56-a66612ff.jpg)
 
-Ukiyo-e picture album of Tsukioka Yoshitoshi and others.
+Created around 1301 by Yoshitoshi, NDL-DC 1301410 03-Tsukioka Yoshitoshi-偐紫田舎源氏-crd belongs to the visual tradition of East Asia and is rendered in Ukiyo-e woodblock print. It can be read as a landscape image within Traditional painting of East Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of East Asia spans many media, languages and political communities. Ukiyo-e woodblock print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

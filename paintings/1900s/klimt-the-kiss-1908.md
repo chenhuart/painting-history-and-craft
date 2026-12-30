@@ -7,7 +7,7 @@ review_status: clean
 title: 《吻》
 image_alt_zh: 《吻》
 year: 1908
-date_label: "1907–1908"
+date_label: 1907–1908
 era: 20世纪
 kind: 尘世
 theme: 人间
@@ -77,14 +77,23 @@ image_original_sha256: 19170a76808466244878e757e6eccc6bae10fbd96cd539ac3f83028ac
 image_processing: long-edge-1600-q82
 title_original: File:The Kiss - Gustav Klimt - Google Cultural Institute.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  古斯塔夫·克里姆特 1907 至 1908 年的布面油画，180 × 180 厘米，题为《吻》，维也纳美景宫美术馆藏，属公有领域。
-  
+note: '古斯塔夫·克里姆特 1907 至 1908 年的布面油画，180 × 180 厘米，题为《吻》，维也纳美景宫美术馆藏，属公有领域。
+
+
   《吻》是克里姆特“黄金时期”的代表作：画面用真正的金箔与金粉铺满，两个相拥的人站在悬崖边，男人的袍上画着矩形与眼睛般的圆，女人的袍上画着花与螺旋。背景是一片金色的虚空，没有天空也没有地面。
-  
+
+
   看这张画先找金：金箔在光下有轻微的起伏，人物的边缘被金色吞没；再看图案：男人的几何纹与女人的有机纹形成对照，是克里姆特一贯的性别语言。脸只有女人可见，闭着眼，像沉睡。
-  
-  在“人物与自我”的线索里，《吻》把爱情画成仪式：不是瞬间的激情，而是被金箔封存的永恒。它也是新艺术运动最为人熟知的图像之一。《吻》的原题即《吻》，与《贝多芬横幅》《茱迪斯》同属美景宫收藏的金色组画。
+
+
+  在“人物与自我”的线索里，《吻》把爱情画成仪式：不是瞬间的激情，而是被金箔封存的永恒。它也是新艺术运动最为人熟知的图像之一。《吻》的原题即《吻》，与《贝多芬横幅》《茱迪斯》同属美景宫收藏的金色组画。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面，金箔）文献《吻》，作者或署名为古斯塔夫·克里姆特，年代著录为1907–1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1908 and attributed to the attributed maker, 吻 uses painting to address selected themes imagery
+  in the visual culture of Europe. Read it as part of Art Nouveau / Vienna Secession, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面，金箔）样本，年代著录为1907–1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 吻 (the attributed maker, 1908) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《吻》](https://paint20c.chenhua.net/paintings/1900s/klimt-the-kiss-1908-19170a76.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这张画先找金：金箔在光下有轻微的起伏，人物的边缘被金色吞没；再看图案：男人的几何纹与女人的有机纹形成对照，是克里姆特一贯的性别语言。脸只有女人可见，闭着眼，像沉睡。
 
 在“人物与自我”的线索里，《吻》把爱情画成仪式：不是瞬间的激情，而是被金箔封存的永恒。它也是新艺术运动最为人熟知的图像之一。《吻》的原题即《吻》，与《贝多芬横幅》《茱迪斯》同属美景宫收藏的金色组画。
+
+## English
+
+Dated around 1908 and attributed to the attributed maker, 吻 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Art Nouveau / Vienna Secession, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 吻 (the attributed maker, 1908) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

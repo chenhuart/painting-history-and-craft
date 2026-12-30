@@ -89,12 +89,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 油画
-note: |-
-  一幅巴洛克早期的巨幅油画：《弄臣卡拉巴萨斯肖像》，装框后高一九九.三厘米、宽一三三点.一厘米。记录署名迭戈·委拉斯开兹，年代标为约 1631 至 1632 年，现藏克利夫兰艺术博物馆，以 CC0 开放。
-  
+note: '一幅巴洛克早期的巨幅油画：《弄臣卡拉巴萨斯肖像》，装框后高一九九.三厘米、宽一三三点.一厘米。记录署名迭戈·委拉斯开兹，年代标为约 1631 至 1632 年，现藏克利夫兰艺术博物馆，以 CC0 开放。
+
+
   卡拉巴萨斯是西班牙宫廷的弄臣，患有侏儒症与口吃，在腓力四世的宫廷里以智谏闻名。委拉斯开兹自 1623 年起成为宫廷画师，他画弄臣与侏臣的方式在艺术史上被反复讨论：人物被放在与国王肖像同等的高度上，背景是真实的厅堂而不是布景，目光直视观者——这在十七世纪的等级图像里并不寻常。近两米高的画幅说明这是一张被郑重处理的肖像，而不是一张宫廷笑剧的速写。
-  
-  看这幅肖像先量角度：画框下沿到视线的关系决定你仰视还是平视这幅像。委拉斯开兹常把人物画在与观者同等的高度——找一找这幅画的视线落在哪里，你就站在了宫廷的哪个位置。
+
+
+  看这幅肖像先量角度：画框下沿到视线的关系决定你仰视还是平视这幅像。委拉斯开兹常把人物画在与观者同等的高度——找一找这幅画的视线落在哪里，你就站在了宫廷的哪个位置。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《弄臣卡拉巴萨斯肖像》，作者或署名为迭戈·委拉斯开兹，年代著录为c. 1631–32。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Portrait of the Jester Calabazas (Diego Velázquez, c. 1632) is a oil painting work from Europe, placed within
+  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1631–32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Portrait of the Jester Calabazas (Diego Velázquez, 1632) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 ![《弄臣卡拉巴萨斯肖像》](https://pre19century.chenhua.net/paintings/1630s/velazquez-jester-calabazas-1632-99a069f4.jpg)
 
@@ -103,3 +111,9 @@ note: |-
 卡拉巴萨斯是西班牙宫廷的弄臣，患有侏儒症与口吃，在腓力四世的宫廷里以智谏闻名。委拉斯开兹自 1623 年起成为宫廷画师，他画弄臣与侏臣的方式在艺术史上被反复讨论：人物被放在与国王肖像同等的高度上，背景是真实的厅堂而不是布景，目光直视观者——这在十七世纪的等级图像里并不寻常。近两米高的画幅说明这是一张被郑重处理的肖像，而不是一张宫廷笑剧的速写。
 
 看这幅肖像先量角度：画框下沿到视线的关系决定你仰视还是平视这幅像。委拉斯开兹常把人物画在与观者同等的高度——找一找这幅画的视线落在哪里，你就站在了宫廷的哪个位置。
+
+## English
+
+Portrait of the Jester Calabazas (Diego Velázquez, c. 1632) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Portrait of the Jester Calabazas (Diego Velázquez, 1632) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

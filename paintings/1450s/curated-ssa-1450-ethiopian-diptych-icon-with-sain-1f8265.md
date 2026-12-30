@@ -60,40 +60,28 @@ image_alt_zh: 《Ethiopian - Diptych Icon with Saint George, and Mary and the In
 image_alt_en: Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open (Anonymous
   ( Ethiopia ) Unknown author, 1450)
 image_credit: 维基共享资源，Public domain；原作：Anonymous ( Ethiopia ) Unknown author；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: Anonymous ( Ethiopia ) Unknown author; file page checked
-  2026-12-29'
+image_credit_en: 'Wikimedia Commons, Public domain; maker: Anonymous ( Ethiopia ) Unknown author; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters
-  3616 - Open.jpg；Public domain；数字复制件。
-description_zh: 《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open》是撒哈拉以南非洲的一件圣像作品，来源页著录创作年代约为1450年，作者为Anonymous
-  ( Ethiopia ) Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: This is an extremely well-preserved early example of a diptych (two-panel) icon designed for personal
-  use. The small size of the piece and its brightly painted interior would have enhanced the owner's sense of personal
-  connection to the sacred figures depicted. St. George was often paired with Mary in objects of this type because
-  he, more than any other saint, was considered her special messenger.
-note: '《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open》是撒哈拉以南非洲的一件圣像作品，来源页著录创作年代约为1450年，作者为Anonymous
-  ( Ethiopia ) Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。圣像作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的圣像样本，用于完成区域配额并扩展该地区在1450年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入撒哈拉以南非洲的圣像样本，用于完成区域配额并扩展该地区在1450年前后图像脉络中的覆盖。
-purpose_en: Adds a icon painting sample from Sub-Saharan Africa to complete the regional quota and broaden coverage
-  around 1450.
-why_here_zh: 《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open》（Anonymous
-  ( Ethiopia ) Unknown author，约1450年）补入撒哈拉以南非洲序列，以圣像题材扩展该区域在1450年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open (Anonymous
-  ( Ethiopia ) Unknown author, c. 1450) joins the Sub-Saharan Africa sequence as a icon painting, broadening the
-  region's coverage around 1450 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+provenance_note: 维基共享资源文件页：File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616
+  - Open.jpg；Public domain；数字复制件。
+description_zh: 《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 》由Anonymous ( Ethiopia
+  ) Unknown author创作于约1450年，出自撒哈拉以南非洲的图像传统，以圣像呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意圣像在表面留下的质感与痕迹，并将它放回撒哈拉以南非洲传统绘画的脉络中理解。
+description_en: 'Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616  by Anonymous (
+  Ethiopia ) Unknown author (c. 1450) is a Icon painting work in the Traditional painting of Sub-Saharan Africa tradition
+  of Sub-Saharan Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+note: 《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 》由Anonymous ( Ethiopia )
+  Unknown author创作于约1450年，出自撒哈拉以南非洲的图像传统，以圣像呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意圣像在表面留下的质感与痕迹，并将它放回撒哈拉以南非洲传统绘画的脉络中理解。
+purpose_zh: 为撒哈拉以南非洲序列补充一件圣像样本，扩展该地区在1450年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Icon painting sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1450
+  and supporting comparison with related works.
+why_here_zh: 《Ethiopian - Diptych Icon with Saint George, and Mary and the》（Anonymous ( Ethiopia ) Unknown，约1450年）纳入撒哈拉以南非洲图像序列，作为圣像与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Sub-Saharan Africa sequence, Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ
+  - Wal (Anonymous ( Ethiopia ) Unknown author, 1450) serves as a Icon painting example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -137,18 +125,17 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 'Walters Art Museum  :        Home page         Info about artwork'
-  description: This is an extremely well-preserved early example of a diptych (two-panel) icon designed for personal
-    use. The small size of the piece and its brightly painted interior would have enhanced the owner's sense of
-    personal connection to the sacred figures depicted. St. George was often paired with Mary in objects of this
-    type because he, more than any other saint, was considered her special messenger.
+  description: This is an extremely well-preserved early example of a diptych (two-panel) icon designed for personal use.
+    The small size of the piece and its brightly painted interior would have enhanced the owner's sense of personal connection
+    to the sacred figures depicted. St. George was often paired with Mary in objects of this type because he, more than any
+    other saint, was considered her special messenger.
   date_original: '1450'
   source_ref: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open.jpg
-  file_or_record: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616
-    - Open.jpg
+  file_or_record: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open.jpg
 evidence:
-  claim: 'Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open (1450),
-    Anonymous ( Ethiopia ) Unknown author; Source collection (see Wikimedia Commons file page); source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open (1450), Anonymous
+    ( Ethiopia ) Unknown author; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ethiopian_-_Diptych_Icon_with_Saint_George,_and_Mary_and_the_Infant_Christ_-_Walters_3616_-_Open.jpg
@@ -170,19 +157,19 @@ audit:
 
 ![《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open》](https://pre19century.chenhua.net/paintings/1450s/curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265-ba5b264c.jpg)
 
-《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open》是撒哈拉以南非洲的一件圣像作品，来源页著录创作年代约为1450年，作者为Anonymous ( Ethiopia ) Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 》由Anonymous ( Ethiopia ) Unknown author创作于约1450年，出自撒哈拉以南非洲的图像传统，以圣像呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意圣像在表面留下的质感与痕迹，并将它放回撒哈拉以南非洲传统绘画的脉络中理解。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。圣像作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的圣像样本，用于完成区域配额并扩展该地区在1450年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的圣像样本，用于扩展该地区在1450年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Open](https://pre19century.chenhua.net/paintings/1450s/curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265-ba5b264c.jpg)
 
-This is an extremely well-preserved early example of a diptych (two-panel) icon designed for personal use. The small size of the piece and its brightly painted interior would have enhanced the owner's sense of personal connection to the sacred figures depicted. St. George was often paired with Mary in objects of this type because he, more than any other saint, was considered her special messenger.
+Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616  by Anonymous ( Ethiopia ) Unknown author (c. 1450) is a Icon painting work in the Traditional painting of Sub-Saharan Africa tradition of Sub-Saharan Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Icon painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

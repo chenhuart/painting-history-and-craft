@@ -57,42 +57,31 @@ image_original_sha256: 0a4c59d2f131b177b5f11445c24a18d9254b67c6a394a422429a71ba7
 image_processing: long-edge-1600-q82
 image_alt_zh: 《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century》（Muhammad
   Qasim，1650）
-image_alt_en: “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century
-  (Muhammad Qasim, 1650)
+image_alt_en: “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century (Muhammad
+  Qasim, 1650)
 image_credit: 维基共享资源，Public domain；原作：Muhammad Qasim；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Muhammad Qasim; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half
-  of 17th century.jpg；Public domain；数字复制件。
-description_zh: 《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century》是西亚·北非的一件细密画作品，来源页著录创作年代约为1650年，作者为Muhammad
-  Qasim。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: A SUFI DERVISH SIGNED MUHAMMAD QASIM, SAFAVID MASHHAD OR ISFAHAN, FIRST HALF 17TH CENTURY Ink and
-  wash on paper, signed Muhammad Qasim along the lower edge of the painting, set within gold and polychrome rules
-  and a narrow yellow gold-illuminated border, the green margins decorated with gold floral pattern, gold and polychrome
-  outer rules, plain card outer margin, the verso plain, mounted, framed
-note: '《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century》是西亚·北非的一件细密画作品，来源页著录创作年代约为1650年，作者为Muhammad
-  Qasim。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1650年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1650年前后图像脉络中的覆盖。
-purpose_en: Adds a miniature painting sample from West Asia and North Africa to complete the regional quota and
-  broaden coverage around 1650.
-why_here_zh: 《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century》（Muhammad
-  Qasim，约1650年）补入西亚·北非序列，以细密画题材扩展该区域在1650年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century (Muhammad
-  Qasim, c. 1650) joins the West Asia and North Africa sequence as a miniature painting, broadening the region's
-  coverage around 1650 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+provenance_note: 维基共享资源文件页：File:“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th
+  century.jpg；Public domain；数字复制件。
+description_zh: 在西亚·北非的西亚·北非传统绘画脉络里，《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of
+  17th 》（Muhammad Qasim，约1650年）是一件以细密画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，细密画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: 'Created around 1650 by Muhammad Qasim, “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan,
+  First half of 17th  belongs to the visual tradition of West Asia and North Africa and is rendered in Miniature painting.
+  It can be read as a selected themes image within Traditional painting of West Asia and North Africa: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+note: 在西亚·北非的西亚·北非传统绘画脉络里，《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th 》（Muhammad
+  Qasim，约1650年）是一件以细密画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，细密画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在1650年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
+  around 1650 and supporting comparison with related works.
+why_here_zh: 《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad o》（Muhammad Qasim，约1650年）纳入西亚·北非图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the West Asia and North Africa sequence, “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan,
+  First hal (Muhammad Qasim, 1650) serves as a Miniature painting example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -135,18 +124,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Christies
-  description: A SUFI DERVISH SIGNED MUHAMMAD QASIM, SAFAVID MASHHAD OR ISFAHAN, FIRST HALF 17TH CENTURY Ink and
-    wash on paper, signed Muhammad Qasim along the lower edge of the painting, set within gold and polychrome rules
-    and a narrow yellow gold-illuminated border, the green margins decorated with gold floral pattern, gold and
-    polychrome outer rules, plain card outer margin, the verso plain, mounted, framed
+  description: A SUFI DERVISH SIGNED MUHAMMAD QASIM, SAFAVID MASHHAD OR ISFAHAN, FIRST HALF 17TH CENTURY Ink and wash on paper,
+    signed Muhammad Qasim along the lower edge of the painting, set within gold and polychrome rules and a narrow yellow gold-illuminated
+    border, the green margins decorated with gold floral pattern, gold and polychrome outer rules, plain card outer margin,
+    the verso plain, mounted, framed
   date_original: '1650'
   source_ref: File:“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century.jpg
-  file_or_record: File:“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th
-    century.jpg
+  file_or_record: File:“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century.jpg
 evidence:
-  claim: '“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century (1650),
-    Muhammad Qasim; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and
-    license metadata.'
+  claim: '“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century (1650), Muhammad
+    Qasim; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:%E2%80%9CA_Sufi_Dervish%E2%80%9D_signed_by_Muhammad_Qasim,_Safavid_mashhad_or_isfahan,_First_half_of_17th_century.jpg
@@ -168,19 +155,19 @@ audit:
 
 ![《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century》](https://pre19century.chenhua.net/paintings/1650s/curated-wana-1650-a-sufi-dervish-signed-by-muhamma-646a04-5c543e09.jpg)
 
-《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century》是西亚·北非的一件细密画作品，来源页著录创作年代约为1650年，作者为Muhammad Qasim。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+在西亚·北非的西亚·北非传统绘画脉络里，《“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th 》（Muhammad Qasim，约1650年）是一件以细密画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，细密画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1650年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于扩展该地区在1650年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![“A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century](https://pre19century.chenhua.net/paintings/1650s/curated-wana-1650-a-sufi-dervish-signed-by-muhamma-646a04-5c543e09.jpg)
 
-A SUFI DERVISH SIGNED MUHAMMAD QASIM, SAFAVID MASHHAD OR ISFAHAN, FIRST HALF 17TH CENTURY Ink and wash on paper, signed Muhammad Qasim along the lower edge of the painting, set within gold and polychrome rules and a narrow yellow gold-illuminated border, the green margins decorated with gold floral pattern, gold and polychrome outer rules, plain card outer margin, the verso plain, mounted, framed
+Created around 1650 by Muhammad Qasim, “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th  belongs to the visual tradition of West Asia and North Africa and is rendered in Miniature painting. It can be read as a selected themes image within Traditional painting of West Asia and North Africa: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

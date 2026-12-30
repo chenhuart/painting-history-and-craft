@@ -87,12 +87,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
-note: |-
-  一幅约1780年的油画：一位头戴头巾的年轻女子以肩像入画，面部转向观者。记录署名雅克-路易·大卫——法国新古典主义的奠基者——现藏克利夫兰艺术博物馆，画框尺寸76×66厘米，以CC0 1.0开放。源站著录未附画面描述，此条依记录字段与题材通例写成档案卡正文，不虚构细节。
-  
+note: '一幅约1780年的油画：一位头戴头巾的年轻女子以肩像入画，面部转向观者。记录署名雅克-路易·大卫——法国新古典主义的奠基者——现藏克利夫兰艺术博物馆，画框尺寸76×66厘米，以CC0 1.0开放。源站著录未附画面描述，此条依记录字段与题材通例写成档案卡正文，不虚构细节。
+
+
   十八世纪后期的法国画坛，肖像与「理想头饰」的习作并存：头巾在彼时的欧洲是异国情调的符号，常见以「土耳其风」为题材的肖像与练笔。大卫以素描般的清晰轮廓与柔和的肤色过渡著称，这幅女子像正属他早年的肖像一脉——不讲故事，只经营一张脸与一块布的光影。
-  
-  看这幅画先别找背景：留意头巾的褶皱如何以几笔大色面概括，而面部边缘为何收得那样干净——新古典主义对轮廓的克制，在这类小幅肖像里最见功夫。
+
+
+  看这幅画先别找背景：留意头巾的褶皱如何以几笔大色面概括，而面部边缘为何收得那样干净——新古典主义对轮廓的克制，在这类小幅肖像里最见功夫。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《戴头巾的年轻女子》，作者或署名为雅克-路易·大卫，年代著录为c. 1780。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Young Woman with a Turban (the attributed maker, c. 1780) is a oil painting work from Europe, placed within
+  Neoclassicism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为c. 1780，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Young Woman with a Turban (the attributed maker, 1780) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 ![《戴头巾的年轻女子》](https://pre19century.chenhua.net/paintings/1780s/david-young-woman-turban-1780-c183fbf8.jpg)
 
@@ -101,3 +109,9 @@ note: |-
 十八世纪后期的法国画坛，肖像与「理想头饰」的习作并存：头巾在彼时的欧洲是异国情调的符号，常见以「土耳其风」为题材的肖像与练笔。大卫以素描般的清晰轮廓与柔和的肤色过渡著称，这幅女子像正属他早年的肖像一脉——不讲故事，只经营一张脸与一块布的光影。
 
 看这幅画先别找背景：留意头巾的褶皱如何以几笔大色面概括，而面部边缘为何收得那样干净——新古典主义对轮廓的克制，在这类小幅肖像里最见功夫。
+
+## English
+
+Young Woman with a Turban (the attributed maker, c. 1780) is a oil painting work from Europe, placed within Neoclassicism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Young Woman with a Turban (the attributed maker, 1780) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

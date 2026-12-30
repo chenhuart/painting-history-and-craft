@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 湿壁画（蛋彩与油）
 title_en: The Last Supper
-note: |-
-  一幅约 1495–1498 年的巨幅湿壁画：《最后的晚餐》，画心 460×880 厘米——近九米长、四米六高的墙面，是米兰恩宠圣母教堂食堂北墙的整幅绘制。记录署名达·芬奇，现藏原址，公有领域开放。
-  
+note: '一幅约 1495–1498 年的巨幅湿壁画：《最后的晚餐》，画心 460×880 厘米——近九米长、四米六高的墙面，是米兰恩宠圣母教堂食堂北墙的整幅绘制。记录署名达·芬奇，现藏原址，公有领域开放。
+
+
   画面取题于耶稣晚餐预告卖与受难的一刻：十三人沿长桌展开，基督居中，两组门徒分列左右，形成一个向透视消失点收拢的空间；「有一人要卖我」一句话让每个人的手与肩各自炸开一组波澜。达·芬奇在此废弃壁画传统的湿灰泥快干法，改用实验性颜料层，因此作品在他身后迅速剥落，后世历经多次修复——今天的画面是修复史的一部分。
-  
-  这是文艺复兴盛期最具决定性的壁画之一。看这幅画先退到门口：全画的比例要在远处才成立；再看犹大与基督同侧的那一组手——手势的呼应就是叙事的线索。
+
+
+  这是文艺复兴盛期最具决定性的壁画之一。看这幅画先退到门口：全画的比例要在远处才成立；再看犹大与基督同侧的那一组手——手势的呼应就是叙事的线索。'
+description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《最后的晚餐》，作者或署名为列奥纳多·达·芬奇，年代著录为约1495–1498。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Last Supper by the attributed maker (c. 1495) is a fresco work in the High Renaissance tradition of Europe.
+  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
+  how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为约1495–1498，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Last Supper (the attributed maker, 1495) serves as a fresco example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《最后的晚餐》](https://pre19century.chenhua.net/paintings/1490s/leonardo-last-supper-1495-caeeb6f8.jpg)
@@ -102,3 +110,9 @@ note: |-
 画面取题于耶稣晚餐预告卖与受难的一刻：十三人沿长桌展开，基督居中，两组门徒分列左右，形成一个向透视消失点收拢的空间；「有一人要卖我」一句话让每个人的手与肩各自炸开一组波澜。达·芬奇在此废弃壁画传统的湿灰泥快干法，改用实验性颜料层，因此作品在他身后迅速剥落，后世历经多次修复——今天的画面是修复史的一部分。
 
 这是文艺复兴盛期最具决定性的壁画之一。看这幅画先退到门口：全画的比例要在远处才成立；再看犹大与基督同侧的那一组手——手势的呼应就是叙事的线索。
+
+## English
+
+The Last Supper by the attributed maker (c. 1495) is a fresco work in the High Renaissance tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, The Last Supper (the attributed maker, 1495) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.

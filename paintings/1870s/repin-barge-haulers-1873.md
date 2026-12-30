@@ -7,7 +7,7 @@ review_status: clean
 title: 《伏尔加河上的纤夫》
 image_alt_zh: 《伏尔加河上的纤夫》
 year: 1873
-date_label: "1870–1873"
+date_label: 1870–1873
 era: 19世纪
 kind: 尘世
 theme: 人间
@@ -77,12 +77,20 @@ image_original_sha256: 3a6fb53adaf7f06ba72bdd1ee617a766d0be8922b2c9678df4896f652
 image_processing: long-edge-1600-q82
 title_original: File:Ilya Repin - Barge Haulers on the Volga - Google Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1870–1873年的布面油画：《伏尔加河上的纤夫》——十余名纤夫在河岸拉船，队列排成斜线，最前的领纤者与最后的少年各占一角。记录署名伊利亚·列宾（1844–1930）——俄罗斯现实主义画家、巡回展览画派核心——现藏圣彼得堡俄罗斯博物馆，画幅131.5×281厘米，公有领域。
-  
+note: '一幅1870–1873年的布面油画：《伏尔加河上的纤夫》——十余名纤夫在河岸拉船，队列排成斜线，最前的领纤者与最后的少年各占一角。记录署名伊利亚·列宾（1844–1930）——俄罗斯现实主义画家、巡回展览画派核心——现藏圣彼得堡俄罗斯博物馆，画幅131.5×281厘米，公有领域。
+
+
   列宾曾亲赴伏尔加河观察纤夫，1870–1873年画成此幅：人物排成斜线，领纤者与少年构成始与终的叙事；近三米的尺幅让农民劳动被画成纪念碑式的行列。此画在巡回展览协会展出后，真实与形式兼得的评语不胫而走，成为俄罗斯现实主义社会题材的标杆。
-  
-  看这幅画先数那十一张脸：领头的长者在前，少年押尾——队列的斜线把视线拉进纵深；再看河岸的空旷，除了石头什么也没有，风景的贫瘠与劳作的尊严同框。
+
+
+  看这幅画先数那十一张脸：领头的长者在前，少年押尾——队列的斜线把视线拉进纵深；再看河岸的空旷，除了石头什么也没有，风景的贫瘠与劳作的尊严同框。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《伏尔加河上的纤夫》，作者或署名为伊利亚·列宾，年代著录为1870–1873。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '伏尔加河上的纤夫 by the attributed maker (c. 1873) is a painting work in the Realism tradition of Europe. The image
+  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
+  source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1870–1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 伏尔加河上的纤夫 (the attributed maker, 1873) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《伏尔加河上的纤夫》](https://paint19c.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg)
@@ -92,3 +100,9 @@ note: |-
 列宾曾亲赴伏尔加河观察纤夫，1870–1873年画成此幅：人物排成斜线，领纤者与少年构成始与终的叙事；近三米的尺幅让农民劳动被画成纪念碑式的行列。此画在巡回展览协会展出后，真实与形式兼得的评语不胫而走，成为俄罗斯现实主义社会题材的标杆。
 
 看这幅画先数那十一张脸：领头的长者在前，少年押尾——队列的斜线把视线拉进纵深；再看河岸的空旷，除了石头什么也没有，风景的贫瘠与劳作的尊严同框。
+
+## English
+
+伏尔加河上的纤夫 by the attributed maker (c. 1873) is a painting work in the Realism tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 伏尔加河上的纤夫 (the attributed maker, 1873) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

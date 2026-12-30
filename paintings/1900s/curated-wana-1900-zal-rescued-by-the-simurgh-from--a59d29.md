@@ -6,8 +6,7 @@ type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）�
 review_status: clean
 title: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century》
 title_en: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century
-title_original: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th
-  century
+title_original: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1900
 date_label: '1900'
@@ -56,42 +55,30 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c7a1bc6188e4a08770aad52878fb9c4d5fd8f87448a09b869ec6474e356cedcb
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th
-  century》（Christies.com，1900）
-image_alt_en: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century
-  (Christies.com, 1900)
+image_alt_zh: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century》（Christies.com，1900）
+image_alt_en: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century (Christies.com,
+  1900)
 image_credit: 维基共享资源，Public domain；原作：Christies.com；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Christies.com; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran,
-  second half 16th century.jpg；Public domain；数字复制件。
-description_zh: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th
-  century》是西亚·北非的一件细密画作品，来源页著录创作年代约为1900年，作者为Christies.com。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: THREE ILLUSTRATIONS FROM A SHAHNAMA OF FIRDAWSI SAFAVID ISFAHAN, IRAN, SECOND HALF 16TH CENTURY
-  The paintings include Zal rescued by the Simurgh, Rustam slaying the White Div, and the Fire Ordeal of Siyawush,
-  opaque pigments heightened with gold on paper, each with four columns of black nasta'liq above and below, set
-  within gold and polychrome rules, the reverse with 25ll. of black nasta'liq set w
-note: '《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century》是西亚·北非的一件细密画作品，来源页著录创作年代约为1900年，作者为Christies.com。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a miniature painting sample from West Asia and North Africa to complete the regional quota and
-  broaden coverage around 1900.
-why_here_zh: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century》（Christies.com，约1900年）补入西亚·北非序列，以细密画题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century
-  (Christies.com, c. 1900) joins the West Asia and North Africa sequence as a miniature painting, broadening the
-  region's coverage around 1900 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+provenance_note: 维基共享资源文件页：File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half
+  16th century.jpg；Public domain；数字复制件。
+description_zh: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second hal》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为Christies.com，年代约1900年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+description_en: 'Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second hal by Christies.com
+  (c. 1900) is a Miniature painting work in the Traditional painting of West Asia and North Africa tradition of West Asia
+  and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+note: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second hal》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为Christies.com，年代约1900年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
+  around 1900 and supporting comparison with related works.
+why_here_zh: 《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Saf》（Christies.com，约1900年）纳入西亚·北非图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the West Asia and North Africa sequence, Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid
+  Isfahan, Iran,  (Christies.com, 1900) serves as a Miniature painting example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -134,22 +121,18 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.christies.com/lot/lot-6419629?ldp_breadcrumb=back&amp;intObjectID=6419629&amp;from=salessummary&amp;lid=1
-  description: THREE ILLUSTRATIONS FROM A SHAHNAMA OF FIRDAWSI SAFAVID ISFAHAN, IRAN, SECOND HALF 16TH CENTURY The
-    paintings include Zal rescued by the Simurgh, Rustam slaying the White Div, and the Fire Ordeal of Siyawush,
-    opaque pigments heightened with gold on paper, each with four columns of black nasta'liq above and below, set
-    within gold and polychrome rules, the reverse with 25ll. of black nasta'liq set w
+  description: THREE ILLUSTRATIONS FROM A SHAHNAMA OF FIRDAWSI SAFAVID ISFAHAN, IRAN, SECOND HALF 16TH CENTURY The paintings
+    include Zal rescued by the Simurgh, Rustam slaying the White Div, and the Fire Ordeal of Siyawush, opaque pigments heightened
+    with gold on paper, each with four columns of black nasta'liq above and below, set within gold and polychrome rules, the
+    reverse with 25ll. of black nasta'liq set w
   date_original: '1900'
-  source_ref: File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th
-    century.jpg
-  file_or_record: File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half
-    16th century.jpg
+  source_ref: File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century.jpg
+  file_or_record: File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century.jpg
 evidence:
-  claim: 'Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century
-    (1900), Christies.com; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
-    and license metadata.'
+  claim: 'Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century (1900),
+    Christies.com; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th
-    century.jpg
+  catalog_id: File:Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Zal_rescued_by_the_Simurgh,_from_a_Shahnama_of_Firdawsi,_Safavid_Isfahan,_Iran,_second_half_16th_century.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -169,19 +152,19 @@ audit:
 
 ![《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century》](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-zal-rescued-by-the-simurgh-from--a59d29-52d3ae1d.jpg)
 
-《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century》是西亚·北非的一件细密画作品，来源页著录创作年代约为1900年，作者为Christies.com。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second hal》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为Christies.com，年代约1900年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入西亚·北非的细密画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second half 16th century](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-zal-rescued-by-the-simurgh-from--a59d29-52d3ae1d.jpg)
 
-THREE ILLUSTRATIONS FROM A SHAHNAMA OF FIRDAWSI SAFAVID ISFAHAN, IRAN, SECOND HALF 16TH CENTURY The paintings include Zal rescued by the Simurgh, Rustam slaying the White Div, and the Fire Ordeal of Siyawush, opaque pigments heightened with gold on paper, each with four columns of black nasta'liq above and below, set within gold and polychrome rules, the reverse with 25ll. of black nasta'liq set w
+Zal rescued by the Simurgh, from a Shahnama of Firdawsi, Safavid Isfahan, Iran, second hal by Christies.com (c. 1900) is a Miniature painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

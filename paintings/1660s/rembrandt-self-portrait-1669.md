@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: Self-Portrait with Two Circles
-note: |-
-  一幅巴洛克晚期的圆形油画自画像：《双圆自画像》，一一四点.三×九十四厘米，两个同心圆叠加的构图。这是伦勃朗约 1665 至 1669 年的作品，现藏伦敦肯伍德府，属公有领域。
-  
+note: '一幅巴洛克晚期的圆形油画自画像：《双圆自画像》，一一四点.三×九十四厘米，两个同心圆叠加的构图。这是伦勃朗约 1665 至 1669 年的作品，现藏伦敦肯伍德府，属公有领域。
+
+
   「双圆」之名指向它的形制：外层是一个大的圆形框架式构图，内层是肖像的圆面，两个圆在同一块画面上叠加，像一扇被画出来的窗。伦勃朗一生留下数十幅自画像，从二十岁到六十多岁几乎不间断；晚年的自画像里笔触变得极厚，颜料堆出面部与衣料的重量，颜色沉入棕金。这幅约完成于他去世前后的作品，因此既是肖像，也是一生技法的总结——圆形的限制反而让注意力无处可逃。
-  
-  看这幅双圆像先做一件事：分别看两个圆的边缘。外圆是画框、内圆是脸——两层圆之间的那一圈暗色，是伦勃朗留给观者的呼吸位。
+
+
+  看这幅双圆像先做一件事：分别看两个圆的边缘。外圆是画框、内圆是脸——两层圆之间的那一圈暗色，是伦勃朗留给观者的呼吸位。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《双圆自画像》，作者或署名为伦勃朗，年代著录为约1665–1669。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Self-Portrait with Two Circles by the attributed maker (c. 1669) is a oil painting work in the Baroque tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1665–1669，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Self-Portrait with Two Circles (the attributed maker, 1669) serves as a oil painting
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《双圆自画像》](https://pre19century.chenhua.net/paintings/1660s/rembrandt-self-portrait-1669-83b19577.jpg)
@@ -102,3 +110,9 @@ note: |-
 「双圆」之名指向它的形制：外层是一个大的圆形框架式构图，内层是肖像的圆面，两个圆在同一块画面上叠加，像一扇被画出来的窗。伦勃朗一生留下数十幅自画像，从二十岁到六十多岁几乎不间断；晚年的自画像里笔触变得极厚，颜料堆出面部与衣料的重量，颜色沉入棕金。这幅约完成于他去世前后的作品，因此既是肖像，也是一生技法的总结——圆形的限制反而让注意力无处可逃。
 
 看这幅双圆像先做一件事：分别看两个圆的边缘。外圆是画框、内圆是脸——两层圆之间的那一圈暗色，是伦勃朗留给观者的呼吸位。
+
+## English
+
+Self-Portrait with Two Circles by the attributed maker (c. 1669) is a oil painting work in the Baroque tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Self-Portrait with Two Circles (the attributed maker, 1669) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

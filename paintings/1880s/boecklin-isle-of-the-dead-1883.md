@@ -77,12 +77,20 @@ image_original_sha256: 0e91fe1962c3a9a6b2bf0da5ca11379e46dab491f46105dd99981a87e
 image_processing: long-edge-1600-q82
 title_original: File:Arnold Böcklin - The Isle of the Dead - WGA3029.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1883年的布面油画：《死之岛》——一座岩岛耸立在静止的海面上，白衣船夫撑船靠岸，岛上是深色柏树与白色墓室。记录署名阿诺德·勃克林（1827–1901）——瑞士象征主义画家，此题曾反复描绘——现藏柏林老国家美术馆，画幅80×150厘米，公有领域。
-  
+note: '一幅1883年的布面油画：《死之岛》——一座岩岛耸立在静止的海面上，白衣船夫撑船靠岸，岛上是深色柏树与白色墓室。记录署名阿诺德·勃克林（1827–1901）——瑞士象征主义画家，此题曾反复描绘——现藏柏林老国家美术馆，画幅80×150厘米，公有领域。
+
+
   《死之岛》的构图取船夫引渡的古典母题：岩岛如石棺，柏树与墓室是死亡的符号，静止的海面是冥河在现代的变体。勃克林一生画过多个版本，1883年这一幅是最著名的一个，象征主义的气氛与音乐性在此达到顶点；据说勃克林自己说过，这幅画应该挂在病房的墙上——死亡被画得如此安静，恰恰因为它被画得像音乐。
-  
-  看这幅画先找那个白衣人：船夫的白衣与岛上的白墙呼应，是全画仅有的两个生者颜色；再听寂静——海面无风，没有水手的号子，死亡被画得很安静，安静得像一首慢板。
+
+
+  看这幅画先找那个白衣人：船夫的白衣与岛上的白墙呼应，是全画仅有的两个生者颜色；再听寂静——海面无风，没有水手的号子，死亡被画得很安静，安静得像一首慢板。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《死之岛》，作者或署名为阿诺德·勃克林，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1883 and attributed to the attributed maker, 死之岛 uses painting to address landscape imagery in
+  the visual culture of Europe. Read it as part of Symbolism, comparing its composition and surface with related works from
+  the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 死之岛 (the attributed maker, 1883) serves as a painting example of landscape imagery and
+  a point of comparison with related works from the same region and across regions.
 ---
 
 ![《死之岛》](https://paint19c.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg)
@@ -92,3 +100,9 @@ note: |-
 《死之岛》的构图取船夫引渡的古典母题：岩岛如石棺，柏树与墓室是死亡的符号，静止的海面是冥河在现代的变体。勃克林一生画过多个版本，1883年这一幅是最著名的一个，象征主义的气氛与音乐性在此达到顶点；据说勃克林自己说过，这幅画应该挂在病房的墙上——死亡被画得如此安静，恰恰因为它被画得像音乐。
 
 看这幅画先找那个白衣人：船夫的白衣与岛上的白墙呼应，是全画仅有的两个生者颜色；再听寂静——海面无风，没有水手的号子，死亡被画得很安静，安静得像一首慢板。
+
+## English
+
+Dated around 1883 and attributed to the attributed maker, 死之岛 uses painting to address landscape imagery in the visual culture of Europe. Read it as part of Symbolism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 死之岛 (the attributed maker, 1883) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

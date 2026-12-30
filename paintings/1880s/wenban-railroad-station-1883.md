@@ -95,14 +95,23 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  一幅 1883 年的蚀刻版画，题为《火车站》，作者是北美艺术家西昂·朗利·温班，归入现实主义一路，现藏克利夫兰艺术博物馆，由 George P. Bradley 捐赠，以 CC0 开放。画面记录火车站内部：蒸汽、行李、等待的人和建筑结构共同构成工业时代的入口。
-  
+note: '一幅 1883 年的蚀刻版画，题为《火车站》，作者是北美艺术家西昂·朗利·温班，归入现实主义一路，现藏克利夫兰艺术博物馆，由 George P. Bradley 捐赠，以 CC0 开放。画面记录火车站内部：蒸汽、行李、等待的人和建筑结构共同构成工业时代的入口。
+
+
   温班的版画多与铁路题材相关：站台、屋顶与人群，让“出发”变成可被反复观看的城市空间。在“城市与日常”的铁路线索里，这张画属于最早一批把车站当作独立题材的作品。
-  
+
+
   看这幅画先找蒸汽：站房大空间里光从屋顶与门窗进来，被雾气软化，人群变成深浅不一的团块。再看结构线：屋架、柱子和天桥用直线压住画面，让动与静各得其所。蚀刻的线在纸面上留下均匀的墨色，越密越深。
-  
-  车站是 19 世纪下半叶新技术的门户，也是身份交错的公共空间：旅客、搬运工、送行的人在同一屋顶下。温班没有画任何一场具体的出发，他画的是“出发”这件事本身。
+
+
+  车站是 19 世纪下半叶新技术的门户，也是身份交错的公共空间：旅客、搬运工、送行的人在同一屋顶下。温班没有画任何一场具体的出发，他画的是“出发”这件事本身。'
+description_zh: 本页是一件收录于北美图像序列的蚀刻版画文献《火车站》，作者或署名为西昂·朗利·温班，年代著录为1883。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Railroad Station by Sion Longley Wenban (c. 1883) is a etching work in the regional visual tradition tradition
+  of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件蚀刻版画样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Railroad Station (Sion Longley Wenban, 1883) serves as a etching example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -117,3 +126,9 @@ note: |-
 看这幅画先找蒸汽：站房大空间里光从屋顶与门窗进来，被雾气软化，人群变成深浅不一的团块。再看结构线：屋架、柱子和天桥用直线压住画面，让动与静各得其所。蚀刻的线在纸面上留下均匀的墨色，越密越深。
 
 车站是 19 世纪下半叶新技术的门户，也是身份交错的公共空间：旅客、搬运工、送行的人在同一屋顶下。温班没有画任何一场具体的出发，他画的是“出发”这件事本身。
+
+## English
+
+Railroad Station by Sion Longley Wenban (c. 1883) is a etching work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Railroad Station (Sion Longley Wenban, 1883) serves as a etching example of selected themes imagery and a point of comparison with related works from the same region and across regions.

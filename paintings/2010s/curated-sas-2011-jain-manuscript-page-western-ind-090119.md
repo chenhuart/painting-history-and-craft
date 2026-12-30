@@ -64,25 +64,19 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA.jpg；CC0；数字复制件。
-description_zh: 《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》是南亚的一件手抄本作品，来源页著录创作年代约为2011年，作者为Hiart。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Jain manuscript page, western India, c. 1500-1600, gouache on paper, Honolulu Academy of Arts
-note: '《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》是南亚的一件手抄本作品，来源页著录创作年代约为2011年，作者为Hiart。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  南亚的图像历史跨越多种媒介、语言与政治共同体。手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的手抄本样本，用于完成区域配额并扩展该地区在2011年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的手抄本样本，用于完成区域配额并扩展该地区在2011年前后图像脉络中的覆盖。
-purpose_en: Adds a illuminated manuscript sample from South Asia to complete the regional quota and broaden coverage
-  around 2011.
-why_here_zh: 《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》（Hiart，约2011年）补入南亚序列，以手抄本题材扩展该区域在2011年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA (Hiart, c. 2011) joins the
-  South Asia sequence as a illuminated manuscript, broadening the region's coverage around 2011 and providing a
-  verifiable visual record for comparison with neighbouring and cross-regional entries.
+description_zh: 约2011年前后，Hiart以手抄本完成了《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》，这件作品被归入南亚的南亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+description_en: Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA (Hiart, c. 2011) is a Illuminated
+  manuscript work from South Asia, placed within Traditional painting of South Asia and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+note: 约2011年前后，Hiart以手抄本完成了《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》，这件作品被归入南亚的南亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+purpose_zh: 为南亚序列补充一件手抄本样本，扩展该地区在2011年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Illuminated manuscript sample to the South Asia sequence, broadening the region's visual record around
+  2011 and supporting comparison with related works.
+why_here_zh: 《Jain manuscript page, western India, c. 1500-1600, gouache o》（Hiart，约2011年）纳入南亚图像序列，作为手抄本与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the South Asia sequence, Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA (Hiart,
+  2011) serves as a Illuminated manuscript example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -130,8 +124,8 @@ license_snapshot:
   source_ref: File:Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA.jpg
   file_or_record: File:Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA.jpg
 evidence:
-  claim: 'Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA (2011), Hiart; Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA (2011), Hiart; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Jain_manuscript_page,_western_India,_c._1500-1600,_gouache_on_paper,_HAA.jpg
@@ -153,19 +147,19 @@ audit:
 
 ![《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》](https://paint21c.chenhua.net/paintings/2010s/curated-sas-2011-jain-manuscript-page-western-ind-090119-a032581b.jpg)
 
-《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》是南亚的一件手抄本作品，来源页著录创作年代约为2011年，作者为Hiart。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+约2011年前后，Hiart以手抄本完成了《Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA》，这件作品被归入南亚的南亚传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的手抄本样本，用于完成区域配额并扩展该地区在2011年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的手抄本样本，用于扩展该地区在2011年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA](https://paint21c.chenhua.net/paintings/2010s/curated-sas-2011-jain-manuscript-page-western-ind-090119-a032581b.jpg)
 
-Jain manuscript page, western India, c. 1500-1600, gouache on paper, Honolulu Academy of Arts
+Jain manuscript page, western India, c. 1500-1600, gouache on paper, HAA (Hiart, c. 2011) is a Illuminated manuscript work from South Asia, placed within Traditional painting of South Asia and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of South Asia spans many media, languages and political communities. Illuminated manuscript works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

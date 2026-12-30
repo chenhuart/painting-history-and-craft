@@ -51,8 +51,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:59'
   raw_license: Public domain
   credit: Giovanni Battista Castagneto
-  description: Port of Rio de Janeiro label QS:Len,"Port of Rio de Janeiro" label
-    QS:Lpt,"Porto do Rio de Janeiro" | Own work | 1884 date QS:P571,+1884-00-00T00:00:00Z/9
+  description: Port of Rio de Janeiro label QS:Len,"Port of Rio de Janeiro" label QS:Lpt,"Porto do Rio de Janeiro" | Own work
+    | 1884 date QS:P571,+1884-00-00T00:00:00Z/9
   date_original: '1884'
   source_ref: File:Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884.jpg
   file_or_record: File:Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884.jpg
@@ -85,12 +85,21 @@ image_original_sha256: 01be5fa05a46144bd18d8a4b8b6d47914c258db11b9b84faa221310a6
 image_processing: long-edge-1600-q82
 title_original: Giovanni Battista Castagneto - Porto d
 title_note: 按源站文件名/题名补全
-note: |-
-  一幅1884年的油画：《里约热内卢港》。记录署名 Giovanni Battista Castagneto（乔瓦尼·巴蒂斯塔·卡斯塔涅托）——在巴西活动的意大利裔画家，印象主义倾向——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
-  
+note: '一幅1884年的油画：《里约热内卢港》。记录署名 Giovanni Battista Castagneto（乔瓦尼·巴蒂斯塔·卡斯塔涅托）——在巴西活动的意大利裔画家，印象主义倾向——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
+
+
   卡斯塔涅托1884年在里约绘制里约港系列——港口风景是巴西学院与印象交汇地带的题材：水面的光、船只的活动与岸上的建筑被画成现代港口的图像记录；意大利技法与巴西地理的结合，让里约的海港既有学院的秩序，也有光色的松动。
-  
-  看这幅画先找水面与船只：倒影与帆影的层次决定空间的深度；再看远处的山——海湾与群山的里约是天然画框，山把港口抱在怀里，这个几何形状本身就是城市的名片；最后数一数岸上的建筑与船只——港口的繁忙与山的静止同框，一个城市的两面就这么齐了。
+
+
+  看这幅画先找水面与船只：倒影与帆影的层次决定空间的深度；再看远处的山——海湾与群山的里约是天然画框，山把港口抱在怀里，这个几何形状本身就是城市的名片；最后数一数岸上的建筑与船只——港口的繁忙与山的静止同框，一个城市的两面就这么齐了。'
+description_zh: 本页是一件收录于中南美图像序列的油画文献《里约港》，作者或署名为Giovanni Battista Castagneto，年代著录为1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1884 and attributed to Giovanni Battista Castagneto, Port of Rio de Janeiro uses oil painting
+  to address landscape imagery in the visual culture of transregional contexts. Read it as part of Impressionism, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中南美序列补充一件油画样本，年代著录为1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Port of Rio de Janeiro (Giovanni Battista Castagneto, 1884) serves as
+  a oil painting example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884](https://paint19c.chenhua.net/paintings/1880s/auto-e13d5cd2-01be5fa0.jpg)
@@ -100,3 +109,9 @@ note: |-
 卡斯塔涅托1884年在里约绘制里约港系列——港口风景是巴西学院与印象交汇地带的题材：水面的光、船只的活动与岸上的建筑被画成现代港口的图像记录；意大利技法与巴西地理的结合，让里约的海港既有学院的秩序，也有光色的松动。
 
 看这幅画先找水面与船只：倒影与帆影的层次决定空间的深度；再看远处的山——海湾与群山的里约是天然画框，山把港口抱在怀里，这个几何形状本身就是城市的名片；最后数一数岸上的建筑与船只——港口的繁忙与山的静止同框，一个城市的两面就这么齐了。
+
+## English
+
+Dated around 1884 and attributed to Giovanni Battista Castagneto, Port of Rio de Janeiro uses oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Impressionism, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Port of Rio de Janeiro (Giovanni Battista Castagneto, 1884) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

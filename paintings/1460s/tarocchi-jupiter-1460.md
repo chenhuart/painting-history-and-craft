@@ -25,7 +25,12 @@ themes_secondary: []
 why_included: 木星坐在双彩虹与杏仁形光环里，权力、天空与死亡同处一图。
 why_included_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46)'
 summary: 朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围地景躺倒的士兵提示行星之下的命运。
-summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named<em> Firmaments of the Universe</em>. This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn) and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything was originated. <br><br>Here, <em>Iupiter </em>(Jupiter) is personified as a full-length crowned male figure, turned to left. He is seated on a double rainbow and framed by a mandorla with an eagle at the top and a child at the bottom. Dead soldiers appear in the imaginary landscape surrounding Jupiter.
+summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named<em> Firmaments of the Universe</em>.
+  This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn)
+  and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything
+  was originated. <br><br>Here, <em>Iupiter </em>(Jupiter) is personified as a full-length crowned male figure, turned to
+  left. He is seated on a double rainbow and framed by a mandorla with an eagle at the top and a child at the bottom. Dead
+  soldiers appear in the imaginary landscape surrounding Jupiter.
 visual_motifs:
 - 铜版画
 - 太空
@@ -82,7 +87,8 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 5d70a7f68dfa74f6120b5ac27587b876e2a0626b3d744dc01fc11adf260ac3e4
 image_alt_zh: 《朱庇特（木星），天球系列第46号》，E 系列塔罗奇大师，before 1467
-image_alt_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46), Master of the E-Series Tarocchi, before 1467'
+image_alt_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46), Master of the E-Series Tarocchi, before
+  1467'
 evidence:
   catalog_id: 1924.432.46
 audit:
@@ -95,13 +101,26 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围地景躺倒的士兵提示行星之下的命运。
+note: '朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围地景躺倒的士兵提示行星之下的命运。
+
   在「山水与自然」的「太空」线索里，木星坐在双彩虹与杏仁形光环里，权力、天空与死亡同处一图。
+
   一幅 1467 年前的铜版画：《朱庇特（木星），天球系列第 46 号》。记录署名 E 系列塔罗奇大师（Master of the E Series），现藏克利夫兰艺术博物馆，经 Dudley P. Allen Fund 入藏，以 CC0 开放，尺寸依馆藏著录。
+
   「塔罗奇」是十五世纪意大利的纸牌，后世才与占卜挂钩；文艺复兴时期的塔罗奇是贵族纸牌游戏，牌面图像取自当时视觉文化的公共仓库。「E 系列塔罗奇大师」是以牌面风格命名（而非真名）的版画作坊，其「天球系列」把行星神祇与占星图像系统化——朱庇特（木星）对应扩张、权威与幸运。
+
   看这枚牌先看图像里的权威符号：朱庇特的权杖、鹰或公牛（他的象征动物）。铜版画的观看方式与细密画不同：线条的密度决定明暗，先看线条的走向，再看黑白的节奏。
-  补充：牌面以铜版排线刻出行星与神祇，双彩虹的弧线是画面最显眼的几何结构；观看时先找朱庇特的权杖，再看鹰与孩童的上下关系。
+
+  补充：牌面以铜版排线刻出行星与神祇，双彩虹的弧线是画面最显眼的几何结构；观看时先找朱庇特的权杖，再看鹰与孩童的上下关系。'
+description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《朱庇特（木星），天球系列第46号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the E-Series Tarocchi,
+  c. before 1467) is a engraving work from Europe, placed within regional visual tradition and centred on the theme of selected
+  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
+  title, medium and collection details.'
+why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the
+  E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.'
 ---
 朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围地景躺倒的士兵提示行星之下的命运。
 
@@ -113,3 +132,9 @@ note: |-
 
 看这枚牌先看图像里的权威符号：朱庇特的权杖、鹰或公牛（他的象征动物）。铜版画的观看方式与细密画不同：线条的密度决定明暗，先看线条的走向，再看黑白的节奏。
 补充：牌面以铜版排线刻出行星与神祇，双彩虹的弧线是画面最显眼的几何结构；观看时先找朱庇特的权杖，再看鹰与孩童的上下关系。
+
+## English
+
+Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the E-Series Tarocchi, c. before 1467) is a engraving work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.

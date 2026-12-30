@@ -51,19 +51,16 @@ license_snapshot:
   fetched_at: '2026-11-09T12:25:57'
   raw_license: Public domain
   credit: Camille Pissarro
-  description: Still Life with a Coffeepot title QS:P1476,en:"Still Life with a Coffeepot
-    " label QS:Len,"Still Life with a Coffeepot " label QS:Lru,"Натюрморт с кофейником"
-    label QS:Lda,"Still Life with a Coffeepot" | www.arthermitage.org | 1900
+  description: Still Life with a Coffeepot title QS:P1476,en:"Still Life with a Coffeepot " label QS:Len,"Still Life with
+    a Coffeepot " label QS:Lru,"Натюрморт с кофейником" label QS:Lda,"Still Life with a Coffeepot" | www.arthermitage.org
+    | 1900
   date_original: '1900'
-  source_ref: File:Camille Pissarro, Still Life with a Coffeepot, 1900, ЗКРсэ-527,
-    Hermitage Museum.jpg
-  file_or_record: File:Camille Pissarro, Still Life with a Coffeepot, 1900, ЗКРсэ-527,
-    Hermitage Museum.jpg
+  source_ref: File:Camille Pissarro, Still Life with a Coffeepot, 1900, ЗКРсэ-527, Hermitage Museum.jpg
+  file_or_record: File:Camille Pissarro, Still Life with a Coffeepot, 1900, ЗКРсэ-527, Hermitage Museum.jpg
 evidence:
   claim: 1900 《Camille Pissarro, Still Life with a Co》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Camille Pissarro, Still Life with a Coffeepot, 1900, ЗКРсэ-527,
-    Hermitage Museum.jpg
+  catalog_id: File:Camille Pissarro, Still Life with a Coffeepot, 1900, ЗКРсэ-527, Hermitage Museum.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Still_Life_with_a_Coffeepot,_1900,_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527,_Hermitage_Museum.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -89,14 +86,23 @@ image_original_sha256: 97a8dc7e8d12d8d8efacfa2a4dd9b67cfc85ea3f8b77c98b91048ab2b
 image_processing: long-edge-1600-q82
 title_original: Camille Pissarro, Still Life with a Co
 title_note: 题名按源站对象页清理
-note: |-
-  卡米耶·毕沙罗约 1900 年的作品，题为《咖啡壶静物》，归入印象主义传统，现藏信息未著录，图像属公有领域。
-  
+note: '卡米耶·毕沙罗约 1900 年的作品，题为《咖啡壶静物》，归入印象主义传统，现藏信息未著录，图像属公有领域。
+
+
   毕沙罗以印象派风景与城市街景著称，静物在他的作品里数量不多，却同样带着印象派的方法：颜色并置、笔触松动、光在器物表面跳动。咖啡壶是法国家庭的日常器物，壶身的金属反光最适合测试画家对光的处理。
-  
+
+
   看这类静物先找反光：金属壶身通常有一道亮边，桌布上的折痕承接壶影；再看笔触：颜色不混匀，桌面与背景的边界靠色温分开。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，毕沙罗把静物也当成光线研究的场所：壶、布与果物只是让光停下来的借口。咖啡壶的铜色、桌布的白与背景灰在一张小画里互相校准，这是印象派最日常的训练。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，毕沙罗把静物也当成光线研究的场所：壶、布与果物只是让光停下来的借口。咖啡壶的铜色、桌布的白与背景灰在一张小画里互相校准，这是印象派最日常的训练。'
+description_zh: 本页是一件收录于欧洲图像序列的绘画文献《咖啡壶静物》，作者或署名为Camille Pissarro，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Still Life with a Coffeepot (Camille Pissarro, c. 1900) is a painting work from Europe, placed within Impressionism
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件绘画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Still Life with a Coffeepot (Camille Pissarro, 1900) serves as a painting example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Camille Pissarro, Still Life with a Coffeepot](https://paint20c.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg)
@@ -108,3 +114,9 @@ note: |-
 看这类静物先找反光：金属壶身通常有一道亮边，桌布上的折痕承接壶影；再看笔触：颜色不混匀，桌面与背景的边界靠色温分开。
 
 此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，毕沙罗把静物也当成光线研究的场所：壶、布与果物只是让光停下来的借口。咖啡壶的铜色、桌布的白与背景灰在一张小画里互相校准，这是印象派最日常的训练。
+
+## English
+
+Still Life with a Coffeepot (Camille Pissarro, c. 1900) is a painting work from Europe, placed within Impressionism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Still Life with a Coffeepot (Camille Pissarro, 1900) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

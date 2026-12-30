@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（木板）
 title_en: Hunters in the Snow (Winter)
-note: |-
-  一幅 1565 年的木板油画：《雪中猎人》，117×162 厘米。记录署名老彼得·勃鲁盖尔；现藏维也纳·艺术史博物馆，公有领域开放。源站未提供画面描述，此处按题材传统与勃鲁盖尔公认风格概述。
-  
+note: '一幅 1565 年的木板油画：《雪中猎人》，117×162 厘米。记录署名老彼得·勃鲁盖尔；现藏维也纳·艺术史博物馆，公有领域开放。源站未提供画面描述，此处按题材传统与勃鲁盖尔公认风格概述。
+
+
   《雪中猎人》通常被视为「四季」组画中冬的一幅：猎人带着猎犬与猎鹰归来，远处是冰封的湖面与村庄，农事在雪里停摆。勃鲁盖尔把人物放进冬季风景，让劳作与季节互相解释——雪不是背景，而是节奏；人与兽在雪原上的小比例，反衬出自然的空旷。十六世纪的弗拉芒乡村，冬猎是贵族的消遣与农人的生计，这一题材在尼德兰画派中反复出现。
-  
-  看这幅画先找画面下缘：猎人、猎犬与冰面的走向构成视线的路；再退一步看远山与天空——冬的冷与静，是整幅画的底色。
+
+
+  看这幅画先找画面下缘：猎人、猎犬与冰面的走向构成视线的路；再退一步看远山与天空——冬的冷与静，是整幅画的底色。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《雪中猎人》，作者或署名为老彼得·勃鲁盖尔，年代著录为1565。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hunters in the Snow (Winter) by the attributed maker (c. 1565) is a oil painting work in the Northern Renaissance
+  tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1565，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Hunters in the Snow (Winter) (the attributed maker, 1565) serves as a oil painting example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《雪中猎人》](https://pre19century.chenhua.net/paintings/1560s/bruegel-hunters-in-snow-1565-43b07116.jpg)
@@ -102,3 +110,9 @@ note: |-
 《雪中猎人》通常被视为「四季」组画中冬的一幅：猎人带着猎犬与猎鹰归来，远处是冰封的湖面与村庄，农事在雪里停摆。勃鲁盖尔把人物放进冬季风景，让劳作与季节互相解释——雪不是背景，而是节奏；人与兽在雪原上的小比例，反衬出自然的空旷。十六世纪的弗拉芒乡村，冬猎是贵族的消遣与农人的生计，这一题材在尼德兰画派中反复出现。
 
 看这幅画先找画面下缘：猎人、猎犬与冰面的走向构成视线的路；再退一步看远山与天空——冬的冷与静，是整幅画的底色。
+
+## English
+
+Hunters in the Snow (Winter) by the attributed maker (c. 1565) is a oil painting work in the Northern Renaissance tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Hunters in the Snow (Winter) (the attributed maker, 1565) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

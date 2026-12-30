@@ -99,14 +99,23 @@ audit:
   reason: CC0 开放图像；题名、年代、许可与文件页著录核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  丰斯·海恩斯布鲁克 2004 年的纸本水粉，54.9 × 42.5 厘米，题为《Crosslings 3（交错 3）》，由艺术家自行发布，以 CC0 开放。粗笔触在留白上交叉、覆盖、让位，标题里的“crosslings”指的不是图案，而是笔触之间的关系。
-  
+note: '丰斯·海恩斯布鲁克 2004 年的纸本水粉，54.9 × 42.5 厘米，题为《Crosslings 3（交错 3）》，由艺术家自行发布，以 CC0 开放。粗笔触在留白上交叉、覆盖、让位，标题里的“crosslings”指的不是图案，而是笔触之间的关系。
+
+
   Crosslings 是海恩斯布鲁克 2000 年代的系列：红、蓝、黑、黄的笔画互相穿越，像数字图层被重新压回纸面。这张 2004 年的作品里，粗笔触在留白上交叉、覆盖、让位，每一笔都带着前一笔的痕迹。
-  
+
+
   看这张画先找穿越：哪一笔在哪一笔之上，决定了画面的深度；再看留白：白不是空，是笔画之间的呼吸。
-  
-  标题里的“crosslings”指的不是图案，而是笔触之间的关系。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克把绘画还原为动作的样本：画不是画出来的，是画“出来”的。Crosslings 3 的编号说明它是系列中的一张，系列化让海恩斯布鲁克可以把同一组笔画关系反复变奏。
+
+
+  标题里的“crosslings”指的不是图案，而是笔触之间的关系。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克把绘画还原为动作的样本：画不是画出来的，是画“出来”的。Crosslings 3 的编号说明它是系列中的一张，系列化让海恩斯布鲁克可以把同一组笔画关系反复变奏。'
+description_zh: 本页是一件收录于欧洲图像序列的纸本水粉文献《Crosslings 3（交错 3）》，作者或署名为丰斯·海恩斯布鲁克，年代著录为2004。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Crosslings 3 by Fons Heijnsbroek (c. 2004) is a gouache on paper work in the Abstract art tradition of Europe.
+  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
+  how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纸本水粉样本，年代著录为2004，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Crosslings 3 (Fons Heijnsbroek, 2004) serves as a gouache on paper example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -121,3 +130,9 @@ Crosslings 是海恩斯布鲁克 2000 年代的系列：红、蓝、黑、黄的
 看这张画先找穿越：哪一笔在哪一笔之上，决定了画面的深度；再看留白：白不是空，是笔画之间的呼吸。
 
 标题里的“crosslings”指的不是图案，而是笔触之间的关系。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克把绘画还原为动作的样本：画不是画出来的，是画“出来”的。Crosslings 3 的编号说明它是系列中的一张，系列化让海恩斯布鲁克可以把同一组笔画关系反复变奏。
+
+## English
+
+Crosslings 3 by Fons Heijnsbroek (c. 2004) is a gouache on paper work in the Abstract art tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Crosslings 3 (Fons Heijnsbroek, 2004) serves as a gouache on paper example of selected themes imagery and a point of comparison with related works from the same region and across regions.

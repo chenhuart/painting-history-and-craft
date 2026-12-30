@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 湿壁画
 title_en: The School of Athens
-note: |-
-  一幅 1509–1511 年的巨幅湿壁画：《雅典学院》，画心 500×770 厘米——梵蒂冈签字厅整面北墙的绘制。记录署名拉斐尔，公有领域开放。源站未提供画面描述，此处以公认艺术史知识概述。
-  
+note: '一幅 1509–1511 年的巨幅湿壁画：《雅典学院》，画心 500×770 厘米——梵蒂冈签字厅整面北墙的绘制。记录署名拉斐尔，公有领域开放。源站未提供画面描述，此处以公认艺术史知识概述。
+
+
   画面取题于「哲学」本身：古希腊罗马的学者汇聚一座三层拱廊的殿宇，中央两人并肩而行——一般认作柏拉图（手指向上）与亚里士多德（手掌向下），一个指天，一个指地，两种哲学立场在画面中央握手；周围环绕第欧根尼、毕达哥拉斯、欧几里得（以拉斐尔同时代人画像者）等数十人，分组辩论、演算、书写。建筑透视以中央开间为轴严格收拢，把所有注意力引向中央两人。
-  
-  拉斐尔时年不到三十，把罗马最聪明的头脑都请进了这一堵墙。看这幅画先找中央的两个手势：一上一指，是整幅画的论点；再找画角那个斜倚栏杆、独自出神的人——据说以拉斐尔自己的脸入画。
+
+
+  拉斐尔时年不到三十，把罗马最聪明的头脑都请进了这一堵墙。看这幅画先找中央的两个手势：一上一指，是整幅画的论点；再找画角那个斜倚栏杆、独自出神的人——据说以拉斐尔自己的脸入画。'
+description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《雅典学院》，作者或署名为拉斐尔，年代著录为1509–1511。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1511 and attributed to the attributed maker, The School of Athens uses fresco to address selected
+  themes imagery in the visual culture of Europe. Read it as part of High Renaissance, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件湿壁画样本，年代著录为1509–1511，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The School of Athens (the attributed maker, 1511) serves as a fresco example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《雅典学院》](https://pre19century.chenhua.net/paintings/1510s/raphael-school-of-athens-1511-cf21c5c5.jpg)
@@ -102,3 +110,9 @@ note: |-
 画面取题于「哲学」本身：古希腊罗马的学者汇聚一座三层拱廊的殿宇，中央两人并肩而行——一般认作柏拉图（手指向上）与亚里士多德（手掌向下），一个指天，一个指地，两种哲学立场在画面中央握手；周围环绕第欧根尼、毕达哥拉斯、欧几里得（以拉斐尔同时代人画像者）等数十人，分组辩论、演算、书写。建筑透视以中央开间为轴严格收拢，把所有注意力引向中央两人。
 
 拉斐尔时年不到三十，把罗马最聪明的头脑都请进了这一堵墙。看这幅画先找中央的两个手势：一上一指，是整幅画的论点；再找画角那个斜倚栏杆、独自出神的人——据说以拉斐尔自己的脸入画。
+
+## English
+
+Dated around 1511 and attributed to the attributed maker, The School of Athens uses fresco to address selected themes imagery in the visual culture of Europe. Read it as part of High Renaissance, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The School of Athens (the attributed maker, 1511) serves as a fresco example of selected themes imagery and a point of comparison with related works from the same region and across regions.

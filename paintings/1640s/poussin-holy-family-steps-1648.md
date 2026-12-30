@@ -87,12 +87,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
-note: |-
-  一幅巴洛克中期的油画：《台阶上的圣家族》，装框后高一〇三点.五厘米、宽一三五.三厘米。这是尼古拉·普桑 1648 年的作品，现藏克利夫兰艺术博物馆，以 CC0 开放。
-  
+note: '一幅巴洛克中期的油画：《台阶上的圣家族》，装框后高一〇三点.五厘米、宽一三五.三厘米。这是尼古拉·普桑 1648 年的作品，现藏克利夫兰艺术博物馆，以 CC0 开放。
+
+
   题材是福音书之外的温馨一幕：圣母、约瑟与圣婴在台阶上歇息，画面没有戏剧冲突，只有一个被安排得极其安静的家庭场景。普桑是十七世纪法国古典主义的奠基者，他在罗马度过大部分创作生涯，画面以构图的清晰与理性的秩序著称；台阶是这类家庭圣像的经典装置——它把人物抬高一点，又把前景让给观者，光从侧面进来，把三个人的位置钉稳。
-  
-  看这幅画先做一件事：把视线沿台阶走一遍。普桑的台阶从来不是背景，而是构图的主梁——每一级都在替你安排人物的落脚与目光的落点。
+
+
+  看这幅画先做一件事：把视线沿台阶走一遍。普桑的台阶从来不是背景，而是构图的主梁——每一级都在替你安排人物的落脚与目光的落点。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《台阶上的圣家族》，作者或署名为尼古拉·普桑，年代著录为1648。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Holy Family on the Steps (the attributed maker, c. 1648) is a oil painting work from Europe, placed within
+  Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1648，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Holy Family on the Steps (the attributed maker, 1648) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 ![《台阶上的圣家族》](https://pre19century.chenhua.net/paintings/1640s/poussin-holy-family-steps-1648-4d3e8109.jpg)
 
@@ -101,3 +109,9 @@ note: |-
 题材是福音书之外的温馨一幕：圣母、约瑟与圣婴在台阶上歇息，画面没有戏剧冲突，只有一个被安排得极其安静的家庭场景。普桑是十七世纪法国古典主义的奠基者，他在罗马度过大部分创作生涯，画面以构图的清晰与理性的秩序著称；台阶是这类家庭圣像的经典装置——它把人物抬高一点，又把前景让给观者，光从侧面进来，把三个人的位置钉稳。
 
 看这幅画先做一件事：把视线沿台阶走一遍。普桑的台阶从来不是背景，而是构图的主梁——每一级都在替你安排人物的落脚与目光的落点。
+
+## English
+
+The Holy Family on the Steps (the attributed maker, c. 1648) is a oil painting work from Europe, placed within Baroque and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Holy Family on the Steps (the attributed maker, 1648) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

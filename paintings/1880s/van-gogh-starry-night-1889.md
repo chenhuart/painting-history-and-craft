@@ -77,12 +77,20 @@ image_original_sha256: 2f15d5bec66f35349b2a311339579c8d7cf63f1e74e2c96a87d7fb629
 image_processing: long-edge-1600-q82
 title_original: File:Vincent van Gogh - Starry Night - Google Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1889年的布面油画：《星月夜》——圣雷米疗养院窗外的夜空，涡卷的星云与明亮的月，柏树如火焰直上，村庄安静地卧在山谷。记录署名文森特·梵高——荷兰后印象主义画家，此幅作于圣雷米疗养院时期——现藏纽约现代艺术博物馆，画幅73.7×92.1厘米，公有领域。
-  
+note: '一幅1889年的布面油画：《星月夜》——圣雷米疗养院窗外的夜空，涡卷的星云与明亮的月，柏树如火焰直上，村庄安静地卧在山谷。记录署名文森特·梵高——荷兰后印象主义画家，此幅作于圣雷米疗养院时期——现藏纽约现代艺术博物馆，画幅73.7×92.1厘米，公有领域。
+
+
   1889年梵高在圣雷米疗养院，此幅是他从疗养院铁窗看出去的夜空：涡卷的星云与柏树的焰状形成对比；他自述这是现实之外的夜空——想象比现实更真。星空的涡卷与柏树的向上，是他晚年最著名的图像，月亮与星星都被画成涡流。
-  
-  看这幅画先找星涡：星云涡卷的方向与柏树的焰状互相呼应；再看村庄的安静与天空的沸腾——一静一动，夜空就这样立起来；退后一步看整幅画的蓝与黄比例——夜空的蓝从不是黑的。
+
+
+  看这幅画先找星涡：星云涡卷的方向与柏树的焰状互相呼应；再看村庄的安静与天空的沸腾——一静一动，夜空就这样立起来；退后一步看整幅画的蓝与黄比例——夜空的蓝从不是黑的。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《星月夜》，作者或署名为文森特·梵高，年代著录为1889。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1889 by the attributed maker, 星月夜 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a landscape image within Post-Impressionism: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1889，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 星月夜 (the attributed maker, 1889) serves as a painting example of landscape imagery and
+  a point of comparison with related works from the same region and across regions.
 ---
 
 ![《星月夜》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg)
@@ -92,3 +100,9 @@ note: |-
 1889年梵高在圣雷米疗养院，此幅是他从疗养院铁窗看出去的夜空：涡卷的星云与柏树的焰状形成对比；他自述这是现实之外的夜空——想象比现实更真。星空的涡卷与柏树的向上，是他晚年最著名的图像，月亮与星星都被画成涡流。
 
 看这幅画先找星涡：星云涡卷的方向与柏树的焰状互相呼应；再看村庄的安静与天空的沸腾——一静一动，夜空就这样立起来；退后一步看整幅画的蓝与黄比例——夜空的蓝从不是黑的。
+
+## English
+
+Created around 1889 by the attributed maker, 星月夜 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a landscape image within Post-Impressionism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 星月夜 (the attributed maker, 1889) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

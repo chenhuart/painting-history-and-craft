@@ -87,12 +87,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 油画（木板）
-note: |-
-  一幅1780年代的油画：一个身披红色衬斗篷的男孩，画幅小巧，人物半身入画。记录署名让-奥诺雷·弗拉戈纳尔——洛可可晚期的代表画家，以轻快的笔触与肉感的肤色闻名——现藏克利夫兰艺术博物馆，画框尺寸仅36×27厘米，CC0 1.0 开放。源站著录未附画面细述，本条按记录字段与画家通例写成标准化档案卡。
-  
+note: '一幅1780年代的油画：一个身披红色衬斗篷的男孩，画幅小巧，人物半身入画。记录署名让-奥诺雷·弗拉戈纳尔——洛可可晚期的代表画家，以轻快的笔触与肉感的肤色闻名——现藏克利夫兰艺术博物馆，画框尺寸仅36×27厘米，CC0 1.0 开放。源站著录未附画面细述，本条按记录字段与画家通例写成标准化档案卡。
+
+
   弗拉戈纳尔是过渡人物：他继承布歇与华托的洛可可语汇，又为十八世纪末的新趣味预备了更松动的笔法。这类小幅儿童肖像多为私密的赏玩之作，而非公共委托——红斗篷在幽暗底色里格外跳脱，正是洛可可肖像惯用的「一点亮色定全局」的手法。
-  
-  看这幅画先看那块红：斗篷的笔触松动、边缘含糊，与面部精细的过渡形成对照——洛可可的功夫一半藏在衣料的「快」与皮肤的「慢」之间。
+
+
+  看这幅画先看那块红：斗篷的笔触松动、边缘含糊，与面部精细的过渡形成对照——洛可可的功夫一半藏在衣料的「快」与皮肤的「慢」之间。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《披红衬斗篷的男孩》，作者或署名为让-奥诺雷·弗拉戈纳尔，年代著录为1780s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1782 by the attributed maker, A Boy in a Red-Lined Cloak belongs to the visual tradition of
+  Europe and is rendered in oil painting. It can be read as a selected themes image within Rococo: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1780s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, A Boy in a Red-Lined Cloak (the attributed maker, 1782) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 ![《披红衬斗篷的男孩》](https://pre19century.chenhua.net/paintings/1780s/fragonard-boy-red-cloak-1780-44f6f0c7.jpg)
 
@@ -101,3 +109,9 @@ note: |-
 弗拉戈纳尔是过渡人物：他继承布歇与华托的洛可可语汇，又为十八世纪末的新趣味预备了更松动的笔法。这类小幅儿童肖像多为私密的赏玩之作，而非公共委托——红斗篷在幽暗底色里格外跳脱，正是洛可可肖像惯用的「一点亮色定全局」的手法。
 
 看这幅画先看那块红：斗篷的笔触松动、边缘含糊，与面部精细的过渡形成对照——洛可可的功夫一半藏在衣料的「快」与皮肤的「慢」之间。
+
+## English
+
+Created around 1782 by the attributed maker, A Boy in a Red-Lined Cloak belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Rococo: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, A Boy in a Red-Lined Cloak (the attributed maker, 1782) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

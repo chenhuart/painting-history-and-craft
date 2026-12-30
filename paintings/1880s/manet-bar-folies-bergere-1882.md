@@ -77,10 +77,17 @@ image_original_sha256: 4397cb994ae87c69ca2fd00df5a7dde6448b9b14047e604922405de86
 image_processing: long-edge-1600-q82
 title_original: File:"Un Bar aux Folies-Bergère" by Édouard Manet (1882).jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1882年的布面油画：《女神游乐厅的吧台》——女侍立于大理石吧台后，身后镜面映出整个舞厅，宾客与灯光在镜中折叠。记录署名爱德华·马奈（1832–1883）——法国现实主义向现代主义过渡的关键人物，此幅为他绝笔之一——现藏伦敦考陶尔德美术馆，画幅96×130厘米，公有领域。
-  
-  1882年马奈画下女神游乐厅的吧台：镜面反射成了主题本身——女侍的正面与舞厅的背面被玻璃折叠；电光与酒瓶构成现代室内。此画是马奈绝笔之一，次年他便去世；镜面把画面与观众也折叠了进去——你看画时也在镜中。看这幅画先找那面镜子：镜面把舞厅折叠进画面，现实与倒影难分；再看吧台顶——一杯啤酒是唯一的平物体，其余全在光里；最后问一句：镜中是否有你？马奈的答案是肯定的。
+note: '一幅1882年的布面油画：《女神游乐厅的吧台》——女侍立于大理石吧台后，身后镜面映出整个舞厅，宾客与灯光在镜中折叠。记录署名爱德华·马奈（1832–1883）——法国现实主义向现代主义过渡的关键人物，此幅为他绝笔之一——现藏伦敦考陶尔德美术馆，画幅96×130厘米，公有领域。
+
+
+  1882年马奈画下女神游乐厅的吧台：镜面反射成了主题本身——女侍的正面与舞厅的背面被玻璃折叠；电光与酒瓶构成现代室内。此画是马奈绝笔之一，次年他便去世；镜面把画面与观众也折叠了进去——你看画时也在镜中。看这幅画先找那面镜子：镜面把舞厅折叠进画面，现实与倒影难分；再看吧台顶——一杯啤酒是唯一的平物体，其余全在光里；最后问一句：镜中是否有你？马奈的答案是肯定的。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《女神游乐厅的吧台》，作者或署名为爱德华·马奈，年代著录为1882。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 女神游乐厅的吧台 (the attributed maker, c. 1882) is a painting work from Europe, placed within Realism and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1882，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 女神游乐厅的吧台 (the attributed maker, 1882) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《女神游乐厅的吧台》](https://paint19c.chenhua.net/paintings/1880s/manet-bar-folies-bergere-1882-4397cb99.jpg)
@@ -88,3 +95,9 @@ note: |-
 一幅1882年的布面油画：《女神游乐厅的吧台》——女侍立于大理石吧台后，身后镜面映出整个舞厅，宾客与灯光在镜中折叠。记录署名爱德华·马奈（1832–1883）——法国现实主义向现代主义过渡的关键人物，此幅为他绝笔之一——现藏伦敦考陶尔德美术馆，画幅96×130厘米，公有领域。
 
 1882年马奈画下女神游乐厅的吧台：镜面反射成了主题本身——女侍的正面与舞厅的背面被玻璃折叠；电光与酒瓶构成现代室内。此画是马奈绝笔之一，次年他便去世；镜面把画面与观众也折叠了进去——你看画时也在镜中。看这幅画先找那面镜子：镜面把舞厅折叠进画面，现实与倒影难分；再看吧台顶——一杯啤酒是唯一的平物体，其余全在光里；最后问一句：镜中是否有你？马奈的答案是肯定的。
+
+## English
+
+女神游乐厅的吧台 (the attributed maker, c. 1882) is a painting work from Europe, placed within Realism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 女神游乐厅的吧台 (the attributed maker, 1882) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

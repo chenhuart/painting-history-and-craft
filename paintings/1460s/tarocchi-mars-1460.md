@@ -25,7 +25,11 @@ themes_secondary: []
 why_included: 火星是披甲、持剑、带着狼的战士，行星被写成性格。
 why_included_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45)'
 summary: 玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
-summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named<em> Firmaments of the Universe</em>. This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn) and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything was originated. <br><br>Here, <em>Marte </em>(Mars) is personified as a full-length male figure, in frontal view, and seated on a chariot-like throne. Mars is armored and holds up a sword in his right hand. A wolf lays at his feet.
+summary_en: This engraving is part of the Tarocchi group marked with the letter “A”, and named<em> Firmaments of the Universe</em>.
+  This series comprises the seven planets from the classical astronomy (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn)
+  and the three celestial spheres that separate them from the Supreme Entity (<em>Prima Causa</em>) from which everything
+  was originated. <br><br>Here, <em>Marte </em>(Mars) is personified as a full-length male figure, in frontal view, and seated
+  on a chariot-like throne. Mars is armored and holds up a sword in his right hand. A wolf lays at his feet.
 visual_motifs:
 - 铜版画
 - 太空
@@ -82,7 +86,8 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 618f91aaa772e1f4254d5a99724e3d77ec8985b1d9e10c45df82118a035e01d4
 image_alt_zh: 《玛尔斯（火星），天球系列第45号》，E 系列塔罗奇大师，before 1467
-image_alt_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45), Master of the E-Series Tarocchi, before 1467'
+image_alt_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45), Master of the E-Series Tarocchi, before
+  1467'
 evidence:
   catalog_id: 1924.432.45
 audit:
@@ -95,13 +100,26 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
+note: '玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
+
   在「山水与自然」的「太空」线索里，火星是披甲、持剑、带着狼的战士，行星被写成性格。
+
   一幅 1467 年前的铜版画：《玛尔斯（火星），天球系列第 45 号》。记录署名 E 系列塔罗奇大师，现藏克利夫兰艺术博物馆，经 Dudley P. Allen Fund 入藏，以 CC0 开放，尺寸依馆藏著录。
+
   玛尔斯是罗马神话的战神，在占星传统里对应勇气、冲突与能量；天球系列把行星神祇画成带象征物的完整人物——战神通常持矛、戴盔，或与动物符号同框。E 系列塔罗奇大师的铜版画让这套占星图像在十五世纪的意大利流通：纸牌既是游戏道具，也是宇宙论的便携课本。
+
   看这枚牌先找武器与姿态：战神牌的张力全在「预备动作」——矛的角度、身体的前倾。铜版画的明暗靠线条密度，先看最密处，再看留白如何托出主体。
-  补充：牌面以铜版排线刻出战神与战车，盔甲与剑的对比是画面最显眼的元素；观看时先找玛尔斯的姿态，再看狼的位置。
+
+  补充：牌面以铜版排线刻出战神与战车，盔甲与剑的对比是画面最显眼的元素；观看时先找玛尔斯的姿态，再看狼的位置。'
+description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《玛尔斯（火星），天球系列第45号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) by Master of the E-Series Tarocchi (c.
+  before 1467) is a engraving work in the regional visual tradition tradition of Europe. The image opens a selected themes
+  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为欧洲序列补充一件铜版画样本，年代著录为before 1467，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) (Master of the E-Series
+  Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.'
 ---
 玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
 
@@ -113,3 +131,9 @@ note: |-
 
 看这枚牌先找武器与姿态：战神牌的张力全在「预备动作」——矛的角度、身体的前倾。铜版画的明暗靠线条密度，先看最密处，再看留白如何托出主体。
 补充：牌面以铜版排线刻出战神与战车，盔甲与剑的对比是画面最显眼的元素；观看时先找玛尔斯的姿态，再看狼的位置。
+
+## English
+
+Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) by Master of the E-Series Tarocchi (c. before 1467) is a engraving work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) (Master of the E-Series Tarocchi, before 1467) serves as a engraving example of selected themes imagery and a point of comparison with related works from the same region and across regions.

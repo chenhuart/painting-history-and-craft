@@ -77,12 +77,20 @@ image_original_sha256: 6986ac2824105ade009386dbb36f10db75147ea543ab4edd09a6057a6
 image_processing: long-edge-1600-q82
 title_original: File:Berthe Morisot - The Cradle - Google Art Project.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1872年的布面油画：《摇篮》——婴儿睡在摇篮里，母亲在旁守看，画面安静。记录署名贝尔特·莫里索（1841–1895）——法国印象派女画家，以亲密的家庭场景著称，也是印象派群体中唯一的女性创始成员——现藏巴黎奥赛博物馆，画幅56×46厘米，公有领域。
-  
+note: '一幅1872年的布面油画：《摇篮》——婴儿睡在摇篮里，母亲在旁守看，画面安静。记录署名贝尔特·莫里索（1841–1895）——法国印象派女画家，以亲密的家庭场景著称，也是印象派群体中唯一的女性创始成员——现藏巴黎奥赛博物馆，画幅56×46厘米，公有领域。
+
+
   莫里索多次参加印象派展览，女性视角与室内题材是她的签名；摇篮场景属母题传统——母亲注视婴儿的安静时刻被画成室内的诗。此幅作于她婚后不久、重回画坛的时期，尺幅不足半米，亲密的规模正适合安静的观看。
-  
-  看这幅画先压低声音看：摇篮题材的小尺度要求安静的注视，画幅越小，观看越要放轻；再看母亲的手离摇篮边缘尚有距离——触碰被暗示而不被画出，温柔就留在这段空隙里；最后看婴儿的睡颜如何用几笔白与粉铺出来——印象派的温柔，是笔触的温柔。
+
+
+  看这幅画先压低声音看：摇篮题材的小尺度要求安静的注视，画幅越小，观看越要放轻；再看母亲的手离摇篮边缘尚有距离——触碰被暗示而不被画出，温柔就留在这段空隙里；最后看婴儿的睡颜如何用几笔白与粉铺出来——印象派的温柔，是笔触的温柔。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《摇篮》，作者或署名为贝尔特·莫里索，年代著录为1872。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1872 and attributed to the attributed maker, 摇篮 uses painting to address selected themes imagery
+  in the visual culture of Europe. Read it as part of Impressionism, comparing its composition and surface with related works
+  from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1872，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 摇篮 (the attributed maker, 1872) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《摇篮》](https://paint19c.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg)
@@ -92,3 +100,9 @@ note: |-
 莫里索多次参加印象派展览，女性视角与室内题材是她的签名；摇篮场景属母题传统——母亲注视婴儿的安静时刻被画成室内的诗。此幅作于她婚后不久、重回画坛的时期，尺幅不足半米，亲密的规模正适合安静的观看。
 
 看这幅画先压低声音看：摇篮题材的小尺度要求安静的注视，画幅越小，观看越要放轻；再看母亲的手离摇篮边缘尚有距离——触碰被暗示而不被画出，温柔就留在这段空隙里；最后看婴儿的睡颜如何用几笔白与粉铺出来——印象派的温柔，是笔触的温柔。
+
+## English
+
+Dated around 1872 and attributed to the attributed maker, 摇篮 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Impressionism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 摇篮 (the attributed maker, 1872) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

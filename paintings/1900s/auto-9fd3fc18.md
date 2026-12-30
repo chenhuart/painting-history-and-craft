@@ -51,8 +51,7 @@ license_snapshot:
   fetched_at: '2026-11-09T10:10:14'
   raw_license: Public domain
   credit: Anders Zorn
-  description: Billy Mason | https://collections.tepapa.govt.nz/object/39968 | 1900
-    date QS:P571,+1900-00-00T00:00:00Z/9
+  description: Billy Mason | https://collections.tepapa.govt.nz/object/39968 | 1900 date QS:P571,+1900-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Anders Zorn - Billy Mason 1900 - Museum of New Zealand 1971-0012-48.jpg
   file_or_record: File:Anders Zorn - Billy Mason 1900 - Museum of New Zealand 1971-0012-48.jpg
@@ -85,14 +84,23 @@ image_original_sha256: e4dd26e8154a7c46ac8659435b5f68f2c1b98c1ca04488bf60b7c37ff
 image_processing: long-edge-1600-q82
 title_original: Anders Zorn - Billy Mason 1900 - Museu
 title_note: 按源站文件名/题名补全
-note: |-
-  安德斯·佐恩约 1900 年的版画，题为 Billy Mason（比利·梅森），归入现实主义传统，现藏信息未著录，图像属公有领域。
-  
+note: '安德斯·佐恩约 1900 年的版画，题为 Billy Mason（比利·梅森），归入现实主义传统，现藏信息未著录，图像属公有领域。
+
+
   佐恩是瑞典画家与版画家，以人物肖像、裸体与风景版画著称，铜版与石版是他的主要媒介。他的版画线条流畅而有节奏，人物往往带着一种北欧式的沉默。
-  
+
+
   看这类版画先找线：佐恩用排线的密度表现明暗，脸部的亮部几乎不排线，暗部层层叠加；再看人物姿态：通常是一个静止的站姿，手的位置决定整张画的节奏。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，佐恩的肖像版画把普通人画得有尊严：不美化，也不贬低，只是一次认真的观看。佐恩的铜版与石版技术当时属欧洲一流，他的线能在黑白之间留出呼吸的空隙。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，佐恩的肖像版画把普通人画得有尊严：不美化，也不贬低，只是一次认真的观看。佐恩的铜版与石版技术当时属欧洲一流，他的线能在黑白之间留出呼吸的空隙。'
+description_zh: 本页是一件收录于大洋洲图像序列的版画文献《比利·梅森》，作者或署名为Anders Zorn，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Anders Zorn, Billy Mason belongs to the visual tradition of Oceania and is rendered
+  in print. It can be read as a selected themes image within Realism: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为大洋洲序列补充一件版画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Billy Mason (Anders Zorn, 1900) serves as a print example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
@@ -104,3 +112,9 @@ note: |-
 看这类版画先找线：佐恩用排线的密度表现明暗，脸部的亮部几乎不排线，暗部层层叠加；再看人物姿态：通常是一个静止的站姿，手的位置决定整张画的节奏。
 
 此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，佐恩的肖像版画把普通人画得有尊严：不美化，也不贬低，只是一次认真的观看。佐恩的铜版与石版技术当时属欧洲一流，他的线能在黑白之间留出呼吸的空隙。
+
+## English
+
+Created around 1900 by Anders Zorn, Billy Mason belongs to the visual tradition of Oceania and is rendered in print. It can be read as a selected themes image within Realism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Oceania sequence, Billy Mason (Anders Zorn, 1900) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

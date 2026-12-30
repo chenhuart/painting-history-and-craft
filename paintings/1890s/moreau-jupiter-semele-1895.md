@@ -77,14 +77,23 @@ image_original_sha256: 3dca4d2664113db79e99389904451b59b7757f937dacf1b39bee1dbc2
 image_processing: long-edge-1600-q82
 title_original: File:Gustave Moreau Jupiter et Semele MG-M.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  居斯塔夫·莫罗 1895 年的布面油画，213 × 233 厘米，巴黎居斯塔夫·莫罗美术馆藏，属公有领域。题材取自希腊神话：众神之王朱庇特与凡人女子塞墨勒相会的一刻。
-  
+note: '居斯塔夫·莫罗 1895 年的布面油画，213 × 233 厘米，巴黎居斯塔夫·莫罗美术馆藏，属公有领域。题材取自希腊神话：众神之王朱庇特与凡人女子塞墨勒相会的一刻。
+
+
   神话原文见奥维德《变形记》：朱庇特化为凡人的形态接近塞墨勒，火焰与雷电是他的征象。莫罗是象征主义的代表画家，一生在犹太与希腊两种题材里构筑宫殿式的光与火，画面像舞台布景，人物像仪式中的祭司。
-  
+
+
   看这张画先找光：画面中央通常有一团亮部，人物围光而立，背景沉入深蓝或深红；再看装饰：柱头、帷幔与远处的建筑被画得极细，像拜占庭马赛克与波斯细密的混合。
-  
-  莫罗美术馆由画家本人捐赠给巴黎，收藏他最完整的一批作品，此件即其中之一。在象征主义一路，莫罗证明神话可以不被复述，而能被重绘成一场关于欲望与恐惧的梦。
+
+
+  莫罗美术馆由画家本人捐赠给巴黎，收藏他最完整的一批作品，此件即其中之一。在象征主义一路，莫罗证明神话可以不被复述，而能被重绘成一场关于欲望与恐惧的梦。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《朱庇特与塞墨勒》，作者或署名为居斯塔夫·莫罗，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 朱庇特与塞墨勒 (the attributed maker, c. 1895) is a painting work from Europe, placed within Symbolism and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 朱庇特与塞墨勒 (the attributed maker, 1895) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《朱庇特与塞墨勒》](https://paint19c.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这张画先找光：画面中央通常有一团亮部，人物围光而立，背景沉入深蓝或深红；再看装饰：柱头、帷幔与远处的建筑被画得极细，像拜占庭马赛克与波斯细密的混合。
 
 莫罗美术馆由画家本人捐赠给巴黎，收藏他最完整的一批作品，此件即其中之一。在象征主义一路，莫罗证明神话可以不被复述，而能被重绘成一场关于欲望与恐惧的梦。
+
+## English
+
+朱庇特与塞墨勒 (the attributed maker, c. 1895) is a painting work from Europe, placed within Symbolism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 朱庇特与塞墨勒 (the attributed maker, 1895) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

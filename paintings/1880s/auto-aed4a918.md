@@ -51,13 +51,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:25:03'
   raw_license: Public domain
   credit: Ivan Aivazovsky
-  description: Shipwreck off the Black Sea Coast label QS:Len,"Shipwreck off the Black
-    Sea Coast" label QS:Lde,"Schiffswrack vor der Schwarzmeerküste" | Sotheby's Lot.28
-    | 1887 date QS:P571,+1887-00-00T00:00:00Z/9
+  description: Shipwreck off the Black Sea Coast label QS:Len,"Shipwreck off the Black Sea Coast" label QS:Lde,"Schiffswrack
+    vor der Schwarzmeerküste" | Sotheby's Lot.28 | 1887 date QS:P571,+1887-00-00T00:00:00Z/9
   date_original: '1887'
   source_ref: File:Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast.jpg
-  file_or_record: File:Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea
-    Coast.jpg
+  file_or_record: File:Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast.jpg
 evidence:
   claim: 1887 《Ivan Konstantinovich Aivazovsky - Ship》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -87,12 +85,21 @@ image_original_sha256: 6ade0e9dbe353090f720b9b6e797e21c7256efaddab1d597ba8e3d5e7
 image_processing: long-edge-1600-q82
 title_original: Ivan Konstantinovich Aivazovsky - Ship
 title_note: 按源站文件名/题名补全
-note: |-
-  一幅约1887年的油画：《黑海海岸的沉船》。记录署名 Ivan Aivazovsky（伊凡·艾瓦佐夫斯基，1817–1900）——俄亚美尼亚裔海景画家，一生六千余件海景——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
-  
+note: '一幅约1887年的油画：《黑海海岸的沉船》。记录署名 Ivan Aivazovsky（伊凡·艾瓦佐夫斯基，1817–1900）——俄亚美尼亚裔海景画家，一生六千余件海景——油画；源站未著录尺寸与现藏，公有领域，此条依字段与题材通例收敛为档案卡正文。
+
+
   艾瓦佐夫斯基晚年在黑海沿岸仍反复处理海难题材：沉船是浪漫主义海景的核心母题，1880年代他已年近八旬，技法趋向透明与流畅。黑海海岸是他出生地费奥多西亚附近的海域——沉船与海岸的组合是他晚年的常规题材，浪与光的戏剧被画得愈发动人而克制。
-  
-  看这幅画先找水面上的光：他的海面光来自天与水的反射，沉船被光托出；再看沉船的位置——它在浪里还是岸边，决定叙事的走向是正在沉还是已沉；光的落处与船的位置一道看下去，沉船的悲剧就被安排在浪与岸之间。
+
+
+  看这幅画先找水面上的光：他的海面光来自天与水的反射，沉船被光托出；再看沉船的位置——它在浪里还是岸边，决定叙事的走向是正在沉还是已沉；光的落处与船的位置一道看下去，沉船的悲剧就被安排在浪与岸之间。'
+description_zh: 本页是一件收录于跨地域图像序列的油画文献《黑海海岸沉船》，作者或署名为Ivan Aivazovsky，年代著录为1887。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1887 and attributed to Ivan Aivazovsky, Shipwreck off the Black Sea Coast uses oil painting to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of Romanticism, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Shipwreck off the Black Sea Coast (Ivan Aivazovsky, 1887) serves as a
+  oil painting example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast](https://paint19c.chenhua.net/paintings/1880s/auto-aed4a918-6ade0e9d.jpg)
@@ -102,3 +109,9 @@ note: |-
 艾瓦佐夫斯基晚年在黑海沿岸仍反复处理海难题材：沉船是浪漫主义海景的核心母题，1880年代他已年近八旬，技法趋向透明与流畅。黑海海岸是他出生地费奥多西亚附近的海域——沉船与海岸的组合是他晚年的常规题材，浪与光的戏剧被画得愈发动人而克制。
 
 看这幅画先找水面上的光：他的海面光来自天与水的反射，沉船被光托出；再看沉船的位置——它在浪里还是岸边，决定叙事的走向是正在沉还是已沉；光的落处与船的位置一道看下去，沉船的悲剧就被安排在浪与岸之间。
+
+## English
+
+Dated around 1887 and attributed to Ivan Aivazovsky, Shipwreck off the Black Sea Coast uses oil painting to address selected themes imagery in the visual culture of transregional contexts. Read it as part of Romanticism, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Shipwreck off the Black Sea Coast (Ivan Aivazovsky, 1887) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

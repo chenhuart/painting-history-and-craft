@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: Girl with a Pearl Earring
-note: |-
-  一幅巴洛克晚期的小型油画：《戴珍珠耳环的少女》，四四点.五×三十九厘米。这是约翰内斯·维米尔约 1665 年的作品，现藏海牙莫瑞泰斯皇家美术馆，属公有领域。
-  
+note: '一幅巴洛克晚期的小型油画：《戴珍珠耳环的少女》，四四点.五×三十九厘米。这是约翰内斯·维米尔约 1665 年的作品，现藏海牙莫瑞泰斯皇家美术馆，属公有领域。
+
+
   不到半米的画面上，一个侧身回望的少女占据全部空间：深蓝的头巾、黄色上衣、一颗垂挂的珍珠，背景几乎全黑。维米尔存世作品仅三十余幅，这幅因尺寸小、光线柔和而被反复讨论；「少女」的身份并无定论，它更接近一幅「tronie」——以表情与服饰为主题的习作式肖像，而不是某个具体人物的肖像。暗背景让人脸与珍珠成为仅有的两个亮部，光从左上方进来，把颧骨与下唇的边缘提亮。
-  
-  看这幅小画先做一件事：只找那颗珍珠，再看它的反光。维米尔的珍珠被画成两三个光点——先看光点怎么排，再看它把视线引回眼睛的那条线。
+
+
+  看这幅小画先做一件事：只找那颗珍珠，再看它的反光。维米尔的珍珠被画成两三个光点——先看光点怎么排，再看它把视线引回眼睛的那条线。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《戴珍珠耳环的少女》，作者或署名为约翰内斯·维米尔，年代著录为约1665。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1665 by the attributed maker, Girl with a Pearl Earring belongs to the visual tradition of
+  Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1665，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Girl with a Pearl Earring (the attributed maker, 1665) serves as a oil painting example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《戴珍珠耳环的少女》](https://pre19century.chenhua.net/paintings/1660s/vermeer-girl-pearl-earring-1665-c77be6fc.jpg)
@@ -102,3 +110,9 @@ note: |-
 不到半米的画面上，一个侧身回望的少女占据全部空间：深蓝的头巾、黄色上衣、一颗垂挂的珍珠，背景几乎全黑。维米尔存世作品仅三十余幅，这幅因尺寸小、光线柔和而被反复讨论；「少女」的身份并无定论，它更接近一幅「tronie」——以表情与服饰为主题的习作式肖像，而不是某个具体人物的肖像。暗背景让人脸与珍珠成为仅有的两个亮部，光从左上方进来，把颧骨与下唇的边缘提亮。
 
 看这幅小画先做一件事：只找那颗珍珠，再看它的反光。维米尔的珍珠被画成两三个光点——先看光点怎么排，再看它把视线引回眼睛的那条线。
+
+## English
+
+Created around 1665 by the attributed maker, Girl with a Pearl Earring belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Baroque: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Girl with a Pearl Earring (the attributed maker, 1665) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

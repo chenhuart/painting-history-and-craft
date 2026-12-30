@@ -77,12 +77,20 @@ image_original_sha256: a2d42fc604eb0b202b9555ed7aa97ee85e339b84ee6e4440f9370313f
 image_processing: long-edge-1600-q82
 title_original: File:Aivazovsky, Ivan - The Ninth Wave.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1850年的布面油画：《九级浪》——风暴海面上，倾覆的船体与漂浮的幸存者在浪里起伏。记录署名伊凡·艾瓦佐夫斯基（1817–1900）——俄亚美尼亚裔海景画家，一生留下六千余件海景——现藏圣彼得堡俄罗斯博物馆，画幅221×332厘米，公有领域。
-  
+note: '一幅1850年的布面油画：《九级浪》——风暴海面上，倾覆的船体与漂浮的幸存者在浪里起伏。记录署名伊凡·艾瓦佐夫斯基（1817–1900）——俄亚美尼亚裔海景画家，一生留下六千余件海景——现藏圣彼得堡俄罗斯博物馆，画幅221×332厘米，公有领域。
+
+
   「九级浪」取蒲福风级表的最高级，是「船与风浪搏斗」的浪漫主义母题；艾瓦佐夫斯基与透纳隔海呼应——他能把月光下的海面画出透明度，也能把风暴画成涌浪的力学，船体在浪尖被举起的角度就是风向。此幅尺幅近三米三，属于他晚年为学院口味所作的宏大海景，也是俄罗斯海景画的教科书级作品。
-  
-  看这幅画先分清浪：浪峰、浪谷与船的位置各有光——他的海面光来自天与水的反射；再看幸存者抓住什么，那块漂浮的船板就是全画的支点。
+
+
+  看这幅画先分清浪：浪峰、浪谷与船的位置各有光——他的海面光来自天与水的反射；再看幸存者抓住什么，那块漂浮的船板就是全画的支点。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《九级浪》，作者或署名为伊凡·艾瓦佐夫斯基，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '九级浪 by the attributed maker (c. 1850) is a painting work in the Romanticism tradition of Europe. The image
+  opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 九级浪 (the attributed maker, 1850) serves as a painting example of landscape imagery and
+  a point of comparison with related works from the same region and across regions.
 ---
 
 ![《九级浪》](https://paint19c.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg)
@@ -92,3 +100,9 @@ note: |-
 「九级浪」取蒲福风级表的最高级，是「船与风浪搏斗」的浪漫主义母题；艾瓦佐夫斯基与透纳隔海呼应——他能把月光下的海面画出透明度，也能把风暴画成涌浪的力学，船体在浪尖被举起的角度就是风向。此幅尺幅近三米三，属于他晚年为学院口味所作的宏大海景，也是俄罗斯海景画的教科书级作品。
 
 看这幅画先分清浪：浪峰、浪谷与船的位置各有光——他的海面光来自天与水的反射；再看幸存者抓住什么，那块漂浮的船板就是全画的支点。
+
+## English
+
+九级浪 by the attributed maker (c. 1850) is a painting work in the Romanticism tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 九级浪 (the attributed maker, 1850) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

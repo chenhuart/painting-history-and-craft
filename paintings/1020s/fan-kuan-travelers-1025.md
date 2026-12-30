@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 绢本浅设色
 title_en: Travelers Among Mountains and Streams
-note: |-
-  一幅约作于十一世纪二十年代的绢本设色巨轴：《溪山行旅图》，画心206.3×103.3厘米——两米高的巨碑式山水，主峰堂堂，飞瀑一线，山脚商旅驴队行进于栈道上。记录署名范宽——与关仝、李成并称北宋三家，画华山、终南之险，为「北宋大家」之冠。现藏台北故宫博物院，公有领域。
-  
+note: '一幅约作于十一世纪二十年代的绢本设色巨轴：《溪山行旅图》，画心206.3×103.3厘米——两米高的巨碑式山水，主峰堂堂，飞瀑一线，山脚商旅驴队行进于栈道上。记录署名范宽——与关仝、李成并称北宋三家，画华山、终南之险，为「北宋大家」之冠。现藏台北故宫博物院，公有领域。
+
+
   此轴是中国山水画史上最负盛名的「巨碑式」构图：上半几乎全给主峰，山体以雨点皴积出坚硬质感，瀑布自山巅垂落如界石；行至画幅下方，一队行旅与驮铃仿佛可闻——山川如此之大，人如此之小，但路一直在走。宋代画论谓山水「可游可居」，此图是最佳注脚：观者被邀请进入那条栈道。公有领域使全图可自由高清下载与引用。
-  
-  看这幅画，先找右下角那队行旅——两米高的山，给人留的位置只有方寸，却走得坚定；再看主峰雨点皴的密与飞瀑的白，北宋山水的「雄」与「静」，在这两个细节里各占一半。
+
+
+  看这幅画，先找右下角那队行旅——两米高的山，给人留的位置只有方寸，却走得坚定；再看主峰雨点皴的密与飞瀑的白，北宋山水的「雄」与「静」，在这两个细节里各占一半。'
+description_zh: 本页是一件收录于中国图像序列的绢本设色文献《溪山行旅图》，作者或署名为范宽，年代著录为约1025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Travelers Among Mountains and Streams by the attributed maker (c. 1025) is a colour on silk work in the Northern
+  Song landscape tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中国序列补充一件绢本设色样本，年代著录为约1025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Travelers Among Mountains and Streams (the attributed maker, 1025) serves as a colour
+  on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《溪山行旅图》](https://pre19century.chenhua.net/paintings/1020s/fan-kuan-travelers-1025-3ff62dc3.jpg)
@@ -102,3 +110,9 @@ note: |-
 此轴是中国山水画史上最负盛名的「巨碑式」构图：上半几乎全给主峰，山体以雨点皴积出坚硬质感，瀑布自山巅垂落如界石；行至画幅下方，一队行旅与驮铃仿佛可闻——山川如此之大，人如此之小，但路一直在走。宋代画论谓山水「可游可居」，此图是最佳注脚：观者被邀请进入那条栈道。公有领域使全图可自由高清下载与引用。
 
 看这幅画，先找右下角那队行旅——两米高的山，给人留的位置只有方寸，却走得坚定；再看主峰雨点皴的密与飞瀑的白，北宋山水的「雄」与「静」，在这两个细节里各占一半。
+
+## English
+
+Travelers Among Mountains and Streams by the attributed maker (c. 1025) is a colour on silk work in the Northern Song landscape tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the China sequence, Travelers Among Mountains and Streams (the attributed maker, 1025) serves as a colour on silk example of landscape imagery and a point of comparison with related works from the same region and across regions.

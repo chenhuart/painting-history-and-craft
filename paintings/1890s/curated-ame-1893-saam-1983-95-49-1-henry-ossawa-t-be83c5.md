@@ -55,43 +55,31 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 27d98bb25bc1a852965b758709c1604526f87a3c664c617c222bb04fe463058b
 image_processing: long-edge-1600-q82
-image_alt_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》（Henry Ossawa
-  Tanner，1893）
-image_alt_en: SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink (Henry Ossawa
-  Tanner, 1893)
+image_alt_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》（Henry Ossawa Tanner，1893）
+image_alt_en: SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink (Henry Ossawa Tanner, 1893)
 image_credit: 维基共享资源，Public domain；原作：Henry Ossawa Tanner；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Henry Ossawa Tanner; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and
-  ink.jpg；Public domain；数字复制件。
-description_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲的一件油画作品，来源页著录创作年代约为1893年，作者为Henry
-  Ossawa Tanner。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink. Smithsonian, SAAM-1983.95.49
-  1 From Smithsonian: Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink on paper mounted on paperboard,
-  sheet: 10 3⁄8 x 8 3⁄8 in. (26.3 x 21.2 cm), Smithsonian American Art Museum, Gift of H. Alan and Melvin Frank,
-  1983.95.49'
-note: '《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲的一件油画作品，来源页著录创作年代约为1893年，作者为Henry
-  Ossawa Tanner。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  美洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入美洲的油画样本，用于完成区域配额并扩展该地区在1893年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入美洲的油画样本，用于完成区域配额并扩展该地区在1893年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from The Americas to complete the regional quota and broaden coverage around
-  1893.
-why_here_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》（Henry Ossawa
-  Tanner，约1893年）补入美洲序列，以油画题材扩展该区域在1893年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink (Henry Ossawa Tanner,
-  c. 1893) joins the The Americas sequence as a oil painting, broadening the region's coverage around 1893 and providing
-  a verifiable visual record for comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink.jpg；Public
+  domain；数字复制件。
+description_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲美洲传统绘画中的一件油画作品，作者为Henry
+  Ossawa Tanner，年代约1893年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+description_en: 'Created around 1893 by Henry Ossawa Tanner, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker,
+  1893, pastel and ink belongs to the visual tradition of the Americas and is rendered in Oil painting. It can be read as
+  a landscape image within Traditional painting of The Americas: begin with composition, light and surface, then check the
+  source page for cataloguing and rights.'
+note: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲美洲传统绘画中的一件油画作品，作者为Henry Ossawa
+  Tanner，年代约1893年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+purpose_zh: 为美洲序列补充一件油画样本，扩展该地区在1893年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the the Americas sequence, broadening the region's visual record around 1893 and
+  supporting comparison with related works.
+why_here_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Make》（Henry Ossawa Tanner，约1893年）纳入美洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the the Americas sequence, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and  (Henry
+  Ossawa Tanner, 1893) serves as a Oil painting example of landscape imagery and a point of comparison with related works
+  from the same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -134,17 +122,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: "Smithsonian American Art Institute\n \n https://americanart.si.edu/artwork/young-sabot-maker-23700"
-  description: 'Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink. Smithsonian, SAAM-1983.95.49 1
-    From Smithsonian: Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink on paper mounted on paperboard,
-    sheet: 10 3⁄8 x 8 3⁄8 in. (26.3 x 21.2 cm), Smithsonian American Art Museum, Gift of H. Alan and Melvin Frank,
-    1983.95.49'
+  description: 'Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink. Smithsonian, SAAM-1983.95.49 1 From Smithsonian:
+    Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink on paper mounted on paperboard, sheet: 10 3⁄8 x 8 3⁄8
+    in. (26.3 x 21.2 cm), Smithsonian American Art Museum, Gift of H. Alan and Melvin Frank, 1983.95.49'
   date_original: '1893'
   source_ref: File:SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink.jpg
   file_or_record: File:SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink.jpg
 evidence:
-  claim: 'SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink (1893), Henry Ossawa
-    Tanner; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license
-    metadata.'
+  claim: 'SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink (1893), Henry Ossawa Tanner;
+    Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:SAAM-1983.95.49_1,_Henry_Ossawa_Tanner,_The_Young_Sabot_Maker,_1893,_pastel_and_ink.jpg
@@ -166,19 +152,19 @@ audit:
 
 ![《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》](https://paint19c.chenhua.net/paintings/1890s/curated-ame-1893-saam-1983-95-49-1-henry-ossawa-t-be83c5-1712e484.jpg)
 
-《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲的一件油画作品，来源页著录创作年代约为1893年，作者为Henry Ossawa Tanner。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲美洲传统绘画中的一件油画作品，作者为Henry Ossawa Tanner，年代约1893年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入美洲的油画样本，用于完成区域配额并扩展该地区在1893年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的油画样本，用于扩展该地区在1893年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink](https://paint19c.chenhua.net/paintings/1890s/curated-ame-1893-saam-1983-95-49-1-henry-ossawa-t-be83c5-1712e484.jpg)
 
-Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink. Smithsonian, SAAM-1983.95.49 1 From Smithsonian: Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink on paper mounted on paperboard, sheet: 10 3⁄8 x 8 3⁄8 in. (26.3 x 21.2 cm), Smithsonian American Art Museum, Gift of H. Alan and Melvin Frank, 1983.95.49
+Created around 1893 by Henry Ossawa Tanner, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink belongs to the visual tradition of the Americas and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of The Americas: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of The Americas spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

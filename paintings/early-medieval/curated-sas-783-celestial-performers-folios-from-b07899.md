@@ -4,12 +4,12 @@ collection: paintings
 content_type: painting
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
-  manuscript 37837)》
+title: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra manuscript
+  37837)》
 title_en: Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
   manuscript 37837)
-title_original: Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
-  a kalpasutra manuscript 37837)
+title_original: Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
+  manuscript 37837)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 783
 date_label: '783'
@@ -58,44 +58,31 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: ecfa3f594ca1c472d654fbd7732e8934a6c434fdee64d932c9c76f9f709cad15
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
-  a kalpasutra manuscript 37837)》（佚名 / Unknown，783）
-image_alt_en: Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
-  a kalpasutra manuscript 37837) (佚名 / Unknown, 783)
+image_alt_zh: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
+  manuscript 37837)》（佚名 / Unknown，783）
+image_alt_en: Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
+  manuscript 37837) (佚名 / Unknown, 783)
 image_credit: 维基共享资源，Public domain；原作：佚名 / Unknown；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: 佚名 / Unknown; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers
-  folios from a kalpasutra manuscript 37837).jpg；Public domain；数字复制件。
-description_zh: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
-  a kalpasutra manuscript 37837)》是南亚的一件手抄本作品，来源页著录创作年代约为783年，作者为佚名 / Unknown。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: In Jain cosmology, Shakra's heaven is a blissful place where the jinas reside for eternity. It is
-  populated by celestial dancers, seen here as beautiful maidens sensuously poised in the text margins. On the lower
-  folio a male dancer accompanies the female dancers. These scenes are echoed in the textual descriptions of the
-  Kalpasutra celebrating the jina Mahavira. The manuscript displays innovative
-note: '《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
-  manuscript 37837)》是南亚的一件手抄本作品，来源页著录创作年代约为783年，作者为佚名 / Unknown。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  南亚的图像历史跨越多种媒介、语言与政治共同体。手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的手抄本样本，用于完成区域配额并扩展该地区在783年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的手抄本样本，用于完成区域配额并扩展该地区在783年前后图像脉络中的覆盖。
-purpose_en: Adds a illuminated manuscript sample from South Asia to complete the regional quota and broaden coverage
-  around 783.
-why_here_zh: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
-  a kalpasutra manuscript 37837)》（佚名 / Unknown，约783年）补入南亚序列，以手抄本题材扩展该区域在783年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
-  a kalpasutra manuscript 37837) (佚名 / Unknown, c. 783) joins the South Asia sequence as a illuminated manuscript,
-  broadening the region's coverage around 783 and providing a verifiable visual record for comparison with neighbouring
-  and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios
+  from a kalpasutra manuscript 37837).jpg；Public domain；数字复制件。
+description_zh: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers fol》（佚名，约783年）以手抄本创作，属于南亚的信仰题材。它可作为理解南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 783 and attributed to Anonymous, Celestial Performers- Folios from a Kalpasutra Manuscript (IA
+  mma celestial performers fol uses Illuminated manuscript to address selected themes imagery in the visual culture of South
+  Asia. Read it as part of Traditional painting of South Asia, comparing its composition and surface with related works from
+  the same region and period.
+note: 《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers fol》（佚名，约783年）以手抄本创作，属于南亚的信仰题材。它可作为理解南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为南亚序列补充一件手抄本样本，扩展该地区在783年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Illuminated manuscript sample to the South Asia sequence, broadening the region's visual record around
+  783 and supporting comparison with related works.
+why_here_zh: 《Celestial Performers- Folios from a Kalpasutra Manuscript (I》（佚名，约783年）纳入南亚图像序列，作为手抄本与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the South Asia sequence, Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial perf
+  (Anonymous, 783) serves as a Illuminated manuscript example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -137,24 +124,23 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: "Internet Archive identifier:  mma_celestial_performers_folios_from_a_kalpasutra_manuscript_37837  \n\
-    \  https://archive.org/download/mma_celestial_performers_folios_from_a_kalpasutra_manuscript_37837/37837.jpg"
-  description: In Jain cosmology, Shakra's heaven is a blissful place where the jinas reside for eternity. It is
-    populated by celestial dancers, seen here as beautiful maidens sensuously poised in the text margins. On the
-    lower folio a male dancer accompanies the female dancers. These scenes are echoed in the textual descriptions
-    of the Kalpasutra celebrating the jina Mahavira. The manuscript displays innovative
+  credit: "Internet Archive identifier:  mma_celestial_performers_folios_from_a_kalpasutra_manuscript_37837  \n  https://archive.org/download/mma_celestial_performers_folios_from_a_kalpasutra_manuscript_37837/37837.jpg"
+  description: In Jain cosmology, Shakra's heaven is a blissful place where the jinas reside for eternity. It is populated
+    by celestial dancers, seen here as beautiful maidens sensuously poised in the text margins. On the lower folio a male
+    dancer accompanies the female dancers. These scenes are echoed in the textual descriptions of the Kalpasutra celebrating
+    the jina Mahavira. The manuscript displays innovative
   date_original: '783'
-  source_ref: File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios
-    from a kalpasutra manuscript 37837).jpg
-  file_or_record: File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios
-    from a kalpasutra manuscript 37837).jpg
+  source_ref: File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
+    manuscript 37837).jpg
+  file_or_record: File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from
+    a kalpasutra manuscript 37837).jpg
 evidence:
   claim: 'Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
-    manuscript 37837) (783), 佚名 / Unknown; Source collection (see Wikimedia Commons file page); source: Wikimedia
-    Commons file page and license metadata.'
+    manuscript 37837) (783), 佚名 / Unknown; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
+    file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios
-    from a kalpasutra manuscript 37837).jpg
+  catalog_id: File:Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra
+    manuscript 37837).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Celestial_Performers-_Folios_from_a_Kalpasutra_Manuscript_(IA_mma_celestial_performers_folios_from_a_kalpasutra_manuscript_37837).jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -174,19 +160,19 @@ audit:
 
 ![《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra manuscript 37837)》](https://pre19century.chenhua.net/paintings/early-medieval/curated-sas-783-celestial-performers-folios-from-b07899-c0f4ee4c.jpg)
 
-《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra manuscript 37837)》是南亚的一件手抄本作品，来源页著录创作年代约为783年，作者为佚名 / Unknown。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers fol》（佚名，约783年）以手抄本创作，属于南亚的信仰题材。它可作为理解南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的手抄本样本，用于完成区域配额并扩展该地区在783年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的手抄本样本，用于扩展该地区在783年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers folios from a kalpasutra manuscript 37837)](https://pre19century.chenhua.net/paintings/early-medieval/curated-sas-783-celestial-performers-folios-from-b07899-c0f4ee4c.jpg)
 
-In Jain cosmology, Shakra's heaven is a blissful place where the jinas reside for eternity. It is populated by celestial dancers, seen here as beautiful maidens sensuously poised in the text margins. On the lower folio a male dancer accompanies the female dancers. These scenes are echoed in the textual descriptions of the Kalpasutra celebrating the jina Mahavira. The manuscript displays innovative
+Dated around 783 and attributed to Anonymous, Celestial Performers- Folios from a Kalpasutra Manuscript (IA mma celestial performers fol uses Illuminated manuscript to address selected themes imagery in the visual culture of South Asia. Read it as part of Traditional painting of South Asia, comparing its composition and surface with related works from the same region and period.
 
 The visual history of South Asia spans many media, languages and political communities. Illuminated manuscript works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

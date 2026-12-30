@@ -64,25 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Dahuting Eastern Han Tombs Mural - 19.jpg；CC0；数字复制件。
-description_zh: 《Dahuting Eastern Han Tombs Mural - 19》是东亚的一件墓室壁画作品，来源页著录创作年代约为2012年，作者为Gary Todd。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Two painted Han tombs, Dahuting Village, near Xinmi, Henan Province. Complete indexed photo collection
-  at WorldHistoryPics.com.
-note: '《Dahuting Eastern Han Tombs Mural - 19》是东亚的一件墓室壁画作品，来源页著录创作年代约为2012年，作者为Gary Todd。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  东亚的图像历史跨越多种媒介、语言与政治共同体。墓室壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东亚的墓室壁画样本，用于完成区域配额并扩展该地区在2012年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入东亚的墓室壁画样本，用于完成区域配额并扩展该地区在2012年前后图像脉络中的覆盖。
-purpose_en: Adds a tomb mural sample from East Asia to complete the regional quota and broaden coverage around 2012.
-why_here_zh: 《Dahuting Eastern Han Tombs Mural - 19》（Gary Todd，约2012年）补入东亚序列，以墓室壁画题材扩展该区域在2012年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Dahuting Eastern Han Tombs Mural - 19 (Gary Todd, c. 2012) joins the East Asia sequence as a tomb mural,
-  broadening the region's coverage around 2012 and providing a verifiable visual record for comparison with neighbouring
-  and cross-regional entries.
+description_zh: 《Dahuting Eastern Han Tombs Mural - 19》（Gary Todd，约2012年）以墓室壁画创作，属于东亚的信仰题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 2012 and attributed to Gary Todd, Dahuting Eastern Han Tombs Mural - 19 uses Tomb mural to address
+  selected themes imagery in the visual culture of East Asia. Read it as part of Traditional painting of East Asia, comparing
+  its composition and surface with related works from the same region and period.
+note: 《Dahuting Eastern Han Tombs Mural - 19》（Gary Todd，约2012年）以墓室壁画创作，属于东亚的信仰题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为东亚序列补充一件墓室壁画样本，扩展该地区在2012年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Tomb mural sample to the East Asia sequence, broadening the region's visual record around 2012 and supporting
+  comparison with related works.
+why_here_zh: 《Dahuting Eastern Han Tombs Mural - 19》（Gary Todd，约2012年）纳入东亚图像序列，作为墓室壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东亚传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the East Asia sequence, Dahuting Eastern Han Tombs Mural - 19 (Gary Todd, 2012) serves as a Tomb mural example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -125,14 +117,13 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: https://www.flickr.com/photos/101561334@N08/10288216315/
-  description: Two painted Han tombs, Dahuting Village, near Xinmi, Henan Province. Complete indexed photo collection
-    at WorldHistoryPics.com.
+  description: Two painted Han tombs, Dahuting Village, near Xinmi, Henan Province. Complete indexed photo collection at WorldHistoryPics.com.
   date_original: '2012'
   source_ref: File:Dahuting Eastern Han Tombs Mural - 19.jpg
   file_or_record: File:Dahuting Eastern Han Tombs Mural - 19.jpg
 evidence:
-  claim: 'Dahuting Eastern Han Tombs Mural - 19 (2012), Gary Todd; Source collection (see Wikimedia Commons file
-    page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Dahuting Eastern Han Tombs Mural - 19 (2012), Gary Todd; Source collection (see Wikimedia Commons file page); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Dahuting Eastern Han Tombs Mural - 19.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Dahuting_Eastern_Han_Tombs_Mural_-_19.jpg
@@ -154,19 +145,19 @@ audit:
 
 ![《Dahuting Eastern Han Tombs Mural - 19》](https://paint21c.chenhua.net/paintings/2010s/curated-eas-2012-dahuting-eastern-han-tombs-mural-37a68a-67065269.jpg)
 
-《Dahuting Eastern Han Tombs Mural - 19》是东亚的一件墓室壁画作品，来源页著录创作年代约为2012年，作者为Gary Todd。本条目依据维基共享资源文件页及其许可元数据整理，作为东亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Dahuting Eastern Han Tombs Mural - 19》（Gary Todd，约2012年）以墓室壁画创作，属于东亚的信仰题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 东亚的图像历史跨越多种媒介、语言与政治共同体。墓室壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东亚的墓室壁画样本，用于完成区域配额并扩展该地区在2012年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东亚的墓室壁画样本，用于扩展该地区在2012年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Dahuting Eastern Han Tombs Mural - 19](https://paint21c.chenhua.net/paintings/2010s/curated-eas-2012-dahuting-eastern-han-tombs-mural-37a68a-67065269.jpg)
 
-Two painted Han tombs, Dahuting Village, near Xinmi, Henan Province. Complete indexed photo collection at WorldHistoryPics.com.
+Dated around 2012 and attributed to Gary Todd, Dahuting Eastern Han Tombs Mural - 19 uses Tomb mural to address selected themes imagery in the visual culture of East Asia. Read it as part of Traditional painting of East Asia, comparing its composition and surface with related works from the same region and period.
 
 The visual history of East Asia spans many media, languages and political communities. Tomb mural works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

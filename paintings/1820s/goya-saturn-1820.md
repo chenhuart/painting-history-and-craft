@@ -7,7 +7,7 @@ review_status: clean
 title: 《农神吞噬其子》
 image_alt_zh: 《农神吞噬其子》
 year: 1820
-date_label: "1819–1823"
+date_label: 1819–1823
 era: 19世纪
 kind: 尘世
 theme: 世事
@@ -77,12 +77,20 @@ image_original_sha256: 3e796e54d7918d6c11ec6c2ac2cb2bb246359cb5c27178f690007460e
 image_processing: long-edge-1600-q82
 title_original: File:Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1819–1823年间的油画：《农神吞噬其子》——罗马农神萨图尔努斯咬着自己儿子的头，眼白翻起，四肢在黑暗中挣动。记录署名弗朗西斯科·戈雅——此时已进入他在马德里郊外「欢愉之屋」创作的黑色绘画时期——现藏马德里普拉多博物馆，1820年前后转绘于布面，画幅143.5×81.4厘米，公有领域。
-  
+note: '一幅1819–1823年间的油画：《农神吞噬其子》——罗马农神萨图尔努斯咬着自己儿子的头，眼白翻起，四肢在黑暗中挣动。记录署名弗朗西斯科·戈雅——此时已进入他在马德里郊外「欢愉之屋」创作的黑色绘画时期——现藏马德里普拉多博物馆，1820年前后转绘于布面，画幅143.5×81.4厘米，公有领域。
+
+
   农神吞子是希腊神话中克洛诺斯的罗马版：为防止被子女推翻，他吞下刚出生的孩子。戈雅晚年失聪、政局失望，在住宅外墙直接画下这批黑色绘画，笔触粗粝、底色焦黑，被称作非理性的现代性开端；此幅于1820年代从墙上转印到布面，才得以进入收藏与流通。
-  
-  看这幅画先看那只举到画面外的手：它几乎要伸出画框——黑暗里的暴力需要一个出口；再看父亲的眼睛，白多黑少，疯与醒的界线就画在那里。
+
+
+  看这幅画先看那只举到画面外的手：它几乎要伸出画框——黑暗里的暴力需要一个出口；再看父亲的眼睛，白多黑少，疯与醒的界线就画在那里。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（壁画转布面）文献《农神吞噬其子》，作者或署名为弗朗西斯科·戈雅，年代著录为1819–1823。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1820 by the attributed maker, 农神吞噬其子 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a selected themes image within Romanticism: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画（壁画转布面）样本，年代著录为1819–1823，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 农神吞噬其子 (the attributed maker, 1820) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《农神吞噬其子》](https://paint19c.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg)
@@ -92,3 +100,9 @@ note: |-
 农神吞子是希腊神话中克洛诺斯的罗马版：为防止被子女推翻，他吞下刚出生的孩子。戈雅晚年失聪、政局失望，在住宅外墙直接画下这批黑色绘画，笔触粗粝、底色焦黑，被称作非理性的现代性开端；此幅于1820年代从墙上转印到布面，才得以进入收藏与流通。
 
 看这幅画先看那只举到画面外的手：它几乎要伸出画框——黑暗里的暴力需要一个出口；再看父亲的眼睛，白多黑少，疯与醒的界线就画在那里。
+
+## English
+
+Created around 1820 by the attributed maker, 农神吞噬其子 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Romanticism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 农神吞噬其子 (the attributed maker, 1820) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

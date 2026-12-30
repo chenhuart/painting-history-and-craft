@@ -53,15 +53,12 @@ license_snapshot:
   credit: Ivan Aivazovsky
   description: Shipwreck on a Stormy Morning | Sotheby's Lot.8 | 1895 date QS:P571,+1895-00-00T00:00:00Z/9
   date_original: '1895'
-  source_ref: File:Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning,
-    1895.jpg
-  file_or_record: File:Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning,
-    1895.jpg
+  source_ref: File:Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895.jpg
+  file_or_record: File:Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895.jpg
 evidence:
   claim: 1895 《Ivan Konstantinovich Aivazovsky - Ship》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning,
-    1895.jpg
+  catalog_id: File:Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_on_a_Stormy_Morning,_1895.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -87,14 +84,24 @@ image_original_sha256: 7299c8d161917856425d5cd1180737541fa7f8e93068012db5de1fde4
 image_processing: long-edge-1600-q82
 title_original: Ivan Konstantinovich Aivazovsky - Ship
 title_note: 按源站文件名/题名补全
-note: |-
-  一幅 1895 年的油画，原题 Shipwreck on a Stormy Morning（暴风雨早晨的沉船），作者是俄国艺术家伊凡·艾瓦佐夫斯基，归入浪漫主义，现藏信息未著录，图像属公有领域。
-  
+note: '一幅 1895 年的油画，原题 Shipwreck on a Stormy Morning（暴风雨早晨的沉船），作者是俄国艺术家伊凡·艾瓦佐夫斯基，归入浪漫主义，现藏信息未著录，图像属公有领域。
+
+
   艾瓦佐夫斯基以海景画世其家，一生留下数千幅与海洋有关的作品，黑海是他反复描绘的水域。浪漫主义的海不以风景为目的，而以人的处境为目的：风暴、失船与幸存，都是命运在人身上留下的刻度。
-  
+
+
   看这类海景先找光线：暴风雨早晨的天光低而冷，浪峰被照亮，浪谷沉入暗部；再找船：船体倾斜、桅杆折断或半沉，人的小点与浪的体量形成对比。画面的紧张感来自这种比例的悬殊：海越大，人越小。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在浪漫主义一路的海景传统里，沉船主题把自然的伟力与人的脆弱放在同一张画布上，是 19 世纪海洋画最动人的母题之一。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在浪漫主义一路的海景传统里，沉船主题把自然的伟力与人的脆弱放在同一张画布上，是 19 世纪海洋画最动人的母题之一。'
+description_zh: 本页是一件收录于跨地域图像序列的油画文献《暴风雨早晨的沉船》，作者或署名为Ivan Aivazovsky，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Shipwreck on a Stormy Morning (Ivan Aivazovsky, c. 1895) is a oil painting work from transregional contexts,
+  placed within Romanticism and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) serves as a oil
+  painting example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895](https://paint19c.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg)
@@ -106,3 +113,9 @@ note: |-
 看这类海景先找光线：暴风雨早晨的天光低而冷，浪峰被照亮，浪谷沉入暗部；再找船：船体倾斜、桅杆折断或半沉，人的小点与浪的体量形成对比。画面的紧张感来自这种比例的悬殊：海越大，人越小。
 
 此件未著录馆藏与尺寸，观看以画面为准。在浪漫主义一路的海景传统里，沉船主题把自然的伟力与人的脆弱放在同一张画布上，是 19 世纪海洋画最动人的母题之一。
+
+## English
+
+Shipwreck on a Stormy Morning (Ivan Aivazovsky, c. 1895) is a oil painting work from transregional contexts, placed within Romanticism and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

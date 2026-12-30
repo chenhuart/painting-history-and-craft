@@ -58,34 +58,25 @@ image_processing: long-edge-1600-q82
 image_alt_zh: 《In a Cafe aka Absinthe by Edgar Degas (52256229739)》（Adrian Scottow from London, England，2022）
 image_alt_en: In a Cafe aka Absinthe by Edgar Degas (52256229739) (Adrian Scottow from London, England, 2022)
 image_credit: 维基共享资源，CC BY-SA 2.0；原作：Adrian Scottow from London, England；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, CC BY-SA 2.0; maker: Adrian Scottow from London, England; file page checked
-  2026-12-29'
+image_credit_en: 'Wikimedia Commons, CC BY-SA 2.0; maker: Adrian Scottow from London, England; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:In a Cafe aka Absinthe by Edgar Degas (52256229739).jpg；CC BY-SA 2.0；数字复制件。
-description_zh: 《In a Cafe aka Absinthe by Edgar Degas (52256229739)》是欧洲的一件油画作品，来源页著录创作年代约为2022年，作者为Adrian Scottow
-  from London, England。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: In a Cafe aka Absinthe by Edgar Degas (52256229739) is a oil painting from Europe, dated around
-  2022; see the Wikimedia Commons file page for cataloguing.
-note: '《In a Cafe aka Absinthe by Edgar Degas (52256229739)》是欧洲的一件油画作品，来源页著录创作年代约为2022年，作者为Adrian Scottow from London,
-  England。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的油画样本，用于完成区域配额并扩展该地区在2022年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入欧洲的油画样本，用于完成区域配额并扩展该地区在2022年前后图像脉络中的覆盖。
-purpose_en: Adds a oil painting sample from Europe to complete the regional quota and broaden coverage around 2022.
-why_here_zh: 《In a Cafe aka Absinthe by Edgar Degas (52256229739)》（Adrian Scottow from London, England，约2022年）补入欧洲序列，以油画题材扩展该区域在2022年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: In a Cafe aka Absinthe by Edgar Degas (52256229739) (Adrian Scottow from London, England, c. 2022)
-  joins the Europe sequence as a oil painting, broadening the region's coverage around 2022 and providing a verifiable
-  visual record for comparison with neighbouring and cross-regional entries.
+description_zh: 《In a Cafe aka Absinthe by Edgar Degas (52256229739)》（Adrian Scottow from London, England，约2022年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: In a Cafe aka Absinthe by Edgar Degas (52256229739) (Adrian Scottow from London, England, c. 2022) is a Oil
+  painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+note: 《In a Cafe aka Absinthe by Edgar Degas (52256229739)》（Adrian Scottow from London, England，约2022年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在2022年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 2022 and supporting
+  comparison with related works.
+why_here_zh: 《In a Cafe aka Absinthe by Edgar Degas (52256229739)》（Adrian Scottow from London, En，约2022年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, In a Cafe aka Absinthe by Edgar Degas (52256229739) (Adrian Scottow from London, England,
+  2022) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -128,14 +119,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY-SA 2.0
   credit: In a Cafe aka Absinthe by Edgar Degas
-  description: In a Cafe aka Absinthe by Edgar Degas (52256229739) is a oil painting from Europe, dated around 2022;
-    see the Wikimedia Commons file page for cataloguing.
+  description: In a Cafe aka Absinthe by Edgar Degas (52256229739) is a oil painting from Europe, dated around 2022; see the
+    Wikimedia Commons file page for cataloguing.
   date_original: '2022'
   source_ref: File:In a Cafe aka Absinthe by Edgar Degas (52256229739).jpg
   file_or_record: File:In a Cafe aka Absinthe by Edgar Degas (52256229739).jpg
 evidence:
-  claim: 'In a Cafe aka Absinthe by Edgar Degas (52256229739) (2022), Adrian Scottow from London, England; Source
-    collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'In a Cafe aka Absinthe by Edgar Degas (52256229739) (2022), Adrian Scottow from London, England; Source collection
+    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:In a Cafe aka Absinthe by Edgar Degas (52256229739).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:In_a_Cafe_aka_Absinthe_by_Edgar_Degas_(52256229739).jpg
@@ -157,19 +148,19 @@ audit:
 
 ![《In a Cafe aka Absinthe by Edgar Degas (52256229739)》](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2022-in-a-cafe-aka-absinthe-by-edgar--6e26f0-f69e0c16.jpg)
 
-《In a Cafe aka Absinthe by Edgar Degas (52256229739)》是欧洲的一件油画作品，来源页著录创作年代约为2022年，作者为Adrian Scottow from London, England。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《In a Cafe aka Absinthe by Edgar Degas (52256229739)》（Adrian Scottow from London, England，约2022年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的油画样本，用于完成区域配额并扩展该地区在2022年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在2022年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![In a Cafe aka Absinthe by Edgar Degas (52256229739)](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2022-in-a-cafe-aka-absinthe-by-edgar--6e26f0-f69e0c16.jpg)
 
-In a Cafe aka Absinthe by Edgar Degas (52256229739) is a oil painting from Europe, dated around 2022; see the Wikimedia Commons file page for cataloguing.
+In a Cafe aka Absinthe by Edgar Degas (52256229739) (Adrian Scottow from London, England, c. 2022) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

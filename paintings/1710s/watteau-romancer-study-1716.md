@@ -89,11 +89,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: ''
 medium_detail: 素描
-note: |-
-  一页约1716年的素描：《〈说书人〉习作》，画幅35×27.5厘米。记录署名让-安托万·华托——洛可可代表画家；克利夫兰艺术博物馆藏，CC0 开放。
+note: '一页约1716年的素描：《〈说书人〉习作》，画幅35×27.5厘米。记录署名让-安托万·华托——洛可可代表画家；克利夫兰艺术博物馆藏，CC0 开放。
+
   说书人（conteur）是华托反复描绘的题材：民间艺人手举卷轴，向围拢的听众讲故事——市井的喧闹被画成诗意的场景，是华托把底层题材贵族化的尝试。此页是习作而非成品：素描稿让画家的犹豫、修改与尝试留在纸面上，比完成品更接近创作现场。华托素描多用炭笔与淡彩，松动的线条正是其辨识度。画面细节以著录为准，不虚构图中人物。
+
   看这页先找修改痕迹——起稿的线与被加粗的轮廓，那里藏着画家思考的过程；习作没有成品的光鲜，却是最诚实的档案。
-  补充：画面为说书人习作，素描的人物动态构成主体；观看时先找人物的姿态，再看线条的运用。
+
+  补充：画面为说书人习作，素描的人物动态构成主体；观看时先找人物的姿态，再看线条的运用。'
+description_zh: 本页是一件收录于欧洲图像序列的素描文献《〈说书人〉习作》，作者或署名为让-安托万·华托，年代著录为c. 1716。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Study for "The Romancer" (Le Conteur) by Jean-Antoine Watteau (c. 1716) is a drawing work in the Rococo tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件素描样本，年代著录为c. 1716，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Study for "The Romancer" (Le Conteur) (Jean-Antoine Watteau, 1716) serves as a drawing
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 ![《〈说书人〉习作》](https://pre19century.chenhua.net/paintings/1710s/watteau-romancer-study-1716-490b8882.jpg)
 
@@ -103,3 +112,9 @@ note: |-
 
 看这页先找修改痕迹——起稿的线与被加粗的轮廓，那里藏着画家思考的过程；习作没有成品的光鲜，却是最诚实的档案。
 补充：画面为说书人习作，素描的人物动态构成主体；观看时先找人物的姿态，再看线条的运用。
+
+## English
+
+Study for "The Romancer" (Le Conteur) by Jean-Antoine Watteau (c. 1716) is a drawing work in the Rococo tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Study for "The Romancer" (Le Conteur) (Jean-Antoine Watteau, 1716) serves as a drawing example of selected themes imagery and a point of comparison with related works from the same region and across regions.

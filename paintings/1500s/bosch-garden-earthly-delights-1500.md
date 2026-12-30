@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（橡木板三联画）
 title_en: The Garden of Earthly Delights
-note: |-
-  一幅约 1490–1510 年的木板油画三联：《人间乐园》，中幅画心 205.5×384.9 厘米——近四米长的连续画面。记录署名希罗尼穆斯·博斯，现藏马德里普拉多博物馆，公有领域开放。
-  
+note: '一幅约 1490–1510 年的木板油画三联：《人间乐园》，中幅画心 205.5×384.9 厘米——近四米长的连续画面。记录署名希罗尼穆斯·博斯，现藏马德里普拉多博物馆，公有领域开放。
+
+
   三联画按左、中、右三段展开：左幅是伊甸园，上帝把夏娃带给亚当；中幅是人间乐园——水池、鸟兽与奇形怪状的人群在其中游戏，奇花异果与怪物遍布；右幅是地狱，音乐与乐器变成刑具，树人在火中哀号。源站未提供画面描述，此处按三联传统形制与博斯公认题材概述；全画以细笔透明罩染完成，怪物虽奇，结构却严谨可辨。三联原为布鲁塞尔范·哈斯贝克的家族礼拜堂而绘，十六世纪中叶入鲁菲厄家族收藏，后归西班牙王室，最终入普拉多。
-  
-  看这幅画要分段：先在中幅数一遍那些不合常理的组合——人与动物、果实与刑具彼此嫁接；再看左右两幅的光线：左幅晨光初启，右幅彻夜燃烧，中幅正处于两者之间。
+
+
+  看这幅画要分段：先在中幅数一遍那些不合常理的组合——人与动物、果实与刑具彼此嫁接；再看左右两幅的光线：左幅晨光初启，右幅彻夜燃烧，中幅正处于两者之间。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《人间乐园》，作者或署名为希罗尼穆斯·博斯，年代著录为约1490–1510。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1500 by the attributed maker, The Garden of Earthly Delights belongs to the visual tradition
+  of Europe and is rendered in oil painting. It can be read as a selected themes image within Northern Renaissance: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为约1490–1510，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Garden of Earthly Delights (the attributed maker, 1500) serves as a oil painting
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《人间乐园》](https://pre19century.chenhua.net/paintings/1500s/bosch-garden-earthly-delights-1500-2d73f937.jpg)
@@ -102,3 +110,9 @@ note: |-
 三联画按左、中、右三段展开：左幅是伊甸园，上帝把夏娃带给亚当；中幅是人间乐园——水池、鸟兽与奇形怪状的人群在其中游戏，奇花异果与怪物遍布；右幅是地狱，音乐与乐器变成刑具，树人在火中哀号。源站未提供画面描述，此处按三联传统形制与博斯公认题材概述；全画以细笔透明罩染完成，怪物虽奇，结构却严谨可辨。三联原为布鲁塞尔范·哈斯贝克的家族礼拜堂而绘，十六世纪中叶入鲁菲厄家族收藏，后归西班牙王室，最终入普拉多。
 
 看这幅画要分段：先在中幅数一遍那些不合常理的组合——人与动物、果实与刑具彼此嫁接；再看左右两幅的光线：左幅晨光初启，右幅彻夜燃烧，中幅正处于两者之间。
+
+## English
+
+Created around 1500 by the attributed maker, The Garden of Earthly Delights belongs to the visual tradition of Europe and is rendered in oil painting. It can be read as a selected themes image within Northern Renaissance: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, The Garden of Earthly Delights (the attributed maker, 1500) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

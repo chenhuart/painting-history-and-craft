@@ -51,8 +51,7 @@ license_snapshot:
   fetched_at: '2026-11-09T12:29:38'
   raw_license: Public domain
   credit: George Benjamin Luks
-  description: Portrait of a Boy, by George Benjamin Luks | Portrait of a Boy, by
-    George Benjamin Luks | https://www.artsy.net/artwork/george-benjamin-luks-portrait-of-a-boy
+  description: Portrait of a Boy, by George Benjamin Luks | Portrait of a Boy, by George Benjamin Luks | https://www.artsy.net/artwork/george-benjamin-luks-portrait-of-a-boy
     | between 1900 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Portrait of a Boy, by George Benjamin Luks.png
@@ -86,14 +85,23 @@ image_original_sha256: c63d1c32bfd1c0c6c6827b3a141ae668271bdebe3b67aaeab4a534683
 image_processing: long-edge-1600-q82
 title_original: 'Portrait of a Boy, by George Benjamin '
 title_note: 题名按源站对象页清理
-note: |-
-  乔治·本杰明·卢克斯约 1900 年的油画，题为《男孩肖像》，归入垃圾箱画派传统，现藏信息未著录，图像属公有领域。
-  
+note: '乔治·本杰明·卢克斯约 1900 年的油画，题为《男孩肖像》，归入垃圾箱画派传统，现藏信息未著录，图像属公有领域。
+
+
   卢克斯是美国写实绘画的代表人物，以画街头人物、酒吧与贫民区著称，后来被归入“垃圾箱画派”。他的肖像不修饰：脸被画得粗糙，颜色 thick 而肯定，人物带着劳动者特有的固执。
-  
+
+
   看这类肖像先找眼神：卢克斯笔下的人物通常直视观者，眼白与瞳孔用厚色点出；再看底色：背景多为暗褐或灰绿，让人物从阴影里浮出来。
-  
-  此件未著录馆藏与尺寸，观看以画面为准。在垃圾箱画派的传统里，卢克斯把肖像画成一种社会记录：男孩的脸不是理想化的美，而是纽约街头一张具体的、未被磨平的脸。这张画因此有了档案价值：一个世纪之交的男孩，被一双画家的眼睛认真看过。
+
+
+  此件未著录馆藏与尺寸，观看以画面为准。在垃圾箱画派的传统里，卢克斯把肖像画成一种社会记录：男孩的脸不是理想化的美，而是纽约街头一张具体的、未被磨平的脸。这张画因此有了档案价值：一个世纪之交的男孩，被一双画家的眼睛认真看过。'
+description_zh: 本页是一件收录于跨地域图像序列的油画文献《男孩肖像》，作者或署名为George Benjamin Luks，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by George Benjamin Luks, Portrait of a Boy belongs to the visual tradition of transregional
+  contexts and is rendered in oil painting. It can be read as a selected themes image within Ashcan School: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件油画样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of a Boy (George Benjamin Luks, 1900) serves as a oil painting
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of a Boy, by George Benjamin Luks](https://paint20c.chenhua.net/paintings/1900s/auto-2df8ce6f-c63d1c32.png)
@@ -105,3 +113,9 @@ note: |-
 看这类肖像先找眼神：卢克斯笔下的人物通常直视观者，眼白与瞳孔用厚色点出；再看底色：背景多为暗褐或灰绿，让人物从阴影里浮出来。
 
 此件未著录馆藏与尺寸，观看以画面为准。在垃圾箱画派的传统里，卢克斯把肖像画成一种社会记录：男孩的脸不是理想化的美，而是纽约街头一张具体的、未被磨平的脸。这张画因此有了档案价值：一个世纪之交的男孩，被一双画家的眼睛认真看过。
+
+## English
+
+Created around 1900 by George Benjamin Luks, Portrait of a Boy belongs to the visual tradition of transregional contexts and is rendered in oil painting. It can be read as a selected themes image within Ashcan School: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Portrait of a Boy (George Benjamin Luks, 1900) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

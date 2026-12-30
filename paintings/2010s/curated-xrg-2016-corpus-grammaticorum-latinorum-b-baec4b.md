@@ -57,42 +57,31 @@ image_original_sha256: 2752f0fa2e6d0dd5d20fc5e2b737749c02de9412dd2c98b055a51e497
 image_processing: long-edge-1600-q82
 image_alt_zh: 《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt》（Unknown
   author Unknown author，2016）
-image_alt_en: Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt
-  (Unknown author Unknown author, 2016)
+image_alt_en: Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt (Unknown
+  author Unknown author, 2016)
 image_credit: 维基共享资源，CC0；原作：Unknown author Unknown author；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC0; maker: Unknown author Unknown author; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta
-  diversa) - Ausschnitt.jpg；CC0；数字复制件。
-description_zh: 《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) -
-  Ausschnitt》是跨地域的一件壁画/手抄本作品，来源页著录创作年代约为2016年，作者为Unknown author Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: The Alphabets in the Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av. This
-  work was presumably created in the late 8th century (779–797 ?) in the Abbey of Fleury and is a significant example
-  of the artistic development of insular stylistic forms on the European mainland. With three decorative pages and
-  almost 140 initials, the manuscript impresses with its rich ornamentati
-note: '《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt》是跨地域的一件壁画/手抄本作品，来源页著录创作年代约为2016年，作者为Unknown
-  author Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  跨地域的图像历史跨越多种媒介、语言与政治共同体。壁画/手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入跨地域的壁画/手抄本样本，用于完成区域配额并扩展该地区在2016年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入跨地域的壁画/手抄本样本，用于完成区域配额并扩展该地区在2016年前后图像脉络中的覆盖。
-purpose_en: Adds a painting sample from Transregional to complete the regional quota and broaden coverage around
-  2016.
-why_here_zh: 《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt》（Unknown
-  author Unknown author，约2016年）补入跨地域序列，以壁画/手抄本题材扩展该区域在2016年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt
-  (Unknown author Unknown author, c. 2016) joins the Transregional sequence as a painting, broadening the region's
-  coverage around 2016 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+provenance_note: 维基共享资源文件页：File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa)
+  - Ausschnitt.jpg；CC0；数字复制件。
+description_zh: 《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta divers》是跨地域跨地域传统绘画中的一件壁画/手抄本作品，作者为Unknown
+  author Unknown author，年代约2016年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+description_en: 'Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta divers by Unknown author
+  Unknown author (c. 2016) is a Painting work in the Traditional painting of Transregional tradition of transregional contexts.
+  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
+  how the source record documents the object.'
+note: 《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta divers》是跨地域跨地域传统绘画中的一件壁画/手抄本作品，作者为Unknown
+  author Unknown author，年代约2016年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+purpose_zh: 为跨地域序列补充一件壁画/手抄本样本，扩展该地区在2016年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Painting sample to the transregional contexts sequence, broadening the region's visual record around 2016
+  and supporting comparison with related works.
+why_here_zh: 《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod.》（Unknown author Unknown author，约2016年）纳入跨地域图像序列，作为壁画/手抄本与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the transregional contexts sequence, Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f.
+  1av (Alphab (Unknown author Unknown author, 2016) serves as a Painting example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -136,22 +125,19 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: https://www.e-codices.unifr.ch/en/bbb/0207/1av/0/
-  description: The Alphabets in the Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av. This
-    work was presumably created in the late 8th century (779–797 ?) in the Abbey of Fleury and is a significant
-    example of the artistic development of insular stylistic forms on the European mainland. With three decorative
-    pages and almost 140 initials, the manuscript impresses with its rich ornamentati
+  description: The Alphabets in the Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av. This work was
+    presumably created in the late 8th century (779–797 ?) in the Abbey of Fleury and is a significant example of the artistic
+    development of insular stylistic forms on the European mainland. With three decorative pages and almost 140 initials,
+    the manuscript impresses with its rich ornamentati
   date_original: '2016'
-  source_ref: File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa)
-    - Ausschnitt.jpg
-  file_or_record: File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa)
-    - Ausschnitt.jpg
+  source_ref: File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt.jpg
+  file_or_record: File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt.jpg
 evidence:
-  claim: 'Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt
-    (2016), Unknown author Unknown author; Source collection (see Wikimedia Commons file page); source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt (2016),
+    Unknown author Unknown author; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa)
-    - Ausschnitt.jpg
+  catalog_id: File:Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Corpus_Grammaticorum_Latinorum,_Bern,_Burgerbibliothek,_Cod._207,_f._1av_(Alphabeta_diversa)_-_Ausschnitt.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -171,19 +157,19 @@ audit:
 
 ![《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt》](https://paint21c.chenhua.net/paintings/2010s/curated-xrg-2016-corpus-grammaticorum-latinorum-b-baec4b-d582d9e8.jpg)
 
-《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt》是跨地域的一件壁画/手抄本作品，来源页著录创作年代约为2016年，作者为Unknown author Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为跨地域区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta divers》是跨地域跨地域传统绘画中的一件壁画/手抄本作品，作者为Unknown author Unknown author，年代约2016年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。壁画/手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入跨地域的壁画/手抄本样本，用于完成区域配额并扩展该地区在2016年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的壁画/手抄本样本，用于扩展该地区在2016年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta diversa) - Ausschnitt](https://paint21c.chenhua.net/paintings/2010s/curated-xrg-2016-corpus-grammaticorum-latinorum-b-baec4b-d582d9e8.jpg)
 
-The Alphabets in the Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av. This work was presumably created in the late 8th century (779–797 ?) in the Abbey of Fleury and is a significant example of the artistic development of insular stylistic forms on the European mainland. With three decorative pages and almost 140 initials, the manuscript impresses with its rich ornamentati
+Corpus Grammaticorum Latinorum, Bern, Burgerbibliothek, Cod. 207, f. 1av (Alphabeta divers by Unknown author Unknown author (c. 2016) is a Painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Transregional spans many media, languages and political communities. Painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

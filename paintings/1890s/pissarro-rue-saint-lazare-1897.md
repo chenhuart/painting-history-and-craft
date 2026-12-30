@@ -25,7 +25,9 @@ themes_secondary: []
 why_included: 铁路车站周边的街道，是印象派观察城市速度的入口。
 why_included_en: Rue Saint-Lazare, Paris
 summary: 毕沙罗 1890 年代的石版画系列之一，用快速线条记录圣拉扎尔车站周边的人流与街景。
-summary_en: Pissarro first worked in lithography in 1874 but, after a dozen attempts, abandoned the medium until 1894. Then, within the space of a few years, he executed about 50 examples. These lithographs record a variety of subjects, including scenes of Rouen and Paris. The artist's bold, quickly drawn lines capture the energy and bustle of these cities.
+summary_en: Pissarro first worked in lithography in 1874 but, after a dozen attempts, abandoned the medium until 1894. Then,
+  within the space of a few years, he executed about 50 examples. These lithographs record a variety of subjects, including
+  scenes of Rouen and Paris. The artist's bold, quickly drawn lines capture the energy and bustle of these cities.
 visual_motifs:
 - 石版画
 - 铁路
@@ -95,14 +97,23 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  卡米耶·毕沙罗 1897 年的石版画，图像 21 × 14.2 厘米，题为《巴黎圣拉扎尔街》，藏克利夫兰艺术博物馆，由 John L. Severance Fund 资助购藏，以 CC0 开放。
-  
+note: '卡米耶·毕沙罗 1897 年的石版画，图像 21 × 14.2 厘米，题为《巴黎圣拉扎尔街》，藏克利夫兰艺术博物馆，由 John L. Severance Fund 资助购藏，以 CC0 开放。
+
+
   这是毕沙罗 1890 年代的石版画系列之一，用快速线条记录圣拉扎尔车站周边的人流与街景。石版画的颗粒感天生适合画城市：线条可以密到像雨，也可以疏到只剩轮廓，正对应街上人潮的时密时疏。
-  
+
+
   看这张画先找人流：街上的人被画成短促的竖线与点，没有一张清楚的脸；再找建筑：立面用平行线排成网格，窗户是暗的方块。毕沙罗把车站周边画成城市呼吸的截面。
-  
-  在“城市与日常”的铁路线索里，圣拉扎尔街是印象派观察城市速度的样本：铁路车站周边的街道，是 19 世纪末巴黎新旧生活交汇的现场，毕沙罗用版画把它留了下来。
+
+
+  在“城市与日常”的铁路线索里，圣拉扎尔街是印象派观察城市速度的样本：铁路车站周边的街道，是 19 世纪末巴黎新旧生活交汇的现场，毕沙罗用版画把它留了下来。'
+description_zh: 本页是一件收录于欧洲图像序列的石版画文献《巴黎圣拉扎尔街》，作者或署名为卡米耶·毕沙罗，年代著录为1897。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Rue Saint-Lazare, Paris (Camille Pissarro, c. 1897) is a lithograph work from Europe, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件石版画样本，年代著录为1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Rue Saint-Lazare, Paris (Camille Pissarro, 1897) serves as a lithograph example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -117,3 +128,9 @@ note: |-
 看这张画先找人流：街上的人被画成短促的竖线与点，没有一张清楚的脸；再找建筑：立面用平行线排成网格，窗户是暗的方块。毕沙罗把车站周边画成城市呼吸的截面。
 
 在“城市与日常”的铁路线索里，圣拉扎尔街是印象派观察城市速度的样本：铁路车站周边的街道，是 19 世纪末巴黎新旧生活交汇的现场，毕沙罗用版画把它留了下来。
+
+## English
+
+Rue Saint-Lazare, Paris (Camille Pissarro, c. 1897) is a lithograph work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Rue Saint-Lazare, Paris (Camille Pissarro, 1897) serves as a lithograph example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -77,12 +77,20 @@ image_original_sha256: 8bb68f0f7c1b4eb1ca00f1fe680c44f7dd5135f91342ea2a417956149
 image_processing: long-edge-1600-q82
 title_original: File:Whistlers Mother high res.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1871年的布面油画：《灰与黑的协奏曲：画家母亲肖像》——母亲端坐于灰调子的室内，身后垂着白窗帘，一扇敞开的门露出街道。记录署名詹姆斯·麦克尼尔·惠斯勒（1834–1903）——旅美英国画家，以夜曲与协奏曲式构图著称——现藏巴黎奥赛博物馆，画幅144.3×162.4厘米，公有领域。
-  
+note: '一幅1871年的布面油画：《灰与黑的协奏曲：画家母亲肖像》——母亲端坐于灰调子的室内，身后垂着白窗帘，一扇敞开的门露出街道。记录署名詹姆斯·麦克尼尔·惠斯勒（1834–1903）——旅美英国画家，以夜曲与协奏曲式构图著称——现藏巴黎奥赛博物馆，画幅144.3×162.4厘米，公有领域。
+
+
   惠斯勒把此画题为「灰与黑的协奏曲」：肖像被当作色调的构成而非描写——母亲的椅子、窗帘与门构成垂直的三段，灰色调像音乐一样被编排。此画在伦敦展出时观众反应冷淡，直到1878年巴黎万国博览会上被法国象征派推崇为色调绘画的典范，反过来影响了法国的下一代。
-  
-  看这幅画先读标题：协奏曲意味着音乐而非叙述，人物只是色调的乐器；再看母亲搭在扶手上的手与膝上的书——那两块灰白的色块，就是整支灰与黑曲子的两个主音，门外的街道是低音部。
+
+
+  看这幅画先读标题：协奏曲意味着音乐而非叙述，人物只是色调的乐器；再看母亲搭在扶手上的手与膝上的书——那两块灰白的色块，就是整支灰与黑曲子的两个主音，门外的街道是低音部。'
+description_zh: 本页是一件收录于北美图像序列的油画（布面）文献《灰与黑的协奏曲：画家母亲肖像》，作者或署名为詹姆斯·麦克尼尔·惠斯勒，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '灰与黑的协奏曲：画家母亲肖像 by the attributed maker (c. 1871) is a painting work in the Aestheticism tradition of North
+  America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件油画（布面）样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 灰与黑的协奏曲：画家母亲肖像 (the attributed maker, 1871) serves as a painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《灰与黑的协奏曲：画家母亲肖像》](https://paint19c.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg)
@@ -92,3 +100,9 @@ note: |-
 惠斯勒把此画题为「灰与黑的协奏曲」：肖像被当作色调的构成而非描写——母亲的椅子、窗帘与门构成垂直的三段，灰色调像音乐一样被编排。此画在伦敦展出时观众反应冷淡，直到1878年巴黎万国博览会上被法国象征派推崇为色调绘画的典范，反过来影响了法国的下一代。
 
 看这幅画先读标题：协奏曲意味着音乐而非叙述，人物只是色调的乐器；再看母亲搭在扶手上的手与膝上的书——那两块灰白的色块，就是整支灰与黑曲子的两个主音，门外的街道是低音部。
+
+## English
+
+灰与黑的协奏曲：画家母亲肖像 by the attributed maker (c. 1871) is a painting work in the Aestheticism tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, 灰与黑的协奏曲：画家母亲肖像 (the attributed maker, 1871) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

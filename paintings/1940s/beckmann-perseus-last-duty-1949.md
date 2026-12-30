@@ -25,7 +25,14 @@ themes_secondary: []
 why_included: 战后神话不是胜利叙事，而是对屠杀、暴力和英雄形象的拆解。
 why_included_en: Perseus's Last Duty
 summary: 贝克曼在二战与核威胁之后重写珀耳修斯神话：英雄穿着女装，周围是神话中并不存在的屠杀，胜利被变成控诉。
-summary_en: This painting depicts Perseus, a celebrated warrior from Greek mythology whose name derives from the Greek word "to waste, ravage, sack, destroy." Perseus’s most famous feat was cutting off Medusa’s head. Yet, the mass slaughter depicted here is not found in the ancient myth, but instead suggests a nightmarish allegory filled with private, enigmatic symbols, perhaps reflecting Beckmann’s experience of barely surviving two world wars. Traumatized while serving as a medical orderly during WWI, Beckmann later became the target of Nazi persecution. In 1947 he immigrated to the United States. Created in the aftermath of the Holocaust and under the Cold War threat of nuclear annihilation, this painting suggests a bitter critique of mankind’s propensity for destruction. Presenting Perseus in female dress subverts the hypermasculine glamorization of military heroes common to national historical myths.
+summary_en: This painting depicts Perseus, a celebrated warrior from Greek mythology whose name derives from the Greek word
+  "to waste, ravage, sack, destroy." Perseus’s most famous feat was cutting off Medusa’s head. Yet, the mass slaughter depicted
+  here is not found in the ancient myth, but instead suggests a nightmarish allegory filled with private, enigmatic symbols,
+  perhaps reflecting Beckmann’s experience of barely surviving two world wars. Traumatized while serving as a medical orderly
+  during WWI, Beckmann later became the target of Nazi persecution. In 1947 he immigrated to the United States. Created in
+  the aftermath of the Holocaust and under the Cold War threat of nuclear annihilation, this painting suggests a bitter critique
+  of mankind’s propensity for destruction. Presenting Perseus in female dress subverts the hypermasculine glamorization of
+  military heroes common to national historical myths.
 visual_motifs:
 - 布面油画
 - 战后
@@ -95,14 +102,23 @@ audit:
   reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  马克斯·贝克曼 1949 年的布面油画，89.4 × 142 厘米，题为《珀耳修斯的最后一役》，藏克利夫兰艺术博物馆，由 Mrs. Henry White Cannon 以交换方式捐赠，以 CC0 开放。
-  
+note: '马克斯·贝克曼 1949 年的布面油画，89.4 × 142 厘米，题为《珀耳修斯的最后一役》，藏克利夫兰艺术博物馆，由 Mrs. Henry White Cannon 以交换方式捐赠，以 CC0 开放。
+
+
   贝克曼在二战与核威胁之后重写珀耳修斯神话：英雄穿着女装，周围是神话中并不存在的屠杀，胜利被变成控诉。珀耳修斯是希腊神话中斩杀蛇发女妖美杜莎的英雄，贝克曼把他画成一个穿粉色女装、持盾而立的男人，身边躺着被杀的少女。
-  
+
+
   看这张画先找中心：穿女装的英雄站在画面正中，姿态僵硬，像被钉住；再看两侧：左侧是被杀的少女与裸体，右侧是贝克曼自己的自画像式人物，整张画像一场被安排的审判。
-  
-  在“人物与自我”的战后线索里，战后神话不是胜利叙事，而是控诉：贝克曼用神话的壳，装下战争与暴行的核。
+
+
+  在“人物与自我”的战后线索里，战后神话不是胜利叙事，而是控诉：贝克曼用神话的壳，装下战争与暴行的核。'
+description_zh: 本页是一件收录于欧洲图像序列的布面油画文献《珀耳修斯的最后一役》，作者或署名为马克斯·贝克曼，年代著录为1949。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Perseus's Last Duty (Max Beckmann, c. 1949) is a oil on canvas work from Europe, placed within regional visual
+  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
+  materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件布面油画样本，年代著录为1949，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Perseus's Last Duty (Max Beckmann, 1949) serves as a oil on canvas example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -117,3 +133,9 @@ note: |-
 看这张画先找中心：穿女装的英雄站在画面正中，姿态僵硬，像被钉住；再看两侧：左侧是被杀的少女与裸体，右侧是贝克曼自己的自画像式人物，整张画像一场被安排的审判。
 
 在“人物与自我”的战后线索里，战后神话不是胜利叙事，而是控诉：贝克曼用神话的壳，装下战争与暴行的核。
+
+## English
+
+Perseus's Last Duty (Max Beckmann, c. 1949) is a oil on canvas work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Perseus's Last Duty (Max Beckmann, 1949) serves as a oil on canvas example of selected themes imagery and a point of comparison with related works from the same region and across regions.

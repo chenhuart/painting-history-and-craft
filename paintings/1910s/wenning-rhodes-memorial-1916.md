@@ -28,27 +28,27 @@ holding: Google Art Project
 holding_en: Google Art Project
 source: Wikimedia Commons
 source_short: 维基共享资源
-source_url: "https://commons.wikimedia.org/wiki/File:Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg"
-page_url: "https://commons.wikimedia.org/wiki/File:Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg"
+source_url: https://commons.wikimedia.org/wiki/File:Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg
 page_url_basis: 维基共享资源文件页
 license: Public domain
 license_status: pd
 license_raw: Public domain
-license_url: "https://commons.wikimedia.org/wiki/Commons:Licensing"
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
 tier: L0
 curation_tier: extension
 rights_status: PD
 commercial_ok: true
 usage_code: U1
-fetched_at: "2026-11-23T09:40:00"
+fetched_at: '2026-11-23T09:40:00'
 upstream: commons
 classification: P3 补画（共享资源开放数据，AI 辅助核对）
 title_original: Rhodes Memorial
 title_en: Rhodes Memorial
 creator_en: Pieter Wenning
 title_note: 中文题名按作品内容与通行译名整理
-image: "https://paint20c.chenhua.net/paintings/1910s/wenning-rhodes-memorial-1916-9c0b1c14.jpg"
-source_image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image: https://paint20c.chenhua.net/paintings/1910s/wenning-rhodes-memorial-1916-9c0b1c14.jpg
+source_image: https://upload.wikimedia.org/wikipedia/commons/9/97/Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: 7f378a9424f81e8198f6b925a7797162f64ac6f7d40fde5273ca4030deebd41e
 image_width: 1280
 image_height: 982
@@ -58,7 +58,7 @@ image_repo: 20century
 image_processing: long-edge-1600-q82
 image_original_sha256: 9c0b1c14a4be17c48db5e05375296eefa0459affcad1265f9e60e47ad678c9ca
 license_snapshot:
-  fetched_at: "2026-11-23T09:40:00"
+  fetched_at: '2026-11-23T09:40:00'
   raw_license: Public domain
   credit: Pieter Wenning (1873 - 1921)
   description: Rhodes Memorial
@@ -68,27 +68,36 @@ evidence:
   claim: 1916，Rhodes Memorial，皮特·温宁，维基共享资源文件页著录
   basis: 维基共享资源文件页（题名、年代、许可逐项核对）
   catalog_id: Pieter Wenning - Rhodes Memorial - Google Art Project.jpg
-  reference_url: "https://commons.wikimedia.org/wiki/File:Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg"
+  reference_url: https://commons.wikimedia.org/wiki/File:Pieter_Wenning_-_Rhodes_Memorial_-_Google_Art_Project.jpg
   checked_at: '2026-11-23'
   status: 已核对源站著录
 audit:
   run_id: p3-20261123
   reviewer: AI 辅助核对共享资源文件页
   human_review: false
-  checked_at: "2026-11-23T09:40:00"
+  checked_at: '2026-11-23T09:40:00'
   status: accepted
   rules_version: chenhua-audit-rules/1.3
   reason: P3 结构性补画，PD/CC0 文件页，图像与著录可追溯
   checks_passed: 6
   checks_applicable: 6
-note: |-
-  皮特·温宁 1916 年的油画，题为《罗得斯纪念堂》，经 Google Art Project 收录，属公有领域。温宁画的是开普敦桌山下的罗得斯纪念堂；建筑被山体压住，石阶和树影把视线一级级带上去。
-  
+note: '皮特·温宁 1916 年的油画，题为《罗得斯纪念堂》，经 Google Art Project 收录，属公有领域。温宁画的是开普敦桌山下的罗得斯纪念堂；建筑被山体压住，石阶和树影把视线一级级带上去。
+
+
   罗得斯纪念堂是开普敦为英国殖民者塞西尔·罗得斯建的纪念建筑，温宁是南非早期风景画的代表人物。这张画把纪念堂与桌山放在同一画面：山是巨大的背景，建筑是小小的前景，山体压住建筑，像历史压住人。
-  
+
+
   看这张画先找比例：桌山占去画面上部，纪念堂只在下方一小块；再看路径：石阶与树影把视线一级级带上去，像一条被安排好的观看路线。
-  
-  建筑被山体压住，石阶和树影把视线一级级带上去。在南非风景画的传统里，这张画记录了殖民时代地标与自然的关系：纪念堂再大，也要向山低头。
+
+
+  建筑被山体压住，石阶和树影把视线一级级带上去。在南非风景画的传统里，这张画记录了殖民时代地标与自然的关系：纪念堂再大，也要向山低头。'
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的油画文献《罗得斯纪念堂》，作者或署名为皮特·温宁，年代著录为1916。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1916 and attributed to Pieter Wenning, Rhodes Memorial uses oil painting to address landscape
+  imagery in the visual culture of Sub-Saharan Africa. Read it as part of South African Landscape, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件油画样本，年代著录为1916，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Rhodes Memorial (Pieter Wenning, 1916) serves as a oil painting example of
+  landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 温宁画的是开普敦桌山下的罗得斯纪念堂；建筑被山体压住，石阶和树影把视线一级级带上去。
@@ -100,3 +109,9 @@ note: |-
 看这张画先找比例：桌山占去画面上部，纪念堂只在下方一小块；再看路径：石阶与树影把视线一级级带上去，像一条被安排好的观看路线。
 
 建筑被山体压住，石阶和树影把视线一级级带上去。在南非风景画的传统里，这张画记录了殖民时代地标与自然的关系：纪念堂再大，也要向山低头。
+
+## English
+
+Dated around 1916 and attributed to Pieter Wenning, Rhodes Memorial uses oil painting to address landscape imagery in the visual culture of Sub-Saharan Africa. Read it as part of South African Landscape, comparing its composition and surface with related works from the same region and period.
+
+In the Sub-Saharan Africa sequence, Rhodes Memorial (Pieter Wenning, 1916) serves as a oil painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -64,25 +64,19 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Fayum mummy portrait at Kunsthistorisches Museum-1.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 《Fayum mummy portrait at Kunsthistorisches Museum-1》是西亚·北非的一件木板蜡彩作品，来源页著录创作年代约为2010年，作者为Yair Haklai。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Fayum mummy portrait at Kunsthistorisches Museum
-note: '《Fayum mummy portrait at Kunsthistorisches Museum-1》是西亚·北非的一件木板蜡彩作品，来源页著录创作年代约为2010年，作者为Yair Haklai。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  西亚·北非的图像历史跨越多种媒介、语言与政治共同体。木板蜡彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的木板蜡彩样本，用于完成区域配额并扩展该地区在2010年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入西亚·北非的木板蜡彩样本，用于完成区域配额并扩展该地区在2010年前后图像脉络中的覆盖。
-purpose_en: Adds a encaustic on panel sample from West Asia and North Africa to complete the regional quota and
-  broaden coverage around 2010.
-why_here_zh: 《Fayum mummy portrait at Kunsthistorisches Museum-1》（Yair Haklai，约2010年）补入西亚·北非序列，以木板蜡彩题材扩展该区域在2010年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Fayum mummy portrait at Kunsthistorisches Museum-1 (Yair Haklai, c. 2010) joins the West Asia and North
-  Africa sequence as a encaustic on panel, broadening the region's coverage around 2010 and providing a verifiable
-  visual record for comparison with neighbouring and cross-regional entries.
+description_zh: 《Fayum mummy portrait at Kunsthistorisches Museum-1》（Yair Haklai，约2010年）以木板蜡彩创作，属于西亚·北非的面孔题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 2010 and attributed to Yair Haklai, Fayum mummy portrait at Kunsthistorisches Museum-1 uses Encaustic
+  on panel to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional
+  painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and
+  period.
+note: 《Fayum mummy portrait at Kunsthistorisches Museum-1》（Yair Haklai，约2010年）以木板蜡彩创作，属于西亚·北非的面孔题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为西亚·北非序列补充一件木板蜡彩样本，扩展该地区在2010年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Encaustic on panel sample to the West Asia and North Africa sequence, broadening the region's visual record
+  around 2010 and supporting comparison with related works.
+why_here_zh: 《Fayum mummy portrait at Kunsthistorisches Museum-1》（Yair Haklai，约2010年）纳入西亚·北非图像序列，作为木板蜡彩与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the West Asia and North Africa sequence, Fayum mummy portrait at Kunsthistorisches Museum-1 (Yair Haklai,
+  2010) serves as a Encaustic on panel example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -131,8 +125,8 @@ license_snapshot:
   source_ref: File:Fayum mummy portrait at Kunsthistorisches Museum-1.jpg
   file_or_record: File:Fayum mummy portrait at Kunsthistorisches Museum-1.jpg
 evidence:
-  claim: 'Fayum mummy portrait at Kunsthistorisches Museum-1 (2010), Yair Haklai; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Fayum mummy portrait at Kunsthistorisches Museum-1 (2010), Yair Haklai; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Fayum mummy portrait at Kunsthistorisches Museum-1.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Fayum_mummy_portrait_at_Kunsthistorisches_Museum-1.jpg
@@ -152,21 +146,21 @@ audit:
 
 ## 中文
 
-![《Fayum mummy portrait at Kunsthistorisches Museum-1》](https://paint21c.chenhua.net/paintings/2010s/curated-wana-2010-fayum-mummy-portrait-at-kunsthis-6278fc-8b69c49c.jpg)
+![《Dated around 2010 and attributed to Yair Haklai, Fayum mummy portrait at Kunsthistorisches Museum-1 uses Encaustic on panel to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.-1》](https://paint21c.chenhua.net/paintings/2010s/curated-wana-2010-fayum-mummy-portrait-at-kunsthis-6278fc-8b69c49c.jpg)
 
-《Fayum mummy portrait at Kunsthistorisches Museum-1》是西亚·北非的一件木板蜡彩作品，来源页著录创作年代约为2010年，作者为Yair Haklai。本条目依据维基共享资源文件页及其许可元数据整理，作为西亚·北非区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Dated around 2010 and attributed to Yair Haklai, Fayum mummy portrait at Kunsthistorisches Museum-1 uses Encaustic on panel to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.-1》（Yair Haklai，约2010年）以木板蜡彩创作，属于西亚·北非的面孔题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。木板蜡彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的木板蜡彩样本，用于完成区域配额并扩展该地区在2010年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入西亚·北非的木板蜡彩样本，用于扩展该地区在2010年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
-![Fayum mummy portrait at Kunsthistorisches Museum-1](https://paint21c.chenhua.net/paintings/2010s/curated-wana-2010-fayum-mummy-portrait-at-kunsthis-6278fc-8b69c49c.jpg)
+![Dated around 2010 and attributed to Yair Haklai, Fayum mummy portrait at Kunsthistorisches Museum-1 uses Encaustic on panel to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.-1](https://paint21c.chenhua.net/paintings/2010s/curated-wana-2010-fayum-mummy-portrait-at-kunsthis-6278fc-8b69c49c.jpg)
 
-Fayum mummy portrait at Kunsthistorisches Museum
+Dated around 2010 and attributed to Yair Haklai, Fayum mummy portrait at Kunsthistorisches Museum-1 uses Encaustic on panel to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Encaustic on panel works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

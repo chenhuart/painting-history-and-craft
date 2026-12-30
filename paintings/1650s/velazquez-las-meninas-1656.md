@@ -87,12 +87,20 @@ version_status: original
 provenance_note: ''
 medium_detail: 油画（布面）
 title_en: Las Meninas
-note: |-
-  一幅巴洛克中期的巨型油画：《宫娥》，三二八×二七六厘米，是迭戈·委拉斯开兹 1656 年的代表作，现藏马德里普拉多博物馆，属公有领域。
-  
+note: '一幅巴洛克中期的巨型油画：《宫娥》，三二八×二七六厘米，是迭戈·委拉斯开兹 1656 年的代表作，现藏马德里普拉多博物馆，属公有领域。
+
+
   画面把多层现实叠在同一空间里：小公主玛格丽特站在中央，宫娥、侏臣、小狗与画室的自己人在旁，背景镜面里映出国王与王后，画家本人站在大画架前。三米二的画幅说明这是一间厅堂里的主墙作品；委拉斯开兹在 1650 年代已年近六旬，笔触在前、形在后——近看是松散的色块，退开才聚成人物。这幅画在西方绘画史里的位置，很大程度上来自它把「谁在看、被谁看」变成了画面本身的问题。
-  
-  看这幅画先做一件事：找到背景里那面镜子，再找画家自己站的位置。两个位置都不在正前方——它们的并置，就是这幅画几百年来被反复讨论的原因。
+
+
+  看这幅画先做一件事：找到背景里那面镜子，再找画家自己站的位置。两个位置都不在正前方——它们的并置，就是这幅画几百年来被反复讨论的原因。'
+description_zh: 本页是一件收录于欧洲图像序列的油画文献《宫娥》，作者或署名为迭戈·委拉斯开兹，年代著录为1656。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1656 and attributed to the attributed maker, Las Meninas uses oil painting to address selected
+  themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画样本，年代著录为1656，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Las Meninas (the attributed maker, 1656) serves as a oil painting example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《宫娥》](https://pre19century.chenhua.net/paintings/1650s/velazquez-las-meninas-1656-572c42cf.jpg)
@@ -102,3 +110,9 @@ note: |-
 画面把多层现实叠在同一空间里：小公主玛格丽特站在中央，宫娥、侏臣、小狗与画室的自己人在旁，背景镜面里映出国王与王后，画家本人站在大画架前。三米二的画幅说明这是一间厅堂里的主墙作品；委拉斯开兹在 1650 年代已年近六旬，笔触在前、形在后——近看是松散的色块，退开才聚成人物。这幅画在西方绘画史里的位置，很大程度上来自它把「谁在看、被谁看」变成了画面本身的问题。
 
 看这幅画先做一件事：找到背景里那面镜子，再找画家自己站的位置。两个位置都不在正前方——它们的并置，就是这幅画几百年来被反复讨论的原因。
+
+## English
+
+Dated around 1656 and attributed to the attributed maker, Las Meninas uses oil painting to address selected themes imagery in the visual culture of Europe. Read it as part of Baroque, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Las Meninas (the attributed maker, 1656) serves as a oil painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

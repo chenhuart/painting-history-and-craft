@@ -64,25 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Cappella degli Scrovegni Padova 64.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 《Cappella degli Scrovegni Padova 64》是欧洲的一件湿壁画作品，来源页著录创作年代约为2024年，作者为FrDr。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Cappella degli Scrovegni Padova 64 is a fresco from Europe, dated around 2024; see the Wikimedia
-  Commons file page for cataloguing.
-note: '《Cappella degli Scrovegni Padova 64》是欧洲的一件湿壁画作品，来源页著录创作年代约为2024年，作者为FrDr。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  欧洲的图像历史跨越多种媒介、语言与政治共同体。湿壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的湿壁画样本，用于完成区域配额并扩展该地区在2024年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入欧洲的湿壁画样本，用于完成区域配额并扩展该地区在2024年前后图像脉络中的覆盖。
-purpose_en: Adds a fresco sample from Europe to complete the regional quota and broaden coverage around 2024.
-why_here_zh: 《Cappella degli Scrovegni Padova 64》（FrDr，约2024年）补入欧洲序列，以湿壁画题材扩展该区域在2024年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Cappella degli Scrovegni Padova 64 (FrDr, c. 2024) joins the Europe sequence as a fresco, broadening
-  the region's coverage around 2024 and providing a verifiable visual record for comparison with neighbouring and
-  cross-regional entries.
+description_zh: 《Cappella degli Scrovegni Padova 64》（FrDr，约2024年）以湿壁画创作，属于欧洲的信仰题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Cappella degli Scrovegni Padova 64 (FrDr, c. 2024) is a Fresco work from Europe, placed within Traditional
+  painting of Europe and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+note: 《Cappella degli Scrovegni Padova 64》（FrDr，约2024年）以湿壁画创作，属于欧洲的信仰题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为欧洲序列补充一件湿壁画样本，扩展该地区在2024年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Fresco sample to the Europe sequence, broadening the region's visual record around 2024 and supporting
+  comparison with related works.
+why_here_zh: 《Cappella degli Scrovegni Padova 64》（FrDr，约2024年）纳入欧洲图像序列，作为湿壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, Cappella degli Scrovegni Padova 64 (FrDr, 2024) serves as a Fresco example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -125,14 +117,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Cappella degli Scrovegni Padova 64 is a fresco from Europe, dated around 2024; see the Wikimedia
-    Commons file page for cataloguing.
+  description: Cappella degli Scrovegni Padova 64 is a fresco from Europe, dated around 2024; see the Wikimedia Commons file
+    page for cataloguing.
   date_original: '2024'
   source_ref: File:Cappella degli Scrovegni Padova 64.jpg
   file_or_record: File:Cappella degli Scrovegni Padova 64.jpg
 evidence:
-  claim: 'Cappella degli Scrovegni Padova 64 (2024), FrDr; Source collection (see Wikimedia Commons file page);
-    source: Wikimedia Commons file page and license metadata.'
+  claim: 'Cappella degli Scrovegni Padova 64 (2024), FrDr; Source collection (see Wikimedia Commons file page); source: Wikimedia
+    Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Cappella degli Scrovegni Padova 64.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Cappella_degli_Scrovegni_Padova_64.jpg
@@ -154,19 +146,19 @@ audit:
 
 ![《Cappella degli Scrovegni Padova 64》](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2024-cappella-degli-scrovegni-padova--57b2f7-ab705c1f.jpg)
 
-《Cappella degli Scrovegni Padova 64》是欧洲的一件湿壁画作品，来源页著录创作年代约为2024年，作者为FrDr。本条目依据维基共享资源文件页及其许可元数据整理，作为欧洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Cappella degli Scrovegni Padova 64》（FrDr，约2024年）以湿壁画创作，属于欧洲的信仰题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。湿壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入欧洲的湿壁画样本，用于完成区域配额并扩展该地区在2024年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的湿壁画样本，用于扩展该地区在2024年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Cappella degli Scrovegni Padova 64](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2024-cappella-degli-scrovegni-padova--57b2f7-ab705c1f.jpg)
 
-Cappella degli Scrovegni Padova 64 is a fresco from Europe, dated around 2024; see the Wikimedia Commons file page for cataloguing.
+Cappella degli Scrovegni Padova 64 (FrDr, c. 2024) is a Fresco work from Europe, placed within Traditional painting of Europe and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Europe spans many media, languages and political communities. Fresco works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

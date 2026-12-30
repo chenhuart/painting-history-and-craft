@@ -87,14 +87,23 @@ version_status: original
 provenance_note: ''
 medium_detail: 纸本水墨
 title_en: Ink Grapes
-note: |-
-  一幅约十六世纪后期的纸本水墨立轴：《墨葡萄图》，165.7×64.5 厘米。记录署名徐渭——明代写意花鸟画大家；现藏北京故宫博物院，公有领域开放。源站未提供画面描述，此处按题材传统与徐渭公认风格概述。
-  
+note: '一幅约十六世纪后期的纸本水墨立轴：《墨葡萄图》，165.7×64.5 厘米。记录署名徐渭——明代写意花鸟画大家；现藏北京故宫博物院，公有领域开放。源站未提供画面描述，此处按题材传统与徐渭公认风格概述。
+
+
   墨葡萄是徐渭的代表题材：以水墨写葡萄，藤蔓纵横、叶果淋漓，题画诗常借葡萄抒发怀才不遇。大写意花鸟自徐渭而确立格法——不求形似，但求气势；水墨的浓淡干湿在葡萄上即是笔墨的全部语言，一藤一果皆有笔有墨。
-  
+
+
   看这幅画先找藤蔓：一笔长线的走势就是整幅的骨架；再看果与叶的浓淡——墨的层次就是情绪的温度。
-  
-  先看藤蔓的走势：一笔长线的起笔、转折与收笔，就是整幅画的骨架——大写意的「写」字就在这笔里。再看果与叶的浓淡：墨的层次就是情绪的温度，水墨的干湿浓淡即是笔墨的全部语言。
+
+
+  先看藤蔓的走势：一笔长线的起笔、转折与收笔，就是整幅画的骨架——大写意的「写」字就在这笔里。再看果与叶的浓淡：墨的层次就是情绪的温度，水墨的干湿浓淡即是笔墨的全部语言。'
+description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《墨葡萄图》，作者或署名为徐渭，年代著录为约16世纪后期。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1580 by the attributed maker, Ink Grapes belongs to the visual tradition of China and is rendered
+  in painting. It can be read as a landscape image within Ming dynasty expressive flower painting: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纸本水墨样本，年代著录为约16世纪后期，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Ink Grapes (the attributed maker, 1580) serves as a painting example of landscape imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《墨葡萄图》](https://pre19century.chenhua.net/paintings/1580s/xu-wei-grapes-1580-432303c2.jpg)
@@ -106,3 +115,9 @@ note: |-
 看这幅画先找藤蔓：一笔长线的走势就是整幅的骨架；再看果与叶的浓淡——墨的层次就是情绪的温度。
 
 先看藤蔓的走势：一笔长线的起笔、转折与收笔，就是整幅画的骨架——大写意的「写」字就在这笔里。再看果与叶的浓淡：墨的层次就是情绪的温度，水墨的干湿浓淡即是笔墨的全部语言。
+
+## English
+
+Created around 1580 by the attributed maker, Ink Grapes belongs to the visual tradition of China and is rendered in painting. It can be read as a landscape image within Ming dynasty expressive flower painting: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Ink Grapes (the attributed maker, 1580) serves as a painting example of landscape imagery and a point of comparison with related works from the same region and across regions.

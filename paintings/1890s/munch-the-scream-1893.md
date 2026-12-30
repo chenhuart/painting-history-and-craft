@@ -77,14 +77,23 @@ image_original_sha256: b9d6396ea10d60fd8bbd9bc7e3d3403a8467b9af312a9ffba791f0a82
 image_processing: long-edge-1600-q82
 title_original: File:Edvard Munch - The Scream - NG.M.00939 - National Museum of Art, Architecture and Design.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  蒙克 1893 年的作品，媒材著录为蛋彩与油彩、纸板，91 × 73.5 厘米，题为《呐喊》，藏奥斯陆挪威国家美术馆，属公有领域。
-  
+note: '蒙克 1893 年的作品，媒材著录为蛋彩与油彩、纸板，91 × 73.5 厘米，题为《呐喊》，藏奥斯陆挪威国家美术馆，属公有领域。
+
+
   《呐喊》是蒙克毕生反复加工的主题：他画过蛋彩与粉彩、蜡笔、石版与油画等多个版本，同一构图在不同媒材里显出不同的性格。油彩版本颜色更厚，天空的波纹更沉；粉彩版本更轻，像一口喘息。
-  
+
+
   看这个版本先注意纸板媒材：颜料在纸板上吸得慢，颜色彼此渗化，轮廓比粉彩版本更模糊；再看栏杆的斜线，它从左下角切进来，把观者的位置也安排进画面。
-  
-  此件与挪威国家博物馆藏的粉彩版本是同一主题的不同印痕，两者相隔数月，媒材之差即心态之差。在蒙克的作品系谱里，《呐喊》从私人日记变成公共图像，而每一个版本都是一次重新叙述。
+
+
+  此件与挪威国家博物馆藏的粉彩版本是同一主题的不同印痕，两者相隔数月，媒材之差即心态之差。在蒙克的作品系谱里，《呐喊》从私人日记变成公共图像，而每一个版本都是一次重新叙述。'
+description_zh: 本页是一件收录于欧洲图像序列的蛋彩与油彩（纸板）文献《呐喊》，作者或署名为爱德华·蒙克，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1893 by the attributed maker, 呐喊 belongs to the visual tradition of Europe and is rendered
+  in painting. It can be read as a selected themes image within Symbolism: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件蛋彩与油彩（纸板）样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 呐喊 (the attributed maker, 1893) serves as a painting example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《呐喊》](https://paint19c.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg)
@@ -96,3 +105,9 @@ note: |-
 看这个版本先注意纸板媒材：颜料在纸板上吸得慢，颜色彼此渗化，轮廓比粉彩版本更模糊；再看栏杆的斜线，它从左下角切进来，把观者的位置也安排进画面。
 
 此件与挪威国家博物馆藏的粉彩版本是同一主题的不同印痕，两者相隔数月，媒材之差即心态之差。在蒙克的作品系谱里，《呐喊》从私人日记变成公共图像，而每一个版本都是一次重新叙述。
+
+## English
+
+Created around 1893 by the attributed maker, 呐喊 belongs to the visual tradition of Europe and is rendered in painting. It can be read as a selected themes image within Symbolism: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 呐喊 (the attributed maker, 1893) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

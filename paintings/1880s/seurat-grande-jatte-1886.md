@@ -7,7 +7,7 @@ review_status: clean
 title: 《大碗岛的星期天下午》
 image_alt_zh: 《大碗岛的星期天下午》
 year: 1886
-date_label: "1884–1886"
+date_label: 1884–1886
 era: 19世纪
 kind: 尘世
 theme: 人间
@@ -77,12 +77,20 @@ image_original_sha256: 89651393dcba65a540fdb297a27781099f28357c33cce6a466ae48d60
 image_processing: long-edge-1600-q82
 title_original: File:A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1884–1886年的布面油画：《大碗岛的星期天下午》——塞纳河畔大碗岛上，市民 picnic、散步、休憩，人物以细点排列。记录署名乔治·修拉（1859–1891）——法国新印象主义（点彩派）创始人，此幅为他毕生之作——现藏芝加哥艺术博物馆，画幅207.6×308厘米，公有领域。
-  
+note: '一幅1884–1886年的布面油画：《大碗岛的星期天下午》——塞纳河畔大碗岛上，市民 picnic、散步、休憩，人物以细点排列。记录署名乔治·修拉（1859–1891）——法国新印象主义（点彩派）创始人，此幅为他毕生之作——现藏芝加哥艺术博物馆，画幅207.6×308厘米，公有领域。
+
+
   修拉以此幅历时两年完成：点彩法把色彩拆成原色小点，让观者的眼睛自己调和；大碗岛的周末场景被画成几何般的静止。此画1886年在最后一次印象派展览展出，也是修拉生前唯一入选的作品；两米高的画面上，巴黎人的 leisure 被画成科学的标本。
-  
-  看这幅画先站远三米：点在三米外合成人物与树影；再凑近看色点——红与绿并置处最亮，这就是视觉混合的原理；最后看前景那对散步者与picnic的人群，修拉把动作画成姿态，每个人物都是一根立着的柱。
+
+
+  看这幅画先站远三米：点在三米外合成人物与树影；再凑近看色点——红与绿并置处最亮，这就是视觉混合的原理；最后看前景那对散步者与picnic的人群，修拉把动作画成姿态，每个人物都是一根立着的柱。'
+description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《大碗岛的星期天下午》，作者或署名为乔治·修拉，年代著录为1884–1886。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1886 and attributed to the attributed maker, 大碗岛的星期天下午 uses painting to address selected themes
+  imagery in the visual culture of Europe. Read it as part of Post-Impressionism, comparing its composition and surface with
+  related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件油画（布面）样本，年代著录为1884–1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 大碗岛的星期天下午 (the attributed maker, 1886) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《大碗岛的星期天下午》](https://paint19c.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg)
@@ -92,3 +100,9 @@ note: |-
 修拉以此幅历时两年完成：点彩法把色彩拆成原色小点，让观者的眼睛自己调和；大碗岛的周末场景被画成几何般的静止。此画1886年在最后一次印象派展览展出，也是修拉生前唯一入选的作品；两米高的画面上，巴黎人的 leisure 被画成科学的标本。
 
 看这幅画先站远三米：点在三米外合成人物与树影；再凑近看色点——红与绿并置处最亮，这就是视觉混合的原理；最后看前景那对散步者与picnic的人群，修拉把动作画成姿态，每个人物都是一根立着的柱。
+
+## English
+
+Dated around 1886 and attributed to the attributed maker, 大碗岛的星期天下午 uses painting to address selected themes imagery in the visual culture of Europe. Read it as part of Post-Impressionism, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 大碗岛的星期天下午 (the attributed maker, 1886) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

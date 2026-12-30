@@ -7,7 +7,7 @@ review_status: clean
 title: 《X夫人》
 image_alt_zh: 《X夫人》
 year: 1884
-date_label: "1883–1884"
+date_label: 1883–1884
 era: 19世纪
 kind: 尘世
 theme: 人间
@@ -77,12 +77,20 @@ image_original_sha256: 20e712bf6c6c97281b0205aaead7bb62d0c4488a8039cedb35f6f4dad
 image_processing: long-edge-1600-q82
 title_original: File:Madame X (Madame Pierre Gautreau), John Singer Sargent, 1884 (unfree frame crop).jpg
 title_note: 中文题名按通行译名；英文题名依馆藏著录
-note: |-
-  一幅1883–1884年的布面油画：《X夫人》——黑衣黑纱的贵妇侧身立于画框边缘，目光越过观者。记录署名约翰·辛格·萨金特（1856–1925）——旅美英国肖像画家——现藏纽约大都会艺术博物馆，画幅208.6×109.9厘米，公有领域。
-  
+note: '一幅1883–1884年的布面油画：《X夫人》——黑衣黑纱的贵妇侧身立于画框边缘，目光越过观者。记录署名约翰·辛格·萨金特（1856–1925）——旅美英国肖像画家——现藏纽约大都会艺术博物馆，画幅208.6×109.9厘米，公有领域。
+
+
   1884年萨金特应X夫人之邀画像，夫人以高额酬金约定画成后不得展出；沙龙拒展后画家愤而将其投入泰晤士河——此画后经打捞修复，终为大都会收藏。黑纱与白肤的对比是萨金特色调肖像的签名：他一生拒绝学院派的平滑，用松动的笔触让纱透过光，人物因此活着——两百多厘米的画面上没有一件多余配饰，黑色吃掉了一切光线，只剩脸、手与纱的边缘在说话。
-  
-  看这幅画先找那黑纱：纱衣让皮肤半透，白与黑之间只有灰；再看目光——她看向画外右侧，不在看你。
+
+
+  看这幅画先找那黑纱：纱衣让皮肤半透，白与黑之间只有灰；再看目光——她看向画外右侧，不在看你。'
+description_zh: 本页是一件收录于北美图像序列的油画（布面）文献《X夫人》，作者或署名为约翰·辛格·萨金特，年代著录为1883–1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1884 and attributed to the attributed maker, X夫人 uses painting to address selected themes imagery
+  in the visual culture of North America. Read it as part of Portraiture beyond the Academy, comparing its composition and
+  surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件油画（布面）样本，年代著录为1883–1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, X夫人 (the attributed maker, 1884) serves as a painting example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![《X夫人》](https://paint19c.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg)
@@ -92,3 +100,9 @@ note: |-
 1884年萨金特应X夫人之邀画像，夫人以高额酬金约定画成后不得展出；沙龙拒展后画家愤而将其投入泰晤士河——此画后经打捞修复，终为大都会收藏。黑纱与白肤的对比是萨金特色调肖像的签名：他一生拒绝学院派的平滑，用松动的笔触让纱透过光，人物因此活着——两百多厘米的画面上没有一件多余配饰，黑色吃掉了一切光线，只剩脸、手与纱的边缘在说话。
 
 看这幅画先找那黑纱：纱衣让皮肤半透，白与黑之间只有灰；再看目光——她看向画外右侧，不在看你。
+
+## English
+
+Dated around 1884 and attributed to the attributed maker, X夫人 uses painting to address selected themes imagery in the visual culture of North America. Read it as part of Portraiture beyond the Academy, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, X夫人 (the attributed maker, 1884) serves as a painting example of selected themes imagery and a point of comparison with related works from the same region and across regions.

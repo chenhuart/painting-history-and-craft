@@ -1,8 +1,8 @@
 {
   "title_zh": "绘画通史",
   "title_en": "A General History of Painting",
-  "intro_zh": "8 卷 40 讲，从史前洞窟到数字与人工智能时代；以现有 40 章通史为读本，每讲配导学、三条线索、看图方法、练习、自检与来源。",
-  "intro_en": "Eight volumes and 40 lectures, from prehistoric caves to the digital and AI era; each lecture pairs with one of the 40 history chapters as its reading, adding orientation, three lines of inquiry, close looking, practice, self-check and sources.",
+  "intro_zh": "8 卷 44 讲，从史前洞窟到数字与人工智能时代；以现有 40 章通史为读本，并在第 8 卷增加 4 讲全球专题（女性画家、非洲现代绘画、拉美壁画、原住民绘画）。",
+  "intro_en": "Eight volumes and 44 lectures, from prehistoric caves to the digital era; 40 core history chapters are joined by four extra global themes in Volume 8 (women painters, African modern painting, Latin American muralism and Indigenous painting).",
   "stages": [
     {
       "n": 1,
@@ -66,7 +66,7 @@
       "title_en": "Global Modern and Contemporary Painting (1800–2026)",
       "goal_zh": "把美国、装置、战后、全球双年展与数字/AI 绘画放在同一全球视野中理解。",
       "goal_en": "Place American painting, installation, the postwar period, global biennials and digital/AI painting within one global frame.",
-      "lessons": 5
+      "lessons": 9
     }
   ]
 }

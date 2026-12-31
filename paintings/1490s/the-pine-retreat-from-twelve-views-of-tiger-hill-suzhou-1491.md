@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with colors on paper from around 1490: the scene "Pine Breeze and the Gorge" from "Twelve Scenes
-  of Gusu Terrace". The center of the painting is 31.3×40.9 cm (with frame 36.5×49.9 cm), signed by Shen Zhou, now in the
-  collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Jue ravine" refers to a deep
-  ravine, and "pine breeze" refers to the forest waves above the ravine. Taken together, the skeleton of this opening is "deep":
-  the ravine split'
+description_zh: 中国的万物主题下收有馆藏题材的纸本设色作品《姑苏台十二景·松风绝壑》（沈周，after 1490）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under all things comes the ink and colour on paper work The Pine Retreat, from Twelve Views of Tiger Hill,
+  Suzhou (Shen Zhou, after 1490) from China, on the museum collections theme. Watch how the eye is led, how light and dark
+  are spread, and how the surface of the material reads.
 note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「松风绝壑」一景。画心 31.3×40.9 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0
   开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏台十二景·松风绝壑》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Pine Retreat, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf; ink on paper
-  or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 《姑苏台十二景·松风绝壑》归入中国序列，着眼点在纸本设色与馆藏两个面向：after 1490的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the China sequence, The Pine Retreat, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) is used
+  as an ink and colour on paper sample of the museum collections theme; entries from the same region and from elsewhere can
+  be set against it, making shifts in painting tradition visible.
+purpose_en: 'An ink and colour on paper entry for the China sequence: The Pine Retreat, from Twelve Views of Tiger Hill, Suzhou
+  (Shen Zhou, after 1490), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纸本设色一栏里添上《姑苏台十二景·松风绝壑》（沈周，after 1490），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏台十二景·松风绝壑，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-1491-3f4e61b6.jpg)

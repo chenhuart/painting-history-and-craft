@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态判定。
-description_zh: 勃鲁盖尔约 1567 年的木板油画，114 × 164 厘米，艺术史博物馆藏。婚宴摆在谷仓里，长桌从右往左延伸；新娘坐在绿布下，两个男人抬着一板食物挤进人群。
-description_en: 'No one is looking at the camera. Those who eat, pour wine, carry dishes, and watch the excitement are all
-  busy in their own way; Bruegel painted a wedding as a running village.
-
-  Oil on panel, circa 1567: Peasant Wedding, 114 × 164 cm. Recorded and signed by Pieter Bruegel the Elder; now in the Kunsthistorisches
-  Museum, Vienna, open to the public domain.
-
-  Source Note: The wedding banquet was held in the barn, with a long table extending from right to left; the bride sat under
-  a green cloth, and two men carried a plate of food and squeezed into the crowd. Peasant weddings are Bruegel''s most famous'
+description_zh: 《农民的婚礼》（老彼得·勃鲁盖尔，约1567）是一件欧洲油画（木板）作品，题材为日常。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Peasant Wedding (Pieter Bruegel the Elder, 约1567) comes from Europe and is made in oil on panel. It belongs
+  to the daily life theme under the human world; read with other entries for differences in composition, light and material.
 evidence:
   claim: 约 1567，The Peasant Wedding，老彼得·勃鲁盖尔，艺术史博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,10 +107,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《农民的婚礼》（老彼得·勃鲁盖尔，约1567）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Peasant Wedding (Pieter Bruegel the Elder, 约1567) adds a Oil on panel sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 约1567, for comparison with related works across periods.
+why_here_zh: 《农民的婚礼》（老彼得·勃鲁盖尔，约1567）被收进欧洲序列，看重的是它的油画（木板）质地与日常题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Placed in the Europe sequence, The Peasant Wedding (Pieter Bruegel the Elder, 约1567) adds an oil on panel sample
+  and a reference point for the daily life theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: The Peasant Wedding (Pieter Bruegel the Elder, 约1567) fills an oil on panel place in the Europe sequence, allowing
+  comparison of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -128,10 +123,12 @@ image_bytes: 337916
 image_original_sha256: c9af6ee3da92caeecd34c73776eb635956d9ac656e504b7506e449b6af86102c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为约1567，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲日常线索里加入《农民的婚礼》（老彼得·勃鲁盖尔，约1567），作为油画（木板）的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 没有人看镜头。吃饭的、倒酒的、抬盘的、看热闹的，各忙各的；勃鲁盖尔把一场婚礼画成一个正在运转的村子。

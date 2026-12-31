@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 第2页，选自《劫世经》和《德瓦钱德拉的卡拉卡查雅故事》：坐于宝座上的僧侣乔达摩（正面）；文字（背面），1279年。
-description_en: 'A palm leaf manuscript written in 1279: The Kalpa Sutra and the Story of Kalakacharya of Devachandra, page
-  2 - the front shows the monk Gautama sitting on the throne, and the back has text. The overall size is 4.4 x 35.2 centimeters
-  and is long and thin, which is the standard shape of the Bayeux manuscript. Documented by unnamed author, now in the collection
-  of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
-
-  The source description gives the background of the text: "The Kalpa Sutra" and "The Story of Kalakacharya" appear in pairs,
-  telling the stor'
+description_zh: 佚名的《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》（1279）以蛋彩呈现文字题材，属于南亚的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: '作者不详（源站未著录）''s Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama
+  (recto); Text (verso) (1279) renders the text theme in tempera, within the all things line of South Asia. Note how the view
+  is framed, what is kept and what is left out, and the marks the material leaves.'
 note: '一叶作于1279年的棕榈叶手稿：《劫经》与《提婆旃陀的迦拉迦查雅故事》第2页——正面为坐于宝座上的僧侣乔达摩，背面为文字。整体4.4×35.2厘米，细长一条，是贝叶手稿的标准形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J.
   H. Wade 基金购藏，以 CC0 开放。
 
@@ -143,19 +139,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》（作者不详（源站未著录），1279）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra:  (作者不详（源站未著录）, 1279) adds a gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1279, for comparison with related works
-  across periods.
+why_here_zh: 《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》（佚名，1279）被收进南亚序列，看重的是它的蛋彩质地与文字题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'The South Asia sequence keeps Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned
+  Monk Gautama (recto); Text (verso) (作者不详（源站未著录）, 1279) for its tempera handling of the text theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.'
+purpose_en: 'Adds 作者不详（源站未著录）''s Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama
+  (recto); Text (verso) (1279) to the South Asia sequence as a further tempera sample to read alongside related works.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件蛋彩样本：《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》，1279，可与同地区及跨时段的文字题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devach-1279-2aac20c7.jpg)

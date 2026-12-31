@@ -68,19 +68,23 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Yokoyama Taikan - Way to Atago - Google Art Project.jpg；Public domain；数字复制件。
-description_zh: 《Yokoyama Taikan - Way to Atago - Google Art Project》（Yokoyama Taikan (1868 - 1958) – Painter (Japanese)，约1921年）以绢本设色创作，属于东亚的风景题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Yokoyama Taikan - Way to Atago - Google Art Project by Yokoyama Taikan (1868 - 1958) – Painter (Japanese)
-  (c. 1921) is a Painting work in the Traditional painting of East Asia tradition of East Asia. The image opens a landscape
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-note: 《Yokoyama Taikan - Way to Atago - Google Art Project》（Yokoyama Taikan (1868 - 1958) – Painter (Japanese)，约1921年）以绢本设色创作，属于东亚的风景题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为东亚序列补充一件绢本设色样本，扩展该地区在1921年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Painting sample to the East Asia sequence, broadening the region's visual record around 1921 and supporting
-  comparison with related works.
-why_here_zh: 《Yokoyama Taikan - Way to Atago - Google Art Project》（Yokoyama Taikan (1868 - 1958) ，约1921年）纳入东亚图像序列，作为绢本设色与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the East Asia sequence, Yokoyama Taikan - Way to Atago - Google Art Project (Yokoyama Taikan (1868 - 1958)
-  – Painter , 1921) serves as a Painting example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+description_zh: 《Yokoyama Taikan - Way to Atago - Google Art Project》由Yokoyama Taikan (1868 - 1958) – Painter (Japanese) Born
+  in Ibaraki. Died in Toky作于1921，东亚，绢本设色，风景题材。它被放进天地主题与东亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: An ink and colour on silk work from East Asia, Yokoyama Taikan - Way to Atago - Google Art Project (Yokoyama
+  Taikan (1868 - 1958) – Painter (Japanese) Born in Ibaraki. Died in Toky, 1921) presents the landscape theme under the cosmos.
+  Find where the eye settles first, then see how the ink and colour on silk surface changes the pace of looking.
+note: 《Yokoyama Taikan - Way to Atago - Google Art Project》由Yokoyama Taikan (1868 - 1958) – Painter (Japanese) Born in Ibaraki.
+  Died in Toky作于1921，东亚，绢本设色，风景题材。它被放进天地主题与东亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+purpose_zh: 在东亚风景线索里加入《Yokoyama Taikan - Way to Atago - Google Art Project》（Yokoyama Taikan (1868 - 1958) – Painter (Japanese)
+  Born in Ibaraki. Died in Toky，1921），作为绢本设色的一例与同序列作品互证。
+purpose_en: Yokoyama Taikan - Way to Atago - Google Art Project (Yokoyama Taikan (1868 - 1958) – Painter (Japanese) Born in
+  Ibaraki. Died in Toky, 1921) is added to the East Asia sequence for its ink and colour on silk treatment of the landscape
+  theme.
+why_here_zh: 在东亚序列里，《Yokoyama Taikan - Way to Atago - Google Art Project》（Yokoyama Taikan (1868 - 1958) – Painter (Japanese)
+  Born in Ibaraki. Died in Toky，1921）是绢本设色与风景题材的一件样本；与同地区及跨地域的作品对读，可看出东亚绘画在年代与媒介上的延续。
+why_here_en: Placed in the East Asia sequence, Yokoyama Taikan - Way to Atago - Google Art Project (Yokoyama Taikan (1868
+  - 1958) – Painter (Japanese) Born in Ibaraki. Died in Toky, 1921) adds an ink and colour on silk sample and a reference
+  point for the landscape theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -156,26 +160,31 @@ commons_verification:
   license: Public domain
   object_name: 愛宕路
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1921date QS:P571,+1921-00-00T00:00:00Z/9），记录年份 1921 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Yokoyama Taikan - Way to Atago - Google Art Project》](https://paint20c.chenhua.net/paintings/1920s/curated-eas-1921-yokoyama-taikan-way-to-atago-goo-d4d47c-093fdda2.jpg)
 
-《Yokoyama Taikan - Way to Atago - Google Art Project》（Yokoyama Taikan (1868 - 1958) – Painter (Japanese)，约1921年）以绢本设色创作，属于东亚的风景题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Yokoyama Taikan - Way to Atago - Google Art Project》由Yokoyama Taikan (1868 - 1958) – Painter (Japanese) Born in Ibaraki. Died in Toky作于1921，东亚，绢本设色，风景题材。它被放进天地主题与东亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
 
 东亚的图像历史跨越多种媒介、语言与政治共同体。绢本设色作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东亚的绢本设色样本，用于扩展该地区在1921年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Yokoyama Taikan - Way to Atago - Google Art Project](https://paint20c.chenhua.net/paintings/1920s/curated-eas-1921-yokoyama-taikan-way-to-atago-goo-d4d47c-093fdda2.jpg)
 
-Yokoyama Taikan - Way to Atago - Google Art Project by Yokoyama Taikan (1868 - 1958) – Painter (Japanese) (c. 1921) is a Painting work in the Traditional painting of East Asia tradition of East Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+An ink and colour on silk work from East Asia, Yokoyama Taikan - Way to Atago - Google Art Project (Yokoyama Taikan (1868 - 1958) – Painter (Japanese) Born in Ibaraki. Died in Toky, 1921) presents the landscape theme under the cosmos. Find where the eye settles first, then see how the ink and colour on silk surface changes the pace of looking.
 
 The visual history of East Asia spans many media, languages and political communities. Painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 东亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

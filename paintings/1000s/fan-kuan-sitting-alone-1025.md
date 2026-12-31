@@ -59,14 +59,10 @@ curation_theme: 山水与自然
 attribution_status: attributed
 version_status: original
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 范宽（传）《临流独坐图》轴，北宋，绢本浅设色，156.1 × 106.3 厘米，台北故宫博物院藏。近景临河岩石上六株老树，坡岸有茅舍水榭，一位文士临流独坐；远处层峦叠嶂，飞瀑从山间垂下。
-description_en: 'The mountains are huge and people are small, but they are not swallowed up by the mountains. He is sitting
-  by the water, with six trees behind him and a river in front of him; the picture turns "looking at the mountains" into something
-  that can be done while sitting down.
-
-  A vertical scroll with light colors on silk made in the early Northern Song Dynasty (about 1000-1030): "Sitting Alone by
-  the River" - a close-up view of six old trees standing on the rocks near the river, a thatched waterside pavilion on the
-  bank, and a scholar sitting alone by the stream; in the distance, there are mountains'
+description_zh: 中国的天地主题下收有山水题材的绢本设色作品《临流独坐图》（范宽（传），约1000–1030）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Sitting Alone by a Stream (Fan Kuan, 约1000–1030) comes from China and is made in ink and colour on silk. It
+  belongs to the mountains and water theme under the cosmos; read with other entries for differences in composition, light
+  and material.
 evidence:
   claim: 约1000–1030，《临流独坐图》轴，范宽（传），台北·国立故宫博物院；共享资源文件页与通行著录核对。
   basis: 馆藏著录（题名、年代、尺寸、材质）与共享资源文件页（许可、图像）
@@ -113,11 +109,12 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《临流独坐图》（范宽（传），约1000–1030）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Sitting Alone by a Stream (Fan Kuan, 约1000–1030) adds a Ink and light colour on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Ink and light colour on silk sample to the 中国 sequence, dated 约1000–1030, for comparison with related works
-  across periods.
+why_here_zh: 中国序列用《临流独坐图》（范宽（传），约1000–1030）来代表绢本设色在山水题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Sitting Alone by a Stream (Fan Kuan, 约1000–1030) is in the China sequence because it turns the mountains and
+  water theme into an ink and colour on silk image; read with other entries, differences of period and medium come to the
+  fore.
+purpose_en: Sitting Alone by a Stream (Fan Kuan, 约1000–1030) fills an ink and colour on silk place in the China sequence,
+  allowing comparison of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +126,12 @@ image_bytes: 411513
 image_original_sha256: 7e580db1c340761dd6b123d5b1f61db4d1a648c2701d1a26b0efb1cd51c0b5e2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1000–1030，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的绢本设色：《临流独坐图》（范宽（传），约1000–1030），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 山很大，人很小，但人没有被山吞掉。他坐在水边，背后是六棵树，前面是一条河；画面把“看山”变成一件可以坐下来的事。

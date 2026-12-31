@@ -80,16 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 聪明的鹦鹉图提开始向胡贾斯塔讲述一个寓意深刻的故事，故事的主角是一位商人、一位宰相的儿子和一只神奇的木制鹦鹉。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 9.9 x 10.1 cm, full page 20.3
-  x 14 cm. Recorded as Iqbal, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum
-  of Art, gifted by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: Tuti, a clever parrot, began to tell Hujasta a profound story about a businessman, the son of a prime minister,
-  and a magical wooden parrot. The frame story of Tenth Night begins here - the wooden parrot is a stand-in for the real parrot,
-  and the plot moves between the real and the fake.
-
-  When reading this'
+description_zh: 《鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话》（Iqbal，c. 1560）——南亚的蛋彩，装饰题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Parrot Addresses Khujasta at the Beginning of the Tenth Night, from a Tuti-nama (Tales of a Parrot), made
+  by Iqbal in c. 1560, is from South Asia, in tempera, on the ornament theme. It sits within all things and the South Asia
+  sequence, to be read beside works of the same region and of other periods; details follow the source page.
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 9.9×10.1 厘米，整页 20.3×14 厘米。记录署名 Iqbal——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
   捐赠入藏，以 CC0 开放。
 
@@ -155,19 +149,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话》（Iqbal，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Parrot Addresses Khujasta at the Beginning of the Tenth Night, fro (Iqbal, c. 1560) adds a gum tempera, ink,
-  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 把《鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话》（Iqbal，c. 1560）放进南亚序列，既补蛋彩样本，也给装饰题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding The Parrot Addresses Khujasta at the Beginning of the Tenth Night, from a Tuti-nama (Tales of a Parrot)
+  (Iqbal, c. 1560) to the South Asia sequence has to do with tempera and ornament: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
+purpose_en: In the South Asia sequence, The Parrot Addresses Khujasta at the Beginning of the Tenth Night, from a Tuti-nama
+  (Tales of a Parrot) (Iqbal, c. 1560) serves as a tempera example of ornament imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的蛋彩一栏里添上《鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话》（Iqbal，c. 1560），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鹦鹉记（鹦鹉的故事）中鹦鹉在第十夜开始时对胡贾斯塔（Khujasta）说的话，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-parrot-addresses-khujasta-at-the-beginning-of-the-tenth-ni-1555-3bdddb3c.jpg)

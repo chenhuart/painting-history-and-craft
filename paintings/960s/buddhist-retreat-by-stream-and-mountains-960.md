@@ -81,12 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 巨然僧曾在南京的南唐（937–975年）皇室任职，师从董源（活跃于930–960年代）。
-description_en: 'A vertical scroll of ink on silk, circa the late 10th century: a Buddhist retreat between mountains and rivers
-  (Lan Ruo). The center of the painting is 184.5 × 56.1 cm, and the entire shaft end is 260.5 × 77.4 cm. The record is signed
-  by Ju Ran - a former minister of the Southern Tang Dynasty and a monk painter who entered the Song Dynasty. He once served
-  the Southern Tang royal family in Nanjing and studied under Dong Yuan (active in the 1990s). Together with Dong Yuan, he
-  was called "Dong Ju" and was the ancestor of the Southern Landscape Painting School. Now in the collection of the Clevela'
+description_zh: 《溪山旁的佛教静修地》（巨然，960–85）——中国的绢本水墨，山水题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Juran's Buddhist Retreat by Stream and Mountains (960–85) renders the mountains and water theme in ink on
+  silk, within the cosmos line of China. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
 note: '一幅约作于十世纪后期的绢本水墨立轴：溪山之间的佛教静修地（兰若）。画心184.5×56.1厘米，连同轴端整体260.5×77.4厘米。记录署名巨然——南唐旧臣、入宋僧画家，曾在南京为南唐皇室供奉，师事董源（活跃于十世纪九十年代），与董源并称「董巨」，为南方山水画派之祖。现藏克利夫兰艺术博物馆，为
   Katharine Holden Thayer 捐赠，以 CC0 开放。
 
@@ -150,19 +148,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《溪山旁的佛教静修地》（巨然，960–85）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Buddhist Retreat by Stream and Mountains (Juran, 960–85) adds a Hanging scroll; ink on silk sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 960–85, for comparison with related works
-  across periods.
+why_here_zh: 选入《溪山旁的佛教静修地》，是为了给中国序列的山水题材补一件绢本水墨（巨然，960–85）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure Buddhist Retreat by Stream and Mountains (Juran, 960–85) its place in the China sequence:
+  its ink on silk medium and its comparability on the mountains and water theme; set with works from elsewhere, painting traditions
+  can be seen in flux.'
+purpose_en: Buddhist Retreat by Stream and Mountains (Juran, 960–85) enters the China sequence as an ink on silk specimen
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为960–85，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《溪山旁的佛教静修地》（巨然，960–85）在中国序列中占一个绢本水墨的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![溪山旁的佛教静修地，绢本水墨，960–85](https://pre19century.chenhua.net/paintings/960s/buddhist-retreat-by-stream-and-mountains-960-6553f905.jpg)

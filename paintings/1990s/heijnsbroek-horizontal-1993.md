@@ -109,18 +109,14 @@ note: '丰斯·海恩斯布鲁克 1993 年的布面丙烯，编号 5.075，题�
 
 
   横向的笔触把画面切成一条一条，风景只剩下方向。它把“看风景”变成“看颜料怎样在布上移动”，是 1990 年代绘画回到媒介自身的证据。编号 5.075 说明海恩斯布鲁克给自己的作品编了号，这张画因此也是他作品目录中的一条记录。'
-description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《水平风景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1993。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Acrylic on canvas, 1993, No. 5.075. The horizontal brushstrokes with strong contrast compress the painting
-  into several strips; there are no mountains or roads, only the horizontal direction left by the movement of paint.
-
-  In the "Open License" clue of "Materials and Techniques", horizontal brushstrokes cut the picture into strips, leaving only
-  the direction of the landscape. It turns "looking at the landscape" into "seeing how the paint moves on the cloth" and is
-  evidence of the return of painting to the medium itself in the 1990s.
-
-  Fons Hainsbrouck’s 1993 acrylic on canvas, No. 5.075, entitled'
-why_here_zh: 《水平风景》（丰斯·海恩斯布鲁克，1993）为欧洲序列提供一件布面丙烯样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Horizontal Landscape (Fons Heijnsbroek, 1993) adds a acrylic on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《水平风景》（丰斯·海恩斯布鲁克，1993）以布面丙烯完成，属于欧洲的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Horizontal Landscape (Fons Heijnsbroek, 1993) sits under traces: Europe, acrylic on canvas, traces theme.
+  It can be set against works on the traces theme from other periods to see how a different acrylic on canvas treats the same
+  subject.'
+why_here_zh: 丰斯·海恩斯布鲁克的《水平风景》（1993）出现在欧洲序列，凭的是布面丙烯的质地与痕迹的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Fons Heijnsbroek's Horizontal Landscape (1993) appears in the Europe sequence for the texture of its acrylic
+  on canvas and its handling of the traces theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -142,15 +138,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a acrylic on canvas sample to the 欧洲 sequence, dated 1993, for comparison with related works across periods.
+purpose_en: Horizontal Landscape (Fons Heijnsbroek, 1993) joins the Europe sequence as an acrylic on canvas point of reference
+  on the traces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件布面丙烯样本，年代著录为1993，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1993的欧洲布面丙烯参照：《水平风景》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -87,19 +87,12 @@ note: '格兰特·伍德 1930 年的纤维板油画，78 × 65.3 厘米，题为
 
 
   格兰特·伍德把中西部的本地人物变成了几乎宗教般的肖像：严肃、封闭，又带着一种防御性的尊严。这幅画成了美国画作里最容易被误解的作品——有人看到坚忍不拔，有人看到压抑，两种解读都成立。'
-description_zh: 本页是一件收录于北美图像序列的油画（纤维板）文献《美国哥特式》，作者或署名为格兰特·伍德，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Grant Wood''s 1930 oil on fiberboard, 78 × 65.3 cm, entitled American Gothic, Art Institute of Chicago, public
-  domain.
-
-  "American Gothic" shows a father and daughter standing in front of a white log house in Iowa. The man wears a black coat
-  and glasses and holds a pitchfork; the woman stands slightly behind him, with a patterned apron and her hair combed tightly.
-  The house''s pointed windows are Carpenter Gothic and look like a chapel.
-
-  When looking at this painting, first look for symmetry: the two people are one behind the other, with their faces facing
-  the viewer, as if they are nailed to the p'
-why_here_zh: 《美国哥特式》（格兰特·伍德，1930）为北美序列提供一件油画（纤维板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 美国哥特式 (格兰特·伍德, 1930) adds a 油画（纤维板） sample to the 北美 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 格兰特·伍德的《美国哥特式》（1930）以油画（纤维板）呈现面孔题材，属于北美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: An oil on fibreboard work from North America, 《美国哥特式》 (the maker, 1930) presents the faces theme under the
+  human world. Find where the eye settles first, then see how the oil on fibreboard surface changes the pace of looking.
+why_here_zh: 选入《美国哥特式》，是为了给北美序列的面孔题材补一件油画（纤维板）（格兰特·伍德，1930）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the North America sequence, 《美国哥特式》 (the maker, 1930) is used as an oil on fibreboard sample of the faces
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - faces
 technique_tags:
@@ -121,15 +114,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画（纤维板） sample to the 北美 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: 'An oil on fibreboard entry for the North America sequence: 《美国哥特式》 (the maker, 1930), set beside works of the
+  same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件油画（纤维板）样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件油画（纤维板）：《美国哥特式》，格兰特·伍德，1930——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《美国哥特式》](https://paint20c.chenhua.net/paintings/1930s/wood-american-gothic-1930-d7eb6729.jpg)

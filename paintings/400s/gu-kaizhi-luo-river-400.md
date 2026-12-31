@@ -59,14 +59,9 @@ curation_theme: 人物与自我
 attribution_status: attributed
 version_status: copy
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 顾恺之（传）《洛神赋图》卷的宋摹本，绢本设色，27.1 × 572.8 厘米，故宫博物院藏。画面依曹植《洛神赋》分段展开：曹植与洛神相遇、相恋、离别；人物衣纹用连绵的高古游丝描，山石空勾无皴。本图为画卷局部：一位男子坐在榻上，侍从执伞立于身后，树石与水面围住人物。
-description_en: 'The picture scroll starts from Cao Zhi''s "Ode to the Goddess of the Luo River" and breaks down the encounters,
-  hesitations and partings in the text into sections that can be unfolded. The characters are not big, and the mountains and
-  rivers are not the background, but the distance that separates people and gods and allows them to see each other.
-
-  A long scroll with colors on silk made around the beginning of the fifth century (Song copy): It is unfolded in sections
-  according to Cao Zhi''s "Ode to the Luo Shen", depicting the encounter, love and separation between Cao Zhi and the Luo
-  Shen. This p'
+description_zh: 作为中国的一件绢本设色，《洛神赋图》（顾恺之（传），约400（宋摹本））把神话题材放在人间主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: Gu Kaizhi's Nymph of the Luo River (约400（宋摹本）) renders the myth theme in ink and colour on silk, within the
+  human world line of China. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 evidence:
   claim: 约400（宋摹本），《洛神赋图》卷，顾恺之（传），北京·故宫博物院；故宫名画记与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸、材质）与共享资源文件页（许可、图像）
@@ -113,11 +108,11 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《洛神赋图》（顾恺之（传），约400（宋摹本））为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Nymph of the Luo River (Gu Kaizhi, 约400（宋摹本）) adds a Ink and colour on silk sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated 约400（宋摹本）, for comparison with related works across
-  periods.
+why_here_zh: 在中国的神话题材条目之间，《洛神赋图》（顾恺之（传），约400（宋摹本））以绢本设色的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding Nymph of the Luo River (Gu Kaizhi, 约400（宋摹本）) to the China sequence has to do with ink and colour on
+  silk and myth: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Adds an ink and colour on silk work to the China sequence — Nymph of the Luo River (Gu Kaizhi, 约400（宋摹本）) — for
+  comparison with related entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +124,12 @@ image_bytes: 334960
 image_original_sha256: d5cc3006305e28c07069829ea4a77daddfa3170c885688c6970897c4e2275255
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约400（宋摹本），便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件绢本设色：《洛神赋图》，顾恺之（传），约400（宋摹本）——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 画卷从曹植的《洛神赋》出发，把文字里的相遇、迟疑和离别拆成一段段可以展开的画面。人物不大，山水也不是背景，而是把人和神隔开、又让他们彼此看见的距离。

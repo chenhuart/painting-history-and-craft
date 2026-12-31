@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅冬景图是理想主义巨幅绘画的生动范例：水墨晕染与勾勒轮廓的笔触形成鲜明对比；岩石轮廓的大胆勾勒
-description_en: 'A sixteenth-century hanging scroll with color on silk: "Hunters in the Snow" - a winter landscape. The center
-  of the painting is 92.4 × 52.7 cm, and the full width after mounting is 195.6 × 74.9 cm. The signature is recorded as Yeoseol
-  (the name is not disclosed in the source note). It is now in the collection of the Cleveland Museum of Art, acquired by
-  the John L. Severance Foundation, and is open to CC0. The source note is cut off at the "bold outline of the rock outline",
-  and the description summary is as follows here.
-
-  Source Note: This winter landscape is a vivid example of idealistic larg'
+description_zh: 《雪中猎人》（Yeoseol，1500s）出自Yeoseol之手，东亚，绢本设色。它属于山水题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The East Asia work Winter Landscape (Yeoseol, 1500s) is made in ink and colour on silk. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the ink and colour on silk.
 note: '一幅十六世纪的绢本设色立轴：《雪中猎人》——冬景山水。画心 92.4×52.7 厘米，装裱后通幅 195.6×74.9 厘米，记录署名 Yeoseol（源注未展开其名），现藏克利夫兰艺术博物馆，经 John L. Severance
   基金入藏，CC0 开放。源注在「岩石轮廓的大胆勾勒」处截断，此处按可见著录概述。
 
@@ -149,19 +144,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《雪中猎人》（Yeoseol，1500s）为东亚序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Winter Landscape (Yeoseol, 1500s) adds a hanging scroll; ink and slight sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and slight color on silk sample to the 东亚 sequence, dated 1500s, for comparison with
-  related works across periods.
+why_here_zh: 在东亚序列里，《雪中猎人》（Yeoseol，1500s）是绢本设色与山水题材的一件样本；与同地区及跨地域的作品对读，可看出东亚绘画在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Two things secure Winter Landscape (Yeoseol, 1500s) its place in the East Asia sequence: its ink and colour
+  on silk medium and its comparability on the mountains and water theme; set with works from elsewhere, painting traditions
+  can be seen in flux.'
+purpose_en: Winter Landscape (Yeoseol, 1500s) fills an ink and colour on silk place in the East Asia sequence, allowing comparison
+  of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件绢本设色样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进东亚序列的绢本设色：《雪中猎人》（Yeoseol，1500s），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![雪中猎人，绢本设色，1500s](https://pre19century.chenhua.net/paintings/1500s/winter-landscape-1500-f22791e1.jpg)

@@ -56,14 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 米勒 1857–1859 年的油画，55.5 × 66 厘米，奥赛博物馆藏。黄昏的田野上，一对农民夫妇停下手中的活，低头站着；脚边一只篮子、一把叉，远处教堂的尖顶刚刚从地平线上露出来。
-description_en: 'The bell is not in the painting, but you can hear it. The two people stood still, holding their breath with
-  the land, farm tools, and the church in the distance; Miller painted a minute of silence into a whole dusk.
-
-  An oil painting from 1857–1859: Evensong. Source: Standing Record: In the field at dusk, a peasant couple stopped what they
-  were doing and stood with their heads lowered; a basket and a fork were at their feet, and the spire of the distant church
-  had just emerged from the horizon. The recorded signature is Jean-François Millet (1814–1875)—a representative of the Barbizon
-  School, fa'
+description_zh: 欧洲的劳作题材作品《晚祷》（让-弗朗索瓦·米勒，1857–59）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: 'The Angelus (Jean-François Millet, 1857–59) sits under the human world: Europe, oil painting, labour theme.
+  It can be set against works on the labour theme from other periods to see how a different oil painting treats the same subject.'
 evidence:
   claim: 1857–59，L'Angélus，让-弗朗索瓦·米勒，奥赛博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -109,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《晚祷》（让-弗朗索瓦·米勒，1857–59）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Angelus (Jean-François Millet, 1857–59) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1857–59, for comparison with related works across periods.
+why_here_zh: 《晚祷》归入欧洲序列，着眼点在油画与劳作两个面向：1857–59的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding The Angelus (Jean-François Millet, 1857–59) to the Europe sequence has to do with oil painting and labour:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Adds The Angelus (Jean-François Millet, 1857–59) to the Europe sequence as an oil painting sample for comparison
+  across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -124,10 +120,12 @@ image_bytes: 271276
 image_original_sha256: 88975b36a8a65ac5d1f8c582f1e9f78cffbe277a3ba709308f97a9881c1beab3
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1857–59，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件油画样本：《晚祷》，1857–59，可与同地区及跨时段的劳作题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 钟声不在画里，但你能听见。两个人站着不动，土地、农具、远处的教堂一起屏住呼吸；米勒把一分钟的安静画成了一整片黄昏。

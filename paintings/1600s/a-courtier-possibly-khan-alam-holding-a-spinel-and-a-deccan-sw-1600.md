@@ -82,14 +82,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。
-description_en: 'Page of a Mughal miniature, circa 1605–10: A courtier (possibly Khan Alam) holding a spinel and Deccan sword,
-  17.8 × 12.5 cm, text verso. Record signed Govardhan - Mughal court painter; now in the Cleveland Museum of Art, donated
-  to the collection by several collectors, open under CC0.
-
-  Source Note: According to Akbar''s court historian, the emperor ordered portraits to be painted for the ministers of the
-  empire. The portraits of courtiers are therefore part of the imperial iconographic archive: spinels and Deccan swords are
-  identity props for the subjects in the paintings - gems and swords are'
+description_zh: 《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》（Govardhan，c. 1605–10）收在人间主题之下，南亚，蛋彩，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: 'A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword (Govardhan, c. 1605–10) is executed in
+  tempera and belongs to the faces theme of South Asia. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
 note: '一幅约 1605–10 年的莫卧儿细密画画页：《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》，整页 17.8×12.5 厘米，背面有文字。记录署名 Govardhan——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以
   CC0 开放。
 
@@ -154,19 +150,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》（Govardhan，c. 1605–10）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword (Govardhan, c. 1605–10) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper, text on verso sample to the 南亚 sequence, dated c. 1605–10, for comparison
-  with related works across periods.
+why_here_zh: 在南亚序列里，《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》（Govardhan，c. 1605–10）是蛋彩与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: 'A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword (Govardhan, c. 1605–10) joins the South
+  Asia sequence because it pairs tempera with the faces theme: it can be read against entries from other periods and other
+  regions alike.'
+purpose_en: In the South Asia sequence, A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword (Govardhan, c.
+  1605–10) serves as a tempera example of faces imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1605–10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的蛋彩：《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》（Govardhan，c. 1605–10），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑，蛋彩，c. 1605–10](https://pre19century.chenhua.net/paintings/1600s/a-courtier-possibly-khan-alam-holding-a-spinel-and-a-deccan-sw-1600-eb16b0dc.jpg)

@@ -56,14 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 透纳 1840 年的油画，90.8 × 122.6 厘米，波士顿美术馆藏。落日把海面烧成橙红，船在左边，桅杆歪斜；前景的海水里露出锁链和一条腿，海鸟在低处盘旋。
-description_en: 'The cruelest things happen at the most beautiful moments. Turner paints the setting sun as bright as possible
-  and then lets a shackled leg stick out of the water; you see the light first, and then you see whose leg it is.
-
-  An 1840 oil painting: "Slave Ship". Source station description: The setting sun burns the sea surface orange-red, the ship
-  is on the left, the mast is tilted, a chain and a leg are exposed in the water in the foreground, and seabirds are circling
-  low. Recorded and signed by Joseph Mallord William Turner - the master of British Romanticism - now in the Museum of Fine
-  Arts, Bos'
+description_zh: 欧洲的灾变题材作品《奴隶船》（约瑟夫·马洛德·威廉·透纳，1840）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On) (J. M. W. Turner, 1840) comes
+  from Europe and is made in oil painting. It belongs to the disasters theme under human affairs; read with other entries
+  for differences in composition, light and material.
 evidence:
   claim: 1840，Slave Ship，J. M. W. 透纳，波士顿美术馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸、编号）与共享资源文件页（许可、图像）
@@ -110,10 +106,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《奴隶船》（约瑟夫·马洛德·威廉·透纳，1840）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Com (J. M. W. Turner, 1840) adds a Oil on
-  canvas sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1840, for comparison with related works across periods.
+why_here_zh: 《奴隶船》归入欧洲序列，着眼点在油画与灾变两个面向：1840的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On) (J. M. W. Turner, 1840)
+  to the Europe sequence has to do with oil painting and disasters: it gives this thread one more comparable work and gives
+  transregional comparison a foothold.'
+purpose_en: Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On) (J. M. W. Turner, 1840) fills an
+  oil painting place in the Europe sequence, allowing comparison of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +123,12 @@ image_bytes: 307282
 image_original_sha256: c55c343a9a69bc366c0289528347c60b8d2e978fc0391aaa3561f0ac95db2e4e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1840，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的油画一栏里添上《奴隶船》（约瑟夫·马洛德·威廉·透纳，1840），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 最残忍的事发生在最美的一刻。透纳把落日画到极亮，然后让一条带镣铐的腿从水里伸出来；你先是看见光，才看见那是谁的腿。

@@ -113,21 +113,14 @@ note: '维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图�
   看这枚牌先找女性形象与她的持物：维纳斯牌的识别度全在「柔」的元素——曲线的身体、温顺的动物。铜版画的排线让皮肤与织物以不同的线距出现，这是印刷术对质感的翻译。
 
   补充：牌面以铜版排线刻出维纳斯与沐浴场景，曲线的身体是画面最显眼的元素；观看时先找维纳斯的持物，再看丘比特与三美神的位置。'
-description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《维纳斯（金星），天球系列第43号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Venus bathes in a river, surrounded by Cupid and the Three Beauties; astronomical images bear both moral
-  and mythological interpretations.
-
-  In the "space" clue of "landscape and nature", Venus is written as a bathing goddess, and the planet is tied to love, nature
-  and mythology.
-
-  A pre-1467 etching: Venus, Celestial Sphere Series No. 43. Record Signed E Series Talocchi Master, now in the collection
-  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
-  museum''s collection.
-
-  Venus is the goddess of love and beauty in Roman mythology'
-why_here_zh: 《维纳斯（金星），天球系列第43号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the E-Series Tarocchi, before
-  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 《维纳斯（金星），天球系列第43号》（E 系列塔罗奇大师，before 1467）——欧洲的铜版画，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'The Europe work Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the E-Series
+  Tarocchi, before 1467) is made in copperplate engraving. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the copperplate engraving.'
+why_here_zh: 给欧洲序列添上《维纳斯（金星），天球系列第43号》（E 系列塔罗奇大师，before 1467），理由与铜版画和远方有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Master of the E-Series Tarocchi''s Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (before
+  1467) appears in the Europe sequence for the texture of its copperplate engraving and its handling of the distance theme;
+  placed with works from other periods, lines of continuity and break become clearer.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -149,15 +142,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+purpose_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) (Master of the E-Series Tarocchi, before
+  1467) takes a copperplate engraving spot in the Europe sequence, linking works of the same region across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲远方线索里加入《维纳斯（金星），天球系列第43号》（E 系列塔罗奇大师，before 1467），作为铜版画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
 

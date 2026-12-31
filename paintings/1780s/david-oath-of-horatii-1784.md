@@ -94,17 +94,12 @@ note: '一幅1784年的巨幅油画：三名荷拉斯兄弟在父亲与战士之
 
 
   临到这幅画，先数前景并立的手臂——三兄弟举起的手构成全画的支点；再把视线移到右侧暗处低头的女子，个人哀伤与公共誓言的对照就落在这一步上。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《荷拉斯兄弟之誓》，作者或署名为雅克-路易·大卫，年代著录为1784。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large oil painting from 1784: three Horace brothers raised their hands to swear an oath between their father
-  and the warriors. A mourning woman stands in the shadow on the right, with arcades and trophies in the background. The record
-  is signed by Jacques-Louis David - a leader of French neoclassicism and a painter later appointed to serve Napoleon''s court
-  - the work was painted in 1784 and is now in the Louvre Museum in Paris. The painting is 330 x 425 cm and is in the public
-  domain.
-
-  The theme is taken from Roman legend: the Horatii brothers represent the city-state, and the enemy Curias br'
-why_here_zh: 《荷拉斯兄弟之誓》（雅克-路易·大卫，1784）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Oath of the Horatii (雅克-路易·大卫, 1784) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《荷拉斯兄弟之誓》（雅克-路易·大卫，1784）是欧洲的一件油画作品，题材属权利，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under human affairs comes the oil painting work Oath of the Horatii (the maker, 1784) from Europe, on the
+  rights theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 给欧洲序列添上《荷拉斯兄弟之誓》（雅克-路易·大卫，1784），理由与油画和权利有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Placed in the Europe sequence, Oath of the Horatii (the maker, 1784) adds an oil painting sample and a reference
+  point for the rights theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1784, for comparison with related works across periods.
+purpose_en: Adds the maker's Oath of the Horatii (1784) to the Europe sequence as a further oil painting sample to read alongside
+  related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1784，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《荷拉斯兄弟之誓》为欧洲序列的油画注脚：雅克-路易·大卫，1784，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《荷拉斯兄弟之誓》](https://pre19century.chenhua.net/paintings/1780s/david-oath-of-horatii-1784-d2f088b0.jpg)

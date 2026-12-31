@@ -79,14 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《圣母与圣子》，16世纪。归于贝尔纳迪诺·卢伊尼（意大利，约1480-约1532）。
-description_en: 'A 16th-century oil on wood panel: Madonna and Child. Center 55.5 x 42.7 cm (framed 86 x 74 cm), attributed
-  to Bernardino Luini (Italian, c. 1480–c. 1532), now in the collection of the Cleveland Museum of Art, through the Holden
-  Collection, open to CC0.
-
-  Luini was a Milanese painter who had long worked in the environment of Leonardo da Vinci and was regarded as one of his
-  most loyal followers; the signature "attributed" suggests that the attribution is still open for discussion. The theme of
-  the Virgin and Child was particularly popular in Milan from the 15th to the 16th century. The Madonna in'
+description_zh: 作为欧洲的一件木板油画，《圣母与圣婴》（Bernardino Luini，1500s）把信仰题材放在信仰主题里呈现。看画面时可先找到视线落点，再看木板油画的材质怎样改变观看的节奏。
+description_en: 'Virgin and Child (Bernardino Luini, 1500s) is executed in oil on panel and belongs to the faith theme of
+  Europe. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
 note: '一幅十六世纪的木板油画：《圣母与圣子》。画心 55.5×42.7 厘米（含框 86×74 厘米），记录归于贝尔纳迪诺·卢伊尼（Bernardino Luini，意大利，约 1480–约 1532），现藏克利夫兰艺术博物馆，经 Holden
   收藏入藏，CC0 开放。
 
@@ -148,18 +143,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母与圣婴》（Bernardino Luini，1500s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Virgin and Child (Bernardino Luini, 1500s) adds a oil on wood sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1500s, for comparison with related works across periods.
+why_here_zh: 在欧洲序列中，《圣母与圣婴》（Bernardino Luini，1500s）被当作木板油画与信仰题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: Virgin and Child (Bernardino Luini, 1500s) is in the Europe sequence because it turns the faith theme into an
+  oil on panel image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Adds an oil on panel work to the Europe sequence — Virgin and Child (Bernardino Luini, 1500s) — for comparison
+  with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的木板油画一栏里添上《圣母与圣婴》（Bernardino Luini，1500s），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母与圣婴，木板油画，1500s](https://pre19century.chenhua.net/paintings/1500s/virgin-and-child-1500-44cfaa6c.jpg)

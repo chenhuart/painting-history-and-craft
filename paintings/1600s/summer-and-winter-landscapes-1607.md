@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅构图疏朗的画作在右侧描绘了夏景，在左侧描绘了冬景。
-description_en: 'A landscape painting on paper from the Momoyama period in Japan: a summer scene on the right half and a winter
-  scene on the left half. After being framed, it is 154.7 cm high and 331.2 cm wide, which is nearly 3.3 meters. Record signed
-  Kano Nobu, dated 1607, now in the collection of the Cleveland Museum of Art, gifted by George Gund III, open under CC0.
-
-  The antithesis of summer and winter is an old proposition in East Asian landscapes: if the same landscape is painted in
-  two seasons, the viewer will get two climates at the same time. The Kano School has presided over the wall paintings of
-  the'
+description_zh: 东亚的天地主题下收有山水题材的纸本水墨作品《夏景与冬景》（狩野 尚信，1600s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Summer and Winter Landscapes (Kano Naonobu, 1600s) is an ink on paper work from East Asia on the mountains
+  and water theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail and
+  surface.
 note: '一幅日本桃山时代的纸本水墨对幅山水：右半写夏景，左半写冬景，装框后高一五四.七厘米、宽三三一条.二厘米，接近三米三。记录署名狩野尚信，年代标为 1607 年，现藏克利夫兰艺术博物馆，由 George Gund III 捐赠，以 CC0
   开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《夏景与冬景》（狩野 尚信，1600s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Summer and Winter Landscapes (Kano Naonobu, 1600s) adds a pair of six-panel folding scre sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a pair of six-panel folding screens; ink on gold- and silver-decorated paper sample to the 东亚 sequence, dated
-  1600s, for comparison with related works across periods.
+why_here_zh: 把《夏景与冬景》（狩野 尚信，1600s）放进东亚序列，既补纸本水墨样本，也给山水题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。同地区与跨年代的作品都可以与它并读。
+why_here_en: The East Asia sequence keeps Summer and Winter Landscapes (Kano Naonobu, 1600s) for its ink on paper handling
+  of the mountains and water theme; set beside neighbouring periods in the same sequence, both change and continuity come
+  into view.
+purpose_en: Summer and Winter Landscapes (Kano Naonobu, 1600s) is added to the East Asia sequence for its ink on paper treatment
+  of the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《夏景与冬景》——东亚序列中的纸本水墨条目（1600s），供与同地区及跨区域的山水题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![夏景与冬景，纸本水墨，1600s](https://pre19century.chenhua.net/paintings/1600s/summer-and-winter-landscapes-1607-c1b04cb7.jpg)

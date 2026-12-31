@@ -79,12 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《松溪观鹿图》，1127–1279年。马远（中国，约1150年—1255年后）。
-description_en: 'A color album on silk, circa the 13th century: "Viewing Deer on a Pine River" - Under the shade of pine trees,
-  on the bank of the stream, the viewer encounters the deer. The overall size is 33.7 x 39.3 cm, and together with the cover,
-  it is 67.5 x 39.3 cm. The record is signed Ma Yuan - the painting academy of the Southern Song Dynasty was waiting for an
-  edict. After Li and Tang Dynasties, landscapes, flowers, birds, and figures were all exquisite. The landscape scenery was
-  "half-angled", known as "Ma Yijiao". Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. De'
+description_zh: 《松下观鹿》（馬遠，1127–1279）是中国的一件绢本设色作品，题材属山水，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理绢本设色的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Watching the Deer by a Pine Shaded Stream (Ma Yuan, 1127–1279) is an ink and colour on silk work from China
+  on the mountains and water theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
 note: '一幅约作于十三世纪的绢本设色册页：《松溪观鹿图》——松荫之下、溪水之滨，观者与鹿相遇。整体33.7×39.3厘米，连同护封67.5×39.3厘米。记录署名馬遠——南宋画院待诏，李唐之后，山水、花鸟、人物皆精，山水取景「偏角半边」，人称「马一角」。现藏克利夫兰艺术博物馆，为
   A. Dean Perry 夫人遗赠，以 CC0 开放。
 
@@ -147,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《松下观鹿》（馬遠，1127–1279）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Watching the Deer by a Pine Shaded Stream (Ma Yuan, 1127–1279) adds a Album leaf; ink and light colo sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and light color on silk sample to the 中国 sequence, dated 1127–1279, for comparison with
-  related works across periods.
+why_here_zh: 馬遠的《松下观鹿》（1127–1279）出现在中国序列，凭的是绢本设色的质地与山水的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Watching the Deer by a Pine Shaded Stream was chosen to give the China sequence an ink and colour on silk work
+  on the mountains and water theme (Ma Yuan, 1127–1279); it reads well against entries from the same region and from other
+  periods.
+purpose_en: In the China sequence, Watching the Deer by a Pine Shaded Stream (Ma Yuan, 1127–1279) serves as an ink and colour
+  on silk example of mountains and water imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中国的绢本设色例证，《松下观鹿》（1127–1279）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![松下观鹿，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/watching-the-deer-by-a-pine-shaded-stream-1127-6cb6857c.jpg)

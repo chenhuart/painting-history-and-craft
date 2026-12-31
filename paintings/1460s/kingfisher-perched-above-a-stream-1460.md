@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《栖息在溪流上方的翠鸟》是东亚 late 1400s 的一件纸本水墨作品，现藏于克利夫兰艺术博物馆。画面以视觉经验为主题，适合放在“早期绘画”这条线索里看。
-description_en: 'A late fifteenth-century ink on paper: Kingfisher Perched Over a Stream. Note from the source: This work
-  takes visual experience as its theme and is suitable for viewing in the context of "early paintings". The center of the
-  painting is 74.5 × 38 cm, and the frame is 152.5 × 40.7 cm. It is recorded and signed by Xianjiang Xiangqi. It is now in
-  the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, and is open under CC0.
-
-  The kingfisher is a "difficult point" in ink paintings of flowers and birds: the texture of its feathers requires layers
-  of thick and light'
+description_zh: 《栖息在溪流上方的翠鸟》（賢江 祥啓，late 1400s）为东亚的纸本水墨作品，题材属山水，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Kingfisher Perched above a Stream (Kenkō Shōkei, late 1400s) comes from East Asia and is made in ink on paper.
+  It belongs to the mountains and water theme under the cosmos; read with other entries for differences in composition, light
+  and material.
 note: '一幅十五世纪晚期的纸本水墨：《栖息在溪流上方的翠鸟》。源注著录：这件作品以视觉经验为主题，适合放在「早期绘画」线索里看。画心 74.5×38 厘米，连同裱件 152.5×40.7 厘米，记录署名賢江祥啓，现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《栖息在溪流上方的翠鸟》（賢江 祥啓，late 1400s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kingfisher Perched above a Stream (Kenkō Shōkei, late 1400s) adds a hanging scroll; ink on paper sample to the
-  东亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 东亚 sequence, dated late 1400s, for comparison with related works
-  across periods.
+why_here_zh: 东亚序列用《栖息在溪流上方的翠鸟》（賢江 祥啓，late 1400s）来代表纸本水墨在山水题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the East Asia sequence, Kingfisher Perched above a Stream (Kenkō Shōkei, late 1400s) adds an ink on
+  paper sample and a reference point for the mountains and water theme; read with works from the same region and beyond, the
+  thread becomes fuller.
+purpose_en: Kingfisher Perched above a Stream (Kenkō Shōkei, late 1400s) is added to the East Asia sequence for its ink on
+  paper treatment of the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为东亚的纸本水墨例证，《栖息在溪流上方的翠鸟》（late 1400s）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![栖息在溪流上方的翠鸟，纸本水墨，late 1400s](https://pre19century.chenhua.net/paintings/1460s/kingfisher-perched-above-a-stream-1460-57993bc5.jpg)

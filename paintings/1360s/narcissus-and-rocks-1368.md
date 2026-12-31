@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《兰石图》，1368–1644年。陆天枢（中国，15世纪上半叶）。绢本水墨立轴；整体尺寸：66.8 x 42.8厘米（26 5/16 x 16 7/8英寸）。
-description_en: 'A Ming Dynasty (1368–1644) ink scroll on silk: orchid and stone. The author is Lu Tianshu (active in the
-  first half of the fifteenth century). The overall size is 66.8 × 42.8 cm. It is now in the collection of the Cleveland Museum
-  of Art. It was acquired through the J. H. Wade Fund and is open to the public under CC0.
-
-  Orchid stone is the oldest partner in literati paintings: Confucius used orchid to represent the fragrance of a gentleman,
-  and Qu Yuan used orchid as an ornament. In the hands of Song Dynasty people, "lan stone" officially became a pattern of
-  personality juxtaposition - the softn'
+description_zh: 《水仙花和岩石》（律天如，1368–1644）为中国的绢本水墨作品，题材属装饰，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Narcissus and Rocks (Lu Tianru, 1368–1644) is an ink on silk work from China, belonging to the ornament theme
+  under all things. Look first at how the subject is arranged and how the surface of the ink on silk is handled; title, maker
+  and date follow the source record.
 note: '一幅明代（1368–1644）绢本水墨立轴：兰石图。源注著录作者为陆天枢（活跃于十五世纪上半叶），整体 66.8×42.8 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
 
   兰石是文人画最古老的搭档：孔子以兰喻君子之香，屈原以兰为佩，到宋人手里「兰石」正式成为人格并置的图式——兰之柔与石之刚，香与寿，虚与实。明代文人画兰承赵孟頫、郑思肖一脉，以草书笔法写叶，一笔一叶都有书法的提按。
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《水仙花和岩石》（律天如，1368–1644）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Narcissus and Rocks (Lu Tianru, 1368–1644) adds a hanging scroll, ink on silk sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll, ink on silk sample to the 中国 sequence, dated 1368–1644, for comparison with related works
-  across periods.
+why_here_zh: 《水仙花和岩石》（律天如，1368–1644）被收进中国序列，看重的是它的绢本水墨质地与装饰题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Adding Narcissus and Rocks (Lu Tianru, 1368–1644) to the China sequence has to do with ink on silk and ornament:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Brings Narcissus and Rocks (Lu Tianru, 1368–1644) into the China sequence as an ink on silk reference point for
+  the ornament theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的绢本水墨：《水仙花和岩石》（律天如，1368–1644），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![水仙花和岩石，绢本水墨，1368–1644](https://pre19century.chenhua.net/paintings/1360s/narcissus-and-rocks-1368-17de3ede.jpg)

@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《喜鹊与野兔》，13世纪。李泳（中国，活跃于13世纪）。册页，绢本水墨淡彩；画芯：25 x 24.5厘米（9 13/16 x 9 5/8英寸）。
-description_en: 'An album page with ink and light colors on silk painted around the 13th century: "Magpie and Hare" - a juxtaposition
-  of a magpie and a hare. The painting heart is 25 x 24.5 cm. The record is signed by Li Yong - the source records record
-  him as an active painter in the 13th century, but his life is unknown. Currently in the collection of the Cleveland Museum
-  of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
-
-  In folklore, "magpie" is a bird that brings good news, and "rabbit" is the moon palace rabbit and a symbol of agility. The
-  same frame of the two has auspicious meaning in the flower-'
+description_zh: Li Yong的《喜鹊与野兔》（1200s）以绢本设色呈现文字题材，属于中国的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Magpies and Wild Rabbits (Li Yong, 1200s) is an ink and colour on silk work from China on the text theme,
+  set with the all things works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅约作于十三世纪的绢本水墨淡彩册页：《喜鹊与野兔》——喜鹊与野兔并置一景。画心25×24.5厘米。记录署名李泳——源著录记其为十三世纪活跃画家，生平未详。现藏克利夫兰艺术博物馆，为 A. Dean Perry 夫人遗赠，以 CC0
   开放。
 
@@ -150,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《喜鹊与野兔》（Li Yong，1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Magpies and Wild Rabbits (Li Yong, 1200s) adds a album leaf, ink and light colo sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf, ink and light color on silk sample to the 中国 sequence, dated 1200s, for comparison with related
-  works across periods.
+why_here_zh: 把《喜鹊与野兔》（Li Yong，1200s）放进中国序列，既补绢本设色样本，也给文字题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Magpies and Wild Rabbits (Li Yong, 1200s) is in the China sequence because it turns the text theme into an ink
+  and colour on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Magpies and Wild Rabbits (Li Yong, 1200s) fills an ink and colour on silk place in the China sequence, allowing
+  comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《喜鹊与野兔》（Li Yong，1200s）放进中国绘画的文字线索，与同序列的绢本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![喜鹊与野兔，绢本设色，1200s](https://pre19century.chenhua.net/paintings/1200s/magpies-and-wild-rabbits-1200-fb24f193.jpg)

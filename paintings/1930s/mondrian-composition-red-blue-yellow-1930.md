@@ -87,19 +87,12 @@ note: '皮特·蒙德里安 1930 年的布面油画，45 × 45 厘米，题为�
 
   蒙德里安称这种关系为新造型主义：水平和垂直代表宇宙的两种基本力量，原色代表纯净能量，白色代表空间。没有故事，但画作需要长时间凝视：每次注意力的转移，颜色的重量都会改变。这张 45 × 45 厘米的画与苏黎世美术馆藏的另一张《红、蓝、黄构成
   II》同年，是蒙德里安新造型主义成熟期的双生子。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《红、蓝、黄构图》，作者或署名为皮特·蒙德里安，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Piet Mondrian''s 1930 oil on canvas, 45 × 45 cm, entitled Composition in Red, Blue and Yellow, Kunsthalle
-  Zurich, public domain.
-
-  Mondrian''s "Red, Blue and Yellow Composition" contains only black lines, a white background and three basic color planes.
-  A large red rectangle dominates; blue is in the lower left corner, and a small yellow is in the lower right corner; black
-  lines move asymmetrically, thick here, thin there, pursuing balance rather than forming a grid.
-
-  Looking at this painting, first look for red: the big red rectangle occupies the dominant position, and the other colors
-  are just su'
-why_here_zh: 《红、蓝、黄构图》（皮特·蒙德里安，1930）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 红、蓝、黄构图 (皮特·蒙德里安, 1930) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 欧洲的技艺主题下收有痕迹题材的油画（布面）作品《红、蓝、黄构图》（皮特·蒙德里安，1930）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 《红、蓝、黄构图》 (the maker, 1930) is an oil on canvas work from Europe on the traces theme, set with the craft works
+  of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 皮特·蒙德里安的《红、蓝、黄构图》（1930）出现在欧洲序列，凭的是油画（布面）的质地与痕迹的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the Europe sequence, 《红、蓝、黄构图》 (the maker, 1930) serves as an example of oil on canvas and traces imagery;
+  set against works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -121,15 +114,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: 《红、蓝、黄构图》 (the maker, 1930) enters the Europe sequence as an oil on canvas specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画（布面）：《红、蓝、黄构图》（皮特·蒙德里安，1930），可与痕迹题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《红、蓝、黄构图》](https://paint20c.chenhua.net/paintings/1930s/mondrian-composition-red-blue-yellow-1930-00acc9e9.jpg)

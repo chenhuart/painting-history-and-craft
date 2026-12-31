@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这幅作品中，右侧屏风后方一棵大松树下盛开着白色山茶花，左侧屏风上则有蓝色牵牛花攀附在竹子上。
-description_en: 'A pair of six-curved screens with color on paper, "Winter and Summer Flowers", circa 1600, measuring 174
-  x 376 cm. Recorded and signed by Umatsu Tomatsu, a master of barrier painting in the Momoyama era; now in the collection
-  of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and open under CC0.
-
-  Note from the source: In this work, white camellias bloom under a large pine tree behind the screen on the right, and blue
-  morning glories cling to bamboo on the screen on the left. Winter and summer flowers are composed with seasonal contrasts:
-  camellia and pine corresp'
+description_zh: 东亚的万物主题下收有馆藏题材的纸本设色作品《冬夏花卉》（海北友松，c. 1600）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Kaihō Yūshō's Winter and Summer Flowers (c. 1600) renders the museum collections theme in ink and colour on
+  paper, within the all things line of East Asia. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
 note: '一幅约 1600 年的纸本设色六曲屏风一对：《冬夏花卉》，通幅 174×376 厘米。记录署名海北友松——桃山时代障屏画大家；现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
 
 
@@ -141,19 +137,21 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《冬夏花卉》（海北友松，c. 1600）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Winter and Summer Flowers (Kaihō Yūshō, c. 1600) adds a Pair of six-panel folding scre sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Pair of six-panel folding screens; ink, color, and gold on paper sample to the 东亚 sequence, dated c. 1600,
-  for comparison with related works across periods.
+why_here_zh: 《冬夏花卉》（海北友松，c. 1600）被收进东亚序列，看重的是它的纸本设色质地与馆藏题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding Winter and Summer Flowers (Kaihō Yūshō, c. 1600) to the East Asia sequence has to do with ink and colour
+  on paper and museum collections: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Winter and Summer Flowers (Kaihō Yūshō, c. 1600) fills an ink and colour on paper place in the East Asia sequence,
+  allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为c. 1600，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《冬夏花卉》（海北友松，c. 1600）补入东亚序列，用来观察纸本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![冬夏花卉，纸本设色，c. 1600](https://pre19century.chenhua.net/paintings/1590s/winter-and-summer-flowers-1595-82711c5b.jpg)

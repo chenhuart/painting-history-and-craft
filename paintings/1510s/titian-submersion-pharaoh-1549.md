@@ -97,17 +97,14 @@ note: '一幅版画：《红海中的法老军队覆灭》，未装裱 40×55 �
 
 
   看这幅版先找浪：水在版画里全靠排线密度堆出来，线越密水越深；再看构图的对角——追兵与海岸的斜线，就是「淹没」的动势线。'
-description_zh: 本页是一件收录于欧洲图像序列的版画文献《红海中的法老军队覆灭》，作者或署名为提香（及多梅尼科·达莱·格雷凯），年代著录为1514–15, printed 1549。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'One print: The Fall of Pharaoh''s Army in the Red Sea, unframed 40 x 55 cm. The record is signed by Titian,
-  and the engraver was Domenico Dale Grecay; the date_label states that it was drawn in 1514–15 and printed in 1549. It is
-  now in the collection of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the
-  picture. Here is an overview based on generally accepted art history knowledge.
-
-  The theme is taken from the Book of Exodus: the Israelites crossed the Red Sea, and the pursuing Pharaoh''s army was drowned
-  by the sea. This is a standard picture of "mira'
-why_here_zh: 《红海中的法老军队覆灭》（提香（及多梅尼科·达莱·格雷凯），1514–15, printed 1549）为欧洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Submersion of Pharaoh's Army in the Red Sea (Titian, 1514–15, printed 1549) adds a 版画 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 欧洲的战火题材作品《红海中的法老军队覆灭》（提香（及多梅尼科·达莱·格雷凯），1514–15, printed 1549）以版画完成。读这张图时不妨留意主体的安排、背景的衬托，以及版画特有的质感与痕迹。
+description_en: Titian's The Submersion of Pharaoh's Army in the Red Sea (1514–15, printed 1549) renders the war theme in
+  print, within the human affairs line of Europe. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
+why_here_zh: 把《红海中的法老军队覆灭》（提香（及多梅尼科·达莱·格雷凯），1514–15, printed 1549）放进欧洲序列，既补版画样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the Europe sequence, The Submersion of Pharaoh's Army in the Red Sea (Titian, 1514–15, printed 1549) is used
+  as a print sample of the war theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in painting tradition visible.
 story_routes:
 - baroque-global
 technique_tags:
@@ -129,15 +126,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 版画 sample to the 欧洲 sequence, dated 1514–15, printed 1549, for comparison with related works across periods.
+purpose_en: In the Europe sequence, The Submersion of Pharaoh's Army in the Red Sea (Titian, 1514–15, printed 1549) serves
+  as a print example of war imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1514–15, printed 1549，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《红海中的法老军队覆灭》（1514–15, printed 1549）放在欧洲世事主题下，作为版画样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《红海中的法老军队覆灭》](https://pre19century.chenhua.net/paintings/1510s/titian-submersion-pharaoh-1549-6d037765.jpg)
 

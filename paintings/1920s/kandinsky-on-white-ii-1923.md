@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 康定斯基 1923 年的油画，105 × 98 厘米，蓬皮杜中心藏。白底上散布黑色细线、彩色三角和十字，左下有两条交叉的粗黑线；所有形状都浮着，没有地面。
-description_en: 'White is not the background, it is the space itself. The line runs on it, the color blocks stop on it, and
-  no one is suppressing anyone; it''s like a star map that has not yet landed.
-
-  Kandinsky''s 1923 oil painting, 105 × 98 cm, entitled Over White II, Center Pompidou, Paris, is in the public domain. Thin
-  black lines, colorful triangles and crosses are scattered on a white background, with two intersecting thick black lines
-  on the lower left; all shapes are floating and have no ground.
-
-  The "On White" series is Kandinsky''s experiment during the Bauhaus period: he placed shapes on a white backgrou'
+description_zh: 《在白之上 II》（瓦西里·康定斯基，1923）收在技艺主题之下，欧洲，油画，痕迹题材。它可与同地区及跨年代的痕迹题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: On White II (Vasily Kandinsky, 1923) comes from Europe and is made in oil painting. It belongs to the traces
+  theme under craft; read with other entries for differences in composition, light and material.
 evidence:
   claim: 1923，On White II，瓦西里·康定斯基，蓬皮杜中心；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,10 +107,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《在白之上 II》（瓦西里·康定斯基，1923）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: On White II (Vasily Kandinsky, 1923) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1923, for comparison with related works across periods.
+why_here_zh: 《在白之上 II》（瓦西里·康定斯基，1923）被收进欧洲序列，看重的是它的油画质地与痕迹题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, On White II (Vasily Kandinsky, 1923) serves as an example of oil painting and traces
+  imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
+purpose_en: Adds Vasily Kandinsky's On White II (1923) to the Europe sequence as a further oil painting sample to read alongside
+  related works.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -128,10 +124,12 @@ image_bytes: 463163
 image_original_sha256: 9284673b04877c5bcb9d6f7af25a35eaad68a2e614de82c5d0352f4afcab1994
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1923，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《在白之上 II》（1923）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 白色不是背景，是空间本身。线在上面走，色块在上面停，谁也不压住谁；像一张还没落地的星图。

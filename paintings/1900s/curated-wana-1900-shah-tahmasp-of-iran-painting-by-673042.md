@@ -65,21 +65,18 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped).jpg；CC
   BY-SA 4.0；数字复制件。
-description_zh: 《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为Sahifa
-  Banu，年代约1900年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: Dated around 1900 and attributed to Sahifa Banu, Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early
-  17th century (cropped) uses Miniature painting to address selected themes imagery in the visual culture of West Asia and
-  North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface
-  with related works from the same region and period.
-note: 《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为Sahifa
-  Banu，年代约1900年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1900 and supporting comparison with related works.
-why_here_zh: 《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early》（Sahifa Banu，约1900年）纳入西亚·北非图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th
-  century (cropp (Sahifa Banu, 1900) serves as a Miniature painting example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_zh: 《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》（Sahifa Banu，1900）是西亚·北非的一件细密画作品，题材属信仰，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理细密画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The West Asia and North Africa work Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century
+  (cropped) (Sahifa Banu, 1900) is made in miniature. Note the arrangement of the subject, the setting behind it, and the
+  grain and marks particular to the miniature.
+note: 《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》（Sahifa Banu，1900）是西亚·北非的一件细密画作品，题材属信仰，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理细密画的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 1900的西亚·北非细密画参照：《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》，可与相邻时段的作品并置阅读。
+purpose_en: Within the West Asia and North Africa sequence, Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th
+  century (cropped) (Sahifa Banu, 1900) provides a miniature point of comparison on the faith theme.
+why_here_zh: 《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》归入西亚·北非序列，着眼点在细密画与信仰两个面向：1900的这件作品可与同序列跨时段条目对照，也让西亚·北非绘画的脉络多一个坐标。
+why_here_en: Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped) was chosen to give the West
+  Asia and North Africa sequence a miniature work on the faith theme (Sahifa Banu, 1900); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -158,26 +155,31 @@ commons_verification:
   description: Painting, opaque watercolour and gold on paper, depicting Shah Tahmasp of Iran in solitary meditation, by Sahifa
     Banu. Mughal, early 17th century This Mughal portrait of the Iranian ruler Shah Tahmasp (r. 1524-1576) is a rare example
     of a w
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1900 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-shah-tahmasp-of-iran-painting-by-673042-950999bb.jpg)
 
-《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为Sahifa Banu，年代约1900年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)》（Sahifa Banu，1900）是西亚·北非的一件细密画作品，题材属信仰，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理细密画的表面与层次；题名、作者与年代均依来源页著录。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入西亚·北非的细密画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped)](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-shah-tahmasp-of-iran-painting-by-673042-950999bb.jpg)
 
-Dated around 1900 and attributed to Sahifa Banu, Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped) uses Miniature painting to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.
+The West Asia and North Africa work Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century (cropped) (Sahifa Banu, 1900) is made in miniature. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the miniature.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 西亚·北非. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 当画作有部分缺失时，该如何进行修复？
-description_en: 'An early Baroque oil painting portrait on wood: "Portrait of a Woman", the center of the painting is 53.2
-  × 45 cm, and the frame is 86.5 × 77.5 cm. Record signed Jan Anthonisz. van Ravesteyn, dated 1620s, now in the collection
-  of the Cleveland Museum of Art, gifted by Mr. and Mrs. J. H. Wade, open under CC0.
-
-  The original description left a restoration problem: how to restore a painting when part of it is missing? This sentence
-  just hints at the current state of the painting - it entered the exhibition hall today with defects. Oil paintings on wooden
-  boards are a common portrait carrier in Dutc'
+description_zh: 《妇女肖像》（Jan Anthonisz. van Ravesteyn，1620s）收在人间主题之下，欧洲，木板油画，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的木板油画处理。
+description_en: Jan Anthonisz. van Ravesteyn's Portrait of a Woman (1620s) renders the faces theme in oil on panel, within
+  the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
 note: '一幅巴洛克早期的木板油画肖像：《妇女肖像》，画心五三点.二×四五厘米，装框后八六点.五×七七.五厘米。记录署名 Jan Anthonisz. van Ravesteyn（扬·安东尼松·凡·拉韦斯特恩），年代标为 1620 年代，现藏克利夫兰艺术博物馆，由
   Mr. and Mrs. J. H. Wade 捐赠，以 CC0 开放。
 
@@ -148,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《妇女肖像》（Jan Anthonisz. van Ravesteyn，1620s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman (Jan Anthonisz. van Ravesteyn, 1620s) adds a oil on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1620s, for comparison with related works across periods.
+why_here_zh: 把《妇女肖像》（Jan Anthonisz. van Ravesteyn，1620s）放进欧洲序列，既补木板油画样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Portrait of a Woman (Jan Anthonisz. van Ravesteyn, 1620s) is in the Europe sequence because it turns the faces
+  theme into an oil on panel image; read with other entries, differences of period and medium come to the fore.
+purpose_en: 'An oil on panel entry for the Europe sequence: Portrait of a Woman (Jan Anthonisz. van Ravesteyn, 1620s), set
+  beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1620s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《妇女肖像》（Jan Anthonisz. van Ravesteyn，1620s）是欧洲序列新收的木板油画样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![妇女肖像，木板油画，1620s](https://pre19century.chenhua.net/paintings/1620s/portrait-of-a-woman-1620-3e9b432a.jpg)

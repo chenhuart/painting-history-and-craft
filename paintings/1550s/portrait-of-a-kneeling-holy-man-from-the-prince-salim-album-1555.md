@@ -84,14 +84,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 跪着的人物是一位江湖术士，身着苏菲派神秘主义者的蓝色长袍。
-description_en: 'A Mughal miniature page, circa 1556–60, from the Album of Prince Salim: Kneeling figure, tempera, ink and
-  gold on paper, center 12 × 7.1 cm, full page 23.3 × 14.9 cm, decorated border circa 1602. The record is signed by Mir Sayyid
-  Ali, a master of miniature painting who was born in Tabriz. He was invited to the Mughal court in the mid-16th century.
-  It is now in the Cleveland Museum of Art. It has been donated to the collection by many collectors and is open to the public
-  under CC0.
-
-  Source Note: The kneeling figure is a charlatan, dressed in the blue robes of a Sufi mystic. The blue robe and kn'
+description_zh: 南亚的万物主题下收有文字题材的蛋彩作品《跪着的圣人肖像，选自萨利姆王子画册》（Mir Sayyid Ali，c. 1556–60; border c. 1602）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Mir Sayyid Ali's Portrait of a kneeling holy man, from the Prince Salim Album (c. 1556–60; border c. 1602)
+  renders the text theme in tempera, within the all things line of South Asia. Note how the view is framed, what is kept and
+  what is left out, and the marks the material leaves.
 note: '一幅约 1556–60 年的莫卧儿细密画页，出自萨利姆王子画册：跪着的人物，蛋彩、墨与金施于纸上，画心 12×7.1 厘米，整页 23.3×14.9 厘米，边框约 1602 年装饰。记录署名米尔·赛义德·阿里（Mir Sayyid
   Ali）——大不里士出身的细密画大师，十六世纪中叶应邀入莫卧儿宫廷；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
 
@@ -153,20 +149,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《跪着的圣人肖像，选自萨利姆王子画册》（Mir Sayyid Ali，c. 1556–60; border c. 1602）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a kneeling holy man, from the Prince Salim Album (Mir Sayyid Ali, c. 1556–60; border c. 1602) adds
-  a Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper, laid down on an album page with cream borders decorated with gold
-  flowers and geometric motifs sample to the 南亚 sequence, dated c. 1556–60; border c. 1602, for comparison with related works
-  across periods.
+why_here_zh: 《跪着的圣人肖像，选自萨利姆王子画册》归入南亚序列，着眼点在蛋彩与文字两个面向：c. 1556–60; border c. 1602的这件作品可与同序列跨时段条目对照，也让南亚绘画的脉络多一个坐标。
+why_here_en: Placed in the South Asia sequence, Portrait of a kneeling holy man, from the Prince Salim Album (Mir Sayyid Ali,
+  c. 1556–60; border c. 1602) adds a tempera sample and a reference point for the text theme; read with works from the same
+  region and beyond, the thread becomes fuller.
+purpose_en: Portrait of a kneeling holy man, from the Prince Salim Album (Mir Sayyid Ali, c. 1556–60; border c. 1602) fills
+  a tempera place in the South Asia sequence, allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1556–60; border c. 1602，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《跪着的圣人肖像，选自萨利姆王子画册》（Mir Sayyid Ali，c. 1556–60; border c. 1602）是南亚序列新收的蛋彩样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![跪着的圣人肖像，选自萨利姆王子画册，蛋彩，c. 1556–60; border c. 1602](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-kneeling-holy-man-from-the-prince-salim-album-1555-eeace280.jpg)

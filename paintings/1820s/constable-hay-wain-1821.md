@@ -84,17 +84,12 @@ note: '一幅1821年的布面油画：《干草车》——萨福克郡 Flatford
 
 
   看这幅画先找水：河面的反光被点成无数白块，那是康斯太勃尔的色调观——光不在颜色里，在眼睛接住的光点里；再看云，天上的云与地上的草是同一套笔法。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《干草车》，作者或署名为约翰·康斯太勃尔，年代著录为1821。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1821 oil painting on canvas: "Hay Wagon" - By the River Stour in Flatford, Suffolk, a hay wagon is wading
-  across the water, with farmhouses, willow trees and sunset lining up in sequence. Recorded and signed by John Constable
-  - a revolutionary in British landscape painting who challenged academic conventions with "Countryside in the Sun" - now
-  in the National Gallery, London. The painting is 130.2 × 185.4 cm. It is in the public domain.
-
-  Constable only painted the fields of his hometown throughout his life: he studied the influence of clouds, water, light
-  and dew on color, and his impasto po'
-why_here_zh: 《干草车》（约翰·康斯太勃尔，1821）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 干草车 (约翰·康斯太勃尔, 1821) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《干草车》（约翰·康斯太勃尔，1821）以油画（布面）完成，属于欧洲的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 《干草车》 (the maker, 1821) comes from Europe and is made in oil on canvas. It belongs to the landscape theme
+  under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 欧洲序列收下《干草车》（约翰·康斯太勃尔，1821），看的是它以油画（布面）处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding 《干草车》 (the maker, 1821) to the Europe sequence has to do with oil on canvas and landscape: it gives this
+  thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1821, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, 《干草车》 (the maker, 1821) provides an oil on canvas point of comparison on the landscape
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1821，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画（布面）：《干草车》（约翰·康斯太勃尔，1821），可与风景题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《干草车》](https://paint19c.chenhua.net/paintings/1820s/constable-hay-wain-1821-ac37daeb.jpg)

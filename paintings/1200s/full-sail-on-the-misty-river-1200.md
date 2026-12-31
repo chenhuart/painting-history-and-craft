@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《烟江帆影图》，13 世纪。夏旉（中国，活跃于13世纪）协助。
-description_en: 'A hanging scroll of ink on silk painted around the 13th century: "Sail Shadow on the Smokey River" - On the
-  vast river with smoke and water, a sail is riding on the wind. The center of the painting is 24.2 x 26.1 cm, and the whole
-  frame is 80 x 50 cm. The record is signed Xia Sheng (originally recorded as Xia Chang, who was active in the 13th century
-  and is a legendary work of the Xia Gui School). Currently in the collection of the Cleveland Museum of Art, bequeathed by
-  Mrs. A. Dean Perry, open under CC0.
-
-  "Smoky River" and "Pingyuan" are classic themes of ink landscapes in the Song Dynasty: Fa'
+description_zh: 中国的天地主题下收有山水题材的绢本水墨作品《雾中河上全帆行》（夏生，1200s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Full Sail on the Misty River (Xia Sheng, 1200s) sits under the cosmos: China, ink on silk, mountains and
+  water theme. It can be set against works on the mountains and water theme from other periods to see how a different ink
+  on silk treats the same subject.'
 note: '一幅约作于十三世纪的绢本水墨挂轴：《烟江帆影图》——烟水苍茫的江面上，一帆借风而行。画心24.2×26.1厘米，连同装裱整体80×50厘米。记录署名夏生（源著录作夏旉，活跃于十三世纪，为夏圭画派传称之作）。现藏克利夫兰艺术博物馆，为
   A. Dean Perry 夫人遗赠，以 CC0 开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《雾中河上全帆行》（夏生，1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Full Sail on the Misty River (Xia Sheng, 1200s) adds a Fan painting; ink on silk sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Fan painting; ink on silk sample to the 中国 sequence, dated 1200s, for comparison with related works across
-  periods.
+why_here_zh: 选入《雾中河上全帆行》，是为了给中国序列的山水题材补一件绢本水墨（夏生，1200s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: Full Sail on the Misty River (Xia Sheng, 1200s) is in the China sequence because it turns the mountains and water
+  theme into an ink on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Full Sail on the Misty River (Xia Sheng, 1200s) takes an ink on silk spot in the China sequence, linking works
+  of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列又多了一件绢本水墨：《雾中河上全帆行》（夏生，1200s），可与山水题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![雾中河上全帆行，绢本水墨，1200s](https://pre19century.chenhua.net/paintings/1200s/full-sail-on-the-misty-river-1200-14c06d77.jpg)

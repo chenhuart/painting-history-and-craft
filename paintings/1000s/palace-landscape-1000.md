@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《宫苑图》，11世纪。中国，北宋（960–1127）。册页；绢本设色、水墨、金彩；整体尺寸：33 x 41.6厘米（13 x 16 3/8英寸）。
-description_en: 'An 11th-century Northern Song Dynasty silk album with color: "Palace and Garden" - a scene of a palace and
-  garden using color, ink and gold. The overall size is 33 x 41.6 centimeters. Although it is small in size, it uses both
-  gold and color. It is a small representative of the palace paintings of the Northern Song Dynasty. Recorded by unnamed author,
-  now in the collection of the Cleveland Museum of Art, purchased from the John L. Severance Foundation, and available under
-  CC0.
-
-  In the Northern Song Dynasty, the theme of palaces and gardens belonged to the "palace" category: boundary paintings w'
+description_zh: 作为中国的一件绢本设色，《宫殿景观》（佚名，1000s）把文字题材放在万物主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: The China work Palace Landscape (作者不详（源站未著录）, 1000s) is made in ink and colour on silk. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the ink and colour on silk.
 note: '一幅十一世纪北宋的绢本设色册页：《宫苑图》——以设色、水墨兼金彩绘殿宇苑囿之景。整体33×41.6厘米，尺幅虽小，金彩与设色并施，是北宋宫殿画的小幅代表。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance
   基金购藏，以 CC0 开放。
 
@@ -140,19 +135,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《宫殿景观》（作者不详（源站未著录），1000s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Palace Landscape (作者不详（源站未著录）, 1000s) adds a album leaf; ink, color, and go sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a album leaf; ink, color, and gold on silk sample to the 中国 sequence, dated 1000s, for comparison with related
-  works across periods.
+why_here_zh: 给中国序列添上《宫殿景观》（佚名，1000s），理由与绢本设色和文字有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Palace Landscape (作者不详（源站未著录）, 1000s) is in the China sequence because it turns the text theme into an ink and
+  colour on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Palace Landscape (作者不详（源站未著录）, 1000s) is added to the China sequence for its ink and colour on silk treatment
+  of the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1000s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《宫殿景观》为中国序列的绢本设色注脚：佚名，1000s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![宫殿景观，绢本设色，1000s](https://pre19century.chenhua.net/paintings/1000s/palace-landscape-1000-04b44a67.jpg)

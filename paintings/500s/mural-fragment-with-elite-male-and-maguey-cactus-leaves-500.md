@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这位衣着华丽的精英男性属于一排相同的形象，他们沿着特奥蒂瓦坎一处富人公寓院落的庭院墙壁列队行进。
-description_en: 'A fragment of a mural dating from the 5th to 6th century: a richly dressed elite male with leaves of an agave
-  cactus. The overall size is 83.2 × 116.2 cm. From the courtyard wall of a wealthy apartment complex in Teotihuacan, Mexico
-  - the people in the painting are marching along the courtyard wall together with a row of identical figures. Documented
-  by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available
-  under CC0.
-
-  Teotihuacan was a medium-sized city that arose around the first year of the Christian era. Its murals are f'
+description_zh: 作为中南美的一件壁画，《描绘贵族男子和龙舌兰叶的壁画残片》（佚名，500–550）把装饰题材放在万物主题里呈现。看画面时可先找到视线落点，再看壁画的材质怎样改变观看的节奏。
+description_en: Mural Fragment with Elite Male and Maguey Cactus Leaves (作者不详（源站未著录）, 500–550) comes from Central and South
+  America and is made in mural. It belongs to the ornament theme under all things; read with other entries for differences
+  in composition, light and material.
 note: '一幅约作于五至六世纪的壁画残片：一位衣着华丽的精英男性与龙舌兰属仙人掌的叶，整体83.2×116.2厘米。出自墨西哥特奥蒂瓦坎一处富人公寓院落的庭院墙壁——画中人与一排相同形象一起，沿院墙列队行进。记录未著录作者，现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -157,19 +153,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《描绘贵族男子和龙舌兰叶的壁画残片》（作者不详（源站未著录），500–550）为中南美序列提供一件壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mural Fragment with Elite Male and Maguey Cactus Leaves (作者不详（源站未著录）, 500–550) adds a fresco on wall fragment
-  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a fresco on wall fragment sample to the 中南美 sequence, dated 500–550, for comparison with related works across
-  periods.
+why_here_zh: 佚名的《描绘贵族男子和龙舌兰叶的壁画残片》（500–550）出现在中南美序列，凭的是壁画的质地与装饰的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The Central and South America sequence keeps Mural Fragment with Elite Male and Maguey Cactus Leaves (作者不详（源站未著录）,
+  500–550) for its mural handling of the ornament theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
+purpose_en: In the Central and South America sequence, Mural Fragment with Elite Male and Maguey Cactus Leaves (作者不详（源站未著录）,
+  500–550) serves as a mural example of ornament imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件壁画样本，年代著录为500–550，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《描绘贵族男子和龙舌兰叶的壁画残片》（佚名，500–550）补入中南美序列，用来观察壁画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![描绘贵族男子和龙舌兰叶的壁画残片，壁画，500–550](https://pre19century.chenhua.net/paintings/500s/mural-fragment-with-elite-male-and-maguey-cactus-leaves-500-d7f10ab5.jpg)

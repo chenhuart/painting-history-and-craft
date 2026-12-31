@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album coloring on paper from around 1490: a scene in the album called "Listening to the Wind in the Pines",
-  possibly titled "Twelve Scenes in the Humble Administrator''s Garden - Listening to the Wind in the Pines", with an annotation
-  indicating the theme of Tiger Hill. The center of the painting is 31.7 × 41.1 cm (with frame 36.5 × 49.9 cm), signed Shen
-  Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to
-  CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Listen to the wind in'
+description_zh: 《拙政园十二景·听松风》（沈周，after 1490）为中国的纸本设色作品，题材属馆藏，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) is an ink and colour on
+  paper work from China on the museum collections theme, set with the all things works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
 note: '一幅约 1490 年后的纸本设色册页：组册中「听松风」一景，题名或作《拙政园十二景·听松风》，源注则归入虎丘题材。画心 31.7×41.1 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard
   C. Hanna Jr. 基金入藏，CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《拙政园十二景·听松风》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf; ink on
-  paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 把《拙政园十二景·听松风》（沈周，after 1490）放进中国序列，既补纸本设色样本，也给馆藏题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) is in the China sequence because
+  it turns the museum collections theme into an ink and colour on paper image; read with other entries, differences of period
+  and medium come to the fore.
+purpose_en: In the China sequence, The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) serves
+  as an ink and colour on paper example of museum collections imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件纸本设色：《拙政园十二景·听松风》，沈周，after 1490——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![拙政园十二景·听松风，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-fool-s-spring-from-twelve-views-of-tiger-hill-suzhou-1491-d460e711.jpg)

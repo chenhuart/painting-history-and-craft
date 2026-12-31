@@ -87,17 +87,13 @@ note: '一幅约1838年的亚麻布油画：《安条克与斯特拉托妮可》
 
 
   看这幅画先看眼睛：小幅画里人物的眼神最经不起放大，安格尔却把目光画得极清；再看衣纹的大块阴影——他用阴影当重量，把人物的姿态压进画框深处。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（亚麻布）文献《安条克与斯特拉托妮可》，作者或署名为让-奥古斯特-多米尼克·安格尔，年代著录为c. 1838。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'c. 1838, Paris, France. Painting by Jean-Auguste-Dominique Ingres, now in the collection of the Cleveland
-  Museum of Art. The picture is based on the open data released by the museum, and the characters, clothing and light are
-  all retained within the scale of the work itself.
-
-  An oil painting on linen circa 1838: "Antiochus and Stratonicus" - a scene of the love between the Seleucid king Antiochus
-  and his wife. The painting is less than square feet but the expressions of the characters are fully present. Recorded signed
-  by Jean-Auguste-Dominique Ingres - master of neoclassicism and disciple of D'
-why_here_zh: 《安条克与斯特拉托妮可》（让-奥古斯特-多米尼克·安格尔，c. 1838）为欧洲序列提供一件油画（亚麻布）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Antiochus and Stratonice (让-奥古斯特-多米尼克·安格尔, c. 1838) adds a 油画（亚麻布） sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的面孔题材作品《安条克与斯特拉托妮可》（让-奥古斯特-多米尼克·安格尔，c. 1838）以油画（亚麻布）完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画（亚麻布）特有的质感与痕迹。
+description_en: Antiochus and Stratonice, made by the maker in c. 1838, is from Europe, in oil on linen, on the faces theme.
+  It sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
+why_here_zh: 把《安条克与斯特拉托妮可》（让-奥古斯特-多米尼克·安格尔，c. 1838）放进欧洲序列，既补油画（亚麻布）样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: the maker's Antiochus and Stratonice (c. 1838) appears in the Europe sequence for the texture of its oil on linen
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -119,15 +115,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（亚麻布） sample to the 欧洲 sequence, dated c. 1838, for comparison with related works across periods.
+purpose_en: Brings Antiochus and Stratonice (the maker, c. 1838) into the Europe sequence as an oil on linen reference point
+  for the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（亚麻布）样本，年代著录为c. 1838，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的油画（亚麻布）：《安条克与斯特拉托妮可》（让-奥古斯特-多米尼克·安格尔，c. 1838），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 c. 1838，法国 巴黎。让-奥古斯特-多米尼克·安格尔的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

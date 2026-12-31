@@ -79,14 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 一位渔夫身穿草编雨披，头戴宽檐帽，坐在小船上。
-description_en: 'A vertical scroll with color on silk from the early 17th century: Fishing on the Water. The painting is narrow
-  and long, with a total height of 122.2 cm and a width of only 42.9 cm. The record is signed Yi Bul-hae and dated to the
-  1600s. The collection classification places it in the Momoyama period paintings. It is now in the Cleveland Museum of Art.
-  It was donated by George Gund III and is open under CC0.
-
-  The original description leaves only one character record: a fisherman wearing a straw poncho and a wide-brimmed hat, sitting
-  on a small boat. This is almost the most enduring set of fixtur'
+description_zh: 《渔夫风景》（Yi Bul-hae，1600s）以绢本设色完成，属于东亚的山水题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Landscape with Fishermen, made by Yi Bul-hae in 1600s, is from East Asia, in ink and colour on silk, on the
+  mountains and water theme. It sits within the cosmos and the East Asia sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
 note: '一幅十七世纪初的绢本设色立轴：水上渔事，画幅窄长，通高 122.2 厘米、宽仅 42.9 厘米。记录署名 Yi Bul-hae，年代标为 1600 年代，馆藏分类将之归入桃山时代绘画一路，现藏克利夫兰艺术博物馆，由 George
   Gund III 捐赠，以 CC0 开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《渔夫风景》（Yi Bul-hae，1600s）为东亚序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Landscape with Fishermen (Yi Bul-hae, 1600s) adds a hanging scroll; ink and slight sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and slight color on silk sample to the 东亚 sequence, dated 1600s, for comparison with
-  related works across periods.
+why_here_zh: 选入《渔夫风景》，是为了给东亚序列的山水题材补一件绢本设色（Yi Bul-hae，1600s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Placed in the East Asia sequence, Landscape with Fishermen (Yi Bul-hae, 1600s) adds an ink and colour on silk
+  sample and a reference point for the mountains and water theme; read with works from the same region and beyond, the thread
+  becomes fuller.
+purpose_en: Landscape with Fishermen (Yi Bul-hae, 1600s) fills an ink and colour on silk place in the East Asia sequence,
+  allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件绢本设色样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《渔夫风景》——东亚序列中的绢本设色条目（1600s），供与同地区及跨区域的山水题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![渔夫风景，绢本设色，1600s](https://pre19century.chenhua.net/paintings/1600s/landscape-with-fishermen-1600-606e20a2.jpg)

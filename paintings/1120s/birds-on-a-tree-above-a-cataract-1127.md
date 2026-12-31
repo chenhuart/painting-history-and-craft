@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《宿禽激湍图》，1127–1279年。李迪（中国，约1100年—约1192年）。
-description_en: 'A color album on silk, circa the 13th century: "Storm of Birds" - Birds gather in the trees, and the water
-  rushes beneath the trees. The heart of the painting is 24.9 x 26 cm, and the overall frame is 37.6 x 59.4 cm. The record
-  is signed by Li Di - the painting academy of Xiaozong, Guangzong and Ningzong of the Southern Song Dynasty was waiting for
-  the imperial edict. He was good at flowers, bamboos, fruits and vegetables, tigers and small scenes. Now in the collection
-  of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Li Di''s flowers and birds are famous for their'
+description_zh: 《瀑布上方的树上栖息着鸟儿》由李迪作于1127–1279，中国，绢本设色，信仰题材。它被放进信仰主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Li Di's Birds on a Tree above a Cataract (1127–1279) renders the faith theme in ink and colour on silk, within
+  the faith line of China. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 note: '一幅约作于十三世纪的绢本设色册页：《宿禽激湍图》——栖鸟集于树上，树下激湍奔流。画心24.9×26厘米，连同整体装裱37.6×59.4厘米。记录署名李迪——南宋孝宗、光宗、宁宗三朝画院待诏，擅花竹、蔬果、虎与小景。现藏克利夫兰艺术博物馆，为
   A. Dean Perry 夫人捐赠，以 CC0 开放。
 
@@ -148,19 +143,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《瀑布上方的树上栖息着鸟儿》（李迪，1127–1279）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Birds on a Tree above a Cataract (Li Di, 1127–1279) adds a Album leaf; ink and color on s sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated 1127–1279, for comparison with related
-  works across periods.
+why_here_zh: 《瀑布上方的树上栖息着鸟儿》（李迪，1127–1279）在中国序列中的位置由两点决定：绢本设色的媒材身份，以及信仰题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: Birds on a Tree above a Cataract (Li Di, 1127–1279) is in the China sequence because it turns the faith theme
+  into an ink and colour on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Adds Birds on a Tree above a Cataract (Li Di, 1127–1279) to the China sequence as an ink and colour on silk sample
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1127–1279的中国绢本设色参照：《瀑布上方的树上栖息着鸟儿》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![瀑布上方的树上栖息着鸟儿，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/birds-on-a-tree-above-a-cataract-1127-a3a5e0d4.jpg)

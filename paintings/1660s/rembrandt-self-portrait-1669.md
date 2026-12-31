@@ -94,17 +94,13 @@ note: '一幅巴洛克晚期的圆形油画自画像：《双圆自画像》，�
 
 
   看这幅双圆像先做一件事：分别看两个圆的边缘。外圆是画框、内圆是脸——两层圆之间的那一圈暗色，是伦勃朗留给观者的呼吸位。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《双圆自画像》，作者或署名为伦勃朗，年代著录为约1665–1669。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A late Baroque round oil painting self-portrait: "Self-portrait with Two Circles", 114 points. 3 x 94 centimeters,
-  a composition of two concentric circles superimposed. This work by Rembrandt, circa 1665-1669, is in the public domain at
-  Kenwood House, London.
-
-  The name "Double Circle" points to its shape: the outer layer is a large circular frame composition, and the inner layer
-  is the circular surface of the portrait. The two circles are superimposed on the same picture, like a painted window. Rembrandt
-  left dozens of self-portraits throughout his life, almost continuously from the age of 20 t'
-why_here_zh: 《双圆自画像》（伦勃朗，约1665–1669）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Self-Portrait with Two Circles (伦勃朗, 约1665–1669) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 伦勃朗的《双圆自画像》（约1665–1669）以油画呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Self-Portrait with Two Circles (the maker, 约1665–1669) is an oil painting work from Europe, belonging to the
+  faces theme under the human world. Look first at how the subject is arranged and how the surface of the oil painting is
+  handled; title, maker and date follow the source record.
+why_here_zh: 《双圆自画像》（伦勃朗，约1665–1669）被收进欧洲序列，看重的是它的油画质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Self-Portrait with Two Circles (the maker, 约1665–1669) joins the Europe sequence because it pairs oil painting
+  with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1665–1669, for comparison with related works across periods.
+purpose_en: Self-Portrait with Two Circles (the maker, 约1665–1669) enters the Europe sequence as an oil painting specimen
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1665–1669，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《双圆自画像》——欧洲序列中的油画条目（约1665–1669），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《双圆自画像》](https://pre19century.chenhua.net/paintings/1660s/rembrandt-self-portrait-1669-83b19577.jpg)

@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 吴炳是平江人，深得李皇后宠幸，在绍熙年间（1190–94年）在杭州宫廷担任侍画。
-description_en: 'An ink-on-silk album made around the end of the twelfth century (1190-94): "Bamboo and Insects" - small insects
-  between bamboo and grass. It is a typical sketch of the "grass and insect" category in the Song Dynasty. The heart of the
-  painting is 24.8 x 26.8 cm. The record is signed by Wu Bing - the source records record that he was a native of Pingjiang.
-  He was favored by Empress Li and served as a painter at the Hangzhou court during the Shaoxi period. Currently in the collection
-  of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
-
-  The tradition of flower and bird'
+description_zh: 作为中国的一件绢本水墨，《竹子与昆虫》（吳炳，late 1100s）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看绢本水墨的材质怎样改变观看的节奏。
+description_en: Bamboo and Insects (Wu Bing, late 1100s) comes from China and is made in ink on silk. It belongs to the daily
+  life theme under the human world; read with other entries for differences in composition, light and material.
 note: '一幅约作于十二世纪末（绍熙年间，1190–94）的绢本水墨册页：《竹子与昆虫》——竹与草间的小虫，是宋代「草虫」门类的典型小品。画心24.8×26.8厘米。记录署名吳炳——源著录记其为平江人，深得李皇后宠遇，于绍熙年间在杭州宫廷担任侍画。现藏克利夫兰艺术博物馆，为
   A. Dean Perry 夫人遗赠，以 CC0 开放。
 
@@ -149,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《竹子与昆虫》（吳炳，late 1100s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Bamboo and Insects (Wu Bing, late 1100s) adds a Album leaf; fan painting, ink  sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; fan painting, ink on silk sample to the 中国 sequence, dated late 1100s, for comparison with
-  related works across periods.
+why_here_zh: 《竹子与昆虫》归入中国序列，着眼点在绢本水墨与日常两个面向：late 1100s的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Bamboo and Insects was chosen to give the China sequence an ink on silk work on the daily life theme (Wu Bing,
+  late 1100s); it reads well against entries from the same region and from other periods.
+purpose_en: Within the China sequence, Bamboo and Insects (Wu Bing, late 1100s) provides an ink on silk point of comparison
+  on the daily life theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为late 1100s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的一件绢本水墨样本：《竹子与昆虫》，late 1100s，可与同地区及跨时段的日常题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![竹子与昆虫，绢本水墨，late 1100s](https://pre19century.chenhua.net/paintings/1190s/bamboo-and-insects-1190-5a269c66.jpg)

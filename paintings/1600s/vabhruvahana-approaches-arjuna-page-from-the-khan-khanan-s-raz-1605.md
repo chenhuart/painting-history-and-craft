@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 文本块的左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿和筑有鸟蛋的鸟巢。文本块中以佩尔语描述了下方的动作。
-description_en: 'A page of South Asian miniatures from Khan Hanan''s Razim Nama (Book of War): Scene of Vabruvahana approaching
-  Arjuna, tempera painted on the page, 35 x 24 cm across. Record signed Sur Das Gujarati, dated circa 1610-17th century, now
-  in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, open under
-  CC0.
-
-  The source description leaves two verifiable details: on the left side of the text block is a tree with a peculiar mint
-  green trunk, with birds perched on it and nests built on it; the text block describes the actions below in Pell langua'
+description_zh: Sur Das Gujarati的《瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛》（c. 1610?–17）以蛋彩呈现文字题材，属于南亚的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama (Sur Das Gujarati, c. 1610?–17) is a
+  work from South Asia in tempera on the text theme. Composition, light and the handling of the material all reward a close
+  look; catalogue details follow the source page.
 note: '一页南亚细密画，选自汗·哈南的《拉兹姆·纳玛》（战争之书）：瓦布鲁瓦哈纳接近阿诸那的场景，蛋彩绘于纸页，通幅三五×二四厘米。记录署名 Sur Das Gujarati，年代标为约 1610 至 17 世纪，现藏克利夫兰艺术博物馆，经
   Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛》（Sur Das Gujarati，c. 1610?–17）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama (Sur Das Gujarati, c. 1610?–17) adds a
-  Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1610?–17, for comparison with related
-  works across periods.
+why_here_zh: 《瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛》（Sur Das Gujarati，c. 1610?–17）进入南亚序列，补的是蛋彩与文字题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Placed in the South Asia sequence, Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama (Sur
+  Das Gujarati, c. 1610?–17) adds a tempera sample and a reference point for the text theme; read with works from the same
+  region and beyond, the thread becomes fuller.
+purpose_en: Within the South Asia sequence, Vabhruvahana Approaches Arjuna, page from the Khan Khanan's Razm-nama (Sur Das
+  Gujarati, c. 1610?–17) provides a tempera point of comparison on the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1610?–17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛》（Sur Das Gujarati，c. 1610?–17）是南亚序列新收的蛋彩样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛，蛋彩，c. 1610?–17](https://pre19century.chenhua.net/paintings/1600s/vabhruvahana-approaches-arjuna-page-from-the-khan-khanan-s-raz-1605-b4892390.jpg)

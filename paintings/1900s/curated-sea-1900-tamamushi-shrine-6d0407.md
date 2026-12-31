@@ -65,19 +65,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Tamamushi Shrine.JPG；Public domain；数字复制件。
-description_zh: 约1900年前后，Tokyo Fine Arts School and Tokyo Music School]]以漆画完成了《Tamamushi Shrine》，这件作品被归入东南亚的东南亚传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music School]], c. 1900) is a Lacquer painting work from
-  Southeast Asia, placed within Traditional painting of Southeast Asia and centred on the theme of landscape. Look first at
-  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-note: 约1900年前后，Tokyo Fine Arts School and Tokyo Music School]]以漆画完成了《Tamamushi Shrine》，这件作品被归入东南亚的东南亚传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为东南亚序列补充一件漆画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Lacquer painting sample to the Southeast Asia sequence, broadening the region's visual record around 1900
-  and supporting comparison with related works.
-why_here_zh: 《Tamamushi Shrine》（Tokyo Fine Arts School and Tok，约1900年）纳入东南亚图像序列，作为漆画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Southeast Asia sequence, Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music S, 1900) serves as a
-  Lacquer painting example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_zh: Tokyo Fine Arts School and Tokyo Music School]]的《Tamamushi Shrine》（1900）以漆画呈现风景题材，属于东南亚的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Southeast Asia work Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music School]], 1900) is made in
+  lacquer painting. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  lacquer painting.
+note: Tokyo Fine Arts School and Tokyo Music School]]的《Tamamushi Shrine》（1900）以漆画呈现风景题材，属于东南亚的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+purpose_zh: 以《Tamamushi Shrine》（Tokyo Fine Arts School and Tokyo Music School]]，1900）补入东南亚序列，用来观察漆画在同一地区不同年代的变化。
+purpose_en: Brings Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music School]], 1900) into the Southeast Asia sequence
+  as a lacquer painting reference point for the landscape theme.
+why_here_zh: 在东南亚序列里，《Tamamushi Shrine》（Tokyo Fine Arts School and Tokyo Music School]]，1900）是漆画与风景题材的一件样本；与同地区及跨地域的作品对读，可看出东南亚绘画在年代与媒介上的延续。
+why_here_en: 'Adding Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music School]], 1900) to the Southeast Asia sequence
+  has to do with lacquer painting and landscape: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -152,26 +151,31 @@ commons_verification:
   license: Public domain
   object_name: Tamamushi Shrine
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1900 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《Tamamushi Shrine》](https://paint20c.chenhua.net/paintings/1900s/curated-sea-1900-tamamushi-shrine-6d0407-02e5f313.jpg)
 
-约1900年前后，Tokyo Fine Arts School and Tokyo Music School]]以漆画完成了《Tamamushi Shrine》，这件作品被归入东南亚的东南亚传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+Tokyo Fine Arts School and Tokyo Music School]]的《Tamamushi Shrine》（1900）以漆画呈现风景题材，属于东南亚的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。漆画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚的绘画传统横跨岛屿与大陆：从爪哇、巴厘、暹罗到菲律宾，既有本地手抄本与寺庙壁画，也有19世纪进入马德里、阿姆斯特丹学院的画家。把作品放回群岛海洋贸易、西班牙与荷兰殖民体系以及本地宫廷与宗教赞助中，能避免只用欧洲旅行者视角看东南亚。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的漆画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Tamamushi Shrine](https://paint20c.chenhua.net/paintings/1900s/curated-sea-1900-tamamushi-shrine-6d0407-02e5f313.jpg)
 
-Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music School]], c. 1900) is a Lacquer painting work from Southeast Asia, placed within Traditional painting of Southeast Asia and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+The Southeast Asia work Tamamushi Shrine (Tokyo Fine Arts School and Tokyo Music School]], 1900) is made in lacquer painting. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the lacquer painting.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Lacquer painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 东南亚 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

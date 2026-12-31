@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 康定斯基 1925 年的油画，128 × 201.5 厘米，蓬皮杜中心藏。左边一块黄色斜向上升，右边一个蓝色大圆压住角落，红色在中间偏下；细线从黄色出发，穿过整个画面。
-description_en: 'Each of the three colors has its own direction: yellow rushes upward, blue sinks, and red stops in the middle.
-  Kandinsky did not paint objects, he painted relationships of forces.
-
-  Kandinsky''s 1925 oil painting, 128 × 201.5 cm, entitled "Yellow Red Blue", Center Pompidou, Paris, is in the public domain.
-  A piece of yellow rises diagonally on the left, a large blue circle presses the corner on the right, and red is lower in
-  the middle; a thin line starts from the yellow and passes through the entire picture.
-
-  "Yellow, Red, Blue" is the simplest composition from Kandinsky''s Bauhaus period: three pr'
+description_zh: 瓦西里·康定斯基的《黄·红·蓝》（1925）以油画呈现痕迹题材，属于欧洲的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Yellow-Red-Blue (Vasily Kandinsky, 1925) comes from Europe and is made in oil painting. It belongs to the
+  traces theme under craft; read with other entries for differences in composition, light and material.
 evidence:
   claim: 1925，Yellow-Red-Blue，瓦西里·康定斯基，蓬皮杜中心；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,10 +107,10 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《黄·红·蓝》（瓦西里·康定斯基，1925）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Yellow-Red-Blue (Vasily Kandinsky, 1925) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1925, for comparison with related works across periods.
+why_here_zh: 在欧洲的痕迹题材条目之间，《黄·红·蓝》（瓦西里·康定斯基，1925）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Yellow-Red-Blue (Vasily Kandinsky, 1925) is used as an oil painting sample of the traces
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
+purpose_en: In the Europe sequence, Yellow-Red-Blue (Vasily Kandinsky, 1925) serves as an oil painting example of traces imagery.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -128,10 +122,12 @@ image_bytes: 268677
 image_original_sha256: 3e5fd54812c9b0a41243eb07d825c8675f9b4fa89ac051c8e0a96169eca22228
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 瓦西里·康定斯基的《黄·红·蓝》（1925）为欧洲序列补上一件油画，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 三种颜色各有方向：黄往上冲，蓝往下沉，红停在中间。康定斯基不画物体，他画力的关系。

@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。
-description_en: 'An oil painting from 1606: "Flowers in a Glass Vase", with a center of 35.6×29.3 cm and a frame of 60.3×52.8×6.4
-  cm. Recorded as Ambrosius Bosschaert, Dutch pioneer of flower painting; now in the collection of the Cleveland Museum of
-  Art, donated by Carrie Moss Halle in memory of Salmon Portland Halle, open under CC0.
-
-  Source Note: Ambrosius Bosshardt was one of the first artists to specialize in flower paintings, and he may have been inspired
-  by the botanical gardens and scientific collections of his hometown. The flowers in the glass vase are a classic form of
-  Dutch Golden Age flower painting'
+description_zh: 《玻璃瓶中的鲜花》（Ambrosius Bosschaert，1606）是欧洲的一件绘画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理绘画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Europe work Flowers in a Glass (Ambrosius Bosschaert, 1606) is made in painting. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the painting.
 note: '一幅 1606 年的油画：《玻璃瓶中的鲜花》，画心 35.6×29.3 厘米，连框 60.3×52.8×6.4 厘米。记录署名 Ambrosius Bosschaert——荷兰花卉画先驱；现藏克利夫兰艺术博物馆，经 Carrie
   Moss Halle 为纪念 Salmon Portland Halle 捐赠入藏，以 CC0 开放。
 
@@ -142,18 +137,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《玻璃瓶中的鲜花》（Ambrosius Bosschaert，1606）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flowers in a Glass (Ambrosius Bosschaert, 1606) adds a oil on copper sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on copper sample to the 欧洲 sequence, dated 1606, for comparison with related works across periods.
+why_here_zh: 在欧洲序列中，《玻璃瓶中的鲜花》（Ambrosius Bosschaert，1606）被当作绘画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: Ambrosius Bosschaert's Flowers in a Glass (1606) appears in the Europe sequence for the texture of its painting
+  and its handling of the landscape theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Adds Ambrosius Bosschaert's Flowers in a Glass (1606) to the Europe sequence as a further painting sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1606，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《玻璃瓶中的鲜花》为欧洲序列的绘画注脚：Ambrosius Bosschaert，1606，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![玻璃瓶中的鲜花，绘画，1606](https://pre19century.chenhua.net/paintings/1600s/flowers-in-a-glass-1606-4e7333c1.jpg)

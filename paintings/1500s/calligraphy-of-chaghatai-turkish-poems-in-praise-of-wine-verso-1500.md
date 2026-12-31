@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这页来自莫卧儿帝国之前的精美彩绘书法被装裱进了一本莫卧儿帝国时期的画册中。
-description_en: 'A page of illuminated calligraphy circa 1500–1520: Praising wine in Chagatai Turkic poetry. The full page
-  is 36.2 × 24.3 cm. The author is unknown (the source site is not recorded). It is now in the collection of the Cleveland
-  Museum of Art. It was jointly collected by multiple donations and funds. It is open to CC0.
-
-  Source Note: This page of exquisite painted calligraphy before the Mughal Empire was later framed in a picture album from
-  the Mughal Empire. Chagatai Turkic was the language of court poetry in Central Asia and Mongolia from the 15th to 16th centuries.
-  Poems praising wine are of th'
+description_zh: 南亚的文字题材作品《赞美酒的察合台突厥语诗歌书法（背面）》（佚名，c. 1500–1520）以蛋彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋彩特有的质感与痕迹。
+description_en: Under all things comes the tempera work Calligraphy of Chaghatai Turkish Poems in Praise of Wine (verso) (作者不详（源站未著录）,
+  c. 1500–1520) from South Asia, on the text theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
 note: '一页约 1500–1520 年的彩绘书法：以察合台突厥语诗歌赞美酒。整页 36.2×24.3 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经多项捐赠与基金联合入藏，CC0 开放。
 
 
@@ -149,19 +145,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《赞美酒的察合台突厥语诗歌书法（背面）》（作者不详（源站未著录），c. 1500–1520）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Calligraphy of Chaghatai Turkish Poems in Praise of Wine (verso) (作者不详（源站未著录）, c. 1500–1520) adds a Gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1500–1520, for comparison with
-  related works across periods.
+why_here_zh: 在南亚序列里，《赞美酒的察合台突厥语诗歌书法（背面）》（佚名，c. 1500–1520）是蛋彩与文字题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: 作者不详（源站未著录）'s Calligraphy of Chaghatai Turkish Poems in Praise of Wine (verso) (c. 1500–1520) appears in the
+  South Asia sequence for the texture of its tempera and its handling of the text theme; placed with works from other periods,
+  lines of continuity and break become clearer.
+purpose_en: Adds Calligraphy of Chaghatai Turkish Poems in Praise of Wine (verso) (作者不详（源站未著录）, c. 1500–1520) to the South
+  Asia sequence as a tempera sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1500–1520，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看南亚蛋彩在这一时期的样子，可以把《赞美酒的察合台突厥语诗歌书法（背面）》（佚名，c. 1500–1520）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![赞美酒的察合台突厥语诗歌书法（背面），蛋彩，c. 1500–1520](https://pre19century.chenhua.net/paintings/1500s/calligraphy-of-chaghatai-turkish-poems-in-praise-of-wine-verso-1500-e5d8a6ab.jpg)

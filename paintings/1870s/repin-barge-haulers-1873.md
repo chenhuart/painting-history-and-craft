@@ -84,17 +84,12 @@ note: '一幅1870–1873年的布面油画：《伏尔加河上的纤夫》—�
 
 
   看这幅画先数那十一张脸：领头的长者在前，少年押尾——队列的斜线把视线拉进纵深；再看河岸的空旷，除了石头什么也没有，风景的贫瘠与劳作的尊严同框。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《伏尔加河上的纤夫》，作者或署名为伊利亚·列宾，年代著录为1870–1873。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1870 to 1873: "Trackers on the Volga River" - more than ten trackers pulling
-  boats on the river bank, lined up in a diagonal line, with the leader at the front and the boy at the end each occupying
-  a corner. Record signed by Ilya Repin (1844–1930) - Russian realist painter, core of the traveling exhibition school - now
-  in the Russian Museum, St. Petersburg, painting 131.5 × 281 cm, public domain.
-
-  Repin once went to the Volga River to observe trackers, and he painted this painting from 1870 to 1873: the characters are
-  arranged in a diagonal line, and the tracker a'
-why_here_zh: 《伏尔加河上的纤夫》（伊利亚·列宾，1870–1873）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 伏尔加河上的纤夫 (伊利亚·列宾, 1870–1873) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 《伏尔加河上的纤夫》（伊利亚·列宾，1870–1873）是一件欧洲油画（布面）作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: An oil on canvas work from Europe, 《伏尔加河上的纤夫》 (the maker, 1870–1873) presents the labour theme under the human
+  world. Find where the eye settles first, then see how the oil on canvas surface changes the pace of looking.
+why_here_zh: 《伏尔加河上的纤夫》归入欧洲序列，着眼点在油画（布面）与劳作两个面向：1870–1873的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, 《伏尔加河上的纤夫》 (the maker, 1870–1873) is used as an oil on canvas sample of the labour theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1870–1873, for comparison with related works across periods.
+purpose_en: Brings 《伏尔加河上的纤夫》 (the maker, 1870–1873) into the Europe sequence as an oil on canvas reference point for the
+  labour theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1870–1873，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 伊利亚·列宾的《伏尔加河上的纤夫》（1870–1873）为欧洲序列补上一件油画（布面），可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《伏尔加河上的纤夫》](https://paint19c.chenhua.net/paintings/1870s/repin-barge-haulers-1873-3a6fb53a.jpg)

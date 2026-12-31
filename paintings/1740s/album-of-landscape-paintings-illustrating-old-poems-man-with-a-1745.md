@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 华岩的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年—
-description_en: 'A 1745 Chinese album with colors on paper: "Anti-Antique Poetic Album: Viewing the Chrysanthemums Leaning
-  on a Stick", each opening is 11.2 × 13.1 cm, and the album is 15.4 × 18.5 cm in total. Source station records: Hua Yan''s
-  "Scholars Appreciating Chrysanthemums" is reminiscent of the hermit poet Tao Qian (also known as Tao Yuanming, from 365
-  AD); acquired by the Cleveland Museum of Art with the Perkins Memorial Fund, open to CC0.
-
-  Leaning on a stick to view chrysanthemums is directly derived from Tao Yuanming''s allusion - "Picking chrysanthemums under
-  the eastern fence, leisurely seeing the'
+description_zh: 中国的万物主题下收有文字题材的纸本设色作品《仿古诗意册页：倚杖观菊》（華喦，1745）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence (Hua
+  Yan, 1745) is a work from China in ink and colour on paper on the text theme. Composition, light and the handling of the
+  material all reward a close look; catalogue details follow the source page.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意册页：倚杖观菊》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年起）；克利夫兰艺术博物馆以
   Perkins 纪念基金入藏，CC0 开放。
 
@@ -152,19 +148,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意册页：倚杖观菊》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Man with a Staff  (Hua Yan, 1745) adds a Album leaf; ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 《仿古诗意册页：倚杖观菊》归入中国序列，着眼点在纸本设色与文字两个面向：1745的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence
+  (Hua Yan, 1745) to the China sequence has to do with ink and colour on paper and text: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
+purpose_en: 'Adds an ink and colour on paper work to the China sequence — Album of Landscape Paintings Illustrating Old Poems:
+  Man with a Staff Admires Chrysanthemums at a Fence (Hua Yan, 1745) — for comparison with related entries.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 華喦的《仿古诗意册页：倚杖观菊》（1745）为中国序列补上一件纸本设色，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意册页：倚杖观菊，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-man-with-a-1745-fe10ce1d.jpg)

@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起
-description_en: 'A work of color on paper, circa 1600–40: "Railway Crossing at a Hill Station", single framed screen, 125.9×121.4
-  cm center, 161.7×139.2×46.3 cm complete with base. Recorded and signed by Tawaraya Sōtatsu, founder of the Tawaraya Workshop
-  in Kyoto; now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and open
-  under CC0.
-
-  Source note: Like many paintings by Tawaraya Kobo, the Kyoto-based studio that ran the Tawaraya Gallery, this painting is
-  painted with ink, mineral pigments, and gold leaf, in a form that recalls the twelfth-century Yamato-e tr'
+description_zh: 《小山站的铁路道口》（俵屋宗達，c. 1600–1640）为东亚的纸本设色作品，题材属装饰，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: An ink and colour on paper work from East Asia, Crossing at Sano (Tawaraya Sōtatsu, c. 1600–1640) presents
+  the ornament theme under all things. Find where the eye settles first, then see how the ink and colour on paper surface
+  changes the pace of looking.
 note: '一幅约 1600–40 年的纸本设色作品：《小山站的铁路道口》，单幅装裱屏风，画心 125.9×121.4 厘米，连同底座通幅 161.7×139.2×46.3 厘米。记录署名俵屋宗達（Tawaraya Sōtatsu）——京都俵屋工坊的创始人；现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -151,19 +147,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《小山站的铁路道口》（俵屋宗達，c. 1600–1640）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Crossing at Sano (Tawaraya Sōtatsu, c. 1600–1640) adds a Hanging scroll mounted as a si sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll mounted as a single-panel screen; ink, color, and gold on paper sample to the 东亚 sequence,
-  dated c. 1600–1640, for comparison with related works across periods.
+why_here_zh: 《小山站的铁路道口》（俵屋宗達，c. 1600–1640）之所以在东亚序列里，是因为它把装饰题材做成了纸本设色的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the East Asia sequence, Crossing at Sano (Tawaraya Sōtatsu, c. 1600–1640) serves as an example of ink and
+  colour on paper and ornament imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: Brings Crossing at Sano (Tawaraya Sōtatsu, c. 1600–1640) into the East Asia sequence as an ink and colour on paper
+  reference point for the ornament theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为c. 1600–1640，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1600–1640的东亚纸本设色参照：《小山站的铁路道口》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![小山站的铁路道口，纸本设色，c. 1600–1640](https://pre19century.chenhua.net/paintings/1600s/crossing-at-sano-1600-4c2b0641.jpg)

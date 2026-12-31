@@ -56,8 +56,7 @@ image_repo: 20century
 image_original_sha256: d82298beb6734dbd097d9f10b14a6b56b1f90c82386e1339595ddab8c4a0271e
 image_processing: long-edge-1600-q82
 image_alt_zh: 《克劳迪乌斯王击败艾哈迈德·格兰（1543年2月21日）》（凯格内克塔·杰姆利埃里·海卢（贡德尔），约1900）
-image_alt_en: The Defeat of Ahmed Gran by King Claudius on 21 February 1543 (Kegneketa Jemlieri Hailu of Gondar,
-  c. 1900)
+image_alt_en: The Defeat of Ahmed Gran by King Claudius on 21 February 1543 (Kegneketa Jemlieri Hailu of Gondar, c. 1900)
 image_credit: 维基共享资源，CC0；原作：凯格内克塔·杰姆利埃里·海卢（贡德尔）；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC0; maker: Kegneketa Jemlieri Hailu of Gondar; file page checked 2026-12-29'
 year_basis: public_record
@@ -66,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Deaths of Gragn and Da Gama.jpg；CC0；数字复制件。
 description_zh: 这件贡德尔画派历史画描绘1543年2月21日埃塞俄比亚皇帝加拉乌德沃斯（克劳迪乌斯）率军在塔纳湖附近击败阿达尔苏丹国将领艾哈迈德·格兰（Ahmed Gran，又称 Gragn）的战役。画面把两位君主与士兵压缩在激烈冲突的瞬间，人物服饰、盾牌、长矛与马匹以强烈色块和正面性姿态区分，具有埃塞俄比亚历史叙事画的戏剧化特征。
-description_en: 'A Gondarine history painting shows the Ethiopian Emperor Galawdewos (Claudius) defeating Ahmed
-  Gran of Adal at the battle of 21 February 1543 near Lake Tana: rulers and soldiers crowd into a single clash,
-  distinguished by costume, shields, spears and horses in vivid flat planes.'
+description_en: 'A Gondarine history painting shows the Ethiopian Emperor Galawdewos (Claudius) defeating Ahmed Gran of Adal
+  at the battle of 21 February 1543 near Lake Tana: rulers and soldiers crowd into a single clash, distinguished by costume,
+  shields, spears and horses in vivid flat planes.'
 note: '这件贡德尔画派历史画描绘1543年2月21日埃塞俄比亚皇帝加拉乌德沃斯（克劳迪乌斯）率军在塔纳湖附近击败阿达尔苏丹国将领艾哈迈德·格兰（Ahmed Gran，又称 Gragn）的战役。画面把两位君主与士兵压缩在激烈冲突的瞬间，人物服饰、盾牌、长矛与马匹以强烈色块和正面性姿态区分，具有埃塞俄比亚历史叙事画的戏剧化特征。
 
 
@@ -81,11 +80,10 @@ note: '这件贡德尔画派历史画描绘1543年2月21日埃塞俄比亚皇帝
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入埃塞俄比亚历史战役画锚点，补足阿达尔战争与贡德尔画派的历史叙事。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入埃塞俄比亚历史战役画锚点，补足阿达尔战争与贡德尔画派的历史叙事。
-purpose_en: Adds an anchor Ethiopian battle-history painting for the Ethiopian–Adal War and Gondarine narrative
-  painting.
+purpose_en: Adds an anchor Ethiopian battle-history painting for the Ethiopian–Adal War and Gondarine narrative painting.
 why_here_zh: 站内埃塞俄比亚条目以圣像与手抄本为主，缺少直接表现历史战争与王权的叙事画；这件作品把16世纪战役、19世纪贡德尔画师与霍尼曼收藏连在一起，补上东非高原战争记忆的重要一页。
-why_here_en: Ethiopian entries in the archive centred on icons and manuscripts rather than battle narrative; this
-  work links a sixteenth-century war, a nineteenth-century Gondarine painter and a London museum collection.
+why_here_en: Ethiopian entries in the archive centred on icons and manuscripts rather than battle narrative; this work links
+  a sixteenth-century war, a nineteenth-century Gondarine painter and a London museum collection.
 story_routes:
 - war-disaster-witness
 - faith-visualized
@@ -128,15 +126,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: Kegneketa Jemlieri Hailu of Gondar (fl.1900)
-  description: 'A Gondarine history painting shows the Ethiopian Emperor Galawdewos (Claudius) defeating Ahmed Gran
-    of Adal at the battle of 21 February 1543 near Lake Tana: rulers and soldiers crowd into a single clash, distinguished
-    by costume, shields, spears and horses in vivid flat planes.'
+  description: 'A Gondarine history painting shows the Ethiopian Emperor Galawdewos (Claudius) defeating Ahmed Gran of Adal
+    at the battle of 21 February 1543 near Lake Tana: rulers and soldiers crowd into a single clash, distinguished by costume,
+    shields, spears and horses in vivid flat planes.'
   date_original: c. 1900
   source_ref: File:Deaths of Gragn and Da Gama.jpg
   file_or_record: File:Deaths of Gragn and Da Gama.jpg
 evidence:
-  claim: 'The Defeat of Ahmed Gran by King Claudius on 21 February 1543 (c. 1900), Kegneketa Jemlieri Hailu of Gondar;
-    Horniman Museum, London; source: Wikimedia Commons file page and license metadata.'
+  claim: 'The Defeat of Ahmed Gran by King Claudius on 21 February 1543 (c. 1900), Kegneketa Jemlieri Hailu of Gondar; Horniman
+    Museum, London; source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Deaths of Gragn and Da Gama.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Deaths_of_Gragn_and_Da_Gama.jpg
@@ -152,6 +150,9 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1900 一致。
 ---
 
 ## 中文

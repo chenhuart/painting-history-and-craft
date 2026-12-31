@@ -65,8 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:The Battle of Lepanto of 1571 full version by Juan Luna.jpg；Public domain；数字复制件。
 description_zh: 胡安·卢纳1887年受西班牙参议院委托绘制的海战全景：1571年勒班陀海面上，基督教同盟与奥斯曼舰队的桨帆船绞在一起，画布以密集的船身、旗幡与落水者铺满视线。
-description_en: Commissioned for the Spanish Senate in 1887, Luna's panoramic battle piece packs the Gulf of Lepanto
-  with galleys, banners and drowning figures as the Holy League clashes with the Ottoman fleet in 1571.
+description_en: Commissioned for the Spanish Senate in 1887, Luna's panoramic battle piece packs the Gulf of Lepanto with
+  galleys, banners and drowning figures as the Holy League clashes with the Ottoman fleet in 1571.
 note: '胡安·卢纳1887年受西班牙参议院委托绘制的海战全景：1571年勒班陀海面上，基督教同盟与奥斯曼舰队的桨帆船绞在一起，画布以密集的船身、旗幡与落水者铺满视线。
 
 
@@ -78,11 +78,11 @@ note: '胡安·卢纳1887年受西班牙参议院委托绘制的海战全景：1
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是与《斯波利亚里乌姆》成对，补足东南亚画家在欧洲官方历史画体系内处理大规模战争题材的样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 与《斯波利亚里乌姆》成对，补足东南亚画家在欧洲官方历史画体系内处理大规模战争题材的样本。
-purpose_en: Pairs with Spoliarium to document a Southeast Asian painter working within European official history
-  painting on a grand battle scale.
+purpose_en: Pairs with Spoliarium to document a Southeast Asian painter working within European official history painting
+  on a grand battle scale.
 why_here_zh: 《斯波利亚里乌姆》呈现卢纳的展厅寓言，这件参议院委托作则展示他在官方历史画体制中的另一面；两件并置可比较菲律宾画家如何用欧洲战争画语法处理信仰、同盟与暴力，补强东南亚19世纪绘画的叙事厚度。
-why_here_en: Seen with Spoliarium, this Senate commission reveals Luna working inside the official machinery of
-  European battle painting and adds depth to the nineteenth-century Southeast Asian narrative.
+why_here_en: Seen with Spoliarium, this Senate commission reveals Luna working inside the official machinery of European battle
+  painting and adds depth to the nineteenth-century Southeast Asian narrative.
 story_routes:
 - war-disaster-witness
 - faith-visualized
@@ -125,14 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: '[2]'
-  description: Commissioned for the Spanish Senate in 1887, Luna's panoramic battle piece packs the Gulf of Lepanto
-    with galleys, banners and drowning figures as the Holy League clashes with the Ottoman fleet in 1571.
+  description: Commissioned for the Spanish Senate in 1887, Luna's panoramic battle piece packs the Gulf of Lepanto with galleys,
+    banners and drowning figures as the Holy League clashes with the Ottoman fleet in 1571.
   date_original: '1887'
   source_ref: File:The Battle of Lepanto of 1571 full version by Juan Luna.jpg
   file_or_record: File:The Battle of Lepanto of 1571 full version by Juan Luna.jpg
 evidence:
-  claim: 'The Battle of Lepanto of 1571 (1887), Juan Luna; Palacio del Senado, Madrid; source: Wikimedia Commons
-    file page and license metadata.'
+  claim: 'The Battle of Lepanto of 1571 (1887), Juan Luna; Palacio del Senado, Madrid; source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:The Battle of Lepanto of 1571 full version by Juan Luna.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:The_Battle_of_Lepanto_of_1571_full_version_by_Juan_Luna.jpg
@@ -148,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1887date QS:P571,+1887-00-00T00:00:00Z/9），记录年份 1887 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

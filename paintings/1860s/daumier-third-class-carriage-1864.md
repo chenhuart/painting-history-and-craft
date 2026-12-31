@@ -56,14 +56,9 @@ image_credit_en: The Metropolitan Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 杜米埃约 1862–1864 年的油画，65.4 × 90.2 厘米，大都会艺术博物馆藏。前景左边一个年轻母亲在哺乳，中间一个提着篮子的老妇人，右边一个打盹的男孩；后排挤着戴高帽的男人和其他乘客。
-description_en: 'There are no stories in the third-class carriage, only gestures: nursing arms, hands carrying baskets, heads
-  hanging down. Daumier painted the poor as a quiet mountain.
-
-  An oil painting circa 1862–1864: "Third Class Carriage". Source station description: A young mother is breastfeeding on
-  the left in the foreground, an old woman carrying a basket in the middle, and a boy taking a nap on the right; men in top
-  hats and other passengers are crowded in the back row. The recorded signature is Honoré Daumier (1808–1879)—a French cartoonist
-  and realist painter, famous for his social satire and caricat'
+description_zh: 《三等车厢》（奥诺雷·杜米埃，c. 1862–64）为欧洲的油画作品，题材属劳作，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Third-Class Carriage (Honoré Daumier, c. 1862–64) — oil painting from Europe, labour theme, listed under
+  the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 evidence:
   claim: 约 1862–64，The Third-Class Carriage，奥诺雷·杜米埃，大都会艺术博物馆；馆藏页核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -111,10 +106,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《三等车厢》（奥诺雷·杜米埃，c. 1862–64）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Third-Class Carriage (Honoré Daumier, c. 1862–64) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated c. 1862–64, for comparison with related works across periods.
+why_here_zh: 欧洲序列收下《三等车厢》（奥诺雷·杜米埃，c. 1862–64），看的是它以油画处理劳作题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, The Third-Class Carriage (Honoré Daumier, c. 1862–64) serves as an example of oil painting
+  and labour imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and
+  changed over time.
+purpose_en: Within the Europe sequence, The Third-Class Carriage (Honoré Daumier, c. 1862–64) provides an oil painting point
+  of comparison on the labour theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +123,12 @@ image_bytes: 325575
 image_original_sha256: e9607f3fa2ae7490ae0dea79e621835df24f613ac9933f8f279c39eb201fb4c1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1862–64，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《三等车厢》（c. 1862–64）可与本序列人间主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 三等车厢里没有故事，只有姿势：哺乳的手臂、提篮的手、垂下的头。杜米埃把穷人画成一片安静的山。

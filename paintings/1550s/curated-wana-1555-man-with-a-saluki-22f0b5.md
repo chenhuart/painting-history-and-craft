@@ -65,19 +65,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Man with a Saluki.jpeg；Public domain；数字复制件。
-description_zh: 《Man with a Saluki》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为School of Dust Muhammad , tentatively attributed t，年代约1555年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: Dated around 1555 and attributed to School of Dust Muhammad , tentatively attributed t, Man with a Saluki
-  uses Miniature painting to address selected themes imagery in the visual culture of West Asia and North Africa. Read it
-  as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works
-  from the same region and period.
-note: 《Man with a Saluki》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为School of Dust Muhammad , tentatively attributed t，年代约1555年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在1555年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1555 and supporting comparison with related works.
-why_here_zh: 《Man with a Saluki》（School of Dust Muhammad , tent，约1555年）纳入西亚·北非图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, Man with a Saluki (School of Dust Muhammad , tentatively at, 1555)
-  serves as a Miniature painting example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_zh: 《Man with a Saluki》（School of Dust Muhammad , tentatively attributed to Shaykh Muhammad.，1555）——西亚·北非的细密画，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Man with a Saluki (School of Dust Muhammad , tentatively attributed to Shaykh Muhammad., 1555) is executed
+  in miniature and belongs to the faith theme of West Asia and North Africa. There is much to compare: the placing of the
+  subject, the handling of empty space and the texture of the material.'
+note: 《Man with a Saluki》（School of Dust Muhammad , tentatively attributed to Shaykh Muhammad.，1555）——西亚·北非的细密画，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+purpose_zh: School of Dust Muhammad , tentatively attributed to Shaykh Muhammad.的《Man with a Saluki》（1555）为西亚·北非序列补上一件细密画，可与同代及后世的同类作品对看。
+purpose_en: In the West Asia and North Africa sequence, Man with a Saluki (School of Dust Muhammad , tentatively attributed
+  to Shaykh Muhammad., 1555) serves as a miniature example of faith imagery.
+why_here_zh: 《Man with a Saluki》（School of Dust Muhammad , tentatively attributed to Shaykh Muhammad.，1555）被收进西亚·北非序列，看重的是它的细密画质地与信仰题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Man with a Saluki (School of Dust Muhammad , tentatively attributed to Shaykh Muhammad., 1555) is in the West
+  Asia and North Africa sequence because it turns the faith theme into a miniature image; read with other entries, differences
+  of period and medium come to the fore.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -152,26 +151,32 @@ commons_verification:
   license: Public domain
   object_name: Man with a Saluki
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（circa 1555date QS:P571,+1555-00-00T00:00:00Z/9,P1480,Q5727902），记录年份
+  1555 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Man with a Saluki》](https://pre19century.chenhua.net/paintings/1550s/curated-wana-1555-man-with-a-saluki-22f0b5-e55e59ad.jpg)
 
-《Man with a Saluki》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为School of Dust Muhammad , tentatively attributed t，年代约1555年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《Man with a Saluki》（School of Dust Muhammad , tentatively attributed to Shaykh Muhammad.，1555）——西亚·北非的细密画，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于扩展该地区在1555年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Man with a Saluki](https://pre19century.chenhua.net/paintings/1550s/curated-wana-1555-man-with-a-saluki-22f0b5-e55e59ad.jpg)
 
-Dated around 1555 and attributed to School of Dust Muhammad , tentatively attributed t, Man with a Saluki uses Miniature painting to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of Traditional painting of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.
+Man with a Saluki (School of Dust Muhammad , tentatively attributed to Shaykh Muhammad., 1555) is executed in miniature and belongs to the faith theme of West Asia and North Africa. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 西亚·北非 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

@@ -94,17 +94,12 @@ note: '一幅约1780年的油画：一位头戴头巾的年轻女子以肩像入
 
 
   看这幅画先别找背景：留意头巾的褶皱如何以几笔大色面概括，而面部边缘为何收得那样干净——新古典主义对轮廓的克制，在这类小幅肖像里最见功夫。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《戴头巾的年轻女子》，作者或署名为雅克-路易·大卫，年代著录为c. 1780。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from around 1780: a young woman wearing a headscarf poses in the painting with her shoulders
-  turned toward the viewer. Recorded signed by Jacques-Louis David - the founder of French neoclassicism - now in the Cleveland
-  Museum of Art, frame size 76 x 66 cm, open under CC0 1.0. The source website description does not include a description
-  of the scene. This article is written as the main text of the file card based on the record fields and subject matter, and
-  no details are fictitious.
-
-  In the French painting world of the late 18th century, portraits and "ideal headdress" exercise'
-why_here_zh: 《戴头巾的年轻女子》（雅克-路易·大卫，c. 1780）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Young Woman with a Turban (雅克-路易·大卫, c. 1780) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《戴头巾的年轻女子》（雅克-路易·大卫，c. 1780）为欧洲的油画作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Young Woman with a Turban (the maker, c. 1780) — oil painting from Europe, faces theme, listed under the human
+  world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 《戴头巾的年轻女子》（雅克-路易·大卫，c. 1780）进入欧洲序列，补的是油画与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: the maker's Young Woman with a Turban (c. 1780) appears in the Europe sequence for the texture of its oil painting
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1780, for comparison with related works across periods.
+purpose_en: Adds the maker's Young Woman with a Turban (c. 1780) to the Europe sequence as a further oil painting sample to
+  read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1780，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《戴头巾的年轻女子》——欧洲序列中的油画条目（c. 1780），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《戴头巾的年轻女子》](https://pre19century.chenhua.net/paintings/1780s/david-young-woman-turban-1780-c183fbf8.jpg)
 

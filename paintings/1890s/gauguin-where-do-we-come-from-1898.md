@@ -87,17 +87,12 @@ note: '高更 1897 至 1898 年的布面油画，139.1 × 374.6 厘米，波士�
 
 
   高更于 1897 年在塔希提完成此画，那时他已贫病交加。题目借自他的疑问，答案留给画面：出生、生活、死亡，是任何人都要读完的一幅画。'
-description_zh: 本页是一件收录于大洋洲图像序列的油画（布面）文献《我们从何处来？我们是谁？我们向何处去？》，作者或署名为保罗·高更，年代著录为1897–1898。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gauguin, oil on canvas, 1897-1898, 139.1 × 374.6 cm, Collection of the Museum of Fine Arts, Boston, public
-  domain. The whole title is "Where Do We Come From?" Who are we? Where are we going? ", is a huge triptych work he completed
-  in Tahiti.
-
-  The picture reads from right to left: three babies, a middle-aged man, and an old woman, corresponding to the three moments
-  of life respectively; in the distance there is a statue of a god on the sea, and birds are falling on the fruit trees. Gauguin
-  used large flat color blocks and tropical plants to organize the picture. The colors were thick and matte,'
-why_here_zh: 《我们从何处来？我们是谁？我们向何处去？》（保罗·高更，1897–1898）为大洋洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 我们从何处来？我们是谁？我们向何处去？ (保罗·高更, 1897–1898) adds a 油画（布面） sample to the 大洋洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《我们从何处来？我们是谁？我们向何处去？》（保罗·高更，1897–1898）出自保罗·高更之手，大洋洲，油画（布面）。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under the human world comes the oil on canvas work 《我们从何处来？我们是谁？我们向何处去？》 (the maker, 1897–1898) from Oceania,
+  on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 给大洋洲序列添上《我们从何处来？我们是谁？我们向何处去？》（保罗·高更，1897–1898），理由与油画（布面）和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: the maker's 《我们从何处来？我们是谁？我们向何处去？》 (1897–1898) appears in the Oceania sequence for the texture of its oil on canvas
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -119,15 +114,18 @@ related:
 - hodges-tahiti-war-galleys-1776
 - webber-death-captain-cook-1790
 - webber-queen-charlotte-sound-1790
-purpose_en: Adds a 油画（布面） sample to the 大洋洲 sequence, dated 1897–1898, for comparison with related works across periods.
+purpose_en: Adds an oil on canvas work to the Oceania sequence — 《我们从何处来？我们是谁？我们向何处去？》 (the maker, 1897–1898) — for comparison
+  with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件油画（布面）样本，年代著录为1897–1898，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在大洋洲面孔线索里加入《我们从何处来？我们是谁？我们向何处去？》（保罗·高更，1897–1898），作为油画（布面）的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《我们从何处来？我们是谁？我们向何处去？》](https://paint19c.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg)

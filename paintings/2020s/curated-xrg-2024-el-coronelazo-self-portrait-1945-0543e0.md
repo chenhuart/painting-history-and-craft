@@ -67,20 +67,22 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes
   - Mexico 2024.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 约2024年前后，José Luiz以油画完成了《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional
-  de Artes》，这件作品被归入跨地域的跨地域传统绘画序列，题材为面孔。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: '''El Coronelazo (self-portrait)'' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes by José Luiz
-  (c. 2024) is a Oil painting work in the Traditional painting of Transregional tradition of transregional contexts. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-note: 约2024年前后，José Luiz以油画完成了《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes》，这件作品被归入跨地域的跨地域传统绘画序列，题材为面孔。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为跨地域序列补充一件油画样本，扩展该地区在2024年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the transregional contexts sequence, broadening the region's visual record around
-  2024 and supporting comparison with related works.
-why_here_zh: 《'El Coronelazo (self-portrait)' (1945) by David Alfaro Sique》（José Luiz，约2024年）纳入跨地域图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the transregional contexts sequence, 'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo
-  Naciona (José Luiz, 2024) serves as a Oil painting example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_zh: 作为跨地域的一件油画，《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico
+  2024》（José Luiz，2024）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
+description_en: '''El Coronelazo (self-portrait)'' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024
+  (José Luiz, 2024) — oil painting from a transregional context, faces theme, listed under the human world. Composition, light
+  and material can all serve as entry points for comparison with other works in the sequence.'
+note: 作为跨地域的一件油画，《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024》（José
+  Luiz，2024）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
+purpose_zh: 《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024》（José
+  Luiz，2024）在跨地域序列中占一个油画的位置，便于比较同题材作品的构图与材料。
+purpose_en: In the transregional sequence, 'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional
+  de Artes - Mexico 2024 (José Luiz, 2024) serves as an oil painting example of faces imagery.
+why_here_zh: 跨地域序列收下《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024》（José
+  Luiz，2024），看的是它以油画处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: José Luiz's 'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico
+  2024 (2024) appears in the transregional sequence for the texture of its oil painting and its handling of the faces theme;
+  placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -155,26 +157,31 @@ commons_verification:
   license: CC BY-SA 4.0
   object_name: '''El Coronelazo (self-portrait)'' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024'
   description: '''El Coronelazo (self-portrait)'' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2024-05-26 12:12:58），记录年份 2024 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes by José Luiz (c. 2024) is a Oil painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object. 2024》](https://paint21c.chenhua.net/paintings/2020s/curated-xrg-2024-el-coronelazo-self-portrait-1945-0543e0-c978b8af.jpg)
 
-约2024年前后，José Luiz以油画完成了《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes》，这件作品被归入跨地域的跨地域传统绘画序列，题材为面孔。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+作为跨地域的一件油画，《'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024》（José Luiz，2024）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的油画样本，用于扩展该地区在2024年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 !['El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes by José Luiz (c. 2024) is a Oil painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object. 2024](https://paint21c.chenhua.net/paintings/2020s/curated-xrg-2024-el-coronelazo-self-portrait-1945-0543e0-c978b8af.jpg)
 
-'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes by José Luiz (c. 2024) is a Oil painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+'El Coronelazo (self-portrait)' (1945) by David Alfaro Siqueiros - Museo Nacional de Artes - Mexico 2024 (José Luiz, 2024) — oil painting from a transregional context, faces theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 
 The visual history of Transregional spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 跨地域. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

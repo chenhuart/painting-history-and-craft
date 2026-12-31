@@ -96,17 +96,15 @@ note: '一幅约1885年的油画：《里约热内卢全景与圣安东尼奥山
 
 
   看这幅研究稿先想象它属于一张圆形画布：它是360度视图的一块碎片，山脊线与海湾的走向都为圆厅的中心而安排；再看笔触的速写感——准备稿不追求完成度，追求机位与层次的确定。'
-description_zh: 本页是一件收录于中南美图像序列的油画文献《里约全景习作：蛇岛》，作者或署名为Victor Meirelles，年代著录为1885。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting circa 1885: Panorama of Rio de Janeiro and Study of Mount San Antonio. Recorded signature:
-  Victor Meirelles (1832–1903) - Brazilian painter, famous historical painter and panoramic painter - Academic School; size
-  and current collection are not recorded in the source site, public domain, this article is condensed into the text of the
-  file card according to the general rules of field and subject matter.
-
-  Meirelles was one of the founders of Brazilian academic painting, creating circular views for Rio''s panorama in the 1870s
-  and 1880s for use in specialized exhibition buildings; th'
-why_here_zh: 《里约全景习作：蛇岛》（Victor Meirelles，1885）为中南美序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de San (Victor Meirelles, 1885) adds a 油画 sample
-  to the 中南美 sequence for comparison across periods, media and visual conventions.'
+description_zh: 作为中南美的一件油画，Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885（Victor
+  Meirelles，1885）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
+description_en: 'The Central and South America work Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo
+  Antônio (Victor Meirelles, 1885) is made in oil painting. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the oil painting.'
+why_here_zh: 在中南美序列中，Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885（Victor Meirelles，1885）被当作油画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Victor Meirelles''s Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo Antônio (1885)
+  appears in the Central and South America sequence for the texture of its oil painting and its handling of the landscape
+  theme; placed with works from other periods, lines of continuity and break become clearer.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -128,15 +126,19 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画 sample to the 中南美 sequence, dated 1885, for comparison with related works across periods.
+purpose_en: 'Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo Antônio (Victor Meirelles, 1885) is
+  added to the Central and South America sequence for its oil painting treatment of the landscape theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件油画样本，年代著录为1885，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中南美序列的油画：Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885（Victor
+  Meirelles，1885），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885](https://paint19c.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg)

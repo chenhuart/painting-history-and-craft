@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 宰相儿子的妻子与僧侣有染，僧侣坐在虎皮上，身着苦行僧的蓝色长袍。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 7.4 x 10.2 cm, full page 20 x
-  13.2 cm. Attribution to Lalu, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum
-  of Art, gifted by Mrs. A. Dean Perry, open under CC0.
-
-  The source notes record: The wife of the prime minister''s son had an affair with a monk, who was sitting on a tiger skin
-  and wearing the blue robe of an ascetic. This page shows the wife of the prime minister''s son bringing the magical wooden
-  parrot to his lover, the monk, who exchanges it with her for a replica. Th'
+description_zh: 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》（Lalu，c. 1560）收在万物主题之下，南亚，蛋彩，装饰题材。它可与同地区及跨年代的装饰题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: 'Under all things comes the tempera work The wife of the son of the vizier brings the magic wooden parrot
+  to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night (Lalu, c. 1560)
+  from South Asia, on the ornament theme. Watch how the eye is led, how light and dark are spread, and how the surface of
+  the material reads.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 7.4×10.2 厘米，整页 20×13.2 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
   捐赠入藏，以 CC0 开放。
 
@@ -157,19 +154,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》（Lalu，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The wife of the son of the vizier brings the magic wooden parrot to he (Lalu, c. 1560) adds a gum tempera, ink,
-  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》（Lalu，c. 1560）被收进南亚序列，看重的是它的蛋彩质地与装饰题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for
+  the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night was chosen to give the South Asia sequence a tempera work
+  on the ornament theme (Lalu, c. 1560); it reads well against entries from the same region and from other periods.'
+purpose_en: 'The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for
+  the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night (Lalu, c. 1560) enters the South Asia sequence as a tempera
+  specimen for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》——南亚序列中的蛋彩条目（c. 1560），供与同地区及跨区域的装饰题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-wife-of-the-son-of-the-vizier-brings-the-magic-wooden-parr-1555-aa4e88fa.jpg)

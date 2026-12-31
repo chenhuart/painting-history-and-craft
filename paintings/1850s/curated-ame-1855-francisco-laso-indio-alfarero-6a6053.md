@@ -64,17 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Francisco Laso - Indio alfarero.jpg；Public domain；数字复制件。
-description_zh: 在美洲的美洲传统绘画脉络里，《Francisco Laso - Indio alfarero》（Francisco Laso，约1855年）是一件以陶绘完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，陶绘的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Dated around 1855 and attributed to Francisco Laso, Francisco Laso - Indio alfarero uses Painting to address
-  landscape imagery in the visual culture of the Americas. Read it as part of Traditional painting of The Americas, comparing
-  its composition and surface with related works from the same region and period.
-note: 在美洲的美洲传统绘画脉络里，《Francisco Laso - Indio alfarero》（Francisco Laso，约1855年）是一件以陶绘完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，陶绘的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为美洲序列补充一件陶绘样本，扩展该地区在1855年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Painting sample to the the Americas sequence, broadening the region's visual record around 1855 and supporting
-  comparison with related works.
-why_here_zh: 《Francisco Laso - Indio alfarero》（Francisco Laso，约1855年）纳入美洲图像序列，作为陶绘与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the the Americas sequence, Francisco Laso - Indio alfarero (Francisco Laso, 1855) serves as a Painting example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《Francisco Laso - Indio alfarero》（Francisco Laso，1855）是美洲的一件陶绘作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理陶绘的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Francisco Laso - Indio alfarero (Francisco Laso, 1855) sits under the cosmos: the Americas, painted pottery,
+  landscape theme. It can be set against works on the landscape theme from other periods to see how a different painted pottery
+  treats the same subject.'
+note: 《Francisco Laso - Indio alfarero》（Francisco Laso，1855）是美洲的一件陶绘作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理陶绘的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 美洲序列的陶绘一栏里添上《Francisco Laso - Indio alfarero》（Francisco Laso，1855），供同题材作品交错参照。
+purpose_en: Within the Americas sequence, Francisco Laso - Indio alfarero (Francisco Laso, 1855) provides a painted pottery
+  point of comparison on the landscape theme.
+why_here_zh: 《Francisco Laso - Indio alfarero》（Francisco Laso，1855）在美洲序列中的位置由两点决定：陶绘的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'Two things secure Francisco Laso - Indio alfarero (Francisco Laso, 1855) its place in the Americas sequence:
+  its painted pottery medium and its comparability on the landscape theme; set with works from elsewhere, painting traditions
+  can be seen in flux.'
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -150,26 +151,31 @@ commons_verification:
   object_name: 'Spanish: El indio Alfarero The Indian Potter title QS:P1476,es:"El indio Alfarero" label QS:Les,"El indio
     Alfarero" label QS:Len,"The Indian Potter" Alternative'
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1855date QS:P571,+1855-00-00T00:00:00Z/9），记录年份 1855 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Francisco Laso - Indio alfarero》](https://paint19c.chenhua.net/paintings/1850s/curated-ame-1855-francisco-laso-indio-alfarero-6a6053-ad815da7.jpg)
 
-在美洲的美洲传统绘画脉络里，《Francisco Laso - Indio alfarero》（Francisco Laso，约1855年）是一件以陶绘完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，陶绘的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Francisco Laso - Indio alfarero》（Francisco Laso，1855）是美洲的一件陶绘作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理陶绘的表面与层次；题名、作者与年代均依来源页著录。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。陶绘作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的陶绘样本，用于扩展该地区在1855年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Francisco Laso - Indio alfarero](https://paint19c.chenhua.net/paintings/1850s/curated-ame-1855-francisco-laso-indio-alfarero-6a6053-ad815da7.jpg)
 
-Dated around 1855 and attributed to Francisco Laso, Francisco Laso - Indio alfarero uses Painting to address landscape imagery in the visual culture of the Americas. Read it as part of Traditional painting of The Americas, comparing its composition and surface with related works from the same region and period.
+Francisco Laso - Indio alfarero (Francisco Laso, 1855) sits under the cosmos: the Americas, painted pottery, landscape theme. It can be set against works on the landscape theme from other periods to see how a different painted pottery treats the same subject.
 
 The visual history of The Americas spans many media, languages and political communities. Painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 美洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

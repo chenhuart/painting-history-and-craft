@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 马王堆一号汉墓出土的 T 形帛画，约前 168 年，湖南博物院藏。
-description_en: 'This T-shaped silk painting was unearthed from Han Tomb No. 1 in Mawangdui, Changsha. It was painted around
-  168 BC and is one of the most important extant Western Han paintings. The picture spreads out the three realms of heaven,
-  earth and underground from top to bottom: the sun, moon, toads and gods and monsters are at the top, the tomb owner Xin
-  Zhui and his attendants are walking in the middle, and the two dragons and underground creatures are holding up the entire
-  image.
-
-  The silk painting uses silk as the base, with ink lines and outlines, and is then painted with vermilion, azurite, garci'
+description_zh: 《马王堆一号汉墓 T 形帛画》由西汉无名画师作于约前 168，中国，帛画（设色绢本），信仰题材。它被放进信仰主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The China work T-shaped Silk Funeral Banner from Mawangdui Tomb 1 (Anonymous Western Han painter, 约前 168)
+  is made in silk painting (inked and coloured silk). Note the arrangement of the subject, the setting behind it, and the
+  grain and marks particular to the silk painting (inked and coloured silk).
 note: '这幅 T 形帛画出土于长沙马王堆一号汉墓，约作于公元前 168 年，是现存最重要的西汉绘画之一。画面自上而下铺开天界、人间与地下三界：日、月、蟾蜍与神怪在顶部，墓主人辛追与侍从行于中部，双龙与地下生灵托举着整幅图像。
 
 
@@ -100,19 +96,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《马王堆一号汉墓 T 形帛画》（西汉无名画师，约前 168）为中国序列提供一件帛画（设色绢本）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: T-shaped Silk Funeral Banner from Mawangdui Tomb 1 (Anonymous Western Han painter, 约前 168) adds a Ink and colour
-  on silk sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated 约前 168, for comparison with related works across
-  periods.
+why_here_zh: 选入《马王堆一号汉墓 T 形帛画》，是为了给中国序列的信仰题材补一件帛画（设色绢本）（西汉无名画师，约前 168）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the China sequence, T-shaped Silk Funeral Banner from Mawangdui Tomb 1 (Anonymous Western Han painter, 约前
+  168) is used as a silk painting (inked and coloured silk) sample of the faith theme; entries from the same region and from
+  elsewhere can be set against it, making shifts in painting tradition visible.
+purpose_en: Adds Anonymous Western Han painter's T-shaped Silk Funeral Banner from Mawangdui Tomb 1 (约前 168) to the China
+  sequence as a further silk painting (inked and coloured silk) sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件帛画（设色绢本）样本，年代著录为约前 168，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件帛画（设色绢本）：《马王堆一号汉墓 T 形帛画》，西汉无名画师，约前 168——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

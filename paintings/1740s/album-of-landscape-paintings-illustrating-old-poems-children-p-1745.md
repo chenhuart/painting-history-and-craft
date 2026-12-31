@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 华岩是“扬州八怪”之一，他摒弃了正统的绘画观念。
-description_en: 'A 1745 Chinese album with colors on paper: "Anti-Antique Poetic Album: Garden Tour", each opening is 11.2
-  x 13.1 cm, and the album closed is 15.4 x 18.5 cm. The record is signed by Hua Yan - the source station records: one of
-  the Eight Eccentrics of Yangzhou, who abandoned the orthodox concept of painting; acquired by the Cleveland Museum of Art
-  through the Perkins Memorial Fund, open to CC0.
-
-  Playing in the Garden depicts children playing in the garden: flapping butterflies, hiding and seeking, chasing each other
-  - children''s themes carry a folkloric feel in Ming and Qing paintings, and are al'
+description_zh: 《仿古诗意册页：园圃嬉游》（華喦，1745）以纸本设色完成，属于中国的文字题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman''s Buff in a Garden (Hua Yan,
+  1745) sits under all things: China, ink and colour on paper, text theme. It can be set against works on the text theme from
+  other periods to see how a different ink and colour on paper treats the same subject.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意册页：园圃嬉游》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0
   开放。
 
@@ -151,19 +147,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意册页：园圃嬉游》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Children Playing  (Hua Yan, 1745) adds a Album leaf; ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 把《仿古诗意册页：园圃嬉游》（華喦，1745）放进中国序列，既补纸本设色样本，也给文字题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'In the China sequence, Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman''s Buff
+  in a Garden (Hua Yan, 1745) is used as an ink and colour on paper sample of the text theme; entries from the same region
+  and from elsewhere can be set against it, making shifts in painting tradition visible.'
+purpose_en: 'Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman''s Buff in a Garden (Hua Yan,
+  1745) joins the China sequence as an ink and colour on paper point of reference on the text theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的纸本设色：《仿古诗意册页：园圃嬉游》（華喦，1745），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意册页：园圃嬉游，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-children-p-1745-2897d75e.jpg)

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在17世纪之前，富裕客户的大型全身肖像通常最强调地位的象征，而非其他特质。
-description_en: 'A large early Baroque portrait oil painting: "A Genoese Lady and Her Child", with a center of 217.8 x 146
-  cm, a framed height of 266.5 cm and a width of 184 cm. Record signed Anthony van Dyck, dated circa 1623-1625, now in the
-  collection of the Cleveland Museum of Art, held by the Hanna Fund, open under CC0.
-
-  The source description gives a judgment on the history of portraiture: before the seventeenth century, large full-length
-  portraits of wealthy clients usually emphasized status symbols rather than other qualities. This painting happens to be
-  at a turning point - in the two-meter-high painti'
+description_zh: 《一位热那亚女士和她的孩子》（Anthony van Dyck，c. 1623–25）是欧洲的一件油画作品，题材属馆藏，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A Genoese Lady with Her Child, made by Anthony van Dyck in c. 1623–25, is from Europe, in oil painting, on
+  the museum collections theme. It sits within all things and the Europe sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
 note: '一幅巴洛克早期的大型肖像油画：《一位热那亚女士和她的孩子》，画心二一七.八×一四六厘米，装框后高二六六点.五厘米、宽一八四厘米。记录署名安东尼·凡·戴克，年代标为约 1623 至 1625 年，现藏克利夫兰艺术博物馆，为 Hanna
   基金藏，以 CC0 开放。
 
@@ -149,18 +145,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《一位热那亚女士和她的孩子》（Anthony van Dyck，c. 1623–25）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Genoese Lady with Her Child (Anthony van Dyck, c. 1623–25) adds a oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1623–25, for comparison with related works across periods.
+why_here_zh: 欧洲序列用《一位热那亚女士和她的孩子》（Anthony van Dyck，c. 1623–25）来代表油画在馆藏题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'A Genoese Lady with Her Child (Anthony van Dyck, c. 1623–25) joins the Europe sequence because it pairs oil
+  painting with the museum collections theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Within the Europe sequence, A Genoese Lady with Her Child (Anthony van Dyck, c. 1623–25) provides an oil painting
+  point of comparison on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1623–25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《一位热那亚女士和她的孩子》（Anthony van Dyck，c. 1623–25），可与馆藏题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一位热那亚女士和她的孩子，油画，c. 1623–25](https://pre19century.chenhua.net/paintings/1620s/a-genoese-lady-with-her-child-1623-dcee0454.jpg)

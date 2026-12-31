@@ -67,20 +67,23 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco,
   04.JPG；Public domain；数字复制件。
-description_zh: 《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 》由Lorenzo Monaco
-  / Fra Angelico创作于约1423年，出自南亚的图像传统，以贝叶写本呈现，题材偏向信仰。观看时可先看主体如何被安排、背景如何衬托，再留意贝叶写本在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
-description_en: Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco,  (Lorenzo Monaco
-  / Fra Angelico, c. 1423) is a Palm-leaf manuscript work from South Asia, placed within Traditional painting of South Asia
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-note: 《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 》由Lorenzo Monaco / Fra Angelico创作于约1423年，出自南亚的图像传统，以贝叶写本呈现，题材偏向信仰。观看时可先看主体如何被安排、背景如何衬托，再留意贝叶写本在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
-purpose_zh: 为南亚序列补充一件贝叶写本样本，扩展该地区在1423年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Palm-leaf manuscript sample to the South Asia sequence, broadening the region's visual record around 1423
-  and supporting comparison with related works.
-why_here_zh: 《Beato angelico, pala strozzi della deposizione, con cuspidi 》（Lorenzo Monaco / Fra Angelico，约1423年）纳入南亚图像序列，作为贝叶写本与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the South Asia sequence, Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenz
-  (Lorenzo Monaco / Fra Angelico, 1423) serves as a Palm-leaf manuscript example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_zh: 《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04》（Lorenzo Monaco
+  / Fra Angelico，1423）——南亚的贝叶写本，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04 (Lorenzo Monaco
+  / Fra Angelico, 1423) sits under the cosmos: South Asia, palm-leaf manuscript, faith theme. It can be set against works
+  on the faith theme from other periods to see how a different palm-leaf manuscript treats the same subject.'
+note: 《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04》（Lorenzo Monaco / Fra
+  Angelico，1423）——南亚的贝叶写本，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+purpose_zh: 收进南亚序列的贝叶写本：《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04》（Lorenzo
+  Monaco / Fra Angelico，1423），与同一脉络的其他条目互相参照。
+purpose_en: Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04 (Lorenzo Monaco /
+  Fra Angelico, 1423) fills a palm-leaf manuscript place in the South Asia sequence, allowing comparison of composition and
+  materials.
+why_here_zh: 在南亚序列中，《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04》（Lorenzo
+  Monaco / Fra Angelico，1423）被当作贝叶写本与信仰题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the South Asia sequence, Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo
+  monaco, 04 (Lorenzo Monaco / Fra Angelico, 1423) is used as a palm-leaf manuscript sample of the faith theme; entries from
+  the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -157,26 +160,32 @@ commons_verification:
   object_name: Deposition of Christ label QS:Lit,"Deposizione" label QS:Lja,"キリストの十字架降下 (フラ・アンジェリコ)" label QS:Lfr,"La Descente
     de Croix" label QS:Lth,"การอัญเชิญพระศพลงจากกางเ
   description: Descent from the Cross
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1423 and 1432date QS:P,+1450-00-00T00:00:00Z/7,P1319,+1423-00-00T00:00:0），记录年份
+  1423 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04》](https://pre19century.chenhua.net/paintings/1420s/curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318-29f54edf.jpg)
 
-《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 》由Lorenzo Monaco / Fra Angelico创作于约1423年，出自南亚的图像传统，以贝叶写本呈现，题材偏向信仰。观看时可先看主体如何被安排、背景如何衬托，再留意贝叶写本在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
+《Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04》（Lorenzo Monaco / Fra Angelico，1423）——南亚的贝叶写本，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。贝叶写本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的贝叶写本样本，用于扩展该地区在1423年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04](https://pre19century.chenhua.net/paintings/1420s/curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318-29f54edf.jpg)
 
-Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco,  (Lorenzo Monaco / Fra Angelico, c. 1423) is a Palm-leaf manuscript work from South Asia, placed within Traditional painting of South Asia and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Beato angelico, pala strozzi della deposizione, con cuspidi e predella di lorenzo monaco, 04 (Lorenzo Monaco / Fra Angelico, 1423) sits under the cosmos: South Asia, palm-leaf manuscript, faith theme. It can be set against works on the faith theme from other periods to see how a different palm-leaf manuscript treats the same subject.
 
 The visual history of South Asia spans many media, languages and political communities. Palm-leaf manuscript works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

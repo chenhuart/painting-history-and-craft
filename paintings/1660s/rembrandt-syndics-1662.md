@@ -56,15 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 伦勃朗 1662 年的油画，191.5 × 279 厘米，荷兰国立博物馆藏。五个男人围坐在一张铺红布的长桌后，审查布料样品；最左边的人抬头看向我们，其余人翻账本、摸布料。
-description_en: 'The five figures had just been interrupted from a meeting. The one on the far left looks up, the other four
-  are still looking at the ledger and cloth; Rembrandt painted a group portrait into a moment of sudden silence.
-
-  A large oil painting from the late Baroque period: "The Directors of the Woolen Merchants'' Guild", 19.1.5 x 279 cm. This
-  1662 work by Rembrandt is now in the Rijksmuseum, Amsterdam, and is in the public domain.
-
-  The scene is very specific: five men sit around a long table covered with red cloth, reviewing fabric samples; the man on
-  the far left looks up at us, while the others fl'
+description_zh: 《呢绒商行会的理事们》（伦勃朗，1662）以油画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Rembrandt van Rijn's The Syndics of the Drapers' Guild (1662) renders the faces theme in oil painting, within
+  the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
 evidence:
   claim: 1662，The Syndics of the Drapers' Guild，伦勃朗，荷兰国立博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +106,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《呢绒商行会的理事们》（伦勃朗，1662）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Syndics of the Drapers' Guild (Rembrandt van Rijn, 1662) adds a Oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1662, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《呢绒商行会的理事们》（伦勃朗，1662），理由与油画和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同地区与跨年代的作品都可以与它并读。
+why_here_en: The Syndics of the Drapers' Guild (Rembrandt van Rijn, 1662) is in the Europe sequence because it turns the faces
+  theme into an oil painting image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Adds The Syndics of the Drapers' Guild (Rembrandt van Rijn, 1662) to the Europe sequence as an oil painting sample
+  for comparison across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +122,12 @@ image_bytes: 223384
 image_original_sha256: 1cadbb243624fd363a044ca071d14d0cd3ff30f41551be2fdfc2626b23e6d0ec
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1662，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的油画：《呢绒商行会的理事们》（伦勃朗，1662），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 五个人像刚被打断开会。最左边那一个抬头，其余四个还在看账本和布料；伦勃朗把一张集体肖像画成了一个突然安静下来的瞬间。

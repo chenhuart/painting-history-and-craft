@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 利维娅别墅地下宴会厅的花园湿壁画，约前 30—前 20 年，罗马马西莫宫藏。
-description_en: 'This garden mural comes from the Villa Livia in the north of Rome. It was painted around 30 to 20 BC. It
-  was originally a wall decoration for the underground banquet hall. The painter lets the entire wall disappear into a dense
-  garden: pomegranates, laurels, pine trees and various flowers are arranged in layers, and birds, butterflies and fruits
-  are scattered among them.
-
-  Ancient Roman murals often used murals to create "depth of field outside the window", but this hall has no real windows.
-  The garden in the painting is always bright, with birds singing and flowers fragrant, but you can never g'
+description_zh: 古罗马无名画师（摄影：Gleb Simonov）的《利维娅别墅花园壁画》（约前 30—前 20）以湿壁画呈现风景题材，属于欧洲的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'The Europe work Garden Fresco from the Villa of Livia (Anonymous Roman painter (photo: Gleb Simonov), 约前
+  30—前 20) is made in fresco. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the fresco.'
 note: '这幅花园壁画来自罗马城北的利维娅别墅，约作于公元前 30 至前 20 年，原是地下宴会厅的环墙装饰。画家让整面墙消失在浓密的花园里：石榴、月桂、松树与各种花卉层层排列，鸟、蝴蝶与果实散落其间。
 
 
@@ -100,18 +96,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《利维娅别墅花园壁画》（古罗马无名画师（摄影：Gleb Simonov），约前 30—前 20）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Garden Fresco from the Villa of Livia (Anonymous Roman painter (photo: Gle, 约前 30—前 20) adds a Fresco sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Fresco sample to the 欧洲 sequence, dated 约前 30—前 20, for comparison with related works across periods.
+why_here_zh: 欧洲序列用《利维娅别墅花园壁画》（古罗马无名画师（摄影：Gleb Simonov），约前 30—前 20）来代表湿壁画在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Garden Fresco from the Villa of Livia (Anonymous Roman painter (photo: Gleb Simonov), 约前 30—前 20) joins the
+  Europe sequence because it pairs fresco with the landscape theme: it can be read against entries from other periods and
+  other regions alike.'
+purpose_en: 'Garden Fresco from the Villa of Livia (Anonymous Roman painter (photo: Gleb Simonov), 约前 30—前 20) takes a fresco
+  spot in the Europe sequence, linking works of the same region across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约前 30—前 20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的湿壁画：《利维娅别墅花园壁画》（古罗马无名画师（摄影：Gleb Simonov），约前 30—前 20），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

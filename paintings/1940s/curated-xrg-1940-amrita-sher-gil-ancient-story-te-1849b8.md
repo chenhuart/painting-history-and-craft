@@ -64,18 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Amrita Sher-Gil Ancient Story Teller 1940 Saraya.jpg；Public domain；数字复制件。
-description_zh: 约1940年前后，Amrita Sher-Gil以油画完成了《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》，这件作品被归入跨地域的跨地域传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: Dated around 1940 and attributed to Amrita Sher-Gil, Amrita Sher-Gil Ancient Story Teller 1940 Saraya uses
-  Oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Traditional
-  painting of Transregional, comparing its composition and surface with related works from the same region and period.
-note: 约1940年前后，Amrita Sher-Gil以油画完成了《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》，这件作品被归入跨地域的跨地域传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为跨地域序列补充一件油画样本，扩展该地区在1940年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the transregional contexts sequence, broadening the region's visual record around
-  1940 and supporting comparison with related works.
-why_here_zh: 《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》（Amrita Sher-Gil，约1940年）纳入跨地域图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the transregional contexts sequence, Amrita Sher-Gil Ancient Story Teller 1940 Saraya (Amrita Sher-Gil, 1940)
-  serves as a Oil painting example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_zh: 跨地域的天地主题下收有风景题材的油画作品《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》（Amrita Sher-Gil，1940）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Amrita Sher-Gil's Amrita Sher-Gil Ancient Story Teller 1940 Saraya (1940) renders the landscape theme in oil
+  painting, within the cosmos line of transregional. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
+note: 跨地域的天地主题下收有风景题材的油画作品《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》（Amrita Sher-Gil，1940）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》（Amrita Sher-Gil，1940）是跨地域序列新收的油画样本，可与天地主题下的其他作品互看。
+purpose_en: Adds Amrita Sher-Gil's Amrita Sher-Gil Ancient Story Teller 1940 Saraya (1940) to the transregional sequence as
+  a further oil painting sample to read alongside related works.
+why_here_zh: 《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》（Amrita Sher-Gil，1940）在跨地域序列中的位置由两点决定：油画的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'Two things secure Amrita Sher-Gil Ancient Story Teller 1940 Saraya (Amrita Sher-Gil, 1940) its place in the
+  transregional sequence: its oil painting medium and its comparability on the landscape theme; set with works from elsewhere,
+  painting traditions can be seen in flux.'
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -151,26 +151,31 @@ commons_verification:
   license: Public domain
   object_name: Amrita Sher-Gil Ancient Story Teller 1940 Saraya
   description: Ancient Story Teller 1940 Saraya
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1940-01 一致。
 ---
 
 ## 中文
 
 ![《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》](https://paint20c.chenhua.net/paintings/1940s/curated-xrg-1940-amrita-sher-gil-ancient-story-te-1849b8-c2ee253f.jpg)
 
-约1940年前后，Amrita Sher-Gil以油画完成了《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》，这件作品被归入跨地域的跨地域传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+跨地域的天地主题下收有风景题材的油画作品《Amrita Sher-Gil Ancient Story Teller 1940 Saraya》（Amrita Sher-Gil，1940）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的油画样本，用于扩展该地区在1940年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Amrita Sher-Gil Ancient Story Teller 1940 Saraya](https://paint20c.chenhua.net/paintings/1940s/curated-xrg-1940-amrita-sher-gil-ancient-story-te-1849b8-c2ee253f.jpg)
 
-Dated around 1940 and attributed to Amrita Sher-Gil, Amrita Sher-Gil Ancient Story Teller 1940 Saraya uses Oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Traditional painting of Transregional, comparing its composition and surface with related works from the same region and period.
+Amrita Sher-Gil's Amrita Sher-Gil Ancient Story Teller 1940 Saraya (1940) renders the landscape theme in oil painting, within the cosmos line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 
 The visual history of Transregional spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 跨地域. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

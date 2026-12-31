@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 林逋（967–1028）是北宋（960–1127）时期的一位诗人兼隐士，隐居于杭州西湖，以梅为妻，以鹤为友。
-description_en: 'A color on paper from the late 15th century: "Poet Lin Bu Walking Under the Moon". Source Note: Lin Bu (967–1028)
-  was a poet and hermit in the Northern Song Dynasty. He lived in seclusion in West Lake, Hangzhou, with plum blossoms as
-  his wife and cranes as his friends. The center of the painting is 156.4 × 72.4 cm, and the total height including the axis
-  head is 286.4 × 99 cm. It is signed Du Jin. It is now in the collection of the Cleveland Museum of Art, acquired by the
-  John L. Severance Fund, and is open under CC0.
-
-  "Plum, wife and crane" is a classic symbol of Chinese hermit culture: Lin Bu'
+description_zh: 《月下漫步的诗人林逋》（杜堇，late 1400s）为中国的纸本设色作品，题材属山水，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'The Poet Lin Bu Wandering in the Moonlight (Du Jin, late 1400s) sits under the cosmos: China, ink and colour
+  on paper, mountains and water theme. It can be set against works on the mountains and water theme from other periods to
+  see how a different ink and colour on paper treats the same subject.'
 note: '一幅十五世纪晚期的纸本设色：《月下漫步的诗人林逋》。源注著录：林逋（967–1028）是北宋时期的一位诗人兼隐士，隐居杭州西湖，以梅为妻、以鹤为友。画心 156.4×72.4 厘米，连同轴头通高 286.4×99 厘米，记录署名杜堇，现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《月下漫步的诗人林逋》（杜堇，late 1400s）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Poet Lin Bu Wandering in the Moonlight (Du Jin, late 1400s) adds a Hanging scroll; ink and color  sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and color on paper sample to the 中国 sequence, dated late 1400s, for comparison with
-  related works across periods.
+why_here_zh: 给中国序列添上《月下漫步的诗人林逋》（杜堇，late 1400s），理由与纸本设色和山水有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the China sequence, The Poet Lin Bu Wandering in the Moonlight (Du Jin, late 1400s) serves as an example of
+  ink and colour on paper and mountains and water imagery; set against works from the same region and elsewhere, it shows
+  how painting conventions carried on and changed over time.
+purpose_en: Adds an ink and colour on paper work to the China sequence — The Poet Lin Bu Wandering in the Moonlight (Du Jin,
+  late 1400s) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纸本设色一栏里添上《月下漫步的诗人林逋》（杜堇，late 1400s），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![月下漫步的诗人林逋，纸本设色，late 1400s](https://pre19century.chenhua.net/paintings/1460s/the-poet-lin-bu-wandering-in-the-moonlight-1460-8dd90a94.jpg)

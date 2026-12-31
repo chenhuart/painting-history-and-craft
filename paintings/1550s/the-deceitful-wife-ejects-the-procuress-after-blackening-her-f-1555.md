@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这位不忠妻子的情人派了一名女信使来安排他们的幽会。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.5 x 10 cm, full page 20.3 x
-  14 cm. Recorded and signed by Shrivana, one of the painters of the "Parrot Story" album; now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: The lover of his unfaithful wife sent a female messenger to arrange their tryst. This page depicts the scene
-  where the wife blackens the matchmaker’s face and drives her away afterwards. The story of the Eighth Night revolves around
-  the accusation and reversal of the unfaithful wife. The dr'
+description_zh: 南亚的馆藏题材作品《鹦鹉记（Tuti-nama）：第八夜——狡诈的妻子将媒婆的脸涂黑后将她赶走》（Shravana，c. 1560）以蛋彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋彩特有的质感与痕迹。
+description_en: 'The deceitful wife ejects the procuress after blackening her face, from a Tuti-nama (Tales of a Parrot):
+  Eighth Night (Shravana, c. 1560) sits under all things: South Asia, tempera, museum collections theme. It can be set against
+  works on the museum collections theme from other periods to see how a different tempera treats the same subject.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.5×10 厘米，整页 20.3×14 厘米。记录署名 Shrivana（施拉瓦纳）——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A.
   Dean Perry 捐赠入藏，以 CC0 开放。
 
@@ -145,19 +141,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《鹦鹉记（Tuti-nama）：第八夜——狡诈的妻子将媒婆的脸涂黑后将她赶走》（Shravana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The deceitful wife ejects the procuress after blackening her face, fro (Shravana, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 把《鹦鹉记（Tuti-nama）：第八夜——狡诈的妻子将媒婆的脸涂黑后将她赶走》（Shravana，c. 1560）放进南亚序列，既补蛋彩样本，也给馆藏题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'The deceitful wife ejects the procuress after blackening her face, from a Tuti-nama (Tales of a Parrot): Eighth
+  Night (Shravana, c. 1560) is in the South Asia sequence because it turns the museum collections theme into a tempera image;
+  read with other entries, differences of period and medium come to the fore.'
+purpose_en: 'The deceitful wife ejects the procuress after blackening her face, from a Tuti-nama (Tales of a Parrot): Eighth
+  Night (Shravana, c. 1560) enters the South Asia sequence as a tempera specimen for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《鹦鹉记（Tuti-nama）：第八夜——狡诈的妻子将媒婆的脸涂黑后将她赶走》为南亚序列的蛋彩注脚：Shravana，c. 1560，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鹦鹉记（Tuti-nama）：第八夜——狡诈的妻子将媒婆的脸涂黑后将她赶走，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-deceitful-wife-ejects-the-procuress-after-blackening-her-f-1555-59b4257c.jpg)

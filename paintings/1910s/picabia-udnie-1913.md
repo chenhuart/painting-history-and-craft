@@ -59,16 +59,10 @@ curation_theme: 城市与日常
 attribution_status: confirmed
 version_status: original
 provenance_note: 公版图像；本页不作真伪或完残状态鉴定。
-description_zh: 皮卡比亚《乌德妮（美国少女，舞蹈）》，1913，布面油画，290 × 300 厘米，蓬皮杜中心。画面近乎方形，灰、黑、白的切面围住中央一个白色与黑色的形体；绿色、蓝色和橙色像舞蹈的节拍一样穿插，顶部写着“UDNIE”。
-description_en: 'This is not a "recognizable" portrait. The white and black in the center are like the afterimage of the body,
-  and the green and orange are like the beat; the letters bring the painting back to the world of posters. Picabia painted
-  dance as a speed rather than a dancer.
-
-  Picabia, "Oudne (American Girl, Dance)", 1913, oil on canvas, 290 × 300 cm, Center Pompidou, Paris. The picture is almost
-  square, with gray, black, and white sections surrounding a white and black shape in the center; green, blue, and orange
-  intersperse like the beat of a dance, with "UDNIE" written on the top.
-
-  This painting was'
+description_zh: 欧洲的日常题材作品《乌德妮（美国少女，舞蹈）》（弗朗西斯·皮卡比亚，1913）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: An oil painting work from Europe, Udnie (Young American Girl, The Dance) (Francis Picabia, 1913) presents
+  the daily life theme under the human world. Find where the eye settles first, then see how the oil painting surface changes
+  the pace of looking.
 evidence:
   claim: 1913；oil on canvas；290 × 300 cm；Centre Pompidou
   basis: 蓬皮杜中心藏品页与维基共享资源文件页逐项核对
@@ -119,10 +113,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《乌德妮（美国少女，舞蹈）》（弗朗西斯·皮卡比亚，1913）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Udnie (Young American Girl, The Dance) (Francis Picabia, 1913) adds a Oil on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1913, for comparison with related works across periods.
+why_here_zh: 《乌德妮（美国少女，舞蹈）》（弗朗西斯·皮卡比亚，1913）在欧洲序列中的位置由两点决定：油画的媒材身份，以及日常题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'Adding Udnie (Young American Girl, The Dance) (Francis Picabia, 1913) to the Europe sequence has to do with
+  oil painting and daily life: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Brings Udnie (Young American Girl, The Dance) (Francis Picabia, 1913) into the Europe sequence as an oil painting
+  reference point for the daily life theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -134,10 +129,12 @@ image_bytes: 368162
 image_original_sha256: 4738018ff1ced92a20f8aa2a1493fb99f94b4cedf710873c3ae9dbf082f36c1f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画：《乌德妮（美国少女，舞蹈）》，弗朗西斯·皮卡比亚，1913——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 这不是一张可以“认出来”的肖像。中央的白与黑像身体的残影，绿色和橙色像节拍；字母把画拉回海报的世界。皮卡比亚把舞蹈画成一种速度，而不是一个舞者。

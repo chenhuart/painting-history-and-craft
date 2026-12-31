@@ -94,19 +94,13 @@ note: '一幅 1895 年的油画，原题 Shipwreck on a Stormy Morning（暴风�
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在浪漫主义一路的海景传统里，沉船主题把自然的伟力与人的脆弱放在同一张画布上，是 19 世纪海洋画最动人的母题之一。'
-description_zh: 本页是一件收录于跨地域图像序列的油画文献《暴风雨早晨的沉船》，作者或署名为Ivan Aivazovsky，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1895 oil painting, originally titled Shipwreck on a Stormy Morning (Shipwreck on a Stormy Morning), by
-  the Russian artist Ivan Aivazovsky, classified as Romantic, the current collection of information is unrecorded, and the
-  image is in the public domain.
-
-  Aivazovsky painted his home with seascapes and left thousands of ocean-related works throughout his life. The Black Sea
-  was a body of water he repeatedly painted. The purpose of the romantic sea is not the scenery, but the human situation:
-  storms, shipwrecks and survival are all marks left by fate on people.
-
-  When looking at this kind of sea'
-why_here_zh: 《暴风雨早晨的沉船》（Ivan Aivazovsky，1895）为跨地域序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) adds a 油画 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895（Ivan Aivazovsky，1895）出自Ivan Aivazovsky之手，跨地域，油画。它属于灾变题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Ivan Aivazovsky's Shipwreck on a Stormy Morning (1895) renders the disasters theme in oil painting, within
+  the human affairs line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895（Ivan Aivazovsky，1895）之所以在跨地域序列里，是因为它把灾变题材做成了油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Shipwreck on a Stormy Morning was chosen to give the transregional sequence an oil painting work on the disasters
+  theme (Ivan Aivazovsky, 1895); it reads well against entries from the same region and from other periods.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -128,15 +122,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: Shipwreck on a Stormy Morning (Ivan Aivazovsky, 1895) takes an oil painting spot in the transregional sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件油画样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895——跨地域序列中的油画条目（1895），供与同地区及跨区域的灾变题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895](https://paint19c.chenhua.net/paintings/1890s/auto-e80436fe-7299c8d1.jpg)

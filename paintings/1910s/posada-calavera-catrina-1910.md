@@ -92,19 +92,14 @@ note: '何塞·瓜达卢佩·波萨达约 1910 年的版画，34.5 × 23 厘米�
 
 
   死亡在这里被化装成社会身份。在墨西哥版画的传统里，卡特里娜不是恐怖的象征，而是一面镜子：人人最终都是卡特里娜。'
-description_zh: 本页是一件收录于中南美图像序列的版画文献《卡特里娜骷髅头》，作者或署名为何塞·瓜达卢佩·波萨达，年代著录为c. 1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Katrina wears an exaggerated hat, and the skull''s face is painted as that of a woman in costume; death here
-  is disguised as a social identity.
-
-  Engraving by José Guadalupe Posada, circa 1910, 34.5 × 23 cm, titled Skull of Catrina, included in the Google Art Project
-  and in the public domain. Katrina wears an exaggerated hat, and the skull''s face is painted as that of a woman in costume;
-  death here is disguised as a social identity.
-
-  The Catalina Skull is the Mexican version of a classic image: a woman in costume with a skull on her face. Posada was a
-  printmaker around the time of the Mexican Revo'
-why_here_zh: 《卡特里娜骷髅头》（何塞·瓜达卢佩·波萨达，c. 1910）为中南美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, c. 1910) adds a 版画 sample to the 中南美
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 《卡特里娜骷髅头》（何塞·瓜达卢佩·波萨达，c. 1910）以版画完成，属于中南美的灾变题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, c. 1910) — print from Central and
+  South America, disasters theme, listed under human affairs. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.
+why_here_zh: 给中南美序列添上《卡特里娜骷髅头》（何塞·瓜达卢佩·波萨达，c. 1910），理由与版画和灾变有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: José Guadalupe Posada's Calavera de la Catrina (Skull of the Female Dandy) (c. 1910) appears in the Central and
+  South America sequence for the texture of its print and its handling of the disasters theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 版画 sample to the 中南美 sequence, dated c. 1910, for comparison with related works across periods.
+purpose_en: Calavera de la Catrina (Skull of the Female Dandy) (José Guadalupe Posada, c. 1910) is added to the Central and
+  South America sequence for its print treatment of the disasters theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为c. 1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《卡特里娜骷髅头》（何塞·瓜达卢佩·波萨达，c. 1910）收入中南美序列，让版画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 卡特里娜戴着一顶夸张的帽子，骷髅的脸被画成盛装女子的脸；死亡在这里被化装成社会身份。

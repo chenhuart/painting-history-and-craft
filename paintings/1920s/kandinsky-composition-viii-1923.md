@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 康定斯基 1923 年的油画，140.3 × 200.7 厘米，古根海姆博物馆藏。圆圈、三角、直线和色块在浅色底上分布，左上一个紫色大圆最重，右上的锐角最响；画面没有透视，只有比例和位置。
-description_en: 'There is no object and it is not like music. Circles, lines, and angles each have their own weight, and whoever
-  touches another changes their meaning; this is a map that uses location to speak.
-
-  Kandinsky''s 1923 oil painting, 140.3 × 200.7 cm, entitled Composition No. 8, Guggenheim Museum, New York, public domain.
-  Circles, triangles, straight lines and color blocks are distributed on a light-colored background. The large purple circle
-  on the upper left is the heaviest, and the sharp angle on the upper right is the loudest. There is no perspective in the
-  picture, only proportion and position.
-
-  Co'
+description_zh: 《构成第八号》（瓦西里·康定斯基，1923 年 7 月）是一件欧洲油画作品，题材为痕迹。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Composition 8 (Vasily Kandinsky, 1923 年 7 月) comes from Europe and is made in oil painting. It belongs to
+  the traces theme under craft; read with other entries for differences in composition, light and material.
 evidence:
   claim: 1923，Composition 8，瓦西里·康定斯基，古根海姆博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -114,10 +107,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《构成第八号》（瓦西里·康定斯基，1923 年 7 月）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Composition 8 (Vasily Kandinsky, 1923 年 7 月) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1923 年 7 月, for comparison with related works across periods.
+why_here_zh: 《构成第八号》（瓦西里·康定斯基，1923 年 7 月）被收进欧洲序列，看重的是它的油画质地与痕迹题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure Composition 8 (Vasily Kandinsky, 1923 年 7 月) its place in the Europe sequence: its oil painting
+  medium and its comparability on the traces theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: Within the Europe sequence, Composition 8 (Vasily Kandinsky, 1923 年 7 月) provides an oil painting point of comparison
+  on the traces theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +123,12 @@ image_bytes: 338184
 image_original_sha256: f64da0b97aaab357cea62f7d5f80e2eb0a66efaf3f7d2664af700ac5d7a11393
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1923 年 7 月，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1923 年 7 月的欧洲油画参照：《构成第八号》，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 没有对象，也不像音乐。圆、线、角各自有重量，谁挨着谁，谁就改变意思；这是一张用位置说话的地图。

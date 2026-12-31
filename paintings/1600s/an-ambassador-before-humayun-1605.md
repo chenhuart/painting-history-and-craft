@@ -81,14 +81,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 印度第二任莫卧儿皇帝胡马雍是巴布尔之子、阿克巴之父，他正于户外皇家营地登基。
-description_en: 'A Mughal miniature page from about 1610: The Ambassador before Humayun, center 20.9 x 11.7 cm, tempera, ink
-  and gold on paper. Record signed Miskin - Mughal court painter; now in the Cleveland Museum of Art, donated to the collection
-  by many collectors, open under CC0.
-
-  Source Note: Humayun, the second Mughal emperor of India, son of Babur and father of Akbar, was enthroning the throne outdoors
-  in the royal camp. Scenes of diplomatic envoys and imperial power are common themes in miniature paintings: the ambassador''s
-  clothing and the emperor''s ceremonial guard are in the same frame, and the ran'
+description_zh: 作为南亚的一件蛋彩，《胡马雍面前的大使》（Miskin，c. 1610）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看蛋彩的材质怎样改变观看的节奏。
+description_en: 'An Ambassador before Humayun (Miskin, c. 1610) sits under the human world: South Asia, tempera, faces theme.
+  It can be set against works on the faces theme from other periods to see how a different tempera treats the same subject.'
 note: '一幅约 1610 年的莫卧儿细密画画页：《胡马雍面前的大使》，画心 20.9×11.7 厘米，蛋彩、墨与金施于纸上。记录署名 Miskin——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
 
 
@@ -153,19 +148,21 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《胡马雍面前的大使》（Miskin，c. 1610）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: An Ambassador before Humayun (Miskin, c. 1610) adds a Gum tempera and gold on paper sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and gold on paper sample to the 南亚 sequence, dated c. 1610, for comparison with related works
-  across periods.
+why_here_zh: 《胡马雍面前的大使》（Miskin，c. 1610）被收进南亚序列，看重的是它的蛋彩质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: An Ambassador before Humayun (Miskin, c. 1610) is in the South Asia sequence because it turns the faces theme
+  into a tempera image; read with other entries, differences of period and medium come to the fore.
+purpose_en: In the South Asia sequence, An Ambassador before Humayun (Miskin, c. 1610) serves as a tempera example of faces
+  imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1610，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《胡马雍面前的大使》——南亚序列中的蛋彩条目（c. 1610），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![胡马雍面前的大使，蛋彩，c. 1610](https://pre19century.chenhua.net/paintings/1600s/an-ambassador-before-humayun-1605-8ea05fa9.jpg)

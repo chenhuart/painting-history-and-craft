@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这幅画中，雪舟等杨的弟子宗恩描绘了一位骑在驴背上的中国士大夫，其随从跟在身后。
-description_en: 'An ink on paper from the late 15th century: Chinese Literati in an Autumn Landscape. Source Note: In this
-  painting, Xue Zhou et al. Yang''s disciple Zong En depicts a Chinese scholar-official riding on the back of a donkey, with
-  his entourage following behind. Mounted, 111 x 56.2 cm, signed Rusuizong Yuan (i.e. Zong En, Sesshu Dharma lineage), now
-  in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open under CC0.
-
-  "Riding a donkey" is a classic hermit posture in Chinese paintings: poets such as Meng Haoran and Lu You were all painted
-  as if they were r'
+description_zh: 如水 宗淵的《秋景中的中国文人》（late 1400s）以纸本水墨呈现山水题材，属于东亚的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Chinese Literatus in an Autumn Landscape (Josui Sōen, late 1400s) sits under the cosmos: East Asia, ink on
+  paper, mountains and water theme. It can be set against works on the mountains and water theme from other periods to see
+  how a different ink on paper treats the same subject.'
 note: '一幅十五世纪晚期的纸本水墨：《秋景中的中国文人》。源注著录：在这幅画中，雪舟等杨的弟子宗恩描绘了一位骑在驴背上的中国士大夫，其随从跟在身后。装裱后 111×56.2 厘米，记录署名如水宗淵（即宗恩，雪舟法脉），现藏克利夫兰艺术博物馆，经
   George Gund III 收藏捐赠入藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《秋景中的中国文人》（如水 宗淵，late 1400s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Chinese Literatus in an Autumn Landscape (Josui Sōen, late 1400s) adds a hanging scroll; ink on paper sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 东亚 sequence, dated late 1400s, for comparison with related works
-  across periods.
+why_here_zh: 选入《秋景中的中国文人》，是为了给东亚序列的山水题材补一件纸本水墨（如水 宗淵，late 1400s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Chinese Literatus in an Autumn Landscape (Josui Sōen, late 1400s) to the East Asia sequence has to do
+  with ink on paper and mountains and water: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
+purpose_en: Within the East Asia sequence, Chinese Literatus in an Autumn Landscape (Josui Sōen, late 1400s) provides an ink
+  on paper point of comparison on the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的一件纸本水墨样本：《秋景中的中国文人》，late 1400s，可与同地区及跨时段的山水题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![秋景中的中国文人，纸本水墨，late 1400s](https://pre19century.chenhua.net/paintings/1470s/chinese-literatus-in-an-autumn-landscape-1475-e762f260.jpg)

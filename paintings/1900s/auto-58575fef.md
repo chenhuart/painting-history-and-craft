@@ -96,19 +96,14 @@ note: '维尔赫尔姆·阿内森约 1900 年的油画，原题 Dampskibet Annam
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，汽船题材记录了 19 世纪末水运的现代化：帆被烟取代，河道成为殖民贸易的动脉。安南号是这条河上法国的蒸汽船，画面因此也是殖民水路的图像档案。'
-description_zh: 本页是一件收录于东南亚图像序列的油画文献《湄公河上的“安南号”》，作者或署名为Vilhelm Arnesen，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Vilhelm Arnesen''s circa 1900 oil painting, originally titled Dampskibet Annam på Mekongfloden ved Saigon
-  (Steamboat Annam on the Mekong River in Saigon), belongs to the maritime painting tradition and is currently unrecorded.
-  The image is in the public domain.
-
-  Arnesen is a Danish marine painter whose works focus on ports, steamships and tropical waters. Around 1900, Saigon on the
-  Mekong River was the hub of French colonial trade. Steamboats were the most modern presence on the river and a common subject
-  for painters documenting waterways in the colonial era.
-
-  When looking at this type of harbor'
-why_here_zh: 《湄公河上的“安南号”》（Vilhelm Arnesen，1900）为东南亚序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) adds a 油画 sample to the 东南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 东南亚的天地主题下收有风景题材的油画作品Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900（Vilhelm Arnesen，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Vilhelm Arnesen's The Steamer Annam on the Mekong near Saigon (1900) renders the landscape theme in oil painting,
+  within the cosmos line of Southeast Asia. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900（Vilhelm Arnesen，1900）之所以在东南亚序列里，是因为它把风景题材做成了油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding The Steamer Annam on the Mekong near Saigon (Vilhelm Arnesen, 1900) to the Southeast Asia sequence has
+  to do with oil painting and landscape: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - faces
 technique_tags:
@@ -130,15 +125,18 @@ related:
 - angkor-wat-relief-1150ce
 - curated-sea-1802-johann-moritz-rugendas-1802-1858-b59e7f
 - curated-sea-1803-edward-walsh-queenstown-upper-ca-74a47e
-purpose_en: Adds a 油画 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an oil painting work to the Southeast Asia sequence — The Steamer Annam on the Mekong near Saigon (Vilhelm
+  Arnesen, 1900) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件油画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900（Vilhelm Arnesen，1900）收入东南亚序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-58575fef-2397eb14.png)

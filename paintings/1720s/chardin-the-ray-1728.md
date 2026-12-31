@@ -93,17 +93,12 @@ note: '一幅1728年的油画：《鳐鱼》，114.5×146厘米。记录署名�
   看这幅画先盯住那面鱼墙：夏尔丹让死物发光的办法，是把光画得均匀而低语；再看笔触——他的厚涂让鱼鳞与菜叶有了触感，静物的力量在克制里，不在排场里。
 
   补充：画面为悬挂的鳐鱼与猎物，光影对比强烈，质感刻画细致；观看时先找鱼体的反光，再看悬挂方式与背景明暗。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《鳐鱼》，作者或署名为让-巴蒂斯特-西梅翁·夏尔丹，年代著录为1728。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from 1728: "Stray", 114.5 × 146 cm. Record signed Jean-Baptiste-Simeon Chardin - eighteenth-century
-  French still life master; now in the Louvre, Paris, open to the public domain.
-
-  Chardin painted several ray-themed paintings throughout his life: rays hanging on the wall, fish cut open, fruits and vegetables
-  - still lifes in his hands were not ornaments but dignity. This painting is one of the larger ones. The fish body is hanging
-  sideways, vegetables are scattered, and the gray-blue tone is quiet and restrained. French still life painting in the eighteenth
-  century was moving fro'
-why_here_zh: 《鳐鱼》（让-巴蒂斯特-西梅翁·夏尔丹，1728）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Ray (La Raie) (让-巴蒂斯特-西梅翁·夏尔丹, 1728) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 让-巴蒂斯特-西梅翁·夏尔丹的《鳐鱼》（1728）以油画呈现日常题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Ray (La Raie) (the maker, 1728) is a work from Europe in oil painting on the daily life theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 在欧洲的日常题材条目之间，《鳐鱼》（让-巴蒂斯特-西梅翁·夏尔丹，1728）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Two things secure The Ray (La Raie) (the maker, 1728) its place in the Europe sequence: its oil painting medium
+  and its comparability on the daily life theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -125,15 +120,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1728, for comparison with related works across periods.
+purpose_en: The Ray (La Raie) (the maker, 1728) takes an oil painting spot in the Europe sequence, linking works of the same
+  region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1728，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《鳐鱼》（让-巴蒂斯特-西梅翁·夏尔丹，1728）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《鳐鱼》](https://pre19century.chenhua.net/paintings/1720s/chardin-the-ray-1728-e5aff698.jpg)

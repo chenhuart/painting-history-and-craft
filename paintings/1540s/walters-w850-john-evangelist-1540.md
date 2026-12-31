@@ -65,14 +65,14 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Ethiopian - John the Evangelist - Walters W850153V - Open Group.jpg；Public domain；数字复制件。
 description_zh: 《贡达贡德福音书》中的圣史若望页以打开的手抄本形态呈现：羊皮纸页面上，若望身着宽袍、手持书卷或福音书，人物轮廓与衣褶以深色线条勾出，红、蓝、赭与米白色块平涂，页面边缘保留磨损与装订痕迹。展开的对开页让人同时看到图像与书籍的物质尺度。
-description_en: An opening from the Gunda Gunde Gospels shows John the Evangelist in a broad robe with book and
-  Gospel, outlined in dark line and coloured in red, blue, ochre and cream on parchment; the gutter and worn edges
-  make the manuscript's physical scale visible.
+description_en: An opening from the Gunda Gunde Gospels shows John the Evangelist in a broad robe with book and Gospel, outlined
+  in dark line and coloured in red, blue, ochre and cream on parchment; the gutter and worn edges make the manuscript's physical
+  scale visible.
 note: '《贡达贡德福音书》中的圣史若望页以打开的手抄本形态呈现：羊皮纸页面上，若望身着宽袍、手持书卷或福音书，人物轮廓与衣褶以深色线条勾出，红、蓝、赭与米白色块平涂，页面边缘保留磨损与装订痕迹。展开的对开页让人同时看到图像与书籍的物质尺度。
 
 
-  《贡达贡德福音书》（Walters W.850）约制作于1540年，属于埃塞俄比亚斯特凡派修道传统的重要手抄本，1892–1893年之前藏于贡达贡德修道院，后经法国与伦敦私人收藏，1998年入藏沃尔特斯艺术博物馆。此页将埃塞俄比亚
-  Gospel 书卷的装饰体系、修道院流通史和近代收藏史集中在同一展开页上。
+  《贡达贡德福音书》（Walters W.850）约制作于1540年，属于埃塞俄比亚斯特凡派修道传统的重要手抄本，1892–1893年之前藏于贡达贡德修道院，后经法国与伦敦私人收藏，1998年入藏沃尔特斯艺术博物馆。此页将埃塞俄比亚 Gospel
+  书卷的装饰体系、修道院流通史和近代收藏史集中在同一展开页上。
 
 
   撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
@@ -82,9 +82,8 @@ note: '《贡达贡德福音书》中的圣史若望页以打开的手抄本形�
 purpose_zh: 补入《贡达贡德福音书》手抄本展开页，补足16世纪埃塞俄比亚修道院书籍艺术样本。
 purpose_en: Adds an opening of the Gunda Gunde Gospels, expanding sixteenth-century Ethiopian monastic book art.
 why_here_zh: 盖蒂 Ms. 102 代表1500年代早期的福音书插图，而《贡达贡德福音书》提供约1540年另一修道传统的实物；两书并置可比较埃塞俄比亚手抄本在16世纪上半叶的风格延续与页面装帧形态。
-why_here_en: Getty Ms. 102 represents early 1500s Gospel illumination while the Gunda Gunde Gospels offer another
-  monastic tradition around 1540, enabling comparison of style and book form across the first half of the sixteenth
-  century.
+why_here_en: Getty Ms. 102 represents early 1500s Gospel illumination while the Gunda Gunde Gospels offer another monastic
+  tradition around 1540, enabling comparison of style and book form across the first half of the sixteenth century.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -127,15 +126,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 'Walters Art Museum  :        Home page         Info about artwork'
-  description: An opening from the Gunda Gunde Gospels shows John the Evangelist in a broad robe with book and Gospel,
-    outlined in dark line and coloured in red, blue, ochre and cream on parchment; the gutter and worn edges make
-    the manuscript's physical scale visible.
+  description: An opening from the Gunda Gunde Gospels shows John the Evangelist in a broad robe with book and Gospel, outlined
+    in dark line and coloured in red, blue, ochre and cream on parchment; the gutter and worn edges make the manuscript's
+    physical scale visible.
   date_original: c. 1540
   source_ref: File:Ethiopian - John the Evangelist - Walters W850153V - Open Group.jpg
   file_or_record: File:Ethiopian - John the Evangelist - Walters W850153V - Open Group.jpg
 evidence:
-  claim: 'John the Evangelist (Gunda Gunde Gospels, Walters W.850) (c. 1540), Unknown Ethiopian illuminator; Walters
-    Art Museum, Baltimore (W.850.153V); source: Wikimedia Commons file page and license metadata.'
+  claim: 'John the Evangelist (Gunda Gunde Gospels, Walters W.850) (c. 1540), Unknown Ethiopian illuminator; Walters Art Museum,
+    Baltimore (W.850.153V); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Ethiopian - John the Evangelist - Walters W850153V - Open Group.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ethiopian_-_John_the_Evangelist_-_Walters_W850153V_-_Open_Group.jpg
@@ -151,6 +150,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（circa 1540date QS:P571,+1540-00-00T00:00:00Z/9,P1480,Q5727902 (Stephanite)），记录年份
+  1540 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

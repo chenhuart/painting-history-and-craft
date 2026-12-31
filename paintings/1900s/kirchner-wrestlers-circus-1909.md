@@ -89,19 +89,12 @@ note: '恩斯特·路德维希·基尔希纳 1909 年的布面油画，题为《
 
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，基尔希纳把马戏团画成人体的力学：力量与羞耻同在，观看与被观看同在。这张画的著录尺寸为 107.5 × 121 厘米（含框），属于基尔希纳早期较大的 canvas。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《马戏团里的摔跤手》，作者或署名为恩斯特·路德维希·基尔希纳，年代著录为1909。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1909, Berlin, Germany. Painting by Ernst Ludwig Kirchner, now in the collection of the Cleveland Museum of
-  Art. The picture is based on the open data released by the museum, and the characters, clothing and light are all retained
-  within the scale of the work itself.
-
-  Ernst Ludwig Kirchner’s 1909 oil on canvas entitled Wrestlers at the Circus is in the collection of the Cleveland Museum
-  of Art, open as CC0.
-
-  In Berlin in 1909, Kirchner, Kokoschka and others formed the Bridge Society and began to paint cities and circuses using
-  expressionist language. The circus is a natural subject for expression'
-why_here_zh: 《马戏团里的摔跤手》（恩斯特·路德维希·基尔希纳，1909）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wrestlers in a Circus (恩斯特·路德维希·基尔希纳, 1909) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《马戏团里的摔跤手》（恩斯特·路德维希·基尔希纳，1909）为欧洲的油画（布面）作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Wrestlers in a Circus (the maker, 1909) is an oil on canvas work from Europe on the faces theme, set with
+  the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲序列中，《马戏团里的摔跤手》（恩斯特·路德维希·基尔希纳，1909）被当作油画（布面）与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: Placed in the Europe sequence, Wrestlers in a Circus (the maker, 1909) adds an oil on canvas sample and a reference
+  point for the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -123,15 +116,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: Adds Wrestlers in a Circus (the maker, 1909) to the Europe sequence as an oil on canvas sample for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《马戏团里的摔跤手》（恩斯特·路德维希·基尔希纳，1909）在欧洲序列中占一个油画（布面）的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1909，德国 柏林。恩斯特·路德维希·基尔希纳的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

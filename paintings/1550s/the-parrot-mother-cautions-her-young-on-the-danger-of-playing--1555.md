@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 有一天晚上，鹦鹉图提告诉胡贾斯塔，他希望她与新情人的关系不会像国王的医疗一样，最终不了了之。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10 x 10.5 cm, full page 20.3 x
-  14 cm. Recorded and signed by Dasavanta, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note (truncated): One night Tuti the parrot told Jujasta that he hoped her relationship with her new lover would
-  not end up like the king''s medical treatment. This page depicts a parrot mother warning her chicks not to play with foxes
-  - the dangers of cross-species friendship are at the heart of'
+description_zh: 《鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜》（Dasavanta，c. 1560）为南亚的蛋彩作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'The parrot mother cautions her young on the danger of playing with foxes, from a Tuti-nama (Tales of a Parrot):
+  Fifth Night (Dasavanta, c. 1560) is executed in tempera and belongs to the faces theme of South Asia. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10×10.5 厘米，整页 20.3×14 厘米。记录署名 Dasavanta——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
   Perry 捐赠入藏，以 CC0 开放。
 
@@ -157,19 +153,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜》（Dasavanta，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The parrot mother cautions her young on the danger of playing with fox (Dasavanta, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 《鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜》（Dasavanta，c. 1560）进入南亚序列，补的是蛋彩与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'In the South Asia sequence, The parrot mother cautions her young on the danger of playing with foxes, from a
+  Tuti-nama (Tales of a Parrot): Fifth Night (Dasavanta, c. 1560) is used as a tempera sample of the faces theme; entries
+  from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.'
+purpose_en: 'Adds The parrot mother cautions her young on the danger of playing with foxes, from a Tuti-nama (Tales of a Parrot):
+  Fifth Night (Dasavanta, c. 1560) to the South Asia sequence as a tempera sample for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件蛋彩：《鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜》，Dasavanta，c. 1560——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-parrot-mother-cautions-her-young-on-the-danger-of-playing--1555-6e624920.jpg)

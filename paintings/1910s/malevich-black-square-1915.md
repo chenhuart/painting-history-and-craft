@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 马列维奇 1915 年的布面油画，79.5 × 79.5 厘米，特列季亚科夫画廊藏。黑方块画在白底上，边缘不完全直，黑色有裂纹；它不是几何图形，是一块被画出来的黑。
-description_en: 'A piece of black, four sides, nothing. Malevich hung it in the corner like a holy image; what he wanted was
-  not to "paint like it", but to "reduce the world to zero".
-
-  Malevich''s 1915 oil on canvas, 79.5 × 79.5 cm, entitled Black Square, Tretyakov Gallery, Moscow, public domain. The black
-  square is drawn on a white background, the edges are not completely straight, and the black is cracked; it is not a geometric
-  figure, but a piece of drawn black.
-
-  "Black Square" is a representative example of Malevich''s "zero element" works. It was first hung in the corner of the exhibition
-  wall in the "0.10" e'
+description_zh: 《黑方块》（卡济米尔·马列维奇，1915）是欧洲的一件油画作品，题材属痕迹，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Kazimir Malevich's Black Square (1915) renders the traces theme in oil painting, within the craft line of
+  Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 evidence:
   claim: 1915，Black Square，卡济米尔·马列维奇，特列季亚科夫画廊；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -114,10 +107,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《黑方块》（卡济米尔·马列维奇，1915）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Black Square (Kazimir Malevich, 1915) adds a Oil on linen canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on linen canvas sample to the 欧洲 sequence, dated 1915, for comparison with related works across periods.
+why_here_zh: 欧洲序列收下《黑方块》（卡济米尔·马列维奇，1915），看的是它以油画处理痕迹题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Black Square (Kazimir Malevich, 1915) is in the Europe sequence because it turns the traces theme into an oil
+  painting image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Black Square (Kazimir Malevich, 1915) is added to the Europe sequence for its oil painting treatment of the traces
+  theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +123,12 @@ image_bytes: 422109
 image_original_sha256: f859b88d988c89a74e98456e231affe498ae6938e34500ab600fd16fcfaf58ce
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《黑方块》（1915）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 一块黑，四个边，什么都没有。马列维奇把它挂在墙角，像一张圣像；他要的不是“画得像”，是“把世界减到零”。

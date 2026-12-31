@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Harry Caldecott - Royal Visit 1925 - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 考尔迪科特以厚涂油彩描绘1925年开普敦街道上的王室访问庆典：两侧楼房向街道深处退去，窗户与旗杆上挂满英国国旗和红白蓝节庆旗帜，街上挤满深色衣着的市民、车辆与阴影；前景右侧一座橙红色消防栓立在人行道上。画家用快速短笔和明亮蓝、白、红、黑色块捕捉人群、旗帜与晴空下的城市节奏。
-description_en: 'Caldecott''s thickly painted canvas records the 1925 royal visit celebrations in a Cape Town street:
-  buildings recede on both sides, windows and poles are hung with Union Jacks and red-white-blue bunting, while
-  crowds, vehicles and dark shadows fill the roadway beside an orange-red fire hydrant.'
+description_en: 'Caldecott''s thickly painted canvas records the 1925 royal visit celebrations in a Cape Town street: buildings
+  recede on both sides, windows and poles are hung with Union Jacks and red-white-blue bunting, while crowds, vehicles and
+  dark shadows fill the roadway beside an orange-red fire hydrant.'
 note: '考尔迪科特以厚涂油彩描绘1925年开普敦街道上的王室访问庆典：两侧楼房向街道深处退去，窗户与旗杆上挂满英国国旗和红白蓝节庆旗帜，街上挤满深色衣着的市民、车辆与阴影；前景右侧一座橙红色消防栓立在人行道上。画家用快速短笔和明亮蓝、白、红、黑色块捕捉人群、旗帜与晴空下的城市节奏。
 
 
@@ -79,12 +79,12 @@ note: '考尔迪科特以厚涂油彩描绘1925年开普敦街道上的王室访
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南非20世纪城市庆典与厚涂街景，补足南非绘画的现代主义笔法与公共生活样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入南非20世纪城市庆典与厚涂街景，补足南非绘画的现代主义笔法与公共生活样本。
-purpose_en: Adds a twentieth-century South African street celebration in thick impasto, expanding modernist brushwork
-  and public life in the archive.
+purpose_en: Adds a twentieth-century South African street celebration in thick impasto, expanding modernist brushwork and
+  public life in the archive.
 why_here_zh: 此前南非城市条目多为19世纪港湾、建筑与街景，缺少20世纪庆典人群与厚涂笔触；这件1925年画作把英国国旗、街道建筑、市民人群与年轻画家的现代笔法放在同一画面，补充南非城市画的现代主义维度与帝国庆典记忆。
-why_here_en: South African urban works in the archive were mostly nineteenth-century harbours, buildings and views;
-  this 1925 painting brings bunting, Union Jacks, crowds and bold impasto into the city record, adding a modernist
-  and imperial-memory dimension.
+why_here_en: South African urban works in the archive were mostly nineteenth-century harbours, buildings and views; this 1925
+  painting brings bunting, Union Jacks, crowds and bold impasto into the city record, adding a modernist and imperial-memory
+  dimension.
 story_routes:
 - city-architecture
 - body-fashion-gaze
@@ -129,15 +129,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: bwEoQ1ueyLtLRw at Google Cultural Institute  maximum zoom level
-  description: 'Caldecott''s thickly painted canvas records the 1925 royal visit celebrations in a Cape Town street:
-    buildings recede on both sides, windows and poles are hung with Union Jacks and red-white-blue bunting, while
-    crowds, vehicles and dark shadows fill the roadway beside an orange-red fire hydrant.'
+  description: 'Caldecott''s thickly painted canvas records the 1925 royal visit celebrations in a Cape Town street: buildings
+    recede on both sides, windows and poles are hung with Union Jacks and red-white-blue bunting, while crowds, vehicles and
+    dark shadows fill the roadway beside an orange-red fire hydrant.'
   date_original: '1925'
   source_ref: File:Harry Caldecott - Royal Visit 1925 - Google Art Project.jpg
   file_or_record: File:Harry Caldecott - Royal Visit 1925 - Google Art Project.jpg
 evidence:
-  claim: 'Royal Visit 1925 (1925), Harry Caldecott; Iziko South African National Gallery, Cape Town; source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'Royal Visit 1925 (1925), Harry Caldecott; Iziko South African National Gallery, Cape Town; source: Wikimedia Commons
+    file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Harry Caldecott - Royal Visit 1925 - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Harry_Caldecott_-_Royal_Visit_1925_-_Google_Art_Project.jpg
@@ -153,6 +153,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1925date QS:P571,+1925-00-00T00:00:00Z/9），记录年份 1925 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

@@ -93,17 +93,14 @@ note: '一幅约1865年的版画：《老妇肖像》。记录署名 Wilhelm Lei
 
 
   看这幅版画先找脸：老妇的皱纹如何用线与色调分层——莱布尔的版画不回避皮肤；再看头巾与衣领，那是身份的坐标。'
-description_zh: 本页是一件收录于跨地域图像序列的版画文献《老妇肖像》，作者或署名为Wilhelm Leibl，年代著录为1865。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An engraving from about 1865: Portrait of an Old Woman. Recorded signature: Wilhelm Leibl (William Leibl,
-  1844–1900) - German realist painter, famous for his portraits of farmers and citizens - now in the collection of the Los
-  Angeles County Museum of Art, print; the source site does not record the size and painting details, public domain, this
-  article is condensed into the text of the file card according to the field and subject matter.
-
-  Leibl painted peasants and citizens in the Munich area. The characters are frontal, thick, and flat in light. He was called
-  German realism by his contemporari'
-why_here_zh: 《老妇肖像》（Wilhelm Leibl，1865）为跨地域序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Portrait of an Old Woman (Wilhelm Leibl, 1865) adds a 版画 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Portrait of an old woman LACMA 83.1.13（Wilhelm Leibl，1865）以版画完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under the human world comes the print work Portrait of an Old Woman (Wilhelm Leibl, 1865) from a transregional
+  context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: 在跨地域序列中，Portrait of an old woman LACMA 83.1.13（Wilhelm Leibl，1865）被当作版画与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the transregional sequence, Portrait of an Old Woman (Wilhelm Leibl, 1865) is used as a print sample of the
+  faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -125,15 +122,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 版画 sample to the 跨地域 sequence, dated 1865, for comparison with related works across periods.
+purpose_en: Brings Portrait of an Old Woman (Wilhelm Leibl, 1865) into the transregional sequence as a print reference point
+  for the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件版画样本，年代著录为1865，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的版画：Portrait of an old woman LACMA 83.1.13（Wilhelm Leibl，1865），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)

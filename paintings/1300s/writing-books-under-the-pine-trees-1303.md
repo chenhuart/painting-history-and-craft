@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 王蒙出生于浙江省吴兴（今湖州）的一个显赫家族，是赵孟頫（1254–1322）的外孙。
-description_en: 'Color on paper, circa 1308–1385: figures and scenes from Matsushita''s book. Recorded and signed by Wang
-  Meng, the center of the painting is 39.8×56.9 cm, and the frame is 67.6×71.4 cm. It is now in the collection of the Cleveland
-  Museum of Art, acquired through the bequest of Mrs. A. Dean Perry, and is open under CC0.
-
-  The source notes point out the origin of the painter: Wang Meng was born into a prominent family in Wuxing, Zhejiang (now
-  Huzhou), and was the grandson of Zhao Mengfu (1254–1322). Zhao Mengfu was the hub of the Yuan Dynasty painting circle, advocating
-  that "painting should have a'
+description_zh: 《松下作书》（王蒙，c. 1308–85）是一件中国纸本设色作品，题材为山水。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Writing Books under the Pine Trees (Wang Meng, c. 1308–85) comes from China and is made in ink and colour
+  on paper. It belongs to the mountains and water theme under the cosmos; read with other entries for differences in composition,
+  light and material.
 note: '一幅约作于 1308–1385 年间的纸本设色：松下著书的人物场景。记录署名王蒙，画心 39.8×56.9 厘米，连同裱件 67.6×71.4 厘米，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以 CC0
   开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《松下作书》（王蒙，c. 1308–85）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Writing Books under the Pine Trees (Wang Meng, c. 1308–85) adds a Album leaf; ink and color on p sample to the
-  中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on paper sample to the 中国 sequence, dated c. 1308–85, for comparison with related
-  works across periods.
+why_here_zh: 王蒙的《松下作书》（c. 1308–85）出现在中国序列，凭的是纸本设色的质地与山水的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Writing Books under the Pine Trees was chosen to give the China sequence an ink and colour on paper work on the
+  mountains and water theme (Wang Meng, c. 1308–85); it reads well against entries from the same region and from other periods.
+purpose_en: Within the China sequence, Writing Books under the Pine Trees (Wang Meng, c. 1308–85) provides an ink and colour
+  on paper point of comparison on the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为c. 1308–85，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的纸本设色：《松下作书》（王蒙，c. 1308–85），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![松下作书，纸本设色，c. 1308–85](https://pre19century.chenhua.net/paintings/1300s/writing-books-under-the-pine-trees-1303-7bef3bd4.jpg)

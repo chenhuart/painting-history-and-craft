@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Saint Luke - Google Art Project (6896289).jpg；Public domain；数字复制件。
 description_zh: 福音书作者圣路加端坐的整页肖像：人物正面朝向观者，身着以深线勾勒的宽袍，一手持福音书，头部周围以光环与几何化背景衬托。画面以赭红、深褐、米白与蓝色平涂构成，形体比例和面部刻画保持埃塞俄比亚手抄本插图的传统程式。
-description_en: 'A full-page evangelist portrait of Saint Luke from the Ethiopian Gospel Book: the saint faces the
-  viewer in a broadly outlined robe, holding the Gospel book, framed by a halo and geometric ground in ochre, dark
-  brown, cream and blue.'
+description_en: 'A full-page evangelist portrait of Saint Luke from the Ethiopian Gospel Book: the saint faces the viewer
+  in a broadly outlined robe, holding the Gospel book, framed by a halo and geometric ground in ochre, dark brown, cream and
+  blue.'
 note: '福音书作者圣路加端坐的整页肖像：人物正面朝向观者，身着以深线勾勒的宽袍，一手持福音书，头部周围以光环与几何化背景衬托。画面以赭红、深褐、米白与蓝色平涂构成，形体比例和面部刻画保持埃塞俄比亚手抄本插图的传统程式。
 
 
@@ -79,11 +79,11 @@ note: '福音书作者圣路加端坐的整页肖像：人物正面朝向观者�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入埃塞俄比亚福音书作者肖像样本，补足手抄本内部作者图与圣像图的功能区分。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入埃塞俄比亚福音书作者肖像样本，补足手抄本内部作者图与圣像图的功能区分。
-purpose_en: Adds an Ethiopian evangelist portrait to show the functional difference between author images and devotional
-  icons within a Gospel Book.
+purpose_en: Adds an Ethiopian evangelist portrait to show the functional difference between author images and devotional icons
+  within a Gospel Book.
 why_here_zh: 同批已收《圣母圣子》与《起首装饰页》，但缺少福音书作者肖像这一独立图类；圣路加页把人物、持书姿态与抄本页码结合，让读者看到埃塞俄比亚手抄本如何用作者肖像开启书卷。
-why_here_en: The batch already has the Virgin and Child and the incipit page but lacked an evangelist author portrait;
-  Saint Luke shows how Ethiopian manuscripts open each Gospel with a book-bearing saint.
+why_here_en: The batch already has the Virgin and Child and the incipit page but lacked an evangelist author portrait; Saint
+  Luke shows how Ethiopian manuscripts open each Gospel with a book-bearing saint.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -127,15 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: rwEx5R8klHG-Iw at Google Cultural Institute  maximum zoom level
-  description: 'A full-page evangelist portrait of Saint Luke from the Ethiopian Gospel Book: the saint faces the
-    viewer in a broadly outlined robe, holding the Gospel book, framed by a halo and geometric ground in ochre,
-    dark brown, cream and blue.'
+  description: 'A full-page evangelist portrait of Saint Luke from the Ethiopian Gospel Book: the saint faces the viewer in
+    a broadly outlined robe, holding the Gospel book, framed by a halo and geometric ground in ochre, dark brown, cream and
+    blue.'
   date_original: c. 1504–1505
   source_ref: File:Saint Luke - Google Art Project (6896289).jpg
   file_or_record: File:Saint Luke - Google Art Project (6896289).jpg
 evidence:
-  claim: 'Saint Luke (Getty Ms. 102) (c. 1504–1505), Unknown Ethiopian illuminator; J. Paul Getty Museum, Los Angeles
-    (Ms. 102); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Saint Luke (Getty Ms. 102) (c. 1504–1505), Unknown Ethiopian illuminator; J. Paul Getty Museum, Los Angeles (Ms.
+    102); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Saint Luke - Google Art Project (6896289).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Saint_Luke_-_Google_Art_Project_(6896289).jpg
@@ -151,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 about 1504 - 1505（年 1504），与记录年份 1505 不一致，待核。
 ---
 
 ## 中文

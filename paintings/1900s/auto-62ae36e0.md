@@ -95,17 +95,14 @@ note: '海因里希·赫尔曼约 1900 年的水彩，原题 Cape Town from the 
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。'
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的水彩文献《从克洛夫街高处看开普敦》，作者或署名为Heinrich Hermann，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Heinrich Hermann''s circa 1900 watercolor, originally titled Cape Town from the Top of Kloof Street, belongs
-  to the colonial topographical watercolor tradition. It is currently unrecorded and the image is in the public domain.
-
-  Topographic watercolor was a common way of documenting colonial cities in Europe from the 18th to 19th centuries: the painter
-  stood at a high point in the city and painted the streets, harbors and distant mountains into an overhead view according
-  to their directions. The city under Table Mountain in Cape Town is a classic setting for this kind of subject, with Clover
-  Stre'
-why_here_zh: 《从克洛夫街高处看开普敦》（Heinrich Hermann，1900）为撒哈拉以南非洲序列提供一件水彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cape Town from the Top of Kloof Street (Heinrich Hermann, 1900) adds a 水彩 sample to the 撒哈拉以南非洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Heinrich Hermann - Cape Town from the Top of Kloof Street（Heinrich Hermann，1900）——撒哈拉以南非洲的水彩，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Cape Town from the Top of Kloof Street, made by Heinrich Hermann in 1900, is from sub-Saharan Africa, in watercolour,
+  on the landscape theme. It sits within the cosmos and the sub-Saharan Africa sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: 在撒哈拉以南非洲序列里，Heinrich Hermann - Cape Town from the Top of Kloof Street（Heinrich Hermann，1900）是水彩与风景题材的一件样本；与同地区及跨地域的作品对读，可看出撒哈拉以南非洲绘画在年代与媒介上的延续。
+why_here_en: In the sub-Saharan Africa sequence, Cape Town from the Top of Kloof Street (Heinrich Hermann, 1900) is used as
+  a watercolour sample of the landscape theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in painting tradition visible.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -127,15 +124,18 @@ related:
 - curated-ssa-1248-icon-triptych-ewostatewos-and-ei-a2ff98
 - walters-ethiopian-diptych-st-george-1420
 - curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265
-purpose_en: Adds a 水彩 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the sub-Saharan Africa sequence, Cape Town from the Top of Kloof Street (Heinrich Hermann, 1900) serves as
+  a watercolour example of landscape imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件水彩样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 撒哈拉以南非洲序列的水彩一栏里添上Heinrich Hermann - Cape Town from the Top of Kloof Street（Heinrich Hermann，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Heinrich Hermann - Cape Town from the Top of Kloof Street](https://paint20c.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg)

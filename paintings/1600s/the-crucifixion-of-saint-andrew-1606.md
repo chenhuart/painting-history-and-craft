@@ -80,14 +80,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 公元一世纪，圣安德烈传播基督教至希腊的努力遭到了当地当局的敌视。
-description_en: 'A large early Baroque oil painting: "The Crucifixion of Saint Andrew", with a center of 202.5 x 152.7 cm
-  and a frame of 233.5 x 184 cm. Record signed Caravaggio, dated 1606-1607, now in the collection of the Cleveland Museum
-  of Art, acquired through the Leonard C. Hanna Jr. Fund, and open under CC0.
-
-  The source account explains the origin of the subject: in the first century AD, St. Andrew''s efforts to spread Christianity
-  in Greece aroused the hostility of the local authorities, and he was eventually crucified upside down as a martyrdom - a
-  gesture that is traditionally seen as his belief that'
+description_zh: 《圣安德烈的钉十字架》（Caravaggio，1606–7）是一件欧洲油画作品，题材为信仰。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Crucifixion of Saint Andrew (Caravaggio, 1606–7) is a work from Europe in oil painting on the faith theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 note: '一幅巴洛克早期的巨幅油画：《圣安德烈的钉十字架》，画心二〇二.五×一五二.七厘米，装框后二三三点.五×一八四厘米。记录署名卡拉瓦乔（Caravaggio），年代标为 1606 至 1607 年，现藏克利夫兰艺术博物馆，经 Leonard
   C. Hanna Jr. 基金购置，以 CC0 开放。
 
@@ -151,18 +146,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣安德烈的钉十字架》（Caravaggio，1606–7）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Crucifixion of Saint Andrew (Caravaggio, 1606–7) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1606–7, for comparison with related works across periods.
+why_here_zh: 《圣安德烈的钉十字架》（Caravaggio，1606–7）被收进欧洲序列，看重的是它的油画质地与信仰题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Caravaggio's The Crucifixion of Saint Andrew (1606–7) appears in the Europe sequence for the texture of its oil
+  painting and its handling of the faith theme; placed with works from other periods, lines of continuity and break become
+  clearer.
+purpose_en: Adds an oil painting work to the Europe sequence — The Crucifixion of Saint Andrew (Caravaggio, 1606–7) — for
+  comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1606–7，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《圣安德烈的钉十字架》为欧洲序列的油画注脚：Caravaggio，1606–7，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣安德烈的钉十字架，油画，1606–7](https://pre19century.chenhua.net/paintings/1600s/the-crucifixion-of-saint-andrew-1606-a399d1de.jpg)

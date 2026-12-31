@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《圣母子与天使》，16世纪初。霍尔登圆形画大师（意大利）。
-description_en: 'An oil painting on wood from the early 16th century: "The Virgin and Child with Angels". The center of the
-  painting is 86 × 83.5 cm (including the frame 115 × 115 cm). It is recorded as "Master of the Holden Tondo" (Italy). It
-  is now in the Cleveland Museum of Art. It is collected by the Holden Collection and is open to CC0. The source site does
-  not provide a description of the scene, so here is a traditional summary of the subject matter.
-
-  The "master" in the record is an anonymous naming method used by art history to name unknown painters: they are named after
-  their representative works rathe'
+description_zh: 欧洲的信仰题材作品《圣母子与天使》（Master of the Holden Tondo，early 1500s）以木板油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及木板油画特有的质感与痕迹。
+description_en: Virgin and Child with Angels (Master of the Holden Tondo, early 1500s) is a work from Europe in oil on panel
+  on the faith theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
 note: '一幅十六世纪初的木板油画：《圣母子与天使》。画心 86×83.5 厘米（含框 115×115 厘米），记录归于「霍尔登圆形画大师」（Master of the Holden Tondo，意大利），现藏克利夫兰艺术博物馆，经 Holden
   收藏入藏，CC0 开放。源站未提供画面描述，此处按题材传统概述。
 
@@ -148,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母子与天使》（Master of the Holden Tondo，early 1500s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Virgin and Child with Angels (Master of the Holden Tondo, early 1500s) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated early 1500s, for comparison with related works across periods.
+why_here_zh: 在欧洲的信仰题材条目之间，《圣母子与天使》（Master of the Holden Tondo，early 1500s）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Virgin and Child with Angels (Master of the Holden Tondo, early 1500s) joins the Europe sequence because it
+  pairs oil on panel with the faith theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds Master of the Holden Tondo's Virgin and Child with Angels (early 1500s) to the Europe sequence as a further
+  oil on panel sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为early 1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《圣母子与天使》（Master of the Holden Tondo，early 1500s）在欧洲序列中占一个木板油画的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母子与天使，木板油画，early 1500s](https://pre19century.chenhua.net/paintings/1500s/virgin-and-child-with-angels-1500-ce7fd60f.jpg)

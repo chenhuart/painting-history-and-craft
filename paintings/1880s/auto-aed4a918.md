@@ -92,17 +92,14 @@ note: '一幅约1887年的油画：《黑海海岸的沉船》。记录署名 Iv
 
 
   看这幅画先找水面上的光：他的海面光来自天与水的反射，沉船被光托出；再看沉船的位置——它在浪里还是岸边，决定叙事的走向是正在沉还是已沉；光的落处与船的位置一道看下去，沉船的悲剧就被安排在浪与岸之间。'
-description_zh: 本页是一件收录于跨地域图像序列的油画文献《黑海海岸沉船》，作者或署名为Ivan Aivazovsky，年代著录为1887。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from about 1887: "Shipwreck on the Black Sea Coast". Record signature: Ivan Aivazovsky (1817–1900)
-  - Russian-Armenian seascape painter. He produced more than 6,000 seascapes and oil paintings in his lifetime. The size and
-  current collection are not recorded in the source site. They are in the public domain. This article is condensed into the
-  text of the file card according to the general rules of field and subject matter.
-
-  In his later years, Aivazovsky continued to deal with maritime themes repeatedly on the coast of the Black Sea: shipwrecks
-  were the core motif of romantic sea'
-why_here_zh: 《黑海海岸沉船》（Ivan Aivazovsky，1887）为跨地域序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shipwreck off the Black Sea Coast (Ivan Aivazovsky, 1887) adds a 油画 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Ivan Aivazovsky的Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast（1887）以油画呈现灾变题材，属于跨地域的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Shipwreck off the Black Sea Coast (Ivan Aivazovsky, 1887) is executed in oil painting and belongs to the
+  disasters theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: 给跨地域序列添上Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast（Ivan Aivazovsky，1887），理由与油画和灾变有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the transregional sequence, Shipwreck off the Black Sea Coast (Ivan Aivazovsky, 1887) serves as an example
+  of oil painting and disasters imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -124,15 +121,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画 sample to the 跨地域 sequence, dated 1887, for comparison with related works across periods.
+purpose_en: Shipwreck off the Black Sea Coast (Ivan Aivazovsky, 1887) takes an oil painting spot in the transregional sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件油画样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域灾变线索里加入Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast（Ivan Aivazovsky，1887），作为油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast](https://paint19c.chenhua.net/paintings/1880s/auto-aed4a918-6ade0e9d.jpg)

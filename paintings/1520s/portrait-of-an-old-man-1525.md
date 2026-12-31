@@ -79,14 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 坎皮是北意大利著名画家家族的一员，他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。
-description_en: 'An oil on wood panel from the mid-fifteenth century: Portrait of an Old Man. Center 92.4 × 63.5 cm (frame
-  120.7 × 91.4 cm), signed Giulio Campi, now in the collection of the Cleveland Museum of Art, acquired through the Holden
-  Collection, open to CC0. The record year field is marked mid-1500s, which coexists with the year description 1525. The source
-  note shall prevail here.
-
-  Source Note: Campi is a member of a famous family of painters in Northern Italy - the Campi family in Cremona has been engaged
-  in painting for several generations; the faces of his portrait subjects are not perfect and are'
+description_zh: 《老人肖像》（Giulio Campi，mid-1500s）出自Giulio Campi之手，欧洲，木板油画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Portrait of an Old Man (Giulio Campi, mid-1500s) comes from Europe and is made in oil on panel. It belongs
+  to the faces theme under the human world; read with other entries for differences in composition, light and material.
 note: '一幅十五世纪中叶的木板油画：《老人肖像》。画心 92.4×63.5 厘米（含框 120.7×91.4 厘米），记录署名朱利奥·坎皮（Giulio Campi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。记录年代字段标
   mid-1500s，与 year 著录 1525 并存，此处以源注为准。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《老人肖像》（Giulio Campi，mid-1500s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of an Old Man (Giulio Campi, mid-1500s) adds a oil on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated mid-1500s, for comparison with related works across periods.
+why_here_zh: 欧洲序列收下《老人肖像》（Giulio Campi，mid-1500s），看的是它以木板油画处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Giulio Campi's Portrait of an Old Man (mid-1500s) appears in the Europe sequence for the texture of its oil on
+  panel and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Brings Portrait of an Old Man (Giulio Campi, mid-1500s) into the Europe sequence as an oil on panel reference
+  point for the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为mid-1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的木板油画：《老人肖像》（Giulio Campi，mid-1500s），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![老人肖像，木板油画，mid-1500s](https://pre19century.chenhua.net/paintings/1520s/portrait-of-an-old-man-1525-21888776.jpg)

@@ -94,17 +94,12 @@ note: '一幅 1565 年的木板油画：《雪中猎人》，117×162 厘米。�
 
 
   看这幅画先找画面下缘：猎人、猎犬与冰面的走向构成视线的路；再退一步看远山与天空——冬的冷与静，是整幅画的底色。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《雪中猎人》，作者或署名为老彼得·勃鲁盖尔，年代著录为1565。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil on wood panel from 1565: Hunters in the Snow, 117 x 162 cm. Recorded and signed by Pieter Bruegel
-  the Elder; now in the Kunsthistorisches Museum, Vienna, open to the public domain. The source site does not provide a description
-  of the scene. Here is an overview based on the subject matter tradition and Bruegel''s recognized style.
-
-  "Hunter in the Snow" is usually regarded as the winter painting in the "Four Seasons" series: the hunter returns with his
-  hounds and falcon, with the frozen lake and village in the distance, and farming stopped in the snow. Bruegel put the characters
-  into the w'
-why_here_zh: 《雪中猎人》（老彼得·勃鲁盖尔，1565）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Hunters in the Snow (Winter) (老彼得·勃鲁盖尔, 1565) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《雪中猎人》（老彼得·勃鲁盖尔，1565）是欧洲的一件油画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: the maker's Hunters in the Snow (Winter) (1565) renders the landscape theme in oil painting, within the cosmos
+  line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 选入《雪中猎人》，是为了给欧洲序列的风景题材补一件油画（老彼得·勃鲁盖尔，1565）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: the maker's Hunters in the Snow (Winter) (1565) appears in the Europe sequence for the texture of its oil painting
+  and its handling of the landscape theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1565, for comparison with related works across periods.
+purpose_en: Adds the maker's Hunters in the Snow (Winter) (1565) to the Europe sequence as a further oil painting sample to
+  read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1565，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件油画样本：《雪中猎人》，1565，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《雪中猎人》](https://pre19century.chenhua.net/paintings/1560s/bruegel-hunters-in-snow-1565-43b07116.jpg)

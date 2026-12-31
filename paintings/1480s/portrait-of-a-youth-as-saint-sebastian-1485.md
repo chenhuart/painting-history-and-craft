@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 塞巴斯蒂安是古罗马皇帝戴克里先的侍卫，因信仰基督教而被射箭，最终被淹死。
-description_en: 'An oil painting on wood from the late 15th century: a young man painted in the image of Saint Sebastian -
-  this saint was a bodyguard of the ancient Roman emperor Diocletian. He was shot to death by random arrows and eventually
-  drowned because of his Christian faith. Center 30.5 × 24 cm (including frame 47.5 × 41 cm), signed Marco d''Oggiono, now
-  in the collection of the Cleveland Museum of Art, acquired by the Severance Fund, open to CC0.
-
-  "Painting portraits of young people in the name of saints" was a common practice in the Renaissance: patrons put themselves
-  or their relatives into images of'
+description_zh: 欧洲的信仰主题下收有信仰题材的木板油画作品《圣塞巴斯蒂安青年肖像》（Marco d'Oggiono，late 1480s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: An oil on panel work from Europe, Portrait of a Youth as Saint Sebastian (Marco d'Oggiono, late 1480s) presents
+  the faith theme under faith. Find where the eye settles first, then see how the oil on panel surface changes the pace of
+  looking.
 note: '一幅十五世纪末的木板油画：一位青年以圣塞巴斯蒂安的形象入画——这位圣人是古罗马皇帝戴克里先的侍卫，因信仰基督教而被乱箭射死，最终淹死。画心 30.5×24 厘米（含框 47.5×41 厘米），记录署名 Marco d＇Oggiono，现藏克利夫兰艺术博物馆，经
   Severance 基金入藏，CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣塞巴斯蒂安青年肖像》（Marco d'Oggiono，late 1480s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Youth as Saint Sebastian (Marco d'Oggiono, late 1480s) adds a oil on wood, transferred to pr sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood, transferred to pressed wood sample to the 欧洲 sequence, dated late 1480s, for comparison with
-  related works across periods.
+why_here_zh: 在欧洲的信仰题材条目之间，《圣塞巴斯蒂安青年肖像》（Marco d'Oggiono，late 1480s）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Portrait of a Youth as Saint Sebastian (Marco d''Oggiono, late 1480s) joins the Europe sequence because it pairs
+  oil on panel with the faith theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds an oil on panel work to the Europe sequence — Portrait of a Youth as Saint Sebastian (Marco d'Oggiono, late
+  1480s) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为late 1480s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: late 1480s的欧洲木板油画参照：《圣塞巴斯蒂安青年肖像》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣塞巴斯蒂安青年肖像，木板油画，late 1480s](https://pre19century.chenhua.net/paintings/1480s/portrait-of-a-youth-as-saint-sebastian-1485-36cd8a05.jpg)

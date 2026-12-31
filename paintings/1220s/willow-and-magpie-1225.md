@@ -79,14 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《柳荫下喜鹊》的创作灵感源于一种思维方式，它将对鸟类（尤其是喜鹊）的细致观察与使用
-description_en: 'A hanging scroll made in ink on paper around the middle of the 13th century: "Willow Tree and Magpie" ("Magpie
-  in the Willow Shade") - the willow tree hangs low and the magpie perches on the branch. The heart of the painting is 60.4
-  x 30.9 cm and 137.2 x 48.3 cm after mounting. The record is signed by Fachang (Muxi) - a Zen monk painter in the late Southern
-  Song Dynasty, famous for his ink paintings of flowers and birds. Currently in the collection of the Cleveland Museum of
-  Art, acquired through the John L. Severance Foundation, and released under CC0.
-
-  The source notes the method of this pain'
+description_zh: 《柳树与喜鹊》（法常 牧谿，mid-1200s）是一件中国纸本水墨作品，题材为馆藏。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Willow and Magpie (Fachang Muqi, mid-1200s) sits under all things: China, ink on paper, museum collections
+  theme. It can be set against works on the museum collections theme from other periods to see how a different ink on paper
+  treats the same subject.'
 note: '一幅约作于十三世纪中叶的纸本水墨挂轴：《柳树与喜鹊》（《柳荫下喜鹊》）——柳条低垂，喜鹊栖于枝上。画心60.4×30.9厘米，装裱后137.2×48.3厘米。记录署名法常（牧谿）——南宋末禅僧画家，水墨花鸟名世。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -140,19 +136,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《柳树与喜鹊》（法常 牧谿，mid-1200s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Willow and Magpie (Fachang Muqi, mid-1200s) adds a hanging scroll; ink on paper sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 中国 sequence, dated mid-1200s, for comparison with related works
+why_here_zh: 在中国序列里，《柳树与喜鹊》（法常 牧谿，mid-1200s）是纸本水墨与馆藏题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Willow and Magpie (Fachang Muqi, mid-1200s) its place in the China sequence: its ink on paper
+  medium and its comparability on the museum collections theme; set with works from elsewhere, painting traditions can be
+  seen in flux.'
+purpose_en: Adds Willow and Magpie (Fachang Muqi, mid-1200s) to the China sequence as an ink on paper sample for comparison
   across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为mid-1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在中国馆藏线索里加入《柳树与喜鹊》（法常 牧谿，mid-1200s），作为纸本水墨的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![柳树与喜鹊，纸本水墨，mid-1200s](https://pre19century.chenhua.net/paintings/1220s/willow-and-magpie-1225-c718b578.jpg)

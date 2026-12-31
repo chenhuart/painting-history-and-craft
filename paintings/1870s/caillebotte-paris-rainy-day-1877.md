@@ -56,14 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 卡耶博特 1877 年的油画，212.2 × 276.2 厘米，芝加哥艺术博物馆藏。石板路面泛着湿光，行人撑伞从画面右侧走向左侧；前景一对男女被画框切掉半个身子，背景的六条街在都柏林广场交汇。
-description_en: 'The rain has just stopped, or is about to start. The pavement is like a piece of freshly polished glass,
-  and people are walking on top of their own reflections; the clearest thing in the picture is the stone, and the least clear
-  is the person''s face.
-
-  An 1877 oil painting: "Paris Streets; Rainy Day". Source station description: The stone pavement is glowing with wet light,
-  and pedestrians holding umbrellas are walking from the right to the left of the picture; a man and a woman in the foreground
-  are cut in half by the frame, and six streets in the background intersect in the Circus de Paris. Th'
+description_zh: 《巴黎街道；雨天》由居斯塔夫·卡耶博特作于1877，欧洲，油画，街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Paris Street; Rainy Day, made by Gustave Caillebotte in 1877, is from Europe, in oil painting, on the streets
+  theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 evidence:
   claim: 1877，Paris Street; Rainy Day，居斯塔夫·卡耶博特，芝加哥艺术博物馆；馆藏 API 与共享资源文件页核对。
   basis: 馆藏 API（题名、年代、尺寸、馆藏号）与共享资源文件页（许可、图像）
@@ -110,10 +106,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《巴黎街道；雨天》（居斯塔夫·卡耶博特，1877）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Paris Street; Rainy Day (Gustave Caillebotte, 1877) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《巴黎街道；雨天》（居斯塔夫·卡耶博特，1877），理由与油画和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Paris Street; Rainy Day was chosen to give the Europe sequence an oil painting work on the streets theme (Gustave
+  Caillebotte, 1877); it reads well against entries from the same region and from other periods.
+purpose_en: Paris Street; Rainy Day (Gustave Caillebotte, 1877) fills an oil painting place in the Europe sequence, allowing
+  comparison of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +122,12 @@ image_bytes: 328244
 image_original_sha256: 8c4a03247198231f018147f655f57ea59d7e80b3b54f0f4786d504150289aeb0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件油画样本：《巴黎街道；雨天》，1877，可与同地区及跨时段的街巷题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 雨刚停，或者正要下。路面像一块刚擦过的玻璃，人走在自己倒影的上方；画面最清楚的是石头，最不清楚的是人的脸。

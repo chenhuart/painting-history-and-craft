@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 狡诈的女仆向登基的国王申诉，诬告年轻的王子侵犯了她。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 16.4 x 11.1 cm - one of the larger
-  of its kind in the series, full page 20 x 14.4 cm. Recorded attribution to Ghulam Ali, one of the painters of the "Parrot
-  Tale" album; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: The cunning maid complained to the enthroned king, falsely accusing the young prince of violating her. This
-  page belongs to Night Eight - the Prince''s ordeal continues as he is ordered to be executed for the fifth time. The repetition
-  of the'
+description_zh: 《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》（Ghulam 'Ali，c. 1560）是一件南亚蛋彩作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales
+  of a Parrot): Eighth Night (Ghulam ''Ali, c. 1560) is a tempera work from South Asia, belonging to the faces theme under
+  the human world. Look first at how the subject is arranged and how the surface of the tempera is handled; title, maker and
+  date follow the source record.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 16.4×11.1 厘米——本系列同类中偏大的一幅，整页 20×14.4 厘米。记录署名 Ghulam Ali——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经
   Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
@@ -146,19 +143,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》（Ghulam 'Ali，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The prince’s ordeal continues, he is ordered away to be executed for t (Ghulam 'Ali, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 给南亚序列添上《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》（Ghulam 'Ali，c. 1560），理由与蛋彩和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama
+  (Tales of a Parrot): Eighth Night (Ghulam ''Ali, c. 1560) to the South Asia sequence has to do with tempera and faces: it
+  gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: 'A tempera entry for the South Asia sequence: The prince’s ordeal continues, he is ordered away to be executed
+  for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night (Ghulam ''Ali, c. 1560), set beside works of the
+  same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》为南亚序列的蛋彩注脚：Ghulam 'Ali，c. 1560，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-prince-s-ordeal-continues-he-is-ordered-away-to-be-execute-1555-6555bcc4.jpg)

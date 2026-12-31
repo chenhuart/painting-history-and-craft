@@ -109,18 +109,12 @@ note: '丰斯·海恩斯布鲁克 2003 年的纸本水粉，36.4 × 29.5 厘米�
 
 
   把颜色压进一个像窗框的缺口：抽象画仍然在处理“看出去”和“被围住”的空间。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克对“框”这一绘画最古老概念的当代回应。36.4 × 29.5 厘米的小幅让“框”的缺口显得更近，像一扇被推到眼前的窗。'
-description_zh: 本页是一件收录于欧洲图像序列的纸本水粉文献《Frame（框）》，作者或署名为丰斯·海恩斯布鲁克，年代著录为2003。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gouache on paper 2003. Black, grey, green and yellow are organized into a slanted frame. The picture neither
-  points to the specific scenery nor is it completely divorced from the landscape.
-
-  In the "Open License" clue of "Materials and Techniques", color is pressed into a gap like a window frame: abstract painting
-  is still dealing with "seeing out" and "enclosed" space.
-
-  Fons Hainsbrouck’s 2003 gouache on paper, 36.4 × 29.5 cm, titled Frame, self-published by the artist and open under CC0.
-  Black, grey, green and yellow are organized into a slanted frame. The picture neither points to the specifi'
-why_here_zh: 《Frame（框）》（丰斯·海恩斯布鲁克，2003）为欧洲序列提供一件纸本水粉样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Frame (Fons Heijnsbroek, 2003) adds a gouache on paper sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《Frame（框）》（丰斯·海恩斯布鲁克，2003）以纸本水粉完成，属于欧洲的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Europe work Frame (Fons Heijnsbroek, 2003) is made in gouache on paper. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the gouache on paper.
+why_here_zh: 《Frame（框）》归入欧洲序列，着眼点在纸本水粉与痕迹两个面向：2003的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Frame (Fons Heijnsbroek, 2003) joins the Europe sequence because it pairs gouache on paper with the traces theme:
+  it can be read against entries from other periods and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -142,15 +136,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a gouache on paper sample to the 欧洲 sequence, dated 2003, for comparison with related works across periods.
+purpose_en: Adds Frame (Fons Heijnsbroek, 2003) to the Europe sequence as a gouache on paper sample for comparison across
+  periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纸本水粉样本，年代著录为2003，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纸本水粉：《Frame（框）》（丰斯·海恩斯布鲁克，2003），可与痕迹题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

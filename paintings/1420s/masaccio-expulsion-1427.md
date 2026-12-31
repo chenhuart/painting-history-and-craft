@@ -94,17 +94,13 @@ note: '一幅 1425–1427 年的湿壁画：《逐出伊甸园》——亚当与
 
 
   看这幅画先找身体的重量：马萨乔的人物脚踩实地、肌肉隆起——与中世纪的扁平图像相比，这是「人」重新获得体积的一刻。湿壁画的哑光表面也让这种重量感更加沉着。'
-description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《逐出伊甸园》，作者或署名为马萨乔，年代著录为1425–1427。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A fresco from 1425–1427: The Expulsion from the Garden of Eden – scene of Adam and Eve being expelled from
-  Paradise by angels. 208 x 88 cm, signed Masaccio, now in the Brancacci Chapel, Florence, public domain.
-
-  The series of murals in the Brancacci Chapel, completed by Masaccio and Masolina, was the first scene of the revolution
-  in early Renaissance painting. "Expulsion from the Garden of Eden" is usually painted as a triptych in the iconographic
-  tradition: in the center are angels and Adam and Eve being pushed out of the paradise, and on both sides are scenes of labor
-  and death - Eve''s painfu'
-why_here_zh: 《逐出伊甸园》（马萨乔，1425–1427）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Expulsion from the Garden of Eden (马萨乔, 1425–1427) adds a 湿壁画 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《逐出伊甸园》（马萨乔，1425–1427）是欧洲的一件湿壁画作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理湿壁画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: the maker's The Expulsion from the Garden of Eden (1425–1427) renders the faces theme in fresco, within the
+  human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 《逐出伊甸园》归入欧洲序列，着眼点在湿壁画与面孔两个面向：1425–1427的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, The Expulsion from the Garden of Eden (the maker, 1425–1427) is used as a fresco sample
+  of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 1425–1427, for comparison with related works across periods.
+purpose_en: Adds a fresco work to the Europe sequence — The Expulsion from the Garden of Eden (the maker, 1425–1427) — for
+  comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1425–1427，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1425–1427的欧洲湿壁画参照：《逐出伊甸园》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《逐出伊甸园》](https://pre19century.chenhua.net/paintings/1420s/masaccio-expulsion-1427-52f9e37c.jpg)

@@ -114,21 +114,14 @@ note: '塔罗奇《天球》系列把古典天文学的七颗行星人格化；�
   看这枚牌先找光：太阳牌的构图中心永远是「放射」——光线从中心向外，把观者的视线也拉向中心。铜版画里，放射线以排线的方向实现，看线条的角度就是看光的形状。
 
   补充：牌面以铜版排线刻出太阳神与四马战车，放射线的方向是画面最显眼的结构；观看时先找太阳轮，再看战车的朝向。'
-description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《索尔（太阳），天球系列第44号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Talocci''s "Celestial Sphere" series personifies the seven planets of classical astronomy; the sun rides
-  on a four-horse chariot across the imaginary landscape.
-
-  In the "space" clue of "landscape and nature", the sun is personified as a driving god, and the celestial sphere becomes
-  a readable image.
-
-  A pre-1467 etching: Thor (Sun), Celestial Sphere Series No. 44. Record Signed E Series Talocchi Master, now in the collection
-  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
-  museum''s collection.
-
-  Sol is the sun god, corresponding'
-why_here_zh: 《索尔（太阳），天球系列第44号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) (Master of the E-Series Tarocchi, before
-  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: E 系列塔罗奇大师的《索尔（太阳），天球系列第44号》（before 1467）以铜版画呈现远方题材，属于欧洲的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) (Master of the E-Series Tarocchi, before
+  1467) sits under the cosmos: Europe, copperplate engraving, distance theme. It can be set against works on the distance
+  theme from other periods to see how a different copperplate engraving treats the same subject.'
+why_here_zh: 在欧洲序列中，《索尔（太阳），天球系列第44号》（E 系列塔罗奇大师，before 1467）被当作铜版画与远方题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Adding Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) (Master of the E-Series Tarocchi,
+  before 1467) to the Europe sequence has to do with copperplate engraving and distance: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -150,15 +143,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+purpose_en: 'In the Europe sequence, Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) (Master of the E-Series
+  Tarocchi, before 1467) serves as a copperplate engraving example of distance imagery.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《索尔（太阳），天球系列第44号》——欧洲序列中的铜版画条目（before 1467），供与同地区及跨区域的远方题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 塔罗奇《天球》系列把古典天文学的七颗行星人格化；太阳乘四马战车，越过想象的地景。
 

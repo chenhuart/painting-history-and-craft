@@ -63,11 +63,11 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Raden Saleh - Kämpfende Tiger über der Leiche eines Javaners 1870 - Belvedere Wien
-  Inv.Nr. 7899.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Raden Saleh - Kämpfende Tiger über der Leiche eines Javaners 1870 - Belvedere Wien Inv.Nr.
+  7899.jpg；Public domain；数字复制件。
 description_zh: 拉登·萨利赫1870年画于欧洲的《与爪哇人尸体搏斗的老虎》：一只条纹斑斓的猛虎俯身掀动倒卧的爪哇人，荒草与暗色背景包围着搏斗瞬间；画家以近乎动物画解剖的精确度处理虎身肌肉与毛发。
-description_en: Painted in Europe in 1870, Raden Saleh's canvas shows a striped tiger rearing over the body of a
-  Javanese man amid dark vegetation, rendered with the anatomical precision of animal painting.
+description_en: Painted in Europe in 1870, Raden Saleh's canvas shows a striped tiger rearing over the body of a Javanese
+  man amid dark vegetation, rendered with the anatomical precision of animal painting.
 note: '拉登·萨利赫1870年画于欧洲的《与爪哇人尸体搏斗的老虎》：一只条纹斑斓的猛虎俯身掀动倒卧的爪哇人，荒草与暗色背景包围着搏斗瞬间；画家以近乎动物画解剖的精确度处理虎身肌肉与毛发。
 
 
@@ -82,9 +82,8 @@ purpose_zh: 补入东南亚本地画家进入欧洲艺术体制的核心样本�
 purpose_en: Adds a Southeast Asian painter working inside European art institutions, correcting the earlier European-observer
   bias in the region's records.
 why_here_zh: 此前东南亚绘画条目多由欧洲旅行者或匿名抄本构成，拉登·萨利赫则是一位真正进入欧洲宫廷学院的爪哇画家；这件1870年美景宫藏画既补上“本地画家如何回应东方主义”的核心问题，也为反凝视路线提供强锚点。
-why_here_en: Earlier Southeast Asian entries were largely European travel views or anonymous manuscripts; Raden
-  Saleh, a Javanese painter inside European court academies, anchors the question of how a local painter answers
-  orientalism.
+why_here_en: Earlier Southeast Asian entries were largely European travel views or anonymous manuscripts; Raden Saleh, a Javanese
+  painter inside European court academies, anchors the question of how a local painter answers orientalism.
 story_routes:
 - orientalism-countergaze
 - nature
@@ -129,15 +128,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://sammlung.belvedere.at/objects/7687/kampfende-tiger-uber-der-leiche-eines-javaners
-  description: Painted in Europe in 1870, Raden Saleh's canvas shows a striped tiger rearing over the body of a
-    Javanese man amid dark vegetation, rendered with the anatomical precision of animal painting.
+  description: Painted in Europe in 1870, Raden Saleh's canvas shows a striped tiger rearing over the body of a Javanese man
+    amid dark vegetation, rendered with the anatomical precision of animal painting.
   date_original: '1870'
   source_ref: File:Raden Saleh - Kämpfende Tiger über der Leiche eines Javaners 1870 - Belvedere Wien Inv.Nr. 7899.jpg
-  file_or_record: File:Raden Saleh - Kämpfende Tiger über der Leiche eines Javaners 1870 - Belvedere Wien Inv.Nr.
-    7899.jpg
+  file_or_record: File:Raden Saleh - Kämpfende Tiger über der Leiche eines Javaners 1870 - Belvedere Wien Inv.Nr. 7899.jpg
 evidence:
-  claim: 'Fighting Tiger over the Body of a Javanese (1870), Raden Saleh; Belvedere, Vienna (Inv. Nr. 7899); source:
-    Wikimedia Commons file page and license metadata.'
+  claim: 'Fighting Tiger over the Body of a Javanese (1870), Raden Saleh; Belvedere, Vienna (Inv. Nr. 7899); source: Wikimedia
+    Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Raden Saleh - Kämpfende Tiger über der Leiche eines Javaners 1870 - Belvedere Wien Inv.Nr. 7899.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_K%C3%A4mpfende_Tiger_%C3%BCber_der_Leiche_eines_Javaners_1870_-_Belvedere_Wien_Inv.Nr._7899.jpg
@@ -153,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1870 一致。
 ---
 
 ## 中文

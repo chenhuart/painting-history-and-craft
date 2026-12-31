@@ -67,20 +67,21 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin
   S 1341 S 1344 p04.jpg；CC0；数字复制件。
-description_zh: 约1390年前后，佚名以灰泥壁画完成了《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin
-  》，这件作品被归入西亚·北非的西亚·北非传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: 'Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin  by Anonymous (c.
-  1390) is a Stucco wall painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and
-  North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-note: 约1390年前后，佚名以灰泥壁画完成了《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin 》，这件作品被归入西亚·北非的西亚·北非传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为西亚·北非序列补充一件灰泥壁画样本，扩展该地区在1390年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Stucco wall painting sample to the West Asia and North Africa sequence, broadening the region's visual
-  record around 1390 and supporting comparison with related works.
-why_here_zh: 《Fragments of a wall painting from a tomb chapel Clay, stucco》（佚名，约1390年）纳入西亚·北非图像序列，作为灰泥壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
+description_zh: 佚名的《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344
+  p04》（1390）以灰泥壁画呈现信仰题材，属于西亚·北非的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04
+  (佚名 / Unknown, 1390) is executed in wall painting on plaster and belongs to the faith theme of West Asia and North Africa.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+note: 佚名的《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04》（1390）以灰泥壁画呈现信仰题材，属于西亚·北非的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+purpose_zh: 《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04》——西亚·北非序列中的灰泥壁画条目（1390），供与同地区及跨区域的信仰题材作品对读。
+purpose_en: Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04 (佚名
+  / Unknown, 1390) joins the West Asia and North Africa sequence as a wall painting on plaster point of reference on the faith
+  theme.
+why_here_zh: 《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04》（佚名，1390）之所以在西亚·北非序列里，是因为它把信仰题材做成了灰泥壁画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
 why_here_en: In the West Asia and North Africa sequence, Fragments of a wall painting from a tomb chapel Clay, stucco, paint
-  - Museo Egiz (Anonymous, 1390) serves as a Stucco wall painting example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+  - Museo Egizio, Turin S 1341 S 1344 p04 (佚名 / Unknown, 1390) serves as an example of wall painting on plaster and faith
+  imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -161,26 +162,32 @@ commons_verification:
   object_name: 'Fragments of a wall painting from a tomb chapel title QS:P1476,en:"Fragments of a wall painting from a tomb
     chapel " label QS:Len,"Fragments of a wall painting '
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1390 and 1353 BCdate QS:P,-1350-00-00T00:00:00Z/7,P1319,-1390-00-00T00:0），记录年份
+  1390 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04》](https://pre19century.chenhua.net/paintings/1390s/curated-wana-1390-fragments-of-a-wall-painting-fro-1891bd-ba093ed8.jpg)
 
-约1390年前后，佚名以灰泥壁画完成了《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin 》，这件作品被归入西亚·北非的西亚·北非传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+佚名的《Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04》（1390）以灰泥壁画呈现信仰题材，属于西亚·北非的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。灰泥壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的灰泥壁画样本，用于扩展该地区在1390年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04](https://pre19century.chenhua.net/paintings/1390s/curated-wana-1390-fragments-of-a-wall-painting-fro-1891bd-ba093ed8.jpg)
 
-Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin  by Anonymous (c. 1390) is a Stucco wall painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Fragments of a wall painting from a tomb chapel Clay, stucco, paint - Museo Egizio, Turin S 1341 S 1344 p04 (佚名 / Unknown, 1390) is executed in wall painting on plaster and belongs to the faith theme of West Asia and North Africa. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Stucco wall painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 西亚·北非 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

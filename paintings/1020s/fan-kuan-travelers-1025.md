@@ -94,15 +94,13 @@ note: '一幅约作于十一世纪二十年代的绢本设色巨轴：《溪山�
 
 
   看这幅画，先找右下角那队行旅——两米高的山，给人留的位置只有方寸，却走得坚定；再看主峰雨点皴的密与飞瀑的白，北宋山水的「雄」与「静」，在这两个细节里各占一半。'
-description_zh: 本页是一件收录于中国图像序列的绢本设色文献《溪山行旅图》，作者或署名为范宽，年代著录为约1025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A giant scroll in color and color on silk, "Traveling in Streams and Mountains", made around the 1120s, with
-  a center of 206.3 x 103.3 cm - a two-meter-high giant monument-like landscape with a majestic main peak, a line of waterfalls,
-  and a caravan of donkeys marching on the plank road at the foot of the mountain. The record is signed by Fan Kuan - together
-  with Guan Tong and Li Cheng, they are known as the three masters of the Northern Song Dynasty. They painted Huashan and
-  Zhongnan Danger, ranking first among the "Masters of the Northern Song Dynasty". Currently in the National Palace Museu
-why_here_zh: 《溪山行旅图》（范宽，约1025）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Travelers Among Mountains and Streams (范宽, 约1025) adds a 绢本设色 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《溪山行旅图》（范宽，约1025）——中国的绢本设色，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The China work Travelers Among Mountains and Streams (the maker, 约1025) is made in ink and colour on silk.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the ink and colour on
+  silk.
+why_here_zh: 《溪山行旅图》（范宽，约1025）被收进中国序列，看重的是它的绢本设色质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Travelers Among Mountains and Streams was chosen to give the China sequence an ink and colour on silk work on
+  the landscape theme (the maker, 约1025); it reads well against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -124,15 +122,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 约1025, for comparison with related works across periods.
+purpose_en: Travelers Among Mountains and Streams (the maker, 约1025) enters the China sequence as an ink and colour on silk
+  specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1025，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在中国风景线索里加入《溪山行旅图》（范宽，约1025），作为绢本设色的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《溪山行旅图》](https://pre19century.chenhua.net/paintings/1020s/fan-kuan-travelers-1025-3ff62dc3.jpg)

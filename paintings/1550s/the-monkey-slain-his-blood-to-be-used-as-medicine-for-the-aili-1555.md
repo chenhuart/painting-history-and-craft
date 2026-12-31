@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 被下棋的猴子咬伤后，王子的手越来越感染。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.3 x 10.6 cm, full page 20.3
-  x 14 cm. Recorded and signed by Basawan - one of the painters of the "Parrot Story" album; now in the Cleveland Museum of
-  Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: After being bitten by a monkey playing chess, the prince''s hand became increasingly infected. On this page,
-  a monkey is killed and its blood is used to treat the sick prince bitten by it. The story of the Fifth Night revolves around
-  monkey bites and the use of blood as medicine. The cruelty of the plot and'
+description_zh: Basawan​的《猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜》（c. 1560）以蛋彩呈现面孔题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'The monkey slain, his blood to be used as medicine for the ailing prince he has bitten, from a Tuti-nama
+  (Tales of a Parrot): Fifth Night (Basawan​, c. 1560) — tempera from South Asia, faces theme, listed under the human world.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.3×10.6 厘米，整页 20.3×14 厘米。记录署名 Basawan（巴桑万）——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A.
   Dean Perry 捐赠入藏，以 CC0 开放。
 
@@ -156,19 +152,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜》（Basawan​，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The monkey slain, his blood to be used as medicine for the ailing prin (Basawan​, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 把《猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜》（Basawan​，c. 1560）放进南亚序列，既补蛋彩样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Placed in the South Asia sequence, The monkey slain, his blood to be used as medicine for the ailing prince
+  he has bitten, from a Tuti-nama (Tales of a Parrot): Fifth Night (Basawan​, c. 1560) adds a tempera sample and a reference
+  point for the faces theme; read with works from the same region and beyond, the thread becomes fuller.'
+purpose_en: 'In the South Asia sequence, The monkey slain, his blood to be used as medicine for the ailing prince he has bitten,
+  from a Tuti-nama (Tales of a Parrot): Fifth Night (Basawan​, c. 1560) serves as a tempera example of faces imagery.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜》（Basawan​，c. 1560）在南亚序列中占一个蛋彩的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-monkey-slain-his-blood-to-be-used-as-medicine-for-the-aili-1555-11172aa8.jpg)

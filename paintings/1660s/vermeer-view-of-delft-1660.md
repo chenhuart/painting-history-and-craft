@@ -94,17 +94,12 @@ note: '一幅巴洛克早期的城市风景油画：《代尔夫特风景》，�
 
 
   看这幅城景先做一件事：把视线沿城墙走一遍，找到塔楼。荷兰城景的构图靠水平线稳住，塔楼是唯一的垂直打断——先读平面，再读那个打破平面的人。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《代尔夫特风景》，作者或署名为约翰内斯·维米尔，年代著录为约1659–1661。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An early Baroque city landscape oil painting: "Landscape of Delft", 96.5 x 117.5 cm. This work by Johannes
-  Vermeer circa 1659-1661 is in the public domain at the Mauritshuis, The Hague.
-
-  The picture is of the cityscape of Delft: city walls, church towers, canals and residents working along the river. The sky
-  occupies the upper half of the picture. Vermeer lived in Delft for most of his life, and this city view is one of his very
-  few works that does not feature indoor figures; Dutch cityscapes in the seventeenth century were already an independent
-  industry, and citizens buying cityscapes to hang'
-why_here_zh: 《代尔夫特风景》（约翰内斯·维米尔，约1659–1661）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: View of Delft (约翰内斯·维米尔, 约1659–1661) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《代尔夫特风景》（约翰内斯·维米尔，约1659–1661）是欧洲的一件油画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: View of Delft (the maker, 约1659–1661) — oil painting from Europe, landscape theme, listed under the cosmos.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 《代尔夫特风景》（约翰内斯·维米尔，约1659–1661）被收进欧洲序列，看重的是它的油画质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the Europe sequence, View of Delft (the maker, 约1659–1661) adds an oil painting sample and a reference
+  point for the landscape theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1659–1661, for comparison with related works across periods.
+purpose_en: Adds an oil painting work to the Europe sequence — View of Delft (the maker, 约1659–1661) — for comparison with
+  related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1659–1661，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画：《代尔夫特风景》，约翰内斯·维米尔，约1659–1661——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《代尔夫特风景》](https://pre19century.chenhua.net/paintings/1660s/vermeer-view-of-delft-1660-bc517e12.jpg)

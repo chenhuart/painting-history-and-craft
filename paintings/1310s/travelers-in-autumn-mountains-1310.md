@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 画家的款识大多已被刮掉，因此只有“盛”字清晰可辨。
-description_en: 'A landscape painting on silk, circa 1300–1350: a journey through the autumn mountains. It is recorded that
-  it is signed by Sheng Mao, a professional painter active in Jiaxing in the late Yuan Dynasty. The painting is only 24.4×26.5
-  cm in diameter. It is now in the collection of the Cleveland Museum of Art. It was donated by Mr. and Mrs. Severance A.
-  Millikin and is open to the public under CC0.
-
-  The source note leaves behind an intriguing detail: most of the artist''s inscriptions have been scratched off, and now
-  only the word "SHENG" is clearly legible. It is not uncommon for signatures to be s'
+description_zh: 作为中国的一件绢本设色，《秋山行旅图》（盛懋，1300–50）把山水题材放在天地主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: An ink and colour on silk work from China, Travelers in Autumn Mountains (Sheng Mou, 1300–50) presents the
+  mountains and water theme under the cosmos. Find where the eye settles first, then see how the ink and colour on silk surface
+  changes the pace of looking.
 note: '一幅约 1300–1350 年间的绢本设色山水：秋山之中行旅往来。记录署名盛懋——元末活跃于嘉兴一带的职业画家——画心仅 24.4×26.5 厘米，现藏克利夫兰艺术博物馆，经 Severance A. Millikin 夫妇捐赠入藏，以
   CC0 开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《秋山行旅图》（盛懋，1300–50）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Travelers in Autumn Mountains (Sheng Mou, 1300–50) adds a album leaf; ink and slight col sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf; ink and slight color on silk sample to the 中国 sequence, dated 1300–50, for comparison with
-  related works across periods.
+why_here_zh: 《秋山行旅图》归入中国序列，着眼点在绢本设色与山水两个面向：1300–50的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the China sequence, Travelers in Autumn Mountains (Sheng Mou, 1300–50) is used as an ink and colour on silk
+  sample of the mountains and water theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in painting tradition visible.
+purpose_en: Adds Sheng Mou's Travelers in Autumn Mountains (1300–50) to the China sequence as a further ink and colour on
+  silk sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1300–50，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《秋山行旅图》（盛懋，1300–50）补入中国序列，用来观察绢本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![秋山行旅图，绢本设色，1300–50](https://pre19century.chenhua.net/paintings/1310s/travelers-in-autumn-mountains-1310-565ca752.jpg)

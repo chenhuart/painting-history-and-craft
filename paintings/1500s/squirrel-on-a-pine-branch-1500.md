@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画捕捉到一只松鼠在行动中的样子，它在爬行时分了神，扭过头来看着右边的一只小虫子。
-description_en: 'A sixteenth-century ink painting of a squirrel on a pine branch. Full width 119.7×66.4 cm, signed Matsuda,
-  now in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open to CC0. The record
-  year field is marked as a Qing Dynasty painting but the year is recorded as 1500. There are discrepancies between the two
-  places. The source note shall prevail here.
-
-  Yuan Zhu recorded the scene: the squirrel was distracted while crawling, and turned its head to look at a small insect on
-  the right. The inclusion of squirrels in the painting belongs to the "life sketch'
+description_zh: 《松枝上的松鼠》由松田作于1500s，中国，纸本水墨，馆藏题材。它被放进万物主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Squirrel on a Pine Branch (Song Tian, 1500s) is an ink on paper work from China on the museum collections
+  theme, set with the all things works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅十六世纪的水墨画：松枝上的一只松鼠。通幅 119.7×66.4 厘米，记录署名松田，现藏克利夫兰艺术博物馆，经 George Gund III 收藏捐赠入藏，CC0 开放。记录年代字段标为清代绘画而 year 著录为 1500
   年，两处存在出入，此处以源注为准。
 
@@ -149,19 +144,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《松枝上的松鼠》（松田，1500s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Squirrel on a Pine Branch (Song Tian, 1500s) adds a hanging scroll, ink on paper sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll, ink on paper sample to the 中国 sequence, dated 1500s, for comparison with related works
-  across periods.
+why_here_zh: 在中国序列中，《松枝上的松鼠》（松田，1500s）被当作纸本水墨与馆藏题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Two things secure Squirrel on a Pine Branch (Song Tian, 1500s) its place in the China sequence: its ink on paper
+  medium and its comparability on the museum collections theme; set with works from elsewhere, painting traditions can be
+  seen in flux.'
+purpose_en: Adds Song Tian's Squirrel on a Pine Branch (1500s) to the China sequence as a further ink on paper sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《松枝上的松鼠》（松田，1500s）收入中国序列，让纸本水墨在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![松枝上的松鼠，纸本水墨，1500s](https://pre19century.chenhua.net/paintings/1500s/squirrel-on-a-pine-branch-1500-86ad48b7.jpg)

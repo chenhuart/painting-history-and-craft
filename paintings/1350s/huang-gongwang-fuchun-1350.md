@@ -94,17 +94,13 @@ note: '一幅长卷：《富春山居图》——元代黄公望为无用师绘�
   看这幅卷先看空笔处：黄公望故意留下的空白不是没画完，而是云水与空气。长卷的读法是「移步换景」——看卷先学卷的走法。
 
   补充：画面为富春山居图长卷，近六米四的连续山水，披麻皴与淡墨构成主体；观看时先找山峦的起伏，再看水面的留白。'
-description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《富春山居图》，作者或署名为黄公望，年代著录为1347–1350。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A long scroll: "Dwelling in Fuchun Mountain" - a view of Fuchun Mountain painted by Huang Gongwang for Wu
-  Yongshi in the Yuan Dynasty, between 1347 and 1350. The center of the painting is 33×636.9 centimeters, a continuous landscape
-  of nearly 6.4 meters. The record is signed Huang Gongwang, now in the National Palace Museum, Taipei, and open to the public
-  domain.
-
-  Huang Gongwang (1269-1354) was the leader of the "Four Yuan Schools". He studied painting under Zhao Mengfu in his early
-  years. In his later years, he made a living by selling paintings and wrote about the autumn mountains in Fuchun i'
-why_here_zh: 《富春山居图》（黄公望，1347–1350）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Dwelling in the Fuchun Mountains (黄公望, 1347–1350) adds a 纸本水墨 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《富春山居图》（黄公望，1347–1350）是一件中国纸本水墨作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Dwelling in the Fuchun Mountains (the maker, 1347–1350) is an ink on paper work from China, belonging to the
+  landscape theme under the cosmos. Look first at how the subject is arranged and how the surface of the ink on paper is handled;
+  title, maker and date follow the source record.
+why_here_zh: 《富春山居图》归入中国序列，着眼点在纸本水墨与风景两个面向：1347–1350的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。同地区与跨年代的作品都可以与它并读。
+why_here_en: The China sequence keeps Dwelling in the Fuchun Mountains (the maker, 1347–1350) for its ink on paper handling
+  of the landscape theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 纸本水墨 sample to the 中国 sequence, dated 1347–1350, for comparison with related works across periods.
+purpose_en: Adds the maker's Dwelling in the Fuchun Mountains (1347–1350) to the China sequence as a further ink on paper
+  sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1347–1350，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《富春山居图》（黄公望，1347–1350）收入中国序列，让纸本水墨在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《富春山居图》](https://pre19century.chenhua.net/paintings/1350s/huang-gongwang-fuchun-1350-ab181a41.jpg)

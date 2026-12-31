@@ -56,14 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 透纳 1844 年的油画，91 × 121.8 厘米，伦敦国家美术馆藏。机车从雨雾里正面冲来，烟和蒸汽混成一片黄灰；左边河面上有一条小船，远处桥的影子几乎看不见。
-description_en: 'Rain, steam, speed, these three words are invisible. Turner painted them as the same yellow and gray mass,
-  leaving only a black front end in the middle to let you know that something is rushing towards you.
-
-  An 1844 oil painting: Rain, Steam and Speed ​​- The Great Western Railway. The source station records: The locomotive rushed
-  forward from the rain and fog, the smoke and steam mixed into a yellowish gray. There was a small boat on the river on the
-  left, and the shadow of the bridge in the distance was almost invisible. Recorded and signed by Joseph Mallord William Turner
-  - a master of Briti'
+description_zh: 《雨、蒸汽和速度——大西部铁路》（约瑟夫·马洛德·威廉·透纳，1844）是一件欧洲油画作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Rain, Steam, and Speed — The Great Western Railway (J. M. W. Turner, 1844) — oil painting from Europe, landscape
+  theme, listed under human affairs. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
 evidence:
   claim: 1844，Rain, Steam, and Speed — The Great Western Railway，J. M. W. 透纳，伦敦国家美术馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸、编号）与共享资源文件页（许可、图像）
@@ -110,10 +106,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《雨、蒸汽和速度——大西部铁路》（约瑟夫·马洛德·威廉·透纳，1844）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rain, Steam, and Speed — The Great Western Railway (J. M. W. Turner, 1844) adds a Oil on canvas sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1844, for comparison with related works across periods.
+why_here_zh: 把《雨、蒸汽和速度——大西部铁路》（约瑟夫·马洛德·威廉·透纳，1844）放进欧洲序列，既补油画样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: J. M. W. Turner's Rain, Steam, and Speed — The Great Western Railway (1844) appears in the Europe sequence for
+  the texture of its oil painting and its handling of the landscape theme; placed with works from other periods, lines of
+  continuity and break become clearer.
+purpose_en: Rain, Steam, and Speed — The Great Western Railway (J. M. W. Turner, 1844) is added to the Europe sequence for
+  its oil painting treatment of the landscape theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +123,12 @@ image_bytes: 278670
 image_original_sha256: 12a35a7553ce5cdb1b3becd4d546c8db7380dd4f14455651017b51a561b17d14
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1844，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1844的欧洲油画参照：《雨、蒸汽和速度——大西部铁路》，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 雨、蒸汽、速度，三个词都是看不见的。透纳把它们画成同一团黄灰，只在中间留一个黑色的车头，让你知道有什么东西正朝你冲过来。

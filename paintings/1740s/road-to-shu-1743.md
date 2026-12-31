@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 元代扬州画坊的作品中，很少有像这幅挂轴这样具有如此宏大尺幅的连续构图。
-description_en: 'A huge vertical scroll with color on Chinese silk from 1743: "The Road to Shu", with a center of 187 x 256.5
-  centimeters - nearly 2.6 meters wide. Source station records: Among the works of the Yangzhou Painting Workshop in the Yuan
-  Dynasty, there are few continuous compositions of such a grand scale as this hanging scroll; the record is signed by Yuan
-  Yao, the nephew of Yuan Jiang and a painter of the Yangzhou School who is famous for his landscape paintings; the Cleveland
-  Museum of Art is in the collection of the John L. Severance Fund and is open to CC0.
-
-  The road to Shu is difficult, and it'
+description_zh: 《蜀道》（袁耀，1743）——中国的绢本设色，馆藏题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Road to Shu (Yuan Yao, 1743) is an ink and colour on silk work from China on the museum collections theme,
+  set with the all things works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅1743年的中国绢本设色巨幅立轴：《蜀道》，画心187×256.5厘米——宽近两米六。源站著录：元代扬州画坊的作品中，很少有像这幅挂轴这样具有如此宏大尺幅的连续构图；记录署名袁耀——袁江之侄、扬州画派以界画山水著称的画家；克利夫兰艺术博物馆以
   John L. Severance 基金入藏，CC0 开放。
 
@@ -149,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《蜀道》（袁耀，1743）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Road to Shu (Yuan Yao, 1743) adds a Hanging scroll; ink and color  sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and color on silk sample to the 中国 sequence, dated 1743, for comparison with related
-  works across periods.
+why_here_zh: 在中国的馆藏题材条目之间，《蜀道》（袁耀，1743）以绢本设色的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Placed in the China sequence, Road to Shu (Yuan Yao, 1743) adds an ink and colour on silk sample and a reference
+  point for the museum collections theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: Brings Road to Shu (Yuan Yao, 1743) into the China sequence as an ink and colour on silk reference point for the
+  museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1743，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列又多了一件绢本设色：《蜀道》（袁耀，1743），可与馆藏题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![蜀道，绢本设色，1743](https://pre19century.chenhua.net/paintings/1740s/road-to-shu-1743-af2f6d0d.jpg)

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这里的花鸟题材以工笔手法描绘，呼应了学院派的传统，但将惯常的彩色图像转化为纯粹的单色。
-description_en: 'An ink on paper from 1347: Quail and sparrows in an autumn landscape. The source note describes his painting
-  method: the flower and bird themes are painted with meticulous techniques, echoing the academic tradition, but transforming
-  the usual colors into pure monochrome. The center of the painting is 114.3×56 cm, and the total height including the axis
-  head is 267.5×85 cm. It is signed by Wang Yuan and is now in the collection of the Cleveland Museum of Art. It was acquired
-  through the bequest of Mrs. A. Dean Perry and is open under CC0.
-
-  The ink painting of flowers and birds is the result of t'
+description_zh: 王淵的《秋景中的鹌鹑和麻雀》（1347）以纸本水墨呈现馆藏题材，属于中国的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Quails and Sparrows in an Autumn Scene (Wang Yuan, 1347) is an ink on paper work from China, belonging to
+  the museum collections theme under all things. Look first at how the subject is arranged and how the surface of the ink
+  on paper is handled; title, maker and date follow the source record.
 note: '一幅 1347 年的纸本水墨：秋景中的鹌鹑与麻雀。源注著录其画法：花鸟题材以工笔手法描绘，呼应学院派传统，却把惯常的彩色转化为纯粹的单色。画心 114.3×56 厘米，连同轴头通高 267.5×85 厘米，记录署名王淵，现藏克利夫兰艺术博物馆，经
   A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《秋景中的鹌鹑和麻雀》（王淵，1347）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Quails and Sparrows in an Autumn Scene (Wang Yuan, 1347) adds a hanging scroll, ink on paper sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll, ink on paper sample to the 中国 sequence, dated 1347, for comparison with related works across
-  periods.
+why_here_zh: 给中国序列添上《秋景中的鹌鹑和麻雀》（王淵，1347），理由与纸本水墨和馆藏有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Placed in the China sequence, Quails and Sparrows in an Autumn Scene (Wang Yuan, 1347) adds an ink on paper sample
+  and a reference point for the museum collections theme; read with works from the same region and beyond, the thread becomes
+  fuller.
+purpose_en: Quails and Sparrows in an Autumn Scene (Wang Yuan, 1347) joins the China sequence as an ink on paper point of
+  reference on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1347，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《秋景中的鹌鹑和麻雀》（王淵，1347）是中国序列新收的纸本水墨样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![秋景中的鹌鹑和麻雀，纸本水墨，1347](https://pre19century.chenhua.net/paintings/1340s/quails-and-sparrows-in-an-autumn-scene-1347-73b93182.jpg)

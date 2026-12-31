@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with colors on paper from around 1490: the opening page contains both the words "Thousand Buddha
-  Hall" and the Yunyan Temple Pagoda, and may be titled "The Thousand Buddha Hall and the Yunyan Temple Pagoda in the Prosperity
-  of Gusu". The center of the painting is 31.1 × 41 cm (with frame 36.5 × 49.9 cm), signed by Shen Zhou, now in the collection
-  of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. Huqiu Temple has been built
-  up and down in the past'
+description_zh: 沈周的《姑苏繁华图中的千佛殿和“云岩寺”塔》（after 1490）以纸本设色呈现信仰题材，属于中国的信仰一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Thousand Buddha Hall and the Pagoda of the "Cloudy Cliff" Monastery, from Twelve Views of Tiger Hill,
+  Suzhou (Shen Zhou, after 1490) comes from China and is made in ink and colour on paper. It belongs to the faith theme under
+  faith; read with other entries for differences in composition, light and material.
 note: '一幅约 1490 年后的纸本设色册页：一开之内兼写「千佛殿」与云岩寺塔，题名或作《姑苏繁华图中的千佛殿和「云岩寺」塔》。画心 31.1×41 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard
   C. Hanna Jr. 基金入藏，CC0 开放。
 
@@ -152,19 +148,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏繁华图中的千佛殿和“云岩寺”塔》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Thousand Buddha Hall and the Pagoda of the "Cloudy Cliff" Monaster (Shen Zhou, after 1490) adds a Album leaf;
-  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 在中国序列中，《姑苏繁华图中的千佛殿和“云岩寺”塔》（沈周，after 1490）被当作纸本设色与信仰题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the China sequence, The Thousand Buddha Hall and the Pagoda of the "Cloudy Cliff" Monastery, from Twelve Views
+  of Tiger Hill, Suzhou (Shen Zhou, after 1490) serves as an example of ink and colour on paper and faith imagery; set against
+  works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.
+purpose_en: Adds an ink and colour on paper work to the China sequence — The Thousand Buddha Hall and the Pagoda of the "Cloudy
+  Cliff" Monastery, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列又多了一件纸本设色：《姑苏繁华图中的千佛殿和“云岩寺”塔》（沈周，after 1490），可与信仰题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏繁华图中的千佛殿和“云岩寺”塔，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-thousand-buddha-hall-and-the-pagoda-of-the-cloudy-cliff-mo-1491-134b13df.jpg)

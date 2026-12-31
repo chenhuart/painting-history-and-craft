@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album coloring on paper from around 1490: a scene of "Twelve Scenes of Gusu Terrace" called "Huqiu Sword
-  Pond", possibly titled "Gusu Prosperity Record: "Twelve Scenes of Huqiu: "Huqiu Sword Pond"". The center of the painting
-  is 31.2 × 40.6 cm (with frame 36.5 × 49.9 cm), signed Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired
-  through the Leonard C. Hanna Jr. Fund, and open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. The Sword Pond is the core
-  relic of Tiger Hill: a deep pool of water sandwiched between two cl'
+description_zh: 中国的馆藏题材作品《姑苏繁华录·虎丘十二景之“虎丘剑池”》（沈周，after 1490）以纸本设色完成。读这张图时不妨留意主体的安排、背景的衬托，以及纸本设色特有的质感与痕迹。
+description_en: An ink and colour on paper work from China, The Sword Spring, Tiger Hill, from Twelve Views of Tiger Hill,
+  Suzhou (Shen Zhou, after 1490) presents the museum collections theme under all things. Find where the eye settles first,
+  then see how the ink and colour on paper surface changes the pace of looking.
 note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「虎丘剑池」一景，题名或作《姑苏繁华录·虎丘十二景之「虎丘剑池」》。画心 31.2×40.6 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. 基金入藏，CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏繁华录·虎丘十二景之“虎丘剑池”》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Sword Spring, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf;
-  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 中国序列收下《姑苏繁华录·虎丘十二景之“虎丘剑池”》（沈周，after 1490），看的是它以纸本设色处理馆藏题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The China sequence keeps The Sword Spring, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after
+  1490) for its ink and colour on paper handling of the museum collections theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
+purpose_en: Adds an ink and colour on paper work to the China sequence — The Sword Spring, Tiger Hill, from Twelve Views of
+  Tiger Hill, Suzhou (Shen Zhou, after 1490) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: after 1490的中国纸本设色参照：《姑苏繁华录·虎丘十二景之“虎丘剑池”》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏繁华录·虎丘十二景之“虎丘剑池”，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-su-1491-dfcc894c.jpg)

@@ -87,17 +87,14 @@ note: '一幅1835年的布面油画：《上下议院大火》——伦敦议会
 
 
   看这幅画先眯起眼：火焰把建筑吃掉的地方，轮廓已经溶解；再看天与火的色彩过渡——橙红如何一路渐成烟灰，透纳的色阶就是大火的温度曲线。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《上下议院大火》，作者或署名为约瑟夫·马洛德·威廉·透纳，年代著录为1835。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1835, London, England. Painting by Joseph Mallord William Turner, now in the collection of the Cleveland
-  Museum of Art. The picture is based on the open data released by the museum, and the characters, clothing and light are
-  all retained within the scale of the work itself.
-
-  An 1835 oil painting on canvas: "The Fire of the Houses of Lords" - a night scene of the Burnt Houses of Parliament in London,
-  with flames and smoke columns engulfing the building and the sky burning orange. Recorded and signed by Joseph Mallord William
-  Turner - a master of British Romantic landscape painting, famous for "l'
-why_here_zh: 《上下议院大火》（约瑟夫·马洛德·威廉·透纳，1835）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Burning of the Houses of Lords and Commons, 16 October 1834 (约瑟夫·马洛德·威廉·透纳, 1835) adds a 油画（布面） sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 《上下议院大火》（约瑟夫·马洛德·威廉·透纳，1835）收在世事主题之下，欧洲，油画（布面），灾变题材。它可与同地区及跨年代的灾变题材作品对照，看同一种题材怎样被不同的油画（布面）处理。
+description_en: The Europe work The Burning of the Houses of Lords and Commons, 16 October 1834 (the maker, 1835) is made
+  in oil on canvas. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  oil on canvas.
+why_here_zh: 《上下议院大火》（约瑟夫·马洛德·威廉·透纳，1835）被收进欧洲序列，看重的是它的油画（布面）质地与灾变题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'The Burning of the Houses of Lords and Commons, 16 October 1834 (the maker, 1835) joins the Europe sequence
+  because it pairs oil on canvas with the disasters theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -119,15 +116,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1835, for comparison with related works across periods.
+purpose_en: The Burning of the Houses of Lords and Commons, 16 October 1834 (the maker, 1835) fills an oil on canvas place
+  in the Europe sequence, allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1835，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《上下议院大火》（约瑟夫·马洛德·威廉·透纳，1835）补入欧洲序列，用来观察油画（布面）在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1835，英国 伦敦。约瑟夫·马洛德·威廉·透纳的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

@@ -67,19 +67,21 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Chinese School - Portait of Full-Rigged Ship ‚Bengal‘.jpg；Public domain；数字复制件。
-description_zh: 约1868年前后，Chinese School (19 th century date QS:P,+1850-00-0以油画完成了《Chinese School - Portait of Full-Rigged
-  Ship ‚Bengal‘》，这件作品被归入中国的中国传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: 'Chinese School - Portait of Full-Rigged Ship ‚Bengal‘ by Chinese School (19 th century date QS:P,+1850-00-0
-  (c. 1868) is a Oil painting work in the Traditional painting of China tradition of China. The image opens a landscape theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-note: 约1868年前后，Chinese School (19 th century date QS:P,+1850-00-0以油画完成了《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》，这件作品被归入中国的中国传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为中国序列补充一件油画样本，扩展该地区在1868年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the China sequence, broadening the region's visual record around 1868 and supporting
-  comparison with related works.
-why_here_zh: 《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》（Chinese School (19 th century ，约1868年）纳入中国图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中国传统绘画在不同年代与媒介条件下的延续与变化。
+description_zh: 《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》（Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  ), Lai Fong，1868）——中国的油画，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Chinese School - Portait of Full-Rigged Ship ‚Bengal‘ (Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  ), Lai Fong, 1868) sits under the cosmos: China, oil painting, landscape theme. It can be set against works on the landscape
+  theme from other periods to see how a different oil painting treats the same subject.'
+note: 《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》（Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  ), Lai Fong，1868）——中国的油画，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+purpose_zh: 把《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》（1868）放在中国天地主题下，作为油画样本与同序列作品互参。
+purpose_en: Chinese School - Portait of Full-Rigged Ship ‚Bengal‘ (Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  ), Lai Fong, 1868) takes an oil painting spot in the China sequence, linking works of the same region across periods.
+why_here_zh: 给中国序列添上《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》（Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  ), Lai Fong，1868），理由与油画和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
 why_here_en: In the China sequence, Chinese School - Portait of Full-Rigged Ship ‚Bengal‘ (Chinese School (19 th century date
-  QS:P,, 1868) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+  QS:P,+1850-00-00T00:00:00Z/7 ), Lai Fong, 1868) serves as an example of oil painting and landscape imagery; set against
+  works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -163,26 +165,32 @@ year_revision:
   from: 1600
   to: 1868
   basis: Round 44 century migration (r43, src=r43)
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（circa 1868date QS:P571,+1868-00-00T00:00:00Z/9,P1480,Q5727902 [sic!]），记录年份
+  1868 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》](https://pre19century.chenhua.net/paintings/1600s/curated-chn-1600-chinese-school-portait-of-full-r-687d12-c4499dff.jpg)
 
-约1868年前后，Chinese School (19 th century date QS:P,+1850-00-0以油画完成了《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》，这件作品被归入中国的中国传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+《Chinese School - Portait of Full-Rigged Ship ‚Bengal‘》（Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7 ), Lai Fong，1868）——中国的油画，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
 
 中国的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中国绘画史从岩画、帛画、墓室壁画、佛教石窟到宋元山水、明清文人画与近现代中西融合，形成卷轴、册页、壁画、版画等多样形制。作品常与诗文、书法、收藏题跋和文人网络紧密相连；同时宫廷画院、地方画派、宗教赞助与20世纪美术学院制度也塑造了不同风格。阅读时需兼顾笔墨语言、观看形制与历史语境。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中国的油画样本，用于扩展该地区在1868年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Chinese School - Portait of Full-Rigged Ship ‚Bengal‘](https://pre19century.chenhua.net/paintings/1600s/curated-chn-1600-chinese-school-portait-of-full-r-687d12-c4499dff.jpg)
 
-Chinese School - Portait of Full-Rigged Ship ‚Bengal‘ by Chinese School (19 th century date QS:P,+1850-00-0 (c. 1868) is a Oil painting work in the Traditional painting of China tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Chinese School - Portait of Full-Rigged Ship ‚Bengal‘ (Chinese School (19 th century date QS:P,+1850-00-00T00:00:00Z/7 ), Lai Fong, 1868) sits under the cosmos: China, oil painting, landscape theme. It can be set against works on the landscape theme from other periods to see how a different oil painting treats the same subject.
 
 The visual history of China spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 中国. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 到了 16 世纪，人们对长江下游三角洲历史名胜和风景名胜的游览，推动了图文并茂的游记书籍的出版。
-description_en: 'A set of circa 1588 silk album with color: "Eighteen Scenes of Huzhou", each page 26.4 x 28.4 cm, totaling
-  18 pages. Record signed Sung Xu; now in the collection of the Cleveland Museum of Art, acquired through the Severance and
-  Greta Millikin Acquisition Fund, open under CC0.
-
-  Source Note: By the 16th century, people''s visits to historical and scenic spots in the lower Yangtze River Delta promoted
-  the publication of illustrated travel books. The Eighteen Scenes of Huzhou is the product of this trend: eighteen sceneries
-  are collected in one volume, and each scene is made into a picture. This ty'
+description_zh: 《湖州十八景》（宋旭，c. 1588）以绢本设色完成，属于中国的馆藏题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The China work Eighteen Views of Huzhou (Song Xu, c. 1588) is made in ink and colour on silk. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the ink and colour on silk.
 note: '一套约 1588 年的绢本设色册页：《湖州十八景》，每开 26.4×28.4 厘米，共十八开。记录署名宋旭；现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin 购藏基金入藏，以 CC0 开放。
 
 
@@ -151,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《湖州十八景》（宋旭，c. 1588）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Eighteen Views of Huzhou (Song Xu, c. 1588) adds a Album of eighteen leaves; ink  sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Album of eighteen leaves; ink and color on silk sample to the 中国 sequence, dated c. 1588, for comparison
-  with related works across periods.
+why_here_zh: 在中国序列中，《湖州十八景》（宋旭，c. 1588）被当作绢本设色与馆藏题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。同地区与跨年代的作品都可以与它并读。
+why_here_en: Eighteen Views of Huzhou was chosen to give the China sequence an ink and colour on silk work on the museum collections
+  theme (Song Xu, c. 1588); it reads well against entries from the same region and from other periods.
+purpose_en: Eighteen Views of Huzhou (Song Xu, c. 1588) takes an ink and colour on silk spot in the China sequence, linking
+  works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1588，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《湖州十八景》（宋旭，c. 1588）在中国序列中占一个绢本设色的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![湖州十八景，绢本设色，c. 1588](https://pre19century.chenhua.net/paintings/1580s/eighteen-views-of-huzhou-1583-7a01860d.jpg)

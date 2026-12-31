@@ -86,19 +86,12 @@ note: '胡安·格里斯 1912 年的布面油画，93.5 × 74.3 厘米，题为�
 
 
   背景中的对角线与衣领的三角形相互交错，把肖像变成了建筑。这标志着分析立体主义从拆解物体转向构建画面，同时格里斯也不再仅仅是追随者。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《毕加索肖像》，作者或署名为胡安·格里斯，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Juan Gris'' 1912 oil on canvas, 93.5 × 74.3 cm, entitled Portrait of Picasso, Art Institute of Chicago, public
-  domain.
-
-  In 1912, Gris painted the most famous portrait among his circle of friends: Picasso. The face is cut into different facets,
-  presented simultaneously from the front, side and top; grey-blue, ocher and cold white are pressed into an almost monochromatic
-  chord. Gris wasn''t just "breaking" Picasso, he was reconstructing expressions geometrically - the eyes were like two slopes,
-  the nose was a folded line, the hands were like a piece of paper.
-
-  When looking at this painting, first lo'
-why_here_zh: 《毕加索肖像》（胡安·格里斯，1912）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 毕加索肖像 (胡安·格里斯, 1912) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《毕加索肖像》（胡安·格里斯，1912）以油画（布面）完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: '《毕加索肖像》 (the maker, 1912) is executed in oil on canvas and belongs to the faces theme of Europe. There is
+  much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 选入《毕加索肖像》，是为了给欧洲序列的面孔题材补一件油画（布面）（胡安·格里斯，1912）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, 《毕加索肖像》 (the maker, 1912) is used as an oil on canvas sample of the faces theme; entries
+  from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -120,15 +113,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds the maker's 《毕加索肖像》 (1912) to the Europe sequence as a further oil on canvas sample to read alongside related
+  works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《毕加索肖像》（胡安·格里斯，1912）在欧洲序列中占一个油画（布面）的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《毕加索肖像》](https://paint20c.chenhua.net/paintings/1910s/gris-portrait-of-picasso-1912-fb9ecdd1.jpg)

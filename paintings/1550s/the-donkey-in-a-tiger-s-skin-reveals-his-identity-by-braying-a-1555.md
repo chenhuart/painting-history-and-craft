@@ -82,14 +82,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画讲述了一位商人拥有一头驴，但没有足够的钱来喂养它的故事。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 13.8 x 10 cm, full page 20.3 x
-  14 cm. Record signed Basavana - one of the painters of the "Parrot Story" album; now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: This painting tells the story of a businessman who owned a donkey but did not have enough money to feed it.
-  This page depicts the moment when a donkey covered in tiger skin neighs loudly and reveals his identity - the parable of
-  the Thirty-first Night is about disguise and seeing through it: the ti'
+description_zh: 《披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜》（Basavana，c. 1560）是南亚的一件蛋彩作品，题材属馆藏，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋彩的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Under all things comes the tempera work The donkey, in a tiger’s skin, reveals his identity by braying aloud,
+  from a Tuti-nama (Tales of a Parrot): Thirty-first Night (Basavana, c. 1560) from South Asia, on the museum collections
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 13.8×10 厘米，整页 20.3×14 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
   捐赠入藏，以 CC0 开放。
 
@@ -156,19 +152,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜》（Basavana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The donkey, in a tiger’s skin, reveals his identity by braying aloud,  (Basavana, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 南亚序列用《披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜》（Basavana，c. 1560）来代表蛋彩在馆藏题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'The South Asia sequence keeps The donkey, in a tiger’s skin, reveals his identity by braying aloud, from a Tuti-nama
+  (Tales of a Parrot): Thirty-first Night (Basavana, c. 1560) for its tempera handling of the museum collections theme; set
+  beside neighbouring periods in the same sequence, both change and continuity come into view.'
+purpose_en: 'Adds a tempera work to the South Asia sequence — The donkey, in a tiger’s skin, reveals his identity by braying
+  aloud, from a Tuti-nama (Tales of a Parrot): Thirty-first Night (Basavana, c. 1560) — for comparison with related entries.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋彩例证，《披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜》（c. 1560）可与本序列万物主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![披着虎皮的驴子大声嘶鸣，暴露了自己的身份，选自鹦鹉记（鹦鹉的故事）：第三十一夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555-50e596f7.jpg)

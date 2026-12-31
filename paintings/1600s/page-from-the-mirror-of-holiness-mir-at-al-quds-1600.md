@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。
-description_en: 'A page of Mughal miniature painting, circa 1605–1610: from the Mir’at al-quds manuscript, tempera, ink and
-  gold on paper, page only 17.8 x 12.5 cm. The author of the record is unknown, and it is known as "Indian Miniature Painting"
-  - the Mughal Academy of Painting reached its zenith under Akbar''s rule (1556-1605), integrating Persian, Indian and European
-  techniques. It is now in the Cleveland Museum of Art. It has been donated by many collectors and is open to the public under
-  CC0.
-
-  The source notes record the key context of the painting: According to Akbar''s court historian, the emperor ordere'
+description_zh: 《圣洁之镜（Mir’at al-quds）中的一页》（佚名，c. 1605–10）以蛋彩完成，属于南亚的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Page from the Mirror of Holiness (Mir’at al-quds), made by 作者不详（源站未著录） in c. 1605–10, is from South Asia,
+  in tempera, on the faces theme. It sits within the human world and the South Asia sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
 note: '一页约 1605–1610 年的莫卧儿细密画：出自《圣洁之镜》（Mir’at al-quds）抄本，纸本蛋彩、墨与金，画页仅 17.8×12.5 厘米。记录署名作者不详，世称「印度细密画」——莫卧儿画院在阿克巴统治下（1556–1605）
   reached its zenith，融合波斯、印度与欧洲技法；现藏克利夫兰艺术博物馆，经多位藏家捐赠入藏，以 CC0 开放。
 
@@ -140,19 +136,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《圣洁之镜（Mir’at al-quds）中的一页》（作者不详（源站未著录），c. 1605–10）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Page from the Mirror of Holiness (Mir’at al-quds) (作者不详（源站未著录）, c. 1605–10) adds a gum tempera, ink, and gold
-  on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1605–10, for comparison with related
-  works across periods.
+why_here_zh: 给南亚序列添上《圣洁之镜（Mir’at al-quds）中的一页》（佚名，c. 1605–10），理由与蛋彩和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the South Asia sequence, Page from the Mirror of Holiness (Mir’at al-quds) (作者不详（源站未著录）, c. 1605–10) serves
+  as an example of tempera and faces imagery; set against works from the same region and elsewhere, it shows how painting
+  conventions carried on and changed over time.
+purpose_en: Page from the Mirror of Holiness (Mir’at al-quds) (作者不详（源站未著录）, c. 1605–10) joins the South Asia sequence as a
+  tempera point of reference on the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1605–10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的蛋彩：《圣洁之镜（Mir’at al-quds）中的一页》（佚名，c. 1605–10），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣洁之镜（Mir’at al-quds）中的一页，蛋彩，c. 1605–10](https://pre19century.chenhua.net/paintings/1600s/page-from-the-mirror-of-holiness-mir-at-al-quds-1600-c62cf402.jpg)

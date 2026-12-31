@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 肖像中的人物安岐是来自朝鲜的第二代盐商。他用自己财富的一部分来收藏艺术品。
-description_en: 'A Chinese hanging scroll with colors on paper from 1715: "Portrait of Angel", the center of the painting
-  is 122 x 53.6 cm, and the height after mounting is about 259.7 cm. The record is signed by Wang Hui, Tu Luo, and Yang Jin—Wang
-  Hui was the orthodox leader of the early Qing painting circle, and Yang Jin was his disciple; it is in the collection of
-  the Cleveland Museum of Art with the John L. Severance Fund, and is open to CC0.
-
-  The source stood up and pointed out the person in the painting: Anqi was a second-generation salt merchant from Korea. He
-  used part of his wealth to collect art. Anqi'
+description_zh: 《安琪肖像》（王翬、涂洛、楊晉，1715）收在人间主题之下，中国，纸本设色，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纸本设色处理。
+description_en: Portrait of An Qi (Wang Hui、Tu Luo、Yang Jin, 1715) is a work from China in ink and colour on paper on the
+  faces theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
 note: '一幅1715年的中国纸本设色立轴：《安琪肖像》，画心122×53.6厘米，装裱后通高约259.7厘米。记录署名王翬、涂洛、楊晉——王翬为清初画坛正统领袖，楊晉为其弟子；克利夫兰艺术博物馆以 John L. Severance 基金入藏，CC0
   开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《安琪肖像》（王翬、涂洛、楊晉，1715）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Portrait of An Qi (Wang Hui、Tu Luo、Yang Jin, 1715) adds a hanging scroll; ink and color  sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and color on paper sample to the 中国 sequence, dated 1715, for comparison with related
-  works across periods.
+why_here_zh: 《安琪肖像》（王翬、涂洛、楊晉，1715）在中国序列中的位置由两点决定：纸本设色的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Adding Portrait of An Qi (Wang Hui、Tu Luo、Yang Jin, 1715) to the China sequence has to do with ink and colour
+  on paper and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Portrait of An Qi (Wang Hui、Tu Luo、Yang Jin, 1715) enters the China sequence as an ink and colour on paper specimen
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1715，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《安琪肖像》——中国序列中的纸本设色条目（1715），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![安琪肖像，纸本设色，1715](https://pre19century.chenhua.net/paintings/1710s/portrait-of-an-qi-1715-ff36c531.jpg)

@@ -87,19 +87,13 @@ note: '埃贡·席勒 1912 年的木板油画，32.2 × 39.8 厘米，题为《�
 
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的自画像不是记录容貌，而是记录一种观看自己的方式：脸是花，花也是脸。1912 年席勒的木板油画尺寸普遍偏小，这张 32.2 × 39.8 厘米正属于他的小幅阶段。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（木板）文献《与中国灯笼花自画像》，作者或署名为埃贡·席勒，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Egon Schiele''s 1912 oil on panel, 32.2 × 39.8 cm, entitled Self-Portrait with Chinese Lantern Flowers, Leopold
-  Museum, Vienna, public domain.
-
-  In 1912, Schiele painted several self-portraits and flower combinations. This one puts his young self on the same wooden
-  board as Chinese lantern flowers: the face is painted pale and alert, the flowers are arranged with red and green color
-  dots, and the background is a dark plane. Schiele had just left the influence of Art Nouveau at this time and formed his
-  own grammar of line and color.
-
-  When looking at this painting, first look for the lines: the outl'
-why_here_zh: 《与中国灯笼花自画像》（埃贡·席勒，1912）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 与中国灯笼花自画像 (埃贡·席勒, 1912) adds a 油画（木板） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《与中国灯笼花自画像》（埃贡·席勒，1912）以油画（木板）完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 《与中国灯笼花自画像》 (the maker, 1912) is an oil on panel work from Europe, belonging to the faces theme under the
+  human world. Look first at how the subject is arranged and how the surface of the oil on panel is handled; title, maker
+  and date follow the source record.
+why_here_zh: 在欧洲的面孔题材条目之间，《与中国灯笼花自画像》（埃贡·席勒，1912）以油画（木板）的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: '《与中国灯笼花自画像》 (the maker, 1912) joins the Europe sequence because it pairs oil on panel with the faces theme:
+  it can be read against entries from other periods and other regions alike.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -121,15 +115,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（木板） sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: 《与中国灯笼花自画像》 (the maker, 1912) fills an oil on panel place in the Europe sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《与中国灯笼花自画像》（埃贡·席勒，1912）收入欧洲序列，让油画（木板）在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《与中国灯笼花自画像》](https://paint20c.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg)

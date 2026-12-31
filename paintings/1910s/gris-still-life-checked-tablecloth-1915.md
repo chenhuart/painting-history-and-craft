@@ -59,14 +59,10 @@ curation_theme: 城市与日常
 attribution_status: confirmed
 version_status: original
 provenance_note: 博物馆开放图像；本页不作真伪或完残状态鉴定。
-description_zh: 格里斯《有格纹桌布的静物》，1915，油画与石墨于布面，116.2 × 89.2 厘米，大都会艺术博物馆。绿色格纹桌布铺满画面，桌上有一串葡萄、酒杯、啤酒瓶、水果盘和一份《Journal》；字母与报纸被切成几何块面，桌面向外翻起。
-description_en: 'The tablecloth is not the background, it is the skeleton. The green plaid first determines the grid of the
-  entire painting, and then cups, bottles, grapes and newspapers are stuffed into the grid; the shadows of the objects are
-  painted as solid blocks of color, as heavy as the objects.
-
-  Gris, "Still Life with Checkered Tablecloth", 1915, oil and graphite on canvas, 116.2 × 89.2 cm, collected by the Metropolitan
-  Museum of Art, New York. A green plaid tablecloth covers the scene. On the table are a bunch of grapes, wine glasses, beer
-  bottles, fruit plates and a copy of the Journal; letters and ne'
+description_zh: 作为欧洲的一件油画，《有格纹桌布的静物》（胡安·格里斯，1915）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
+description_en: Under the human world comes the oil painting work Still Life with Checked Tablecloth (Juan Gris, 1915) from
+  Europe, on the daily life theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
 evidence:
   claim: 1915；oil and graphite on canvas；116.2 × 89.2 cm；The Metropolitan Museum of Art
   basis: 大都会艺术博物馆藏品页与维基共享资源文件页逐项核对
@@ -116,11 +112,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《有格纹桌布的静物》（胡安·格里斯，1915）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Still Life with Checked Tablecloth (Juan Gris, 1915) adds a Oil and graphite on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil and graphite on canvas sample to the 欧洲 sequence, dated 1915, for comparison with related works across
-  periods.
+why_here_zh: 欧洲序列收下《有格纹桌布的静物》（胡安·格里斯，1915），看的是它以油画处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The Europe sequence keeps Still Life with Checked Tablecloth (Juan Gris, 1915) for its oil painting handling
+  of the daily life theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Still Life with Checked Tablecloth (Juan Gris, 1915) is added to the Europe sequence for its oil painting treatment
+  of the daily life theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -132,10 +128,12 @@ image_bytes: 568887
 image_original_sha256: a65919e253b3d7aee546540aa4fe4403eae13a4baba46797b60fb51697808a73
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件油画样本：《有格纹桌布的静物》，1915，可与同地区及跨时段的日常题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 桌布不是背景，是骨架。绿色格纹先定下整个画面的网格，杯子、瓶子、葡萄和报纸再被塞进格子里；物体的影子被画成实实在在的色块，和物体一样重。

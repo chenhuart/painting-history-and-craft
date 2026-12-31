@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:A South Easter off the Cape – Thomas Baines.jpg；Public domain；数字复制件。
 description_zh: 画面描绘一艘双桅纵帆船在好望角外海遭遇“东南风暴”（South Easter）：船身被风浪压得倾斜，帆索绷紧，浪峰在船舷旁翻起白沫，天空被厚重的灰云压暗。画家以深色浪谷与亮色浪花构成强烈的明暗对照，把南部非洲海域常态化的风暴经验转换为戏剧性的海难图像。
-description_en: A schooner heels over under the South Easter off the Cape, its sails and rigging strained, white
-  water breaking against the hull, and heavy grey cloud lowering over a dark sea. Baines builds the drama from dark
-  troughs and bright foam, turning the Cape's notorious south-easterly gales into a compact image of maritime hazard.
+description_en: A schooner heels over under the South Easter off the Cape, its sails and rigging strained, white water breaking
+  against the hull, and heavy grey cloud lowering over a dark sea. Baines builds the drama from dark troughs and bright foam,
+  turning the Cape's notorious south-easterly gales into a compact image of maritime hazard.
 note: '画面描绘一艘双桅纵帆船在好望角外海遭遇“东南风暴”（South Easter）：船身被风浪压得倾斜，帆索绷紧，浪峰在船舷旁翻起白沫，天空被厚重的灰云压暗。画家以深色浪谷与亮色浪花构成强烈的明暗对照，把南部非洲海域常态化的风暴经验转换为戏剧性的海难图像。
 
 
@@ -79,11 +79,11 @@ note: '画面描绘一艘双桅纵帆船在好望角外海遭遇“东南风暴�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南非19世纪海事风暴绘画，补足开普海景中“危险天气”而非平静港口的叙事面。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入南非19世纪海事风暴绘画，补足开普海景中“危险天气”而非平静港口的叙事面。
-purpose_en: Adds a nineteenth-century South African storm-at-sea painting, balancing calm harbour views with the
-  Cape's hazardous weather.
+purpose_en: Adds a nineteenth-century South African storm-at-sea painting, balancing calm harbour views with the Cape's hazardous
+  weather.
 why_here_zh: 站内海景多为平静港湾与山景，这件作品把开普“东南风暴”这一地方性气候经验带入画面，可与桌湾港口画和山景条目互文，补足南非殖民地风景中人与海洋风险的关系与船员经验。
-why_here_en: The archive's seascapes mostly show calm harbours and mountains; this painting brings the Cape's local
-  South Easter gale and maritime risk into the same visual field.
+why_here_en: The archive's seascapes mostly show calm harbours and mountains; this painting brings the Cape's local South
+  Easter gale and maritime risk into the same visual field.
 story_routes:
 - sky-sea-mountain-sublime
 - landscape-empire-survey
@@ -128,16 +128,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.straussart.co.za/auctions/lot/16-oct-2017/551
-  description: A schooner heels over under the South Easter off the Cape, its sails and rigging strained, white
-    water breaking against the hull, and heavy grey cloud lowering over a dark sea. Baines builds the drama from
-    dark troughs and bright foam, turning the Cape's notorious south-easterly gales into a compact image of maritime
-    hazard.
+  description: A schooner heels over under the South Easter off the Cape, its sails and rigging strained, white water breaking
+    against the hull, and heavy grey cloud lowering over a dark sea. Baines builds the drama from dark troughs and bright
+    foam, turning the Cape's notorious south-easterly gales into a compact image of maritime hazard.
   date_original: 4 March 1849
   source_ref: File:A South Easter off the Cape – Thomas Baines.jpg
   file_or_record: File:A South Easter off the Cape – Thomas Baines.jpg
 evidence:
-  claim: 'A South Easter off the Cape (4 March 1849), Thomas Baines; Private collection (2017 auction record, see
-    source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'A South Easter off the Cape (4 March 1849), Thomas Baines; Private collection (2017 auction record, see source page);
+    source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:A South Easter off the Cape – Thomas Baines.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:A_South_Easter_off_the_Cape_%E2%80%93_Thomas_Baines.jpg
@@ -153,6 +152,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1849-03-04 一致。
 ---
 
 ## 中文

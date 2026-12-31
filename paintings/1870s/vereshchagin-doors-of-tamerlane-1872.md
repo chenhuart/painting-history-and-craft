@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Двери Тимура (Тамерлана).jpg；Public domain；数字复制件。
 description_zh: 《帖木儿之门》描绘撒马尔罕古尔-埃米尔陵墓入口的两扇木门：门扇高耸，表面密布雕刻纹样与阿拉伯文书法，一位身披长袍的守门人靠坐在门旁阴影中，光线从侧面切入，使木门的纹理与人物轮廓同时凸显。
-description_en: The Doors of Tamerlane shows the tall carved wooden doors of Timur's mausoleum in Samarkand, covered
-  with ornament and Arabic inscriptions, a robed figure seated in the shadow beside them as raking light picks out
-  texture and silhouette.
+description_en: The Doors of Tamerlane shows the tall carved wooden doors of Timur's mausoleum in Samarkand, covered with
+  ornament and Arabic inscriptions, a robed figure seated in the shadow beside them as raking light picks out texture and
+  silhouette.
 note: '《帖木儿之门》描绘撒马尔罕古尔-埃米尔陵墓入口的两扇木门：门扇高耸，表面密布雕刻纹样与阿拉伯文书法，一位身披长袍的守门人靠坐在门旁阴影中，光线从侧面切入，使木门的纹理与人物轮廓同时凸显。
 
 
@@ -79,12 +79,11 @@ note: '《帖木儿之门》描绘撒马尔罕古尔-埃米尔陵墓入口的两
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚伊斯兰建筑与书法的油画样本，与已有波斯细密画和帖木儿手稿形成媒介对照。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入中亚伊斯兰建筑与书法的油画样本，与已有波斯细密画和帖木儿手稿形成媒介对照。
-purpose_en: Adds a painted record of Central Asian Islamic architecture and calligraphy, complementing existing
-  Persian miniatures and Timurid manuscripts.
+purpose_en: Adds a painted record of Central Asian Islamic architecture and calligraphy, complementing existing Persian miniatures
+  and Timurid manuscripts.
 why_here_zh: 站内中亚条目多为细密画与手稿，缺少19世纪油画对撒马尔罕建筑的书画与空间记录；《帖木儿之门》把木雕、阿拉伯文书法与守门人放在同一画面，既补伊斯兰建筑线索，也让中亚的“信仰与文字”有了油画样本。
-why_here_en: Central Asian records were mostly miniatures and manuscripts; The Doors of Tamerlane adds a painted
-  view of Samarkand's architecture, carving and Arabic calligraphy with a seated guardian, anchoring faith and text
-  threads in oil.
+why_here_en: Central Asian records were mostly miniatures and manuscripts; The Doors of Tamerlane adds a painted view of Samarkand's
+  architecture, carving and Arabic calligraphy with a seated guardian, anchoring faith and text threads in oil.
 story_routes:
 - faith-visualized
 - orientalism-countergaze
@@ -129,15 +128,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: '[1]'
-  description: The Doors of Tamerlane shows the tall carved wooden doors of Timur's mausoleum in Samarkand, covered
-    with ornament and Arabic inscriptions, a robed figure seated in the shadow beside them as raking light picks
-    out texture and silhouette.
+  description: The Doors of Tamerlane shows the tall carved wooden doors of Timur's mausoleum in Samarkand, covered with ornament
+    and Arabic inscriptions, a robed figure seated in the shadow beside them as raking light picks out texture and silhouette.
   date_original: '1872'
   source_ref: File:Двери Тимура (Тамерлана).jpg
   file_or_record: File:Двери Тимура (Тамерлана).jpg
 evidence:
-  claim: 'The Doors of Tamerlane (1872), Vasily Vereshchagin; Public collection, Russia (see source page); source:
-    Wikimedia Commons file page and license metadata.'
+  claim: 'The Doors of Tamerlane (1872), Vasily Vereshchagin; Public collection, Russia (see source page); source: Wikimedia
+    Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Двери Тимура (Тамерлана).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%B5%D1%80%D0%B8_%D0%A2%D0%B8%D0%BC%D1%83%D1%80%D0%B0_(%D0%A2%D0%B0%D0%BC%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B0).jpg
@@ -153,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1872date QS:P571,+1872-00-00T00:00:00Z/9），记录年份 1872 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Amrita Sher-Gil - Self Portrait with Easel.jpg；Public domain；数字复制件。
 description_zh: 画面中的年轻女画家侧身凝视镜面，深色头发与白皙面孔在暖褐色背景前形成强烈对比，笔触厚实而略带表现主义色彩。她穿着简单上衣，神情冷静，画面既像传统自画像，也透出对性别、身份与艺术家职业的自觉。
-description_en: The young painter turns sideways toward a mirror, her dark hair and pale face set against a warm
-  brown ground in thick, slightly expressionist brushwork; the calm, self-possessed gaze stages the artist's awareness
-  of gender, identity and vocation.
+description_en: The young painter turns sideways toward a mirror, her dark hair and pale face set against a warm brown ground
+  in thick, slightly expressionist brushwork; the calm, self-possessed gaze stages the artist's awareness of gender, identity
+  and vocation.
 note: '画面中的年轻女画家侧身凝视镜面，深色头发与白皙面孔在暖褐色背景前形成强烈对比，笔触厚实而略带表现主义色彩。她穿着简单上衣，神情冷静，画面既像传统自画像，也透出对性别、身份与艺术家职业的自觉。
 
 
@@ -81,8 +81,8 @@ note: '画面中的年轻女画家侧身凝视镜面，深色头发与白皙面�
 purpose_zh: 补入南亚的布面油画样本，用于完成区域配额并扩展该地区在1931年前后图像脉络中的覆盖。
 purpose_en: Adds a painting sample from South Asia to complete the regional quota and broaden coverage around 1931.
 why_here_zh: 谢尔-吉尔是现代南亚绘画与女性艺术家的双重要角，本自画像补入后可与20世纪欧洲现代主义、孟加拉学派及印度现代画家对读，理解殖民地与后殖民语境中的女性主体性。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: Sher-Gil is central to modern South Asian painting and to women artists' history; this self-portrait
-  links European modernism, Bengal School debates and postcolonial questions of female subjectivity.
+why_here_en: Sher-Gil is central to modern South Asian painting and to women artists' history; this self-portrait links European
+  modernism, Bengal School debates and postcolonial questions of female subjectivity.
 story_routes:
 - who-paints-anonymous-women
 - body-fashion-gaze
@@ -125,15 +125,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.knma.in/artist/amrita-sher-gil
-  description: The young painter turns sideways toward a mirror, her dark hair and pale face set against a warm
-    brown ground in thick, slightly expressionist brushwork; the calm, self-possessed gaze stages the artist's awareness
-    of gender, identity and vocation.
+  description: The young painter turns sideways toward a mirror, her dark hair and pale face set against a warm brown ground
+    in thick, slightly expressionist brushwork; the calm, self-possessed gaze stages the artist's awareness of gender, identity
+    and vocation.
   date_original: '1931'
   source_ref: File:Amrita Sher-Gil - Self Portrait with Easel.jpg
   file_or_record: File:Amrita Sher-Gil - Self Portrait with Easel.jpg
 evidence:
-  claim: 'Self-Portrait by Amrita Sher-Gil (1931), Amrita Sher-Gil; Source collection (see Wikimedia Commons file
-    page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Self-Portrait by Amrita Sher-Gil (1931), Amrita Sher-Gil; Source collection (see Wikimedia Commons file page); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Amrita Sher-Gil - Self Portrait with Easel.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_-_Self_Portrait_with_Easel.jpg
@@ -149,6 +149,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 before 1941date QS:P,+1941-00-00T00:00:00Z/7,P1326,+1941-00-00T00:00:00Z/9（年 1941），与记录年份
+  1931 不一致，待核。
 ---
 
 ## 中文

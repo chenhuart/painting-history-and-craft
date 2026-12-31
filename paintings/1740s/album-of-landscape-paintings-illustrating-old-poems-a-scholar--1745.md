@@ -83,14 +83,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 华岩是“扬州八怪”之一，他拒绝接受正统的绘画观念。
-description_en: 'A 1745 Chinese album with color on paper: "Ancient Poetry as a Painting Album: A Waiter Studying the Ink
-  Drawing Next to the Book Desk". The center of each painting is 11.2 x 13.1 cm, and the closed pages are 15.4 x 18.5 cm.
-  Record signed by Hua Yan - Source Station Description: One of the Eight Eccentrics of Yangzhou, who refused to accept orthodox
-  concepts of painting; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
-
-  The scene of studying ink next to a book table is a mirror image of "calligraphy and painting itself" in literati paintings:
-  the scholar w'
+description_zh: 《古诗为画册：书案旁侍童研墨图》（華喦，1745）出自華喦之手，中国，纸本设色。它属于文字题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing
+  the Ink (Hua Yan, 1745) is an ink and colour on paper work from China, belonging to the text theme under all things. Look
+  first at how the subject is arranged and how the surface of the ink and colour on paper is handled; title, maker and date
+  follow the source record.'
 note: '一册1745年的中国纸本设色册页：《古诗为画册：书案旁侍童研墨图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，拒绝接受正统的绘画观念；克利夫兰艺术博物馆以 Perkins
   纪念基金入藏，CC0 开放。
 
@@ -154,19 +151,23 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《古诗为画册：书案旁侍童研墨图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Ta (Hua Yan, 1745) adds a Album leaf; ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 给中国序列添上《古诗为画册：书案旁侍童研墨图》（華喦，1745），理由与纸本设色和文字有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside
+  Preparing the Ink (Hua Yan, 1745) its place in the China sequence: its ink and colour on paper medium and its comparability
+  on the text theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: 'Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the
+  Ink (Hua Yan, 1745) takes an ink and colour on paper spot in the China sequence, linking works of the same region across
+  periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《古诗为画册：书案旁侍童研墨图》为中国序列的纸本设色注脚：華喦，1745，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![古诗为画册：书案旁侍童研墨图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-a-scholar--1745-b7282938.jpg)

@@ -94,14 +94,10 @@ object_year: 1586
 attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
-description_zh: 《苏切维察修道院：德行之梯（局部）》，1586年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'A 1586 fresco (detail): The Ladder of Virtue on the facade of the Sucevica Monastery. The record is signed
-  "Author unknown", the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0; the
-  source site indicates that it is a photo of the mural on site, and the pixels can be found in the image description.
-
-  Source Note (Romanian): The history of the Sucevica Monastery is closely linked to the Movilă family - the monastery began
-  as a small wooden hermitage of the monk Pahome, and the masonry church was built by Gheorghe Movilă at the end of the sixteenth
-  cen'
+description_zh: 《苏切维察修道院：德行之梯（局部）》由佚名作于1586，欧洲，湿壁画，痕迹题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) (作者不详（源站未著录）, 1586) is a work from Europe in fresco
+  on the traces theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
 note: '一幅 1586 年的湿壁画（局部）：苏切维察修道院外墙的《德行之梯》。记录署名「作者不详」，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放；源站注明为壁画现场照片，像素见图像著录。
 
 
@@ -162,19 +158,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《苏切维察修道院：德行之梯（局部）》（作者不详（源站未著录），1586）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) (作者不详（源站未著录）, 1586) adds a fresco (exterior wall)
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a fresco (exterior wall) sample to the 欧洲 sequence, dated 1586, for comparison with related works across
-  periods.
+why_here_zh: 《苏切维察修道院：德行之梯（局部）》归入欧洲序列，着眼点在湿壁画与痕迹两个面向：1586的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) was chosen to give the Europe sequence a fresco work
+  on the traces theme (作者不详（源站未著录）, 1586); it reads well against entries from the same region and from other periods.
+purpose_en: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) (作者不详（源站未著录）, 1586) takes a fresco spot in the Europe
+  sequence, linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1586，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《苏切维察修道院：德行之梯（局部）》（佚名，1586）补入欧洲序列，用来观察湿壁画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![苏切维察修道院：德行之梯（局部），湿壁画（外墙），1586年](https://pre19century.chenhua.net/paintings/1580s/inp-sucevita-1586-a3bf8a25.jpg)
 

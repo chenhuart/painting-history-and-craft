@@ -91,18 +91,12 @@ note: '一幅约 1895 至 1900 年间的油画，题为《溪流》，塞尚作�
 
 
   这张画的著录尺寸依馆藏记录。在塞尚的晚年探索里，溪流证明了他真正关心的不是水，而是“看”本身：当一切对象都被译成色块，风景反而获得了绘画自己的秩序。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《溪流》，作者或署名为保罗·塞尚，年代著录为c. 1895–1900。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Cézanne treated streams, rocks and trees into the same set of brushstrokes; the water was not a reflection,
-  but another set of slanted blocks of color.
-
-  An oil painting titled "Stream" by Cézanne, circa 1895-1900, in the collection of the Cleveland Museum of Art, open under
-  CC0. The picture is of a valley in the Provence countryside: water, rocks and trees are treated with the same set of brushstrokes.
-  The water is not a reflection, but another set of sloping color blocks.
-
-  In his later years, Cézanne repeatedly returned to the waters and rock walls near Provence, and streams were his old subjec'
-why_here_zh: 《溪流》（保罗·塞尚，c. 1895–1900）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Brook (Paul Cezanne, c. 1895–1900) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《溪流》（保罗·塞尚，c. 1895–1900）是欧洲的一件油画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the cosmos comes the oil painting work The Brook (Paul Cezanne, c. 1895–1900) from Europe, on the landscape
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在欧洲的风景题材条目之间，《溪流》（保罗·塞尚，c. 1895–1900）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The Brook (Paul Cezanne, c. 1895–1900) is in the Europe sequence because it turns the landscape theme into an
+  oil painting image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -124,15 +118,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1895–1900, for comparison with related works across periods.
+purpose_en: The Brook (Paul Cezanne, c. 1895–1900) enters the Europe sequence as an oil painting specimen for comparison across
+  periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1895–1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画：《溪流》，保罗·塞尚，c. 1895–1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 塞尚把溪流、岩石和树处理成同一套笔触；水不是倒影，而是另一组倾斜的色块。

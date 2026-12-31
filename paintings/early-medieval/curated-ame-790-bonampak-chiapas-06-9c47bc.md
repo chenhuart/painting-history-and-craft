@@ -65,9 +65,8 @@ attribution_status: anonymous
 version_status: original
 provenance_note: 维基共享资源文件页：File:Bonampak, Chiapas. 06.JPG；CC BY-SA 3.0；数字复制件。
 description_zh: 博南帕克三室壁画以鲜亮的玛雅蓝、赤红与赭黄描绘贵族宴会、战争与审判献俘：战士在平台上搏斗，俘虏被押解，贵族与随从身着羽饰与豹皮，人物动作饱满，几乎填满整个房间。壁画上的玛雅文字与图像共同记录王权与战功。
-description_en: The Bonampak murals use Maya blue, red and ochre across three rooms to depict courtly feasting,
-  battle and the presentation of captives, filling the narrative with richly dressed lords, warriors and captives
-  in vigorous movement.
+description_en: The Bonampak murals use Maya blue, red and ochre across three rooms to depict courtly feasting, battle and
+  the presentation of captives, filling the narrative with richly dressed lords, warriors and captives in vigorous movement.
 note: '博南帕克三室壁画以鲜亮的玛雅蓝、赤红与赭黄描绘贵族宴会、战争与审判献俘：战士在平台上搏斗，俘虏被押解，贵族与随从身着羽饰与豹皮，人物动作饱满，几乎填满整个房间。壁画上的玛雅文字与图像共同记录王权与战功。
 
 
@@ -81,8 +80,8 @@ note: '博南帕克三室壁画以鲜亮的玛雅蓝、赤红与赭黄描绘贵�
 purpose_zh: 补入美洲的湿壁画样本，用于完成区域配额并扩展该地区在790年前后图像脉络中的覆盖。
 purpose_en: Adds a fresco sample from The Americas to complete the regional quota and broaden coverage around 790.
 why_here_zh: 博南帕克壁画是前哥伦布美洲绘画的巅峰之一，补入后与特奥蒂瓦坎、圣巴托洛壁画及玛雅写本并列，展示美洲绘画在人物叙事与色彩上的成就。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: Bonampak is a high point of pre-Columbian painting; together with Teotihuacan, San Bartolo and Maya
-  codices it shows the narrative ambition and colour technology of ancient American painting.
+why_here_en: Bonampak is a high point of pre-Columbian painting; together with Teotihuacan, San Bartolo and Maya codices it
+  shows the narrative ambition and colour technology of ancient American painting.
 story_routes:
 - war-disaster-witness
 - fresco-mosaic-manuscript
@@ -125,15 +124,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY-SA 3.0
   credit: Own work
-  description: The Bonampak murals use Maya blue, red and ochre across three rooms to depict courtly feasting, battle
-    and the presentation of captives, filling the narrative with richly dressed lords, warriors and captives in
-    vigorous movement.
+  description: The Bonampak murals use Maya blue, red and ochre across three rooms to depict courtly feasting, battle and
+    the presentation of captives, filling the narrative with richly dressed lords, warriors and captives in vigorous movement.
   date_original: c. 790
   source_ref: File:Bonampak, Chiapas. 06.JPG
   file_or_record: File:Bonampak, Chiapas. 06.JPG
 evidence:
-  claim: 'Bonampak Murals: Battle and Presentation of Captives (c. 790), Anonymous Maya painters; Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Bonampak Murals: Battle and Presentation of Captives (c. 790), Anonymous Maya painters; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Bonampak, Chiapas. 06.JPG
   reference_url: https://commons.wikimedia.org/wiki/File:Bonampak,_Chiapas._06.JPG
@@ -149,6 +147,9 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 2014-04-14 17:18:30（年 2014），与记录年份 790 不一致，待核。
 ---
 
 ## 中文

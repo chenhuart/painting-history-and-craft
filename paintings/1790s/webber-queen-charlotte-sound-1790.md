@@ -63,12 +63,12 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center
-  for British Art.jpg；CC0；数字复制件。
+provenance_note: 维基共享资源文件页：File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British
+  Art.jpg；CC0；数字复制件。
 description_zh: 约翰·韦伯《新西兰夏洛特女王峡湾》以水彩记录库克船队停泊的峡湾：两侧陡峭山体向画面深处退去，前景水面平静，远处山峰以淡蓝灰晕染，呈现场勘测绘式的冷静观察。
-description_en: 'John Webber''s watercolour of Queen Charlotte Sound records the inlet used by Cook''s ships: steep
-  hills recede on both sides, calm water in the foreground and distant peaks washed in pale blue-grey in the manner
-  of an expedition survey.'
+description_en: 'John Webber''s watercolour of Queen Charlotte Sound records the inlet used by Cook''s ships: steep hills
+  recede on both sides, calm water in the foreground and distant peaks washed in pale blue-grey in the manner of an expedition
+  survey.'
 note: '约翰·韦伯《新西兰夏洛特女王峡湾》以水彩记录库克船队停泊的峡湾：两侧陡峭山体向画面深处退去，前景水面平静，远处山峰以淡蓝灰晕染，呈现场勘测绘式的冷静观察。
 
 
@@ -80,11 +80,11 @@ note: '约翰·韦伯《新西兰夏洛特女王峡湾》以水彩记录库克�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入新西兰早期欧洲目击式风景水彩，与后期毛利肖像和殖民风景形成时间对照。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入新西兰早期欧洲目击式风景水彩，与后期毛利肖像和殖民风景形成时间对照。
-purpose_en: Adds an early European eyewitness watercolour of New Zealand, forming a chronological counterpoint to
-  later Māori portraits and colonial landscapes.
+purpose_en: Adds an early European eyewitness watercolour of New Zealand, forming a chronological counterpoint to later Māori
+  portraits and colonial landscapes.
 why_here_zh: 站内大洋洲风景多为版画复制或库克船队人物像，缺少直接的水彩现场记录；韦伯这件1790年耶鲁藏峡湾图补上新西兰南岛地理样本，也把测绘、帝国航线与风景观看联系起来。
-why_here_en: Oceanic landscape entries were mostly prints or figures; Webber's 1790 Yale watercolour adds a direct
-  New Zealand field record linking surveying, imperial routes and landscape seeing.
+why_here_en: Oceanic landscape entries were mostly prints or figures; Webber's 1790 Yale watercolour adds a direct New Zealand
+  field record linking surveying, imperial routes and landscape seeing.
 story_routes:
 - mountains-landscape
 - landscape-empire-survey
@@ -128,20 +128,17 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: Yale Center for British Art
-  description: 'John Webber''s watercolour of Queen Charlotte Sound records the inlet used by Cook''s ships: steep
-    hills recede on both sides, calm water in the foreground and distant peaks washed in pale blue-grey in the manner
-    of an expedition survey.'
+  description: 'John Webber''s watercolour of Queen Charlotte Sound records the inlet used by Cook''s ships: steep hills recede
+    on both sides, calm water in the foreground and distant peaks washed in pale blue-grey in the manner of an expedition
+    survey.'
   date_original: '1790'
-  source_ref: File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British
-    Art.jpg
-  file_or_record: File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British
-    Art.jpg
+  source_ref: File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British Art.jpg
+  file_or_record: File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British Art.jpg
 evidence:
-  claim: 'Queen Charlotte''s Sound, New Zealand (1790), John Webber; Yale Center for British Art (B1978.43.1314);
-    source: Wikimedia Commons file page and license metadata.'
+  claim: 'Queen Charlotte''s Sound, New Zealand (1790), John Webber; Yale Center for British Art (B1978.43.1314); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British
-    Art.jpg
+  catalog_id: File:John Webber - Queen Charlotte's Sound, New Zealand - B1978.43.1314 - Yale Center for British Art.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:John_Webber_-_Queen_Charlotte%27s_Sound,_New_Zealand_-_B1978.43.1314_-_Yale_Center_for_British_Art.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -155,6 +152,9 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1790 一致。
 ---
 
 ## 中文

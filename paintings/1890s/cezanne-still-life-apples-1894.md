@@ -56,16 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 塞尚 1893–1894 年的油画，65.4 × 81.6 厘米，盖蒂博物馆藏。绿色陶罐、藤编酒瓶、蓝白瓷糖罐和一盘苹果挤在蓝印花桌布上；白布堆起，像一片折起来的地形。
-description_en: 'The apples did not roll, the jar did not fall; the edge of the table was not visible at all, and the white
-  cloth supported a terrain on its own. Cézanne replaced the stability seen with one eye with the instability seen with two
-  eyes at the same time.
-
-  Oil on canvas by Cézanne 1893-1894, 65.4 × 81.6 cm, Getty Museum, Los Angeles, public domain. Green clay pots, rattan wine
-  bottles, blue and white porcelain sugar bowls and a plate of apples are crowded on the blue printed tablecloth; the white
-  cloth is piled up like a folded terrain.
-
-  Cézanne''s still lifes never pursue a complete table setting: u'
+description_zh: 《静物：苹果》（保罗·塞尚，1893–94）以油画完成，属于欧洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Still Life with Apples, made by Paul Cézanne in 1893–94, is from Europe, in oil painting, on the daily life
+  theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 evidence:
   claim: 1893–94，Still Life with Apples，保罗·塞尚，盖蒂博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -114,10 +108,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《静物：苹果》（保罗·塞尚，1893–94）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Still Life with Apples (Paul Cézanne, 1893–94) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1893–94, for comparison with related works across periods.
+why_here_zh: 《静物：苹果》（保罗·塞尚，1893–94）之所以在欧洲序列里，是因为它把日常题材做成了油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Still Life with Apples (Paul Cézanne, 1893–94) is used as an oil painting sample of the
+  daily life theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Adds an oil painting work to the Europe sequence — Still Life with Apples (Paul Cézanne, 1893–94) — for comparison
+  with related entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +125,12 @@ image_bytes: 281038
 image_original_sha256: 706e8159aa7611ed5be3e7f22147bb928c200fde2990cce993ad77d272afbd05
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1893–94，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《静物：苹果》（保罗·塞尚，1893–94）在欧洲序列中占一个油画的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 苹果没有滚，罐子也没有倒；桌沿根本看不见，白布自己撑起了一片地形。塞尚把一只眼睛看到的稳定，换成了两只眼睛同时看到的不稳定。

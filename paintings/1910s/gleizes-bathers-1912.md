@@ -59,14 +59,10 @@ curation_theme: 城市与日常
 attribution_status: confirmed
 version_status: original
 provenance_note: 公版图像；本页不作真伪或完残状态鉴定。
-description_zh: 格莱兹《浴者》，1912，布面油画，105 × 171 厘米，巴黎现代艺术博物馆。一群浴者在河岸与树石之间，身体被切成厚重的几何体块；背景的房屋、树冠和云也按同样的切面处理，人物与风景连成一片。
-description_en: 'The bather does not come out of the water, but grows out of the landscape. The body, tree trunks, roofs,
-  and clouds are made of the same kind of cross-section, and the human boundary and the mountain boundary are borrowed from
-  each other; this is a painting that depicts "groups" as terrain.
-
-  Glaze, "The Bathers", 1912, oil on canvas, 105 × 171 cm, collection of the Museum of Modern Art, Paris. A group of bathers
-  are between the river bank and trees and rocks. Their bodies are cut into thick geometric blocks. The houses, tree crowns
-  and clouds in the background are also processed in the same way'
+description_zh: 欧洲的人间主题下收有日常题材的油画作品《浴者》（阿尔贝·格莱兹，1912）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The Bathers, made by Albert Gleizes in 1912, is from Europe, in oil painting, on the daily life theme. It
+  sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods; details
+  follow the source page.
 evidence:
   claim: 1912；oil on canvas；105 × 171 cm；Musée d'Art Moderne de la Ville de Paris
   basis: 维基共享资源文件页与通行馆藏著录逐项核对
@@ -117,10 +113,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《浴者》（阿尔贝·格莱兹，1912）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Bathers (Albert Gleizes, 1912) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《浴者》（阿尔贝·格莱兹，1912）是油画与日常题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。同地区与跨年代的作品都可以与它并读。
+why_here_en: Placed in the Europe sequence, The Bathers (Albert Gleizes, 1912) adds an oil painting sample and a reference
+  point for the daily life theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: Brings The Bathers (Albert Gleizes, 1912) into the Europe sequence as an oil painting reference point for the
+  daily life theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -132,10 +129,12 @@ image_bytes: 190235
 image_original_sha256: 3df71928dc87d0ee0dcc8864597aa05e9ae833427b92c74586a784d22a834ba8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《浴者》（阿尔贝·格莱兹，1912），可与日常题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 浴者不是从水里走出来，而是从风景里长出来。身体、树干、屋顶和云用同一种切面搭成，人的边界和山的边界互相借用；这是一幅把“群体”画成地形的画。

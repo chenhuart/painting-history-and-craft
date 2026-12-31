@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 8.9 x 10 cm, full page 20.3 x
-  14 cm. Signed Shrivana; now in the collection of the Cleveland Museum of Art, gifted by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: In order to persuade the king not to execute the prince just because of the maid''s accusation, each of the
-  king''s seven ministers told a story. This page belongs to the Eighth Night - the treacherous wife returns to the terrace
-  after caressing her lover. The terrace and the characters form the main body of the picture. The story framework of the
-  Seven Mini'
+description_zh: 《鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上》（Shravana，c. 1560）——南亚的蛋彩，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot):
+  Eighth Night, made by Shravana in c. 1560, is from South Asia, in tempera, on the faces theme. It sits within the human
+  world and the South Asia sequence, to be read beside works of the same region and of other periods; details follow the source
+  page.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 8.9×10 厘米，整页 20.3×14 厘米。记录署名 Shrivana（施拉瓦纳）；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以
   CC0 开放。
 
@@ -146,19 +143,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上》（Shravana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The deceitful wife returns to her terrace after caressing her lover, f (Shravana, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 《鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上》（Shravana，c. 1560）在南亚序列中的位置由两点决定：蛋彩的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'The South Asia sequence keeps The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama
+  (Tales of a Parrot): Eighth Night (Shravana, c. 1560) for its tempera handling of the faces theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.'
+purpose_en: 'The deceitful wife returns to her terrace after caressing her lover, from a Tuti-nama (Tales of a Parrot): Eighth
+  Night (Shravana, c. 1560) is added to the South Asia sequence for its tempera treatment of the faces theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上》（Shravana，c. 1560）补入南亚序列，用来观察蛋彩在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-deceitful-wife-returns-to-her-terrace-after-caressing-her--1555-086ae188.jpg)

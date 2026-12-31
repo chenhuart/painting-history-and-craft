@@ -84,17 +84,12 @@ note: '一幅1830年的布面油画：《自由引导人民》——袒露上身
 
 
   临这幅画先找三色旗：旗在画面中上部，红白蓝正压在人群之上——构图的中心不是女神的脸，是旗；再看前景那个举枪的少年，他的姿势几乎要把观者一起卷进街垒。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《自由引导人民》，作者或署名为欧仁·德拉克罗瓦，年代著录为1830。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1830: "Liberty Leading the People" - the topless Lady Liberty holds the tricolor
-  flag high and leads the people behind the barricades forward. Recorded and signed by Eugène Delacroix—the master of French
-  Romanticism and the liberator of color and brushstrokes—now in the Louvre Museum in Paris. The painting is 260 × 325 cm.
-  It is in the public domain.
-
-  In July 1830, Charles X issued an edict dissolving Parliament and suppressing freedom of the press. The Parisians overthrew
-  the Bourbon restoration dynasty in a three-day uprising, known in history as the "Three Days'
-why_here_zh: 《自由引导人民》（欧仁·德拉克罗瓦，1830）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 自由引导人民 (欧仁·德拉克罗瓦, 1830) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《自由引导人民》（欧仁·德拉克罗瓦，1830）出自欧仁·德拉克罗瓦之手，欧洲，油画（布面）。它属于权利题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 《自由引导人民》 (the maker, 1830) is a work from Europe in oil on canvas on the rights theme. Composition, light
+  and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 《自由引导人民》归入欧洲序列，着眼点在油画（布面）与权利两个面向：1830的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The Europe sequence keeps 《自由引导人民》 (the maker, 1830) for its oil on canvas handling of the rights theme; set
+  beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1830, for comparison with related works across periods.
+purpose_en: Brings 《自由引导人民》 (the maker, 1830) into the Europe sequence as an oil on canvas reference point for the rights
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1830，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《自由引导人民》为欧洲序列的油画（布面）注脚：欧仁·德拉克罗瓦，1830，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《自由引导人民》](https://paint19c.chenhua.net/paintings/1830s/delacroix-liberty-1830-6ea9fb95.jpg)

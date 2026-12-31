@@ -64,13 +64,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: ''
-description_zh: 《林迪斯法恩福音书》圣马太肖像页（f.25v），约 710—721 年，大英图书馆藏。
-description_en: 'This miniature painting is from the Lindisfarne Gospels, painted around AD 710-721, one of the most important
-  manuscripts of Anglo-Saxon island art. St. Matthew sits in the center of the painting, holding a pen and book, lowering
-  his head to write; beside him is a winged figure symbolizing him, surrounded by interlaced patterns and bright color bands.
-
-  Island art combines Christian iconography with local geometric decorative traditions: interweaving curves, symmetrical borders,
-  and bright mineral colors of red, yellow, blue, and green form a highly decorative visual language. The manuscript is'
+description_zh: 林迪斯法恩的埃德弗里斯（推定）的《林迪斯法恩福音书：圣马太肖像》（约 710—721）以羊皮纸手抄本设色呈现文字题材，属于欧洲的信仰一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Lindisfarne Gospels: St Matthew (f.25v) (Eadfrith of Lindisfarne (presumed), 约 710—721) is executed in coloured
+  parchment manuscript and belongs to the text theme of Europe. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
 note: '这幅细密画来自约作于公元 710 至 721 年的《林迪斯法恩福音书》，是盎格鲁-撒克逊海岛艺术最重要的手抄本之一。圣马太坐在画面中央，手持笔与书，低头书写；身旁是象征他的带翼人形，四周填满交织纹样与鲜艳色带。
 
 
@@ -99,19 +96,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《林迪斯法恩福音书：圣马太肖像》（林迪斯法恩的埃德弗里斯（推定），约 710—721）为欧洲序列提供一件羊皮纸手抄本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Lindisfarne Gospels: St Matthew (f.25v) (Eadfrith of Lindisfarne (presumed), 约 710—721) adds a Pigment and ink
-  on vellum sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Pigment and ink on vellum sample to the 欧洲 sequence, dated 约 710—721, for comparison with related works
-  across periods.
+why_here_zh: 《林迪斯法恩福音书：圣马太肖像》（林迪斯法恩的埃德弗里斯（推定），约 710—721）被收进欧洲序列，看重的是它的羊皮纸手抄本设色质地与文字题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'In the Europe sequence, Lindisfarne Gospels: St Matthew (f.25v) (Eadfrith of Lindisfarne (presumed), 约 710—721)
+  serves as an example of coloured parchment manuscript and text imagery; set against works from the same region and elsewhere,
+  it shows how painting conventions carried on and changed over time.'
+purpose_en: 'A coloured parchment manuscript entry for the Europe sequence: Lindisfarne Gospels: St Matthew (f.25v) (Eadfrith
+  of Lindisfarne (presumed), 约 710—721), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件羊皮纸手抄本设色样本，年代著录为约 710—721，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《林迪斯法恩福音书：圣马太肖像》（林迪斯法恩的埃德弗里斯（推定），约 710—721）放进欧洲绘画的文字线索，与同序列的羊皮纸手抄本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

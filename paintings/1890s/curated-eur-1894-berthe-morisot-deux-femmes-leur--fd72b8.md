@@ -64,17 +64,16 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Berthe Morisot -Deux femmes à leur toilette.jpg；Public domain；数字复制件。
-description_zh: 《Berthe Morisot -Deux femmes à leur toilette》是欧洲欧洲传统绘画中的一件油画作品，作者为Berthe Morisot，年代约1894年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, c. 1894) is a Oil painting work from Europe,
-  placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-note: 《Berthe Morisot -Deux femmes à leur toilette》是欧洲欧洲传统绘画中的一件油画作品，作者为Berthe Morisot，年代约1894年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1894年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1894 and supporting
-  comparison with related works.
-why_here_zh: 《Berthe Morisot -Deux femmes à leur toilette》（Berthe Morisot，约1894年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, 1894) serves as a Oil painting
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 欧洲的天地主题下收有风景题材的油画作品《Berthe Morisot -Deux femmes à leur toilette》（Berthe Morisot，1894）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, 1894) comes from Europe and is made in oil painting.
+  It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
+note: 欧洲的天地主题下收有风景题材的油画作品《Berthe Morisot -Deux femmes à leur toilette》（Berthe Morisot，1894）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 《Berthe Morisot -Deux femmes à leur toilette》——欧洲序列中的油画条目（1894），供与同地区及跨区域的风景题材作品对读。
+purpose_en: Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, 1894) enters the Europe sequence as an oil painting
+  specimen for comparison across periods.
+why_here_zh: 给欧洲序列添上《Berthe Morisot -Deux femmes à leur toilette》（Berthe Morisot，1894），理由与油画和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, 1894) to the Europe sequence has to do with
+  oil painting and landscape: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -149,26 +148,31 @@ commons_verification:
   license: Public domain
   object_name: Jeunes femmes à leur toilette (titre donné par l'artiste)
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1894date QS:P571,+1894-00-00T00:00:00Z/9），记录年份 1894 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Berthe Morisot -Deux femmes à leur toilette》](https://paint19c.chenhua.net/paintings/1890s/curated-eur-1894-berthe-morisot-deux-femmes-leur--fd72b8-2951e2aa.jpg)
 
-《Berthe Morisot -Deux femmes à leur toilette》是欧洲欧洲传统绘画中的一件油画作品，作者为Berthe Morisot，年代约1894年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+欧洲的天地主题下收有风景题材的油画作品《Berthe Morisot -Deux femmes à leur toilette》（Berthe Morisot，1894）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1894年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Berthe Morisot -Deux femmes à leur toilette](https://paint19c.chenhua.net/paintings/1890s/curated-eur-1894-berthe-morisot-deux-femmes-leur--fd72b8-2951e2aa.jpg)
 
-Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, c. 1894) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Berthe Morisot -Deux femmes à leur toilette (Berthe Morisot, 1894) comes from Europe and is made in oil painting. It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 欧洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

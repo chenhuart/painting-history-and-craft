@@ -56,15 +56,9 @@ image_credit_en: The Metropolitan Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 塞尚 1890–1892 年的油画，65.4 × 81.9 厘米，大都会艺术博物馆藏。三个男人围坐在白木桌旁打牌，另一个男人抱臂站在后面抽烟斗；桌上散着纸牌和一只陶烟斗，墙上挂着四只烟斗。
-description_en: 'The four of them didn''t talk, and the cards didn''t matter. Cézanne measured his back, shoulders, and arms
-  into geometry, and drew a game of cards into a quiet building.
-
-  Cézanne, oil on canvas 1890-1892, 65.4 × 81.9 cm, Metropolitan Museum of Art, New York, open under CC0. Three men sat around
-  the white wooden table playing cards, and another man stood behind with his arms folded and smoked a pipe; there were cards
-  and a clay pipe scattered on the table, and four pipes hung on the wall.
-
-  Cézanne painted five "Card Players" with the same theme, and this one is the smaller one. In his later years,'
+description_zh: 《玩牌者》（保罗·塞尚，1890–92）以油画完成，属于欧洲的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Paul Cézanne's The Card Players (1890–92) renders the labour theme in oil painting, within the human world
+  line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 evidence:
   claim: 1890–92，The Card Players，保罗·塞尚，大都会艺术博物馆；馆藏页核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -114,10 +108,10 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《玩牌者》（保罗·塞尚，1890–92）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Card Players (Paul Cézanne, 1890–92) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1890–92, for comparison with related works across periods.
+why_here_zh: 选入《玩牌者》，是为了给欧洲序列的劳作题材补一件油画（保罗·塞尚，1890–92）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure The Card Players (Paul Cézanne, 1890–92) its place in the Europe sequence: its oil painting
+  medium and its comparability on the labour theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: In the Europe sequence, The Card Players (Paul Cézanne, 1890–92) serves as an oil painting example of labour imagery.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +123,12 @@ image_bytes: 338746
 image_original_sha256: e23ce409e32ad8ebc6ee90eb0439d080d845cf883c7a0f74e96ad5d181f413e3
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1890–92，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《玩牌者》（1890–92）放在欧洲人间主题下，作为油画样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 四个人不说话，牌也不重要。塞尚把背、肩、手臂量成几何，把一局牌画成一座安静的建筑。

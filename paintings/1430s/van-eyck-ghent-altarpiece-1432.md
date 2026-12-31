@@ -56,14 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 凡·艾克兄弟 1432 年完成的祭坛画，打开后 350 × 461 厘米，圣巴沃大教堂藏。上层是天使、亚当夏娃与圣母，下层中央是羔羊祭坛，四组人群跪在两侧；草地上的花每一朵都能认出来。
-description_en: 'A wooden board contains the entire world: heaven above, earth below, people kneeling on both sides, and a
-  lamb bleeding in the middle. Van Eyck painted every detail to the extreme, letting the "sacred" fall on countless petals.
-
-  An oil on wood altarpiece completed in 1432: The Ghent Altarpiece (open). When opened, it is 350×461 cm - the upper level
-  is angels, Adam and Eve and the Virgin, the lower level is the Altar of the Lamb in the center, and four groups of people
-  kneel on both sides; every flower on the grass can be recognized. Record signed Jan van Eyck (started with brother Hubert),
-  now'
+description_zh: 《根特祭坛画（打开状态）》（扬·凡·艾克，1432）收在信仰主题之下，欧洲，油画（木板），信仰题材。它可与同地区及跨年代的信仰题材作品对照，看同一种题材怎样被不同的油画（木板）处理。
+description_en: The Ghent Altarpiece (open) (Jan van Eyck, 1432) — oil on panel from Europe, faith theme, listed under faith.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 evidence:
   claim: 1432，The Ghent Altarpiece，扬·凡·艾克（胡伯特·凡·艾克可能参与），圣巴沃大教堂；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -109,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《根特祭坛画（打开状态）》（扬·凡·艾克，1432）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Ghent Altarpiece (open) (Jan van Eyck, 1432) adds a Oil on panel sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1432, for comparison with related works across periods.
+why_here_zh: 《根特祭坛画（打开状态）》（扬·凡·艾克，1432）之所以在欧洲序列里，是因为它把信仰题材做成了油画（木板）的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The Ghent Altarpiece (open) was chosen to give the Europe sequence an oil on panel work on the faith theme (Jan
+  van Eyck, 1432); it reads well against entries from the same region and from other periods.
+purpose_en: Adds an oil on panel work to the Europe sequence — The Ghent Altarpiece (open) (Jan van Eyck, 1432) — for comparison
+  with related entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -124,10 +120,12 @@ image_bytes: 399793
 image_original_sha256: b34feb6c71f2b7e331a06e85c7912fbb7da972beccf6f20890b6f8e5be64274e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1432，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画（木板）：《根特祭坛画（打开状态）》，扬·凡·艾克，1432——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 一块木板装下整个世界：天在上，地在下，人跪在两边，羔羊在中间流血。凡·艾克把每一个细节都画到极限，让“神圣”落在可以数清的花瓣上。

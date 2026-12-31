@@ -95,19 +95,13 @@ note: '莱塞·乌里约 1920 年的油画，原题 Nächtliche Strassenszene, B
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，乌里把柏林的夜画成光的河流：城市不是背景，而是被灯光照亮的主体。乌里一生画了大量夜景，这张 1920 年的柏林街景属于其中成熟的一批。电车灯与橱窗的暖黄在蓝黑的夜里是唯一的高光。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《柏林夜间街景》，作者或署名为Lesser Ury，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1920 oil painting by Lese Uriot, originally titled Nächtliche Strassenszene, Berlin (Berlin Street Scene
-  at Night), which belongs to the Impressionist tradition. The current collection of information is undocumented and the image
-  is in the public domain.
-
-  Uri was an impressionist painter from Berlin, famous for his nighttime street scenes: tram lights, shop windows and wet
-  pavement glowing on rainy nights. This "Berlin Street Scene at Night" was painted around 1920. Postwar Berlin was recovering
-  from depression, and the lights of nightlife were evidence that the city was breathing again.
-
-  When'
-why_here_zh: 《柏林夜间街景》（Lesser Ury，1920）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Night Street Scene, Berlin (Lesser Ury, 1920) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Lesser Ury - Nächtliche Strassenszene, Berlin (1920)（Lesser Ury，1920）收在人间主题之下，欧洲，油画，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: 'Night Street Scene, Berlin (Lesser Ury, 1920) sits under the human world: Europe, oil painting, streets theme.
+  It can be set against works on the streets theme from other periods to see how a different oil painting treats the same
+  subject.'
+why_here_zh: Lesser Ury - Nächtliche Strassenszene, Berlin (1920)归入欧洲序列，着眼点在油画与街巷两个面向：1920的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。
+why_here_en: Placed in the Europe sequence, Night Street Scene, Berlin (Lesser Ury, 1920) adds an oil painting sample and
+  a reference point for the streets theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - city-architecture
 technique_tags:
@@ -129,15 +123,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Night Street Scene, Berlin (Lesser Ury, 1920) enters the Europe sequence as an oil painting specimen for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的油画一栏里添上Lesser Ury - Nächtliche Strassenszene, Berlin (1920)（Lesser Ury，1920），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lesser Ury - Nächtliche Strassenszene, Berlin (1920)](https://paint20c.chenhua.net/paintings/1920s/auto-f2dad429-cb15b1d5.jpg)

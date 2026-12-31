@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这件作品重新诠释了文艺复兴艺术中最常见的主题——圣母与圣子。
-description_en: 'Oil on wood panel, circa 1515: Virgin and Child with Saints and Donors. Center 56 × 78.8 cm (103 × 125 cm
-  with frame), signed Giovanni Battista Cima da Conegliano and his studio, now in the collection of the Cleveland Museum of
-  Art, bequested by John L. Severance, open to CC0.
-
-  Source Note: This work reinterprets one of the most common themes in Renaissance art - the Madonna and Child. The shape
-  of this piece is a variation of the "sacra conversazione": the Virgin and Child are in the center, with saints on both sides.
-  The donor - the person who funded the painting - kneels on the side in a sma'
+description_zh: 欧洲的信仰题材作品《圣母子与圣人和捐赠者》（Giovanni Battista Cima da Conegliano、Workshop，c. 1515）以木板油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及木板油画特有的质感与痕迹。
+description_en: Virgin and Child with Saints and Donors (Giovanni Battista Cima da Conegliano、Workshop, c. 1515) — oil on
+  panel from Europe, faith theme, listed under faith. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
 note: '一幅约 1515 年的木板油画：《圣母子与圣人和捐赠者》。画心 56×78.8 厘米（含框 103×125 厘米），记录署名科雷利亚诺的奇马（Giovanni Battista Cima da Conegliano）及工作室，现藏克利夫兰艺术博物馆，经
   John L. Severance 遗赠入藏，CC0 开放。
 
@@ -138,18 +134,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母子与圣人和捐赠者》（Giovanni Battista Cima da Co，c. 1515）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Virgin and Child with Saints and Donors (Giovanni Battista Cima da Coneglian, c. 1515) adds a oil on wood sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1515, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《圣母子与圣人和捐赠者》（Giovanni Battista Cima da Conegliano、Workshop，c. 1515）是木板油画与信仰题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: The Europe sequence keeps Virgin and Child with Saints and Donors (Giovanni Battista Cima da Conegliano、Workshop,
+  c. 1515) for its oil on panel handling of the faith theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
+purpose_en: In the Europe sequence, Virgin and Child with Saints and Donors (Giovanni Battista Cima da Conegliano、Workshop,
+  c. 1515) serves as an oil on panel example of faith imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1515，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《圣母子与圣人和捐赠者》（Giovanni Battista Cima da Conegliano、Workshop，c. 1515）是欧洲序列新收的木板油画样本，可与信仰主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母子与圣人和捐赠者，木板油画，c. 1515](https://pre19century.chenhua.net/paintings/1510s/virgin-and-child-with-saints-and-donors-1510-5ee5ca83.jpg)

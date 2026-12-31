@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:"Judith slaying Holofernes".jpg；Public domain；数字复制件。
 description_zh: 画面选取圣经故事中最激烈的一瞬：朱迪斯与女仆阿布拉合力按住亚述将军赫罗弗尼斯，后者在床上挣扎，鲜血喷溅到白色床单。卡拉瓦乔式强光把三张面孔与手臂从深暗背景中拉出，构图几乎不给观者喘息空间。
-description_en: 'Artemisia Gentileschi stages the most violent moment of the biblical story: Judith and her maid
-  Abra hold down the Assyrian general Holofernes as he struggles on the bed, blood spurting onto white linen under
-  a Caravaggesque shaft of light.'
+description_en: 'Artemisia Gentileschi stages the most violent moment of the biblical story: Judith and her maid Abra hold
+  down the Assyrian general Holofernes as he struggles on the bed, blood spurting onto white linen under a Caravaggesque shaft
+  of light.'
 note: '画面选取圣经故事中最激烈的一瞬：朱迪斯与女仆阿布拉合力按住亚述将军赫罗弗尼斯，后者在床上挣扎，鲜血喷溅到白色床单。卡拉瓦乔式强光把三张面孔与手臂从深暗背景中拉出，构图几乎不给观者喘息空间。
 
 
@@ -81,8 +81,8 @@ note: '画面选取圣经故事中最激烈的一瞬：朱迪斯与女仆阿布�
 purpose_zh: 补入欧洲的布面油画样本，用于完成区域配额并扩展该地区在1620年前后图像脉络中的覆盖。
 purpose_en: Adds a painting sample from Europe to complete the regional quota and broaden coverage around 1620.
 why_here_zh: 这是补写女性绘画史以及巴洛克戏剧性光影的关键作品。补入后可对比卡拉瓦乔、鲁本斯等男性画家对同一题材的处理，观察女性艺术家如何在宗教叙事中重新分配力量与目光。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: A key work for writing women into Baroque art and its dramatic lighting; it invites comparison with
-  Caravaggio and Rubens on how a woman painter reframes violence, agency and the gaze.
+why_here_en: A key work for writing women into Baroque art and its dramatic lighting; it invites comparison with Caravaggio
+  and Rubens on how a woman painter reframes violence, agency and the gaze.
 story_routes:
 - war-disaster-witness
 - who-paints-anonymous-women
@@ -125,15 +125,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Uffizi    https://www.flickr.com/photos/virtusincertus/26587762211/
-  description: 'Artemisia Gentileschi stages the most violent moment of the biblical story: Judith and her maid
-    Abra hold down the Assyrian general Holofernes as he struggles on the bed, blood spurting onto white linen under
-    a Caravaggesque shaft of light.'
+  description: 'Artemisia Gentileschi stages the most violent moment of the biblical story: Judith and her maid Abra hold
+    down the Assyrian general Holofernes as he struggles on the bed, blood spurting onto white linen under a Caravaggesque
+    shaft of light.'
   date_original: c. 1620
   source_ref: File:"Judith slaying Holofernes".jpg
   file_or_record: File:"Judith slaying Holofernes".jpg
 evidence:
-  claim: 'Judith Slaying Holofernes by Artemisia Gentileschi (c. 1620), Artemisia Gentileschi; Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Judith Slaying Holofernes by Artemisia Gentileschi (c. 1620), Artemisia Gentileschi; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:"Judith slaying Holofernes".jpg
   reference_url: https://commons.wikimedia.org/wiki/File:%22Judith_slaying_Holofernes%22.jpg
@@ -149,6 +149,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 from 1614 until 1620date QS:P571,+1650-00-00T00:00:00Z/7,P580,+1614-00-00T00:00:（年
+  1614），与记录年份 1620 不一致，待核。
 ---
 
 ## 中文

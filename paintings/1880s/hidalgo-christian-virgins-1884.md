@@ -56,19 +56,19 @@ image_repo: 19century
 image_original_sha256: 8c74b914f3d0fbe5bc516c8701b575311191be5711ca457b268962595194b584
 image_processing: long-edge-1600-q82
 image_alt_zh: 《被暴民围观的女基督徒》（费利克斯·雷苏雷克西翁·伊达尔戈，1884）
-image_alt_en: Las Vírgenes Cristianas Expuestas al Populacho (The Christian Virgins Exposed to the Populace) (Félix
-  Resurrección Hidalgo, 1884)
+image_alt_en: Las Vírgenes Cristianas Expuestas al Populacho (The Christian Virgins Exposed to the Populace) (Félix Resurrección
+  Hidalgo, 1884)
 image_credit: 维基共享资源，Public domain；原作：费利克斯·雷苏雷克西翁·伊达尔戈；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Félix Resurrección Hidalgo; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed
-  to the Populace) by Felix Ressureccion Hidalgo 1884.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the
+  Populace) by Felix Ressureccion Hidalgo 1884.jpg；Public domain；数字复制件。
 description_zh: 伊达尔戈1884年在马德里创作的《被暴民围观的女基督徒》：两名紧紧相拥的女基督徒站在人群中央，围观者的手势与嘲笑从四周压来，画面把早期基督教的殉道叙事转为对身体羞辱与群体暴力的凝视。
-description_en: Hidalgo's 1884 Madrid painting places two clinging Christian women at the centre of a jeering crowd,
-  turning an early Christian martyrdom theme into a study of bodily exposure and mob violence.
+description_en: Hidalgo's 1884 Madrid painting places two clinging Christian women at the centre of a jeering crowd, turning
+  an early Christian martyrdom theme into a study of bodily exposure and mob violence.
 note: '伊达尔戈1884年在马德里创作的《被暴民围观的女基督徒》：两名紧紧相拥的女基督徒站在人群中央，围观者的手势与嘲笑从四周压来，画面把早期基督教的殉道叙事转为对身体羞辱与群体暴力的凝视。
 
 
@@ -80,11 +80,11 @@ note: '伊达尔戈1884年在马德里创作的《被暴民围观的女基督徒
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入菲律宾1884年马德里展览会双星之一的代表作，补足东南亚绘画中殖民时期身体、信仰与公众围观主题。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入菲律宾1884年马德里展览会双星之一的代表作，补足东南亚绘画中殖民时期身体、信仰与公众围观主题。
-purpose_en: Adds a key work by the other Philippine prize-winner of 1884, deepening themes of body, faith and public
-  spectacle in colonial Southeast Asia.
+purpose_en: Adds a key work by the other Philippine prize-winner of 1884, deepening themes of body, faith and public spectacle
+  in colonial Southeast Asia.
 why_here_zh: 此前东南亚绘画没有菲律宾画派的核心样本；这件与卢纳《斯波利亚里乌姆》同获1884年马德里认可的作品，正好补足“被观看的身体”这一跨站主题，并让菲律宾学院派双子星首次在站内并置可读。
-why_here_en: Southeast Asian painting previously lacked a Philippine school core; this 1884 Madrid prize work fills
-  the 'body on display' theme and lets the two Philippine prize-winners be read side by side.
+why_here_en: Southeast Asian painting previously lacked a Philippine school core; this 1884 Madrid prize work fills the 'body
+  on display' theme and lets the two Philippine prize-winners be read side by side.
 story_routes:
 - faith-visualized
 - body-fashion-gaze
@@ -128,20 +128,19 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: "Reproduction from art book\n \n   http://foto.nizm.us/photos/4125285151  \n  http://www.flickr.com/photos/eazy360/4125285151/"
-  description: Hidalgo's 1884 Madrid painting places two clinging Christian women at the centre of a jeering crowd,
-    turning an early Christian martyrdom theme into a study of bodily exposure and mob violence.
+  description: Hidalgo's 1884 Madrid painting places two clinging Christian women at the centre of a jeering crowd, turning
+    an early Christian martyrdom theme into a study of bodily exposure and mob violence.
   date_original: '1884'
-  source_ref: File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace)
+  source_ref: File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace) by
+    Felix Ressureccion Hidalgo 1884.jpg
+  file_or_record: File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace)
     by Felix Ressureccion Hidalgo 1884.jpg
-  file_or_record: File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the
-    Populace) by Felix Ressureccion Hidalgo 1884.jpg
 evidence:
-  claim: 'Las Vírgenes Cristianas Expuestas al Populacho (The Christian Virgins Exposed to the Populace) (1884),
-    Félix Resurrección Hidalgo; National Museum of Fine Arts, Manila; source: Wikimedia Commons file page and license
-    metadata.'
+  claim: 'Las Vírgenes Cristianas Expuestas al Populacho (The Christian Virgins Exposed to the Populace) (1884), Félix Resurrección
+    Hidalgo; National Museum of Fine Arts, Manila; source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace)
-    by Felix Ressureccion Hidalgo 1884.jpg
+  catalog_id: File:Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace) by
+    Felix Ressureccion Hidalgo 1884.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Las_Virgenes_Cristianas_Expuestas_Al_Populacho_(The_Christian_Virgins_Being_Exposed_to_the_Populace)_by_Felix_Ressureccion_Hidalgo_1884.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -155,6 +154,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1884date QS:P571,+1884-00-00T00:00:00Z/9），记录年份 1884 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

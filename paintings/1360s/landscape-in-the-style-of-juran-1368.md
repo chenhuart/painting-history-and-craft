@@ -79,14 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 左下方的悬岩下有一处极小的伪造款识。
-description_en: 'A Ming Dynasty (1368–1644) landscape with color on silk: Ju Ran style - Ju Ran was a southern landscape master
-  of the Five Dynasties and early Northern Song Dynasty, and was also known as "Dong Ju" together with Dong Yuan. Overall
-  169.5×105.1 cm, signed Liu Du, now in the collection of the Cleveland Museum of Art, donated by the John Huntington Art
-  and Polytechnic Trust, open under CC0.
-
-  The source note left an honest detail: there is a very small forged mark under the hanging rock on the lower left. Counterfeit
-  inscriptions on paintings and calligraphy do not mean fake works - it is a normal p'
+description_zh: 《巨然风格的山水画》由劉度作于1368–1644，中国，绢本设色，山水题材。它被放进天地主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Landscape in the Style of Juran (Liu Du, 1368–1644) sits under the cosmos: China, ink and colour on silk,
+  mountains and water theme. It can be set against works on the mountains and water theme from other periods to see how a
+  different ink and colour on silk treats the same subject.'
 note: '一幅明代（1368–1644）绢本设色山水：巨然风格——巨然是五代北宋初的南方山水大师，与董源并称「董巨」。整体 169.5×105.1 厘米，记录署名劉度，现藏克利夫兰艺术博物馆，经 John Huntington Art and
   Polytechnic Trust 捐赠入藏，以 CC0 开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《巨然风格的山水画》（劉度，1368–1644）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Landscape in the Style of Juran (Liu Du, 1368–1644) adds a Hanging scroll mounted as a pa sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll mounted as a panel; ink and slight color on silk sample to the 中国 sequence, dated 1368–1644,
-  for comparison with related works across periods.
+why_here_zh: 给中国序列添上《巨然风格的山水画》（劉度，1368–1644），理由与绢本设色和山水有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同地区与跨年代的作品都可以与它并读。
+why_here_en: Landscape in the Style of Juran (Liu Du, 1368–1644) is in the China sequence because it turns the mountains and
+  water theme into an ink and colour on silk image; read with other entries, differences of period and medium come to the
+  fore.
+purpose_en: In the China sequence, Landscape in the Style of Juran (Liu Du, 1368–1644) serves as an ink and colour on silk
+  example of mountains and water imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1368–1644的中国绢本设色参照：《巨然风格的山水画》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![巨然风格的山水画，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/landscape-in-the-style-of-juran-1368-4f8092aa.jpg)

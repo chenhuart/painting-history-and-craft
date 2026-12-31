@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 一个小男孩在母亲的陪同下，双手合十向一位老僧人行礼，老僧人身后站着一位年轻的侍者。
-description_en: 'An ink on paper from about the mid-14th century: an old monk and his attendant receive a little boy who is
-  accompanied by his mother and salutes him with his hands clasped together. Record signed Indra, overall 117.3 × 56.6 cm,
-  center 32.7 × 44.6 cm, now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund, open
-  under CC0.
-
-  The relationship between the scenes recorded in Yuanzhu is very clear: worshiping, accompanying and standing, the three
-  body postures constitute a "seeing". The narrative tradition of "The Return of the Patriarch" in the history of Zen Buddh'
+description_zh: 《第五代祖师的第二次降临》（因陀羅，c. mid-1300s）出自因陀羅之手，中国，纸本水墨。它属于馆藏题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Second Coming of the Fifth Patriarch (Yintuoluo, c. mid-1300s) comes from China and is made in ink on
+  paper. It belongs to the museum collections theme under all things; read with other entries for differences in composition,
+  light and material.
 note: '一幅约十四世纪中叶的纸本水墨：一位老僧与侍者，接见一个由母亲陪同、双手合十行礼的小男孩。记录署名因陀羅，整体 117.3×56.6 厘米，画心 32.7×44.6 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund
   购藏入馆，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《第五代祖师的第二次降临》（因陀羅，c. mid-1300s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Second Coming of the Fifth Patriarch (Yintuoluo, c. mid-1300s) adds a section of a handscroll mounte sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a section of a handscroll mounted as a hanging scroll, ink on paper sample to the 中国 sequence, dated c. mid-1300s,
-  for comparison with related works across periods.
+why_here_zh: 在中国序列里，《第五代祖师的第二次降临》（因陀羅，c. mid-1300s）是纸本水墨与馆藏题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。
+why_here_en: The Second Coming of the Fifth Patriarch (Yintuoluo, c. mid-1300s) is in the China sequence because it turns
+  the museum collections theme into an ink on paper image; read with other entries, differences of period and medium come
+  to the fore.
+purpose_en: The Second Coming of the Fifth Patriarch (Yintuoluo, c. mid-1300s) joins the China sequence as an ink on paper
+  point of reference on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为c. mid-1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件纸本水墨：《第五代祖师的第二次降临》，因陀羅，c. mid-1300s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![第五代祖师的第二次降临，纸本水墨，c. mid-1300s](https://pre19century.chenhua.net/paintings/1320s/the-second-coming-of-the-fifth-patriarch-1325-ec3dfc64.jpg)

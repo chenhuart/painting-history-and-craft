@@ -64,19 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Icon with the Virgin Kykkotissa.jpg；Public domain；数字复制件。
-description_zh: 《Icon with the Virgin Kykkotissa》由Unknown author Unknown author创作于约1900年，出自西亚·北非的图像传统，以圣像呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意圣像在表面留下的质感与痕迹，并将它放回西亚·北非传统绘画的脉络中理解。
-description_en: Icon with the Virgin Kykkotissa (Unknown author Unknown author, c. 1900) is a Icon painting work from West
-  Asia and North Africa, placed within Traditional painting of West Asia and North Africa and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-note: 《Icon with the Virgin Kykkotissa》由Unknown author Unknown author创作于约1900年，出自西亚·北非的图像传统，以圣像呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意圣像在表面留下的质感与痕迹，并将它放回西亚·北非传统绘画的脉络中理解。
-purpose_zh: 为西亚·北非序列补充一件圣像样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Icon painting sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1900 and supporting comparison with related works.
-why_here_zh: 《Icon with the Virgin Kykkotissa》（Unknown author Unknown author，约1900年）纳入西亚·北非图像序列，作为圣像与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, Icon with the Virgin Kykkotissa (Unknown author Unknown author, 1900)
-  serves as a Icon painting example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_zh: 佚名的《Icon with the Virgin Kykkotissa》（1900）以圣像呈现面孔题材，属于西亚·北非的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under the human world comes the icon work Icon with the Virgin Kykkotissa (an unknown maker, 1900) from West
+  Asia and North Africa, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+note: 佚名的《Icon with the Virgin Kykkotissa》（1900）以圣像呈现面孔题材，属于西亚·北非的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+purpose_zh: 把《Icon with the Virgin Kykkotissa》（1900）放在西亚·北非人间主题下，作为圣像样本与同序列作品互参。
+purpose_en: Icon with the Virgin Kykkotissa (an unknown maker, 1900) enters the West Asia and North Africa sequence as an
+  icon specimen for comparison across periods.
+why_here_zh: 《Icon with the Virgin Kykkotissa》（佚名，1900）之所以在西亚·北非序列里，是因为它把面孔题材做成了圣像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: an unknown maker's Icon with the Virgin Kykkotissa (1900) appears in the West Asia and North Africa sequence
+  for the texture of its icon and its handling of the faces theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -155,26 +154,31 @@ commons_verification:
   description: 'Byzantine (Cyprus), late 13th–first half of the 14th century. Tempera on wood support, primed with cloth,
     gesso, and bole. 109 x 72 x 4.5 cm. Provenance: The Monastery of Saint John Lampadistis, Kalopanagiotis, Holy Bishopric
     of Morphou, Cy'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1900 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《Icon with the Virgin Kykkotissa》](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-icon-with-the-virgin-kykkotissa-4969f6-9674e312.jpg)
 
-《Icon with the Virgin Kykkotissa》由Unknown author Unknown author创作于约1900年，出自西亚·北非的图像传统，以圣像呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意圣像在表面留下的质感与痕迹，并将它放回西亚·北非传统绘画的脉络中理解。
+佚名的《Icon with the Virgin Kykkotissa》（1900）以圣像呈现面孔题材，属于西亚·北非的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。圣像作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的圣像样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Icon with the Virgin Kykkotissa](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-icon-with-the-virgin-kykkotissa-4969f6-9674e312.jpg)
 
-Icon with the Virgin Kykkotissa (Unknown author Unknown author, c. 1900) is a Icon painting work from West Asia and North Africa, placed within Traditional painting of West Asia and North Africa and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Under the human world comes the icon work Icon with the Virgin Kykkotissa (an unknown maker, 1900) from West Asia and North Africa, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Icon painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 西亚·北非 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

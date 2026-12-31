@@ -65,14 +65,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 西奈山圣凯瑟琳修道院藏 6 世纪《基督全能者》木板圣像。
-description_en: 'This wooden panel icon, housed in the Monastery of Saint Catherine on Mount Sinai in Egypt, was painted around
-  the 6th century AD and is one of the earliest surviving images of Christ the Almighty. Christ has long hair and beard, with
-  his right hand raised to bless, and his left hand holding the Gospel. The sides of his head are slightly asymmetrical, and
-  his eyes are looking directly at the viewer.
-
-  The icon is painted on a wooden board with hot wax mixed with pigments. The color is warm and well-preserved. The painter
-  made the faces on the left and right sides slightly different: one side is'
+description_zh: 《西奈山基督全能者圣像》由拜占庭无名画师作于约 6 世纪（550—600），西亚·北非，木板蜡彩，面孔题材。它被放进信仰主题与西亚·北非序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Anonymous Byzantine painter's Christ Pantocrator of Saint Catherine's Monastery, Sinai (约 6 世纪（550—600）) renders
+  the faces theme in encaustic on panel, within the faith line of West Asia and North Africa. Note how the view is framed,
+  what is kept and what is left out, and the marks the material leaves.
 note: '这幅木板圣像收藏于埃及西奈山的圣凯瑟琳修道院，约作于公元 6 世纪，是现存最早的基督全能者图像之一。基督长发长须，右手抬起赐福，左手托着福音书，头部两侧略有不对称，目光直视观者。
 
 
@@ -101,19 +97,22 @@ related:
 - curated-wana-1130-mummy-portrait-man-with-balteus--22fe2b
 - curated-wana-1130-mummy-portrait-woman-with-antoni-aa839c
 - curated-wana-1163-karim-khan-zand-with-ottoman-amb-006396
-why_here_zh: 《西奈山基督全能者圣像》（拜占庭无名画师，约 6 世纪（550—600））为西亚·北非序列提供一件木板蜡彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Christ Pantocrator of Saint Catherine's Monastery, Sinai (Anonymous Byzantine painter, 约 6 世纪（550—600）) adds
-  a Encaustic on wood sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Encaustic on wood sample to the 西亚·北非 sequence, dated 约 6 世纪（550—600）, for comparison with related works
-  across periods.
+why_here_zh: 西亚·北非序列用《西奈山基督全能者圣像》（拜占庭无名画师，约 6 世纪（550—600））来代表木板蜡彩在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Christ Pantocrator of Saint Catherine''s Monastery, Sinai (Anonymous Byzantine painter, 约 6 世纪（550—600）) joins
+  the West Asia and North Africa sequence because it pairs encaustic on panel with the faces theme: it can be read against
+  entries from other periods and other regions alike.'
+purpose_en: Christ Pantocrator of Saint Catherine's Monastery, Sinai (Anonymous Byzantine painter, 约 6 世纪（550—600）) joins
+  the West Asia and North Africa sequence as an encaustic on panel point of reference on the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件木板蜡彩样本，年代著录为约 6 世纪（550—600），便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《西奈山基督全能者圣像》（拜占庭无名画师，约 6 世纪（550—600））在西亚·北非序列中占一个木板蜡彩的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

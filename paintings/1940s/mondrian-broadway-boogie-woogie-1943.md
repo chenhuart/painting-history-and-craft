@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 蒙德里安 1942–1943 年的布面油画，127 × 127 厘米，纽约现代艺术博物馆藏。黑线消失，换成黄色短线与红、蓝、灰的小方块；画面像一张会闪的城市地图。
-description_en: 'The grid loosened up. Mondrian heard jazz music and traffic in New York, and split the black lines into jumping
-  color blocks; he pursued "static balance" throughout his life, and finally painted "moving balance".
-
-  Mondrian''s oil on canvas, 1942-1943, 127 × 127 cm, entitled Jazz on Broadway, Museum of Modern Art, New York, public domain.
-  The black lines disappeared and were replaced by short yellow lines and small red, blue, and gray squares; the picture looked
-  like a flashing city map.
-
-  Mondrian moved to New York in the 1940s, and the traffic and jazz music of Broadway changed his paintings: the'
+description_zh: 《百老汇爵士乐》（皮特·蒙德里安，1942–1943）为美洲的油画作品，题材属痕迹，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Piet Mondrian's Broadway Boogie Woogie (1942–1943) renders the traces theme in oil painting, within the craft
+  line of the Americas. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 evidence:
   claim: 1942–43，Broadway Boogie Woogie，皮特·蒙德里安，纽约现代艺术博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,10 +107,11 @@ related:
 - grolier-codex-page4-1250ce
 - curated-ame-1750-casta-painting-all-70f2af
 - curated-ame-1750-casta-painting-by-luis-de-mena-81b52b
-why_here_zh: 《百老汇爵士乐》（皮特·蒙德里安，1942–1943）为美洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Broadway Boogie Woogie (Piet Mondrian, 1942–1943) adds a Oil on canvas sample to the 美洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 美洲 sequence, dated 1942–1943, for comparison with related works across periods.
+why_here_zh: 皮特·蒙德里安的《百老汇爵士乐》（1942–1943）出现在美洲序列，凭的是油画的质地与痕迹的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Broadway Boogie Woogie (Piet Mondrian, 1942–1943) is in the Americas sequence because it turns the traces theme
+  into an oil painting image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Broadway Boogie Woogie (Piet Mondrian, 1942–1943) is added to the Americas sequence for its oil painting treatment
+  of the traces theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -128,10 +123,12 @@ image_bytes: 304588
 image_original_sha256: 033ba0d3a47a09ad2cec9e3eaab89807ad5daedabcb35d313cf0339f4820b1b1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为美洲图像序列补充一件油画样本，年代著录为1942–1943，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 皮特·蒙德里安的《百老汇爵士乐》（1942–1943）为美洲序列补上一件油画，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 格子松开了。蒙德里安在纽约听见爵士乐和车流，把黑线拆成会跳的色块；他一生追求“静止的平衡”，最后画出了“动的平衡”。

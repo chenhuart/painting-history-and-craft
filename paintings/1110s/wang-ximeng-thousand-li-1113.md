@@ -94,16 +94,14 @@ note: '一幅作于北宋政和三年（1113年）的绢本设色长卷：《千
 
 
   看这卷画，先看石青石绿的层积——青绿不是平涂，是矿物颜料的多次罩染，色面之下仍有墨骨；再看水面的分段，十二米长卷的节奏，全靠水与烟来断。'
-description_zh: 本页是一件收录于中国图像序列的绢本设色文献《千里江山图》，作者或署名为王希孟，年代著录为1113。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A long scroll with colors on silk painted in the third year of Zhenghe in the Northern Song Dynasty (1113):
-  "Thousands of Miles of Rivers and Mountains", with a height of 51.5 cm and a total length of 1191.5 cm - a giant green painting
-  of nearly 12 meters, which is the pinnacle of green landscapes in China. The record is signed by Wang Ximeng - according
-  to Cai Jing''s postscript after the volume, Ximeng was a painting student and signed this volume at the age of eighteen.
-  He "died before he was over 10 years old" and is said to be a genius who died young. Now in the collection of the Palace
-  Mu'
-why_here_zh: 《千里江山图》（王希孟，1113）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: A Thousand Li of Rivers and Mountains (王希孟, 1113) adds a 绢本设色 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为中国的一件绢本设色，《千里江山图》（王希孟，1113）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: The China work A Thousand Li of Rivers and Mountains (the maker, 1113) is made in ink and colour on silk.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the ink and colour on
+  silk.
+why_here_zh: 中国序列收下《千里江山图》（王希孟，1113），看的是它以绢本设色处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: The China sequence keeps A Thousand Li of Rivers and Mountains (the maker, 1113) for its ink and colour on silk
+  handling of the landscape theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -125,15 +123,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 1113, for comparison with related works across periods.
+purpose_en: Brings A Thousand Li of Rivers and Mountains (the maker, 1113) into the China sequence as an ink and colour on
+  silk reference point for the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1113，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在中国风景线索里加入《千里江山图》（王希孟，1113），作为绢本设色的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《千里江山图》](https://pre19century.chenhua.net/paintings/1110s/wang-ximeng-thousand-li-1113-dab1fcaf.jpg)

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 十六个儿童参与学术、宗教和军事活动，代表了表达对子嗣昌盛、成功愿望的流行主题“百子图”。
-description_en: 'A hanging scroll with color on silk from 1508: scenes of sixteen children participating in academic, religious
-  and military activities. The center of the painting is 62.5×113.7 cm, and the height including the axis head is 214 cm.
-  It is signed Xia Kui and is now in the collection of the Cleveland Museum of Art. It was donated by Charles L. Freer and
-  is open to CC0. The record year field is marked as a Qing Dynasty painting, while the year is recorded as 1508. There are
-  discrepancies between the two, so the description of the picture in the source note shall prevail.
-
-  The source note identifies'
+description_zh: 《玩耍的儿童》（夏葵，1508）是中国的一件绢本设色作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理绢本设色的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Children at Play, made by Xia Kui in 1508, is from China, in ink and colour on silk, on the daily life theme.
+  It sits within the human world and the China sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 note: '一幅 1508 年的绢本设色挂轴：十六个儿童参与学术、宗教与军事活动的场景。画心 62.5×113.7 厘米，连同轴头通高 214 厘米，记录署名夏葵，现藏克利夫兰艺术博物馆，由 Charles L. Freer 捐赠入藏，CC0
   开放。记录年代字段标为清代绘画，而 year 著录为 1508 年，两处存在出入，此处以源注画面描述为准。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《玩耍的儿童》（夏葵，1508）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Children at Play (Xia Kui, 1508) adds a hanging scroll; ink and color  sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and color on silk sample to the 中国 sequence, dated 1508, for comparison with related
-  works across periods.
+why_here_zh: 《玩耍的儿童》归入中国序列，着眼点在绢本设色与日常两个面向：1508的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The China sequence keeps Children at Play (Xia Kui, 1508) for its ink and colour on silk handling of the daily
+  life theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: 'An ink and colour on silk entry for the China sequence: Children at Play (Xia Kui, 1508), set beside works of
+  the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1508，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《玩耍的儿童》（夏葵，1508）在中国序列中占一个绢本设色的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![玩耍的儿童，绢本设色，1508](https://pre19century.chenhua.net/paintings/1500s/children-at-play-1508-d9e700fb.jpg)

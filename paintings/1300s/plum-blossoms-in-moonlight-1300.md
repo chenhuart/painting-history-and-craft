@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《月梅图》，14 世纪上半叶。颜辉（中国，活跃于1270–1310年）。
-description_en: 'A small painting on silk from the first half of the 14th century: Plum branches under a moonlit night, written
-  in ink without color. The source note records it as "Picture of Plum Blossoms" by Yan Hui, a painter active in Buddhist
-  and Taoist figures and landscapes from 1270 to 1310. It is now in the collection of the Cleveland Museum of Art, acquired
-  through the Andrew R. and Martha Holden Jennings Fund. The painting is 26 × 28.3 cm, and the frame is 33.3 × 40.4 cm. It
-  is open under CC0.
-
-  The difficulty with Mo Mei is that there is no way out: color can hide a pen''s disease, but ink cannot. One'
+description_zh: 《月光下的梅花》（顏輝，first half of the 1300s）出自顏輝之手，中国，绢本水墨。它属于馆藏题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Plum Blossoms in Moonlight (Yan Hui, first half of the 1300s) is a work from China in ink on silk on the museum
+  collections theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
 note: '一幅十四世纪上半叶的绢本小画：月夜下的梅枝以墨色写成，不设色。源注著录为《月梅图》，作者颜辉——活跃于 1270–1310 年、以佛道人物与山水见长的画家——现藏克利夫兰艺术博物馆，经 Andrew R. and Martha Holden
   Jennings Fund 入藏，画心 26×28.3 厘米，连同裱件 33.3×40.4 厘米，以 CC0 开放。
 
@@ -148,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《月光下的梅花》（顏輝，first half of the 1300s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Plum Blossoms in Moonlight (Yan Hui, first half of the 1300s) adds a album leaf, ink on silk sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf, ink on silk sample to the 中国 sequence, dated first half of the 1300s, for comparison with related
-  works across periods.
+why_here_zh: 给中国序列添上《月光下的梅花》（顏輝，first half of the 1300s），理由与绢本水墨和馆藏有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Plum Blossoms in Moonlight was chosen to give the China sequence an ink on silk work on the museum collections
+  theme (Yan Hui, first half of the 1300s); it reads well against entries from the same region and from other periods.
+purpose_en: Plum Blossoms in Moonlight (Yan Hui, first half of the 1300s) joins the China sequence as an ink on silk point
+  of reference on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为first half of the 1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《月光下的梅花》（first half of the 1300s）放在中国万物主题下，作为绢本水墨样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![月光下的梅花，绢本水墨，first half of the 1300s](https://pre19century.chenhua.net/paintings/1300s/plum-blossoms-in-moonlight-1300-9c4484b6.jpg)

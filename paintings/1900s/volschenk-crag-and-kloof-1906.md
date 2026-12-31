@@ -63,8 +63,8 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Jan Ernst Abraham Volschenk.'Crag and Kloof'.Langeberg mountain range.Oil on canvas,45.7
-  x 36.9cm.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Jan Ernst Abraham Volschenk.'Crag and Kloof'.Langeberg mountain range.Oil on canvas,45.7 x
+  36.9cm.jpg；Public domain；数字复制件。
 description_zh: 福尔申克1906年《峭壁与峡谷》：兰格贝格山脉的灰白色岩壁与深绿灌木占据画面，近景岩石以厚涂刻画，远处山峰在阳光下呈暖赭色，构图强调山体长期风化形成的地质纹理。
 description_en: Volschenk's 1906 Crag and Kloof presents the Langeberg range's pale rock faces and dark scrub, foreground
   stone built with thick paint and distant peaks catching warm ochre light in a geological study.
@@ -81,8 +81,8 @@ note: '福尔申克1906年《峭壁与峡谷》：兰格贝格山脉的灰白色
 purpose_zh: 补入南非本土画家对开普山地的油画观察，补足撒哈拉以南非洲山水线索。
 purpose_en: Adds a South African painter's Cape mountain study, strengthening the Sub-Saharan African mountain thread.
 why_here_zh: 此前撒哈拉以南非洲条目以圣像、手抄本和开普敦港景为主，缺少南非画家描绘内陆地貌的山水样本；福尔申克这件1906年兰格贝格油画把特有山脉与植被带进山水线索，也让非洲区域不再只由宗教或港口图像代表。
-why_here_en: Sub-Saharan African entries previously centred on icons, manuscripts and Cape Town harbour; Volschenk's
-  Langeberg painting brings South African inland mountains and flora into the mountain thread.
+why_here_en: Sub-Saharan African entries previously centred on icons, manuscripts and Cape Town harbour; Volschenk's Langeberg
+  painting brings South African inland mountains and flora into the mountain thread.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -125,15 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 'Bonhams  :  lot number  135  (sale 30894, London, Knightsbridge, 17 December 2025)'
-  description: Volschenk's 1906 Crag and Kloof presents the Langeberg range's pale rock faces and dark scrub, foreground
-    stone built with thick paint and distant peaks catching warm ochre light in a geological study.
+  description: Volschenk's 1906 Crag and Kloof presents the Langeberg range's pale rock faces and dark scrub, foreground stone
+    built with thick paint and distant peaks catching warm ochre light in a geological study.
   date_original: '1906'
   source_ref: File:Jan Ernst Abraham Volschenk.'Crag and Kloof'.Langeberg mountain range.Oil on canvas,45.7 x 36.9cm.jpg
-  file_or_record: File:Jan Ernst Abraham Volschenk.'Crag and Kloof'.Langeberg mountain range.Oil on canvas,45.7
-    x 36.9cm.jpg
+  file_or_record: File:Jan Ernst Abraham Volschenk.'Crag and Kloof'.Langeberg mountain range.Oil on canvas,45.7 x 36.9cm.jpg
 evidence:
-  claim: 'Crag and Kloof, Langeberg Mountain Range (1906), Jan Ernst Abraham Volschenk; Public collection, South
-    Africa (see source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Crag and Kloof, Langeberg Mountain Range (1906), Jan Ernst Abraham Volschenk; Public collection, South Africa (see
+    source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Jan Ernst Abraham Volschenk.'Crag and Kloof'.Langeberg mountain range.Oil on canvas,45.7 x 36.9cm.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Jan_Ernst_Abraham_Volschenk.%27Crag_and_Kloof%27.Langeberg_mountain_range.Oil_on_canvas,45.7_x_36.9cm.jpg
@@ -149,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1906 一致。
 ---
 
 ## 中文

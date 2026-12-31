@@ -94,17 +94,12 @@ note: '一幅约1740年代欧洲的油画：《音乐、舞蹈与丘比特的密
   看这幅画先找丘比特在哪里、在做什么：小爱神的出现往往就是情节的钥匙；再看颜色的配比——布歇的粉色调不是背景而是主角，洛可可的甜就甜在这里。
 
   补充：画面以丘比特为中心，音乐、舞蹈人物环绕，洛可可式的轻盈笔触与粉彩色调；观看时先找丘比特的动作，再看人物群的关系。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《音乐、舞蹈与丘比特的密谋》，作者或署名为弗朗索瓦·布歇，年代著录为1740s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A European oil painting from around the 1740s: "Music, Dance and Cupid''s Conspiracy", approximately 77.5
-  x 131.5 cm in the frame. Attributed to François Boucher, a representative of the Rococo School and a favorite painter at
-  the court of Louis XV; Collection of the Cleveland Museum of Art, open to CC0.
-
-  Boucher''s paintings are the standard features of Rococo: fauns, cupids, dance and music, and the picture is an imagination
-  of a pastoral feast. This opening juxtaposes music, dance and Cupid''s plot - the presence of the little cupid stamps the
-  theme of love; music and dance are never separated'
-why_here_zh: 《音乐、舞蹈与丘比特的密谋》（弗朗索瓦·布歇，1740s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Music and Dance and Cupids in Conspiracy (弗朗索瓦·布歇, 1740s) adds a 油画 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《音乐、舞蹈与丘比特的密谋》（弗朗索瓦·布歇，1740s）出自弗朗索瓦·布歇之手，欧洲，油画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Music and Dance and Cupids in Conspiracy (the maker, 1740s) comes from Europe and is made in oil painting.
+  It belongs to the faces theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: 《音乐、舞蹈与丘比特的密谋》（弗朗索瓦·布歇，1740s）在欧洲序列中的位置由两点决定：油画的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: The Europe sequence keeps Music and Dance and Cupids in Conspiracy (the maker, 1740s) for its oil painting handling
+  of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1740s, for comparison with related works across periods.
+purpose_en: Adds the maker's Music and Dance and Cupids in Conspiracy (1740s) to the Europe sequence as a further oil painting
+  sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1740s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲面孔线索里加入《音乐、舞蹈与丘比特的密谋》（弗朗索瓦·布歇，1740s），作为油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《音乐、舞蹈与丘比特的密谋》](https://pre19century.chenhua.net/paintings/1740s/boucher-music-dance-1740-8a25b980.jpg)
 

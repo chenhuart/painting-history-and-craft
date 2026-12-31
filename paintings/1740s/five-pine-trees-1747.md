@@ -79,13 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 李山出生于扬州的一个学者和官员之家。
-description_en: 'A 1747 Chinese ink-on-paper vertical scroll: "Five Pines", the center of the painting is 199.9 x 94.3 cm,
-  and the height after mounting is about 260 cm. Record signed Li E - Source Station Records: The painter was born in Yangzhou
-  to a family of scholars and officials; acquired by the Cleveland Museum of Art with the J. H. Wade Fund, open to CC0.
-
-  The "Li Shan" recorded in Yuanzhan is Li Eel (also named Zongyang, nicknamed Futang), one of the Eight Eccentrics of Yangzhou.
-  He was born into a family of scholars and officials, and after serving as an official twice, he made a career out of paintin'
+description_zh: 李鱔的《五棵松》（1747）以纸本水墨呈现山水题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Five Pine Trees (Li Shan, 1747) sits under the cosmos: China, ink on paper, mountains and water theme. It
+  can be set against works on the mountains and water theme from other periods to see how a different ink on paper treats
+  the same subject.'
 note: '一幅1747年的中国纸本水墨立轴：《五棵松》，画心199.9×94.3厘米，装裱后通高约260厘米。记录署名李鱔——源站著录：画家出生于扬州的一个学者和官员之家；克利夫兰艺术博物馆以 J. H. Wade 基金购藏，CC0 开放。
 
   源站著录的「李山」即李鱔（字宗扬，号复堂），扬州八怪之一，出身学者官员之家、两度为官后以画为业。松树是文人画的硬题材：立轴以五棵松为题，近两米的高度让树有顶天之势；水墨写松靠中锋立干、侧锋散针，树皮的鳞甲与松针的层次全在墨色里。画面细节以著录为准。
@@ -146,19 +143,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《五棵松》（李鱔，1747）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Five Pine Trees (Li Shan, 1747) adds a Hanging scroll; ink on paper sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on paper sample to the 中国 sequence, dated 1747, for comparison with related works across
-  periods.
+why_here_zh: 中国序列收下《五棵松》（李鱔，1747），看的是它以纸本水墨处理山水题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Five Pine Trees (Li Shan, 1747) its place in the China sequence: its ink on paper medium and
+  its comparability on the mountains and water theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: Adds Li Shan's Five Pine Trees (1747) to the China sequence as a further ink on paper sample to read alongside
+  related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1747，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《五棵松》（李鱔，1747）是中国序列新收的纸本水墨样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![五棵松，纸本水墨，1747](https://pre19century.chenhua.net/paintings/1740s/five-pine-trees-1747-f09d6a5f.jpg)

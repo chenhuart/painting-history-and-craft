@@ -84,17 +84,12 @@ note: '一幅1884–1886年的布面油画：《大碗岛的星期天下午》�
 
 
   看这幅画先站远三米：点在三米外合成人物与树影；再凑近看色点——红与绿并置处最亮，这就是视觉混合的原理；最后看前景那对散步者与picnic的人群，修拉把动作画成姿态，每个人物都是一根立着的柱。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《大碗岛的星期天下午》，作者或署名为乔治·修拉，年代著录为1884–1886。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1884 to 1886: "Sunday Afternoon on the Isle of Grande Jatte" - On the Isle
-  of Grande Jatte on the banks of the Seine, citizens picnicked, walked, and rested, and the figures were arranged in fine
-  dots. The record is signed by Georges Seurat (1859–1891), the founder of French Neo-Impressionism (Pointillism). This painting
-  is his life''s work. It is now in the collection of the Art Institute of Chicago. The painting is 207.6 × 308 cm. It is
-  in the public domain.
-
-  Seurat took two years to complete this painting: the pointillism method breaks down the colors into small'
-why_here_zh: 《大碗岛的星期天下午》（乔治·修拉，1884–1886）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 大碗岛的星期天下午 (乔治·修拉, 1884–1886) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 欧洲的街巷题材作品《大碗岛的星期天下午》（乔治·修拉，1884–1886）以油画（布面）完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画（布面）特有的质感与痕迹。
+description_en: '《大碗岛的星期天下午》 (the maker, 1884–1886) is executed in oil on canvas and belongs to the streets theme of Europe.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 《大碗岛的星期天下午》（乔治·修拉，1884–1886）之所以在欧洲序列里，是因为它把街巷题材做成了油画（布面）的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: the maker's 《大碗岛的星期天下午》 (1884–1886) appears in the Europe sequence for the texture of its oil on canvas and its
+  handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - faith
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1884–1886, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, 《大碗岛的星期天下午》 (the maker, 1884–1886) provides an oil on canvas point of comparison on
+  the streets theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1884–1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《大碗岛的星期天下午》（乔治·修拉，1884–1886）放进欧洲绘画的街巷线索，与同序列的油画（布面）作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《大碗岛的星期天下午》](https://paint19c.chenhua.net/paintings/1880s/seurat-grande-jatte-1886-89651393.jpg)

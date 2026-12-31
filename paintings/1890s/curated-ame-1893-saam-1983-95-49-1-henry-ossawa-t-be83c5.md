@@ -65,21 +65,18 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink.jpg；Public
   domain；数字复制件。
-description_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲美洲传统绘画中的一件油画作品，作者为Henry
-  Ossawa Tanner，年代约1893年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: 'Created around 1893 by Henry Ossawa Tanner, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker,
-  1893, pastel and ink belongs to the visual tradition of the Americas and is rendered in Oil painting. It can be read as
-  a landscape image within Traditional painting of The Americas: begin with composition, light and surface, then check the
-  source page for cataloguing and rights.'
-note: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲美洲传统绘画中的一件油画作品，作者为Henry Ossawa
-  Tanner，年代约1893年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为美洲序列补充一件油画样本，扩展该地区在1893年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the the Americas sequence, broadening the region's visual record around 1893 and
-  supporting comparison with related works.
-why_here_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Make》（Henry Ossawa Tanner，约1893年）纳入美洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the the Americas sequence, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and  (Henry
-  Ossawa Tanner, 1893) serves as a Oil painting example of landscape imagery and a point of comparison with related works
-  from the same region and across regions.
+description_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》由Henry Ossawa Tanner作于1893，美洲，油画，风景题材。它被放进天地主题与美洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the cosmos comes the oil painting work SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker,
+  1893, pastel and ink (Henry Ossawa Tanner, 1893) from the Americas, on the landscape theme. Watch how the eye is led, how
+  light and dark are spread, and how the surface of the material reads.
+note: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》由Henry Ossawa Tanner作于1893，美洲，油画，风景题材。它被放进天地主题与美洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+purpose_zh: 把《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》（Henry Ossawa Tanner，1893）放进美洲绘画的风景线索，与同序列的油画作品互相参看。
+purpose_en: In the Americas sequence, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink
+  (Henry Ossawa Tanner, 1893) serves as an oil painting example of landscape imagery.
+why_here_zh: 《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》归入美洲序列，着眼点在油画与风景两个面向：1893的这件作品可与同序列跨时段条目对照，也让美洲绘画的脉络多一个坐标。
+why_here_en: Placed in the Americas sequence, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel
+  and ink (Henry Ossawa Tanner, 1893) adds an oil painting sample and a reference point for the landscape theme; read with
+  works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -157,26 +154,31 @@ commons_verification:
   description: 'Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink. Smithsonian, SAAM-1983.95.49 1 From Smithsonian:
     Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink on paper mounted on paperboard, sheet: 10 3⁄8 x 8 3⁄8
     in. (2'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1893 一致。
 ---
 
 ## 中文
 
 ![《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》](https://paint19c.chenhua.net/paintings/1890s/curated-ame-1893-saam-1983-95-49-1-henry-ossawa-t-be83c5-1712e484.jpg)
 
-《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》是美洲美洲传统绘画中的一件油画作品，作者为Henry Ossawa Tanner，年代约1893年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink》由Henry Ossawa Tanner作于1893，美洲，油画，风景题材。它被放进天地主题与美洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的油画样本，用于扩展该地区在1893年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink](https://paint19c.chenhua.net/paintings/1890s/curated-ame-1893-saam-1983-95-49-1-henry-ossawa-t-be83c5-1712e484.jpg)
 
-Created around 1893 by Henry Ossawa Tanner, SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink belongs to the visual tradition of the Americas and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of The Americas: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Under the cosmos comes the oil painting work SAAM-1983.95.49 1, Henry Ossawa Tanner, The Young Sabot Maker, 1893, pastel and ink (Henry Ossawa Tanner, 1893) from the Americas, on the landscape theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 
 The visual history of The Americas spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 美洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

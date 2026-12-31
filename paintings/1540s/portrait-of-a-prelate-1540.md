@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 来自费拉拉的宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi）受到了意大利风格主义艺术中优雅和理性人为性的影响，这体现在
-description_en: 'An oil painting from the mid-fifteenth century: "Portrait of a Bishop". The center of the painting is 140.4
-  × 108 cm (171 × 138.5 cm with frame), signed by Girolamo da Carpi, the court artist of Ferrara, now in the collection of
-  the Cleveland Museum of Art, acquired through the William H. Marlatt and his wife''s foundation, open to CC0. The record
-  year field is marked mid-1500s, which coexists with the year description 1540. The source note shall prevail here.
-
-  Only fragments of the source note remain, mentioning that da Carpi was influenced by the elegance and rational artificiality
-  of Italian'
+description_zh: 《主教肖像》（Girolamo da Carpi，mid-1500s）是欧洲的一件油画作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Portrait of a Prelate (Girolamo da Carpi, mid-1500s) sits under the human world: Europe, oil painting, faces
+  theme. It can be set against works on the faces theme from other periods to see how a different oil painting treats the
+  same subject.'
 note: '一幅十五世纪中叶的油画：《主教肖像》。画心 140.4×108 厘米（含框 171×138.5 厘米），记录署名费拉拉宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi），现藏克利夫兰艺术博物馆，经 William
   H. Marlatt 夫妇基金入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1540 并存，此处以源注为准。
 
@@ -150,18 +146,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《主教肖像》（Girolamo da Carpi，mid-1500s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Prelate (Girolamo da Carpi, mid-1500s) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated mid-1500s, for comparison with related works across periods.
+why_here_zh: Girolamo da Carpi的《主教肖像》（mid-1500s）出现在欧洲序列，凭的是油画的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Europe sequence, Portrait of a Prelate (Girolamo da Carpi, mid-1500s) is used as an oil painting sample
+  of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Portrait of a Prelate (Girolamo da Carpi, mid-1500s) fills an oil painting place in the Europe sequence, allowing
+  comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为mid-1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Girolamo da Carpi的《主教肖像》（mid-1500s）为欧洲序列补上一件油画，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![主教肖像，油画，mid-1500s](https://pre19century.chenhua.net/paintings/1540s/portrait-of-a-prelate-1540-aa01c6a6.jpg)

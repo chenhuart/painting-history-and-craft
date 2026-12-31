@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 佛教于7世纪传入西藏，但9世纪和10世纪随之而来的迫害摧毁了该时期的所有文物。
-description_en: 'A painted card page from the 11th century: "Sakyamuni Buddha''s Dharma Illustration, Prayer and Initiation
-  Card (tsakali)", painted with egg tempera on paper, the whole is only 11.6 × 10.7 cm, it is a pocket-sized portable dharma
-  object. Recorded by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the John L. Severance
-  Foundation, and available under CC0.
-
-  Tsakali is a small card page in Tibetan Buddhism, which often depicts the deity, guru or mandala. It is worn or enshrined
-  during initiations and prayers. It is equivalent to a "mandala ticket stub" that can'
+description_zh: 《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》（佚名，1000s）——跨地域的蛋彩，信仰题材，列在信仰主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A tempera work from a transregional context, Votive initiation card (tsakali) with preaching Buddha Shakyamuni
+  (作者不详（源站未著录）, 1000s) presents the faith theme under faith. Find where the eye settles first, then see how the tempera surface
+  changes the pace of looking.
 note: '一张十一世纪的彩绘卡页：《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》，以蛋彩绘于纸上，整体仅11.6×10.7厘米，是袖珍的随身法物。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以
   CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》（作者不详（源站未著录），1000s）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Votive initiation card (tsakali) with preaching Buddha Shakyamuni (作者不详（源站未著录）, 1000s) adds a Gum tempera, ink,
-  and gold on  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 跨地域 sequence, dated 1000s, for comparison with related
-  works across periods.
+why_here_zh: 在跨地域序列中，《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》（佚名，1000s）被当作蛋彩与信仰题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Votive initiation card (tsakali) with preaching Buddha Shakyamuni (作者不详（源站未著录）, 1000s) its
+  place in the transregional sequence: its tempera medium and its comparability on the faith theme; set with works from elsewhere,
+  painting traditions can be seen in flux.'
+purpose_en: Votive initiation card (tsakali) with preaching Buddha Shakyamuni (作者不详（源站未著录）, 1000s) fills a tempera place in
+  the transregional sequence, allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为1000s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》（佚名，1000s）是跨地域序列新收的蛋彩样本，可与信仰主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![释迦牟尼佛说法图祈愿灌顶卡（tsakali），蛋彩，1000s](https://pre19century.chenhua.net/paintings/1000s/votive-initiation-card-tsakali-with-preaching-buddha-shakyamun-1000-e76db078.jpg)

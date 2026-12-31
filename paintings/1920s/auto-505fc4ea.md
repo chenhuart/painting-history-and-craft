@@ -96,19 +96,14 @@ note: '伊万·扎博塔约 1920 年的油画，题为《老人肖像》，归�
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，这张老人肖像的记录价值大于美学价值：它保存的是一个普通老人在世纪之交的面貌。1920 年的中欧经历战争与动荡，老人脸上的皱纹因此不只属于一个人，也属于一个时代。扎博塔的肖像以暗色为底，脸部的亮部集中在额头与颧骨，是东欧现实主义常见的手法。'
-description_zh: 本页是一件收录于跨地域图像序列的油画文献《老人肖像》，作者或署名为Ivan Žabota，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ivan Zabota''s circa 1920 oil painting, titled Portrait of an Old Man, belongs to the realist tradition,
-  is currently unrecorded, and the image is in the public domain.
-
-  Zabota was a realist portrait painter in the first half of the 20th century. This "Portrait of an Old Man" was painted around
-  1920. Portraits of the elderly are the most challenging subjects for painters: wrinkles, skin color and eyes are all recorded
-  truthfully, leaving no room for modification.
-
-  When looking at this painting, first look for the face: the ravines on the old man''s face are highlighted with dark colors,
-  and the br'
-why_here_zh: 《老人肖像》（Ivan Žabota，1920）为跨地域序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Portrait of an Old Man (Ivan Žabota, 1920) adds a 油画 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Ivan Žabota - Portret starca（Ivan Žabota，1920）是一件跨地域油画作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Portrait of an Old Man (Ivan Žabota, 1920) sits under the human world: transregional, oil painting, faces
+  theme. It can be set against works on the faces theme from other periods to see how a different oil painting treats the
+  same subject.'
+why_here_zh: 跨地域序列用Ivan Žabota - Portret starca（Ivan Žabota，1920）来代表油画在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Ivan Žabota's Portrait of an Old Man (1920) appears in the transregional sequence for the texture of its oil
+  painting and its handling of the faces theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -130,15 +125,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: 'An oil painting entry for the transregional sequence: Portrait of an Old Man (Ivan Žabota, 1920), set beside
+  works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件油画样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Ivan Žabota - Portret starca（Ivan Žabota，1920）是跨地域序列新收的油画样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ivan Žabota - Portret starca](https://paint20c.chenhua.net/paintings/1920s/auto-505fc4ea-4c865374.jpg)

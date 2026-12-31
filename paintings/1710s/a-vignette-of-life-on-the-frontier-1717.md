@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 焦秉真是一位主要活跃于康熙帝在位期间的宫廷画家，是这把扇子的首席画家。
-description_en: 'A Chinese folding fan, circa 1717-1722, ink and color on paper: "Silhouette of Frontier Life", the center
-  of the fan is about 19 x 55 cm. Source station records: Jiao Bingzhen (also known as Jiao Bingzhen) was a court painter
-  mainly active during the reign of Emperor Kangxi, and was the chief painter of this fan; Castiglione was also involved.
-  Collection of the Cleveland Museum of Art, gift of Eleanor and Morris Everett, open CC0.
-
-  In the Kangxi court, Jiao Bingzhen and Lang Shining belonged to two painting methods: the former inherited the traditional
-  palace neatness, while the latter brought'
+description_zh: 中国的人间主题下收有面孔题材的纸本设色作品《边疆生活剪影》（焦秉真、郎世寧，c. 1717–22）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Jiao Bingzhen、Giuseppe Castiglione's A Vignette of Life on the Frontier (c. 1717–22) renders the faces theme
+  in ink and colour on paper, within the human world line of China. Note how the view is framed, what is kept and what is
+  left out, and the marks the material leaves.
 note: '一把约1717至1722年的中国折扇，纸本设色：《边疆生活剪影》，扇面画心约19×55厘米。源站著录：焦秉真（即焦秉贞）是主要活跃于康熙帝在位期间的宫廷画家，为这把扇子的首席画家；另有郎世宁参与。克利夫兰艺术博物馆以 Eleanor
   与 Morris Everett 赠予入藏，CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《边疆生活剪影》（焦秉真、郎世寧，c. 1717–22）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Vignette of Life on the Frontier (Jiao Bingzhen、Giuseppe Castiglione, c. 1717–22) adds a Folding fan; ink and
-  color on  sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Folding fan; ink and color on paper sample to the 中国 sequence, dated c. 1717–22, for comparison with related
-  works across periods.
+why_here_zh: 《边疆生活剪影》（焦秉真、郎世寧，c. 1717–22）在中国序列中的位置由两点决定：纸本设色的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: A Vignette of Life on the Frontier (Jiao Bingzhen、Giuseppe Castiglione, c. 1717–22) is in the China sequence
+  because it turns the faces theme into an ink and colour on paper image; read with other entries, differences of period and
+  medium come to the fore.
+purpose_en: A Vignette of Life on the Frontier (Jiao Bingzhen、Giuseppe Castiglione, c. 1717–22) is added to the China sequence
+  for its ink and colour on paper treatment of the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为c. 1717–22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1717–22的中国纸本设色参照：《边疆生活剪影》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![边疆生活剪影，纸本设色，c. 1717–22](https://pre19century.chenhua.net/paintings/1710s/a-vignette-of-life-on-the-frontier-1717-493cdbf0.jpg)

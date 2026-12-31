@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 身着粉衣的人物正在弹奏一种七弦琴，即古琴。
-description_en: 'A 1745 Chinese album with colors on paper: "Ancient Poetry as Picture Album: Listening to the Qin", each
-  opening is 11.2 × 13.1 cm, and the album closed is 15.4 × 18.5 cm. According to the source station, a figure dressed in
-  pink is playing a lyre, a guqin; made by Hua Yan (1682-ca. 1765). From the collection of the Cleveland Museum of Art to
-  the Perkins Memorial Fund, open CC0.
-
-  Listening to the qin is a classic scene painted by literati: there is a qin between the player and the listener, and there
-  is also a layer of allusion of "a close friend" - after the Boyaz period, listening to the qin'
+description_zh: 《古诗为画册：听琴》（華喦，1745）以纸本设色完成，属于中国的文字题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'The China work Album of Landscape Paintings Illustrating Old Poems: Listening to the Qin (Hua Yan, 1745)
+  is made in ink and colour on paper. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the ink and colour on paper.'
 note: '一册1745年的中国纸本设色册页：《古诗为画册：听琴》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：身着粉衣的人物正在弹奏一种七弦琴，即古琴；华喦（1682–约1765）作。克利夫兰艺术博物馆以 Perkins
   纪念基金入藏，CC0 开放。
 
@@ -151,19 +147,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《古诗为画册：听琴》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Listening to the  (Hua Yan, 1745) adds a album leaf; ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 把《古诗为画册：听琴》（華喦，1745）放进中国序列，既补纸本设色样本，也给文字题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Listening to the Qin (Hua Yan, 1745) is in the China sequence
+  because it turns the text theme into an ink and colour on paper image; read with other entries, differences of period and
+  medium come to the fore.'
+purpose_en: 'Brings Album of Landscape Paintings Illustrating Old Poems: Listening to the Qin (Hua Yan, 1745) into the China
+  sequence as an ink and colour on paper reference point for the text theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《古诗为画册：听琴》（華喦，1745）放进中国绘画的文字线索，与同序列的纸本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![古诗为画册：听琴，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-listening--1745-45079e96.jpg)

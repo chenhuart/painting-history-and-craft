@@ -79,15 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 特洛伊王子帕里斯被要求评判哪位女神最美。
-description_en: 'A small early Dutch Baroque painting: "The Judgment of Paris", the center of the painting is only 15.4 ×
-  20.5 cm, and the framed frame is 25.5 × 30.5 cm. Record signed Joachim Anthoniz Wtewael (Utewael), dated 1602, now in the
-  collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and released under
-  CC0.
-
-  The theme is taken from Greek mythology: the Trojan prince Paris was asked to judge which goddess was the most beautiful.
-  Hera, Athena and Aphrodite each promised that he would give the golden apple to the latter - this choice eventually led
-  t'
+description_zh: Joachim Anthoniz Wtewael的《帕里斯的评判》（1602）以绘画呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Judgment of Paris (Joachim Anthoniz Wtewael, 1602) comes from Europe and is made in painting. It belongs
+  to the faces theme under the human world; read with other entries for differences in composition, light and material.
 note: '一幅荷兰巴洛克早期的小幅绘画：《帕里斯的评判》，画心仅一五点四×二〇.五厘米，装框后二五点.五×三〇.五厘米。记录署名 Joachim Anthoniz Wtewael（乌特韦尔），年代标为 1602 年，现藏克利夫兰艺术博物馆，经
   Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -149,18 +143,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《帕里斯的评判》（Joachim Anthoniz Wtewael，1602）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Judgment of Paris (Joachim Anthoniz Wtewael, 1602) adds a oil on copper sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on copper sample to the 欧洲 sequence, dated 1602, for comparison with related works across periods.
+why_here_zh: 欧洲序列用《帕里斯的评判》（Joachim Anthoniz Wtewael，1602）来代表绘画在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure The Judgment of Paris (Joachim Anthoniz Wtewael, 1602) its place in the Europe sequence: its
+  painting medium and its comparability on the faces theme; set with works from elsewhere, painting traditions can be seen
+  in flux.'
+purpose_en: 'A painting entry for the Europe sequence: The Judgment of Paris (Joachim Anthoniz Wtewael, 1602), set beside
+  works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1602，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《帕里斯的评判》为欧洲序列的绘画注脚：Joachim Anthoniz Wtewael，1602，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![帕里斯的评判，绘画，1602](https://pre19century.chenhua.net/paintings/1600s/the-judgment-of-paris-1602-ea3b80cd.jpg)

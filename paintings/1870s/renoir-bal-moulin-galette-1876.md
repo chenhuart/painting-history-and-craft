@@ -84,17 +84,12 @@ note: '一幅1876年的布面油画：《煎饼磨坊的舞会》——蒙马特
 
 
   看这幅画先找光斑：太阳透过树叶滤成碎点，裙子、面孔与地面都被穿透；再看前景交谈的两人——对话被画成色彩的交换，声音不在画里，光的节奏就是节奏。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《煎饼磨坊的舞会》，作者或署名为皮埃尔-奥古斯特·雷诺阿，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1876: "The Ball at the Moulin de la Pancake" - At an open-air dance in Montmartre,
-  the sun casts light through the leaves, and people danced and talked in the light. Recorded signed by Pierre-Auguste Renoir
-  (1841–1919) - French Impressionist painter, famous for his dance and bathing themes - now in the Musée d''Orsay, Paris,
-  131 x 175 cm, public domain.
-
-  Renoir painted this painting in 1876, which is the pinnacle of Impressionist social scene painting: the light spot is the
-  protagonist rather than the supporting role, and the characters are rubbed into the air by t'
-why_here_zh: 《煎饼磨坊的舞会》（皮埃尔-奥古斯特·雷诺阿，1876）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 煎饼磨坊的舞会 (皮埃尔-奥古斯特·雷诺阿, 1876) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 《煎饼磨坊的舞会》（皮埃尔-奥古斯特·雷诺阿，1876）是欧洲的一件油画（布面）作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理油画（布面）的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 《煎饼磨坊的舞会》 (the maker, 1876) comes from Europe and is made in oil on canvas. It belongs to the streets theme
+  under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: 欧洲序列用《煎饼磨坊的舞会》（皮埃尔-奥古斯特·雷诺阿，1876）来代表油画（布面）在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 《煎饼磨坊的舞会》 (the maker, 1876) is in the Europe sequence because it turns the streets theme into an oil on canvas
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -116,15 +111,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1876, for comparison with related works across periods.
+purpose_en: 《煎饼磨坊的舞会》 (the maker, 1876) is added to the Europe sequence for its oil on canvas treatment of the streets theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1876的欧洲油画（布面）参照：《煎饼磨坊的舞会》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《煎饼磨坊的舞会》](https://paint19c.chenhua.net/paintings/1870s/renoir-bal-moulin-galette-1876-4f7cdbc1.jpg)

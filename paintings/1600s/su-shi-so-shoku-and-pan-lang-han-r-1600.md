@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这组屏风描绘了宋代著名诗人苏轼（公元十一世纪）和周代官员潘郎（公元十世纪）的故事片段。
-description_en: 'A set of color-on-paper screens from the Momoyama period in Japan depicts fragments of the story of Su Shi
-  and Pan Lang. The entire screen is 1.72 cm high and 3.74 cm wide - nearly 4 meters wide and 1.7 meters high. It is a typical
-  partition or six-curve screen scale. Record signed Yungu et al., dated early 17th century, now in the collection of the
-  Cleveland Museum of Art, purchased through the John L. Severance Foundation, and open under CC0.
-
-  The original description clearly explains two figures: Su Shi (11th century), a famous poet in the Song Dynasty, and Pan
-  Lang, whom the description cal'
+description_zh: 雲谷等顔的《苏轼（苏涉）和潘阆（潘郎）》（early 1600s）以纸本设色呈现馆藏题材，属于东亚的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under all things comes the ink and colour on paper work Su Shi (So Shoku) and Pan Lang (Han Rō) (Unkoku Tōgan,
+  early 1600s) from East Asia, on the museum collections theme. Watch how the eye is led, how light and dark are spread, and
+  how the surface of the material reads.
 note: '一组日本桃山时代的纸本设色屏风，绘苏轼与潘阆的故事片段，通幅高一七二厘米、宽三七四厘米——将近四米宽、一米七高，是典型的隔扇或六曲屏风尺度。记录署名雲谷等顔，年代标为十七世纪初，现藏克利夫兰艺术博物馆，经 John L. Severance
   基金购置，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《苏轼（苏涉）和潘阆（潘郎）》（雲谷等顔，early 1600s）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Su Shi (So Shoku) and Pan Lang (Han Rō) (Unkoku Tōgan, early 1600s) adds a pair of six-panel folding scre sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a pair of six-panel folding screens; ink, light color, and gold on paper sample to the 东亚 sequence, dated
-  early 1600s, for comparison with related works across periods.
+why_here_zh: 东亚序列收下《苏轼（苏涉）和潘阆（潘郎）》（雲谷等顔，early 1600s），看的是它以纸本设色处理馆藏题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the East Asia sequence, Su Shi (So Shoku) and Pan Lang (Han Rō) (Unkoku Tōgan, early 1600s) is used as an
+  ink and colour on paper sample of the museum collections theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in painting tradition visible.
+purpose_en: Adds Su Shi (So Shoku) and Pan Lang (Han Rō) (Unkoku Tōgan, early 1600s) to the East Asia sequence as an ink and
+  colour on paper sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为early 1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为东亚的纸本设色例证，《苏轼（苏涉）和潘阆（潘郎）》（early 1600s）可与本序列万物主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![苏轼（苏涉）和潘阆（潘郎），纸本设色，early 1600s](https://pre19century.chenhua.net/paintings/1600s/su-shi-so-shoku-and-pan-lang-han-r-1600-3719a2db.jpg)

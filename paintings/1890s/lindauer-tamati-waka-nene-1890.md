@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Gottfried Lindauer - Tamati Waka Nene - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 林道尔《塔马蒂·瓦卡·内内肖像》（1890）：毛利酋长塔马蒂·瓦卡·内内身披传统编织斗篷，面部刺青（tā moko）清晰可见，背景深暗，人物端坐直视观者；这是19世纪新西兰毛利肖像画的重要代表作。
-description_en: Lindauer's 1890 portrait of the Ngāpuhi chief Tamati Waka Nene shows him in a woven cloak, his tā
-  moko fully visible, seated against a dark ground and meeting the viewer's gaze; a key nineteenth-century Māori
-  portrait.
+description_en: Lindauer's 1890 portrait of the Ngāpuhi chief Tamati Waka Nene shows him in a woven cloak, his tā moko fully
+  visible, seated against a dark ground and meeting the viewer's gaze; a key nineteenth-century Māori portrait.
 note: '林道尔《塔马蒂·瓦卡·内内肖像》（1890）：毛利酋长塔马蒂·瓦卡·内内身披传统编织斗篷，面部刺青（tā moko）清晰可见，背景深暗，人物端坐直视观者；这是19世纪新西兰毛利肖像画的重要代表作。
 
 
@@ -81,8 +80,8 @@ note: '林道尔《塔马蒂·瓦卡·内内肖像》（1890）：毛利酋长�
 purpose_zh: 补入新西兰毛利领袖肖像锚点，纠正此前大洋洲人物多为库克船队代理版画的局面。
 purpose_en: Adds an anchor portrait of a Māori leader, moving beyond earlier Cook-voyage engraved figures.
 why_here_zh: 此前大洋洲人物只有韦伯和霍奇斯笔下的库克船队版画，缺少19世纪毛利主体自身的肖像；林道尔这件1890年奥克兰美术馆藏内内肖像把毛利领袖的面孔、服饰与tā moko推到前台，同时保留“为谁而画”的反凝视讨论。
-why_here_en: Earlier Oceanic faces were Cook-voyage engravings; Lindauer's 1890 Auckland portrait puts a Māori leader's
-  face, cloak and tā moko before the viewer while still raising the question of who commissioned the image.
+why_here_en: Earlier Oceanic faces were Cook-voyage engravings; Lindauer's 1890 Auckland portrait puts a Māori leader's face,
+  cloak and tā moko before the viewer while still raising the question of who commissioned the image.
 story_routes:
 - faces
 - orientalism-countergaze
@@ -125,15 +124,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 5QG8fzo0FBl_hQ at Google Cultural Institute  maximum zoom level
-  description: Lindauer's 1890 portrait of the Ngāpuhi chief Tamati Waka Nene shows him in a woven cloak, his tā
-    moko fully visible, seated against a dark ground and meeting the viewer's gaze; a key nineteenth-century Māori
-    portrait.
+  description: Lindauer's 1890 portrait of the Ngāpuhi chief Tamati Waka Nene shows him in a woven cloak, his tā moko fully
+    visible, seated against a dark ground and meeting the viewer's gaze; a key nineteenth-century Māori portrait.
   date_original: '1890'
   source_ref: File:Gottfried Lindauer - Tamati Waka Nene - Google Art Project.jpg
   file_or_record: File:Gottfried Lindauer - Tamati Waka Nene - Google Art Project.jpg
 evidence:
-  claim: 'Tamati Waka Nene (1890), Gottfried Lindauer; Auckland Art Gallery Toi o Tāmaki; source: Wikimedia Commons
-    file page and license metadata.'
+  claim: 'Tamati Waka Nene (1890), Gottfried Lindauer; Auckland Art Gallery Toi o Tāmaki; source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Gottfried Lindauer - Tamati Waka Nene - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Gottfried_Lindauer_-_Tamati_Waka_Nene_-_Google_Art_Project.jpg
@@ -149,6 +147,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1890date QS:P571,+1890-00-00T00:00:00Z/9），记录年份 1890 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

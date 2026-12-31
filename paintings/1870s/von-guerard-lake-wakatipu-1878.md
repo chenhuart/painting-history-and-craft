@@ -63,11 +63,11 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand
-  - Google Art Project.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google
+  Art Project.jpg；Public domain；数字复制件。
 description_zh: 冯·盖拉尔《瓦卡蒂普湖与厄恩斯劳山》：前景暗色灌木与湖岸框住湛蓝湖面，左侧远山被云雾切开，右侧高耸雪峰在阳光下发光，以全景式构图呈现新西兰南岛的高山湖景。
-description_en: Von Guérard frames Lake Wakatipu between dark foreground scrub and blue water, with cloud-parted
-  ranges to the left and a sunlit snow peak rising on the right in a panoramic alpine view.
+description_en: Von Guérard frames Lake Wakatipu between dark foreground scrub and blue water, with cloud-parted ranges to
+  the left and a sunlit snow peak rising on the right in a panoramic alpine view.
 note: '冯·盖拉尔《瓦卡蒂普湖与厄恩斯劳山》：前景暗色灌木与湖岸框住湛蓝湖面，左侧远山被云雾切开，右侧高耸雪峰在阳光下发光，以全景式构图呈现新西兰南岛的高山湖景。
 
 
@@ -81,9 +81,8 @@ note: '冯·盖拉尔《瓦卡蒂普湖与厄恩斯劳山》：前景暗色灌�
 purpose_zh: 补入新西兰南岛高山风景的油画代表，补强“山水与自然”线索在大洋洲的连续性。
 purpose_en: Adds an alpine New Zealand oil to strengthen the continuity of mountain-and-nature threads across Oceania.
 why_here_zh: 大洋洲此前只有夏威夷与塔希提或库克船队题材，缺少19世纪后期的南太平洋高山风景；盖拉尔这件瓦卡蒂普湖油画让新西兰南岛进入山水线索，并呈现殖民风景画如何用崇高光线塑造“新大陆”。
-why_here_en: Oceania previously lacked a later nineteenth-century South Pacific alpine landscape; von Guérard's
-  Lake Wakatipu brings New Zealand's South Island into the mountain thread and shows how colonial landscape used
-  sublime light.
+why_here_en: Oceania previously lacked a later nineteenth-century South Pacific alpine landscape; von Guérard's Lake Wakatipu
+  brings New Zealand's South Island into the mountain thread and shows how colonial landscape used sublime light.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -127,19 +126,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: CwEEpfb-dnDSeg at Google Cultural Institute  maximum zoom level
-  description: Von Guérard frames Lake Wakatipu between dark foreground scrub and blue water, with cloud-parted
-    ranges to the left and a sunlit snow peak rising on the right in a panoramic alpine view.
+  description: Von Guérard frames Lake Wakatipu between dark foreground scrub and blue water, with cloud-parted ranges to
+    the left and a sunlit snow peak rising on the right in a panoramic alpine view.
   date_original: 1877–1879
-  source_ref: File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google Art
-    Project.jpg
-  file_or_record: File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google
-    Art Project.jpg
+  source_ref: File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google Art Project.jpg
+  file_or_record: File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google Art Project.jpg
 evidence:
-  claim: 'Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand (1877–1879), Eugène von Guérard; Public
-    collection (see source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand (1877–1879), Eugène von Guérard; Public collection
+    (see source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google Art
-    Project.jpg
+  catalog_id: File:Eugène von Guérard - Lake Wakatipu with Mount Earnslaw, Middle Island, New Zealand - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_von_Gu%C3%A9rard_-_Lake_Wakatipu_with_Mount_Earnslaw,_Middle_Island,_New_Zealand_-_Google_Art_Project.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -153,6 +149,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 between 1877 and 1879date QS:P571,+1877-00-00T00:00:00Z/8,P1319,+1877-00-00T00:0（年
+  1877），与记录年份 1878 不一致，待核。
 ---
 
 ## 中文

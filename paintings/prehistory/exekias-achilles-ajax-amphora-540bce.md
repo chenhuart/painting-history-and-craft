@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 埃克塞基亚斯签名的雅典黑绘双耳瓶，阿喀琉斯与埃阿斯掷骰子，约前 540—前 530 年。
-description_en: 'This amphorae was made and signed by the Athenian potter Exekias, around 540-530 BC. In the picture, the
-  two heroes of the Trojan War, Achilles and Ajax, are wearing armor, leaning over a chessboard, and concentrating on rolling
-  dice; their spears and shields form symmetrical silhouettes behind them.
-
-  The process of the black painting technique is exactly the opposite of the familiar "painting in the light": the pottery
-  body remains ocher red, the silhouette of the figure is painted with black glaze, and then the clothing lines, beard and
-  dice points are scraped out with a carving knife. Exekia'
+description_zh: 欧洲的尘世主题下收有日常题材的黑绘陶瓶作品《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》（埃克塞基亚斯，约前 540—前 530）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Exekias''s Exekias: Achilles and Ajax Playing Dice (约前 540—前 530) renders the daily life theme in black-figure
+  vase, within the earthly line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.'
 note: '这只双耳瓶由雅典陶画家埃克塞基亚斯制作并签名，约作于公元前 540 至前 530 年。画面中，特洛伊战争的两位英雄阿喀琉斯与埃阿斯披着盔甲、俯身棋盘，专注地掷骰子；两人的长矛与盾牌在身后形成对称的轮廓。
 
 
@@ -100,19 +96,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》（埃克塞基亚斯，约前 540—前 530）为欧洲序列提供一件黑绘陶瓶样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Exekias: Achilles and Ajax Playing Dice (Exekias, 约前 540—前 530) adds a Attic black-figure amphora sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Attic black-figure amphora sample to the 欧洲 sequence, dated 约前 540—前 530, for comparison with related works
-  across periods.
+why_here_zh: 《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》（埃克塞基亚斯，约前 540—前 530）被收进欧洲序列，看重的是它的黑绘陶瓶质地与日常题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Exekias: Achilles and Ajax Playing Dice (Exekias, 约前 540—前 530) to the Europe sequence has to do with
+  black-figure vase and daily life: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: 'Adds a black-figure vase work to the Europe sequence — Exekias: Achilles and Ajax Playing Dice (Exekias, 约前 540—前
+  530) — for comparison with related entries.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件黑绘陶瓶样本，年代著录为约前 540—前 530，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《埃克塞基亚斯：阿喀琉斯与埃阿斯掷骰子》（约前 540—前 530）放在欧洲尘世主题下，作为黑绘陶瓶样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

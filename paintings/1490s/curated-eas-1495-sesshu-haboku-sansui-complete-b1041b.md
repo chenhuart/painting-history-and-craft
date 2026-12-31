@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Sesshu - Haboku-Sansui - complete.jpg；Public domain；数字复制件。
 description_zh: 雪舟以“破墨”手法在纸面上泼洒、晕染大片浓淡墨色，山崖、树木、屋舍与小径从墨迹的渗化与留白中显现出来。画面不做细密勾勒，而依靠墨的干湿、速度与空白，让观者在近乎抽象的墨块中辨认出山水结构。
-description_en: Sesshu's Haboku Sansui uses splashed and bled ink of varied density to conjure cliffs, trees, dwellings
-  and a path from washes and unpainted paper, letting ink tonalities and speed carry the landscape rather than fine
-  outline.
+description_en: Sesshu's Haboku Sansui uses splashed and bled ink of varied density to conjure cliffs, trees, dwellings and
+  a path from washes and unpainted paper, letting ink tonalities and speed carry the landscape rather than fine outline.
 note: '雪舟以“破墨”手法在纸面上泼洒、晕染大片浓淡墨色，山崖、树木、屋舍与小径从墨迹的渗化与留白中显现出来。画面不做细密勾勒，而依靠墨的干湿、速度与空白，让观者在近乎抽象的墨块中辨认出山水结构。
 
 
@@ -81,8 +80,8 @@ note: '雪舟以“破墨”手法在纸面上泼洒、晕染大片浓淡墨色�
 purpose_zh: 补入东亚的纸本水墨样本，用于完成区域配额并扩展该地区在1495年前后图像脉络中的覆盖。
 purpose_en: Adds a painting sample from East Asia to complete the regional quota and broaden coverage around 1495.
 why_here_zh: 此作让读者从中国水墨之外看东亚笔墨的延续与转化，补入后可与南宋马远、夏圭、元代黄公望及日本狩野派、浮世绘并读，理解中日艺术网络的互动。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: It shows how Chinese ink painting was reworked in Japan; it links Southern Song landscape, Yuan literati
-  painting, Kano and ukiyo-e into a broader East Asian history of brush and ink.
+why_here_en: It shows how Chinese ink painting was reworked in Japan; it links Southern Song landscape, Yuan literati painting,
+  Kano and ukiyo-e into a broader East Asian history of brush and ink.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -126,15 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Emuseum
-  description: Sesshu's Haboku Sansui uses splashed and bled ink of varied density to conjure cliffs, trees, dwellings
-    and a path from washes and unpainted paper, letting ink tonalities and speed carry the landscape rather than
-    fine outline.
+  description: Sesshu's Haboku Sansui uses splashed and bled ink of varied density to conjure cliffs, trees, dwellings and
+    a path from washes and unpainted paper, letting ink tonalities and speed carry the landscape rather than fine outline.
   date_original: '1495'
   source_ref: File:Sesshu - Haboku-Sansui - complete.jpg
   file_or_record: File:Sesshu - Haboku-Sansui - complete.jpg
 evidence:
-  claim: 'Haboku Sansui (Broken Ink Landscape) by Sesshu Toyo (1495), Sesshu Toyo; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Haboku Sansui (Broken Ink Landscape) by Sesshu Toyo (1495), Sesshu Toyo; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Sesshu - Haboku-Sansui - complete.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Sesshu_-_Haboku-Sansui_-_complete.jpg
@@ -150,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1495date QS:P571,+1495-00-00T00:00:00Z/9），记录年份 1495 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

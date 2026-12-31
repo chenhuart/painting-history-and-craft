@@ -89,18 +89,14 @@ note: '埃贡·席勒 1916 年的素描，题为《儿童肖像（安东·佩施
 
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，席勒的儿童肖像不画天真，而画一种赤裸的在场：孩子与成人共享同一种紧张。席勒素描中的水粉与水彩往往只在脸颊与唇上薄薄一层，其余全留给纸的白。'
-description_zh: 本页是一件收录于欧洲图像序列的素描（水粉、水彩、石墨）文献《儿童肖像（安东·佩施卡之子）》，作者或署名为埃贡·席勒，年代著录为1916。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1916, Vienna, Austria. Drawing by Egon Schiele, now in the collection of the Cleveland Museum of Art. This
-  is a sketch on paper, and the brush strokes and white space are more direct than the degree of completion.
-
-  Egon Schiele’s 1916 drawing, entitled Portrait of a Child (Son of Anton Peschka), graphite, gouache and gouache, 49.9 ×
-  32.2 cm, Cleveland Museum of Art, open under CC0.
-
-  Schiele painted this child portrait of his friend Peschka in 1916 while serving in Austria. He used graphite as a base,
-  and then used gouache and watercolor to highlight the child''s face. The child''s face was painted'
-why_here_zh: 《儿童肖像（安东·佩施卡之子）》（埃贡·席勒，1916）为欧洲序列提供一件素描（水粉、水彩、石墨）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Child (Anton Peschka Jr.) (埃贡·席勒, 1916) adds a 素描（水粉、水彩、石墨） sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《儿童肖像（安东·佩施卡之子）》（埃贡·席勒，1916）出自埃贡·席勒之手，欧洲，素描（水粉、水彩、石墨）。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Portrait of a Child (Anton Peschka Jr.) (the maker, 1916) comes from Europe and is made in drawing (gouache,
+  watercolour, graphite). It belongs to the faces theme under the human world; read with other entries for differences in
+  composition, light and material.
+why_here_zh: 选入《儿童肖像（安东·佩施卡之子）》，是为了给欧洲序列的面孔题材补一件素描（水粉、水彩、石墨）（埃贡·席勒，1916）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the Europe sequence, Portrait of a Child (Anton Peschka Jr.) (the maker, 1916) is used as a drawing (gouache,
+  watercolour, graphite) sample of the faces theme; entries from the same region and from elsewhere can be set against it,
+  making shifts in painting tradition visible.
 story_routes:
 - faith
 technique_tags:
@@ -122,15 +118,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 素描（水粉、水彩、石墨） sample to the 欧洲 sequence, dated 1916, for comparison with related works across periods.
+purpose_en: Portrait of a Child (Anton Peschka Jr.) (the maker, 1916) enters the Europe sequence as a drawing (gouache, watercolour,
+  graphite) specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件素描（水粉、水彩、石墨）样本，年代著录为1916，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件素描（水粉、水彩、石墨）：《儿童肖像（安东·佩施卡之子）》（埃贡·席勒，1916），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1916，奥地利 维也纳。埃贡·席勒的素描，今藏克利夫兰艺术博物馆。这是一件纸本素描，笔触和留白比完成度更直接。

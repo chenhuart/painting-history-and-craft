@@ -91,19 +91,13 @@ note: '吉村凤龙 1912 年的绢本挂轴，通高 188 × 61 厘米，题为�
 
 
   狼站在雪谷里抬头长啸；日本画把动物的动势压进留白和雾。在近代日本画的传统里，吉村凤龙的狼不是寓言，而是一种被观看的生命：它的叫声被画成画面里的风。188 × 61 厘米的窄长绢幅让狼的竖线与雪谷的留白互相拉长，画面因此显得深。'
-description_zh: 本页是一件收录于东亚图像序列的绘画文献《深山啸狼》，作者或署名为吉村凤龙，年代著录为1912。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A hanging silk scroll from 1912 shows a wolf standing in a snowy valley, raising its head and howling; the
-  Japanese painting compresses the movement of animals into white space and fog.
-
-  Horyu Yoshimura’s 1912 hanging scroll on silk, 188 × 61 cm high, titled Howling Wolf in the Mountains, in the collection
-  of the Cleveland Museum of Art, open under CC0.
-
-  The wolf stood in the snow valley and raised its head and roared; Japanese paintings compressed the animal''s movement into
-  white space and fog. Horyu Yoshimura was an animal painter of Japanese paintings in the early 20th century. This hanging
-  s'
-why_here_zh: 《深山啸狼》（吉村凤龙，1912）为东亚序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Howling Wolf in a Deep Mountain Valley (Yoshimura Hōryū, 1912) adds a 绘画 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 东亚的风景题材作品《深山啸狼》（吉村凤龙，1912）以绘画完成。读这张图时不妨留意主体的安排、背景的衬托，以及绘画特有的质感与痕迹。
+description_en: 'Howling Wolf in a Deep Mountain Valley (Yoshimura Hōryū, 1912) sits under the cosmos: East Asia, painting,
+  landscape theme. It can be set against works on the landscape theme from other periods to see how a different painting treats
+  the same subject.'
+why_here_zh: 选入《深山啸狼》，是为了给东亚序列的风景题材补一件绘画（吉村凤龙，1912）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Howling Wolf in a Deep Mountain Valley (Yoshimura Hōryū, 1912) joins the East Asia sequence because it pairs
+  painting with the landscape theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -125,15 +119,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 绘画 sample to the 东亚 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds Yoshimura Hōryū's Howling Wolf in a Deep Mountain Valley (1912) to the East Asia sequence as a further painting
+  sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件绘画样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列又多了一件绘画：《深山啸狼》（吉村凤龙，1912），可与风景题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1912年的绢本挂轴，狼站在雪谷里抬头长啸；日本画把动物的动势压进留白和雾。

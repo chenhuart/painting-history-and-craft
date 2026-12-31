@@ -79,14 +79,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画中描绘的婚姻被称为“神秘婚姻”，因为它纯粹是象征性的。
-description_en: 'An oil painting on wood around 1560: the Virgin and Child with St. Catherine in the same frame. The center
-  of the painting is 148 × 103 cm. The nearly two-meter-high painting is a large-scale painting in the Florentine school.
-  Recorded signed as Tommaso d Antonio Manzuoli, known as Maso da San Friano, a Florentine school painter; now in the collection
-  of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, and open under CC0.
-
-  Source Note: The marriage in the painting is called a "mystical marriage" because it is purely symbolic - St. Catherine''s
-  engagement to Christ in a vision'
+description_zh: 《圣母子与圣凯瑟琳的神圣婚礼》（Tommaso d’Antonio Manzuoli, called Maso da San Friano，c. 1560）出自Tommaso d’Antonio Manzuoli,
+  called Maso da San Friano之手，欧洲，木板油画。它属于信仰题材，归在信仰主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An oil on panel work from Europe, Holy Family with the Mystic Marriage of Saint Catherine (Tommaso d’Antonio
+  Manzuoli, called Maso da San Friano, c. 1560) presents the faith theme under faith. Find where the eye settles first, then
+  see how the oil on panel surface changes the pace of looking.
 note: '一幅约 1560 年的木板油画：圣母子与圣凯瑟琳同框，画心 148×103 厘米，近两米高的画幅在佛罗伦萨画派中属大制。记录署名 Tommaso d Antonio Manzuoli，世称 Maso da San Friano，佛罗伦萨画派画家；现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
 
@@ -151,18 +148,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母子与圣凯瑟琳的神圣婚礼》（Tommaso d’Antonio Manzuoli, ，c. 1560）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Holy Family with the Mystic Marriage of Saint Catherine (Tommaso d’Antonio Manzuoli, called , c. 1560) adds a
-  oil on panel sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on panel sample to the 欧洲 sequence, dated c. 1560, for comparison with related works across periods.
+why_here_zh: 选入《圣母子与圣凯瑟琳的神圣婚礼》，是为了给欧洲序列的信仰题材补一件木板油画（Tommaso d’Antonio Manzuoli, called Maso da San Friano，c. 1560）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Holy Family with the Mystic Marriage of Saint Catherine (Tommaso d’Antonio Manzuoli, called
+  Maso da San Friano, c. 1560) its place in the Europe sequence: its oil on panel medium and its comparability on the faith
+  theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: Adds an oil on panel work to the Europe sequence — Holy Family with the Mystic Marriage of Saint Catherine (Tommaso
+  d’Antonio Manzuoli, called Maso da San Friano, c. 1560) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《圣母子与圣凯瑟琳的神圣婚礼》（Tommaso d’Antonio Manzuoli, called Maso da San Friano，c. 1560）放进欧洲绘画的信仰线索，与同序列的木板油画作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母子与圣凯瑟琳的神圣婚礼，木板油画，c. 1560](https://pre19century.chenhua.net/paintings/1550s/holy-family-with-the-mystic-marriage-of-saint-catherine-1550-4299d9d4.jpg)

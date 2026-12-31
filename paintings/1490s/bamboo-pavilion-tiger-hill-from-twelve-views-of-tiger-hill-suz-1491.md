@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with color on paper from around 1490: a scene from the "Bamboo Pavilion" in "Twelve Scenes of Tiger
-  Hill". The center of the painting is 31.1 x 41.3 cm (with mounting 36.5 x 49.9 cm). The record is signed by Shen Zhou -
-  the founder of the Wumen School of Painting in the Ming Dynasty. He was not allowed to take the imperial examination in
-  his life, and his reputation for poetry and painting is more important than Suzhou - now in the Cleveland Museum of Art,
-  acquired through the Leonard C. Hanna Jr. Fund, open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few mil'
+description_zh: 中国的万物主题下收有馆藏题材的纸本设色作品《姑苏繁华图之虎丘竹亭》（沈周，after 1490）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Bamboo Pavilion, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) is executed
+  in ink and colour on paper and belongs to the museum collections theme of China. There is much to compare: the placing of
+  the subject, the handling of empty space and the texture of the material.'
 note: '一幅约 1490 年后的纸本设色册页：《虎丘十二景》中「竹亭」一景，画心 31.1×41.3 厘米（连同裱件 36.5×49.9 厘米）。记录署名沈周——明代吴门画派的开创者，一生不应科举，以诗画名重于苏州——现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. 基金入藏，CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏繁华图之虎丘竹亭》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Bamboo Pavilion, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf;
-  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 在中国序列中，《姑苏繁华图之虎丘竹亭》（沈周，after 1490）被当作纸本设色与馆藏题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Adding Bamboo Pavilion, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) to the China
+  sequence has to do with ink and colour on paper and museum collections: it gives this thread one more comparable work and
+  gives transregional comparison a foothold.'
+purpose_en: Bamboo Pavilion, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) fills an ink and
+  colour on paper place in the China sequence, allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纸本设色一栏里添上《姑苏繁华图之虎丘竹亭》（沈周，after 1490），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏繁华图之虎丘竹亭，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/bamboo-pavilion-tiger-hill-from-twelve-views-of-tiger-hill-suz-1491-cc955951.jpg)

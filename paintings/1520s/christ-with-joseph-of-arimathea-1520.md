@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 耶稣被钉十字架后，亚利马太的约瑟获得许可，将基督的遗体安葬在自己的坟墓中。
-description_en: 'An oil on wood panel from about 1525: Christ with Joseph of Arimathea. The center of the painting is 105×191.8
-  cm (including frame 134.6×221 cm), signed by the Brescia painter Giovanni Girolamo Savoldo, now in the collection of the
-  Cleveland Museum of Art, donated by the Hanna Foundation, and open to CC0.
-
-  The source note records the subject matter: After Jesus was crucified, Joseph of Arimathea obtained permission to bury Christ''s
-  body in his own tomb - this is a less popular post-crucifixion subject besides the "Maryan Pietà". The scene usually shows
-  the moment when Christ''s body is removed f'
+description_zh: 《基督与亚利马太的约瑟》（Giovanni Girolamo Savoldo，c. 1525）以木板油画完成，属于欧洲的信仰题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Christ with Joseph of Arimathea, made by Giovanni Girolamo Savoldo in c. 1525, is from Europe, in oil on panel,
+  on the faith theme. It sits within faith and the Europe sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
 note: '一幅约 1525 年的木板油画：《基督与亚利马太的约瑟》。画心 105×191.8 厘米（含框 134.6×221 厘米），记录署名布雷西亚画家萨沃尔多（Giovanni Girolamo Savoldo），现藏克利夫兰艺术博物馆，经
   Hanna 基金捐赠入藏，CC0 开放。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《基督与亚利马太的约瑟》（Giovanni Girolamo Savoldo，c. 1525）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Christ with Joseph of Arimathea (Giovanni Girolamo Savoldo, c. 1525) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1525, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《基督与亚利马太的约瑟》（Giovanni Girolamo Savoldo，c. 1525），理由与木板油画和信仰有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the Europe sequence, Christ with Joseph of Arimathea (Giovanni Girolamo Savoldo, c. 1525) adds an oil
+  on panel sample and a reference point for the faith theme; read with works from the same region and beyond, the thread becomes
+  fuller.
+purpose_en: 'An oil on panel entry for the Europe sequence: Christ with Joseph of Arimathea (Giovanni Girolamo Savoldo, c.
+  1525), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1525，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的木板油画：《基督与亚利马太的约瑟》（Giovanni Girolamo Savoldo，c. 1525），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![基督与亚利马太的约瑟，木板油画，c. 1525](https://pre19century.chenhua.net/paintings/1520s/christ-with-joseph-of-arimathea-1520-09d99ddd.jpg)

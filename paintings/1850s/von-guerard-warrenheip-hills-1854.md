@@ -63,11 +63,10 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Eugène von Guérard - Warrenheip Hills near Ballarat - Google Art Project.jpg；Public
-  domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Eugène von Guérard - Warrenheip Hills near Ballarat - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 盖拉尔1854年《沃伦海普丘陵》：前景高大的桉树斜向画心，中景金黄色草坡与岩石层层推进，远处淡蓝山脊与大片云层占据天空；画面既写实又带有崇高风景的舞台感。
-description_en: Painted in 1854, von Guérard's view of the Warrenheip Hills sets tall eucalypts against golden grass
-  slopes and rocks, with pale blue ridges and a vast clouded sky beyond.
+description_en: Painted in 1854, von Guérard's view of the Warrenheip Hills sets tall eucalypts against golden grass slopes
+  and rocks, with pale blue ridges and a vast clouded sky beyond.
 note: '盖拉尔1854年《沃伦海普丘陵》：前景高大的桉树斜向画心，中景金黄色草坡与岩石层层推进，远处淡蓝山脊与大片云层占据天空；画面既写实又带有崇高风景的舞台感。
 
 
@@ -81,9 +80,8 @@ note: '盖拉尔1854年《沃伦海普丘陵》：前景高大的桉树斜向画
 purpose_zh: 补入澳大利亚维多利亚州19世纪风景画，补足大洋洲大陆部分的油画样本。
 purpose_en: Adds a nineteenth-century Victorian landscape to represent mainland Australia in the Oceanic oil selection.
 why_here_zh: 此前大洋洲绘画缺少澳大利亚大陆的油画风景；这件1854年作品把桉树、丘陵与淘金时代维多利亚地貌带入站内，使大洋洲不再只被夏威夷与新西兰代表，也为自然—帝国测量线索补上澳洲样本。
-why_here_en: Mainland Australia had no oil landscape in the Oceanic selection; this 1854 view brings eucalypts and
-  gold-rush Victoria into the archive, balancing Hawai'i and New Zealand and adding an Australian survey-and-landscape
-  anchor.
+why_here_en: Mainland Australia had no oil landscape in the Oceanic selection; this 1854 view brings eucalypts and gold-rush
+  Victoria into the archive, balancing Hawai'i and New Zealand and adding an Australian survey-and-landscape anchor.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -127,14 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: bQG22Ei7jm4wkQ at Google Cultural Institute  maximum zoom level
-  description: Painted in 1854, von Guérard's view of the Warrenheip Hills sets tall eucalypts against golden grass
-    slopes and rocks, with pale blue ridges and a vast clouded sky beyond.
+  description: Painted in 1854, von Guérard's view of the Warrenheip Hills sets tall eucalypts against golden grass slopes
+    and rocks, with pale blue ridges and a vast clouded sky beyond.
   date_original: '1854'
   source_ref: File:Eugène von Guérard - Warrenheip Hills near Ballarat - Google Art Project.jpg
   file_or_record: File:Eugène von Guérard - Warrenheip Hills near Ballarat - Google Art Project.jpg
 evidence:
-  claim: 'Warrenheip Hills near Ballarat (1854), Eugène von Guérard; Public collection (see source page); source:
-    Wikimedia Commons file page and license metadata.'
+  claim: 'Warrenheip Hills near Ballarat (1854), Eugène von Guérard; Public collection (see source page); source: Wikimedia
+    Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Eugène von Guérard - Warrenheip Hills near Ballarat - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_von_Gu%C3%A9rard_-_Warrenheip_Hills_near_Ballarat_-_Google_Art_Project.jpg
@@ -150,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1854date QS:P571,+1854-00-00T00:00:00Z/9），记录年份 1854 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

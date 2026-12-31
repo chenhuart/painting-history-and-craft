@@ -64,17 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Woodeaton HolyRood DoorwayDetail.JPG；CC BY-SA 3.0；数字复制件。
-description_zh: 约1350年前后，Motacilla以油画完成了《Woodeaton HolyRood DoorwayDetail》，这件作品被归入欧洲的欧洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: 'Woodeaton HolyRood DoorwayDetail by Motacilla (c. 1350) is a Oil painting work in the Traditional painting
-  of Europe tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-note: 约1350年前后，Motacilla以油画完成了《Woodeaton HolyRood DoorwayDetail》，这件作品被归入欧洲的欧洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1350年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1350 and supporting
-  comparison with related works.
-why_here_zh: 《Woodeaton HolyRood DoorwayDetail》（Motacilla，约1350年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Woodeaton HolyRood DoorwayDetail (Motacilla, 1350) serves as a Oil painting example of
-  landscape imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《Woodeaton HolyRood DoorwayDetail》（Motacilla，1350）以油画完成，属于欧洲的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Woodeaton HolyRood DoorwayDetail (Motacilla, 1350) comes from Europe and is made in oil painting. It belongs
+  to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
+note: 《Woodeaton HolyRood DoorwayDetail》（Motacilla，1350）以油画完成，属于欧洲的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+purpose_zh: 作为欧洲的油画例证，《Woodeaton HolyRood DoorwayDetail》（1350）可与本序列天地主题下的作品并读。
+purpose_en: Brings Woodeaton HolyRood DoorwayDetail (Motacilla, 1350) into the Europe sequence as an oil painting reference
+  point for the landscape theme.
+why_here_zh: 给欧洲序列添上《Woodeaton HolyRood DoorwayDetail》（Motacilla，1350），理由与油画和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the Europe sequence, Woodeaton HolyRood DoorwayDetail (Motacilla, 1350) is used as an oil painting sample
+  of the landscape theme; entries from the same region and from elsewhere can be set against it, making shifts in painting
+  tradition visible.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -150,26 +150,31 @@ commons_verification:
   object_name: Woodeaton HolyRood DoorwayDetail
   description: 'Church of England parish church of the Holy Rood, Woodeaton, Oxfordshire: arch and wall painting over nave
     south doorway.'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 2011-04-23（年 2011），与记录年份 1350 不一致，待核。
 ---
 
 ## 中文
 
 ![《Woodeaton HolyRood DoorwayDetail》](https://pre19century.chenhua.net/paintings/1350s/curated-eur-1350-woodeaton-holyrood-doorwaydetail-6d3487-65deafd2.jpg)
 
-约1350年前后，Motacilla以油画完成了《Woodeaton HolyRood DoorwayDetail》，这件作品被归入欧洲的欧洲传统绘画序列，题材为风景。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+《Woodeaton HolyRood DoorwayDetail》（Motacilla，1350）以油画完成，属于欧洲的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1350年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Woodeaton HolyRood DoorwayDetail](https://pre19century.chenhua.net/paintings/1350s/curated-eur-1350-woodeaton-holyrood-doorwaydetail-6d3487-65deafd2.jpg)
 
-Woodeaton HolyRood DoorwayDetail by Motacilla (c. 1350) is a Oil painting work in the Traditional painting of Europe tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Woodeaton HolyRood DoorwayDetail (Motacilla, 1350) comes from Europe and is made in oil painting. It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 欧洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 3.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

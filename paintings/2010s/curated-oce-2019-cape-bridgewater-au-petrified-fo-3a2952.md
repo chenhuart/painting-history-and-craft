@@ -64,18 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw).jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，约2019年）以岩画创作，属于大洋洲的风景题材。它可作为理解大洋洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) by Dietmar Rabich (c. 2019) is a Rock art work
-  in the Traditional painting of Oceania tradition of Oceania. The image opens a landscape theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-note: 《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，约2019年）以岩画创作，属于大洋洲的风景题材。它可作为理解大洋洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为大洋洲序列补充一件岩画样本，扩展该地区在2019年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Rock art sample to the Oceania sequence, broadening the region's visual record around 2019 and supporting
-  comparison with related works.
-why_here_zh: 《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，约2019年）纳入大洋洲图像序列，作为岩画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Oceania sequence, Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) (Dietmar Rabich, 2019)
-  serves as a Rock art example of landscape imagery and a point of comparison with related works from the same region and
-  across regions.
+description_zh: 《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，2019）是大洋洲的一件岩画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理岩画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Dietmar Rabich's Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) (2019) renders the landscape
+  theme in rock art, within the cosmos line of Oceania. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+note: 《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，2019）是大洋洲的一件岩画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理岩画的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 大洋洲序列又多了一件岩画：《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，2019），可与风景题材的其他作品对照。
+purpose_en: Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) (Dietmar Rabich, 2019) is added to the Oceania sequence
+  for its rock art treatment of the landscape theme.
+why_here_zh: 给大洋洲序列添上《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，2019），理由与岩画和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) was chosen to give the Oceania sequence a rock art
+  work on the landscape theme (Dietmar Rabich, 2019); it reads well against entries from the same region and from other periods.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -149,26 +148,31 @@ commons_verification:
   license: CC BY-SA 4.0
   object_name: Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)
   description: Solution pipes (Petrified Forest), Cape Bridgewater , Victoria , Australia
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（Taken on 10 October 2019, 15:20），记录年份 2019 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》](https://paint21c.chenhua.net/paintings/2010s/curated-oce-2019-cape-bridgewater-au-petrified-fo-3a2952-877962ad.jpg)
 
-《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，约2019年）以岩画创作，属于大洋洲的风景题材。它可作为理解大洋洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)》（Dietmar Rabich，2019）是大洋洲的一件岩画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理岩画的表面与层次；题名、作者与年代均依来源页著录。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。岩画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲不是单一风格区域：澳大利亚原住民岩画、树皮画与丙烯画，波利尼西亚、密克罗尼西亚与美拉尼西亚的树皮布和木雕绘画传统，以及18世纪后欧洲探险版画、殖民风景、近代海德堡画派和太平洋现代主义彼此并存。观看时需区分原住民文化实践与探险、传教和殖民收藏的再再现。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入大洋洲的岩画样本，用于扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw)](https://paint21c.chenhua.net/paintings/2010s/curated-oce-2019-cape-bridgewater-au-petrified-fo-3a2952-877962ad.jpg)
 
-Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) by Dietmar Rabich (c. 2019) is a Rock art work in the Traditional painting of Oceania tradition of Oceania. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Dietmar Rabich's Cape Bridgewater (AU), Petrified Forest -- 2019 -- 0809 (bw) (2019) renders the landscape theme in rock art, within the cosmos line of Oceania. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 
 The visual history of Oceania spans many media, languages and political communities. Rock art works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 大洋洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

@@ -63,12 +63,10 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Thomas Baines-The greatest hunt in history near Bloemfontein 1860-0627.jpg；Public
-  domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Thomas Baines-The greatest hunt in history near Bloemfontein 1860-0627.jpg；Public domain；数字复制件。
 description_zh: 贝恩斯以宽幅构图记录1860年布隆方丹附近一次大规模围猎：开阔草原上，成群的羚羊等野生动物被骑手、猎犬与车辆驱赶包围，尘土与枪烟在远处升腾，平原一直延伸到地平线。画面既展示猎手的调度，也把动物群被围歼的规模直白地铺满视野。
-description_en: 'Baines''s wide canvas records a mass hunt near Bloemfontein in 1860: great herds of game are driven
-  across the open veld by riders, dogs and wagons, dust and gun smoke rising in the distance while the plain stretches
-  to the horizon.'
+description_en: 'Baines''s wide canvas records a mass hunt near Bloemfontein in 1860: great herds of game are driven across
+  the open veld by riders, dogs and wagons, dust and gun smoke rising in the distance while the plain stretches to the horizon.'
 note: '贝恩斯以宽幅构图记录1860年布隆方丹附近一次大规模围猎：开阔草原上，成群的羚羊等野生动物被骑手、猎犬与车辆驱赶包围，尘土与枪烟在远处升腾，平原一直延伸到地平线。画面既展示猎手的调度，也把动物群被围歼的规模直白地铺满视野。
 
 
@@ -80,11 +78,11 @@ note: '贝恩斯以宽幅构图记录1860年布隆方丹附近一次大规模围
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南部非洲草原狩猎史与动物景观样本，补足风景画中自然、殖民经济与灭绝议题。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入南部非洲草原狩猎史与动物景观样本，补足风景画中自然、殖民经济与灭绝议题。
-purpose_en: Adds a southern African grassland hunting scene that connects landscape painting with colonial economy
-  and wildlife depletion.
+purpose_en: Adds a southern African grassland hunting scene that connects landscape painting with colonial economy and wildlife
+  depletion.
 why_here_zh: 站内南非画多为港口、山景与城镇，这件作品把草原、羚羊群与围猎组织放进画面，能补上殖民生态史这一维度，并与同区风景条目并读，理解“壮丽自然”如何被财富与猎枪重新编码。
-why_here_en: South African works in the archive centred on ports, mountains and towns; this canvas brings the grassland,
-  antelope herds and organised hunt into view, adding a colonial-ecology dimension to the landscape section.
+why_here_en: South African works in the archive centred on ports, mountains and towns; this canvas brings the grassland, antelope
+  herds and organised hunt into view, adding a colonial-ecology dimension to the landscape section.
 story_routes:
 - landscape-empire-survey
 - pilgrimage-trade-colonization
@@ -129,15 +127,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Own work
-  description: 'Baines''s wide canvas records a mass hunt near Bloemfontein in 1860: great herds of game are driven
-    across the open veld by riders, dogs and wagons, dust and gun smoke rising in the distance while the plain stretches
-    to the horizon.'
+  description: 'Baines''s wide canvas records a mass hunt near Bloemfontein in 1860: great herds of game are driven across
+    the open veld by riders, dogs and wagons, dust and gun smoke rising in the distance while the plain stretches to the horizon.'
   date_original: January 1861 (event of 1860)
   source_ref: File:Thomas Baines-The greatest hunt in history near Bloemfontein 1860-0627.jpg
   file_or_record: File:Thomas Baines-The greatest hunt in history near Bloemfontein 1860-0627.jpg
 evidence:
-  claim: 'The Greatest Hunt in History near Bloemfontein 1860 (January 1861 (event of 1860)), Thomas Baines; Iziko
-    William Fehr Collection, Cape Town (CG 7); source: Wikimedia Commons file page and license metadata.'
+  claim: 'The Greatest Hunt in History near Bloemfontein 1860 (January 1861 (event of 1860)), Thomas Baines; Iziko William
+    Fehr Collection, Cape Town (CG 7); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Baines-The greatest hunt in history near Bloemfontein 1860-0627.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Baines-The_greatest_hunt_in_history_near_Bloemfontein_1860-0627.jpg
@@ -153,6 +150,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（January 1861date QS:P571,+1861-01-00T00:00:00Z/10），记录年份 1861 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

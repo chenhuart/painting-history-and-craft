@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅双联画（两幅画板组成的绘画）描绘了13位圣人，其尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。
-description_en: 'An Ethiopian Christian painting diptych: The Twelve Apostles with St. Paul, 39 x 51 cm, tempera on two panels.
-  Author unknown, dated circa 1700 (recorded separately as 1675), now in the collection of the Cleveland Museum of Art, acquired
-  from the Severance and Greta Millikin Acquisition Fund, open under CC0.
-
-  The source description explains its function and scale: the diptych depicts thirteen saints—the Twelve Apostles plus St.
-  Paul—and is sized for an Ethiopian Orthodox church or an elite residence. Ethiopian Christian painting has its own tradition:
-  figures are often arranged in frontal order'
+description_zh: 作为撒哈拉以南非洲的一件蛋彩，《十二使徒与圣保罗双联画》（佚名，c. 1700）把信仰题材放在信仰主题里呈现。看画面时可先找到视线落点，再看蛋彩的材质怎样改变观看的节奏。
+description_en: Diptych with Twelve Apostles & St. Paul, made by 作者不详（源站未著录） in c. 1700, is from sub-Saharan Africa, in tempera,
+  on the faith theme. It sits within faith and the sub-Saharan Africa sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
 note: '一幅埃塞俄比亚基督教绘画双联画：《十二使徒与圣保罗》，三十九×五十一厘米，蛋彩绘于两幅画板。作者未著录，年代标为约 1700 年（记录另标 1675），现藏克利夫兰艺术博物馆，由 Severance 与 Greta Millikin
   购藏基金购置，以 CC0 开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-ssa-1248-icon-triptych-ewostatewos-and-ei-a2ff98
 - walters-ethiopian-diptych-st-george-1420
 - curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265
-why_here_zh: 《十二使徒与圣保罗双联画》（作者不详（源站未著录），c. 1700）为撒哈拉以南非洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Diptych with Twelve Apostles & St. Paul (作者不详（源站未著录）, c. 1700) adds a Tempera, wood, textile sample to the 撒哈拉以南非洲
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Tempera, wood, textile sample to the 撒哈拉以南非洲 sequence, dated c. 1700, for comparison with related works
-  across periods.
+why_here_zh: 佚名的《十二使徒与圣保罗双联画》（c. 1700）出现在撒哈拉以南非洲序列，凭的是蛋彩的质地与信仰的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Diptych with Twelve Apostles & St. Paul (作者不详（源站未著录）, c. 1700) is in the sub-Saharan Africa sequence because
+  it turns the faith theme into a tempera image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Adds a tempera work to the sub-Saharan Africa sequence — Diptych with Twelve Apostles & St. Paul (作者不详（源站未著录）,
+  c. 1700) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件蛋彩样本，年代著录为c. 1700，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《十二使徒与圣保罗双联画》（c. 1700）放在撒哈拉以南非洲信仰主题下，作为蛋彩样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![十二使徒与圣保罗双联画，蛋彩，c. 1700](https://pre19century.chenhua.net/paintings/1670s/diptych-with-twelve-apostles-st-paul-1675-953ab467.jpg)

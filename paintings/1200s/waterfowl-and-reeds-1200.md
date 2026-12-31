@@ -79,12 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅册页现已装裱成挂轴，被认为是13世纪艺术家梁楷的作品。梁楷曾短暂地在南宋朝廷担任宫廷画家。
-description_en: 'An ink-on-silk album made around the beginning of the 13th century: "Waterfowl and Reeds" - waterfowl inhabiting
-  the reeds. The heart of the painting is 23.4 x 23.5 cm, and the whole frame is 108 x 42.4 cm. This album page has now been
-  remounted as a hanging scroll. The records are attributed to Liang Kai - the source records record that Liang Kai briefly
-  served as a court painter in the Southern Song Dynasty. He painted landscapes, figures, Buddhism, Taoism, Zen and Mysticism,
-  and was the ancestor of simple painting. Currently in the collection of the Cleveland Museum of Art, acquired through'
+description_zh: 《水禽与芦苇》（梁楷，early 1200s）收在万物主题之下，中国，绢本水墨，文字题材。它可与同地区及跨年代的文字题材作品对照，看同一种题材怎样被不同的绢本水墨处理。
+description_en: 'Waterfowl and Reeds (Liang Kai, early 1200s) is executed in ink on silk and belongs to the text theme of
+  China. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
 note: '一幅约作于十三世纪初的绢本水墨册页：《水禽与芦苇》——水禽栖于苇渚之间。画心23.4×23.5厘米，连同装裱整体108×42.4厘米。此幅册页现已重裱为挂轴。记录传为梁楷所作——源著录记梁楷曾短暂在南宋朝廷担任宫廷画家，山水人物、佛道禅玄皆入画，简笔画之祖。现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
@@ -147,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《水禽与芦苇》（梁楷，early 1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Waterfowl and Reeds (Liang Kai, early 1200s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated early 1200s, for comparison with related works
-  across periods.
+why_here_zh: 给中国序列添上《水禽与芦苇》（梁楷，early 1200s），理由与绢本水墨和文字有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The China sequence keeps Waterfowl and Reeds (Liang Kai, early 1200s) for its ink on silk handling of the text
+  theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Waterfowl and Reeds (Liang Kai, early 1200s) is added to the China sequence for its ink on silk treatment of the
+  text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为early 1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的绢本水墨：《水禽与芦苇》（梁楷，early 1200s），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![水禽与芦苇，绢本水墨，early 1200s](https://pre19century.chenhua.net/paintings/1200s/waterfowl-and-reeds-1200-f09607aa.jpg)

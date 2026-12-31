@@ -87,18 +87,13 @@ note: '蒙克 1893 年的作品，媒材著录为蛋彩与油彩、纸板，91 �
 
 
   此件与挪威国家博物馆藏的粉彩版本是同一主题的不同印痕，两者相隔数月，媒材之差即心态之差。在蒙克的作品系谱里，《呐喊》从私人日记变成公共图像，而每一个版本都是一次重新叙述。'
-description_zh: 本页是一件收录于欧洲图像序列的蛋彩与油彩（纸板）文献《呐喊》，作者或署名为爱德华·蒙克，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Munch''s 1893 work, medium described as tempera and oil paint, cardboard, 91 × 73.5 cm, entitled "The Scream",
-  is in the collection of the Norwegian National Gallery, Oslo, and is in the public domain.
-
-  "The Scream" was a theme that Munch worked on repeatedly throughout his life: he painted many versions in tempera, pastel,
-  crayon, lithograph, and oil painting. The same composition showed different characters in different media. The oil version
-  is thicker and the ripples in the sky are heavier; the pastel version is lighter, like a breath.
-
-  When looking at this version, first pay attention to the'
-why_here_zh: 《呐喊》（爱德华·蒙克，1893）为欧洲序列提供一件蛋彩与油彩（纸板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 呐喊 (爱德华·蒙克, 1893) adds a 蛋彩与油彩（纸板） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《呐喊》（爱德华·蒙克，1893）是一件欧洲蛋彩与油彩（纸板）作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 《呐喊》 (the maker, 1893) — tempera and oil on cardboard from Europe, faces theme, listed under the human world.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 欧洲序列用《呐喊》（爱德华·蒙克，1893）来代表蛋彩与油彩（纸板）在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, 《呐喊》 (the maker, 1893) serves as an example of tempera and oil on cardboard and faces
+  imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -120,15 +115,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 蛋彩与油彩（纸板） sample to the 欧洲 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: 'A tempera and oil on cardboard entry for the Europe sequence: 《呐喊》 (the maker, 1893), set beside works of the
+  same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩与油彩（纸板）样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件蛋彩与油彩（纸板）：《呐喊》，爱德华·蒙克，1893——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《呐喊》](https://paint19c.chenhua.net/paintings/1890s/munch-the-scream-1893-b9d6396e.jpg)

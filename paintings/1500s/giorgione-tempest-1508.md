@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 乔尔乔内约 1508 年的油画，82 × 73 厘米，威尼斯美术学院美术馆藏。天空压着乌云，一道闪电落在远处城市；左边一个男人拄杖站着，右边一个女人坐着给婴儿喂奶。
-description_en: 'For the first time, the scenery does not depend on people''s expressions: it is going to rain, the city is
-  far away, and the two people are doing their own things. Giorgione turned "the weather" into the protagonist of the painting.
-
-  An oil painting circa 1508: Landscape and Figures in a Storm. Centerpiece 82 x 73 cm, signed Giorgione, now in the Accademia
-  della Fine Arts Museum in Venice, open to the public domain.
-
-  Yuan Zhu recorded the scene: the sky is covered with dark clouds, and a bolt of lightning falls on the city in the distance;
-  a man on the left is standing with a stick, and a woman o'
+description_zh: 欧洲的风景题材作品《暴风雨》（乔尔乔内，约1508）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: The Tempest (Giorgione, 约1508) comes from Europe and is made in oil painting. It belongs to the landscape
+  theme under the cosmos; read with other entries for differences in composition, light and material.
 evidence:
   claim: 约 1508，The Tempest，乔尔乔内，威尼斯美术学院美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -110,10 +104,10 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《暴风雨》（乔尔乔内，约1508）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Tempest (Giorgione, 约1508) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 约1508, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《暴风雨》（乔尔乔内，约1508）是油画与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Placed in the Europe sequence, The Tempest (Giorgione, 约1508) adds an oil painting sample and a reference point
+  for the landscape theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: The Tempest (Giorgione, 约1508) enters the Europe sequence as an oil painting specimen for comparison across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +119,12 @@ image_bytes: 601145
 image_original_sha256: 7a1abf1b85cd687234f102fb813cf6c23e9bd138e39fb80e6bfd49489c696221
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1508，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《暴风雨》（乔尔乔内，约1508）补入欧洲序列，用来观察油画在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 风景第一次不看人脸色：天要下雨，城在远处，两个人各做各的事。乔尔乔内把“天气”变成了画的主角。

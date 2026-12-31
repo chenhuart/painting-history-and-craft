@@ -94,17 +94,14 @@ note: '一幅 1355 年的纸本水墨：《渔庄秋霁图》——倪瓒晚年�
   看这幅画先找中间那片空白：那不是没有东西，而是水、是空气、是秋霁后的天光。倪瓒的留白是实有的空——看懂了空，才看懂了他。
 
   补充：画面为渔庄秋霁图，倪瓒晚年的一河两岸构图构成主体；观看时先找两岸的树，再看水面的留白。'
-description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《渔庄秋霁图》，作者或署名为倪瓒，年代著录为1355。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An ink on paper from 1355: "Picture of Autumn at the Fishing Village" - Ni Zan''s masterpiece in his later
-  years. The center of the painting is 96.1×46.9 cm. It is now in the Shanghai Museum and is open to the public domain.
-
-  The composition of this painting is Ni Zan''s standard: a river on both sides, sparse trees on the near slope, a large blank
-  space of water in the middle ground, and flat mountains on the other side - the space in the middle is not a single stroke,
-  but it is the breath of the whole painting. Ni Zan (1301–1374) was born into a wealthy family in Wuxi. At the end of the
-  Yuan Dy'
-why_here_zh: 《渔庄秋霁图》（倪瓒，1355）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Woods and Valleys of Mount Yu (倪瓒, 1355) adds a 纸本水墨 sample to the 中国 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《渔庄秋霁图》（倪瓒，1355）收在天地主题之下，中国，纸本水墨，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的纸本水墨处理。
+description_en: Woods and Valleys of Mount Yu, made by the maker in 1355, is from China, in ink on paper, on the landscape
+  theme. It sits within the cosmos and the China sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
+why_here_zh: 中国序列收下《渔庄秋霁图》（倪瓒，1355），看的是它以纸本水墨处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Woods and Valleys of Mount Yu (the maker, 1355) its place in the China sequence: its ink on
+  paper medium and its comparability on the landscape theme; set with works from elsewhere, painting traditions can be seen
+  in flux.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -126,15 +123,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 纸本水墨 sample to the 中国 sequence, dated 1355, for comparison with related works across periods.
+purpose_en: Woods and Valleys of Mount Yu (the maker, 1355) enters the China sequence as an ink on paper specimen for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1355，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国纸本水墨在这一时期的样子，可以把《渔庄秋霁图》（倪瓒，1355）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《渔庄秋霁图》](https://pre19century.chenhua.net/paintings/1350s/ni-zan-woods-valleys-1355-55ad7cb4.jpg)

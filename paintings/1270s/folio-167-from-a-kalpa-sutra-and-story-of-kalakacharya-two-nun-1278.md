@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 本页来自一份手稿的末尾，其中包含两篇通常成对出现的文本：《劫经》（Kalpa-sutra）和《迦罗迦遮那的故事》（Story of Kalakacharya）。
-description_en: 'A palm leaf manuscript written in 1278: Page 167 of the Kalaka Sutra and the Life of Kalaka - on the front,
-  two nuns are shown teaching female lay followers, and on the back is a genealogical text. Overall 5.4×32.1 cm. Documented
-  by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available
-  under CC0.
-
-  The source description gives context to the text: This page comes from the end of a manuscript containing two texts that
-  usually appear in pairs - the Kalpa-sutra and the Story of Kalakacharya. The former is the most sacred classi'
+description_zh: 南亚的万物主题下收有文字题材的蛋彩作品《第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面）》（佚名，1278）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'The South Asia work Folio 167, from a Kalpa-sutra and Story of Kalakacharya: two nuns teaching lay women
+  (recto); genealogical text (verso) (作者不详（源站未著录）, 1278) is made in tempera. Note the arrangement of the subject, the setting
+  behind it, and the grain and marks particular to the tempera.'
 note: '一叶作于1278年的棕榈叶手稿：《劫经》与《迦罗迦传》第167页——正面绘两位尼姑教导在家女信徒，背面为谱系文本。整体5.4×32.1厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
 
@@ -143,19 +139,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面）》（作者不详（源站未著录），1278）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio 167, from a Kalpa-sutra and Story of Kalakacharya: two nuns teac (作者不详（源站未著录）, 1278) adds a Gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1278, for comparison with related works
-  across periods.
+why_here_zh: 南亚序列收下《第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面）》（佚名，1278），看的是它以蛋彩处理文字题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Folio 167, from a Kalpa-sutra and Story of Kalakacharya: two nuns teaching lay women (recto); genealogical text
+  (verso) (作者不详（源站未著录）, 1278) joins the South Asia sequence because it pairs tempera with the text theme: it can be read against
+  entries from other periods and other regions alike.'
+purpose_en: 'A tempera entry for the South Asia sequence: Folio 167, from a Kalpa-sutra and Story of Kalakacharya: two nuns
+  teaching lay women (recto); genealogical text (verso) (作者不详（源站未著录）, 1278), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1278，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面）》为南亚序列的蛋彩注脚：佚名，1278，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面），蛋彩，1278](https://pre19century.chenhua.net/paintings/1270s/folio-167-from-a-kalpa-sutra-and-story-of-kalakacharya-two-nun-1278-127ae4c2.jpg)

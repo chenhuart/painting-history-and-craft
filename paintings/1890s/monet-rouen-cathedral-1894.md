@@ -56,15 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫奈 1894 年的油画，100.1 × 65.8 厘米，华盛顿美国国家美术馆藏。教堂西立面几乎填满画面，石头的凹槽用蓝、粉、奶油白的小笔触堆出，签名与年份在下缘。
-description_en: 'The grooves in the stone are not drawn, but piled. Monet set up more than a dozen canvases in the same position,
-  changing one when the light changed the color; the church here is not a building, but the weather of the day.
-
-  Monet, 1894 oil on canvas, 100.1 × 65.8 cm, National Gallery of Art, Washington, public domain. The west facade of the church
-  almost fills the picture. The grooves of the stone are piled up with small strokes of blue, pink and cream white, and the
-  signature and year are on the lower edge.
-
-  This is a member of Monet''s "Cathedral" series. From 1892 to 1894, he rented a studio i'
+description_zh: 《鲁昂大教堂，西立面，阳光》（克劳德·莫奈，1894）收在天地主题之下，欧洲，油画，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: Rouen Cathedral, West Façade, Sunlight (Claude Monet, 1894) is an oil painting work from Europe, belonging
+  to the landscape theme under the cosmos. Look first at how the subject is arranged and how the surface of the oil painting
+  is handled; title, maker and date follow the source record.
 evidence:
   claim: 1894，Rouen Cathedral, West Façade, Sunlight，克劳德·莫奈，美国国家美术馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸、馆藏号）与共享资源文件页（许可、图像）
@@ -114,10 +109,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《鲁昂大教堂，西立面，阳光》（克劳德·莫奈，1894）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Rouen Cathedral, West Façade, Sunlight (Claude Monet, 1894) adds a Oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1894, for comparison with related works across periods.
+why_here_zh: 《鲁昂大教堂，西立面，阳光》（克劳德·莫奈，1894）之所以在欧洲序列里，是因为它把风景题材做成了油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Rouen Cathedral, West Façade, Sunlight was chosen to give the Europe sequence an oil painting work on the landscape
+  theme (Claude Monet, 1894); it reads well against entries from the same region and from other periods.
+purpose_en: Adds Claude Monet's Rouen Cathedral, West Façade, Sunlight (1894) to the Europe sequence as a further oil painting
+  sample to read alongside related works.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +125,12 @@ image_bytes: 624941
 image_original_sha256: bd18fa7989da1df406b067850313881443d38d64119e75a260738bf3c6366ecd
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1894，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《鲁昂大教堂，西立面，阳光》（克劳德·莫奈，1894）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 石头的凹槽不是画出来的，是堆出来的。莫奈在同一位置支起十几张画布，等光换一种颜色就换一张；教堂在这里不是建筑，是一天的天气。

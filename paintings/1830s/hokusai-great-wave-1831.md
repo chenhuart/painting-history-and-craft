@@ -88,16 +88,12 @@ note: '一幅约1831年的木版画：《神奈川冲浪里》——巨浪如爪
 
 
   看这幅画先找富士山：它在浪与船之后，小得几乎被忽略——北斋的「巨浪」其实是背景里的山；再看浪尖那几只「爪」，白色的飞沫被刻成鹰爪状，暴力被画出了形状。'
-description_zh: 本页是一件收录于东亚图像序列的木版画文献《神奈川冲浪里》，作者或署名为葛饰北斋，年代著录为约1831。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A woodblock print from about 1831: "The Great Wave off Kanagawa" - huge waves like claws, three escort ships
-  struggling in the wave trough, and Mount Fuji lying low in the distance. The record is signed by Katsushika Hokusai (1760-1849)
-  - an ukiyo-e artist and painting enthusiast in the late Edo period - from the series "Thirty-six Views of Mount Fuji". There
-  are multiple prints and are collected by many museums. The painting is 25.7 × 37.9 cm. It is in the public domain.
-
-  Hokusai used Fugaku as the title to paint Mount Fuji in various weather conditions and viewing angles. This painting was
-  pu'
-why_here_zh: 《神奈川冲浪里》（葛饰北斋，约1831）为东亚序列提供一件木版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 神奈川冲浪里 (葛饰北斋, 约1831) adds a 木版画 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 《神奈川冲浪里》（葛饰北斋，约1831）出自葛饰北斋之手，东亚，木版画。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: the maker's 《神奈川冲浪里》 (约1831) renders the landscape theme in woodblock print, within the cosmos line of East
+  Asia. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 《神奈川冲浪里》（葛饰北斋，约1831）在东亚序列中的位置由两点决定：木版画的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the East Asia sequence, 《神奈川冲浪里》 (the maker, 约1831) is used as a woodblock print sample of the landscape theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -119,15 +115,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 木版画 sample to the 东亚 sequence, dated 约1831, for comparison with related works across periods.
+purpose_en: 'A woodblock print entry for the East Asia sequence: 《神奈川冲浪里》 (the maker, 约1831), set beside works of the same
+  region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件木版画样本，年代著录为约1831，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看东亚木版画在这一时期的样子，可以把《神奈川冲浪里》（葛饰北斋，约1831）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《神奈川冲浪里》](https://paint19c.chenhua.net/paintings/1830s/hokusai-great-wave-1831-64883867.jpg)

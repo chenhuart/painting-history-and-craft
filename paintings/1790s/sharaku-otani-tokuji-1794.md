@@ -56,14 +56,9 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 写乐 1794 年的彩色木版画，36.2 × 25.2 厘米，克利夫兰艺术博物馆藏。演员半身像：白脸、细眉，眼珠斜向一边，手里握着一卷东西；深灰蓝的底上没有背景。
-description_en: 'A face is a drama. Sharaku didn''t draw the body, but only drew the odd bits in the expression: the eyebrows,
-  the corners of the mouth, and the slanted eyes, all saying that this person was untrustworthy.
-
-  A 1794 color woodblock print: Bust of actor Tokuji Otani as Sosuke. Yuan is recorded standing: white face, thin eyebrows,
-  eyes slanted to one side, holding a roll in his hand, with no background on a dark gray-blue background. The record is signed
-  by Tosusai Sharaku - an ukiyo-e painter in the late Edo period who was only active for about ten months before disappearing.
-  He was famous for the e'
+description_zh: 《大谷德次饰演苍助》（东洲斋写乐，1794）是一件亚洲版画（彩色木刻）作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Otani Tokuji I as the Retainer Sodesuke (Toshusai Sharaku, 1794) comes from Asia and is made in colour woodcut.
+  It belongs to the faces theme under the human world; read with other entries for differences in composition, light and material.
 evidence:
   claim: 1794，Otani Tokuji I as the Retainer Sodesuke，东洲斋写乐，克利夫兰艺术博物馆；馆藏开放数据核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -111,10 +106,11 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《大谷德次饰演苍助》（东洲斋写乐，1794）为亚洲序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Otani Tokuji I as the Retainer Sodesuke (Toshusai Sharaku, 1794) adds a Color woodblock print sample to the 亚洲
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Color woodblock print sample to the 亚洲 sequence, dated 1794, for comparison with related works across periods.
+why_here_zh: 在亚洲序列中，《大谷德次饰演苍助》（东洲斋写乐，1794）被当作版画（彩色木刻）与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Otani Tokuji I as the Retainer Sodesuke (Toshusai Sharaku, 1794) joins the Asia sequence because it pairs colour
+  woodcut with the faces theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds Otani Tokuji I as the Retainer Sodesuke (Toshusai Sharaku, 1794) to the Asia sequence as a colour woodcut
+  sample for comparison across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +122,12 @@ image_bytes: 128348
 image_original_sha256: 160e76fbac905f5c89f28dc9ef658fa89d4a2147a0029af5c052ded5a485c455
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件版画（彩色木刻）样本，年代著录为1794，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为亚洲序列添一件版画（彩色木刻）：《大谷德次饰演苍助》，东洲斋写乐，1794——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 一张脸就是一台戏。写乐不画身体，只画表情里的那点不对劲：眉毛、嘴角、斜过去的眼珠，全都在说这个人不可信。

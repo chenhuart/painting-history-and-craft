@@ -56,14 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 梵高 1888 年 10 月的油画，72.4 × 91.3 厘米，梵高博物馆藏。木床靠墙，床下两把椅子，墙上挂着画和镜子；地板是红砖色，窗半开，墙是淡紫蓝。
-description_en: 'The room is slanted and the bed is stable. Van Gogh used flat paint and thick lines to draw a small house
-  into a quiet map: where to sleep, where to wash your face, and where to sit in a daze.
-
-  An oil painting from October 1888: "Bedroom in Arles". Source station records: wooden bed against the wall, two chairs under
-  the bed, paintings and mirrors hanging on the wall; the floor is red brick color, the window is half open, and the wall
-  is lavender blue. Recorded and signed by Vincent van Gogh (1853–1890) - a Dutch post-impressionist painter. This painting
-  was painted during the Yellow House peri'
+description_zh: 《阿尔勒的卧室》（文森特·梵高，1888 年 10 月）出自文森特·梵高之手，欧洲，油画。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An oil painting work from Europe, The Bedroom (Vincent van Gogh, 1888 年 10 月) presents the daily life theme
+  under the human world. Find where the eye settles first, then see how the oil painting surface changes the pace of looking.
 evidence:
   claim: 1888 年 10 月，The Bedroom，文森特·梵高，梵高博物馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -110,10 +105,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《阿尔勒的卧室》（文森特·梵高，1888 年 10 月）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Bedroom (Vincent van Gogh, 1888 年 10 月) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1888 年 10 月, for comparison with related works across periods.
+why_here_zh: 《阿尔勒的卧室》（文森特·梵高，1888 年 10 月）进入欧洲序列，补的是油画与日常题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The Bedroom was chosen to give the Europe sequence an oil painting work on the daily life theme (Vincent van
+  Gogh, 1888 年 10 月); it reads well against entries from the same region and from other periods.
+purpose_en: The Bedroom (Vincent van Gogh, 1888 年 10 月) fills an oil painting place in the Europe sequence, allowing comparison
+  of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +121,12 @@ image_bytes: 443661
 image_original_sha256: 4c5b73ea3258b9d27dfbc2cc8191eca9735649655a569d2927d22b21b57c9bd8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1888 年 10 月，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画：《阿尔勒的卧室》，文森特·梵高，1888 年 10 月——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 房间是斜的，床是稳的。梵高用平涂和粗线把一间小屋画成一张安静的地图：哪里睡觉，哪里洗脸，哪里坐着发呆。

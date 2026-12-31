@@ -89,19 +89,13 @@ note: '爱德华·蒙克 1896 年的版画，手工上色木刻，图像 37.7 ×
 
 
   在蒙克的作品系谱里，《傍晚的忧郁》属于他最安静的系列：没有《呐喊》那样的尖叫，只有一个人面对水域时的孤独。安静不等于轻，忧郁在这里是一种被反复练习的姿态。'
-description_zh: 本页是一件收录于欧洲图像序列的版画（手工上色木刻）文献《傍晚的忧郁 I》，作者或署名为爱德华·蒙克，年代著录为1896。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1896, Oslo, Norway. Print by Edvard Munch, now in the collection of the Cleveland Museum of Art. This is
-  a printmaking work, with lines and impressions recording the path along which the image was copied.
-
-  Edvard Munch 1896 print, hand-colored woodcut, image 37.7 × 45 cm, entitled Evening Melancholy I, Cleveland Museum of Art,
-  open under CC0.
-
-  Munch dealt with a group of themes repeatedly throughout his life: anxiety, love and death, and printmaking was his main
-  medium to spread these themes. The lines of woodcuts are naturally suitable for expressing nervous tremors: the black line
-  drawn by the'
-why_here_zh: 《傍晚的忧郁 I》（爱德华·蒙克，1896）为欧洲序列提供一件版画（手工上色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Evening, Melancholy I (爱德华·蒙克, 1896) adds a 版画（手工上色木刻） sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《傍晚的忧郁 I》由爱德华·蒙克作于1896，欧洲，版画（手工上色木刻），面孔题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Evening, Melancholy I (the maker, 1896) sits under the human world: Europe, hand-coloured woodcut, faces
+  theme. It can be set against works on the faces theme from other periods to see how a different hand-coloured woodcut treats
+  the same subject.'
+why_here_zh: 《傍晚的忧郁 I》归入欧洲序列，着眼点在版画（手工上色木刻）与面孔两个面向：1896的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding Evening, Melancholy I (the maker, 1896) to the Europe sequence has to do with hand-coloured woodcut and
+  faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -123,15 +117,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 版画（手工上色木刻） sample to the 欧洲 sequence, dated 1896, for comparison with related works across periods.
+purpose_en: 'A hand-coloured woodcut entry for the Europe sequence: Evening, Melancholy I (the maker, 1896), set beside works
+  of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件版画（手工上色木刻）样本，年代著录为1896，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《傍晚的忧郁 I》（爱德华·蒙克，1896）放进欧洲绘画的面孔线索，与同序列的版画（手工上色木刻）作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1896，挪威 奥斯陆。爱德华·蒙克的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。

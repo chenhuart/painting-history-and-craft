@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with colors on paper from around 1490: a scene from the "Xinxin Pavilion" in "Twelve Scenes of Gusu
-  Terrace". The center of the painting is 31.2 × 40.8 cm (with frame 36.5 × 49.9 cm), signed Shen Zhou, now in the collection
-  of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. The word "washing the heart"
-  is taken from the Buddhist saying - entering the pavilion is like washing the heart. Therefore, the pavilion is not only
-  a wooden structure for rest'
+description_zh: 《姑苏台十二景·洗心亭》（沈周，after 1490）收在万物主题之下，中国，纸本设色，馆藏题材。它可与同地区及跨年代的馆藏题材作品对照，看同一种题材怎样被不同的纸本设色处理。
+description_en: The Enlightened Stone Retreat, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) is a work from
+  China in ink and colour on paper on the museum collections theme. Composition, light and the handling of the material all
+  reward a close look; catalogue details follow the source page.
 note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「洗心亭」一景。画心 31.2×40.8 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0
   开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏台十二景·洗心亭》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Enlightened Stone Retreat, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf;
-  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 给中国序列添上《姑苏台十二景·洗心亭》（沈周，after 1490），理由与纸本设色和馆藏有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the China sequence, The Enlightened Stone Retreat, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after
+  1490) serves as an example of ink and colour on paper and museum collections imagery; set against works from the same region
+  and elsewhere, it shows how painting conventions carried on and changed over time.
+purpose_en: In the China sequence, The Enlightened Stone Retreat, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after
+  1490) serves as an ink and colour on paper example of museum collections imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的纸本设色：《姑苏台十二景·洗心亭》（沈周，after 1490），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏台十二景·洗心亭，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-enlightened-stone-retreat-from-twelve-views-of-tiger-hill--1491-df5f5998.jpg)

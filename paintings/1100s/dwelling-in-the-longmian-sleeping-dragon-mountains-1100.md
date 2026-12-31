@@ -80,12 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《龙眠山庄图》，12-13世纪。李公麟（中国，约1049–1106年）。
-description_en: 'A hand scroll with color on silk made around the 12th to 13th century: "Picture of Longmian Villa" - Li Gonglin
-  lived in seclusion in Longmian Mountain, Shuzhou in his later years, painted twenty-eight scenes of the villa, and used
-  white brushwork to describe the mountains, rivers, forests and springs. Overall 26.5×42 cm. The record is signed by Li Gonglin
-  (approximately 1049–1106), nicknamed Boshi, known as Longmian Jushi, a Northern Song Dynasty painter and connoisseur, famous
-  for his line drawings of figures and landscapes, and "Li Longmian" is the most respected in the world. Currently in'
+description_zh: 《栖居于龙眠山》（李公麟，1100s-1200s）是一件中国绢本设色作品，题材为山水。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Dwelling in the Longmian ("Sleeping Dragon") Mountains (Li Gonglin, 1100s-1200s) is a work from China in ink
+  and colour on silk on the mountains and water theme. Composition, light and the handling of the material all reward a close
+  look; catalogue details follow the source page.
 note: '一幅约作于十二至十三世纪的绢本设色手卷：《龙眠山庄图》——李公麟晚年隐居于舒州龙眠山，绘山庄二十八景，以白描笔法写山水林泉。整体26.5×42厘米。记录署名李公麟（约1049–1106），字伯时，号龙眠居士，北宋画家、鉴藏家，以白描人物与山水著称，「李龙眠」为世所重。现藏克利夫兰艺术博物馆，经
   Andrew R. and Martha Holden Jennings Fund 购藏，以 CC0 开放。
 
@@ -138,19 +136,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《栖居于龙眠山》（李公麟，1100s-1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Dwelling in the Longmian ("Sleeping Dragon") Mountains (Li Gonglin, 1100s-1200s) adds a Handscroll mounted as
-  three al sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Handscroll mounted as three album leaves; ink and color on silk sample to the 中国 sequence, dated 1100s-1200s,
-  for comparison with related works across periods.
+why_here_zh: 《栖居于龙眠山》（李公麟，1100s-1200s）之所以在中国序列里，是因为它把山水题材做成了绢本设色的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Dwelling in the Longmian ("Sleeping Dragon") Mountains (Li Gonglin, 1100s-1200s) is in the China sequence because
+  it turns the mountains and water theme into an ink and colour on silk image; read with other entries, differences of period
+  and medium come to the fore.
+purpose_en: Adds Dwelling in the Longmian ("Sleeping Dragon") Mountains (Li Gonglin, 1100s-1200s) to the China sequence as
+  an ink and colour on silk sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1100s-1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《栖居于龙眠山》（李公麟，1100s-1200s）放进中国绘画的山水线索，与同序列的绢本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![栖居于龙眠山，绢本设色，1100s-1200s](https://pre19century.chenhua.net/paintings/1100s/dwelling-in-the-longmian-sleeping-dragon-mountains-1100-8aaf0921.jpg)

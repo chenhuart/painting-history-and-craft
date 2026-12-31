@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 本页上的九行文字以天成文书写。这些文字从左至右阅读，每行文字贯穿整页。
-description_en: 'A palm-leaf manuscript dating from the late 13th to early 14th century (ca. 1275–1300): Page 2 (reverse)
-  of Parshwanatha Charitra - nine lines of heavenly script ("Siddham" script, the predecessor of Devanagari). The text is
-  read from left to right, with each line running across the entire page. Overall 6.7×32.4 cm. Documented by unnamed author,
-  now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
-
-  The source description gives key philological information: The nine lines of text on this page are written in Tiancheng
-  script and'
+description_zh: 《巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面）》（佚名，c. 1275–1300）——南亚的蛋彩，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri (作者不详（源站未著录）,
+  c. 1275–1300) is a tempera work from South Asia, belonging to the text theme under all things. Look first at how the subject
+  is arranged and how the surface of the tempera is handled; title, maker and date follow the source record.
 note: '一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（背面）——九行天成文（Devanagari 前身之「Siddham」体），文字从左至右阅读，每行贯穿整页。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -151,19 +147,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面）》（作者不详（源站未著录），c. 1275–1300）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories o (作者不详（源站未著录）, c. 1275–1300) adds a Gum
-  tempera and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275–1300, for comparison with related
-  works across periods.
+why_here_zh: 《巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面）》归入南亚序列，着眼点在蛋彩与文字两个面向：c. 1275–1300的这件作品可与同序列跨时段条目对照，也让南亚绘画的脉络多一个坐标。
+why_here_en: Placed in the South Asia sequence, Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories of Lord
+  Parshva) of Bhavadeva-suri (作者不详（源站未著录）, c. 1275–1300) adds a tempera sample and a reference point for the text theme; read
+  with works from the same region and beyond, the thread becomes fuller.
+purpose_en: Text, folio 2 (verso) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri (作者不详（源站未著录）,
+  c. 1275–1300) joins the South Asia sequence as a tempera point of reference on the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面）》（佚名，c. 1275–1300）收入南亚序列，让蛋彩在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/text-folio-2-verso-from-a-parshvanatha-charitra-life-and-stori-1270-6161f6eb.jpg)

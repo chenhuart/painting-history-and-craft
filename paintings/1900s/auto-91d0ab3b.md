@@ -92,19 +92,13 @@ note: '维尔赫尔姆·阿内森约 1900 年的油画，原题 Under Ceylon（�
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在海洋画的传统里，锡兰题材的记录价值在于它标出了航线：海不是风景，而是地图的一部分。锡兰是印度洋航线的补煤站，海面的船影因此比任何文字都更直接地说明航路的繁忙。'
-description_zh: 本页是一件收录于南亚图像序列的油画文献《锡兰海域》，作者或署名为Vilhelm Arnesen，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Vilhelm Arnesen''s oil painting from around 1900, originally entitled Under Ceylon (Sea of ​​Ceylon), belongs
-  to the maritime painting tradition. The current collection of information is undocumented and the image is in the public
-  domain.
-
-  Arnesen is a Danish marine painter whose works focus on ports, steamships and tropical waters. Around 1900, the Indian Ocean
-  route in Ceylon (now Sri Lanka) was a transit point for European steamships, and maritime themes became part of marine paintings:
-  sea surface, light and distant ship shadows.
-
-  When looking at this kind of seascape, first look for the hori'
-why_here_zh: 《锡兰海域》（Vilhelm Arnesen，1900）为南亚序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Under Ceylon (Vilhelm Arnesen, 1900) adds a 油画 sample to the 南亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Vilhelm Arnesen - Under Ceylon - 1900（Vilhelm Arnesen，1900）——南亚的油画，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under Ceylon, made by Vilhelm Arnesen in 1900, is from South Asia, in oil painting, on the landscape theme.
+  It sits within the cosmos and the South Asia sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
+why_here_zh: Vilhelm Arnesen - Under Ceylon - 1900（Vilhelm Arnesen，1900）进入南亚序列，补的是油画与风景题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: The South Asia sequence keeps Under Ceylon (Vilhelm Arnesen, 1900) for its oil painting handling of the landscape
+  theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - body
 technique_tags:
@@ -126,15 +120,18 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-purpose_en: Adds a 油画 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Under Ceylon (Vilhelm Arnesen, 1900) is added to the South Asia sequence for its oil painting treatment of the
+  landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件油画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Vilhelm Arnesen - Under Ceylon - 1900（Vilhelm Arnesen，1900）是南亚序列新收的油画样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Vilhelm Arnesen - Under Ceylon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png)

@@ -86,19 +86,12 @@ note: '罗贝尔·德劳内 1911 年的布面油画，202.6 × 138.4 厘米，�
 
 
   1911 年的巴黎是一个充满飞机、海报、地铁和电灯的城市。这幅画让“同时性”变成了视觉体验：你无法一次看到整座铁塔，只能同时感受到它的几个面。德劳内由此走向奥费主义。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《埃菲尔铁塔》，作者或署名为罗贝尔·德劳内，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Robert Delaunay''s 1911 oil on canvas, 202.6 × 138.4 cm, entitled Eiffel Tower, Guggenheim Museum, New York,
-  public domain.
-
-  Delaunay transformed the Eiffel Tower into a spinning column of color. The iron structure is broken into reddish-brown,
-  orange and grey-blue facets; clouds explode in rings and surrounding apartment buildings tilt towards the tower. He did
-  not use the monochromatic analysis of Cubism. The colors themselves created the space - the warm colors pushed forward,
-  the cold colors receded, and the iron grid loomed in it.
-
-  When looking at this painting, first look for the rings: the'
-why_here_zh: 《埃菲尔铁塔》（罗贝尔·德劳内，1911）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 埃菲尔铁塔 (罗贝尔·德劳内, 1911) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《埃菲尔铁塔》（罗贝尔·德劳内，1911）为欧洲的油画（布面）作品，题材属街巷，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 《埃菲尔铁塔》 (the maker, 1911) is an oil on canvas work from Europe on the streets theme, set with the cosmos works
+  of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 《埃菲尔铁塔》（罗贝尔·德劳内，1911）被收进欧洲序列，看重的是它的油画（布面）质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: '《埃菲尔铁塔》 (the maker, 1911) joins the Europe sequence because it pairs oil on canvas with the streets theme: it
+  can be read against entries from other periods and other regions alike.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -120,15 +113,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: Adds an oil on canvas work to the Europe sequence — 《埃菲尔铁塔》 (the maker, 1911) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 罗贝尔·德劳内的《埃菲尔铁塔》（1911）为欧洲序列补上一件油画（布面），可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《埃菲尔铁塔》](https://paint20c.chenhua.net/paintings/1910s/delaunay-eiffel-tower-1911-e292fc0e.jpg)

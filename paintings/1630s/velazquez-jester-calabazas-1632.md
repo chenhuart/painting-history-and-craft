@@ -96,17 +96,13 @@ note: '一幅巴洛克早期的巨幅油画：《弄臣卡拉巴萨斯肖像》�
 
 
   看这幅肖像先量角度：画框下沿到视线的关系决定你仰视还是平视这幅像。委拉斯开兹常把人物画在与观者同等的高度——找一找这幅画的视线落在哪里，你就站在了宫廷的哪个位置。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《弄臣卡拉巴萨斯肖像》，作者或署名为迭戈·委拉斯开兹，年代著录为c. 1631–32。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large early Baroque oil painting: "Portrait of Rigoletto Calabasas", which is 1.99.3 centimeters high and
-  1.33.1 centimeters wide after being framed. Record signed Diego Velazquez, dated circa 1631-1632, now in the collection
-  of the Cleveland Museum of Art, open as CC0.
-
-  Calabasas was a jester at the Spanish court who suffered from dwarfism and a stutter and was known for his wise counsel
-  at the court of Philip IV. Velázquez was court painter from 1623, and the way he painted his jesters and dwarfs has been
-  discussed over and over in art history: the figures are placed at the same level as th'
-why_here_zh: 《弄臣卡拉巴萨斯肖像》（迭戈·委拉斯开兹，c. 1631–32）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of the Jester Calabazas (Diego Velázquez, c. 1631–32) adds a 油画 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《弄臣卡拉巴萨斯肖像》由迭戈·委拉斯开兹作于c. 1631–32，欧洲，油画，面孔题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Europe work Portrait of the Jester Calabazas (Diego Velázquez, c. 1631–32) is made in oil painting. Note
+  the arrangement of the subject, the setting behind it, and the grain and marks particular to the oil painting.
+why_here_zh: 《弄臣卡拉巴萨斯肖像》（迭戈·委拉斯开兹，c. 1631–32）被收进欧洲序列，看重的是它的油画质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the Europe sequence, Portrait of the Jester Calabazas (Diego Velázquez, c. 1631–32) is used as an oil painting
+  sample of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting
+  tradition visible.
 story_routes:
 - body
 technique_tags:
@@ -128,15 +124,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1631–32, for comparison with related works across periods.
+purpose_en: Portrait of the Jester Calabazas (Diego Velázquez, c. 1631–32) takes an oil painting spot in the Europe sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1631–32，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 迭戈·委拉斯开兹的《弄臣卡拉巴萨斯肖像》（c. 1631–32）为欧洲序列补上一件油画，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《弄臣卡拉巴萨斯肖像》](https://pre19century.chenhua.net/paintings/1630s/velazquez-jester-calabazas-1632-99a069f4.jpg)
 

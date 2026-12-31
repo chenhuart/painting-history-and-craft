@@ -64,19 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript.jpg；Public domain；数字复制件。
-description_zh: 《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》是中亚中亚传统绘画中的一件细密画作品，作者为Unknown author，年代约1350年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: 'Created around 1350 by Unknown author, The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript belongs
-  to the visual tradition of Central Asia and is rendered in Miniature painting. It can be read as a selected themes image
-  within Traditional painting of Central Asia and the Irano-Central A: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-note: 《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》是中亚中亚传统绘画中的一件细密画作品，作者为Unknown author，年代约1350年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为中亚序列补充一件细密画样本，扩展该地区在1350年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the Central Asia sequence, broadening the region's visual record around 1350
-  and supporting comparison with related works.
-why_here_zh: 《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscrip》（Unknown author，约1350年）纳入中亚图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Central Asia sequence, The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript (Unknown author,
-  1350) serves as a Miniature painting example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_zh: 《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》（佚名，1350）——中亚的细密画，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Central Asia work The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript (an unknown maker, 1350)
+  is made in miniature. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to
+  the miniature.
+note: 《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》（佚名，1350）——中亚的细密画，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+purpose_zh: 1350的中亚细密画参照：《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》，可与相邻时段的作品并置阅读。
+purpose_en: Brings The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript (an unknown maker, 1350) into the Central
+  Asia sequence as a miniature reference point for the faith theme.
+why_here_zh: 佚名的《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》（1350）出现在中亚序列，凭的是细密画的质地与信仰的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript was chosen to give the Central Asia sequence a
+  miniature work on the faith theme (an unknown maker, 1350); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -150,26 +149,31 @@ commons_verification:
   license: Public domain
   object_name: The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript
   description: نمونه‌ای از نگاره‌های دست‌نویسی از کلیله و دمنه، دورهٔ مغول.
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（14th centurydate QS:P,+1350-00-00T00:00:00Z/7），记录年份 1350 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》](https://pre19century.chenhua.net/paintings/1350s/curated-ca-1350-the-monkey-and-the-tortoise-ilkh-ec2123-dd97196d.jpg)
 
-《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》是中亚中亚传统绘画中的一件细密画作品，作者为Unknown author，年代约1350年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript》（佚名，1350）——中亚的细密画，信仰题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的细密画样本，用于扩展该地区在1350年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript](https://pre19century.chenhua.net/paintings/1350s/curated-ca-1350-the-monkey-and-the-tortoise-ilkh-ec2123-dd97196d.jpg)
 
-Created around 1350 by Unknown author, The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript belongs to the visual tradition of Central Asia and is rendered in Miniature painting. It can be read as a selected themes image within Traditional painting of Central Asia and the Irano-Central A: begin with composition, light and surface, then check the source page for cataloguing and rights.
+The Central Asia work The Monkey and the Tortoise, Ilkhanid or Jalayirid Manuscript (an unknown maker, 1350) is made in miniature. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the miniature.
 
 The visual history of Central Asia and the Irano-Central Asian sphere spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 中亚 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

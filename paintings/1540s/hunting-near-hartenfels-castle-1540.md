@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅生动的狩猎场景画作是由萨克森的新教统治者委托创作的，背景中可以看到他们的住所——位于德国东部的哈滕费尔斯城堡。
-description_en: 'A large painting from 1540: "Hunting near Haltenfels Castle". Center 116.8 × 170.2 cm (framed 133 × 185.5
-  cm), signed Lucas Cranach Sr., now in the collection of the Cleveland Museum of Art, through the John L. Severance Fund,
-  open to CC0.
-
-  Source Note: This vivid hunting scene was commissioned by the Protestant rulers of Saxony, with their residence, Hattenfels
-  Castle in eastern Germany, visible in the background. Hunting was a privilege and military training for nobles in the Middle
-  Ages and early modern times. Painting hunting as a "scene" rather than a "heraldic decoration" is equivalent to'
+description_zh: 《哈尔滕费尔斯城堡附近的狩猎活动》由Lucas Cranach the Elder作于1540，欧洲，绘画，日常题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Lucas Cranach the Elder's Hunting near Hartenfels Castle (1540) renders the daily life theme in painting,
+  within the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
 note: '一幅 1540 年的大幅绘画：《哈尔滕费尔斯城堡附近的狩猎活动》。画心 116.8×170.2 厘米（含框 133×185.5 厘米），记录署名老卢卡斯·克拉纳赫，现藏克利夫兰艺术博物馆，经 John L. Severance 基金入藏，CC0
   开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《哈尔滕费尔斯城堡附近的狩猎活动》（Lucas Cranach the Elder，1540）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hunting near Hartenfels Castle (Lucas Cranach the Elder, 1540) adds a oil, originally on wood, trans sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil, originally on wood, transferred to masonite sample to the 欧洲 sequence, dated 1540, for comparison
-  with related works across periods.
+why_here_zh: 《哈尔滕费尔斯城堡附近的狩猎活动》（Lucas Cranach the Elder，1540）被收进欧洲序列，看重的是它的绘画质地与日常题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Hunting near Hartenfels Castle (Lucas Cranach the Elder, 1540) joins the Europe sequence because it pairs painting
+  with the daily life theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Brings Hunting near Hartenfels Castle (Lucas Cranach the Elder, 1540) into the Europe sequence as a painting reference
+  point for the daily life theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1540，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《哈尔滕费尔斯城堡附近的狩猎活动》（Lucas Cranach the Elder，1540）补入欧洲序列，用来观察绘画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![哈尔滕费尔斯城堡附近的狩猎活动，绘画，1540](https://pre19century.chenhua.net/paintings/1540s/hunting-near-hartenfels-castle-1540-fda5efb2.jpg)

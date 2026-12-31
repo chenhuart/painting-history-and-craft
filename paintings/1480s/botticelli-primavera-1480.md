@@ -94,17 +94,12 @@ note: '一幅约 1480 年的蛋彩画：《春》——一群神话人物在橙�
 
 
   看这幅画先从左往右读一遍人物序列：每个位置对应一个「爱」的阶段。再看维纳斯头顶的那只手——她在做手势，手势的方向决定全画的叙事方向。波提切利的「春」是一首用颜色写的诗。'
-description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《春》，作者或署名为桑德罗·波提切利，年代著录为约1480。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A tempera painting from about 1480: "Spring" - a group of mythological figures in an orange forest: the Samina
-  dancing, Venus in the center, Mercury skimming the treetops, Flora and Cloris on the left. 203 × 314 cm, signed Sandro Botticelli,
-  now in the Uffizi Gallery, Florence, open to the public domain.
-
-  "Primavera" and "The Birth of Venus" both belong to the "Neo-Platonic" image plan of the Medici circle: from left to right
-  in the picture, the sequence "Cloris → Flora → Venus → Trimena → Mercury" can be read, which is equivalent to painting the
-  philosophical narrative of "from chaos to abunda'
-why_here_zh: 《春》（桑德罗·波提切利，约1480）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Primavera (桑德罗·波提切利, 约1480) adds a 蛋彩 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《春》（桑德罗·波提切利，约1480）收在人间主题之下，欧洲，蛋彩，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: Under the human world comes the tempera work Primavera (the maker, 约1480) from Europe, on the faces theme.
+  Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 《春》（桑德罗·波提切利，约1480）之所以在欧洲序列里，是因为它把面孔题材做成了蛋彩的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The Europe sequence keeps Primavera (the maker, 约1480) for its tempera handling of the faces theme; set beside
+  neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 蛋彩 sample to the 欧洲 sequence, dated 约1480, for comparison with related works across periods.
+purpose_en: Adds the maker's Primavera (约1480) to the Europe sequence as a further tempera sample to read alongside related
+  works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为约1480，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《春》（桑德罗·波提切利，约1480）补入欧洲序列，用来观察蛋彩在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《春》](https://pre19century.chenhua.net/paintings/1480s/botticelli-primavera-1480-a3543dda.jpg)

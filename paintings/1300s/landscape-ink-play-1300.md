@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 画家巧妙地将宁静航行的船只与背景中高耸山脉的汹涌澎湃形成鲜明对比，营造出一种矛盾的并置效果。
-description_en: 'A 14th-century landscape on paper depicts a boat sailing safely on gentle water, with towering mountains
-  rolling in the background. The record is signed by Fang Congyi, a Yunshui alchemist painter who was active in Xinzhou (now
-  Shangrao, Jiangxi Province) in the late Yuan and early Ming dynasties. There are very few extant works. The work belongs
-  to the 1300s and is now in the collection of the Cleveland Museum of Art. It was acquired through the John L. Severance
-  Fund. The center of the painting is 46.6×43.3 cm. After mounting, it is 148.6×67.4 cm. It is open to CC0.
-
-  The source points out the'
+description_zh: 《山水墨戏》由方從義作于1300s，中国，纸本设色，山水题材。它被放进天地主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Landscape Ink-Play, made by Fang Congyi in 1300s, is from China, in ink and colour on paper, on the mountains
+  and water theme. It sits within the cosmos and the China sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
 note: '一幅十四世纪的纸本设色山水：平缓水面上扁舟安然航行，背景是高耸山脉翻卷而来的动势。记录署名方從義——元末明初活动于信州（今江西上饶）一带的云水方士画家，传世作品极少——作品属 1300 年代，现藏克利夫兰艺术博物馆，经 John
   L. Severance Fund 入藏，画心 46.6×43.3 厘米，装裱后 148.6×67.4 厘米，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《山水墨戏》（方從義，1300s）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Landscape Ink-Play (Fang Congyi, 1300s) adds a hanging scroll; ink and color  sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and color on paper sample to the 中国 sequence, dated 1300s, for comparison with related
-  works across periods.
+why_here_zh: 方從義的《山水墨戏》（1300s）出现在中国序列，凭的是纸本设色的质地与山水的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the China sequence, Landscape Ink-Play (Fang Congyi, 1300s) serves as an example of ink and colour on paper
+  and mountains and water imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: Landscape Ink-Play (Fang Congyi, 1300s) enters the China sequence as an ink and colour on paper specimen for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国纸本设色在这一时期的样子，可以把《山水墨戏》（方從義，1300s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![山水墨戏，纸本设色，1300s](https://pre19century.chenhua.net/paintings/1300s/landscape-ink-play-1300-5b518024.jpg)

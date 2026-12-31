@@ -109,19 +109,13 @@ note: '丰斯·海恩斯布鲁克 1990 年的布面丙烯，题为《有太阳�
 
 
   绿色和黄色被推到画面上方，太阳不再是天体，而是一块让地景失重的颜色。它说明 1990 年代的风景画可以不依赖地平线，仍然让人感到“在外面”。'
-description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《有太阳的抽象风景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1990。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Acrylic on canvas from 1990, predominantly green and yellow. The title is still "Landscape," but there are
-  no identifiable mountains, trees, or roads; the sun becomes a color field, and the landscape is compressed into relationships
-  between colors.
-
-  In the "Open License" clue of "Landscape and Nature", green and yellow are pushed to the top of the picture. The sun is
-  no longer a celestial body, but a color that makes the landscape weightless. It illustrates that landscapes of the 1990s
-  could be independent of the horizon and still feel "out there."
-
-  Fons Hainsbrouck’s 1990 acrylic on canvas, tit'
-why_here_zh: 《有太阳的抽象风景》（丰斯·海恩斯布鲁克，1990）为欧洲序列提供一件布面丙烯样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Abstract Landscape with Sun (Fons Heijnsbroek, 1990) adds a acrylic on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为欧洲的一件布面丙烯，《有太阳的抽象风景》（丰斯·海恩斯布鲁克，1990）把风景题材放在风景主题里呈现。看画面时可先找到视线落点，再看布面丙烯的材质怎样改变观看的节奏。
+description_en: Abstract Landscape with Sun (Fons Heijnsbroek, 1990) — acrylic on canvas from Europe, landscape theme, listed
+  under landscape. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在欧洲序列里，《有太阳的抽象风景》（丰斯·海恩斯布鲁克，1990）是布面丙烯与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: In the Europe sequence, Abstract Landscape with Sun (Fons Heijnsbroek, 1990) is used as an acrylic on canvas
+  sample of the landscape theme; entries from the same region and from elsewhere can be set against it, making shifts in painting
+  tradition visible.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -143,15 +137,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a acrylic on canvas sample to the 欧洲 sequence, dated 1990, for comparison with related works across periods.
+purpose_en: Abstract Landscape with Sun (Fons Heijnsbroek, 1990) is added to the Europe sequence for its acrylic on canvas
+  treatment of the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件布面丙烯样本，年代著录为1990，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《有太阳的抽象风景》（丰斯·海恩斯布鲁克，1990）是欧洲序列新收的布面丙烯样本，可与风景主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

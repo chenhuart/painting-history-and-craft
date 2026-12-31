@@ -64,19 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Ottoman army at Tiflis in 1578 (Nusretname miniature).jpg；Public domain；数字复制件。
-description_zh: 《Ottoman army at Tiflis in 1578 (Nusretname miniature)》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为unknown painter，年代约1582年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: 'Ottoman army at Tiflis in 1578 (Nusretname miniature) by unknown painter (c. 1582) is a Miniature painting
-  work in the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-note: 《Ottoman army at Tiflis in 1578 (Nusretname miniature)》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为unknown painter，年代约1582年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在1582年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1582 and supporting comparison with related works.
-why_here_zh: 《Ottoman army at Tiflis in 1578 (Nusretname miniature)》（unknown painter，约1582年）纳入西亚·北非图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, Ottoman army at Tiflis in 1578 (Nusretname miniature) (unknown painter,
-  1582) serves as a Miniature painting example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_zh: unknown painter的《Ottoman army at Tiflis in 1578 (Nusretname miniature)》（1582）以细密画呈现信仰题材，属于西亚·北非的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Ottoman army at Tiflis in 1578 (Nusretname miniature) (unknown painter, 1582) is a miniature work from West
+  Asia and North Africa on the faith theme, set with the cosmos works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+note: unknown painter的《Ottoman army at Tiflis in 1578 (Nusretname miniature)》（1582）以细密画呈现信仰题材，属于西亚·北非的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+purpose_zh: 作为西亚·北非的细密画例证，《Ottoman army at Tiflis in 1578 (Nusretname miniature)》（1582）可与本序列天地主题下的作品并读。
+purpose_en: Within the West Asia and North Africa sequence, Ottoman army at Tiflis in 1578 (Nusretname miniature) (unknown
+  painter, 1582) provides a miniature point of comparison on the faith theme.
+why_here_zh: 《Ottoman army at Tiflis in 1578 (Nusretname miniature)》归入西亚·北非序列，着眼点在细密画与信仰两个面向：1582的这件作品可与同序列跨时段条目对照，也让西亚·北非绘画的脉络多一个坐标。
+why_here_en: Ottoman army at Tiflis in 1578 (Nusretname miniature) was chosen to give the West Asia and North Africa sequence
+  a miniature work on the faith theme (unknown painter, 1582); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -156,26 +155,31 @@ commons_verification:
   description: Lala Mustafa Paşa 's Ottoman army parading before the walls of Tiflis ( Tbilisi ) in August 1578 after the
     city had been evacuated by Da' ud Khan . Lala Mustafa Pasha is shown on horseback on the right hand side. A double-page
     miniature pai
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1582 一致。
 ---
 
 ## 中文
 
 ![《Ottoman army at Tiflis in 1578 (Nusretname miniature)》](https://pre19century.chenhua.net/paintings/1580s/curated-wana-1582-ottoman-army-at-tiflis-in-1578-n-859d04-66a5b930.jpg)
 
-《Ottoman army at Tiflis in 1578 (Nusretname miniature)》是西亚·北非西亚·北非传统绘画中的一件细密画作品，作者为unknown painter，年代约1582年。画面属于信仰题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+unknown painter的《Ottoman army at Tiflis in 1578 (Nusretname miniature)》（1582）以细密画呈现信仰题材，属于西亚·北非的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于扩展该地区在1582年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Ottoman army at Tiflis in 1578 (Nusretname miniature)](https://pre19century.chenhua.net/paintings/1580s/curated-wana-1582-ottoman-army-at-tiflis-in-1578-n-859d04-66a5b930.jpg)
 
-Ottoman army at Tiflis in 1578 (Nusretname miniature) by unknown painter (c. 1582) is a Miniature painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Ottoman army at Tiflis in 1578 (Nusretname miniature) (unknown painter, 1582) is a miniature work from West Asia and North Africa on the faith theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail and surface.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 西亚·北非 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

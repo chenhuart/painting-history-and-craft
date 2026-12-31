@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 戈尔基 1945 年的木板油画，藏蓬皮杜中心。细线、软形与色块像植物、器官和地形的混合体；具象的风景正在变成抽象，但还没有完全离开地面。
-description_en: 'Gorky painted landscapes as organs: thin lines like stems, patches of color like leaves, but also like the
-  contents of the body. In 1945 he stood between figuration and abstraction, with the ground beneath his feet, but the ground
-  was melting.
-
-  Arshile Gorky''s 1945 oil on wood panel entitled Landscape, Center Pompidou, Paris, is in the public domain. Thin lines,
-  soft shapes and patches of color resemble a mixture of plants, organs and terrain; the figurative landscape is turning into
-  abstraction, but has not quite left the ground.
-
-  Gorky painted landscapes as organs: thin lines like stems, patch'
+description_zh: 《风景》（阿希尔·戈尔基，1945）以油画（木板）完成，属于欧洲的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Paesaggio (Arshile Gorky, 1945) comes from Europe and is made in oil on panel. It belongs to the traces theme
+  under craft; read with other entries for differences in composition, light and material.
 evidence:
   claim: 1945，Paesaggio，阿希尔·戈尔基，蓬皮杜中心；维基共享资源文件页著录。
   basis: 共享资源文件页（题名、年代、材质、藏地、许可）
@@ -115,10 +108,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《风景》（阿希尔·戈尔基，1945）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Paesaggio (Arshile Gorky, 1945) adds a Oil on panel sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+why_here_zh: 《风景》（阿希尔·戈尔基，1945）进入欧洲序列，补的是油画（木板）与痕迹题材交叉处的位置；它可与同序列的相邻年代作品相互印证。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Paesaggio was chosen to give the Europe sequence an oil on panel work on the traces theme (Arshile Gorky, 1945);
+  it reads well against entries from the same region and from other periods.
+purpose_en: 'An oil on panel entry for the Europe sequence: Paesaggio (Arshile Gorky, 1945), set beside works of the same
+  region and period.'
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -130,10 +124,12 @@ image_bytes: 104980
 image_original_sha256: c527a070ab50b827bf8b5bf0ae8b9c8de948d3c1feac897a63b3d87d1bdaa620
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《风景》为欧洲序列的油画（木板）注脚：阿希尔·戈尔基，1945，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 戈尔基把风景画成器官：细线像茎，色块像叶，也像身体里的东西。1945 年的他站在具象和抽象之间，脚下还有地面，但地面正在融化。

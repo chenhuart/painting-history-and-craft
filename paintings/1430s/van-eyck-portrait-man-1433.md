@@ -56,16 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 凡·艾克 1433 年的木板油画，26 × 19 厘米，伦敦国家美术馆藏。男人戴着红色头巾，脸微微转向左边，眼睛看向画外；画面顶部有一行拉丁文，写着“如我所能够”。
-description_en: 'There is only one face, but it seems like the air is moving. The highlights in the eyes, the shadows on the
-  nose, and the redness in the folds of the turban are all painted so that they are almost touchable; Van Eyck signed the
-  canvas and put himself in it.
-
-  An oil on wood panel from 1433: Man with a Red Turban (or Self-Portrait). The painting is only 26 × 19 centimeters, and
-  is signed by Jan van Eyck. It is now in the National Gallery, London, and is in the public domain. There is a line of Latin
-  text at the top of the screen that reads "As I can."
-
-  This is one of the few surviving portraits of'
+description_zh: 作为欧洲的一件油画（木板），《戴红头巾的男子（自画像？）》（扬·凡·艾克，1433）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画（木板）的材质怎样改变观看的节奏。
+description_en: Portrait of a Man (Self Portrait?), made by Jan van Eyck in 1433, is from Europe, in oil on panel, on the
+  faces theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
 evidence:
   claim: 1433，Portrait of a Man (Self Portrait?)，扬·凡·艾克，伦敦国家美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +105,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《戴红头巾的男子（自画像？）》（扬·凡·艾克，1433）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Man (Self Portrait?) (Jan van Eyck, 1433) adds a Oil on panel sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1433, for comparison with related works across periods.
+why_here_zh: 把《戴红头巾的男子（自画像？）》（扬·凡·艾克，1433）放进欧洲序列，既补油画（木板）样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Jan van Eyck's Portrait of a Man (Self Portrait?) (1433) appears in the Europe sequence for the texture of its
+  oil on panel and its handling of the faces theme; placed with works from other periods, lines of continuity and break become
+  clearer.
+purpose_en: Adds Jan van Eyck's Portrait of a Man (Self Portrait?) (1433) to the Europe sequence as a further oil on panel
+  sample to read alongside related works.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +122,12 @@ image_bytes: 330055
 image_original_sha256: 3dcdc8ed41dbb48c944dfa1ccc43656c797f5efcaa1b4e4e473172def7a0294f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1433，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1433的欧洲油画（木板）参照：《戴红头巾的男子（自画像？）》，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 只有一张脸，却像有空气在动。眼睛里的高光、鼻翼的阴影、头巾褶子的红，都被画到几乎可以触摸；凡·艾克在画布上签了名，也把自己放了进去。

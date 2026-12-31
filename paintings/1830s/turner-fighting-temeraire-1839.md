@@ -84,17 +84,12 @@ note: '一幅1839年的布面油画：《被拖去解体的无畏号》——风
   看这幅画先找太阳：落日在桅杆顶端的位置几乎与无畏号的残桅重叠——光与船的剪影互相成全；再看拖船的小，越看越觉得那艘巨舰大得孤独。
 
   补充：画面中风帆战列舰被拖船拉走，夕阳与光秃桅杆构成主体；观看时先找拖船的位置，再看船体的倾斜。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《被拖去解体的无畏号》，作者或署名为约瑟夫·马洛德·威廉·特纳，年代著录为1839。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1839 oil painting on canvas: "Dreadnaught being towed away for disintegration" - a sailing battleship
-  was pulled away by a tugboat in the sunset, with bare masts and a silent hull. Recorded and signed by Joseph Mallord William
-  Turner - a master of British Romanticism - now in the National Gallery, London. The painting is 91 x 122 cm. It is in the
-  public domain.
-
-  The Intrepid lost its two masts in a naval battle at the mouth of the Nile and was towed to the scrapping yard in 1838.
-  Turner painted the process of its decommissioning: the sun was sinking, orange covered the sky and sea, the small'
-why_here_zh: 《被拖去解体的无畏号》（约瑟夫·马洛德·威廉·特纳，1839）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 被拖去解体的无畏号 (约瑟夫·马洛德·威廉·特纳, 1839) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 约瑟夫·马洛德·威廉·特纳的《被拖去解体的无畏号》（1839）以油画（布面）呈现风景题材，属于欧洲的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Europe work 《被拖去解体的无畏号》 (the maker, 1839) is made in oil on canvas. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the oil on canvas.
+why_here_zh: 《被拖去解体的无畏号》（约瑟夫·马洛德·威廉·特纳，1839）在欧洲序列中的位置由两点决定：油画（布面）的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 《被拖去解体的无畏号》 (the maker, 1839) is in the Europe sequence because it turns the landscape theme into an oil on canvas
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1839, for comparison with related works across periods.
+purpose_en: Adds an oil on canvas work to the Europe sequence — 《被拖去解体的无畏号》 (the maker, 1839) — for comparison with related
+  entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1839，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《被拖去解体的无畏号》（约瑟夫·马洛德·威廉·特纳，1839）收入欧洲序列，让油画（布面）在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《被拖去解体的无畏号》](https://paint19c.chenhua.net/paintings/1830s/turner-fighting-temeraire-1839-23ed12a1.jpg)

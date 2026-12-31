@@ -65,8 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Vasily Vereshchagin - Апофеоз войны - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 韦列夏金《战争的圣化》以中亚战场为背景：一座由人头骨堆成的金字塔矗立在荒凉平原上，周围散落羽毛与枯骨，远处城墙与沙尘隐入灰黄天空；画面没有英雄，只有战争的残骸。
-description_en: 'Vereshchagin''s canvas sets a pyramid of skulls on a barren Central Asian plain, ravens and bones
-  scattered around it, a distant wall dissolving into dusty yellow sky: war without heroes, only remains.'
+description_en: 'Vereshchagin''s canvas sets a pyramid of skulls on a barren Central Asian plain, ravens and bones scattered
+  around it, a distant wall dissolving into dusty yellow sky: war without heroes, only remains.'
 note: '韦列夏金《战争的圣化》以中亚战场为背景：一座由人头骨堆成的金字塔矗立在荒凉平原上，周围散落羽毛与枯骨，远处城墙与沙尘隐入灰黄天空；画面没有英雄，只有战争的残骸。
 
 
@@ -78,12 +78,11 @@ note: '韦列夏金《战争的圣化》以中亚战场为背景：一座由人�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚题材的19世纪战争批判锚点，补足中亚绘画在反思帝国扩张方面的深度。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入中亚题材的19世纪战争批判锚点，补足中亚绘画在反思帝国扩张方面的深度。
-purpose_en: Adds a nineteenth-century anti-war anchor from Central Asia, deepening the region's visual record of
-  imperial expansion and its costs.
+purpose_en: Adds a nineteenth-century anti-war anchor from Central Asia, deepening the region's visual record of imperial
+  expansion and its costs.
 why_here_zh: 此前中亚绘画集中在波斯细密画与帖木儿手稿，缺少19世纪俄国/突厥斯坦战争画样本；韦列夏金此作一方面记录中亚战场被欧洲画家凝视的方式，一方面本身又是强烈的反战图像，能把中亚、战争与反凝视三条线索同时接通。
-why_here_en: Central Asian painting previously centred on Persian miniatures and Timurid manuscripts; Vereshchagin's
-  image documents how Turkestan battlefields were seen by a European painter while itself mounting a fierce anti-war
-  critique.
+why_here_en: Central Asian painting previously centred on Persian miniatures and Timurid manuscripts; Vereshchagin's image
+  documents how Turkestan battlefields were seen by a European painter while itself mounting a fierce anti-war critique.
 story_routes:
 - war-disaster-witness
 - death-afterlife-dream
@@ -128,14 +127,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Google Arts &amp; Culture    —  RAHHXrpeZGsYyw
-  description: 'Vereshchagin''s canvas sets a pyramid of skulls on a barren Central Asian plain, ravens and bones
-    scattered around it, a distant wall dissolving into dusty yellow sky: war without heroes, only remains.'
+  description: 'Vereshchagin''s canvas sets a pyramid of skulls on a barren Central Asian plain, ravens and bones scattered
+    around it, a distant wall dissolving into dusty yellow sky: war without heroes, only remains.'
   date_original: '1871'
   source_ref: File:Vasily Vereshchagin - Апофеоз войны - Google Art Project.jpg
   file_or_record: File:Vasily Vereshchagin - Апофеоз войны - Google Art Project.jpg
 evidence:
-  claim: 'The Apotheosis of War (1871), Vasily Vereshchagin; State Tretyakov Gallery, Moscow; source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'The Apotheosis of War (1871), Vasily Vereshchagin; State Tretyakov Gallery, Moscow; source: Wikimedia Commons file
+    page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Vasily Vereshchagin - Апофеоз войны - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Vasily_Vereshchagin_-_%D0%90%D0%BF%D0%BE%D1%84%D0%B5%D0%BE%D0%B7_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B_-_Google_Art_Project.jpg
@@ -151,6 +150,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1871date QS:P571,+1871-00-00T00:00:00Z/9），记录年份 1871 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

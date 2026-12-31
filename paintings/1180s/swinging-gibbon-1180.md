@@ -79,12 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《猿戏图》，12世纪末至13世纪初。传为夏圭（中国，活跃于约1209–约 1243年左右）。册页；绢本水墨设色；画心：24.8 x 26.5厘米（9 3/4 x 10 7/16英寸）
-description_en: 'An album of ink and color on silk painted around the end of the twelfth century to the beginning of the thirteenth
-  century: "Ape Play" - a gibbon swinging among the branches, showing a dramatic look. The heart of the painting is 24.8 x
-  26.5 cm. The record is attributed to Xia Gui - the source records Xia Gui (active from about 1209 to about 1243), who was
-  waiting for an imperial edict from the Painting Academy of the Southern Song Dynasty. He painted landscapes, figures, and
-  animals. Together with Ma Yuan, he was called "Ma Xia", and later generations called him "Xia Banbian". Currently in the'
+description_zh: 夏珪的《荡秋千的长臂猿》（late 1100s–early 1200s）以绢本设色呈现文字题材，属于中国的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Swinging Gibbon (Xia Gui, late 1100s–early 1200s) is a work from China in ink and colour on silk on the text
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
 note: '一幅约作于十二世纪末至十三世纪初的绢本水墨设色册页：《猿戏图》——长臂猿荡于枝间，戏态可掬。画心24.8×26.5厘米。记录传为夏珪所作——源著录记夏圭（活跃于约1209–约1243年），南宋画院待诏，山水与人物、动物皆能，与马远并称「马夏」，后世称「夏半边」。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -147,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《荡秋千的长臂猿》（夏珪，late 1100s–early 1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Swinging Gibbon (Xia Gui, late 1100s–early 1200s) adds a Album leaf; ink and color on s sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated late 1100s–early 1200s, for comparison
-  with related works across periods.
+why_here_zh: 《荡秋千的长臂猿》归入中国序列，着眼点在绢本设色与文字两个面向：late 1100s–early 1200s的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。
+why_here_en: The China sequence keeps Swinging Gibbon (Xia Gui, late 1100s–early 1200s) for its ink and colour on silk handling
+  of the text theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Swinging Gibbon (Xia Gui, late 1100s–early 1200s) enters the China sequence as an ink and colour on silk specimen
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为late 1100s–early 1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《荡秋千的长臂猿》——中国序列中的绢本设色条目（late 1100s–early 1200s），供与同地区及跨区域的文字题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![荡秋千的长臂猿，绢本设色，late 1100s–early 1200s](https://pre19century.chenhua.net/paintings/1180s/swinging-gibbon-1180-8177cc61.jpg)

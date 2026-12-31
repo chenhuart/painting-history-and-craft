@@ -94,17 +94,12 @@ note: '一幅1780年代的油画：一个身披红色衬斗篷的男孩，画幅
 
 
   看这幅画先看那块红：斗篷的笔触松动、边缘含糊，与面部精细的过渡形成对照——洛可可的功夫一半藏在衣料的「快」与皮肤的「慢」之间。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《披红衬斗篷的男孩》，作者或署名为让-奥诺雷·弗拉戈纳尔，年代著录为1780s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from the 1780s: a boy wearing a red-lined cloak. The painting is small and half-length of
-  the figure is included in the painting. The record is signed by Jean-Honoré Fragonard - a representative painter of the
-  late Rococo, famous for his light brushstrokes and sensual skin tones - now in the collection of the Cleveland Museum of
-  Art. The frame size is only 36×27 cm, open to CC0 1.0. The source site description does not include a detailed picture description,
-  so this entry is written as a standardized file card based on the record fields and the artist''s convention.
-
-  Fragonard wa'
-why_here_zh: 《披红衬斗篷的男孩》（让-奥诺雷·弗拉戈纳尔，1780s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: A Boy in a Red-Lined Cloak (让-奥诺雷·弗拉戈纳尔, 1780s) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《披红衬斗篷的男孩》（让-奥诺雷·弗拉戈纳尔，1780s）收在人间主题之下，欧洲，油画，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: A Boy in a Red-Lined Cloak (the maker, 1780s) is a work from Europe in oil painting on the faces theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 《披红衬斗篷的男孩》（让-奥诺雷·弗拉戈纳尔，1780s）之所以在欧洲序列里，是因为它把面孔题材做成了油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: A Boy in a Red-Lined Cloak was chosen to give the Europe sequence an oil painting work on the faces theme (the
+  maker, 1780s); it reads well against entries from the same region and from other periods.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1780s, for comparison with related works across periods.
+purpose_en: Adds an oil painting work to the Europe sequence — A Boy in a Red-Lined Cloak (the maker, 1780s) — for comparison
+  with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1780s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《披红衬斗篷的男孩》（让-奥诺雷·弗拉戈纳尔，1780s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《披红衬斗篷的男孩》](https://pre19century.chenhua.net/paintings/1780s/fragonard-boy-red-cloak-1780-44f6f0c7.jpg)
 

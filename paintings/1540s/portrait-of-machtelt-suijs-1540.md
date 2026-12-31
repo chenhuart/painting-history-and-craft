@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 马尔滕·范·海姆斯克（Maerten van Heemskerck）在罗马生活了四年（1532–1536年），深受这座城市的艺术和古迹的影响。
-description_en: 'An oil on wood panel, circa 1540–1545: Portrait of Machtelt Suys. Center 85 x 74 cm (with frame 107 x 97
-  cm), signed Maerten van Heemskerck, now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr.
-  Fund, open to CC0.
-
-  Source note: Heimske lived in Rome for four years (1532-1536) and was deeply influenced by the city''s art and monuments
-  - his portraits therefore have Italian lightness and solemnity. The characters often stand in front of dark backgrounds,
-  their clothes are mainly black cloth and fur, and their hand carvings are particularly vigorous. Dutch portraitu'
+description_zh: 欧洲的人间主题下收有面孔题材的木板油画作品《马赫泰尔特·苏伊斯肖像》（Maerten van Heemskerck，c. 1540–45）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Portrait of Machtelt Suijs (Maerten van Heemskerck, c. 1540–45) is an oil on panel work from Europe on the
+  faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and
+  surface.
 note: '一幅约 1540–1545 年的木板油画：《马赫泰尔特·苏伊斯肖像》。画心 85×74 厘米（含框 107×97 厘米），记录署名马尔滕·范·海姆斯克（Maerten van Heemskerck），现藏克利夫兰艺术博物馆，经 Leonard
   C. Hanna Jr. 基金入藏，CC0 开放。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《马赫泰尔特·苏伊斯肖像》（Maerten van Heemskerck，c. 1540–45）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Machtelt Suijs (Maerten van Heemskerck, c. 1540–45) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1540–45, for comparison with related works across periods.
+why_here_zh: 《马赫泰尔特·苏伊斯肖像》（Maerten van Heemskerck，c. 1540–45）被收进欧洲序列，看重的是它的木板油画质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the Europe sequence, Portrait of Machtelt Suijs (Maerten van Heemskerck, c. 1540–45) adds an oil on
+  panel sample and a reference point for the faces theme; read with works from the same region and beyond, the thread becomes
+  fuller.
+purpose_en: Portrait of Machtelt Suijs (Maerten van Heemskerck, c. 1540–45) takes an oil on panel spot in the Europe sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540–45，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《马赫泰尔特·苏伊斯肖像》为欧洲序列的木板油画注脚：Maerten van Heemskerck，c. 1540–45，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![马赫泰尔特·苏伊斯肖像，木板油画，c. 1540–45](https://pre19century.chenhua.net/paintings/1540s/portrait-of-machtelt-suijs-1540-a5133085.jpg)

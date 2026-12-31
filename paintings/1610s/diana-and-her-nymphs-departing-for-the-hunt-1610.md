@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 罗马狩猎女神狄安娜额头上戴着一弯新月，这也表明她是月神。
-description_en: 'A large early Baroque oil painting: "Diana and Her Fairies Set out to Hunt", with a center of 2.16 x 1,78.7
-  centimeters and a framed height of 2.61 centimeters and a width of 2.25 centimeters. Record signed Peter Paul Rubens (studio),
-  dated circa 1615, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund,
-  open under CC0.
-
-  The source description gives a verifiable image symbol: Diana, the Roman goddess of hunting, wears a crescent moon on her
-  forehead, indicating that she is also the moon goddess. Rubens'' Antwerp studio was the most productive pain'
+description_zh: 《狄安娜和她的仙女们出发去狩猎》（Peter Paul Rubens、Workshop，c. 1615）出自Peter Paul Rubens、Workshop之手，欧洲，油画。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An oil painting work from Europe, Diana and Her Nymphs Departing for the Hunt (Peter Paul Rubens、Workshop,
+  c. 1615) presents the daily life theme under the human world. Find where the eye settles first, then see how the oil painting
+  surface changes the pace of looking.
 note: '一幅巴洛克早期的巨幅油画：《狄安娜和她的仙女们出发去狩猎》，画心二一六×一七八点七厘米，装框后高二六一点、宽二二五厘米。记录署名彼得·保罗·鲁本斯（工作室），年代标为约 1615 年，现藏克利夫兰艺术博物馆，经 Leonard C.
   Hanna Jr. 基金购置，以 CC0 开放。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《狄安娜和她的仙女们出发去狩猎》（Peter Paul Rubens、Workshop，c. 1615）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Diana and Her Nymphs Departing for the Hunt (Peter Paul Rubens、Workshop, c. 1615) adds a oil on canvas sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1615, for comparison with related works across periods.
+why_here_zh: 《狄安娜和她的仙女们出发去狩猎》归入欧洲序列，着眼点在油画与日常两个面向：c. 1615的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Diana and Her Nymphs Departing for the Hunt (Peter Paul Rubens、Workshop, c. 1615) joins the Europe sequence
+  because it pairs oil painting with the daily life theme: it can be read against entries from other periods and other regions
+  alike.'
+purpose_en: Brings Diana and Her Nymphs Departing for the Hunt (Peter Paul Rubens、Workshop, c. 1615) into the Europe sequence
+  as an oil painting reference point for the daily life theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1615，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《狄安娜和她的仙女们出发去狩猎》（Peter Paul Rubens、Workshop，c. 1615）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![狄安娜和她的仙女们出发去狩猎，油画，c. 1615](https://pre19century.chenhua.net/paintings/1610s/diana-and-her-nymphs-departing-for-the-hunt-1610-d98a103d.jpg)

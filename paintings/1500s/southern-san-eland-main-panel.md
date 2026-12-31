@@ -56,8 +56,7 @@ image_repo: pre19century
 image_original_sha256: 02a8c1534eb1948fe3da7250fc82cb00dae3a1fad465a35632992d6e02240adf
 image_processing: long-edge-1600-q82
 image_alt_zh: 《大羚羊主画板（南部桑人岩画）》（南部桑人（佚名），约公元前2000年—公元1900年（4000 BP–100 BP））
-image_alt_en: Eland Main Panel (Southern San Rock Painting) (Southern San (anonymous), c. 2000 BCE–1900 CE (4000–100
-  BP))
+image_alt_en: Eland Main Panel (Southern San Rock Painting) (Southern San (anonymous), c. 2000 BCE–1900 CE (4000–100 BP))
 image_credit: 维基共享资源，Public domain；原作：南部桑人（佚名）；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Southern San (anonymous); file page checked 2026-12-29'
 year_basis: public_record
@@ -66,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Southern San - Eland Main Panel - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 这组被称作“大羚羊主画板”的南部桑人岩画以赭红、白与黑色矿物颜料绘于岩壁：多只大羚羊（eland）或立或行，身躯被拉长，头部、角与四肢以简洁轮廓概括，周围穿插较小的人物与动物形象。画板利用岩面起伏安排群像，颜色历经长期风化仍保留清晰的剪影与层次。
-description_en: 'Known as the Eland Main Panel, this Southern San rock painting uses red ochre, white and black
-  mineral pigments: elongated eland stand and move across the rock face in spare profiles, interspersed with smaller
-  human and animal figures and fitted to the undulating stone surface.'
+description_en: 'Known as the Eland Main Panel, this Southern San rock painting uses red ochre, white and black mineral pigments:
+  elongated eland stand and move across the rock face in spare profiles, interspersed with smaller human and animal figures
+  and fitted to the undulating stone surface.'
 note: '这组被称作“大羚羊主画板”的南部桑人岩画以赭红、白与黑色矿物颜料绘于岩壁：多只大羚羊（eland）或立或行，身躯被拉长，头部、角与四肢以简洁轮廓概括，周围穿插较小的人物与动物形象。画板利用岩面起伏安排群像，颜色历经长期风化仍保留清晰的剪影与层次。
 
 
@@ -82,8 +81,8 @@ note: '这组被称作“大羚羊主画板”的南部桑人岩画以赭红、�
 purpose_zh: 补入原住民岩画锚点，补足南部非洲图像传统中最早的岩壁绘画脉络。
 purpose_en: Adds an Indigenous rock-art anchor to represent the earliest painting tradition in southern Africa.
 why_here_zh: 此前南非绘画几乎全是欧洲殖民者的油画与海景，缺少原住民的图像主体；桑人岩画把非洲图像史向前推进数千年，并以大羚羊、人形与仪式问题补足“岩画到画布”和信仰图像两条线索。
-why_here_en: South African painting in the archive was almost entirely European colonial oils and seascapes; Southern
-  San rock art pushes the region's image history back millennia and anchors the rock-to-canvas and faith-image routes.
+why_here_en: South African painting in the archive was almost entirely European colonial oils and seascapes; Southern San
+  rock art pushes the region's image history back millennia and anchors the rock-to-canvas and faith-image routes.
 story_routes:
 - rock-to-canvas
 - cave-tomb-temple
@@ -127,16 +126,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: DgFnxNdf0c4fjQ at Google Cultural Institute  maximum zoom level
-  description: 'Known as the Eland Main Panel, this Southern San rock painting uses red ochre, white and black mineral
-    pigments: elongated eland stand and move across the rock face in spare profiles, interspersed with smaller human
-    and animal figures and fitted to the undulating stone surface.'
+  description: 'Known as the Eland Main Panel, this Southern San rock painting uses red ochre, white and black mineral pigments:
+    elongated eland stand and move across the rock face in spare profiles, interspersed with smaller human and animal figures
+    and fitted to the undulating stone surface.'
   date_original: c. 2000 BCE–1900 CE (4000–100 BP)
   source_ref: File:Southern San - Eland Main Panel - Google Art Project.jpg
   file_or_record: File:Southern San - Eland Main Panel - Google Art Project.jpg
 evidence:
-  claim: 'Eland Main Panel (Southern San Rock Painting) (c. 2000 BCE–1900 CE (4000–100 BP)), Southern San (anonymous);
-    Rock Art Research Institute, University of the Witwatersrand, Johannesburg; source: Wikimedia Commons file page
-    and license metadata.'
+  claim: 'Eland Main Panel (Southern San Rock Painting) (c. 2000 BCE–1900 CE (4000–100 BP)), Southern San (anonymous); Rock
+    Art Research Institute, University of the Witwatersrand, Johannesburg; source: Wikimedia Commons file page and license
+    metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Southern San - Eland Main Panel - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Southern_San_-_Eland_Main_Panel_-_Google_Art_Project.jpg
@@ -152,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1500 属估计/占位，待核。
 ---
 
 ## 中文

@@ -70,21 +70,24 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and
   color on cloth, Honolulu Academy of Arts.jpg；Public domain；数字复制件。
-description_zh: 《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink a》是中国中国传统绘画中的一件纸本设色作品，作者为Anonymous(Korean
-  folk painting)，年代约1650年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: '''Kam Mo Yo Je Do (Spiri house shrine painting'', 17th century Korean, Chosôn dynasty, ink a (Anonymous(Korean
-  folk painting), c. 1650) is a Painting work from China, placed within Traditional painting of China and centred on the theme
-  of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page
-  for title, medium and collection details.'
-note: 《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink a》是中国中国传统绘画中的一件纸本设色作品，作者为Anonymous(Korean
-  folk painting)，年代约1650年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为中国序列补充一件纸本设色样本，扩展该地区在1650年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Painting sample to the China sequence, broadening the region's visual record around 1650 and supporting
-  comparison with related works.
-why_here_zh: 《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century》（Anonymous(Korean folk painting，约1650年）纳入中国图像序列，作为纸本设色与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中国传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the China sequence, 'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dyna (Anonymous(Korean
-  folk painting), 1650) serves as a Painting example of landscape imagery and a point of comparison with related works from
-  the same region and across regions.
+description_zh: Anonymous(Korean folk painting)的《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn
+  dynasty, ink and color on cloth, Honolulu Academy of Arts》（1650）以纸本设色呈现风景题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: '''Kam Mo Yo Je Do (Spiri house shrine painting'', 17th century Korean, Chosôn dynasty, ink and color on cloth,
+  Honolulu Academy of Arts (Anonymous(Korean folk painting), 1650) sits under the cosmos: China, ink and colour on paper,
+  landscape theme. It can be set against works on the landscape theme from other periods to see how a different ink and colour
+  on paper treats the same subject.'
+note: Anonymous(Korean folk painting)的《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty,
+  ink and color on cloth, Honolulu Academy of Arts》（1650）以纸本设色呈现风景题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+purpose_zh: 把《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and color on cloth,
+  Honolulu Academy of Arts》（1650）放在中国天地主题下，作为纸本设色样本与同序列作品互参。
+purpose_en: 'An ink and colour on paper entry for the China sequence: ''Kam Mo Yo Je Do (Spiri house shrine painting'', 17th
+  century Korean, Chosôn dynasty, ink and color on cloth, Honolulu Academy of Arts (Anonymous(Korean folk painting), 1650),
+  set beside works of the same region and period.'
+why_here_zh: 《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and color on cloth,
+  Honolulu Academy of Arts》（Anonymous(Korean folk painting)，1650）在中国序列中的位置由两点决定：纸本设色的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: '''Kam Mo Yo Je Do (Spiri house shrine painting'', 17th century Korean, Chosôn dynasty, ink and color on cloth,
+  Honolulu Academy of Arts (Anonymous(Korean folk painting), 1650) is in the China sequence because it turns the landscape
+  theme into an ink and colour on paper image; read with other entries, differences of period and medium come to the fore.'
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -166,26 +169,31 @@ commons_verification:
     Honolulu Academy of Arts'
   description: Kam Mo Yo Je Do (spirit house shrine painting), 17th century Korean folk painting, Chosôn dynasty, ink and
     color on cloth, Honolulu Museum of Art
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（17th centurydate QS:P571,+1650-00-00T00:00:00Z/7），记录年份 1650 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and color on cloth, Honolulu Academy of Arts》](https://pre19century.chenhua.net/paintings/1650s/curated-chn-1650-kam-mo-yo-je-do-spiri-house-shri-af04d1-c3ada753.jpg)
 
-《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink a》是中国中国传统绘画中的一件纸本设色作品，作者为Anonymous(Korean folk painting)，年代约1650年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+Anonymous(Korean folk painting)的《'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and color on cloth, Honolulu Academy of Arts》（1650）以纸本设色呈现风景题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
 
 中国的图像历史跨越多种媒介、语言与政治共同体。纸本设色作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中国绘画史从岩画、帛画、墓室壁画、佛教石窟到宋元山水、明清文人画与近现代中西融合，形成卷轴、册页、壁画、版画等多样形制。作品常与诗文、书法、收藏题跋和文人网络紧密相连；同时宫廷画院、地方画派、宗教赞助与20世纪美术学院制度也塑造了不同风格。阅读时需兼顾笔墨语言、观看形制与历史语境。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中国的纸本设色样本，用于扩展该地区在1650年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 !['Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and color on cloth, Honolulu Academy of Arts](https://pre19century.chenhua.net/paintings/1650s/curated-chn-1650-kam-mo-yo-je-do-spiri-house-shri-af04d1-c3ada753.jpg)
 
-'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink a (Anonymous(Korean folk painting), c. 1650) is a Painting work from China, placed within Traditional painting of China and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+'Kam Mo Yo Je Do (Spiri house shrine painting', 17th century Korean, Chosôn dynasty, ink and color on cloth, Honolulu Academy of Arts (Anonymous(Korean folk painting), 1650) sits under the cosmos: China, ink and colour on paper, landscape theme. It can be set against works on the landscape theme from other periods to see how a different ink and colour on paper treats the same subject.
 
 The visual history of China spans many media, languages and political communities. Painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 中国. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

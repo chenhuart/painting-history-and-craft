@@ -94,17 +94,12 @@ note: '一幅约 1305 年的湿壁画：基督的遗体被从十字架上请下�
 
 
   乔托被后世视为西方绘画走出中世纪平面传统的关键：他让人物有重量、空间有纵深，这铺壁画正是转变最早的现场证据之一。看这幅画先找人的身体——衣褶之下隆起的腿与肩；「人」回到画面之后，悲伤才第一次有了分量。'
-description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《哀悼基督》，作者或署名为乔托，年代著录为约1305。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A fresco from about 1305 showing the body of Christ being removed from the cross and surrounded by mourners.
-  Frame 200×185 cm. Recorded signed by Giotto, circa 1305, now in the Scrovegni Chapel (commonly known as the Chapel of Lamentation)
-  in Padua, Italy, and in the public domain.
-
-  This wall belongs to a series of frescoes painted by Giotto around 1303–1305 for the Scrovegni family: the body of Christ
-  is at the center of the painting, surrounded by the bodies and gazes of the mourners forming a heavy ring. Fresco is a process
-  in which the paint penetrates the gray layer while the plaster is st'
-why_here_zh: 《哀悼基督》（乔托，约1305）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Lamentation (乔托, 约1305) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 作为欧洲的一件湿壁画，《哀悼基督》（乔托，约1305）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看湿壁画的材质怎样改变观看的节奏。
+description_en: The Europe work Lamentation (the maker, 约1305) is made in fresco. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the fresco.
+why_here_zh: 《哀悼基督》（乔托，约1305）之所以在欧洲序列里，是因为它把面孔题材做成了湿壁画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Lamentation (the maker, 约1305) joins the Europe sequence because it pairs fresco with the faces theme: it can
+  be read against entries from other periods and other regions alike.'
 story_routes:
 - light
 technique_tags:
@@ -126,15 +121,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 约1305, for comparison with related works across periods.
+purpose_en: Lamentation (the maker, 约1305) enters the Europe sequence as a fresco specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约1305，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《哀悼基督》（乔托，约1305）放进欧洲绘画的面孔线索，与同序列的湿壁画作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《哀悼基督》](https://pre19century.chenhua.net/paintings/1300s/giotto-lamentation-1305-58832b23.jpg)

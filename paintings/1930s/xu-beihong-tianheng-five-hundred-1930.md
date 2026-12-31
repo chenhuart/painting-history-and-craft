@@ -91,18 +91,13 @@ note: '徐悲鸿 1930 年的油画，题为《田横五百士》，现藏信息�
 
 
   人物群像在画面右侧排开，海与天把决绝留在空白里。在“人物与自我”的线索里，徐悲鸿用西方油画媒介讲中国故事，这张画是 20 世纪中国历史画的关键一页。徐悲鸿 1930 年前后在欧洲学习油画归来，这张画是他“以西画技法载中国精神”主张的实践样本。'
-description_zh: 本页是一件收录于中国图像序列的油画文献《田横五百士》，作者或署名为徐悲鸿，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'In 1930, Xu Beihong painted the story of Tian Heng and the Five Hundred Soldiers into an oil painting; the
-  figures are arranged on the right side of the picture, and the sea and sky leave the decisiveness in the blank.
-
-  Xu Beihong''s 1930 oil painting, titled "Tian Heng Five Hundred Scholars", is currently undocumented (image released via
-  Wikimedia Commons) and is in the public domain.
-
-  In 1930, Xu Beihong painted the story of Tian Heng and the Five Hundred Soldiers into an oil painting; the figures are arranged
-  on the right side of the painting, and the sea and sky leave the decisiveness in the'
-why_here_zh: 《田横五百士》（徐悲鸿，1930）为中国序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Tianheng and His Five Hundred Followers (Xu Beihong, 1930) adds a 油画 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《田横五百士》（徐悲鸿，1930）——中国的油画，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Xu Beihong's Tianheng and His Five Hundred Followers (1930) renders the war theme in oil painting, within
+  the human affairs line of China. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: 给中国序列添上《田横五百士》（徐悲鸿，1930），理由与油画和战火有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Tianheng and His Five Hundred Followers (Xu Beihong, 1930) joins the China sequence because it pairs oil painting
+  with the war theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -124,15 +119,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 油画 sample to the 中国 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Within the China sequence, Tianheng and His Five Hundred Followers (Xu Beihong, 1930) provides an oil painting
+  point of comparison on the war theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件油画样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的油画：《田横五百士》（徐悲鸿，1930），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1930年，徐悲鸿把田横与五百士的故事画成油画；人物群像在画面右侧排开，海与天把决绝留在空白里。

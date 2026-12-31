@@ -56,15 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 勃鲁盖尔 1562 年的木板油画，117 × 162 厘米，比利时皇家美术博物馆藏。画面被从中间劈开：上半是金色与蓝色的天使，下半是怪物、昆虫和爬行动物；天使长在左上方挥剑。
-description_en: 'Above is paradise, below is swamp. Bruegel painted "The Fall" as a metamorphosis: the wings become beetles,
-  the face becomes a belly; the further down, the less human it becomes.
-
-  An oil on panel from 1562: The Fall of the Rebellious Angels, 117 x 162 cm. Recorded and signed by Pieter Bruegel the Elder;
-  now in the Royal Museum of Fine Arts of Belgium, Brussels, open to the public domain.
-
-  Source Note: The picture is split in the middle: the upper half is golden and blue angels, the lower half is monsters, insects
-  and reptiles; the archangel wields his sword in the upper left. The theme is taken'
+description_zh: 《叛逆天使的堕落》（老彼得·勃鲁盖尔，1562）出自老彼得·勃鲁盖尔之手，欧洲，油画（木板）。它属于信仰题材，归在信仰主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Fall of the Rebel Angels (Pieter Bruegel the Elder, 1562) is an oil on panel work from Europe, belonging
+  to the faith theme under faith. Look first at how the subject is arranged and how the surface of the oil on panel is handled;
+  title, maker and date follow the source record.
 evidence:
   claim: 1562，The Fall of the Rebel Angels，老彼得·勃鲁盖尔，比利时皇家美术博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,10 +108,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《叛逆天使的堕落》（老彼得·勃鲁盖尔，1562）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Fall of the Rebel Angels (Pieter Bruegel the Elder, 1562) adds a Oil on panel sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1562, for comparison with related works across periods.
+why_here_zh: 老彼得·勃鲁盖尔的《叛逆天使的堕落》（1562）出现在欧洲序列，凭的是油画（木板）的质地与信仰的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Europe sequence, The Fall of the Rebel Angels (Pieter Bruegel the Elder, 1562) serves as an example of
+  oil on panel and faith imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: In the Europe sequence, The Fall of the Rebel Angels (Pieter Bruegel the Elder, 1562) serves as an oil on panel
+  example of faith imagery.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -128,10 +125,12 @@ image_bytes: 393093
 image_original_sha256: 2aa0ff80c93c831cce4cd55bd972b240e59d01ef4956e3043473f2da84998486
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1562，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的油画（木板）一栏里添上《叛逆天使的堕落》（老彼得·勃鲁盖尔，1562），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 上面是天堂，下面是沼泽。勃鲁盖尔把“堕落”画成一场变形：翅膀变成甲虫，脸变成肚子；越往下，越不像人。

@@ -94,17 +94,13 @@ note: '一幅 1511–1512 年的湿壁画：《创造亚当》，画心 280×570
 
 
   看这幅画先盯住那双手：间隙多大、角度如何——所有的情绪都压在这几厘米里；再退远看天顶的整体：单幕的力量来自它与周围组画的呼应。'
-description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《创造亚当》，作者或署名为米开朗基罗，年代著录为1511–1512。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A fresco from 1511–1512: The Creation of Adam, center 280 x 570 cm - a central scene in the "Creation" series
-  on the ceiling of the Sistine Chapel. Record signed Michelangelo, now in the original site of the Sistine Chapel in the
-  Vatican, open to the public domain. The source site does not provide a description of the picture. Here is an overview based
-  on generally accepted art history knowledge.
-
-  The title of the picture is taken from the moment in the Book of Genesis when God breathed life into Adam''s nostrils: on
-  the left, the images of God and the angels are flying from the air wrapped in c'
-why_here_zh: 《创造亚当》（米开朗基罗，1511–1512）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Creation of Adam (米开朗基罗, 1511–1512) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《创造亚当》（米开朗基罗，1511–1512）——欧洲的湿壁画，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Creation of Adam, made by the maker in 1511–1512, is from Europe, in fresco, on the faces theme. It sits
+  within the human world and the Europe sequence, to be read beside works of the same region and of other periods; details
+  follow the source page.
+why_here_zh: 在欧洲序列里，《创造亚当》（米开朗基罗，1511–1512）是湿壁画与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'The Creation of Adam (the maker, 1511–1512) joins the Europe sequence because it pairs fresco with the faces
+  theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 1511–1512, for comparison with related works across periods.
+purpose_en: Adds a fresco work to the Europe sequence — The Creation of Adam (the maker, 1511–1512) — for comparison with
+  related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1511–1512，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的湿壁画：《创造亚当》（米开朗基罗，1511–1512），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《创造亚当》](https://pre19century.chenhua.net/paintings/1510s/michelangelo-creation-of-adam-1511-52d393f2.jpg)

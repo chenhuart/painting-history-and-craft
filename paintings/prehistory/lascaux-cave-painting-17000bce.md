@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 法国多尔多涅省拉斯科洞窟内的旧石器时代动物壁画照片，约前 17000 年。
-description_en: 'The Lascaux Caves are located in the Dordogne province of France, dating back approximately 17,000 years.
-  They are one of the most complete sites of cave paintings from the Late Paleolithic Age. The bison, horse and deer painted
-  on the uneven limestone walls are directly painted and blown with mineral pigments. The outlines are simple and the bodies
-  are full of movement.
-
-  There is no ground line or perspective; the animal appears sideways, with horns, hooves and mane compressed into clear symbols.
-  There is no daylight in the depths of the cave, and people can only use grease lamps to illuminate'
+description_zh: 《拉斯科洞窟壁画》（旧石器时代无名画师（摄影：JoJan），约前 17000）收在天地主题之下，欧洲，岩壁矿物颜料，痕迹题材。它可与同地区及跨年代的痕迹题材作品对照，看同一种题材怎样被不同的岩壁矿物颜料处理。
+description_en: 'Lascaux Cave Paintings (Anonymous Upper Palaeolithic painters (photo: JoJan), 约前 17000) is executed in mineral
+  pigment on rock and belongs to the traces theme of Europe. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
 note: '拉斯科洞窟位于法国多尔多涅省，距今约一万七千年，是旧石器时代晚期洞窟绘画最完整的遗址之一。画在凹凸不平的石灰岩壁上的野牛、马与鹿，以矿物颜料直接涂抹与吹喷，轮廓简练而身体充满动势。
 
 
@@ -100,19 +96,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《拉斯科洞窟壁画》（旧石器时代无名画师（摄影：JoJan），约前 17000）为欧洲序列提供一件岩壁矿物颜料样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lascaux Cave Paintings (Anonymous Upper Palaeolithic painte, 约前 17000) adds a Mineral pigments on cave rock sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Mineral pigments on cave rock sample to the 欧洲 sequence, dated 约前 17000, for comparison with related works
-  across periods.
+why_here_zh: 《拉斯科洞窟壁画》（旧石器时代无名画师（摄影：JoJan），约前 17000）进入欧洲序列，补的是岩壁矿物颜料与痕迹题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Lascaux Cave Paintings (Anonymous Upper Palaeolithic painters (photo: JoJan), 约前 17000) its
+  place in the Europe sequence: its mineral pigment on rock medium and its comparability on the traces theme; set with works
+  from elsewhere, painting traditions can be seen in flux.'
+purpose_en: 'Brings Lascaux Cave Paintings (Anonymous Upper Palaeolithic painters (photo: JoJan), 约前 17000) into the Europe
+  sequence as a mineral pigment on rock reference point for the traces theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件岩壁矿物颜料样本，年代著录为约前 17000，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《拉斯科洞窟壁画》（旧石器时代无名画师（摄影：JoJan），约前 17000）在欧洲序列中占一个岩壁矿物颜料的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

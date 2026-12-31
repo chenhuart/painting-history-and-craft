@@ -85,14 +85,11 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫卧儿人骑着马，带着猎鹰去狩猎。狩猎队伍会骑马进入野外，驱赶猎物。
-description_en: 'A page from a Mughal miniature painting, circa 1558–60: Falcon Hunt in Landscape (obverse), two sides of
-  the same paper - a falcon hunt on the obverse and Chagatai Turkic calligraphy on the reverse. Recorded and signed by Abdul
-  Samad, now in the collection of the Cleveland Museum of Art. It has been donated to the collection by many collectors and
-  is open under CC0; the full page is 35.7×24.3 cm, the center of the painting is 21.5×13 cm, and the border was repainted
-  in the 1700s.
-
-  Chagatai Turkic was the poetic language of Central Asia and the Mughal court between the 15th and 16th centuries. I'
+description_zh: 《风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约》由Abd al-Samad作于c. 1558–60; borders added probably 1700s，南亚，蛋彩，文字题材。它被放进万物主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Hunting with falcons in a landscape; verso: Calligraphy of Chaghatai Turkish poems in praise of wine, Sultan
+  Muhammad Nur (Persian, c. 1472–1536) and Mirza Muhammad (probably Persi (Abd al-Samad, c. 1558–60; borders added probably
+  1700s) comes from South Asia and is made in tempera. It belongs to the text theme under all things; read with other entries
+  for differences in composition, light and material.'
 note: '一幅约 1558–60 年的莫卧儿细密画画页：与《风景中的猎鹰狩猎（正面）》为同一张纸的两面——正面是猎鹰狩猎图，背面是察合台突厥语书法。记录署名阿卜杜勒·萨马德，现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；整页
   35.7×24.3 厘米，画心 21.5×13 厘米，边框约 1700 年代补绘。
 
@@ -159,20 +156,24 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约》（Abd al-Samad，c. 1558–60; borders added probably 1700s）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Hunting with falcons in a landscape; verso: Calligraphy of Chaghatai T (Abd al-Samad, c. 1558–60; borders added
-  probably 1700s) adds a Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and
-  visual conventions.'
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1558–60; borders added probably
-  1700s, for comparison with related works across periods.
+why_here_zh: 选入《风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约》，是为了给南亚序列的文字题材补一件蛋彩（Abd al-Samad，c. 1558–60; borders added probably 1700s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'In the South Asia sequence, Hunting with falcons in a landscape; verso: Calligraphy of Chaghatai Turkish poems
+  in praise of wine, Sultan Muhammad Nur (Persian, c. 1472–1536) and Mirza Muhammad (probably Persi (Abd al-Samad, c. 1558–60;
+  borders added probably 1700s) is used as a tempera sample of the text theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in painting tradition visible.'
+purpose_en: 'Adds Hunting with falcons in a landscape; verso: Calligraphy of Chaghatai Turkish poems in praise of wine, Sultan
+  Muhammad Nur (Persian, c. 1472–1536) and Mirza Muhammad (probably Persi (Abd al-Samad, c. 1558–60; borders added probably
+  1700s) to the South Asia sequence as a tempera sample for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1558–60; borders added probably 1700s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看南亚蛋彩在这一时期的样子，可以把《风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约》（Abd al-Samad，c. 1558–60; borders added probably 1700s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约，蛋彩，c. 1558–60; borders added probably 1700s](https://pre19century.chenhua.net/paintings/1550s/hunting-with-falcons-in-a-landscape-verso-calligraphy-of-chagh-1553-c18f444c.jpg)

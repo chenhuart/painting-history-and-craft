@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 王原祁是康熙皇帝（1662–1722年在位）朝廷的官员，出生于一个艺术世家。
-description_en: 'A 1707 Chinese landscape painting on paper: "Landscape after Ni Zan", with a center of 80.6 x 43.8 cm. The
-  record is signed by Wang Yuanqi - the source station records: He was born into a family of artists and was an official in
-  the court of Emperor Kangxi (reigned 1662–1722); this scroll is now in the collection of the Cleveland Museum of Art, acquired
-  through the John L. Severance Fund, and is open to CC0.
-
-  Ni Zan was one of the four masters of the Yuan Dynasty. He was famous for his simple scenes of "one river and two banks"
-  and his dry brush strokes. He was a model of landscape that was hig'
+description_zh: 作为中国的一件纸本设色，《仿倪瓒山水图》（王原祁，1707）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纸本设色的材质怎样改变观看的节奏。
+description_en: Wang Yuanqi's Landscape after Ni Zan (1707) renders the faces theme in ink and colour on paper, within the
+  human world line of China. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 note: '一幅1707年的中国纸本设色山水：《仿倪瓒山水图》，画心80.6×43.8厘米。记录署名王原祁——源站著录：他出生于艺术世家，是康熙皇帝（1662–1722年在位）朝廷的官员；此轴现藏克利夫兰艺术博物馆，以 John L. Severance
   基金入藏，CC0 开放。
 
@@ -148,19 +143,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿倪瓒山水图》（王原祁，1707）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Landscape after Ni Zan (Wang Yuanqi, 1707) adds a Hanging scroll; ink and light  sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and light color on paper sample to the 中国 sequence, dated 1707, for comparison with
-  related works across periods.
+why_here_zh: 在中国序列里，《仿倪瓒山水图》（王原祁，1707）是纸本设色与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the China sequence, Landscape after Ni Zan (Wang Yuanqi, 1707) serves as an example of ink and colour on paper
+  and faces imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and
+  changed over time.
+purpose_en: Landscape after Ni Zan (Wang Yuanqi, 1707) takes an ink and colour on paper spot in the China sequence, linking
+  works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1707，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《仿倪瓒山水图》（1707）放在中国人间主题下，作为纸本设色样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿倪瓒山水图，纸本设色，1707](https://pre19century.chenhua.net/paintings/1700s/landscape-after-ni-zan-1707-00174308.jpg)

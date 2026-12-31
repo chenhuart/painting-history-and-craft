@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 七天后，年轻的王子结束了沉默的誓言，终于能够开口说话，为自己辩护，驳斥女仆对他殴打的诬告。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 11 x 10.1 cm, full page 20.3 x
-  14 cm. Record signed by Suraju, one of the painters of the album "The Parrot Story"; now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: After seven days, the young prince ended his vow of silence and was finally able to speak and defend himself
-  against the false accusations of beatings made by his maid. This page depicts a prince telling his father, the king, about
-  his experiences: the positional relationship between telling an'
+description_zh: 《年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜》（Suraju，c. 1560）收在人间主题之下，南亚，蛋彩，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: 'The young prince recounts his experiences to his father, the king, from a Tuti-nama (Tales of a Parrot):
+  Eighth Night, made by Suraju in c. 1560, is from South Asia, in tempera, on the faces theme. It sits within the human world
+  and the South Asia sequence, to be read beside works of the same region and of other periods; details follow the source
+  page.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 11×10.1 厘米，整页 20.3×14 厘米。记录署名 Suraju——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
   捐赠入藏，以 CC0 开放。
 
@@ -147,19 +144,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜》（Suraju，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The young prince recounts his experiences to his father, the king, fro (Suraju, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 南亚序列收下《年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜》（Suraju，c. 1560），看的是它以蛋彩处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'The young prince recounts his experiences to his father, the king, from a Tuti-nama (Tales of a Parrot): Eighth
+  Night (Suraju, c. 1560) joins the South Asia sequence because it pairs tempera with the faces theme: it can be read against
+  entries from other periods and other regions alike.'
+purpose_en: 'In the South Asia sequence, The young prince recounts his experiences to his father, the king, from a Tuti-nama
+  (Tales of a Parrot): Eighth Night (Suraju, c. 1560) serves as a tempera example of faces imagery.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜》——南亚序列中的蛋彩条目（c. 1560），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-young-prince-recounts-his-experiences-to-his-father-the-ki-1555-eb215099.jpg)

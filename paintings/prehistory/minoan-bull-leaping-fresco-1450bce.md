@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 克里特克诺索斯王宫米诺斯跳牛壁画，约前 1600—前 1450 年。
-description_en: 'The Bull Leaping mural in the Palace of Knossos was painted around 1600 to 1450 BC and is the most famous
-  image in Minoan painting. In the center of the picture, a bull''s forward momentum is pulled into a nearly horizontal posture.
-  An acrobat somersaults on the back of the bull, and figures on both sides reach out to respond.
-
-  Minoan painters paid attention to curves, rhythm and the elasticity of the body: the waist of the figure was tightened,
-  the limbs were elongated, the eyes and nostrils of the bull were exaggerated, and the whole movement was like an intercepted
-  continuous movement. The pi'
+description_zh: 《克诺索斯跳牛壁画》（米诺斯无名画师（摄影：Jebulon），约前 1600—前 1450）以湿壁画完成，属于欧洲的信仰题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Bull-leaping Fresco, Knossos (Anonymous Minoan painter (photo: Jebulon), 约前 1600—前 1450) is a work from Europe
+  in fresco on the faith theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.'
 note: '克诺索斯王宫的跳牛壁画约作于公元前 1600 至前 1450 年，是米诺斯绘画最著名的图像。画面中央一头公牛向前的冲势被拉成近乎水平的姿态，一名杂技演员在牛背上空翻，两侧人物伸手接应。
 
 
@@ -100,18 +96,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《克诺索斯跳牛壁画》（米诺斯无名画师（摄影：Jebulon），约前 1600—前 1450）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Bull-leaping Fresco, Knossos (Anonymous Minoan painter (photo: Je, 约前 1600—前 1450) adds a Fresco sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Fresco sample to the 欧洲 sequence, dated 约前 1600—前 1450, for comparison with related works across periods.
+why_here_zh: 《克诺索斯跳牛壁画》（米诺斯无名画师（摄影：Jebulon），约前 1600—前 1450）进入欧洲序列，补的是湿壁画与信仰题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'The Europe sequence keeps Bull-leaping Fresco, Knossos (Anonymous Minoan painter (photo: Jebulon), 约前 1600—前
+  1450) for its fresco handling of the faith theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.'
+purpose_en: 'Bull-leaping Fresco, Knossos (Anonymous Minoan painter (photo: Jebulon), 约前 1600—前 1450) is added to the Europe
+  sequence for its fresco treatment of the faith theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约前 1600—前 1450，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《克诺索斯跳牛壁画》（米诺斯无名画师（摄影：Jebulon），约前 1600—前 1450）补入欧洲序列，用来观察湿壁画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

@@ -149,6 +149,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 2013-04-01 14:11:36（年 2013），与记录年份 -7300 不一致，待核。
 ---
 
 ## 中文

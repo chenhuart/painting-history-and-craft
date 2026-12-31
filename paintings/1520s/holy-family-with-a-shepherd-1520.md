@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这幅圣家像中，若瑟和玛利亚俯身欣赏圣婴，一位牧羊人倚在拐杖上注视着他们。
-description_en: 'An oil painting from around the early 1520s: The Holy Family and the Shepherds. Unmounted, 38.7 × 32 cm.
-  Signed to the Ferrara painter Battista Dossi. Now in the collection of the Cleveland Museum of Art, through the Delia E.
-  Holden and L. E. Holden Fund, open to CC0.
-
-  The source notes record the scene: Joseph and Mary bent over to admire the Holy Child, while a shepherd leaned on his crutch
-  and watched them. The Holy Family portrait with "shepherds present" connects the sacred event to human life: the shepherds
-  were the first to hear the news when Jesus was born, and their presence in the pain'
+description_zh: 《圣家与牧羊人》（Battista Dossi，early 1520s）是一件欧洲油画作品，题材为信仰。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Holy Family with a Shepherd (Battista Dossi, early 1520s) comes from Europe and is made in oil painting. It
+  belongs to the faith theme under faith; read with other entries for differences in composition, light and material.
 note: '一幅约 1520 年代早期的油画：《圣家与牧羊人》。未装裱 38.7×32 厘米，记录署名费拉腊画家巴蒂斯塔·多西（Battista Dossi），现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden
   基金入藏，CC0 开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣家与牧羊人》（Battista Dossi，early 1520s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Holy Family with a Shepherd (Battista Dossi, early 1520s) adds a oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated early 1520s, for comparison with related works across periods.
+why_here_zh: 在欧洲的信仰题材条目之间，《圣家与牧羊人》（Battista Dossi，early 1520s）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Europe sequence keeps Holy Family with a Shepherd (Battista Dossi, early 1520s) for its oil painting handling
+  of the faith theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Holy Family with a Shepherd (Battista Dossi, early 1520s) fills an oil painting place in the Europe sequence,
+  allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为early 1520s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《圣家与牧羊人》（early 1520s）放在欧洲信仰主题下，作为油画样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣家与牧羊人，油画，early 1520s](https://pre19century.chenhua.net/paintings/1520s/holy-family-with-a-shepherd-1520-131aa1ce.jpg)

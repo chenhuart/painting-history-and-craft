@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这个大胆的陈设摆放在一个简单的石台上，包括一个木盒、一个深色玻璃瓶、一些核桃、一个精美的威尼斯玻璃杯和几块名为“tur”的糖果。
-description_en: 'An early Baroque oil painting still life: "Still Life with Candy", the center of the painting is 58 x 97
-  centimeters, and after being framed, it is 83 x 1,22 centimeters. Record signed Juan van der Hamen y Léon, dated 1622, now
-  in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, open under CC0.
-
-  The source description lists the furnishings item by item: a wooden box, a dark glass bottle, some walnuts, an exquisite
-  Venetian glass, and several pieces of candy called "tur", all placed on a simple stone platform. Hamen was a still life
-  painter at the Habsb'
+description_zh: Juan van der Hamen y Léon的《静物与糖果》（1622）以油画呈现装饰题材，属于欧洲的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: An oil painting work from Europe, Still Life with Sweets (Juan van der Hamen y Léon, 1622) presents the ornament
+  theme under all things. Find where the eye settles first, then see how the oil painting surface changes the pace of looking.
 note: '一幅巴洛克早期的油画静物：《静物与糖果》，画心五八×九七厘米，装框后八三×一二二厘米。记录署名 Juan van der Hamen y Léon（胡安·德·哈门），年代标为 1622 年，现藏克利夫兰艺术博物馆，经 John L.
   Severance 基金购置，以 CC0 开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《静物与糖果》（Juan van der Hamen y Léon，1622）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Still Life with Sweets (Juan van der Hamen y Léon, 1622) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1622, for comparison with related works across periods.
+why_here_zh: 欧洲序列收下《静物与糖果》（Juan van der Hamen y Léon，1622），看的是它以油画处理装饰题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Still Life with Sweets (Juan van der Hamen y Léon, 1622) joins the Europe sequence because it pairs oil painting
+  with the ornament theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Still Life with Sweets (Juan van der Hamen y Léon, 1622) joins the Europe sequence as an oil painting point of
+  reference on the ornament theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1622，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《静物与糖果》（Juan van der Hamen y Léon，1622）补入欧洲序列，用来观察油画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![静物与糖果，油画，1622](https://pre19century.chenhua.net/paintings/1620s/still-life-with-sweets-1622-af5d4eea.jpg)

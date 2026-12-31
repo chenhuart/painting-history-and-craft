@@ -56,16 +56,9 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫迪利亚尼约 1917–1918 年的油画，65 × 48.3 厘米。长颈、杏仁眼、没有瞳孔；脸被拉成一条竖线，背景是暖褐与赭石。
-description_en: 'Long neck, almond-shaped eyes, no pupils. Modigliani stretched his face into a vertical line, as if he were
-  carving a piece of wood; his eyes were empty, but more like looking at you.
-
-  Modigliani oil on canvas, circa 1917-1918, 65 × 48.3 cm (centre), entitled Portrait of a Woman, Cleveland Museum of Art,
-  open under CC0. Long neck, almond-shaped eyes, no pupils; face drawn into a vertical line, against a background of warm
-  brown and ocher.
-
-  Modigliani''s portraits have a fixed grammar: oval faces, almond-shaped eyes, no pupils, and elongated necks. This elongation
-  is not a deformity, but his redes'
+description_zh: 《女子肖像》（阿梅代奥·莫迪利亚尼，c. 1917–18）以油画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: An oil painting work from Europe, Portrait of a Woman (Amedeo Modigliani, c. 1917–18) presents the faces theme
+  under the human world. Find where the eye settles first, then see how the oil painting surface changes the pace of looking.
 evidence:
   claim: 约 1917–1918，Portrait of a Woman，阿梅代奥·莫迪利亚尼，克利夫兰艺术博物馆；馆藏开放数据著录。
   basis: 馆藏开放数据（题名、年代、材质、尺寸、馆藏编号）
@@ -115,10 +108,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《女子肖像》（阿梅代奥·莫迪利亚尼，c. 1917–18）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Portrait of a Woman (Amedeo Modigliani, c. 1917–18) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated c. 1917–18, for comparison with related works across periods.
+why_here_zh: 在欧洲的面孔题材条目之间，《女子肖像》（阿梅代奥·莫迪利亚尼，c. 1917–18）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, Portrait of a Woman (Amedeo Modigliani, c. 1917–18) is used as an oil painting sample
+  of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Portrait of a Woman (Amedeo Modigliani, c. 1917–18) joins the Europe sequence as an oil painting point of reference
+  on the faces theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -130,10 +125,12 @@ image_bytes: 91967
 image_original_sha256: 312ee0f8f267fc8e123d0b5515207c4d352ee446ca10b8a6c42f4f819e2ca9e2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1917–18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《女子肖像》（阿梅代奥·莫迪利亚尼，c. 1917–18）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 长颈、杏仁眼、没有瞳孔。莫迪利亚尼把脸拉成一条竖线，像在雕刻一块木头；眼睛空着，反而更像在看你。

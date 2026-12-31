@@ -80,15 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with colors on paper from around 1490: a scene of "Thousands of Areas of Clouds and Rocks" from
-  "Twelve Scenes of Gusu Terrace". The center of the painting is 30.8 × 42.2 cm (with frame 36.5 × 49.9 cm), signed by Shen
-  Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open to
-  CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. "Thousands of hectares" refers
-  to the vastness of water or fields, while "yunyan" refers to the mountains of Yunyan Temple and Huqiu. This opening takes
-  th'
+description_zh: 《姑苏台十二景·云岩千顷》（沈周，after 1490）为中国的纸本设色作品，题材属馆藏，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou, made by Shen Zhou in after 1490, is
+  from China, in ink and colour on paper, on the museum collections theme. It sits within all things and the China sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
 note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「云岩千顷」一景。画心 30.8×42.2 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，CC0
   开放。
 
@@ -150,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏台十二景·云岩千顷》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf;
-  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 选入《姑苏台十二景·云岩千顷》，是为了给中国序列的馆藏题材补一件纸本设色（沈周，after 1490）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) to the
+  China sequence has to do with ink and colour on paper and museum collections: it gives this thread one more comparable work
+  and gives transregional comparison a foothold.'
+purpose_en: Adds Shen Zhou's The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou (after 1490) to the China
+  sequence as a further ink and colour on paper sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 沈周的《姑苏台十二景·云岩千顷》（after 1490）为中国序列补上一件纸本设色，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏台十二景·云岩千顷，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-thousand-acres-of-clouds-from-twelve-views-of-tiger-hill-s-1491-c1257a8b.jpg)

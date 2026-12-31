@@ -56,8 +56,7 @@ image_repo: pre19century
 image_original_sha256: 567938942c30060c18d309d6380c6282b364ae11332e40396d65573543d4f67f
 image_processing: long-edge-1600-q82
 image_alt_zh: 《圣雅雷德在梅斯克尔王前歌唱》（埃塞俄比亚佚名画师，约15世纪（描绘6世纪传统））
-image_alt_en: Saint Yared Sings before Emperor Gebre Meskel (Unknown Ethiopian artist, c. 15th century (6th-century
-  tradition))
+image_alt_en: Saint Yared Sings before Emperor Gebre Meskel (Unknown Ethiopian artist, c. 15th century (6th-century tradition))
 image_credit: 维基共享资源，Public domain；原作：埃塞俄比亚佚名画师；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Unknown Ethiopian artist; file page checked 2026-12-29'
 year_basis: public_record
@@ -66,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Yared sings before Meskel.jpg；Public domain；数字复制件。
 description_zh: 画面表现埃塞俄比亚圣乐传统中的圣雅雷德（Yared，6世纪）在皇帝梅斯克尔（Gebre Meskel）面前歌唱的场景：雅雷德站立或端坐于画面一侧，手持或伴随“马拉卡特”（malakat，一种管乐器）的演奏姿态，皇帝与随从位于另一侧，人物以深轮廓线、平涂色块和正面性姿态组织，具有埃塞俄比亚传统圣像的图式。
-description_en: The image depicts Saint Yared, the sixth-century Ethiopian sacred musician, singing before Emperor
-  Gebre Meskel, shown with the malakat trumpet; figures are arranged in frontal planar profiles with dark outlines
-  and flat colour typical of Ethiopian devotional painting.
+description_en: The image depicts Saint Yared, the sixth-century Ethiopian sacred musician, singing before Emperor Gebre Meskel,
+  shown with the malakat trumpet; figures are arranged in frontal planar profiles with dark outlines and flat colour typical
+  of Ethiopian devotional painting.
 note: '画面表现埃塞俄比亚圣乐传统中的圣雅雷德（Yared，6世纪）在皇帝梅斯克尔（Gebre Meskel）面前歌唱的场景：雅雷德站立或端坐于画面一侧，手持或伴随“马拉卡特”（malakat，一种管乐器）的演奏姿态，皇帝与随从位于另一侧，人物以深轮廓线、平涂色块和正面性姿态组织，具有埃塞俄比亚传统圣像的图式。
 
 
@@ -80,12 +79,11 @@ note: '画面表现埃塞俄比亚圣乐传统中的圣雅雷德（Yared，6世�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入埃塞俄比亚圣乐与王庭场景，补足宗教图像中音乐、礼仪与王权交织的题材。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入埃塞俄比亚圣乐与王庭场景，补足宗教图像中音乐、礼仪与王权交织的题材。
-purpose_en: Adds a rare Ethiopian image of sacred music, liturgy and royal court, expanding religious painting's
-  musical and ceremonial themes.
+purpose_en: Adds a rare Ethiopian image of sacred music, liturgy and royal court, expanding religious painting's musical and
+  ceremonial themes.
 why_here_zh: 站内宗教图像多为圣母子、圣徒与手抄本装饰，缺少以音乐和礼仪表演者为中心的场面；雅雷德图像把圣乐传统、王庭关系与马拉卡特乐器带入非洲宗教视觉史，也提醒读者注意扫描来源与年代不确定性。
-why_here_en: Religious images in the archive emphasised the Virgin, saints and manuscript ornament rather than musical
-  performance; Yared brings sacred chant, court ceremony and the malakat instrument into African religious visual
-  history.
+why_here_en: Religious images in the archive emphasised the Virgin, saints and manuscript ornament rather than musical performance;
+  Yared brings sacred chant, court ceremony and the malakat instrument into African religious visual history.
 story_routes:
 - faith-visualized
 - myth-epic-fable
@@ -129,16 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: scan from a book
-  description: The image depicts Saint Yared, the sixth-century Ethiopian sacred musician, singing before Emperor
-    Gebre Meskel, shown with the malakat trumpet; figures are arranged in frontal planar profiles with dark outlines
-    and flat colour typical of Ethiopian devotional painting.
+  description: The image depicts Saint Yared, the sixth-century Ethiopian sacred musician, singing before Emperor Gebre Meskel,
+    shown with the malakat trumpet; figures are arranged in frontal planar profiles with dark outlines and flat colour typical
+    of Ethiopian devotional painting.
   date_original: c. 15th century (6th-century tradition)
   source_ref: File:Yared sings before Meskel.jpg
   file_or_record: File:Yared sings before Meskel.jpg
 evidence:
-  claim: 'Saint Yared Sings before Emperor Gebre Meskel (c. 15th century (6th-century tradition)), Unknown Ethiopian
-    artist; As recorded in source publication (see source page); source: Wikimedia Commons file page and license
-    metadata.'
+  claim: 'Saint Yared Sings before Emperor Gebre Meskel (c. 15th century (6th-century tradition)), Unknown Ethiopian artist;
+    As recorded in source publication (see source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Yared sings before Meskel.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Yared_sings_before_Meskel.jpg
@@ -154,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1450 属估计/占位，待核。
 ---
 
 ## 中文

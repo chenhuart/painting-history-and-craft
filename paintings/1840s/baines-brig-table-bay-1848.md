@@ -65,10 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Brig in Table Bay with Table Mountain panorama.1848.jpg；Public domain；数字复制件。
 description_zh: 贝恩斯1848年从魔鬼峰一带眺望桌湾：前景岩石与低坡把视线引向湾内停泊的双桅帆船，中景是密集的桅杆与建筑，桌山及其十二使徒峰横贯远景。画家以薄涂油彩和细密笔触记录山体轮廓、云影与港口船只，兼具地形图式的准确与风景画的空气层次。
-description_en: 'Painted in 1848 from the slopes near Devil''s Peak, Baines''s view looks across Table Bay toward
-  the Twelve Apostles: a brig rides at anchor below, masts and buildings cluster along the shore, and Table Mountain
-  forms the long backdrop. Thin oil glazes and fine drawing give the scene both topographical precision and atmospheric
-  depth.'
+description_en: 'Painted in 1848 from the slopes near Devil''s Peak, Baines''s view looks across Table Bay toward the Twelve
+  Apostles: a brig rides at anchor below, masts and buildings cluster along the shore, and Table Mountain forms the long backdrop.
+  Thin oil glazes and fine drawing give the scene both topographical precision and atmospheric depth.'
 note: '贝恩斯1848年从魔鬼峰一带眺望桌湾：前景岩石与低坡把视线引向湾内停泊的双桅帆船，中景是密集的桅杆与建筑，桌山及其十二使徒峰横贯远景。画家以薄涂油彩和细密笔触记录山体轮廓、云影与港口船只，兼具地形图式的准确与风景画的空气层次。
 
 
@@ -83,8 +82,8 @@ purpose_zh: 补入贝恩斯1840年代开普敦港口全景的早期样本，为�
 purpose_en: Adds an early Baines panorama of Cape Town's harbour to anchor South African colonial marine and topographical
   landscape painting.
 why_here_zh: 此前站内南非绘画只有桌湾与牛车等少数条目，缺少同时展开港口航运、城镇与桌山全景的锚点；这件1848年纸本油画既能与同区风景画对读，也补上开普殖民地作为印度洋—大西洋航线节点的视觉证据。
-why_here_en: South African painting in the archive had few views tying harbour shipping, town and Table Mountain
-  together; this 1848 work provides an anchor for the Cape as an Atlantic-Indian Ocean crossroads.
+why_here_en: South African painting in the archive had few views tying harbour shipping, town and Table Mountain together;
+  this 1848 work provides an anchor for the Cape as an Atlantic-Indian Ocean crossroads.
 story_routes:
 - sky-sea-mountain-sublime
 - landscape-empire-survey
@@ -129,16 +128,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.straussart.co.za/auctions/lot/7-nov-2022/354
-  description: 'Painted in 1848 from the slopes near Devil''s Peak, Baines''s view looks across Table Bay toward
-    the Twelve Apostles: a brig rides at anchor below, masts and buildings cluster along the shore, and Table Mountain
-    forms the long backdrop. Thin oil glazes and fine drawing give the scene both topographical precision and atmospheric
-    depth.'
+  description: 'Painted in 1848 from the slopes near Devil''s Peak, Baines''s view looks across Table Bay toward the Twelve
+    Apostles: a brig rides at anchor below, masts and buildings cluster along the shore, and Table Mountain forms the long
+    backdrop. Thin oil glazes and fine drawing give the scene both topographical precision and atmospheric depth.'
   date_original: '1848'
   source_ref: File:Brig in Table Bay with Table Mountain panorama.1848.jpg
   file_or_record: File:Brig in Table Bay with Table Mountain panorama.1848.jpg
 evidence:
-  claim: 'Brig in Table Bay with Table Mountain Panorama (1848), Thomas Baines; Private collection (2022 auction
-    record, see source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Brig in Table Bay with Table Mountain Panorama (1848), Thomas Baines; Private collection (2022 auction record, see
+    source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Brig in Table Bay with Table Mountain panorama.1848.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Brig_in_Table_Bay_with_Table_Mountain_panorama.1848.jpg
@@ -154,6 +152,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1848 一致。
 ---
 
 ## 中文

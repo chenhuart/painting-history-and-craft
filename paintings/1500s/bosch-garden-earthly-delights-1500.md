@@ -94,16 +94,13 @@ note: '一幅约 1490–1510 年的木板油画三联：《人间乐园》，中
 
 
   看这幅画要分段：先在中幅数一遍那些不合常理的组合——人与动物、果实与刑具彼此嫁接；再看左右两幅的光线：左幅晨光初启，右幅彻夜燃烧，中幅正处于两者之间。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《人间乐园》，作者或署名为希罗尼穆斯·博斯，年代著录为约1490–1510。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A triptych of oil on wood panels: The Garden of Earthly Delights, circa 1490–1510, center panel 205.5 x 384.9
-  cm – a continuous frame nearly four meters long. Record signed Hieronymus Bosch, Prado Museum, Madrid, public domain.
-
-  The triptych is divided into three sections: left, middle and right: the left panel is the Garden of Eden, where God brought
-  Eve to Adam; the middle panel is the paradise on earth - pools, birds, beasts and strange people play in it, strange flowers
-  and fruits and monsters are everywhere; the right panel is Hell, where music and musical instruments are turned into instr'
-why_here_zh: 《人间乐园》（希罗尼穆斯·博斯，约1490–1510）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Garden of Earthly Delights (希罗尼穆斯·博斯, 约1490–1510) adds a 油画 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《人间乐园》（希罗尼穆斯·博斯，约1490–1510）是欧洲的一件油画作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Garden of Earthly Delights (the maker, 约1490–1510) comes from Europe and is made in oil painting. It belongs
+  to the disasters theme under human affairs; read with other entries for differences in composition, light and material.
+why_here_zh: 给欧洲序列添上《人间乐园》（希罗尼穆斯·博斯，约1490–1510），理由与油画和灾变有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, The Garden of Earthly Delights (the maker, 约1490–1510) serves as an example of oil painting
+  and disasters imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on
+  and changed over time.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -125,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1490–1510, for comparison with related works across periods.
+purpose_en: The Garden of Earthly Delights (the maker, 约1490–1510) is added to the Europe sequence for its oil painting treatment
+  of the disasters theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1490–1510，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《人间乐园》（希罗尼穆斯·博斯，约1490–1510）补入欧洲序列，用来观察油画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《人间乐园》](https://pre19century.chenhua.net/paintings/1500s/bosch-garden-earthly-delights-1500-2d73f937.jpg)

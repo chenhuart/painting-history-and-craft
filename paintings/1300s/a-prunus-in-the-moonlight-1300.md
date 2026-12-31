@@ -80,12 +80,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 梅花在南方温暖的气候中盛开，直到六朝时期（公元220–589年），这一主题才开始受到南方艺术家的青睐。
-description_en: 'A vertical scroll of ink on silk painted around the 14th century: "Plum Blossoms under the Moonlight" - plum
-  blossom branches on a moonlit night, ink painted horizontally. The center of the painting is 164.6 × 94.6 cm, and the entire
-  shaft end is 260.6 × 126.3 cm. The record is signed by Wang Mian - a painter and poet in the Yuan Dynasty who was famous
-  for his plum blossoms. He lived in seclusion and took pride in his plum blossoms. He was known as "Wang Mian Plum Blossom"
-  in the world. Currently in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund,'
+description_zh: 《月光下的梅花》（王冕，1300s）出自王冕之手，中国，绢本水墨。它属于馆藏题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An ink on silk work from China, A Prunus in the Moonlight (Wang Mian, 1300s) presents the museum collections
+  theme under all things. Find where the eye settles first, then see how the ink on silk surface changes the pace of looking.
 note: '一幅约作于十四世纪的绢本水墨立轴：《月光下的梅花》——月夜梅枝，墨色横斜。画心164.6×94.6厘米，连同轴端整体260.6×126.3厘米。记录署名王冕——元代以墨梅著称的画家诗人，隐居不仕、以梅自况，世称「王冕梅花」。现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
@@ -149,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《月光下的梅花》（王冕，1300s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: A Prunus in the Moonlight (Wang Mian, 1300s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 1300s, for comparison with related works across
-  periods.
+why_here_zh: 《月光下的梅花》（王冕，1300s）在中国序列中的位置由两点决定：绢本水墨的媒材身份，以及馆藏题材上的可比性；与跨地区作品并置，可见绘画传统的流变。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: A Prunus in the Moonlight was chosen to give the China sequence an ink on silk work on the museum collections
+  theme (Wang Mian, 1300s); it reads well against entries from the same region and from other periods.
+purpose_en: Within the China sequence, A Prunus in the Moonlight (Wang Mian, 1300s) provides an ink on silk point of comparison
+  on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的绢本水墨一栏里添上《月光下的梅花》（王冕，1300s），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![月光下的梅花，绢本水墨，1300s](https://pre19century.chenhua.net/paintings/1300s/a-prunus-in-the-moonlight-1300-eed20e15.jpg)

@@ -98,17 +98,12 @@ note: '一幅约1793年的彩色木版画：《三位美人》，三位仕女并
 
 
   看这幅版画先比较三人的脸：歌麿画美人不画「全」脸，常取半侧与低眉，眼神低垂得像在想心事；再数衣纹的墨线——三线两线各有长短，美人绘的功夫全在线条的呼吸里。'
-description_zh: 本页是一件收录于东亚图像序列的版画文献《三位美人》，作者或署名为喜多川歌麿，年代著录为约1793。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color woodblock print from about 1793: "Three Beauties", a work of the same title that juxtaposes three
-  ladies. The record is signed by Kitagawa Utamaro - an ukiyo-e artist in the late Edo period and a master of bijin-e - there
-  are many prints and are collected by many museums. The painting is 38×25 cm and is in the public domain.
-
-  Utamaro''s beauties include both narrow and long pillar-e style paintings, as well as single large paintings, and often
-  appear in groups of ladies; "Three Beauties" is a typical example of the latter - the juxtaposition of the ladies echoes
-  each other in posture and'
-why_here_zh: 《三位美人》（喜多川歌麿，约1793）为东亚序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Three Beauties of the Present Day (喜多川歌麿, 约1793) adds a 版画 sample to the 东亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《三位美人》（喜多川歌麿，约1793）以版画完成，属于东亚的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A print work from East Asia, Three Beauties of the Present Day (the maker, 约1793) presents the faces theme
+  under the human world. Find where the eye settles first, then see how the print surface changes the pace of looking.
+why_here_zh: 《三位美人》（喜多川歌麿，约1793）之所以在东亚序列里，是因为它把面孔题材做成了版画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Three Beauties of the Present Day (the maker, 约1793) joins the East Asia sequence because it pairs print with
+  the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -130,15 +125,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 版画 sample to the 东亚 sequence, dated 约1793, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, Three Beauties of the Present Day (the maker, 约1793) serves as a print example of faces
+  imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件版画样本，年代著录为约1793，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《三位美人》（喜多川歌麿，约1793）补入东亚序列，用来观察版画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《三位美人》](https://pre19century.chenhua.net/paintings/1790s/utamaro-three-beauties-1793-8238d0c4.jpg)

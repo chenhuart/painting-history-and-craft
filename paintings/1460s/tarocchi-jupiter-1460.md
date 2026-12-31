@@ -112,19 +112,14 @@ note: '朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围�
   看这枚牌先看图像里的权威符号：朱庇特的权杖、鹰或公牛（他的象征动物）。铜版画的观看方式与细密画不同：线条的密度决定明暗，先看线条的走向，再看黑白的节奏。
 
   补充：牌面以铜版排线刻出行星与神祇，双彩虹的弧线是画面最显眼的几何结构；观看时先找朱庇特的权杖，再看鹰与孩童的上下关系。'
-description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《朱庇特（木星），天球系列第46号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Jupiter wears a crown and sits on a double rainbow, with eagles and children arranged above and below; the
-  lying soldiers in the surrounding landscape remind us of the fate under the planet.
-
-  In the "Space" clue of "Landscape and Nature", Jupiter sits in a double rainbow and almond-shaped halo, and power, sky and
-  death are all in one picture.
-
-  A pre-1467 etching: Jupiter, Celestial Sphere Series No. 46. Record signed Master of the E Series Talocchi, now in the collection
-  of the Cleveland Museum of Art, acquired through the Dudley P. Allen Fund, open under CC0, dimensions listed according to
-  the'
-why_here_zh: 《朱庇特（木星），天球系列第46号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the E-Series Tarocchi, before
-  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 《朱庇特（木星），天球系列第46号》（E 系列塔罗奇大师，before 1467）收在天地主题之下，欧洲，铜版画，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的铜版画处理。
+description_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the E-Series Tarocchi,
+  before 1467) — copperplate engraving from Europe, distance theme, listed under the cosmos. Composition, light and material
+  can all serve as entry points for comparison with other works in the sequence.'
+why_here_zh: 《朱庇特（木星），天球系列第46号》归入欧洲序列，着眼点在铜版画与远方两个面向：before 1467的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。
+why_here_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) was chosen to give the Europe sequence
+  a copperplate engraving work on the distance theme (Master of the E-Series Tarocchi, before 1467); it reads well against
+  entries from the same region and from other periods.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -146,15 +141,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+purpose_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) (Master of the E-Series Tarocchi, before
+  1467) fills a copperplate engraving place in the Europe sequence, allowing comparison of composition and materials.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的铜版画一栏里添上《朱庇特（木星），天球系列第46号》（E 系列塔罗奇大师，before 1467），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围地景躺倒的士兵提示行星之下的命运。
 

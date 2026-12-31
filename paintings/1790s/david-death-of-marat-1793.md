@@ -94,17 +94,12 @@ note: '一幅1793年的油画：马拉之死——法国革命家让-保尔·马
 
 
   临这幅画先看那条垂下的手臂：笔从指间滑落、手稿摊在箱沿——死者被画成静止的，凶手留下的字条却是活的；一静一动之间，整幅画的叙事就立住了。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《马拉之死》，作者或署名为雅克-路易·大卫，年代著录为1793。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from 1793: The Death of Marat - After the French revolutionary Jean-Paul Marat was stabbed
-  in the bathtub, he bowed his head in the bathtub and held a manuscript. The assassin''s correspondence was left on the case.
-  Recorded as signed by Jacques-Louis David - the leader of neoclassicism and Marat''s close friend - the work was painted
-  the day after Marat was assassinated in 1793. It is now in the Royal Museum of Belgium in Brussels. The painting is 165
-  x 128 cm and is in the public domain.
-
-  Marat, a core figure of the Jacobins, was assassinated in a bathtub by Gilli Corday on July'
-why_here_zh: 《马拉之死》（雅克-路易·大卫，1793）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Death of Marat (雅克-路易·大卫, 1793) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《马拉之死》（雅克-路易·大卫，1793）为欧洲的油画作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: the maker's The Death of Marat (1793) renders the war theme in oil painting, within the human affairs line
+  of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在欧洲序列中，《马拉之死》（雅克-路易·大卫，1793）被当作油画与战火题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the Europe sequence, The Death of Marat (the maker, 1793) serves as an example of oil painting and war imagery;
+  set against works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1793, for comparison with related works across periods.
+purpose_en: Adds the maker's The Death of Marat (1793) to the Europe sequence as a further oil painting sample to read alongside
+  related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1793，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《马拉之死》（雅克-路易·大卫，1793），可与战火题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《马拉之死》](https://pre19century.chenhua.net/paintings/1790s/david-death-of-marat-1793-71a5fa31.jpg)

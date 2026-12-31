@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫奈 1906 年的油画，89.9 × 94.1 厘米，芝加哥艺术博物馆藏。画面没有岸、没有地平线，水面填满整张画布；睡莲的叶与花散在上下左右，天光落在水里而不是水面上。
-description_en: 'There is no shore and no horizon. If you look at it for a long time, the water and the sky will change positions:
-  you think you are looking at a pond, but you are actually squatting under the water and looking up.
-
-  Monet''s 1906 oil painting, 89.9 × 94.1 cm, entitled Water Lilies, Art Institute of Chicago, public domain. There is no
-  shore or horizon in the painting, and the water fills the entire canvas; water lily leaves and flowers are scattered up,
-  down, left, and right, and the skylight falls in the water instead of on it.
-
-  This is a member of the water lily pond theme of Monet''s garden at Gi'
+description_zh: 欧洲的天地主题下收有风景题材的油画作品《睡莲》（克劳德·莫奈，1906）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the cosmos comes the oil painting work Water Lilies (Claude Monet, 1906) from Europe, on the landscape
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 evidence:
   claim: 1906，Water Lilies，克劳德·莫奈，芝加哥艺术博物馆；馆藏 API 与共享资源文件页核对。
   basis: 馆藏 API（题名、年代、尺寸、馆藏号）与共享资源文件页（许可、图像）
@@ -114,10 +108,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《睡莲》（克劳德·莫奈，1906）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Water Lilies (Claude Monet, 1906) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1906, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《睡莲》（克劳德·莫奈，1906）是油画与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Water Lilies (Claude Monet, 1906) joins the Europe sequence because it pairs oil painting with the landscape
+  theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Water Lilies (Claude Monet, 1906) fills an oil painting place in the Europe sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +124,12 @@ image_bytes: 666698
 image_original_sha256: 466944d016b5ddb7c9573edb766d38ec14f97884eff8d151a29506d87a3ba4b7
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《睡莲》（克劳德·莫奈，1906），可与风景题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 没有岸，也没有地平线。看久了，水和天会调换位置：你以为自己在看池塘，其实是蹲在水面下方往上看。

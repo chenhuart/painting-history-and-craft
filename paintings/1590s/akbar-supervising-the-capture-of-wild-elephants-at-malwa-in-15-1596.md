@@ -87,14 +87,12 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画出自阿克巴去世前不久创作的一部传记。
-description_en: 'One page of Mughal miniature painting, color on paper, full page 37.5 x 25.4 cm: Emperor Akbar supervising
-  the capture of wild elephants in Malwa - an event from 1564, illustration 90 of the Akbar-nama. It records the signatures
-  of three painters: Farukh Chela, Govardhan and Dhanraj; it is now in the Cleveland Museum of Art and has been donated to
-  the collection by many collectors. It is open under CC0; the calligraphy on the back is by Faqir Ali, and the border was
-  repainted in about the 1700s.
-
-  Source Note: This painting comes from a biography of Akbar written shortly before his death. "Akbar'
+description_zh: 《阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画》由Farukh Chela、Govardhan、Dhanraj作于c.
+  1602–3; borders added c. 1700s，南亚，纸本设色，文字题材。它被放进万物主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under all things comes the ink and colour on paper work Akbar supervising the capture of wild elephants at
+  Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian 1551–1602) (Farukh Chela、Govardhan、Dhanraj,
+  c. 1602–3; borders added c. 1700s) from South Asia, on the text theme. Watch how the eye is led, how light and dark are
+  spread, and how the surface of the material reads.
 note: '一页莫卧儿细密画，纸本设色，整页 37.5×25.4 厘米：阿克巴大帝在马尔瓦监督捕捉野生大象——画面取题于 1564 年的事件，出自《阿克巴纪事》（Akbar-nama）第 90 幅插图。记录署名三位画家：Farukh Chela、Govardhan
   与 Dhanraj；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；背面书法出自 Faqir Ali 之手，边框约 1700 年代补绘。
 
@@ -158,22 +156,25 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿》（Farukh Chela、Govardhan、Dhanr，c. 1602–3; borders added c.
-  1700s）为南亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Akbar supervising the capture of wild elephants at Malwa in 1564, pain (Farukh Chela、Govardhan、Dhanraj, c. 1602–3;
-  borders added c. 1700s) adds a ink with use of colors and gol sample to the 南亚 sequence for comparison across periods, media
-  and visual conventions.
-purpose_en: Adds a ink with use of colors and gold on paper, mounted on an album page with borders of gold-decorated buff
-  and blue paper (recto); calligraphy by Faqir Ali (verso) sample to the 南亚 sequence, dated c. 1602–3; borders added c. 1700s,
-  for comparison with related works across periods.
+why_here_zh: Farukh Chela、Govardhan、Dhanraj的《阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画》（c. 1602–3;
+  borders added c. 1700s）出现在南亚序列，凭的是纸本设色的质地与文字的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar)
+  of Abu’l Fazl (Indian 1551–1602) was chosen to give the South Asia sequence an ink and colour on paper work on the text
+  theme (Farukh Chela、Govardhan、Dhanraj, c. 1602–3; borders added c. 1700s); it reads well against entries from the same region
+  and from other periods.
+purpose_en: Akbar supervising the capture of wild elephants at Malwa in 1564, painting 90 from an Akbar-nama (Book of Akbar)
+  of Abu’l Fazl (Indian 1551–1602) (Farukh Chela、Govardhan、Dhanraj, c. 1602–3; borders added c. 1700s) is added to the South
+  Asia sequence for its ink and colour on paper treatment of the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纸本设色样本，年代著录为c. 1602–3; borders added c. 1700s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画》（c. 1602–3; borders added c. 1700s）放在南亚万物主题下，作为纸本设色样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画，纸本设色，c. 1602–3; borders added c. 1700s](https://pre19century.chenhua.net/paintings/1590s/akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596-47f27edc.jpg)

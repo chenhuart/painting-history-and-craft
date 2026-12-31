@@ -97,17 +97,12 @@ note: '一幅约十六世纪后期的纸本水墨立轴：《墨葡萄图》，1
 
 
   先看藤蔓的走势：一笔长线的起笔、转折与收笔，就是整幅画的骨架——大写意的「写」字就在这笔里。再看果与叶的浓淡：墨的层次就是情绪的温度，水墨的干湿浓淡即是笔墨的全部语言。'
-description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《墨葡萄图》，作者或署名为徐渭，年代著录为约16世纪后期。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A vertical scroll of ink on paper from the late 16th century: "Ink Grapes", 165.7 × 64.5 cm. The record is
-  signed by Xu Wei, a master of freehand flower and bird painting in the Ming Dynasty; now in the Palace Museum, Beijing,
-  and open to the public domain. The source site does not provide a description of the scene. Here is an overview based on
-  the subject matter tradition and Xu Wei''s recognized style.
-
-  Grapes in ink are Xu Wei''s representative subject: he writes about grapes in ink, with vines crisscrossing and leaves and
-  fruits dripping. Grapes are often used in paintings and poems to expre'
-why_here_zh: 《墨葡萄图》（徐渭，约16世纪后期）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Ink Grapes (徐渭, 约16世纪后期) adds a 纸本水墨 sample to the 中国 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《墨葡萄图》（徐渭，约16世纪后期）以纸本水墨完成，属于中国的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Ink Grapes (the maker, 约16世纪后期) comes from China and is made in ink on paper. It belongs to the landscape
+  theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 《墨葡萄图》（徐渭，约16世纪后期）在中国序列中的位置由两点决定：纸本水墨的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure Ink Grapes (the maker, 约16世纪后期) its place in the China sequence: its ink on paper medium and
+  its comparability on the landscape theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -129,15 +124,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 纸本水墨 sample to the 中国 sequence, dated 约16世纪后期, for comparison with related works across periods.
+purpose_en: Ink Grapes (the maker, 约16世纪后期) fills an ink on paper place in the China sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为约16世纪后期，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《墨葡萄图》——中国序列中的纸本水墨条目（约16世纪后期），供与同地区及跨区域的风景题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《墨葡萄图》](https://pre19century.chenhua.net/paintings/1580s/xu-wei-grapes-1580-432303c2.jpg)

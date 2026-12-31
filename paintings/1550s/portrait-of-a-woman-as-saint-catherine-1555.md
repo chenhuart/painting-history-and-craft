@@ -79,13 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 亚历山大的圣凯瑟琳是一位基督徒，因拒绝按照异教罗马皇帝马克森提乌斯的旨意向偶像献祭而被殉道。
-description_en: 'Oil on panel, circa 1560: Portrait of Saint Catherine, center 95 x 71.3 cm. Recorded as Pier Francesco Foschi
-  – Florentine late Renaissance painter; now in the Cleveland Museum of Art, via the Holden Collection, open under CC0.
-
-  Source Note: St. Catherine of Alexandria was a Christian who was martyred for refusing to sacrifice to idols as ordered
-  by the pagan Roman Emperor Maxentius. Painting a woman as Saint Catherine means the superposition of portrait and icon:
-  her face is lent to the saint''s narrative, and the saint''s virtues are imbued with her image - a common technique in sixteenth-centu'
+description_zh: Pier Francesco Foschi的《圣凯瑟琳肖像》（c. 1560）以木板油画呈现信仰题材，属于欧洲的信仰一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Portrait of a Woman as Saint Catherine (Pier Francesco Foschi, c. 1560) is an oil on panel work from Europe,
+  belonging to the faith theme under faith. Look first at how the subject is arranged and how the surface of the oil on panel
+  is handled; title, maker and date follow the source record.
 note: '一幅约 1560 年的木板油画：《圣凯瑟琳肖像》，画心 95×71.3 厘米。记录署名皮耶尔·弗朗切斯科· Foschi——佛罗伦萨晚期文艺复兴画家；现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，以 CC0 开放。
 
 
@@ -150,18 +147,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣凯瑟琳肖像》（Pier Francesco Foschi，c. 1560）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman as Saint Catherine (Pier Francesco Foschi, c. 1560) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1560, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《圣凯瑟琳肖像》（Pier Francesco Foschi，c. 1560），理由与木板油画和信仰有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Portrait of a Woman as Saint Catherine (Pier Francesco Foschi, c. 1560) to the Europe sequence has to
+  do with oil on panel and faith: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Adds Pier Francesco Foschi's Portrait of a Woman as Saint Catherine (c. 1560) to the Europe sequence as a further
+  oil on panel sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Pier Francesco Foschi的《圣凯瑟琳肖像》（c. 1560）为欧洲序列补上一件木板油画，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣凯瑟琳肖像，木板油画，c. 1560](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-woman-as-saint-catherine-1555-0bf033cd.jpg)

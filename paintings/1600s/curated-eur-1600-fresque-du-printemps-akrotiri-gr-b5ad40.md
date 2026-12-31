@@ -64,18 +64,16 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Fresque du printemps, Akrotiri, Grèce.jpg；Public domain；数字复制件。
-description_zh: 《Fresque du printemps, Akrotiri, Grèce》（Unknown author Unknown author，约1600年）以湿壁画创作，属于欧洲的信仰题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Dated around 1600 and attributed to Unknown author Unknown author, Fresque du printemps, Akrotiri, Grèce uses
-  Fresco to address selected themes imagery in the visual culture of Europe. Read it as part of Traditional painting of Europe,
-  comparing its composition and surface with related works from the same region and period.
-note: 《Fresque du printemps, Akrotiri, Grèce》（Unknown author Unknown author，约1600年）以湿壁画创作，属于欧洲的信仰题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为欧洲序列补充一件湿壁画样本，扩展该地区在1600年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Fresco sample to the Europe sequence, broadening the region's visual record around 1600 and supporting
-  comparison with related works.
-why_here_zh: 《Fresque du printemps, Akrotiri, Grèce》（Unknown author Unknown author，约1600年）纳入欧洲图像序列，作为湿壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Fresque du printemps, Akrotiri, Grèce (Unknown author Unknown author, 1600) serves as
-  a Fresco example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_zh: 《Fresque du printemps, Akrotiri, Grèce》（佚名，1600）是欧洲的一件湿壁画作品，题材属信仰，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理湿壁画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Europe work Fresque du printemps, Akrotiri, Grèce (an unknown maker, 1600) is made in fresco. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the fresco.
+note: 《Fresque du printemps, Akrotiri, Grèce》（佚名，1600）是欧洲的一件湿壁画作品，题材属信仰，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理湿壁画的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 以《Fresque du printemps, Akrotiri, Grèce》为欧洲序列的湿壁画注脚：佚名，1600，可与同地区及跨地域条目并读。
+purpose_en: 'A fresco entry for the Europe sequence: Fresque du printemps, Akrotiri, Grèce (an unknown maker, 1600), set beside
+  works of the same region and period.'
+why_here_zh: 《Fresque du printemps, Akrotiri, Grèce》（佚名，1600）在欧洲序列中的位置由两点决定：湿壁画的媒材身份，以及信仰题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: Placed in the Europe sequence, Fresque du printemps, Akrotiri, Grèce (an unknown maker, 1600) adds a fresco sample
+  and a reference point for the faith theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -149,26 +147,31 @@ commons_verification:
   license: Public domain
   object_name: Fresque du printemps, Akrotiri, Grèce
   description: Spring fresco, from Akrotiri, Greece. Now in the National Archaeological Museum of Athens.
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1600-1500 BC 一致。
 ---
 
 ## 中文
 
 ![《Fresque du printemps, Akrotiri, Grèce》](https://pre19century.chenhua.net/paintings/1600s/curated-eur-1600-fresque-du-printemps-akrotiri-gr-b5ad40-e6a85fa1.jpg)
 
-《Fresque du printemps, Akrotiri, Grèce》（Unknown author Unknown author，约1600年）以湿壁画创作，属于欧洲的信仰题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Fresque du printemps, Akrotiri, Grèce》（佚名，1600）是欧洲的一件湿壁画作品，题材属信仰，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理湿壁画的表面与层次；题名、作者与年代均依来源页著录。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。湿壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的湿壁画样本，用于扩展该地区在1600年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Fresque du printemps, Akrotiri, Grèce](https://pre19century.chenhua.net/paintings/1600s/curated-eur-1600-fresque-du-printemps-akrotiri-gr-b5ad40-e6a85fa1.jpg)
 
-Dated around 1600 and attributed to Unknown author Unknown author, Fresque du printemps, Akrotiri, Grèce uses Fresco to address selected themes imagery in the visual culture of Europe. Read it as part of Traditional painting of Europe, comparing its composition and surface with related works from the same region and period.
+The Europe work Fresque du printemps, Akrotiri, Grèce (an unknown maker, 1600) is made in fresco. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the fresco.
 
 The visual history of Europe spans many media, languages and political communities. Fresco works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 欧洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

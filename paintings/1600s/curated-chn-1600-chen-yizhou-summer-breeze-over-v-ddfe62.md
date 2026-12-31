@@ -67,21 +67,19 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection.jpg；Public
   domain；数字复制件。
-description_zh: 《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Col》是中国中国传统绘画中的一件油画作品，作者为陳逸舟
-  Chen Yizhou，年代约1600年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: Dated around 1600 and attributed to the attributed maker, Chen Yizhou Summer Breeze over Verdabt Peaks ink
-  on paper hanging scroll The Hashimoto Col uses Oil painting to address landscape imagery in the visual culture of China.
-  Read it as part of Traditional painting of China, comparing its composition and surface with related works from the same
-  region and period.
-note: 《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Col》是中国中国传统绘画中的一件油画作品，作者为陳逸舟
-  Chen Yizhou，年代约1600年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为中国序列补充一件油画样本，扩展该地区在1600年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the China sequence, broadening the region's visual record around 1600 and supporting
-  comparison with related works.
-why_here_zh: 《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper ha》（陳逸舟 Chen Yizhou，约1600年）纳入中国图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中国传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the China sequence, Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Has (the
-  attributed maker, 1600) serves as a Oil painting example of landscape imagery and a point of comparison with related works
-  from the same region and across regions.
+description_zh: 陳逸舟 Chen Yizhou的《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection》（1600）以油画呈现风景题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection (the maker,
+  1600) is executed in oil painting and belongs to the landscape theme of China. There is much to compare: the placing of
+  the subject, the handling of empty space and the texture of the material.'
+note: 陳逸舟 Chen Yizhou的《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection》（1600）以油画呈现风景题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+purpose_zh: 作为中国的油画例证，《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection》（1600）可与本序列天地主题下的作品并读。
+purpose_en: Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection (the maker,
+  1600) fills an oil painting place in the China sequence, allowing comparison of composition and materials.
+why_here_zh: 在中国序列中，《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection》（陳逸舟
+  Chen Yizhou，1600）被当作油画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the China sequence, Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto
+  Collection (the maker, 1600) serves as an example of oil painting and landscape imagery; set against works from the same
+  region and elsewhere, it shows how painting conventions carried on and changed over time.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -155,26 +153,31 @@ commons_verification:
   license: Public domain
   object_name: Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection
   description: Summer Breeze over Verdant Peaks,ink on paper,hanging scroll ,The Hashimoto Collection
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1600 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection》](https://pre19century.chenhua.net/paintings/1600s/curated-chn-1600-chen-yizhou-summer-breeze-over-v-ddfe62-513887a3.jpg)
 
-《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Col》是中国中国传统绘画中的一件油画作品，作者为陳逸舟 Chen Yizhou，年代约1600年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+陳逸舟 Chen Yizhou的《Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection》（1600）以油画呈现风景题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
 
 中国的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中国绘画史从岩画、帛画、墓室壁画、佛教石窟到宋元山水、明清文人画与近现代中西融合，形成卷轴、册页、壁画、版画等多样形制。作品常与诗文、书法、收藏题跋和文人网络紧密相连；同时宫廷画院、地方画派、宗教赞助与20世纪美术学院制度也塑造了不同风格。阅读时需兼顾笔墨语言、观看形制与历史语境。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中国的油画样本，用于扩展该地区在1600年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection](https://pre19century.chenhua.net/paintings/1600s/curated-chn-1600-chen-yizhou-summer-breeze-over-v-ddfe62-513887a3.jpg)
 
-Dated around 1600 and attributed to the attributed maker, Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Col uses Oil painting to address landscape imagery in the visual culture of China. Read it as part of Traditional painting of China, comparing its composition and surface with related works from the same region and period.
+Chen Yizhou Summer Breeze over Verdabt Peaks ink on paper hanging scroll The Hashimoto Collection (the maker, 1600) is executed in oil painting and belongs to the landscape theme of China. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of China spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 中国. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

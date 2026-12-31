@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 凡·艾克约 1435 年的木板油画，66 × 62 厘米，卢浮宫藏。罗兰跪在左边，圣母抱着圣婴坐在右边；两人之间是一道拱廊，拱廊外是河流、城市和远山。
-description_en: 'The person praying and the person being prayed to are separated by an arcade. Van Eyck painted the city outside
-  the window even thinner than the characters, as if to say: Paradise is not elsewhere, just across the river you see every
-  day.
-
-  An oil painting on wood circa 1435: "Virgin of the Chancellor Roland" - Roland kneeling on the left, the Virgin sitting
-  on the right holding the Child; between the two is an arcade, beyond which are the river, city and distant mountains. 66×62
-  cm, signed Jan van Eyck, now in the Louvre, Paris, open to the public domain.
-
-  The inscription below the picture recor'
+description_zh: 《罗兰大臣的圣母》（扬·凡·艾克，约1435）以油画（木板）完成，属于欧洲的信仰题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under faith comes the oil on panel work The Madonna of Chancellor Rolin (Jan van Eyck, 约1435) from Europe,
+  on the faith theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 evidence:
   claim: 约 1435，The Madonna of Chancellor Rolin，扬·凡·艾克，卢浮宫；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《罗兰大臣的圣母》（扬·凡·艾克，约1435）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Madonna of Chancellor Rolin (Jan van Eyck, 约1435) adds a Oil on panel sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 约1435, for comparison with related works across periods.
+why_here_zh: 《罗兰大臣的圣母》归入欧洲序列，着眼点在油画（木板）与信仰两个面向：约1435的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: The Madonna of Chancellor Rolin was chosen to give the Europe sequence an oil on panel work on the faith theme
+  (Jan van Eyck, 约1435); it reads well against entries from the same region and from other periods.
+purpose_en: The Madonna of Chancellor Rolin (Jan van Eyck, 约1435) joins the Europe sequence as an oil on panel point of reference
+  on the faith theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +120,12 @@ image_bytes: 505689
 image_original_sha256: be92db2755ef38326626e21cecdb59fbf7675b8ee7b5f6fa2fefb5f143925fbf
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为约1435，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《罗兰大臣的圣母》（扬·凡·艾克，约1435）收入欧洲序列，让油画（木板）在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 祈祷的人和被祈祷的人隔着一道拱廊。凡·艾克把窗外的城市画得比人物还细，好像在说：天堂不在别处，就在你每天看见的那条河对岸。

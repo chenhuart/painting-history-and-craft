@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 曼荼罗是觉悟众生世界的图示。这幅曼荼罗描绘的是无我（Nairatma）的宫殿，无我在中央起舞。
-description_en: 'A mandala from circa 1375: Mandala of the Twenty-Three Essential Empties - a representation of the world
-  of enlightened beings, with no-self dancing in the center and surrounding its palace. Overall 82.5 × 72.4 cm, unknown author
-  (original site not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund,
-  open under CC0.
-
-  The mandala is a spatial map of Tantric practice: the central deity, the four gates in the four directions, and the seven-fold
-  wheel. Each grid is a level of enlightenment. Selflessness (emptiness in nature) dances in the center, whic'
+description_zh: 《二十三尊本性空曼荼罗》（佚名，c. 1375）以蛋彩完成，属于跨地域的信仰题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Twenty-three Deity Nairatma Mandala (作者不详（源站未著录）, c. 1375) comes from a transregional context and is made
+  in tempera. It belongs to the faith theme under faith; read with other entries for differences in composition, light and
+  material.
 note: '一幅约 1375 年的曼荼罗：二十三尊本性空曼荼罗——觉悟众生世界的图示，无我在中央起舞，环绕其宫殿。整体 82.5×72.4 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以
   CC0 开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《二十三尊本性空曼荼罗》（作者不详（源站未著录），c. 1375）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Twenty-three Deity Nairatma Mandala (作者不详（源站未著录）, c. 1375) adds a Gum tempera, ink, and gold on  sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on cloth sample to the 跨地域 sequence, dated c. 1375, for comparison with related
-  works across periods.
+why_here_zh: 跨地域序列用《二十三尊本性空曼荼罗》（佚名，c. 1375）来代表蛋彩在信仰题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同地区与跨年代的作品都可以与它并读。
+why_here_en: The transregional sequence keeps Twenty-three Deity Nairatma Mandala (作者不详（源站未著录）, c. 1375) for its tempera handling
+  of the faith theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Twenty-three Deity Nairatma Mandala (作者不详（源站未著录）, c. 1375) takes a tempera spot in the transregional sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1375，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《二十三尊本性空曼荼罗》为跨地域序列的蛋彩注脚：佚名，c. 1375，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![二十三尊本性空曼荼罗，蛋彩，c. 1375](https://pre19century.chenhua.net/paintings/1370s/twenty-three-deity-nairatma-mandala-1370-b0787cd2.jpg)

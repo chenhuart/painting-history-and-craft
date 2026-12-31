@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.1 x 10.3 cm, full page 20.3
-  x 14 cm. Attribution to Lalu, one of the painters of the "Parrot Tale" album; now in the collection of the Cleveland Museum
-  of Art, gifted by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: This final painting in the series depicts an early Mughal court scene, in which the maid lies that the prince
-  raped her and threatens to burn herself to death if the prince does not marry her. Palace scenes and character postures
-  are the basic skills of Mughal miniature painting - the lies and threats'
+description_zh: 南亚的面孔题材作品《女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜》（Lalu，c. 1560）以蛋彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋彩特有的质感与痕迹。
+description_en: 'Under the human world comes the tempera work The handmaiden again pleads for the death of the prince, from
+  a Tuti-nama (Tales of a Parrot): Eighth Night (Lalu, c. 1560) from South Asia, on the faces theme. Watch how the eye is
+  led, how light and dark are spread, and how the surface of the material reads.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.1×10.3 厘米，整页 20.3×14 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
   捐赠入藏，以 CC0 开放。
 
@@ -143,19 +139,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜》（Lalu，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The handmaiden again pleads for the death of the prince, from a Tuti-n (Lalu, c. 1560) adds a gum tempera, ink,
-  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 把《女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜》（Lalu，c. 1560）放进南亚序列，既补蛋彩样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'The handmaiden again pleads for the death of the prince, from a Tuti-nama (Tales of a Parrot): Eighth Night
+  (Lalu, c. 1560) joins the South Asia sequence because it pairs tempera with the faces theme: it can be read against entries
+  from other periods and other regions alike.'
+purpose_en: 'Adds The handmaiden again pleads for the death of the prince, from a Tuti-nama (Tales of a Parrot): Eighth Night
+  (Lalu, c. 1560) to the South Asia sequence as a tempera sample for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜》（Lalu，c. 1560）放进南亚绘画的面孔线索，与同序列的蛋彩作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-handmaiden-again-pleads-for-the-death-of-the-prince-from-a-1555-82d18645.jpg)

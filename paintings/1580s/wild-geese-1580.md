@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在日本，鹅的形象通常以水墨画的形式出现，始于13世纪。后来，它们出现在插图手卷的色彩斑斓的山水画中。
-description_en: 'An ink-on-paper screen from the late 16th to early 17th century: "Wild Geese", a pair of six-curved screens,
-  with a total width of 170.2 × 371.8 cm. Recorded signed as Kano Sanraku - a Kano school painter of the Momoyama period;
-  now in the collection of the Cleveland Museum of Art, through the Leonard C. Hanna Jr. Foundation, and open under CC0.
-
-  Source Note: In Japan, images of geese often appear in ink paintings, beginning in the 13th century. Later, they appeared
-  in colorful landscape paintings illustrated on hand scrolls. The theme of wild geese and geese is often associated with
-  letters, s'
+description_zh: 《野雁》（狩野山楽，late 1500s-early 1600s）为东亚的纸本水墨作品，题材属山水，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Wild Geese (Kano Sanraku, late 1500s-early 1600s) is an ink on paper work from East Asia, belonging to the
+  mountains and water theme under the cosmos. Look first at how the subject is arranged and how the surface of the ink on
+  paper is handled; title, maker and date follow the source record.
 note: '一幅约十六世纪末至十七世纪初的纸本水墨屏风：《野雁》，六曲屏风一对，通幅 170.2×371.8 厘米。记录署名狩野山楽（Kano Sanraku）——桃山时代狩野派画家；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna
   Jr. 基金入藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《野雁》（狩野山楽，late 1500s-early 1600s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wild Geese (Kano Sanraku, late 1500s-early 1600s) adds a pair of six-fold screens; ink  sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a pair of six-fold screens; ink on paper sample to the 东亚 sequence, dated late 1500s-early 1600s, for comparison
-  with related works across periods.
+why_here_zh: 《野雁》归入东亚序列，着眼点在纸本水墨与山水两个面向：late 1500s-early 1600s的这件作品可与同序列跨时段条目对照，也让东亚绘画的脉络多一个坐标。
+why_here_en: In the East Asia sequence, Wild Geese (Kano Sanraku, late 1500s-early 1600s) serves as an example of ink on paper
+  and mountains and water imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: Brings Wild Geese (Kano Sanraku, late 1500s-early 1600s) into the East Asia sequence as an ink on paper reference
+  point for the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1500s-early 1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《野雁》（late 1500s-early 1600s）放在东亚天地主题下，作为纸本水墨样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![野雁，纸本水墨，late 1500s-early 1600s](https://pre19century.chenhua.net/paintings/1580s/wild-geese-1580-e143e869.jpg)

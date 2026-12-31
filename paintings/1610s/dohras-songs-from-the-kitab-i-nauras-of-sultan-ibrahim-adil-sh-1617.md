@@ -84,14 +84,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的《瑙拉斯之书》中的多赫拉（歌曲）；正面：摘自第36首和第40首多赫拉；背面：摘自第40首和第42首多赫拉，1618年。
-description_en: 'Page of a South Asian miniature from the Dohara (song) from the Book of Nowrath by Ibrahim Adil Shah II,
-  Sultan of Bijapur (1570–1627), ink on paper, 1618. The obverse is taken from Dohras 36 and 40, and the reverse is taken
-  from Dohras 40 and 42. The author is not mentioned, and the dimensions of the collection are not specified. It is currently
-  in the Cleveland Museum of Art. It has been collected through donations, bequests and various funds from the collector,
-  and is open to the public under CC0.
-
-  The Book of Nauras is a manuscript of the music and poetry of the festival of Nauraz, in which'
+description_zh: 南亚的万物主题下收有馆藏题材的纸本水墨作品《比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自第36首和第40首多哈拉；背面：摘自第40首和第42首多》（佚名，1618）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Dohras (Songs) from the Kitab-i Nauras of Sultan Ibrahim Adil Shah II of Bijapur (1570–1627); recto: From
+  Dohras 36 and 40; verso: From Dohras 40 and 42 (作者不详（源站未著录）, 1618) comes from South Asia and is made in ink on paper. It
+  belongs to the museum collections theme under all things; read with other entries for differences in composition, light
+  and material.'
 note: '一页南亚细密画，出自比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的《瑙拉斯之书》中的多哈拉（歌曲），纸本水墨，1618 年。正面摘自第 36 与第 40 首多赫拉，背面摘自第 40 与第 42 首。作者未著录，馆藏未详载尺寸，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以
   CC0 开放。
 
@@ -156,19 +153,24 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自》（作者不详（源站未著录），1618）为南亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dohras (Songs) from the Kitab-i Nauras of Sultan Ibrahim Adil Shah II  (作者不详（源站未著录）, 1618) adds a ink with two-tone
-  gold on pape sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a ink with two-tone gold on paper, double-sided sample to the 南亚 sequence, dated 1618, for comparison with
-  related works across periods.
+why_here_zh: 在南亚序列中，《比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自第36首和第40首多哈拉；背面：摘自第40首和第42首多》（佚名，1618）被当作纸本水墨与馆藏题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'In the South Asia sequence, Dohras (Songs) from the Kitab-i Nauras of Sultan Ibrahim Adil Shah II of Bijapur
+  (1570–1627); recto: From Dohras 36 and 40; verso: From Dohras 40 and 42 (作者不详（源站未著录）, 1618) is used as an ink on paper sample
+  of the museum collections theme; entries from the same region and from elsewhere can be set against it, making shifts in
+  painting tradition visible.'
+purpose_en: 'Brings Dohras (Songs) from the Kitab-i Nauras of Sultan Ibrahim Adil Shah II of Bijapur (1570–1627); recto: From
+  Dohras 36 and 40; verso: From Dohras 40 and 42 (作者不详（源站未著录）, 1618) into the South Asia sequence as an ink on paper reference
+  point for the museum collections theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纸本水墨样本，年代著录为1618，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自第36首和第40首多哈拉；背面：摘自第40首和第42首多》——南亚序列中的纸本水墨条目（1618），供与同地区及跨区域的馆藏题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自第36首和第40首多哈拉；背面：摘自第40首和第42首多，纸本水墨，1618](https://pre19century.chenhua.net/paintings/1610s/dohras-songs-from-the-kitab-i-nauras-of-sultan-ibrahim-adil-sh-1617-ab62efbc.jpg)

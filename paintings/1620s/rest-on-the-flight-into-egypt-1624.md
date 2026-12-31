@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 乔瓦尼·弗朗切斯科·巴尔比耶里（人称“瓜尔奇诺”）创作了《逃往埃及途中的歇息》，这是一幅圆形画，在十六、十七世纪很少使用这种圆形画布。
-description_en: 'An early Baroque round oil painting: "Resting on the way to Egypt", 68.5 cm in diameter, 95.9 × 96.6 cm when
-  framed. Record signed Guercino (Giovanni Francesco Barbieri), dated 1624, now in the collection of the Cleveland Museum
-  of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, open under CC0.
-
-  The source description points out the rarity of the medium: this is a circular painting, and such circular canvases were
-  rarely used in the sixteenth and seventeenth centuries. The subject matter is a traditional scene outside the Gospels -
-  the Holy Family resting on their way to Egy'
+description_zh: 《逃往埃及途中歇息》（Guercino，1624）为欧洲的油画作品，题材属馆藏，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Europe work Rest on the Flight into Egypt (Guercino, 1624) is made in oil painting. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the oil painting.
 note: '一幅巴洛克早期的圆形油画：《逃往埃及途中歇息》，直径六八点.五厘米，装框后九五点.九×九六点.六厘米。记录署名 Guercino（乔瓦尼·弗朗切斯科·巴尔比耶里），年代标为 1624 年，现藏克利夫兰艺术博物馆，经 Mr. and
   Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -139,18 +134,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《逃往埃及途中歇息》（Guercino，1624）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Rest on the Flight into Egypt (Guercino, 1624) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1624, for comparison with related works across periods.
+why_here_zh: 在欧洲的馆藏题材条目之间，《逃往埃及途中歇息》（Guercino，1624）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Rest on the Flight into Egypt was chosen to give the Europe sequence an oil painting work on the museum collections
+  theme (Guercino, 1624); it reads well against entries from the same region and from other periods.
+purpose_en: Rest on the Flight into Egypt (Guercino, 1624) joins the Europe sequence as an oil painting point of reference
+  on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1624，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《逃往埃及途中歇息》（Guercino，1624）是欧洲序列新收的油画样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![逃往埃及途中歇息，油画，1624](https://pre19century.chenhua.net/paintings/1620s/rest-on-the-flight-into-egypt-1624-722b6fd9.jpg)

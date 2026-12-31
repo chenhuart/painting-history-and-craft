@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 布袋和尚是一位半传奇人物，可能生活在9世纪末至10世纪初。后来，他在禅宗（日语：禅）佛教文献中声名鹊起。
-description_en: 'An ink on paper from the late fifteenth century: The Budai Monk. Source Note: Budai Monk was a semi-legendary
-  figure who probably lived from the late 9th to early 10th century and later became famous in Zen Buddhist texts. Center
-  41.6 x 31.1 cm, recorded signature, now in the collection of the Cleveland Museum of Art, donated to the collection of George
-  Gund III, open under CC0.
-
-  The image of the Budai monk has a dual identity in Japanese Zen forests: it is both the incarnation of Maitreya and the
-  spiritual symbol of "Suixi" - his cloth bag is said to contain all things and also pretends to be'
+description_zh: 东亚的面孔题材作品《布袋和尚》（得中，late 1400s）以纸本水墨完成。读这张图时不妨留意主体的安排、背景的衬托，以及纸本水墨特有的质感与痕迹。
+description_en: The East Asia work Hotei (Tokuchū, late 1400s) is made in ink on paper. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the ink on paper.
 note: '一幅十五世纪晚期的纸本水墨：《布袋和尚》。源注著录：布袋和尚是一位半传奇人物，可能生活在 9 世纪末至 10 世纪初，后来在禅宗佛教文献中声名鹊起。画心 41.6×31.1 厘米，记录署名得中，现藏克利夫兰艺术博物馆，经 George
   Gund III 收藏捐赠入藏，以 CC0 开放。
 
@@ -149,19 +144,21 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《布袋和尚》（得中，late 1400s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Hotei (Tokuchū, late 1400s) adds a hanging scroll; ink on paper sample to the 东亚 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 东亚 sequence, dated late 1400s, for comparison with related works
-  across periods.
+why_here_zh: 在东亚序列里，《布袋和尚》（得中，late 1400s）是纸本水墨与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出东亚绘画在年代与媒介上的延续。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding Hotei (Tokuchū, late 1400s) to the East Asia sequence has to do with ink on paper and faces: it gives
+  this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Adds an ink on paper work to the East Asia sequence — Hotei (Tokuchū, late 1400s) — for comparison with related
+  entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《布袋和尚》为东亚序列的纸本水墨注脚：得中，late 1400s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![布袋和尚，纸本水墨，late 1400s](https://pre19century.chenhua.net/paintings/1470s/hotei-1475-613a6c33.jpg)

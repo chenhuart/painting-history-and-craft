@@ -84,14 +84,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这段文字摘自贾米（Jami）的诗作《优素福与祖莱哈》（Joseph and Zulaykha），以斜体书写在页边空白处，描述了祖莱哈（Zulaykha）宅邸的美景，她打算在那里勾引优素福。
-description_en: 'Illustrated reverse page of a Mughal miniature painting from Abdur-Rahman Jami''s Panji Ganj (Five Treasures):
-  full page 31.6 × 20.4 cm, text area 17.8 × 9.5 cm. Attributed to Mushfiq, miniaturist; now in the collection of the Cleveland
-  Museum of Art, donated by various collectors, and available under CC0; dated 1603–7.
-
-  Source Note: This excerpt from Jami''s poem "Yusuf and Zuleyha" is written in italics in the margin and describes the beauty
-  of Zuleyha''s house, where she planned to seduce Yusuf. "Five Treasures" is the general name of Jami''s collection of poems,
-  which includes two long narrativ'
+description_zh: 作为南亚的一件蛋彩，《插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部波斯长篇叙事诗：优素福与祖莱哈（约瑟夫与》（Mushfiq，1603–7）把文字题材放在万物主题里呈现。看画面时可先找到视线落点，再看蛋彩的材质怎样改变观看的节奏。
+description_en: 'Illuminated page (verso), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492) with
+  two Persian masnavis: Yusuf va Zulaykha (Joseph and Zulaykha) and Khira (Mushfiq, 1603–7) comes from South Asia and is made
+  in tempera. It belongs to the text theme under all things; read with other entries for differences in composition, light
+  and material.'
 note: '一页莫卧儿细密画的背面插图页，出自阿卜杜勒-拉赫曼·贾米的《潘吉·甘吉（五宝）》：整页 31.6×20.4 厘米，文字区 17.8×9.5 厘米。记录署名 Mushfiq——细密画画师；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以
   CC0 开放；成书年代 1603–7 年。
 
@@ -159,19 +156,24 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部》（Mushfiq，1603–7）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Illuminated page (verso), from a Panj Ganj (Five Treasures) of Abd al- (Mushfiq, 1603–7) adds a Gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1603–7, for comparison with related
-  works across periods.
+why_here_zh: 南亚序列收下《插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部波斯长篇叙事诗：优素福与祖莱哈（约瑟夫与》（Mushfiq，1603–7），看的是它以蛋彩处理文字题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Illuminated page (verso), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492) with
+  two Persian masnavis: Yusuf va Zulaykha (Joseph and Zulaykha) and Khira (Mushfiq, 1603–7) is in the South Asia sequence
+  because it turns the text theme into a tempera image; read with other entries, differences of period and medium come to
+  the fore.'
+purpose_en: 'Illuminated page (verso), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492) with
+  two Persian masnavis: Yusuf va Zulaykha (Joseph and Zulaykha) and Khira (Mushfiq, 1603–7) fills a tempera place in the South
+  Asia sequence, allowing comparison of composition and materials.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1603–7，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的蛋彩一栏里添上《插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部波斯长篇叙事诗：优素福与祖莱哈（约瑟夫与》（Mushfiq，1603–7），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部波斯长篇叙事诗：优素福与祖莱哈（约瑟夫与，蛋彩，1603–7](https://pre19century.chenhua.net/paintings/1600s/illuminated-page-verso-from-a-panj-ganj-five-treasures-of-abd--1603-e3ec280d.jpg)

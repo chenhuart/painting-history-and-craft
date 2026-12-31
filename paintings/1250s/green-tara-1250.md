@@ -79,14 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 对于藏族人来说，绿度母是他们佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象。
-description_en: 'A tempera thangka painted around the 1360s and remounted in 2020: "Green Tara" - the female Tara with a green
-  body, the embodiment of compassion and action. The heart of the painting is 52.4 x 43.2 cm, and the whole frame is 107 x
-  65 cm. Recorded by unnamed author, now in the collection of the Cleveland Museum of Art, acquired in exchange from the J.
-  H. Wade Fund, available under CC0.
-
-  The source description gives the weight of the theme: For Tibetans, Green Tara is one of the most outstanding images in
-  their Buddhist beliefs. She is a radiant savior and a female image that embodies a perfect a'
+description_zh: 《绿度母》（佚名，c. 1260s, mounted 2020）是一件跨地域蛋彩作品，题材为信仰。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Green Tara (作者不详（源站未著录）, c. 1260s, mounted 2020) sits under faith: transregional, tempera, faith theme. It
+  can be set against works on the faith theme from other periods to see how a different tempera treats the same subject.'
 note: '一幅约作于十三世纪六十年代、并于2020年重装裱的蛋彩唐卡：《绿度母》——绿色身相的女度母，慈悲与行动的化现。画心52.4×43.2厘米，连同装裱整体107×65厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade
   基金以交换方式购藏，以 CC0 开放。
 
@@ -150,19 +145,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《绿度母》（作者不详（源站未著录），c. 1260s, mounted 2020）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Green Tara (作者不详（源站未著录）, c. 1260s, mounted 2020) adds a thangka; gum tempera, ink, and sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: 'Adds a thangka; gum tempera, ink, and gold on sized cotton; mount: silk sample to the 跨地域 sequence, dated c.
-  1260s, mounted 2020, for comparison with related works across periods.'
+why_here_zh: 在跨地域序列里，《绿度母》（佚名，c. 1260s, mounted 2020）是蛋彩与信仰题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域绘画在年代与媒介上的延续。
+why_here_en: 'Two things secure Green Tara (作者不详（源站未著录）, c. 1260s, mounted 2020) its place in the transregional sequence:
+  its tempera medium and its comparability on the faith theme; set with works from elsewhere, painting traditions can be seen
+  in flux.'
+purpose_en: Green Tara (作者不详（源站未著录）, c. 1260s, mounted 2020) enters the transregional sequence as a tempera specimen for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1260s, mounted 2020，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《绿度母》——跨地域序列中的蛋彩条目（c. 1260s, mounted 2020），供与同地区及跨区域的信仰题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![绿度母，蛋彩，c. 1260s, mounted 2020](https://pre19century.chenhua.net/paintings/1250s/green-tara-1250-0a226f28.jpg)

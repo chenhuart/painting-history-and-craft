@@ -94,17 +94,14 @@ note: '一幅约1734年的油画：《厨房用具、韭葱、鱼与鸡蛋》，
 
 
   看这幅画先盯那口铜壶与鱼：夏尔丹画金属靠反光，画鱼鳞靠薄涂；再看笔触的方向——他的厚涂让物件有了触感，静物的力量在克制，不在排场。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《厨房用具、韭葱、鱼与鸡蛋》，作者或署名为让-巴蒂斯特-西梅翁·夏尔丹，年代著录为c. 1734。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from about 1734: "Kitchen Utensils, Leeks, Fish and Eggs", with frame dimensions of approximately
-  52.5 x 60.5 cm. Recorded signed as Jean-Baptiste-Simeon Chardin—eighteenth-century French master of still-life painting;
-  Cleveland Museum of Art, open to CC0.
-
-  In Chardin''s hand, the still life of kitchen utensils (nature morte) is not a display but a trace of labor: pots, copper
-  kettles, chopping boards are juxtaposed with fish, eggs, and leeks to be processed, and everyday objects are painted with
-  weight. In the eighteenth century, French still life paintings were moving from the'
-why_here_zh: 《厨房用具、韭葱、鱼与鸡蛋》（让-巴蒂斯特-西梅翁·夏尔丹，c. 1734）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kitchen Utensils with Leeks, Fish, and Eggs (让-巴蒂斯特-西梅翁·夏尔丹, c. 1734) adds a 油画 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 《厨房用具、韭葱、鱼与鸡蛋》（让-巴蒂斯特-西梅翁·夏尔丹，c. 1734）以油画完成，属于欧洲的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Kitchen Utensils with Leeks, Fish, and Eggs (the maker, c. 1734) is a work from Europe in oil painting on
+  the traces theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: 在欧洲的痕迹题材条目之间，《厨房用具、韭葱、鱼与鸡蛋》（让-巴蒂斯特-西梅翁·夏尔丹，c. 1734）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: the maker's Kitchen Utensils with Leeks, Fish, and Eggs (c. 1734) appears in the Europe sequence for the texture
+  of its oil painting and its handling of the traces theme; placed with works from other periods, lines of continuity and
+  break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -126,15 +123,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1734, for comparison with related works across periods.
+purpose_en: Kitchen Utensils with Leeks, Fish, and Eggs (the maker, c. 1734) takes an oil painting spot in the Europe sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1734，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲痕迹线索里加入《厨房用具、韭葱、鱼与鸡蛋》（让-巴蒂斯特-西梅翁·夏尔丹，c. 1734），作为油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《厨房用具、韭葱、鱼与鸡蛋》](https://pre19century.chenhua.net/paintings/1730s/chardin-kitchen-utensils-1734-28ca0a9a.jpg)
 

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 本着意大利文艺复兴的精神，伊拉斯谟·罗特丹（约
-description_en: 'An oil on wood panel from about 1532: Terminus, an installation by Erasmus. Center 21.6 × 21.6 cm - small
-  square format (framed 32.4 × 32.4 cm), signed Hans Holbein the Younger, now in the collection of the Cleveland Museum of
-  Art, acquired through a donation from Mr. and Mrs. Sherman E. Lee in memory of Milton S. Fox, open to CC0. There are only
-  fragments of the source note, mentioning Erasmus Rotterdam, but the identity of the character is not revealed.
-
-  Terminus is the god of boundary stones in Roman mythology, symbolizing end points and boundaries; this piece is titled "device"
-  - device is'
+description_zh: 作为欧洲的一件木板油画，《终点站，伊拉斯谟的装置》（Hans Holbein the Younger，c. 1532）把馆藏题材放在万物主题里呈现。看画面时可先找到视线落点，再看木板油画的材质怎样改变观看的节奏。
+description_en: Terminus, the Device of Erasmus (Hans Holbein the Younger, c. 1532) is an oil on panel work from Europe, belonging
+  to the museum collections theme under all things. Look first at how the subject is arranged and how the surface of the oil
+  on panel is handled; title, maker and date follow the source record.
 note: '一幅约 1532 年的木板油画：《终点站，伊拉斯谟的装置》。画心 21.6×21.6 厘米——正方形小幅（含框 32.4×32.4 厘米），记录署名小汉斯·荷尔拜因（Hans Holbein the Younger），现藏克利夫兰艺术博物馆，经
   Sherman E. Lee 夫妇为纪念 Milton S. Fox 的捐赠入藏，CC0 开放。源注仅存残句，提及伊拉斯谟·罗特丹，人物身份不展开。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《终点站，伊拉斯谟的装置》（Hans Holbein the Younger，c. 1532）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Terminus, the Device of Erasmus (Hans Holbein the Younger, c. 1532) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1532, for comparison with related works across periods.
+why_here_zh: 在欧洲的馆藏题材条目之间，《终点站，伊拉斯谟的装置》（Hans Holbein the Younger，c. 1532）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Terminus, the Device of Erasmus (Hans Holbein the Younger, c. 1532) to the Europe sequence has to do
+  with oil on panel and museum collections: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
+purpose_en: Adds Terminus, the Device of Erasmus (Hans Holbein the Younger, c. 1532) to the Europe sequence as an oil on panel
+  sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1532，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的木板油画一栏里添上《终点站，伊拉斯谟的装置》（Hans Holbein the Younger，c. 1532），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![终点站，伊拉斯谟的装置，木板油画，c. 1532](https://pre19century.chenhua.net/paintings/1520s/terminus-the-device-of-erasmus-1527-51e817cf.jpg)

@@ -84,14 +84,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 画作底部中央的金罐中盛放着白色水仙花，预示着左侧倚靠在拐杖上的祖莱卡即将恢复青春，
-description_en: 'Page of South Asian miniature from Panji Ganj (The Five Treasures) by Abdur-Rahman Jami (1414–1492): Zuleika
-  in the palace and with Joseph in her old age, tempera on page. The text area is 17.8 × 9.5 cm, and the full page is 31.6
-  × 20.4 cm. Record signed Mushfiq, dated 1603-1607, now in the collection of the Cleveland Museum of Art, acquired through
-  donations, bequests and various funds from the collector, and is open under CC0.
-
-  The source points out a symbolic device: white daffodils are blooming in the gold pot at the bottom center of the painting,
-  which indicates that Zuleika, who is leanin'
+description_zh: 《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝）》由Mushfiq作于1603–7，南亚，蛋彩，面孔题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd
+  al- Rahman Jami (Persian, 1414–1492) (Mushfiq, 1603–7) comes from South Asia and is made in tempera. It belongs to the faces
+  theme under the human world; read with other entries for differences in composition, light and material.
 note: '一页南亚细密画，出自阿卜杜勒-拉赫曼·贾米（1414–1492）的《潘吉·甘吉》（五宝）：祖莱卡在宫殿中，以及她年老时与约瑟夫同在的场面，蛋彩绘于纸页。文本区一七.八×九.五厘米，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为
   1603 至 1607 年，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
 
@@ -156,19 +152,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–》（Mushfiq，1603–7）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zulaykha in her palace and as an elderly woman with Joseph (recto), fr (Mushfiq, 1603–7) adds a Gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1603–7, for comparison with related
-  works across periods.
+why_here_zh: 在南亚序列里，《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝）》（Mushfiq，1603–7）是蛋彩与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: 'Two things secure Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five
+  Treasures) of Abd al- Rahman Jami (Persian, 1414–1492) (Mushfiq, 1603–7) its place in the South Asia sequence: its tempera
+  medium and its comparability on the faces theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: 'A tempera entry for the South Asia sequence: Zulaykha in her palace and as an elderly woman with Joseph (recto),
+  from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492) (Mushfiq, 1603–7), set beside works of the
+  same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1603–7，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝）》（Mushfiq，1603–7）收入南亚序列，让蛋彩在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），蛋彩，1603–7](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-elderly-woman-with-joseph-rec-1603-f907abe6.jpg)

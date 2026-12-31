@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《秋景牛童图》，1127–1279年。燕肃平（中国，活跃于1164–1187年）。册页；绢本水墨浅设色；画心：23 x 21厘米（9 1/16 x 8 1/4英寸）。
-description_en: 'An album made in the late twelfth century, ink and wash on silk with light colors: "Picture of Cowboy in
-  Autumn Scenery" - Between the banks of the stream in the autumn forest, the shepherd boy and the buffalo are in their respective
-  places. Painting heart 23 x 21 cm. The record is signed by Yan Ciping - Yan Ciping. His father, Yan Ciyu, and his brothers
-  are both famous painters in the academy. Ciping inherited the family''s education and was good at both landscape and figures.
-  Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
-
-  The pain'
+description_zh: 《秋景中的水牛与男孩》由閻次平作于1127–1279，中国，绢本设色，文字题材。它被放进万物主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Buffalo and Boy in Autumnal Landscape (Yan Ciping, 1127–1279) is a work from China in ink and colour on silk
+  on the text theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
 note: '一幅约作于十二世纪后期的绢本水墨浅设色册页：《秋景牛童图》——秋林溪岸之间，牧童与水牛各安其处。画心23×21厘米。记录署名閻次平——阎次平，其父阎次于兄弟皆画院名家，次平承家学，山水人物兼善。现藏克利夫兰艺术博物馆，为 A. Dean
   Perry 夫人遗赠，以 CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《秋景中的水牛与男孩》（閻次平，1127–1279）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Buffalo and Boy in Autumnal Landscape (Yan Ciping, 1127–1279) adds a album leaf; ink and light colo sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf; ink and light color on silk sample to the 中国 sequence, dated 1127–1279, for comparison with
-  related works across periods.
+why_here_zh: 把《秋景中的水牛与男孩》（閻次平，1127–1279）放进中国序列，既补绢本设色样本，也给文字题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。同地区与跨年代的作品都可以与它并读。
+why_here_en: Buffalo and Boy in Autumnal Landscape (Yan Ciping, 1127–1279) is in the China sequence because it turns the text
+  theme into an ink and colour on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Buffalo and Boy in Autumnal Landscape (Yan Ciping, 1127–1279) takes an ink and colour on silk spot in the China
+  sequence, linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《秋景中的水牛与男孩》（1127–1279）放在中国万物主题下，作为绢本设色样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![秋景中的水牛与男孩，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/buffalo-and-boy-in-autumnal-landscape-1127-6b2df243.jpg)

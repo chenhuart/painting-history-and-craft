@@ -94,17 +94,12 @@ note: '一幅 1434 年的木板油画：《阿尔诺芬尼夫妇像》——一�
 
 
   看这幅画先找那面凸面镜：镜里映出夫妇的背影与房间的另一侧——凡·艾克把「观看」本身画进了画里。这是西方绘画史上第一次，镜子成为构图的角色。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《阿尔诺芬尼夫妇像》，作者或署名为扬·凡·艾克，年代著录为1434。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil on wood panel from 1434: Arnolfini and his wife - an Italian couple standing side by side indoors.
-  82.2×60 cm, signed Jan van Eyck, now in the National Gallery, London, open to the public domain.
-
-  Van Eyck is often called the improver and promoter of oil painting techniques: he applied thin layers of oil paint and allowed
-  light to reflect between the paint layers. The texture of fabric, the luster of metal and the moisture of skin were thus
-  painted "touchable" for the first time. In this painting, the convex mirror, rosary beads, oranges and puppies each serve
-  as symbols - the entire roo'
-why_here_zh: 《阿尔诺芬尼夫妇像》（扬·凡·艾克，1434）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Arnolfini Portrait (扬·凡·艾克, 1434) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《阿尔诺芬尼夫妇像》（扬·凡·艾克，1434）——欧洲的油画，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: the maker's The Arnolfini Portrait (1434) renders the faces theme in oil painting, within the human world
+  line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 给欧洲序列添上《阿尔诺芬尼夫妇像》（扬·凡·艾克，1434），理由与油画和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: the maker's The Arnolfini Portrait (1434) appears in the Europe sequence for the texture of its oil painting
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1434, for comparison with related works across periods.
+purpose_en: Brings The Arnolfini Portrait (the maker, 1434) into the Europe sequence as an oil painting reference point for
+  the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1434，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《阿尔诺芬尼夫妇像》（扬·凡·艾克，1434）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《阿尔诺芬尼夫妇像》](https://pre19century.chenhua.net/paintings/1430s/van-eyck-arnolfini-1434-41c57660.jpg)

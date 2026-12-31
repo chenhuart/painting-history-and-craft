@@ -58,17 +58,17 @@ image_processing: long-edge-1600-q82
 image_alt_zh: 《库克船长之死》（约翰·韦伯（原作）；弗朗西斯·朱克斯（刻版），约1790年代）
 image_alt_en: Death of Captain Cook (John Webber (design); Francis Jukes (engraving), 1790s)
 image_credit: 维基共享资源，Public domain；原作：约翰·韦伯（原作）；弗朗西斯·朱克斯（刻版）；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: John Webber (design); Francis Jukes (engraving); file
-  page checked 2026-12-29'
+image_credit_en: 'Wikimedia Commons, Public domain; maker: John Webber (design); Francis Jukes (engraving); file page checked
+  2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Death of Captain Cook, Alexander Turnbull Library.jpg；Public domain；数字复制件。
 description_zh: 据约翰·韦伯参与库克第三次航行时所作图像刻制的《库克船长之死》：画面左侧库克站在水边，被持矛的夏威夷人包围，右侧留出开阔海湾与船只，以历史画构图定格1779年2月14日的冲突。
-description_en: 'Engraved after imagery associated with John Webber on Cook''s third voyage, this print fixes the
-  14 February 1779 confrontation at Kealakekua Bay: Cook stands at the water''s edge on the left, surrounded by
-  Hawaiian warriors, with the bay opening to the right.'
+description_en: 'Engraved after imagery associated with John Webber on Cook''s third voyage, this print fixes the 14 February
+  1779 confrontation at Kealakekua Bay: Cook stands at the water''s edge on the left, surrounded by Hawaiian warriors, with
+  the bay opening to the right.'
 note: '据约翰·韦伯参与库克第三次航行时所作图像刻制的《库克船长之死》：画面左侧库克站在水边，被持矛的夏威夷人包围，右侧留出开阔海湾与船只，以历史画构图定格1779年2月14日的冲突。
 
 
@@ -82,9 +82,8 @@ note: '据约翰·韦伯参与库克第三次航行时所作图像刻制的《�
 purpose_zh: 补入大洋洲与欧洲殖民接触的关键历史图像，补足波利尼西亚/夏威夷题材的冲突叙事样本。
 purpose_en: Adds a key image of Oceanic-European colonial encounter and a conflict narrative from Hawai'i.
 why_here_zh: 此前大洋洲条目以库克船队的港湾与人物版画为主，缺少把“死亡冲突”作为核心的样本；这件作品既是夏威夷历史图像，也暴露欧洲历史画的叙事立场，适合作为反凝视与殖民接触路线的锚点。
-why_here_en: Earlier Oceanic entries were mostly harbours and portraits; this print foregrounds the violent encounter
-  and exposes the narrative stance of European history painting, anchoring the counter-gaze and colonial-contact
-  routes.
+why_here_en: Earlier Oceanic entries were mostly harbours and portraits; this print foregrounds the violent encounter and
+  exposes the narrative stance of European history painting, anchoring the counter-gaze and colonial-contact routes.
 story_routes:
 - war-disaster-witness
 - orientalism-countergaze
@@ -128,15 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: National Library of New Zealand
-  description: 'Engraved after imagery associated with John Webber on Cook''s third voyage, this print fixes the
-    14 February 1779 confrontation at Kealakekua Bay: Cook stands at the water''s edge on the left, surrounded by
-    Hawaiian warriors, with the bay opening to the right.'
+  description: 'Engraved after imagery associated with John Webber on Cook''s third voyage, this print fixes the 14 February
+    1779 confrontation at Kealakekua Bay: Cook stands at the water''s edge on the left, surrounded by Hawaiian warriors, with
+    the bay opening to the right.'
   date_original: 1790s
   source_ref: File:Death of Captain Cook, Alexander Turnbull Library.jpg
   file_or_record: File:Death of Captain Cook, Alexander Turnbull Library.jpg
 evidence:
-  claim: 'Death of Captain Cook (1790s), John Webber (design); Francis Jukes (engraving); Alexander Turnbull Library,
-    Wellington (G-627); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Death of Captain Cook (1790s), John Webber (design); Francis Jukes (engraving); Alexander Turnbull Library, Wellington
+    (G-627); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Death of Captain Cook, Alexander Turnbull Library.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Death_of_Captain_Cook,_Alexander_Turnbull_Library.jpg
@@ -152,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1790sdate QS:P571,+1790-00-00T00:00:00Z/8），记录年份 1790 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

@@ -84,16 +84,13 @@ note: '一幅1889年的布面油画：《星月夜》——圣雷米疗养院窗
 
 
   看这幅画先找星涡：星云涡卷的方向与柏树的焰状互相呼应；再看村庄的安静与天空的沸腾——一静一动，夜空就这样立起来；退后一步看整幅画的蓝与黄比例——夜空的蓝从不是黑的。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《星月夜》，作者或署名为文森特·梵高，年代著录为1889。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1889 oil painting on canvas: "Starry Night" - the night sky outside the window of the Saint-Remy Sanatorium,
-  with swirling nebulae and bright moon, cypress trees rising like flames, and villages lying quietly in the valley. Recorded
-  signed by Vincent van Gogh - a Dutch post-impressionist painter. This painting was painted during the Saint-Rémy Sanatorium
-  - now in the Museum of Modern Art, New York. The painting is 73.7 × 92.1 cm. It is in the public domain.
-
-  In 1889, Van Gogh was in the Saint-Remy Sanatorium. This painting is the night sky he looked out from the bars of the sanatorium:
-  the s'
-why_here_zh: 《星月夜》（文森特·梵高，1889）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 星月夜 (文森特·梵高, 1889) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 《星月夜》（文森特·梵高，1889）是一件欧洲油画（布面）作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 《星月夜》, made by the maker in 1889, is from Europe, in oil on canvas, on the landscape theme. It sits within
+  the cosmos and the Europe sequence, to be read beside works of the same region and of other periods; details follow the
+  source page.
+why_here_zh: 《星月夜》（文森特·梵高，1889）在欧洲序列中的位置由两点决定：油画（布面）的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 《星月夜》 was chosen to give the Europe sequence an oil on canvas work on the landscape theme (the maker, 1889);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - body
 technique_tags:
@@ -115,15 +112,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1889, for comparison with related works across periods.
+purpose_en: Adds the maker's 《星月夜》 (1889) to the Europe sequence as a further oil on canvas sample to read alongside related
+  works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1889，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《星月夜》（1889）放在欧洲天地主题下，作为油画（布面）样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《星月夜》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-starry-night-1889-2f15d5be.jpg)

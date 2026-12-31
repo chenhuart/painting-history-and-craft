@@ -79,15 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 西班牙艺术家佩德罗·贝鲁盖特（Pedro Berruguete）在1470年代和1480年代在意大利度过了十年，其中有一段时间是在罗马度过的，他在这段时间里为教宗西斯笃四世·德拉·罗韦雷（Sixtus IV della
-  Rovere）画了肖像。
-description_en: 'An oil on wood panel, circa 1476–1482: Portrait of Pope Sixtus IV della Rovere. With frame 95.5 x 76 cm,
-  center 70.2 x 51.4 cm, signed Pedro Berruguete, now in the collection of the Cleveland Museum of Art, via the Holden Collection,
-  open under CC0.
-
-  The source notes the artist''s travels: Berruguete was a Spanish artist who spent ten years in Italy in the 1470s and 1480s,
-  including painting a portrait of Pope Sixtus IV in Rome. Sixtus IV (reigned 1471–1484) was a pope from the Rovere family
-  and was famous for building the Sistine Chapel and sponsoring the arts. Spanish painters painted the Pope'
+description_zh: 欧洲的人间主题下收有面孔题材的木板油画作品《教宗西斯笃四世·德拉·罗韦雷肖像》（Pedro Berruguete，c. 1476–82）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Portrait of Pope Sixtus IV della Rovere (Pedro Berruguete, c. 1476–82) — oil on panel from Europe, faces theme,
+  listed under the human world. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
 note: '一幅约 1476–1482 年的木板油画：《教宗西斯笃四世·德拉·罗韦雷肖像》。连同框 95.5×76 厘米，画心 70.2×51.4 厘米，记录署名佩德罗·贝鲁盖特，现藏克利夫兰艺术博物馆，经 Holden Collection
   入藏，以 CC0 开放。
 
@@ -150,19 +145,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《教宗西斯笃四世·德拉·罗韦雷肖像》（Pedro Berruguete，c. 1476–82）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Pope Sixtus IV della Rovere (Pedro Berruguete, c. 1476–82) adds a oil on wood, transferred to ca
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood, transferred to canvas sample to the 欧洲 sequence, dated c. 1476–82, for comparison with related
-  works across periods.
+why_here_zh: 在欧洲序列中，《教宗西斯笃四世·德拉·罗韦雷肖像》（Pedro Berruguete，c. 1476–82）被当作木板油画与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: The Europe sequence keeps Portrait of Pope Sixtus IV della Rovere (Pedro Berruguete, c. 1476–82) for its oil
+  on panel handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come
+  into view.
+purpose_en: Portrait of Pope Sixtus IV della Rovere (Pedro Berruguete, c. 1476–82) is added to the Europe sequence for its
+  oil on panel treatment of the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1476–82，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《教宗西斯笃四世·德拉·罗韦雷肖像》（Pedro Berruguete，c. 1476–82）是欧洲序列新收的木板油画样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![教宗西斯笃四世·德拉·罗韦雷肖像，木板油画，c. 1476–82](https://pre19century.chenhua.net/paintings/1470s/portrait-of-pope-sixtus-iv-della-rovere-1476-4b910989.jpg)

@@ -56,19 +56,18 @@ image_repo: pre19century
 image_original_sha256: c9a0a8503dfcaadc63fee8f646c74d9294498da1c1b9e351976820f9a5922c47
 image_processing: long-edge-1600-q82
 image_alt_zh: 《塔希提奥帕雷阅兵舟队》（威廉·霍奇斯，1776）
-image_alt_en: Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee') (William Hodges,
-  1776)
+image_alt_en: Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee') (William Hodges, 1776)
 image_credit: 维基共享资源，Public domain；原作：威廉·霍奇斯；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: William Hodges; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee')
-  RMG BHC2395.tiff；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee') RMG BHC2395.tiff；Public
+  domain；数字复制件。
 description_zh: 威廉·霍奇斯1776年油画记录塔希提奥帕雷港外的战舟检阅：成排大型双体战舟展开在湾面上，舟上竖起旗帜与木雕船艏，远处山影与云层压低，海面被细密波光覆盖。
-description_en: 'William Hodges''s 1776 canvas records a review of Tahitian war canoes off Oparee: rows of large
-  double-hulled vessels with carved prow boards and standards spread across the bay beneath mountains and clouds.'
+description_en: 'William Hodges''s 1776 canvas records a review of Tahitian war canoes off Oparee: rows of large double-hulled
+  vessels with carved prow boards and standards spread across the bay beneath mountains and clouds.'
 note: '威廉·霍奇斯1776年油画记录塔希提奥帕雷港外的战舟检阅：成排大型双体战舟展开在湾面上，舟上竖起旗帜与木雕船艏，远处山影与云层压低，海面被细密波光覆盖。
 
 
@@ -80,11 +79,10 @@ note: '威廉·霍奇斯1776年油画记录塔希提奥帕雷港外的战舟检�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入波利尼西亚本地政治与航海文化的油画锚点，补足大洋洲仅见版画与肖像的不足。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入波利尼西亚本地政治与航海文化的油画锚点，补足大洋洲仅见版画与肖像的不足。
-purpose_en: Adds an oil-painting anchor for Polynesian political and navigational culture, beyond the earlier prints
-  and portraits.
+purpose_en: Adds an oil-painting anchor for Polynesian political and navigational culture, beyond the earlier prints and portraits.
 why_here_zh: 此前大洋洲绘画缺少描绘波利尼西亚本地社会组织的油画；霍奇斯这件1776年作品把塔希提战舟与港湾全景同时收入，让大洋洲不再只作为被发现的岛屿，而呈现主动展示军力与仪式的社会。
-why_here_en: The archive lacked an oil image of Polynesian social organisation; Hodges's 1776 view captures Tahitian
-  war canoes and ceremony, showing Oceanic society actively staging power rather than merely being discovered.
+why_here_en: The archive lacked an oil image of Polynesian social organisation; Hodges's 1776 view captures Tahitian war canoes
+  and ceremony, showing Oceanic society actively staging power rather than merely being discovered.
 story_routes:
 - sky-sea-mountain-sublime
 - pilgrimage-trade-colonization
@@ -129,14 +127,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: http://collections.rmg.co.uk/collections/objects/13871
-  description: 'William Hodges''s 1776 canvas records a review of Tahitian war canoes off Oparee: rows of large
-    double-hulled vessels with carved prow boards and standards spread across the bay beneath mountains and clouds.'
+  description: 'William Hodges''s 1776 canvas records a review of Tahitian war canoes off Oparee: rows of large double-hulled
+    vessels with carved prow boards and standards spread across the bay beneath mountains and clouds.'
   date_original: '1776'
   source_ref: File:Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee') RMG BHC2395.tiff
   file_or_record: File:Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee') RMG BHC2395.tiff
 evidence:
-  claim: 'Review of the War Galleys at Tahiti (''The Fleet of Otaheite assembled at Oparee'') (1776), William Hodges;
-    National Maritime Museum, Greenwich (BHC2395); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Review of the War Galleys at Tahiti (''The Fleet of Otaheite assembled at Oparee'') (1776), William Hodges; National
+    Maritime Museum, Greenwich (BHC2395); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Review of the War Galleys at Tahiti ('The Fleet of Otaheite assembled at Oparee') RMG BHC2395.tiff
   reference_url: https://commons.wikimedia.org/wiki/File:Review_of_the_War_Galleys_at_Tahiti_(%27The_Fleet_of_Otaheite_assembled_at_Oparee%27)_RMG_BHC2395.tiff
@@ -152,6 +150,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1776date QS:P571,+1776-00-00T00:00:00Z/9），记录年份 1776 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

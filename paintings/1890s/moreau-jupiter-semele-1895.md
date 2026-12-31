@@ -87,18 +87,13 @@ note: '居斯塔夫·莫罗 1895 年的布面油画，213 × 233 厘米，巴黎
 
 
   莫罗美术馆由画家本人捐赠给巴黎，收藏他最完整的一批作品，此件即其中之一。在象征主义一路，莫罗证明神话可以不被复述，而能被重绘成一场关于欲望与恐惧的梦。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《朱庇特与塞墨勒》，作者或署名为居斯塔夫·莫罗，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gustave Moreau, 1895 oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris, public domain. The theme is
-  taken from Greek mythology: the moment when Jupiter, the king of the gods, meets the mortal woman Semele.
-
-  The original text of the myth can be found in Ovid''s "Metamorphoses": Jupiter approached Semele in mortal form, and fire
-  and thunder were his symbols. Moreau is a representative painter of Symbolism. Throughout his life, he constructed palace-like
-  light and fire in Jewish and Greek themes. The pictures are like stage settings and the characters are like priests in rituals.
-
-  When lookin'
-why_here_zh: 《朱庇特与塞墨勒》（居斯塔夫·莫罗，1895）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 朱庇特与塞墨勒 (居斯塔夫·莫罗, 1895) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《朱庇特与塞墨勒》（居斯塔夫·莫罗，1895）是欧洲的一件油画（布面）作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理油画（布面）的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 《朱庇特与塞墨勒》 (the maker, 1895) is an oil on canvas work from Europe, belonging to the faces theme under the human
+  world. Look first at how the subject is arranged and how the surface of the oil on canvas is handled; title, maker and date
+  follow the source record.
+why_here_zh: 欧洲序列收下《朱庇特与塞墨勒》（居斯塔夫·莫罗，1895），看的是它以油画（布面）处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: '《朱庇特与塞墨勒》 (the maker, 1895) joins the Europe sequence because it pairs oil on canvas with the faces theme: it
+  can be read against entries from other periods and other regions alike.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -120,15 +115,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: 《朱庇特与塞墨勒》 (the maker, 1895) enters the Europe sequence as an oil on canvas specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的油画（布面）：《朱庇特与塞墨勒》（居斯塔夫·莫罗，1895），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《朱庇特与塞墨勒》](https://paint19c.chenhua.net/paintings/1890s/moreau-jupiter-semele-1895-3dca4d26.jpg)

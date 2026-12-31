@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Baines-King William's Town and the Buffalo River-0683.jpg；Public domain；数字复制件。
 description_zh: 贝恩斯1850年1月3日描绘东开普边境的威廉王城与布法罗河：前景河岸与渡口一带聚集着牛拉篷车、行人及牲畜，中景城镇的低矮建筑与教堂沿坡地展开，布法罗河水面与远处丘陵、宽阔天空构成背景。画家以开阔视线和细密人物点景，记录城镇、河流与交通路线之间的关系。
-description_en: 'On 3 January 1850 Baines painted King William''s Town and the Buffalo River in the eastern Cape:
-  ox-drawn wagons, travellers and livestock gather near the river crossing in the foreground, low town buildings
-  and a church rise across the slope, and the Buffalo River and distant hills open behind them.'
+description_en: 'On 3 January 1850 Baines painted King William''s Town and the Buffalo River in the eastern Cape: ox-drawn
+  wagons, travellers and livestock gather near the river crossing in the foreground, low town buildings and a church rise
+  across the slope, and the Buffalo River and distant hills open behind them.'
 note: '贝恩斯1850年1月3日描绘东开普边境的威廉王城与布法罗河：前景河岸与渡口一带聚集着牛拉篷车、行人及牲畜，中景城镇的低矮建筑与教堂沿坡地展开，布法罗河水面与远处丘陵、宽阔天空构成背景。画家以开阔视线和细密人物点景，记录城镇、河流与交通路线之间的关系。
 
 
@@ -79,12 +79,11 @@ note: '贝恩斯1850年1月3日描绘东开普边境的威廉王城与布法罗�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东开普边境城镇与布法罗河景观，补足南非绘画中城镇、河流与运输路线的空间样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入东开普边境城镇与布法罗河景观，补足南非绘画中城镇、河流与运输路线的空间样本。
-purpose_en: Adds a King William's Town and Buffalo River view, expanding eastern Cape frontier towns, waterways
-  and transport routes in South African painting.
+purpose_en: Adds a King William's Town and Buffalo River view, expanding eastern Cape frontier towns, waterways and transport
+  routes in South African painting.
 why_here_zh: 此前站内南非条目已见科萨酋长聚落与英军营地，但缺少边境城镇及其河流渡口的独立画面；这件1850年作品把牛车、城镇、教堂与布法罗河并置，可与桑迪莱聚落、第74团营地共同构成东开普边疆的城镇—聚落—军营三角。
-why_here_en: The archive had a Xhosa chief's homestead and a British camp but no standalone frontier town and river
-  crossing; this 1850 view links ox-wagons, town buildings, church and Buffalo River to complete the eastern Cape
-  triangle.
+why_here_en: The archive had a Xhosa chief's homestead and a British camp but no standalone frontier town and river crossing;
+  this 1850 view links ox-wagons, town buildings, church and Buffalo River to complete the eastern Cape triangle.
 story_routes:
 - landscape-empire-survey
 - city-architecture
@@ -128,15 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Own work
-  description: 'On 3 January 1850 Baines painted King William''s Town and the Buffalo River in the eastern Cape:
-    ox-drawn wagons, travellers and livestock gather near the river crossing in the foreground, low town buildings
-    and a church rise across the slope, and the Buffalo River and distant hills open behind them.'
+  description: 'On 3 January 1850 Baines painted King William''s Town and the Buffalo River in the eastern Cape: ox-drawn
+    wagons, travellers and livestock gather near the river crossing in the foreground, low town buildings and a church rise
+    across the slope, and the Buffalo River and distant hills open behind them.'
   date_original: 3 January 1850
   source_ref: File:Thomas Baines-King William's Town and the Buffalo River-0683.jpg
   file_or_record: File:Thomas Baines-King William's Town and the Buffalo River-0683.jpg
 evidence:
-  claim: 'King William''s Town and the Buffalo River (3 January 1850), Thomas Baines; Iziko William Fehr Collection,
-    Cape Town; source: Wikimedia Commons file page and license metadata.'
+  claim: 'King William''s Town and the Buffalo River (3 January 1850), Thomas Baines; Iziko William Fehr Collection, Cape
+    Town; source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Baines-King William's Town and the Buffalo River-0683.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Baines-King_William's_Town_and_the_Buffalo_River-0683.jpg
@@ -152,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（3 January 1850date QS:P571,+1850-01-03T00:00:00Z/11），记录年份 1850 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

@@ -59,16 +59,9 @@ curation_theme: 城市与日常
 attribution_status: confirmed
 version_status: original
 provenance_note: 公版图像；本页不作真伪或完残状态鉴定。
-description_zh: 莱热《蓝衣女子》，1912，布面油画，193 × 129.9 厘米，巴塞尔艺术博物馆。一个女性形体被拆成巨大的圆柱、圆锥和蓝色色块；白、黑、红与蓝相互挤压，像机器零件，又像人体的局部。
-description_en: 'Léger painted the body as a machine, but he did not turn people into machines. The blue blocks are clothes
-  and space; the white columns are arms and pipes. The longer you look, the harder it becomes to decide whether you''re looking
-  at a person or a collection of parts.
-
-  Léger, "Woman in Blue", 1912, oil on canvas, 193 × 129.9 cm, collected by the Kunstmuseum Basel. A female form is dismantled
-  into huge cylinders, cones and blue blocks; white, black, red and blue are squeezed together, like machine parts and parts
-  of the human body.
-
-  Léger pushed Cubism toward a mechanical feel around 1912: cylin'
+description_zh: 《蓝衣女子》（费尔南·莱热，1912）是一件欧洲油画作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Fernand Léger's Woman in Blue (1912) renders the faces theme in oil painting, within the human world line
+  of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 evidence:
   claim: 1912；oil on canvas；193 × 129.9 cm；Kunstmuseum Basel
   basis: 维基共享资源文件页与通行馆藏著录逐项核对
@@ -118,10 +111,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《蓝衣女子》（费尔南·莱热，1912）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Woman in Blue (Fernand Léger, 1912) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+why_here_zh: 《蓝衣女子》归入欧洲序列，着眼点在油画与面孔两个面向：1912的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Woman in Blue (Fernand Léger, 1912) serves as an example of oil painting and faces imagery;
+  set against works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.
+purpose_en: Within the Europe sequence, Woman in Blue (Fernand Léger, 1912) provides an oil painting point of comparison on
+  the faces theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -133,10 +127,12 @@ image_bytes: 443123
 image_original_sha256: c6b371345a6578effba0bf9150a7fa3a59e2fa54b3a63739a408363dbe5cf86a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《蓝衣女子》（费尔南·莱热，1912）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 莱热把身体当成机器来画，但不是把人变成机器。蓝色的大块是衣服，也是空间；白色的圆柱是手臂，也是管道。你看得越久，越难决定自己是在看一个人，还是一组零件。

@@ -63,12 +63,12 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Pompeii Ruins Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco,
-  c. 50 BC (48445612742).jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Pompeii Ruins Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco, c. 50 BC
+  (48445612742).jpg；Public domain；数字复制件。
 description_zh: 庞贝城外秘仪别墅的一间厅室四壁绘满近乎真人尺度的连续人物场景：一名女子在仪式中, 其他人围绕狄奥尼索斯秘仪展开准备、诵读、舞蹈与显灵。背景采用明亮的庞贝红，人物衣褶、姿态和目光把观者引入一场需要逐段解读的仪典。
-description_en: A continuous cycle of near-life-size figures wraps a hall in the Villa of the Mysteries outside
-  Pompeii, depicting initiation rites associated with Dionysus against the intense Pompeian red; gesture, drapery
-  and gaze guide the viewer through a sequence of ritual stages.
+description_en: A continuous cycle of near-life-size figures wraps a hall in the Villa of the Mysteries outside Pompeii, depicting
+  initiation rites associated with Dionysus against the intense Pompeian red; gesture, drapery and gaze guide the viewer through
+  a sequence of ritual stages.
 note: '庞贝城外秘仪别墅的一间厅室四壁绘满近乎真人尺度的连续人物场景：一名女子在仪式中, 其他人围绕狄奥尼索斯秘仪展开准备、诵读、舞蹈与显灵。背景采用明亮的庞贝红，人物衣褶、姿态和目光把观者引入一场需要逐段解读的仪典。
 
 
@@ -82,8 +82,8 @@ note: '庞贝城外秘仪别墅的一间厅室四壁绘满近乎真人尺度的�
 purpose_zh: 补入欧洲的湿壁画样本，用于完成区域配额并扩展该地区在60年前后图像脉络中的覆盖。
 purpose_en: Adds a fresco sample from Europe to complete the regional quota and broaden coverage around 60.
 why_here_zh: 秘仪别墅壁画是古典绘画史中少见的完整大型叙事壁画，也是理解罗马绘画空间、宗教与宅邸功能的关键作品。补入后可与庞贝住宅壁画、博斯科雷亚莱别墅及文艺复兴对古典壁画的复兴对读。
-why_here_en: The Villa of the Mysteries cycle is one of the rare complete large-scale narrative programs from classical
-  antiquity, central to understanding Roman wall painting, cult ritual and domestic architecture.
+why_here_en: The Villa of the Mysteries cycle is one of the rare complete large-scale narrative programs from classical antiquity,
+  central to understanding Roman wall painting, cult ritual and domestic architecture.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -126,16 +126,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 'Pompeii Ruins: Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco, c. 50 BC'
-  description: A continuous cycle of near-life-size figures wraps a hall in the Villa of the Mysteries outside Pompeii,
-    depicting initiation rites associated with Dionysus against the intense Pompeian red; gesture, drapery and gaze
-    guide the viewer through a sequence of ritual stages.
+  description: A continuous cycle of near-life-size figures wraps a hall in the Villa of the Mysteries outside Pompeii, depicting
+    initiation rites associated with Dionysus against the intense Pompeian red; gesture, drapery and gaze guide the viewer
+    through a sequence of ritual stages.
   date_original: c. 60 BCE
   source_ref: File:Pompeii Ruins Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco, c. 50 BC (48445612742).jpg
-  file_or_record: File:Pompeii Ruins Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco, c. 50 BC
-    (48445612742).jpg
+  file_or_record: File:Pompeii Ruins Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco, c. 50 BC (48445612742).jpg
 evidence:
-  claim: 'Frescoes of the Villa of the Mysteries (c. 60 BCE), Unknown Roman workshop; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Frescoes of the Villa of the Mysteries (c. 60 BCE), Unknown Roman workshop; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Pompeii Ruins Scenes of a Dionysiac Mystery Cult, Villa of the Mysteries Fresco, c. 50 BC (48445612742).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Scenes_of_a_Dionysiac_Mystery_Cult,_Villa_of_the_Mysteries_Fresco,_c._50_BC_(48445612742).jpg
@@ -151,6 +150,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 2019-08-02 20:22（年 2019），与记录年份 60 不一致，待核。
 ---
 
 ## 中文

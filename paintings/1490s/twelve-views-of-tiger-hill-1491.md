@@ -79,12 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'General catalog of an album with colors on paper made after about 1490: The complete version of Shen Zhou''s
-  "Twelve Views of Tiger Hill", together with mountings, measuring 36.5 x 49.9 cm. The record is signed by Shen Zhou—the founder
-  of the Wumen School of Painting in the Ming Dynasty. He was a native of Cheung Chau and was not eligible for imperial examinations
-  in his life—now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, open to
-  CC0. This website records each scene in the album separately, and this article is the overall record of the enti'
+description_zh: 《虎丘十二景》（沈周，after 1490）以纸本设色完成，属于中国的馆藏题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Twelve Views of Tiger Hill (Shen Zhou, after 1490) is a work from China in ink and colour on paper on the
+  museum collections theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
 note: '一部约 1490 年后的纸本设色册页总目：沈周《虎丘十二景》全本，连同裱件通幅 36.5×49.9 厘米。记录署名沈周——明代吴门画派的开创者，长洲人，一生不应科举——现藏克利夫兰艺术博物馆，经 Leonard C. Hanna
   Jr. 基金入藏，CC0 开放。本站以组册中各景分条著录，此条为全集总记录。
 
@@ -146,19 +144,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《虎丘十二景》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Twelve Views of Tiger Hill (Shen Zhou, after 1490) adds a Album of twelve leaves; ink or sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album of twelve leaves; ink or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 沈周的《虎丘十二景》（after 1490）出现在中国序列，凭的是纸本设色的质地与馆藏的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Placed in the China sequence, Twelve Views of Tiger Hill (Shen Zhou, after 1490) adds an ink and colour on paper
+  sample and a reference point for the museum collections theme; read with works from the same region and beyond, the thread
+  becomes fuller.
+purpose_en: Adds an ink and colour on paper work to the China sequence — Twelve Views of Tiger Hill (Shen Zhou, after 1490)
+  — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《虎丘十二景》（沈周，after 1490）是中国序列新收的纸本设色样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![虎丘十二景，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/twelve-views-of-tiger-hill-1491-6391973e.jpg)

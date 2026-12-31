@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 研究表明，这幅肖像画可能描绘的是伊丽莎白·布思比（Elizabeth Boothby，1590–1658），一位伦敦知名商人的女儿。
-description_en: 'An early Baroque oil on wood portrait: "Portrait of a Lady, Possibly Elizabeth Boothby", 65.7 x 56 cm center,
-  93.5 x 78 cm framed. Record signed Cornelis Jonson, dated 1619, now in the collection of the Cleveland Museum of Art, gifted
-  by Mr. and Mrs. Noah L. Butkin, open under CC0.
-
-  Source descriptions reserve a cautious judgement: research suggests that the portrait may depict Elizabeth Boothby (1590–1658),
-  the daughter of a prominent London merchant. Portraits of daughters of merchant families were an emerging demand in seventeenth-century
-  England—wealth was no longer solely proven by title,'
+description_zh: Cornelis Jonson的《一位女士的肖像，可能是伊丽莎白·布思比》（1619）以木板油画呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Cornelis Jonson's Portrait of a Woman, possibly Elizabeth Boothby (1619) renders the faces theme in oil on
+  panel, within the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
 note: '一幅巴洛克早期的木板油画肖像：《一位女士的肖像，可能是伊丽莎白·布思比》，画心六五.七×五六厘米，装框后九三点.五×七十八厘米。记录署名 Cornelis Jonson，年代标为 1619 年，现藏克利夫兰艺术博物馆，由 Mr.
   and Mrs. Noah L. Butkin 捐赠，以 CC0 开放。
 
@@ -138,18 +134,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《一位女士的肖像，可能是伊丽莎白·布思比》（Cornelis Jonson，1619）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman, possibly Elizabeth Boothby (Cornelis Jonson, 1619) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1619, for comparison with related works across periods.
+why_here_zh: 在欧洲的面孔题材条目之间，《一位女士的肖像，可能是伊丽莎白·布思比》（Cornelis Jonson，1619）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Portrait of a Woman, possibly Elizabeth Boothby was chosen to give the Europe sequence an oil on panel work on
+  the faces theme (Cornelis Jonson, 1619); it reads well against entries from the same region and from other periods.
+purpose_en: Adds an oil on panel work to the Europe sequence — Portrait of a Woman, possibly Elizabeth Boothby (Cornelis Jonson,
+  1619) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1619，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的木板油画：《一位女士的肖像，可能是伊丽莎白·布思比》（Cornelis Jonson，1619），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一位女士的肖像，可能是伊丽莎白·布思比，木板油画，1619](https://pre19century.chenhua.net/paintings/1610s/portrait-of-a-woman-possibly-elizabeth-boothby-1619-43fab19f.jpg)

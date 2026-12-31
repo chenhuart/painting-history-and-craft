@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 拉文纳圣维塔莱教堂《狄奥多拉皇后与随从》镶嵌画，约 547 年。
-description_en: 'This mosaic in the Church of San Vitale in Ravenna, Italy, was painted around AD 547 and depicts Empress
-  Theodora, wife of the Byzantine Emperor Justinian, and her accompanying court. The Queen wears a crown, a purple cloak,
-  and holds the Holy Grail. She stands between the depicted curtain and the fountain, and her accompanying ladies are lined
-  up beside her.
-
-  The picture is made of stained glass and small pieces of stone. The gold background and purple clothes flicker in the candlelight.
-  The figure is slender and standing frontally, with almost no spatial perspective; this solemn and flat comp'
+description_zh: 拉文纳无名镶嵌画师的《圣维塔莱教堂：狄奥多拉皇后镶嵌画》（约 547）以镶嵌壁画呈现信仰题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Empress Theodora Mosaic, San Vitale, Ravenna (Anonymous Ravennate mosaicist, 约 547) is a mosaic mural work
+  from Europe, belonging to the faith theme under the human world. Look first at how the subject is arranged and how the surface
+  of the mosaic mural is handled; title, maker and date follow the source record.
 note: '这幅镶嵌画位于意大利拉文纳的圣维塔莱教堂，约作于公元 547 年，描绘拜占庭皇帝查士丁尼的妻子狄奥多拉皇后与随行宫廷。皇后头戴宝冠、身披紫色斗篷，手捧圣杯，站在描绘的帷幕与喷泉之间，随行贵妇排列在侧。
 
 
@@ -100,18 +96,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣维塔莱教堂：狄奥多拉皇后镶嵌画》（拉文纳无名镶嵌画师，约 547）为欧洲序列提供一件镶嵌壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Empress Theodora Mosaic, San Vitale, Ravenna (Anonymous Ravennate mosaicist, 约 547) adds a Mosaic sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Mosaic sample to the 欧洲 sequence, dated 约 547, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《圣维塔莱教堂：狄奥多拉皇后镶嵌画》（拉文纳无名镶嵌画师，约 547）是镶嵌壁画与信仰题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: Empress Theodora Mosaic, San Vitale, Ravenna (Anonymous Ravennate mosaicist, 约 547) is in the Europe sequence
+  because it turns the faith theme into a mosaic mural image; read with other entries, differences of period and medium come
+  to the fore.
+purpose_en: Empress Theodora Mosaic, San Vitale, Ravenna (Anonymous Ravennate mosaicist, 约 547) enters the Europe sequence
+  as a mosaic mural specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件镶嵌壁画样本，年代著录为约 547，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《圣维塔莱教堂：狄奥多拉皇后镶嵌画》（拉文纳无名镶嵌画师，约 547）放进欧洲绘画的信仰线索，与同序列的镶嵌壁画作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

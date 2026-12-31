@@ -84,17 +84,12 @@ note: '一幅1872年的布面油画：《印象·日出》——勒阿弗尔港�
 
 
   看这幅画先找那轮橙红的太阳：它是全画唯一清晰的形状，其余都在雾里化着；再看水面那道倒影的光柱——太阳把路画在海面上，光才是主角，港口只是布景；最后退远一步，问自己是否还记得船的样子——记不住，就对了。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《印象·日出》，作者或署名为克劳德·莫奈，年代著录为1872。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1872 oil painting on canvas: "Impression: Sunrise" - In the morning fog in Le Havre Port, the orange sun
-  hangs between the water and the sky, and several boat shadows float on the gray-blue water. Recorded and signed by Claude
-  Monet - the leader of French Impressionism - now in the Monet Museum of Marmondin, Paris. The painting is 48 x 63 cm and
-  is in the public domain.
-
-  In 1872, Monet returned to his hometown of Le Havre and painted the fog in the port in the early morning: the sun is the
-  only clear shape in the painting, and the shadows of ships, cranes and smoke all dissolve into brushstr'
-why_here_zh: 《印象·日出》（克劳德·莫奈，1872）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 印象·日出 (克劳德·莫奈, 1872) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 作为欧洲的一件油画（布面），《印象·日出》（克劳德·莫奈，1872）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看油画（布面）的材质怎样改变观看的节奏。
+description_en: The Europe work 《印象·日出》 (the maker, 1872) is made in oil on canvas. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the oil on canvas.
+why_here_zh: 在欧洲序列中，《印象·日出》（克劳德·莫奈，1872）被当作油画（布面）与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: The Europe sequence keeps 《印象·日出》 (the maker, 1872) for its oil on canvas handling of the landscape theme; set
+  beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - city-streets
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1872, for comparison with related works across periods.
+purpose_en: 《印象·日出》 (the maker, 1872) fills an oil on canvas place in the Europe sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1872，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲风景线索里加入《印象·日出》（克劳德·莫奈，1872），作为油画（布面）的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《印象·日出》](https://paint19c.chenhua.net/paintings/1870s/monet-impression-sunrise-1872-c561a581.jpg)

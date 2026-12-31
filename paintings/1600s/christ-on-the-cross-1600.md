@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 埃尔·格列柯（西班牙语意为“希腊人”）在其故乡克里特岛接受了小幅宗教画（圣像）的绘画训练。
-description_en: 'An oil on canvas painting, c. 1600–1600: The Death of Jesus on the Cross, center 193 × 116 cm. Recorded signed
-  El Greco; now in the collection of the Cleveland Museum of Art, donated by the Hanna Foundation, open under CC0.
-
-  Source Note: El Greco (Spanish for "Greek") received training in the painting of small religious paintings (icons) in his
-  native Crete. Christ on the cross is the core subject of religious painting: El Greco''s image of Christ is slender, dynamic
-  and cold in color - the influence of icon training and the Venetian School are superimposed on him to form a unique style.
-  The tre'
+description_zh: 《耶稣死在十字架上》由El Greco作于c. 1600–1610，欧洲，油画，信仰题材。它被放进信仰主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Christ on the Cross, made by El Greco in c. 1600–1610, is from Europe, in oil painting, on the faith theme.
+  It sits within faith and the Europe sequence, to be read beside works of the same region and of other periods; details follow
+  the source page.
 note: '一幅约 1600–10 年的布面油画：《耶稣死在十字架上》，画心 193×116 厘米。记录署名埃尔·格列柯（El Greco）；现藏克利夫兰艺术博物馆，经 Hanna 基金捐赠入藏，以 CC0 开放。
 
 
@@ -141,18 +137,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《耶稣死在十字架上》（El Greco，c. 1600–1610）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Christ on the Cross (El Greco, c. 1600–1610) adds a oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1600–1610, for comparison with related works across periods.
+why_here_zh: 在欧洲序列中，《耶稣死在十字架上》（El Greco，c. 1600–1610）被当作油画与信仰题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: Christ on the Cross (El Greco, c. 1600–1610) is in the Europe sequence because it turns the faith theme into
+  an oil painting image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Brings Christ on the Cross (El Greco, c. 1600–1610) into the Europe sequence as an oil painting reference point
+  for the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1600–1610，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《耶稣死在十字架上》（El Greco，c. 1600–1610）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![耶稣死在十字架上，油画，c. 1600–1610](https://pre19century.chenhua.net/paintings/1600s/christ-on-the-cross-1600-b70550a7.jpg)

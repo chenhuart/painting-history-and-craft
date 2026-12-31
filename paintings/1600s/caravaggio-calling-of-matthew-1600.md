@@ -94,17 +94,14 @@ note: '一幅 1599–1600 年的布面油画：《圣马太蒙召》，322×340 
 
 
   看的时候先找光：那道斜光就是「召」的视觉化。再看马太的手势：指己之问，是全画的转折，也是人物与观者的连接点——明暗对照法把神圣事件画进当代酒馆。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《圣马太蒙召》，作者或署名为卡拉瓦乔，年代著录为1599–1600。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil on canvas painting from 1599–1600: The Calling of St. Matthew, 322 x 340 centimeters – a massive work
-  of over three metres. Recorded signed Caravaggio; now in the Basilica of San Luigi de Francesi, Rome, in the public domain.
-  The source site does not provide a description of the scene, but here is an overview based on the subject matter tradition
-  and Caravaggio''s recognized style.
-
-  The call of St. Matthew is taken from the Gospel of Matthew: Matthew, the tax collector, was sitting at the tax booth collecting
-  taxes. Christ and Peter passed by and pointed to him with one hand - "Follow me.'
-why_here_zh: 《圣马太蒙召》（卡拉瓦乔，1599–1600）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Calling of Saint Matthew (卡拉瓦乔, 1599–1600) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《圣马太蒙召》（卡拉瓦乔，1599–1600）——欧洲的油画，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Calling of Saint Matthew (the maker, 1599–1600) is an oil painting work from Europe, belonging to the
+  faces theme under the human world. Look first at how the subject is arranged and how the surface of the oil painting is
+  handled; title, maker and date follow the source record.
+why_here_zh: 在欧洲的面孔题材条目之间，《圣马太蒙召》（卡拉瓦乔，1599–1600）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, The Calling of Saint Matthew (the maker, 1599–1600) serves as an example of oil painting
+  and faces imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and
+  changed over time.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -126,15 +123,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1599–1600, for comparison with related works across periods.
+purpose_en: 'An oil painting entry for the Europe sequence: The Calling of Saint Matthew (the maker, 1599–1600), set beside
+  works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1599–1600，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的油画：《圣马太蒙召》（卡拉瓦乔，1599–1600），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《圣马太蒙召》](https://pre19century.chenhua.net/paintings/1600s/caravaggio-calling-of-matthew-1600-b15c3300.jpg)

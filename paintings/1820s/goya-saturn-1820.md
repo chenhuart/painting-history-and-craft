@@ -84,17 +84,14 @@ note: '一幅1819–1823年间的油画：《农神吞噬其子》——罗马�
 
 
   看这幅画先看那只举到画面外的手：它几乎要伸出画框——黑暗里的暴力需要一个出口；再看父亲的眼睛，白多黑少，疯与醒的界线就画在那里。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（壁画转布面）文献《农神吞噬其子》，作者或署名为弗朗西斯科·戈雅，年代著录为1819–1823。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from 1819 to 1823: "Saturn Devouring His Son" - the Roman god of agriculture, Saturn, bites
-  his son''s head, the whites of his eyes roll up, and his limbs struggle in the darkness. Recorded and signed by Francisco
-  Goya - who at this time had entered the period of black painting he created in the "House of Pleasure" on the outskirts
-  of Madrid - is now in the Prado Museum in Madrid. It was transferred to canvas around 1820. The frame is 143.5 × 81.4 cm.
-  It is in the public domain.
-
-  Saturn was the Roman version of Cronus in Greek mythology: he swallowed newborn children to prevent h'
-why_here_zh: 《农神吞噬其子》（弗朗西斯科·戈雅，1819–1823）为欧洲序列提供一件油画（壁画转布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 农神吞噬其子 (弗朗西斯科·戈雅, 1819–1823) adds a 油画（壁画转布面） sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《农神吞噬其子》（弗朗西斯科·戈雅，1819–1823）为欧洲的油画（壁画转布面）作品，题材属灾变，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: '《农神吞噬其子》 (the maker, 1819–1823) sits under human affairs: Europe, oil transferred from mural to canvas, disasters
+  theme. It can be set against works on the disasters theme from other periods to see how a different oil transferred from
+  mural to canvas treats the same subject.'
+why_here_zh: 欧洲序列收下《农神吞噬其子》（弗朗西斯科·戈雅，1819–1823），看的是它以油画（壁画转布面）处理灾变题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: the maker's 《农神吞噬其子》 (1819–1823) appears in the Europe sequence for the texture of its oil transferred from mural
+  to canvas and its handling of the disasters theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -116,15 +113,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（壁画转布面） sample to the 欧洲 sequence, dated 1819–1823, for comparison with related works across periods.
+purpose_en: 《农神吞噬其子》 (the maker, 1819–1823) enters the Europe sequence as an oil transferred from mural to canvas specimen
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（壁画转布面）样本，年代著录为1819–1823，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《农神吞噬其子》（弗朗西斯科·戈雅，1819–1823）补入欧洲序列，用来观察油画（壁画转布面）在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《农神吞噬其子》](https://paint19c.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg)

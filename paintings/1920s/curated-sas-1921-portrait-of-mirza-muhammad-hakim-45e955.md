@@ -70,21 +70,23 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early
   17th century. Ink, colors, and gold on paper, British Museum, London (1921-10-11-03).jpg；Public domain；数字复制件。
-description_zh: 《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or ear》是南亚南亚传统绘画中的一件细密画作品，作者为Aqa
-  Riza，年代约1921年。画面属于面孔题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: 'Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or ear by Aqa Riza (c.
-  1921) is a Miniature painting work in the Traditional painting of South Asia tradition of South Asia. The image opens a
-  selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record
-  documents the object.'
-note: 《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or ear》是南亚南亚传统绘画中的一件细密画作品，作者为Aqa
-  Riza，年代约1921年。画面属于面孔题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为南亚序列补充一件细密画样本，扩展该地区在1921年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the South Asia sequence, broadening the region's visual record around 1921
-  and supporting comparison with related works.
-why_here_zh: 《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. 》（Aqa Riza，约1921年）纳入南亚图像序列，作为细密画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the South Asia sequence, Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 1
-  (Aqa Riza, 1921) serves as a Miniature painting example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_zh: 《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
+  Ink, colors, and gold on paper, British Mus》由Aqa Riza作于1921，南亚，细密画，面孔题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The South Asia work Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or
+  early 17th century. Ink, colors, and gold on paper, British Mus (Aqa Riza, 1921) is made in miniature. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the miniature.
+note: 《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century. Ink, colors,
+  and gold on paper, British Mus》由Aqa Riza作于1921，南亚，细密画，面孔题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+purpose_zh: 《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century. Ink,
+  colors, and gold on paper, British Mus》——南亚序列中的细密画条目（1921），供与同地区及跨区域的面孔题材作品对读。
+purpose_en: Brings Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
+  Ink, colors, and gold on paper, British Mus (Aqa Riza, 1921) into the South Asia sequence as a miniature reference point
+  for the faces theme.
+why_here_zh: 南亚序列用《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
+  Ink, colors, and gold on paper, British Mus》（Aqa Riza，1921）来代表细密画在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
+  Ink, colors, and gold on paper, British Mus (Aqa Riza, 1921) to the South Asia sequence has to do with miniature and faces:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -168,26 +170,31 @@ commons_verification:
   description: 'Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
     Ink, colors, and gold on paper, British Museum, London (1921-10-11-03) "Fig. 11. Aqa Riza (?), Portrait of Mirza Muhammad
     Hakim with '
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1921 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century. Ink, colors, and gold on paper, British Mus》](https://paint20c.chenhua.net/paintings/1920s/curated-sas-1921-portrait-of-mirza-muhammad-hakim-45e955-b42d910e.jpg)
 
-《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or ear》是南亚南亚传统绘画中的一件细密画作品，作者为Aqa Riza，年代约1921年。画面属于面孔题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century. Ink, colors, and gold on paper, British Mus》由Aqa Riza作于1921，南亚，细密画，面孔题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的细密画样本，用于扩展该地区在1921年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century. Ink, colors, and gold on paper, British Mus](https://paint20c.chenhua.net/paintings/1920s/curated-sas-1921-portrait-of-mirza-muhammad-hakim-45e955-b42d910e.jpg)
 
-Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or ear by Aqa Riza (c. 1921) is a Miniature painting work in the Traditional painting of South Asia tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+The South Asia work Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century. Ink, colors, and gold on paper, British Mus (Aqa Riza, 1921) is made in miniature. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the miniature.
 
 The visual history of South Asia spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

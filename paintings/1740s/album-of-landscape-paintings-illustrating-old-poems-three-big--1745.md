@@ -83,14 +83,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《山水画册：古诗意境》：三棵大树，溪畔坐着一位老人，1745年。华岩（中国，1682–约1765）。
-description_en: 'A Chinese album with color on paper from 1745: "Anti-Antique Poetic Album·Three Big Trees and an Old Man
-  Sitting by the Stream", each opening is 11.2 × 13.1 cm, and the album is 15.4 × 18.5 cm when closed. Source site records:
-  Hua Yan (Chinese, 1682–ca. 1765), "Landscape Painting Album: Artistic Conception of Ancient Poetry", 1745; acquired by the
-  Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
-
-  The three big trees and the old man by the stream are a very simple composition proposition: the trees occupy most of the
-  painting, and the people are pressed very small, sitting'
+description_zh: 《仿古诗意册页·三株大树，溪边坐一老者》（華喦，1745）是一件中国纸本设色作品，题材为文字。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on
+  the Bank (Hua Yan, 1745) — ink and colour on paper from China, text theme, listed under all things. Composition, light and
+  material can all serve as entry points for comparison with other works in the sequence.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意册页·三株大树，溪边坐一老者》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《山水画册：古诗意境》，1745年；克利夫兰艺术博物馆以
   Perkins 纪念基金入藏，CC0 开放。
 
@@ -155,19 +151,23 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意册页·三株大树，溪边坐一老者》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Three Big Trees,  (Hua Yan, 1745) adds a album leaf, ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a album leaf, ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 《仿古诗意册页·三株大树，溪边坐一老者》归入中国序列，着眼点在纸本设色与文字两个面向：1745的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。
+why_here_en: 'Placed in the China sequence, Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream
+  with an Old Man Sitting on the Bank (Hua Yan, 1745) adds an ink and colour on paper sample and a reference point for the
+  text theme; read with works from the same region and beyond, the thread becomes fuller.'
+purpose_en: 'Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on the
+  Bank (Hua Yan, 1745) fills an ink and colour on paper place in the China sequence, allowing comparison of composition and
+  materials.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《仿古诗意册页·三株大树，溪边坐一老者》（華喦，1745）是中国序列新收的纸本设色样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意册页·三株大树，溪边坐一老者，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-three-big--1745-c0d9dd57.jpg)

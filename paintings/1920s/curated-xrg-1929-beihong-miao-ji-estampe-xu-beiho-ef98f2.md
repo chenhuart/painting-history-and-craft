@@ -66,20 +66,21 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48).jpg；Public domain；数字复制件。
-description_zh: 《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》由Xu, Bei Hong (1895-1953). Auteur
-  du texte创作于约1929年，出自跨地域的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
-description_en: Dated around 1929 and attributed to Xu, Bei Hong (1895-1953). Auteur du texte, @ (Beihong miao ji) - estampe
-  - @ Xu Beihong - btv1b525041668 (07 of 48) uses Oil painting to address landscape imagery in the visual culture of transregional
-  contexts. Read it as part of Traditional painting of Transregional, comparing its composition and surface with related works
-  from the same region and period.
-note: 《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》由Xu, Bei Hong (1895-1953). Auteur du texte创作于约1929年，出自跨地域的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
-purpose_zh: 为跨地域序列补充一件油画样本，扩展该地区在1929年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the transregional contexts sequence, broadening the region's visual record around
-  1929 and supporting comparison with related works.
-why_here_zh: 《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b52504166》（Xu, Bei Hong (1895-1953). Aute，约1929年）纳入跨地域图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the transregional contexts sequence, @ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of
-  48) (Xu, Bei Hong (1895-1953). Auteur du text, 1929) serves as a Oil painting example of landscape imagery and a point of
-  comparison with related works from the same region and across regions.
+description_zh: 《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》（Xu, Bei Hong (1895-1953). Auteur
+  du texte，1929）是一件跨地域油画作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: '@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48) (Xu, Bei Hong (1895-1953). Auteur
+  du texte, 1929) comes from a transregional context and is made in oil painting. It belongs to the landscape theme under
+  the cosmos; read with other entries for differences in composition, light and material.'
+note: 《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》（Xu, Bei Hong (1895-1953). Auteur du texte，1929）是一件跨地域油画作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+purpose_zh: 收进跨地域序列的油画：《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》（Xu, Bei Hong (1895-1953).
+  Auteur du texte，1929），与同一脉络的其他条目互相参照。
+purpose_en: '@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48) (Xu, Bei Hong (1895-1953). Auteur du
+  texte, 1929) joins the transregional sequence as an oil painting point of reference on the landscape theme.'
+why_here_zh: 跨地域序列用《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》（Xu, Bei Hong (1895-1953). Auteur
+  du texte，1929）来代表油画在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, @ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48) (Xu,
+  Bei Hong (1895-1953). Auteur du texte, 1929) is used as an oil painting sample of the landscape theme; entries from the
+  same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -153,26 +154,31 @@ commons_verification:
   license: Public domain
   object_name: '@ [Beihong miao ji] : [estampe] / [ @ Xu Beihong]'
   description: 'Sujet : Xu Beihong, 1895-1963. Reprod. Langue : chinois Éditeur : [Zhonghua Shuju] (Shanghai)'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1929date QS:P571,+1929-00-00T00:00:00Z/9），记录年份 1929 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》](https://paint20c.chenhua.net/paintings/1920s/curated-xrg-1929-beihong-miao-ji-estampe-xu-beiho-ef98f2-6ac1e0d8.jpg)
 
-《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》由Xu, Bei Hong (1895-1953). Auteur du texte创作于约1929年，出自跨地域的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
+《@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)》（Xu, Bei Hong (1895-1953). Auteur du texte，1929）是一件跨地域油画作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的油画样本，用于扩展该地区在1929年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48)](https://paint20c.chenhua.net/paintings/1920s/curated-xrg-1929-beihong-miao-ji-estampe-xu-beiho-ef98f2-6ac1e0d8.jpg)
 
-Dated around 1929 and attributed to Xu, Bei Hong (1895-1953). Auteur du texte, @ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48) uses Oil painting to address landscape imagery in the visual culture of transregional contexts. Read it as part of Traditional painting of Transregional, comparing its composition and surface with related works from the same region and period.
+@ (Beihong miao ji) - estampe - @ Xu Beihong - btv1b525041668 (07 of 48) (Xu, Bei Hong (1895-1953). Auteur du texte, 1929) comes from a transregional context and is made in oil painting. It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
 
 The visual history of Transregional spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 跨地域. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 虽然十岁的路易十三已是法国国王，但他的母亲玛丽·德·美第奇仍掌有实权，直到这位少年正式成年。
-description_en: 'An early Baroque portrait oil painting: "Portrait of King Louis XIII of France", the center of the painting
-  is 159.3 x 95.3 cm, the framed height is 186.7 cm and the width is 122.4 cm. Record signed Frans Pourbus, dated 1611, now
-  in the collection of the Cleveland Museum of Art, purchased from the foundation of Mr. and Mrs. William H. Marlatt, and
-  released under CC0.
-
-  The original description points out the mismatch between the picture and power: although the ten-year-old Louis XIII was
-  already the king of France, the real power was still in the hands of his mother, Marie de'' Medici, until the'
+description_zh: 《法国国王路易十三肖像》（Frans Pourbus，1611）以油画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Portrait of King Louis XIII of France (Frans Pourbus, 1611) sits under the human world: Europe, oil painting,
+  faces theme. It can be set against works on the faces theme from other periods to see how a different oil painting treats
+  the same subject.'
 note: '一幅巴洛克早期的肖像油画：《法国国王路易十三肖像》，画心一五九.三×九五.三厘米，装框后高一八六.七厘米、宽一二二.四厘米。记录署名 Frans Pourbus，年代标为 1611 年，现藏克利夫兰艺术博物馆，经 Mr. and
   Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -151,18 +147,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《法国国王路易十三肖像》（Frans Pourbus，1611）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of King Louis XIII of France (Frans Pourbus, 1611) adds a oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1611, for comparison with related works across periods.
+why_here_zh: 《法国国王路易十三肖像》（Frans Pourbus，1611）进入欧洲序列，补的是油画与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Portrait of King Louis XIII of France (Frans Pourbus, 1611) its place in the Europe sequence:
+  its oil painting medium and its comparability on the faces theme; set with works from elsewhere, painting traditions can
+  be seen in flux.'
+purpose_en: Portrait of King Louis XIII of France (Frans Pourbus, 1611) fills an oil painting place in the Europe sequence,
+  allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1611，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画：《法国国王路易十三肖像》，Frans Pourbus，1611——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![法国国王路易十三肖像，油画，1611](https://pre19century.chenhua.net/paintings/1610s/portrait-of-king-louis-xiii-of-france-1611-138f3193.jpg)

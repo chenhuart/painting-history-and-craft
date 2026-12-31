@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在15世纪之前，棕榈叶是印度神圣经文的首选材料。这里的文本通常附在耆那教最神圣的经典《劫经》（Kalpa-sutra）之后。
-description_en: 'A palm-leaf manuscript written in 1287: Page 141 of the Kalaka Sutra and the Life of Kalaka - text on the
-  front, and a picture of a monk holding flowers and being worshiped by lay disciples on the back. Overall 5.6×33 cm. Documented
-  by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available
-  under CC0.
-
-  The source description gives the material and text background: before the fifteenth century, palm leaves were the preferred
-  material for Indian sacred scriptures; the text here is usually appended to the Kalpa-sutra, the most s'
+description_zh: 《第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面）》（佚名，1287）——南亚的蛋彩，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'The South Asia work Folio 141, from a Kalpa-sutra and Story of Kalakacharya: Text (recto); Monk Holding a
+  Flower Venerated by a Lay disciple (verso) (作者不详（源站未著录）, 1287) is made in tempera. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the tempera.'
 note: '一叶作于1287年的棕榈叶手稿：《劫经》与《迦罗迦传》第141页——正面为文字，背面为僧人手持鲜花、受在家弟子礼拜之图。整体5.6×33厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0
   开放。
 
@@ -144,19 +140,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面）》（作者不详（源站未著录），1287）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio 141, from a Kalpa-sutra and Story of Kalakacharya: Text (recto); (作者不详（源站未著录）, 1287) adds a Gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1287, for comparison with related works
-  across periods.
+why_here_zh: 《第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面）》（佚名，1287）被收进南亚序列，看重的是它的蛋彩质地与文字题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Folio 141, from a Kalpa-sutra and Story of Kalakacharya: Text (recto); Monk Holding a Flower Venerated
+  by a Lay disciple (verso) (作者不详（源站未著录）, 1287) to the South Asia sequence has to do with tempera and text: it gives this
+  thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: 'Folio 141, from a Kalpa-sutra and Story of Kalakacharya: Text (recto); Monk Holding a Flower Venerated by a Lay
+  disciple (verso) (作者不详（源站未著录）, 1287) joins the South Asia sequence as a tempera point of reference on the text theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1287，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的蛋彩：《第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面）》（佚名，1287），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面），蛋彩，1287](https://pre19century.chenhua.net/paintings/1280s/folio-141-from-a-kalpa-sutra-and-story-of-kalakacharya-text-re-1286-32c8e4f8.jpg)

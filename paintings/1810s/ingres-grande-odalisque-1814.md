@@ -84,17 +84,12 @@ note: '一幅1814年的布面油画：《大宫女》——斜倚的裸女背对
 
 
   看这幅画先看那条背：从肩到腰的弧线被刻意拉长，与横躺的姿态构成一个 S；再看背景的织物与侍者——安格尔用「异域」为裸体提供借口，这条借口本身就是东方主义的标本。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《大宫女》，作者或署名为让-奥古斯特-多米尼克·安格尔，年代著录为1814。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1814: "Grand Odalisque" - a reclining nude woman with her back to the viewer,
-  looking back, with Turkish waiters and furnishings behind her. Recorded signed by Jean-Auguste-Dominique Ingres—a follower
-  of David and protector of neoclassical lines—now in the Louvre, Paris, 88.9 × 162.5 cm, public domain.
-
-  The theme of "Odalisque" comes from the European imagination of the Ottoman court in the 16th century. Ingres''s painting
-  is most famous for its "extra vertebrae": critics ridiculed it for its anatomical distortion, but he replied that the reality
-  of curves is highe'
-why_here_zh: 《大宫女》（让-奥古斯特-多米尼克·安格尔，1814）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 大宫女 (让-奥古斯特-多米尼克·安格尔, 1814) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 《大宫女》（让-奥古斯特-多米尼克·安格尔，1814）以油画（布面）完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 《大宫女》 (the maker, 1814) — oil on canvas from Europe, faces theme, listed under the human world. Composition,
+  light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 让-奥古斯特-多米尼克·安格尔的《大宫女》（1814）出现在欧洲序列，凭的是油画（布面）的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Europe sequence, 《大宫女》 (the maker, 1814) serves as an example of oil on canvas and faces imagery; set
+  against works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.
 story_routes:
 - material
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1814, for comparison with related works across periods.
+purpose_en: 'An oil on canvas entry for the Europe sequence: 《大宫女》 (the maker, 1814), set beside works of the same region
+  and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1814，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画（布面）：《大宫女》（让-奥古斯特-多米尼克·安格尔，1814），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《大宫女》](https://paint19c.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg)

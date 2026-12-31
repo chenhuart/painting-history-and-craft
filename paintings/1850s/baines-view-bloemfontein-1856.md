@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Baines-View of Bloemfontein-0623.jpg；Public domain；数字复制件。
 description_zh: 贝恩斯从信号山（今布隆方丹一处高地）向南俯瞰布隆方丹：前景是缓坡与草地，中景零散分布着低矮房屋、围栏与树木，聚落尺度在辽阔的奥兰治自由邦平原上显得微小，远处丘陵与天空以柔和的暖灰和淡蓝铺展。画面以开阔视线记录一座19世纪草原城镇的雏形。
-description_en: 'From what is now Signal Hill, Baines looks south over Bloemfontein: a grassy slope in the foreground,
-  low houses, fences and trees scattered across the middle distance, the settlement small within the vast Orange
-  Free State plain, and soft hills and sky beyond.'
+description_en: 'From what is now Signal Hill, Baines looks south over Bloemfontein: a grassy slope in the foreground, low
+  houses, fences and trees scattered across the middle distance, the settlement small within the vast Orange Free State plain,
+  and soft hills and sky beyond.'
 note: '贝恩斯从信号山（今布隆方丹一处高地）向南俯瞰布隆方丹：前景是缓坡与草地，中景零散分布着低矮房屋、围栏与树木，聚落尺度在辽阔的奥兰治自由邦平原上显得微小，远处丘陵与天空以柔和的暖灰和淡蓝铺展。画面以开阔视线记录一座19世纪草原城镇的雏形。
 
 
@@ -79,12 +79,11 @@ note: '贝恩斯从信号山（今布隆方丹一处高地）向南俯瞰布隆�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入布隆方丹早期草原城镇景观，补足南非内陆城镇与平原风景样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入布隆方丹早期草原城镇景观，补足南非内陆城镇与平原风景样本。
-purpose_en: Adds an early view of Bloemfontein as a grassland town, expanding inland town and plain scenery in South
-  African painting.
+purpose_en: Adds an early view of Bloemfontein as a grassland town, expanding inland town and plain scenery in South African
+  painting.
 why_here_zh: 此前南非风景靠海港与山脉，缺少内陆草原城镇的视野；此作把奥兰治自由邦平原、分散房屋与缓慢形成的城镇并置，可与布隆方丹狩猎画和开普敦城市全景形成城乡对照与空间张力。
-why_here_en: South African landscapes in the archive leaned on harbours and mountains rather than inland plains;
-  this view places the Orange Free State grassland and an emerging town beside the Bloemfontein hunt canvas and
-  Cape Town panoramas.
+why_here_en: South African landscapes in the archive leaned on harbours and mountains rather than inland plains; this view
+  places the Orange Free State grassland and an emerging town beside the Bloemfontein hunt canvas and Cape Town panoramas.
 story_routes:
 - mountains-landscape
 - landscape-empire-survey
@@ -128,15 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Own work
-  description: 'From what is now Signal Hill, Baines looks south over Bloemfontein: a grassy slope in the foreground,
-    low houses, fences and trees scattered across the middle distance, the settlement small within the vast Orange
-    Free State plain, and soft hills and sky beyond.'
+  description: 'From what is now Signal Hill, Baines looks south over Bloemfontein: a grassy slope in the foreground, low
+    houses, fences and trees scattered across the middle distance, the settlement small within the vast Orange Free State
+    plain, and soft hills and sky beyond.'
   date_original: c. 1854–1859
   source_ref: File:Thomas Baines-View of Bloemfontein-0623.jpg
   file_or_record: File:Thomas Baines-View of Bloemfontein-0623.jpg
 evidence:
-  claim: 'View of Bloemfontein Looking South from Signal Hill (c. 1854–1859), Thomas Baines; Iziko William Fehr
-    Collection, Cape Town (CA 138); source: Wikimedia Commons file page and license metadata.'
+  claim: 'View of Bloemfontein Looking South from Signal Hill (c. 1854–1859), Thomas Baines; Iziko William Fehr Collection,
+    Cape Town (CA 138); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Baines-View of Bloemfontein-0623.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Baines-View_of_Bloemfontein-0623.jpg
@@ -152,6 +151,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 between circa 1854 and circa 1859date QS:P571,+1854-00-00T00:00:00Z/8,P1319,+185（年
+  1854），与记录年份 1856 不一致，待核。
 ---
 
 ## 中文

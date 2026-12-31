@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Медресе Шир-Дор на площади Регистан в Самарканде.jpg；Public domain；数字复制件。
 description_zh: 韦列夏金《希尔-多尔经学院》：撒马尔罕雷吉斯坦广场上，经学院巨大的拱门与两侧宣礼塔在阳光与尘土中展开，蓝色与金色彩釉装饰在土黄色墙面上闪烁，前景人物与摊贩被压缩得很小，以衬出建筑尺度。
-description_en: Vereshchagin's view of the Shir-Dor Madrasah on Samarkand's Registan opens its huge portal and minarets
-  in sunlit dust, blue and gold tilework flashing against ochre walls, with tiny foreground figures emphasizing
-  architectural scale.
+description_en: Vereshchagin's view of the Shir-Dor Madrasah on Samarkand's Registan opens its huge portal and minarets in
+  sunlit dust, blue and gold tilework flashing against ochre walls, with tiny foreground figures emphasizing architectural
+  scale.
 note: '韦列夏金《希尔-多尔经学院》：撒马尔罕雷吉斯坦广场上，经学院巨大的拱门与两侧宣礼塔在阳光与尘土中展开，蓝色与金色彩釉装饰在土黄色墙面上闪烁，前景人物与摊贩被压缩得很小，以衬出建筑尺度。
 
 
@@ -81,8 +81,8 @@ note: '韦列夏金《希尔-多尔经学院》：撒马尔罕雷吉斯坦广场
 purpose_zh: 补入撒马尔罕城市建筑油画，补足中亚“城市与街道”主题的高质量样本。
 purpose_en: Adds an oil view of Samarkand's civic architecture to strengthen the Central Asian city and street theme.
 why_here_zh: 此前中亚绘画条目以宫廷细密画与手稿为主，没有城市广场与公共建筑的大幅油画；这件作品把雷吉斯坦广场的经学院、宣礼塔、釉面与摊贩同时收入，能把中亚城市空间与信仰、贸易线索连起来。
-why_here_en: Earlier Central Asian entries were court miniatures and manuscripts without large civic architecture;
-  this view links Registan's madrasah, minarets, tilework and vendors to urban space, faith and trade threads.
+why_here_en: Earlier Central Asian entries were court miniatures and manuscripts without large civic architecture; this view
+  links Registan's madrasah, minarets, tilework and vendors to urban space, faith and trade threads.
 story_routes:
 - city-architecture
 - faith-visualized
@@ -126,15 +126,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: former image source  picture.art-catalog.ru ; current image source  [1]
-  description: Vereshchagin's view of the Shir-Dor Madrasah on Samarkand's Registan opens its huge portal and minarets
-    in sunlit dust, blue and gold tilework flashing against ochre walls, with tiny foreground figures emphasizing
-    architectural scale.
+  description: Vereshchagin's view of the Shir-Dor Madrasah on Samarkand's Registan opens its huge portal and minarets in
+    sunlit dust, blue and gold tilework flashing against ochre walls, with tiny foreground figures emphasizing architectural
+    scale.
   date_original: 1869–1870
   source_ref: File:Медресе Шир-Дор на площади Регистан в Самарканде.jpg
   file_or_record: File:Медресе Шир-Дор на площади Регистан в Самарканде.jpg
 evidence:
-  claim: 'Medrasah Shir-Dhor at Registan place in Samarkand (1869–1870), Vasily Vereshchagin; Public collection,
-    Russia (see source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Medrasah Shir-Dhor at Registan place in Samarkand (1869–1870), Vasily Vereshchagin; Public collection, Russia (see
+    source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Медресе Шир-Дор на площади Регистан в Самарканде.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D1%80%D0%B5%D1%81%D0%B5_%D0%A8%D0%B8%D1%80-%D0%94%D0%BE%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D0%BD_%D0%B2_%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4%D0%B5.jpg
@@ -150,6 +150,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1869 and 1870date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1869-00-00T00:0），记录年份
+  1869 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

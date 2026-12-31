@@ -84,16 +84,12 @@ note: '一幅1888年的布面油画：《向日葵》——瓶插向日葵十余
 
 
   看这幅画先数花：十五朵花各有向背，有的朝阳、有的回头、有的已经谢了——一束花被画成一生；再看黄与黄的层叠——厚涂让花瓣有雕塑感；最后看背景：同样的黄让花不靠轮廓、靠明暗站住，这就是梵高的黄的交响乐；再想一想这束花的命运——它是为等待一个朋友而画的，而那次相遇只有短短一段日子。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《向日葵》，作者或署名为文森特·梵高，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1888 oil painting on canvas: "Sunflowers" - more than ten sunflowers in a vase, with yellow layered in
-  yellow, and the background is also warm. Record signed Vincent Van Gogh - Dutch post-impressionist painter - now in the
-  National Gallery, London. The painting is 92.1 x 73 cm. It is in the public domain.
-
-  In 1888, Van Gogh painted and decorated the gallery in Arles to welcome Gauguin''s arrival; this painting is one of the
-  masterpieces in the series; yellow in his hands is a symbol of sunshine and friendship - he once said that he would use
-  a bouquet of sunflowers to match Gauguin''s room wit'
-why_here_zh: 《向日葵》（文森特·梵高，1888）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 向日葵 (文森特·梵高, 1888) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 《向日葵》（文森特·梵高，1888）以油画（布面）完成，属于欧洲的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 《向日葵》 (the maker, 1888) is a work from Europe in oil on canvas on the landscape theme. Composition, light
+  and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 把《向日葵》（文森特·梵高，1888）放进欧洲序列，既补油画（布面）样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 《向日葵》 (the maker, 1888) is in the Europe sequence because it turns the landscape theme into an oil on canvas
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -115,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, 《向日葵》 (the maker, 1888) provides an oil on canvas point of comparison on the landscape
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《向日葵》（文森特·梵高，1888）补入欧洲序列，用来观察油画（布面）在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《向日葵》](https://paint19c.chenhua.net/paintings/1880s/van-gogh-sunflowers-1888-819edf08.jpg)

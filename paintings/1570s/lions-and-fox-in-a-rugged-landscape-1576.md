@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《崎岖山景中的狮子和狐狸》，1576–1637年。罗兰·萨弗里（佛兰德斯，1576–1639）。
-description_en: 'An oil painting on wood: Lion and Fox in a Rugged Landscape, panel 43.2 x 53.3 cm. Source note points to
-  Roland Savery (Flanders, 1576–1639); record signed "Author unknown", now in the collection of the Cleveland Museum of Art,
-  donated by the Silverman/Rodgers Collection of Kent State University Museum, and open under CC0.
-
-  The lion and the fox are framed together in a rugged mountain landscape, which is a theme that combines fables and landscapes
-  in European paintings: the lion often symbolizes strength, and the fox often symbolizes cunning. The story of the encounter
-  between the two has its o'
+description_zh: 欧洲的天地主题下收有风景题材的木板油画作品《崎岖地貌中的狮子和狐狸》（佚名，1576–1637）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Lions and Fox in a Rugged Landscape (作者不详（源站未著录）, 1576–1637) — oil on panel from Europe, landscape theme,
+  listed under the cosmos. Composition, light and material can all serve as entry points for comparison with other works in
+  the sequence.
 note: '一幅木板油画：《崎岖地貌中的狮子和狐狸》，画板 43.2×53.3 厘米。源注著录指向罗兰·萨弗里（佛兰德斯，1576–1639）；记录署名「作者不详」，现藏克利夫兰艺术博物馆，经 Kent State University Museum
   的 Silverman/Rodgers Collection 捐赠入藏，以 CC0 开放。
 
@@ -151,18 +147,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《崎岖地貌中的狮子和狐狸》（作者不详（源站未著录），1576–1637）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lions and Fox in a Rugged Landscape (作者不详（源站未著录）, 1576–1637) adds a Oil on panel sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1576–1637, for comparison with related works across periods.
+why_here_zh: 《崎岖地貌中的狮子和狐狸》归入欧洲序列，着眼点在木板油画与风景两个面向：1576–1637的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Lions and Fox in a Rugged Landscape was chosen to give the Europe sequence an oil on panel work on the landscape
+  theme (作者不详（源站未著录）, 1576–1637); it reads well against entries from the same region and from other periods.
+purpose_en: Lions and Fox in a Rugged Landscape (作者不详（源站未著录）, 1576–1637) takes an oil on panel spot in the Europe sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1576–1637，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲风景线索里加入《崎岖地貌中的狮子和狐狸》（佚名，1576–1637），作为木板油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![崎岖地貌中的狮子和狐狸，木板油画，1576–1637](https://pre19century.chenhua.net/paintings/1570s/lions-and-fox-in-a-rugged-landscape-1576-5aa148bb.jpg)

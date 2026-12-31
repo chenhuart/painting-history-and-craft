@@ -67,21 +67,19 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum
   of Art.JPG；Public domain；数字复制件。
-description_zh: '《Mexican oil paint on tin retablo of ''Our Lady of Guadalupe'', 19th century, El Paso Museum 》由Anonymous
-  Unknown author : Mexican painter创作于约1850年，出自东南亚的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回东南亚传统绘画的脉络中理解。'
-description_en: 'Dated around 1850 and attributed to Anonymous Unknown author : Mexican painter, Mexican oil paint on tin
-  retablo of ''Our Lady of Guadalupe'', 19th century, El Paso Museum  uses Oil painting to address landscape imagery in the
-  visual culture of Southeast Asia. Read it as part of Traditional painting of Southeast Asia, comparing its composition and
-  surface with related works from the same region and period.'
-note: '《Mexican oil paint on tin retablo of ''Our Lady of Guadalupe'', 19th century, El Paso Museum 》由Anonymous Unknown author
-  : Mexican painter创作于约1850年，出自东南亚的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回东南亚传统绘画的脉络中理解。'
-purpose_zh: 为东南亚序列补充一件油画样本，扩展该地区在1850年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Southeast Asia sequence, broadening the region's visual record around 1850 and
-  supporting comparison with related works.
-why_here_zh: '《Mexican oil paint on tin retablo of ''Our Lady of Guadalupe'',》（Anonymous Unknown author : Mex，约1850年）纳入东南亚图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚传统绘画在不同年代与媒介条件下的延续与变化。'
-why_here_en: 'In the Southeast Asia sequence, Mexican oil paint on tin retablo of ''Our Lady of Guadalupe'', 19th century,
-  El Pa (Anonymous Unknown author : Mexican paint, 1850) serves as a Oil painting example of landscape imagery and a point
-  of comparison with related works from the same region and across regions.'
+description_zh: 东南亚的天地主题下收有风景题材的油画作品《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum
+  of Art》（佚名，1850）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art (an unknown
+  maker, 1850) comes from Southeast Asia and is made in oil painting. It belongs to the landscape theme under the cosmos;
+  read with other entries for differences in composition, light and material.
+note: 东南亚的天地主题下收有风景题材的油画作品《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art》（佚名，1850）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art》（佚名，1850）收入东南亚序列，让油画在这一段年代里有了可比对的一件。
+purpose_en: 'An oil painting entry for the Southeast Asia sequence: Mexican oil paint on tin retablo of ''Our Lady of Guadalupe'',
+  19th century, El Paso Museum of Art (an unknown maker, 1850), set beside works of the same region and period.'
+why_here_zh: 东南亚序列收下《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art》（佚名，1850），看的是它以油画处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The Southeast Asia sequence keeps Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century,
+  El Paso Museum of Art (an unknown maker, 1850) for its oil painting handling of the landscape theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -157,26 +155,31 @@ commons_verification:
   license: Public domain
   object_name: Our Lady of Guadalupe
   description: Mexican retablo
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（19th centurydate QS:P571,+1850-00-00T00:00:00Z/7），记录年份 1850 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art》](https://paint19c.chenhua.net/paintings/1850s/curated-sea-1850-mexican-oil-paint-on-tin-retablo-655d11-634533cf.jpg)
 
-《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum 》由Anonymous Unknown author : Mexican painter创作于约1850年，出自东南亚的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回东南亚传统绘画的脉络中理解。
+东南亚的天地主题下收有风景题材的油画作品《Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art》（佚名，1850）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚绘画传统横跨大陆与群岛：蒲甘、阿瑜陀耶、吴哥与爪哇的寺观壁画，越南绢画与漆画，马来与印尼宫廷图像，菲律宾宗教画和19世纪学院派，以及20世纪民族独立后的现代绘画。岛屿海洋贸易、印度化、伊斯兰化、西班牙与荷兰殖民体系及本地宫廷赞助共同塑造了多样风格。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东南亚的油画样本，用于扩展该地区在1850年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art](https://paint19c.chenhua.net/paintings/1850s/curated-sea-1850-mexican-oil-paint-on-tin-retablo-655d11-634533cf.jpg)
 
-Dated around 1850 and attributed to Anonymous Unknown author : Mexican painter, Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum  uses Oil painting to address landscape imagery in the visual culture of Southeast Asia. Read it as part of Traditional painting of Southeast Asia, comparing its composition and surface with related works from the same region and period.
+Mexican oil paint on tin retablo of 'Our Lady of Guadalupe', 19th century, El Paso Museum of Art (an unknown maker, 1850) comes from Southeast Asia and is made in oil painting. It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 东南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

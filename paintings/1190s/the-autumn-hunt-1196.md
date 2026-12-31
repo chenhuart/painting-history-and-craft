@@ -79,13 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 骑马和狩猎在中国东北边境生活的契丹族和女真族中尤为盛行。
-description_en: 'A color album on silk painted around the beginning of the 13th century (around 1201-4): "Autumn Hunting"
-  - a scene of mounted hunting, with figures and horses traveling in the wild at the turn of autumn and winter. The center
-  of the painting is 24.4 x 27.3 cm, and the total size including the cardboard is 33.3 x 40.5 cm. The record is signed by
-  Chen Juzhong - a painter from the Painting Academy of the Southern Song Dynasty, who is good at figures, horses, and landscapes.
-  Currently in the collection of the Cleveland Museum of Art, acquired through the Charles W. Harkness Endowment Fund, and
-  rel'
+description_zh: 《秋季狩猎》（陳居中，c. 1201–4）以绢本设色完成，属于中国的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Autumn Hunt (Chen Juzhong, c. 1201–4) — ink and colour on silk from China, daily life theme, listed under
+  the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 note: '一幅约作于十三世纪初（约1201–4年）的绢本设色册页：《秋季狩猎》——骑猎之景，人物与马匹行进于秋冬之交的野外。画心24.4×27.3厘米，连同卡纸整体33.3×40.5厘米。记录署名陳居中——南宋画院画家，人物、番马、山水兼能。现藏克利夫兰艺术博物馆，经
   Charles W. Harkness Endowment Fund 购藏，以 CC0 开放。
 
@@ -139,19 +135,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《秋季狩猎》（陳居中，c. 1201–4）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Autumn Hunt (Chen Juzhong, c. 1201–4) adds a album leaf, ink and color on s sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf, ink and color on silk sample to the 中国 sequence, dated c. 1201–4, for comparison with related
-  works across periods.
+why_here_zh: 《秋季狩猎》（陳居中，c. 1201–4）之所以在中国序列里，是因为它把日常题材做成了绢本设色的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Two things secure The Autumn Hunt (Chen Juzhong, c. 1201–4) its place in the China sequence: its ink and colour
+  on silk medium and its comparability on the daily life theme; set with works from elsewhere, painting traditions can be
+  seen in flux.'
+purpose_en: Adds Chen Juzhong's The Autumn Hunt (c. 1201–4) to the China sequence as a further ink and colour on silk sample
+  to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1201–4，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《秋季狩猎》为中国序列的绢本设色注脚：陳居中，c. 1201–4，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![秋季狩猎，绢本设色，c. 1201–4](https://pre19century.chenhua.net/paintings/1190s/the-autumn-hunt-1196-2378b45c.jpg)

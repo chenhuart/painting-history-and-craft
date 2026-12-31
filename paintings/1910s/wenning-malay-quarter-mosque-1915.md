@@ -56,8 +56,7 @@ image_repo: 20century
 image_original_sha256: b299a76fbd51d871fc5f15ab36e02dd75b84d0745c794e2843057a1e915421d1
 image_processing: long-edge-1600-q82
 image_alt_zh: 《开普敦马来区清真寺》（彼得·文宁，约1910年代（作者1921年前；来源页未记具体年））
-image_alt_en: Mosque, Malay Quarter, Cape Town (Pieter Wenning, c. 1910s (before 1921; date not recorded on source
-  page))
+image_alt_en: Mosque, Malay Quarter, Cape Town (Pieter Wenning, c. 1910s (before 1921; date not recorded on source page))
 image_credit: 维基共享资源，Public domain；原作：彼得·文宁；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Pieter Wenning; file page checked 2026-12-29'
 year_basis: public_record
@@ -66,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Pieter Wenning Mosque Malay Quarter.jpeg；Public domain；数字复制件。
 description_zh: 画面描绘开普敦马来区（今波卡普一带）的清真寺：宣礼塔与圆顶从低矮密集的街区屋顶上方升起，建筑以暖黄、赭红与灰蓝色块区分，巷道和屋檐在阳光下形成明暗节奏。文宁以松弛笔触和厚薄交替的油彩概括街景，既记录城市建筑轮廓，也保留了日常生活的温度。
-description_en: 'Wenning paints a mosque in Cape Town''s Malay Quarter (today Bo-Kaap): a minaret and dome rise
-  above closely packed roofs, buildings defined in warm yellow, ochre and grey-blue blocks while lanes and eaves
-  alternate between sunlight and shadow.'
+description_en: 'Wenning paints a mosque in Cape Town''s Malay Quarter (today Bo-Kaap): a minaret and dome rise above closely
+  packed roofs, buildings defined in warm yellow, ochre and grey-blue blocks while lanes and eaves alternate between sunlight
+  and shadow.'
 note: '画面描绘开普敦马来区（今波卡普一带）的清真寺：宣礼塔与圆顶从低矮密集的街区屋顶上方升起，建筑以暖黄、赭红与灰蓝色块区分，巷道和屋檐在阳光下形成明暗节奏。文宁以松弛笔触和厚薄交替的油彩概括街景，既记录城市建筑轮廓，也保留了日常生活的温度。
 
 
@@ -80,12 +79,11 @@ note: '画面描绘开普敦马来区（今波卡普一带）的清真寺：宣�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入开普敦穆斯林街区与宗教建筑的城市风景，补足南非绘画中的城市多族群空间。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入开普敦穆斯林街区与宗教建筑的城市风景，补足南非绘画中的城市多族群空间。
-purpose_en: Adds a cityscape of Cape Town's Muslim quarter and mosque, enriching the multi-ethnic urban spaces in
-  South African painting.
+purpose_en: Adds a cityscape of Cape Town's Muslim quarter and mosque, enriching the multi-ethnic urban spaces in South African
+  painting.
 why_here_zh: 站内南非城市画多为市政厅、街道与港口地标，缺少宗教社群聚居区的视角；此画把清真寺、宣礼塔与密集街区放入画面，能补足波卡普的建筑史与开普殖民城市的多族群层次及历史深度。
-why_here_en: Urban views of South Africa in the archive centred on civic buildings, streets and harbour landmarks;
-  this painting brings a mosque, minaret and dense quarter into view, adding Bo-Kaap's architectural and multi-ethnic
-  history.
+why_here_en: Urban views of South Africa in the archive centred on civic buildings, streets and harbour landmarks; this painting
+  brings a mosque, minaret and dense quarter into view, adding Bo-Kaap's architectural and multi-ethnic history.
 story_routes:
 - city-architecture
 - orientalism-countergaze
@@ -129,15 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: unknown photographer, private correspondence
-  description: 'Wenning paints a mosque in Cape Town''s Malay Quarter (today Bo-Kaap): a minaret and dome rise above
-    closely packed roofs, buildings defined in warm yellow, ochre and grey-blue blocks while lanes and eaves alternate
-    between sunlight and shadow.'
+  description: 'Wenning paints a mosque in Cape Town''s Malay Quarter (today Bo-Kaap): a minaret and dome rise above closely
+    packed roofs, buildings defined in warm yellow, ochre and grey-blue blocks while lanes and eaves alternate between sunlight
+    and shadow.'
   date_original: c. 1910s (before 1921; date not recorded on source page)
   source_ref: File:Pieter Wenning Mosque Malay Quarter.jpeg
   file_or_record: File:Pieter Wenning Mosque Malay Quarter.jpeg
 evidence:
-  claim: 'Mosque, Malay Quarter, Cape Town (c. 1910s (before 1921; date not recorded on source page)), Pieter Wenning;
-    Private collection (see source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Mosque, Malay Quarter, Cape Town (c. 1910s (before 1921; date not recorded on source page)), Pieter Wenning; Private
+    collection (see source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Pieter Wenning Mosque Malay Quarter.jpeg
   reference_url: https://commons.wikimedia.org/wiki/File:Pieter_Wenning_Mosque_Malay_Quarter.jpeg
@@ -153,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1915 属估计/占位，待核。
 ---
 
 ## 中文

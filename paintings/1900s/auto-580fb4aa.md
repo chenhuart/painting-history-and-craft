@@ -95,18 +95,12 @@ note: '伊万·卡扎科夫约 1900 年的作品，题为《列夫·托尔斯泰
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，托尔斯泰肖像的记录价值大于美学价值：它保存的是一位作家在世纪之交的面貌，也是一代画家的观看方式。'
-description_zh: 本页是一件收录于欧洲图像序列的绘画文献《列夫·托尔斯泰肖像》，作者或署名为Ivan Kazakov，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ivan Kazakov''s circa 1900 work, titled "Portrait of Leo Tolstoy", recorded as being painted in Odessa in
-  1900, falls within the realist tradition, is currently unrecorded, and the image is in the public domain.
-
-  Leo Tolstoy is the banner of Russian literature. The image of him with a long beard and coarse clothes in his later years
-  has become a public memory. Around 1900, painters from all over the world began to create portraits of the writer, and Tolstoy''s
-  portrait became an important subject in Russian painting at the turn of the century.
-
-  When looking at this kind of portrait, first look for'
-why_here_zh: 《列夫·托尔斯泰肖像》（Ivan Kazakov，1900）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Leo Tolstoy (Ivan Kazakov, 1900) adds a 绘画 sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 欧洲的人间主题下收有面孔题材的绘画作品Leo Tolstoy by I.S. Kazakov (1900, Odessa)（Ivan Kazakov，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Leo Tolstoy (Ivan Kazakov, 1900) is executed in painting and belongs to the faces theme of Europe. There
+  is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Leo Tolstoy by I.S. Kazakov (1900, Odessa)归入欧洲序列，着眼点在绘画与面孔两个面向：1900的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。
+why_here_en: The Europe sequence keeps Leo Tolstoy (Ivan Kazakov, 1900) for its painting handling of the faces theme; set
+  beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -128,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 绘画 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Leo Tolstoy (Ivan Kazakov, 1900) provides a painting point of comparison on the faces
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的绘画一栏里添上Leo Tolstoy by I.S. Kazakov (1900, Odessa)（Ivan Kazakov，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Leo Tolstoy by I.S. Kazakov (1900, Odessa)](https://paint20c.chenhua.net/paintings/1900s/auto-580fb4aa-016f1d7f.jpg)

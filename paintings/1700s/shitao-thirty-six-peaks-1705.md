@@ -96,17 +96,13 @@ note: '一幅约1705年的中国纸本水墨立轴：《黄山三十六峰图》
 
 
   看这幅画先退远看整体：两米高的画面要退到能看全的距离，峰峦的动势是石涛用大块墨与空白压出来的；再近看笔触——石涛的线盘曲而松动，与正统派的规整笔法判若两人。'
-description_zh: 本页是一件收录于中国图像序列的纸本水墨文献《黄山三十六峰图》，作者或署名为石涛，年代著录为约1705。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Chinese ink-on-paper vertical scroll from about 1705: "Thirty-Six Peaks of Huangshan Mountain", with a
-  center of 205.9 x 78.7 cm and a huge size of two meters high. The record is signed by Shi Tao - a representative of the
-  Individuality School in the early Qing Dynasty, a descendant of the Ming Dynasty, and a painter who advocated that "brush
-  and ink should follow the times"; now in the collection of the Metropolitan Museum of Art in New York, open to the public
-  domain.
-
-  Huangshan is a holy land for landscape painters in the Ming and Qing Dynasties. After Xu Xiake made two trips to Huangshan,'
-why_here_zh: 《黄山三十六峰图》（石涛，约1705）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Thirty-six Peaks of Mount Huang Recollected (石涛, 约1705) adds a 纸本水墨 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为中国的一件纸本水墨，《黄山三十六峰图》（石涛，约1705）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看纸本水墨的材质怎样改变观看的节奏。
+description_en: Under the cosmos comes the ink on paper work Thirty-six Peaks of Mount Huang Recollected (the maker, 约1705)
+  from China, on the landscape theme. Watch how the eye is led, how light and dark are spread, and how the surface of the
+  material reads.
+why_here_zh: 《黄山三十六峰图》（石涛，约1705）进入中国序列，补的是纸本水墨与风景题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding Thirty-six Peaks of Mount Huang Recollected (the maker, 约1705) to the China sequence has to do with ink
+  on paper and landscape: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -128,15 +124,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 纸本水墨 sample to the 中国 sequence, dated 约1705, for comparison with related works across periods.
+purpose_en: Thirty-six Peaks of Mount Huang Recollected (the maker, 约1705) is added to the China sequence for its ink on paper
+  treatment of the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为约1705，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纸本水墨一栏里添上《黄山三十六峰图》（石涛，约1705），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《黄山三十六峰图》](https://pre19century.chenhua.net/paintings/1700s/shitao-thirty-six-peaks-1705-ca3d9dc7.jpg)

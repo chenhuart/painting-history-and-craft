@@ -84,16 +84,12 @@ note: '一幅1872年的布面油画：《摇篮》——婴儿睡在摇篮里，
 
 
   看这幅画先压低声音看：摇篮题材的小尺度要求安静的注视，画幅越小，观看越要放轻；再看母亲的手离摇篮边缘尚有距离——触碰被暗示而不被画出，温柔就留在这段空隙里；最后看婴儿的睡颜如何用几笔白与粉铺出来——印象派的温柔，是笔触的温柔。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《摇篮》，作者或署名为贝尔特·莫里索，年代著录为1872。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1872: "Cradle" - a baby sleeps in a cradle, with his mother watching over
-  him, the scene is quiet. The record is signed by Berte Morisot (1841–1895)—a French Impressionist female painter known for
-  her intimate domestic scenes and the only female founding member of the Impressionist group—now in the Musée d''Orsay, Paris.
-  The painting is 56 × 46 cm. It is in the public domain.
-
-  Morisot participated in many Impressionist exhibitions, and the female perspective and indoor themes are her signatures;
-  the cradle scene belongs to the motif tradition - the quiet moment of'
-why_here_zh: 《摇篮》（贝尔特·莫里索，1872）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 摇篮 (贝尔特·莫里索, 1872) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 贝尔特·莫里索的《摇篮》（1872）以油画（布面）呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: the maker's 《摇篮》 (1872) renders the faces theme in oil on canvas, within the human world line of Europe. Note
+  how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 欧洲序列用《摇篮》（贝尔特·莫里索，1872）来代表油画（布面）在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同地区与跨年代的作品都可以与它并读。
+why_here_en: the maker's 《摇篮》 (1872) appears in the Europe sequence for the texture of its oil on canvas and its handling
+  of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1872, for comparison with related works across periods.
+purpose_en: 《摇篮》 (the maker, 1872) fills an oil on canvas place in the Europe sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1872，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《摇篮》（贝尔特·莫里索，1872）是欧洲序列新收的油画（布面）样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《摇篮》](https://paint19c.chenhua.net/paintings/1870s/morisot-the-cradle-1872-6986ac28.jpg)

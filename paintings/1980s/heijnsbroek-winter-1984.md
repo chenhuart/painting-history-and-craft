@@ -109,17 +109,14 @@ note: '丰斯·海恩斯布鲁克 1984 年的作品，媒材未载，题为《�
 
 
   雪地、农舍和低矮树线仍可辨认，但笔触已经开始把风景推向平面的色块。在“山水与自然”的开放许可线索里，这是海恩斯布鲁克早期少数直接面对地景的画：一张画记录了观看方式转变前的最后一眼。1984 年的东荷兰冬景因此是海恩斯布鲁克作品系谱里的分水岭：此后同一片地景被拆成抽象色块，这张画保留了地平线最后的形状。'
-description_zh: 本页是一件收录于欧洲图像序列的绘画（媒材未载）文献《荷兰东部冬景》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1984。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Landscape painted in the winter of 1984 in the area of ​​d''Achthoek. The artist would later break up the
-  same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction:
-  first remembering the horizon, then letting it disappear.
-
-  In the clue of "Open License" of "Landscape and Nature", the winter landscape of East Holland in 1984 is one of the few
-  paintings in Hainesbruck''s early period that directly faces the landscape. The snow, farmhouses, and low tree lines are
-  still discernible, but the brushstrokes have begun to push the landscape'
-why_here_zh: 《荷兰东部冬景》（丰斯·海恩斯布鲁克，1984）为欧洲序列提供一件绘画（媒材未载）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) adds a painting (medium not stated)
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的风景题材作品《荷兰东部冬景》（丰斯·海恩斯布鲁克，1984）以绘画（媒材未载）完成。读这张图时不妨留意主体的安排、背景的衬托，以及绘画（媒材未载）特有的质感与痕迹。
+description_en: 'Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) sits under landscape: Europe, painting
+  (medium not recorded), landscape theme. It can be set against works on the landscape theme from other periods to see how
+  a different painting (medium not recorded) treats the same subject.'
+why_here_zh: 《荷兰东部冬景》（丰斯·海恩斯布鲁克，1984）进入欧洲序列，补的是绘画（媒材未载）与风景题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) is used as a
+  painting (medium not recorded) sample of the landscape theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in painting tradition visible.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -141,16 +138,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a painting (medium not stated) sample to the 欧洲 sequence, dated 1984, for comparison with related works across
-  periods.
+purpose_en: Winter Landscape in the East of the Netherlands (Fons Heijnsbroek, 1984) takes a painting (medium not recorded)
+  spot in the Europe sequence, linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件绘画（媒材未载）样本，年代著录为1984，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《荷兰东部冬景》（丰斯·海恩斯布鲁克，1984）是欧洲序列新收的绘画（媒材未载）样本，可与风景主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

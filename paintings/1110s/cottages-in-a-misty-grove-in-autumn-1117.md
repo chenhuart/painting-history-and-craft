@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅作品是自900年代以来发展起来的水景风光画新模式的早期范例。
-description_en: 'A silk color album painted in the early twelfth century (1117): "Country House in the Autumn Misty Wood"
-  - a new model of waterscape scenery has taken shape here. Overall 24.2×26.3 cm. The record is signed by Li Anzhong - a master
-  of the Southern Song Dynasty Painting Academy, good at painting flowers, bamboos, animals and small landscapes. Currently
-  in the collection of the Cleveland Museum of Art, donated by Mr. and Mrs. Severance A. Millikin, open under CC0.
-
-  The original description highlights the importance of this painting: it is an early example of the development of new modes
-  of watersc'
+description_zh: 《秋季迷雾丛林中的乡村小屋》由李安忠作于1117，中国，绢本设色，山水题材。它被放进天地主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Cottages in a Misty Grove in Autumn (Li Anzhong, 1117) comes from China and is made in ink and colour on silk.
+  It belongs to the mountains and water theme under the cosmos; read with other entries for differences in composition, light
+  and material.
 note: '一幅作于十二世纪初（1117年）的绢本设色册页：《秋季迷雾丛林中的乡村小屋》——水景风光的新模式在此已见雏形。整体24.2×26.3厘米。记录署名李安忠——南宋画院祗候，擅画花竹、禽兽与山水小景。现藏克利夫兰艺术博物馆，经 Severance
   A. Millikin 夫妇捐赠，以 CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《秋季迷雾丛林中的乡村小屋》（李安忠，1117）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Cottages in a Misty Grove in Autumn (Li Anzhong, 1117) adds a Album leaf; ink and color on s sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated 1117, for comparison with related works
-  across periods.
+why_here_zh: 《秋季迷雾丛林中的乡村小屋》（李安忠，1117）被收进中国序列，看重的是它的绢本设色质地与山水题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Cottages in a Misty Grove in Autumn was chosen to give the China sequence an ink and colour on silk work on the
+  mountains and water theme (Li Anzhong, 1117); it reads well against entries from the same region and from other periods.
+purpose_en: In the China sequence, Cottages in a Misty Grove in Autumn (Li Anzhong, 1117) serves as an ink and colour on silk
+  example of mountains and water imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1117，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在中国山水线索里加入《秋季迷雾丛林中的乡村小屋》（李安忠，1117），作为绢本设色的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![秋季迷雾丛林中的乡村小屋，绢本设色，1117](https://pre19century.chenhua.net/paintings/1110s/cottages-in-a-misty-grove-in-autumn-1117-75a15c54.jpg)

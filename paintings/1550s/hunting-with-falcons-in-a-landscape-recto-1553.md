@@ -82,14 +82,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫卧儿王朝的王子们骑着马，带着猎鹰去打猎。狩猎队伍会骑马进入野外，将猎物从灌木丛中驱赶出来。
-description_en: 'A Mughal miniature page, circa 1558–60: tempera, ink and gold on paper, 35.7 × 24.3 cm. Recorded signed by
-  Abd al-Samad - one of the painters who served in the courts of Humayun and Akbar alongside the Persian miniaturist LTR;
-  now in the Cleveland Museum of Art, donated to the collection by many collectors, open under CC0.
-
-  Source notes: Mughal princes rode eagles to hunt, and the team went deep into the wild to drive the prey out of the bushes.
-  Falconry and mounted hunting are important aspects of Persian-Mughal court culture, and Abdul Samad is known for his characters
-  and scenes. Border circ'
+description_zh: 《风景中的猎鹰狩猎（正面）》（Abd al-Samad，c. 1558–60; borders added probably 1700s）收在天地主题之下，南亚，蛋彩，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: Hunting with falcons in a landscape (recto) (Abd al-Samad, c. 1558–60; borders added probably 1700s) is a
+  work from South Asia in tempera on the landscape theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
 note: '一幅约 1558–60 年的莫卧儿细密画画页：蛋彩、墨与金施于纸上，整页 35.7×24.3 厘米。记录署名阿卜杜勒·萨马德（Abd al-Samad）——与波斯细密画大师LTR并肩服务于胡马雍与阿克巴宫廷的画家之一；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以
   CC0 开放。
 
@@ -155,19 +151,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《风景中的猎鹰狩猎（正面）》（Abd al-Samad，c. 1558–60; borders added probably 1700s）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hunting with falcons in a landscape (recto) (Abd al-Samad, c. 1558–60; borders added probably 1700s) adds a Gum
-  tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1558–60; borders added probably
-  1700s, for comparison with related works across periods.
+why_here_zh: 把《风景中的猎鹰狩猎（正面）》（Abd al-Samad，c. 1558–60; borders added probably 1700s）放进南亚序列，既补蛋彩样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Hunting with falcons in a landscape (recto) was chosen to give the South Asia sequence a tempera work on the
+  landscape theme (Abd al-Samad, c. 1558–60; borders added probably 1700s); it reads well against entries from the same region
+  and from other periods.
+purpose_en: Hunting with falcons in a landscape (recto) (Abd al-Samad, c. 1558–60; borders added probably 1700s) is added
+  to the South Asia sequence for its tempera treatment of the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1558–60; borders added probably 1700s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋彩例证，《风景中的猎鹰狩猎（正面）》（c. 1558–60; borders added probably 1700s）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![风景中的猎鹰狩猎（正面），蛋彩，c. 1558–60; borders added probably 1700s](https://pre19century.chenhua.net/paintings/1550s/hunting-with-falcons-in-a-landscape-recto-1553-b2c3ddc6.jpg)

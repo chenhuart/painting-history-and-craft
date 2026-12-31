@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 与元末明初的许多文人一样，徐贲也深陷王朝更迭的动荡与仕途沉浮的困扰之中。
-description_en: 'A 1372 ink landscape on paper: mountains and rivers. Source Note: Like many literati in the late Yuan and
-  early Ming dynasties, Xu Bi was deeply troubled by the turbulence of dynasty changes and the ups and downs of his official
-  career. Center 92.2 x 37.6 cm, frame 228 x 54.5 cm, now in the collection of the Cleveland Museum of Art, bequested by Mrs.
-  A. Dean Perry, open under CC0.
-
-  Xu Bi (1335–1393) was one of the "Ten Friends of Beiguo" in the late Yuan and early Ming dynasties. He served as an official
-  in the early Ming dynasty, but later died due to being implicated. Therefore, his landscape'
+description_zh: 《山川》（徐賁，1372）以纸本水墨完成，属于中国的山水题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: An ink on paper work from China, Streams and Mountains (Xu Ben, 1372) presents the mountains and water theme
+  under the cosmos. Find where the eye settles first, then see how the ink on paper surface changes the pace of looking.
 note: '一幅 1372 年的纸本水墨山水：山川。源注著录：与元末明初的许多文人一样，徐贲也深陷王朝更迭的动荡与仕途沉浮的困扰之中。画心 92.2×37.6 厘米，连同裱件 228×54.5 厘米，现藏克利夫兰艺术博物馆，经 A. Dean
   Perry 夫人遗赠入藏，以 CC0 开放。
 
@@ -149,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《山川》（徐賁，1372）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Streams and Mountains (Xu Ben, 1372) adds a hanging scroll; ink on paper sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 中国 sequence, dated 1372, for comparison with related works across
-  periods.
+why_here_zh: 《山川》（徐賁，1372）之所以在中国序列里，是因为它把山水题材做成了纸本水墨的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同地区与跨年代的作品都可以与它并读。
+why_here_en: Xu Ben's Streams and Mountains (1372) appears in the China sequence for the texture of its ink on paper and its
+  handling of the mountains and water theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Brings Streams and Mountains (Xu Ben, 1372) into the China sequence as an ink on paper reference point for the
+  mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1372，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《山川》为中国序列的纸本水墨注脚：徐賁，1372，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![山川，纸本水墨，1372](https://pre19century.chenhua.net/paintings/1370s/streams-and-mountains-1372-2a5834e6.jpg)

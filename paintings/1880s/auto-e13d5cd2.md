@@ -92,17 +92,14 @@ note: '一幅1884年的油画：《里约热内卢港》。记录署名 Giovanni
 
 
   看这幅画先找水面与船只：倒影与帆影的层次决定空间的深度；再看远处的山——海湾与群山的里约是天然画框，山把港口抱在怀里，这个几何形状本身就是城市的名片；最后数一数岸上的建筑与船只——港口的繁忙与山的静止同框，一个城市的两面就这么齐了。'
-description_zh: 本页是一件收录于中南美图像序列的油画文献《里约港》，作者或署名为Giovanni Battista Castagneto，年代著录为1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1884 oil painting: "Port of Rio de Janeiro". Record signature: Giovanni Battista Castagneto - an Italian
-  painter active in Brazil, impressionist tendency - oil painting; the source site does not record the size and current collection,
-  public domain, this article is condensed into the text of the file card according to the field and subject matter.
-
-  Castagnieto painted the Rio Port series in Rio in 1884 - the port landscape is a theme at the intersection of Brazilian
-  academy and impression: the light on the water, the activities of ships and the buildings on the shore are painted as image
-  rec'
-why_here_zh: 《里约港》（Giovanni Battista Castagneto，1884）为中南美序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Port of Rio de Janeiro (Giovanni Battista Castagneto, 1884) adds a 油画 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884（Giovanni Battista Castagneto，1884）以油画完成，属于中南美的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Port of Rio de Janeiro (Giovanni Battista Castagneto, 1884) is a work from Central and South America in oil
+  painting on the landscape theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Giovanni Battista Castagneto的Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884（1884）出现在中南美序列，凭的是油画的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Port of Rio de Janeiro (Giovanni Battista Castagneto, 1884) is in the Central and South America sequence because
+  it turns the landscape theme into an oil painting image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - body
 technique_tags:
@@ -124,15 +121,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画 sample to the 中南美 sequence, dated 1884, for comparison with related works across periods.
+purpose_en: Port of Rio de Janeiro (Giovanni Battista Castagneto, 1884) joins the Central and South America sequence as an
+  oil painting point of reference on the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件油画样本，年代著录为1884，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中南美序列添一件油画：Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884，Giovanni Battista Castagneto，1884——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884](https://paint19c.chenhua.net/paintings/1880s/auto-e13d5cd2-01be5fa0.jpg)

@@ -95,18 +95,14 @@ note: '何塞·瓜达卢佩·波萨达约 1910 年的版画，题为《赫苏斯
 
 
   波萨达把一桩刑事案件画成大众印刷品：人物、动作和标题一起制造“轰动”。在墨西哥版画的传统里，新闻与图像没有分界，这张画就是证据。'
-description_zh: 本页是一件收录于中南美图像序列的版画文献《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》，作者或署名为何塞·瓜达卢佩·波萨达，年代著录为c. 1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Posada depicts a criminal case as a mass print: characters, actions and titles work together to create a
-  "sensation", where there is no distinction between news and images.
-
-  José Guadalupe Posadayo''s 1910 engraving entitled The Sensational Plot of Jesús Negrete ("Tiger of Santa Julia") is in
-  the public domain via the Google Art Project. Posada depicts a criminal case as a mass print: characters, actions and titles
-  work together to create a "sensation", where there is no distinction between news and images.
-
-  Jesús Negrete was a criminal in turn-of-the-century Mexico who became famous for his nick'
-why_here_zh: 《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》（何塞·瓜达卢佩·波萨达，c. 1910）为中南美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa  (José Guadalupe Posada, c. 1910) adds
-  a 版画 sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: 中南美的灾变题材作品《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》（何塞·瓜达卢佩·波萨达，c. 1910）以版画完成。读这张图时不妨留意主体的安排、背景的衬托，以及版画特有的质感与痕迹。
+description_en: Under human affairs comes the print work The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa
+  Julia (José Guadalupe Posada, c. 1910) from Central and South America, on the disasters theme. Watch how the eye is led,
+  how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 何塞·瓜达卢佩·波萨达的《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》（c. 1910）出现在中南美序列，凭的是版画的质地与灾变的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia (José Guadalupe
+  Posada, c. 1910) its place in the Central and South America sequence: its print medium and its comparability on the disasters
+  theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -128,15 +124,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 版画 sample to the 中南美 sequence, dated c. 1910, for comparison with related works across periods.
+purpose_en: Adds The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia (José Guadalupe Posada, c. 1910)
+  to the Central and South America sequence as a print sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为c. 1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》（何塞·瓜达卢佩·波萨达，c. 1910）补入中南美序列，用来观察版画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 波萨达把一桩刑事案件画成大众印刷品：人物、动作和标题一起制造“轰动”，新闻与图像在这里没有分界。

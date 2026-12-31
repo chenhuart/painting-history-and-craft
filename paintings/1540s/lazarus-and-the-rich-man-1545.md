@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 圣经中关于拉撒路和财主的比喻（路加福音16:19-21）讲述了一个人每天大宴豪饮，而一个名叫拉撒路的乞丐却饿着肚子坐在附近。
-description_en: 'A large oil painting from around 1550: Lazarus and the Rich Man. Center 146 x 221 cm (framed 176 x 251 cm),
-  signed Jacopo Bassano, now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden
-  Fund, open to CC0.
-
-  The source notes record a parable: The rich man feasted and drank heavily every day, and the beggar Lazarus sat near him
-  hungry. This parable in the Gospel of Luke ended with a posthumous reversal: Lazarus was carried by angels to Abraham''s
-  arms, and the rich man woke up in the flames. The picture usually juxtaposes two worlds: on one side is the ba'
+description_zh: 《拉撒路和财主》（Jacopo Bassano，c. 1550）收在人间主题之下，欧洲，油画，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: Lazarus and the Rich Man (Jacopo Bassano, c. 1550) is an oil painting work from Europe, belonging to the faces
+  theme under the human world. Look first at how the subject is arranged and how the surface of the oil painting is handled;
+  title, maker and date follow the source record.
 note: '一幅约 1550 年的巨幅油画：《拉撒路和财主》。画心 146×221 厘米（含框 176×251 厘米），记录署名雅科波·巴萨诺（Jacopo Bassano），现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L.
   E. Holden 基金入藏，CC0 开放。
 
@@ -139,18 +135,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《拉撒路和财主》（Jacopo Bassano，c. 1550）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lazarus and the Rich Man (Jacopo Bassano, c. 1550) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1550, for comparison with related works across periods.
+why_here_zh: 《拉撒路和财主》（Jacopo Bassano，c. 1550）之所以在欧洲序列里，是因为它把面孔题材做成了油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the Europe sequence, Lazarus and the Rich Man (Jacopo Bassano, c. 1550) serves as an example of oil painting
+  and faces imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and
+  changed over time.
+purpose_en: Lazarus and the Rich Man (Jacopo Bassano, c. 1550) takes an oil painting spot in the Europe sequence, linking
+  works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1550，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《拉撒路和财主》（Jacopo Bassano，c. 1550）在欧洲序列中占一个油画的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![拉撒路和财主，油画，c. 1550](https://pre19century.chenhua.net/paintings/1540s/lazarus-and-the-rich-man-1545-b7cb997d.jpg)

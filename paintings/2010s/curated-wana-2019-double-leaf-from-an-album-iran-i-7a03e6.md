@@ -65,20 +65,18 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and
   7099.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 约2019年前后，Faqscl以细密画完成了《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098
-  and 》，这件作品被归入西亚·北非的西亚·北非传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: 'Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and  by Faqscl (c.
-  2019) is a Miniature painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and
-  North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-note: 约2019年前后，Faqscl以细密画完成了《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 》，这件作品被归入西亚·北非的西亚·北非传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在2019年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 2019 and supporting comparison with related works.
-why_here_zh: 《Double leaf from an album - Iran, Ispahan (?) - early 17th c》（Faqscl，约2019年）纳入西亚·北非图像序列，作为细密画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, Double leaf from an album - Iran, Ispahan (?) - early 17th century
-  - Louvre - OA (Faqscl, 2019) serves as a Miniature painting example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_zh: 西亚·北非的信仰题材作品《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099》（Faqscl，2019）以细密画完成。读这张图时不妨留意主体的安排、背景的衬托，以及细密画特有的质感与痕迹。
+description_en: Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099 (Faqscl, 2019)
+  is a work from West Asia and North Africa in miniature on the faith theme. Composition, light and the handling of the material
+  all reward a close look; catalogue details follow the source page.
+note: 西亚·北非的信仰题材作品《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099》（Faqscl，2019）以细密画完成。读这张图时不妨留意主体的安排、背景的衬托，以及细密画特有的质感与痕迹。
+purpose_zh: 《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099》（Faqscl，2019）在西亚·北非序列中占一个细密画的位置，便于比较同题材作品的构图与材料。
+purpose_en: Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099 (Faqscl, 2019)
+  joins the West Asia and North Africa sequence as a miniature point of reference on the faith theme.
+why_here_zh: 在西亚·北非序列里，《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099》（Faqscl，2019）是细密画与信仰题材的一件样本；与同地区及跨地域的作品对读，可看出西亚·北非绘画在年代与媒介上的延续。
+why_here_en: Placed in the West Asia and North Africa sequence, Double leaf from an album - Iran, Ispahan (?) - early 17th
+  century - Louvre - OA 7098 and 7099 (Faqscl, 2019) adds a miniature sample and a reference point for the faith theme; read
+  with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -154,26 +152,31 @@ commons_verification:
   object_name: Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099
   description: Double page d'un album - Iran, Ispahan (?) - début du 17ème siècle - Louvre - OA 7098 et 7099 - Encre, couleurs
     et or sur papier - Legs Georges Marteau
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2019-08-09 16:52:44），记录年份 2019 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099》](https://paint21c.chenhua.net/paintings/2010s/curated-wana-2019-double-leaf-from-an-album-iran-i-7a03e6-a0a1d8f8.jpg)
 
-约2019年前后，Faqscl以细密画完成了《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 》，这件作品被归入西亚·北非的西亚·北非传统绘画序列，题材为信仰。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+西亚·北非的信仰题材作品《Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099》（Faqscl，2019）以细密画完成。读这张图时不妨留意主体的安排、背景的衬托，以及细密画特有的质感与痕迹。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入西亚·北非的细密画样本，用于扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099](https://paint21c.chenhua.net/paintings/2010s/curated-wana-2019-double-leaf-from-an-album-iran-i-7a03e6-a0a1d8f8.jpg)
 
-Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and  by Faqscl (c. 2019) is a Miniature painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099 (Faqscl, 2019) is a work from West Asia and North Africa in miniature on the faith theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 西亚·北非. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

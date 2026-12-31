@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅极简主义风景画将大多数具象元素置于右下方的前景中。一位独行的绅士沿着水边的曲折小径漫步。
-description_en: 'A color album on silk painted around the mid-13th century: "Flying Geese" - a minimalist landscape: a lone
-  gentleman strolls along a winding path by the water, with geese flying in the sky. The drawing heart is 25.5×26.5 cm, and
-  the cardboard is 33.3×40.5 cm. The record is signed Ma Lin - the source records record that he is the son of Ma Yuan. He
-  inherited the family''s painting academy and was good at landscapes, flowers and birds, and figures. Currently in the collection
-  of the Cleveland Museum of Art, acquired through the John L. Severance Foundation, and released under CC0.
-
-  It is no accide'
+description_zh: 《飞雁图》（馬麟，mid-1200s）为中国的绢本设色作品，题材属山水，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Landscape with Flying Geese (Ma Lin, mid-1200s) is an ink and colour on silk work from China on the mountains
+  and water theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail and
+  surface.
 note: '一幅约作于十三世纪中叶的绢本设色册页：《飞雁图》——极简主义风景：一位独行绅士沿水边曲折小径漫步，雁自空中飞过。画心25.5×26.5厘米，连同卡纸33.3×40.5厘米。记录署名馬麟——源著录记为马远之子，继承画院家学，山水、花鸟、人物兼能。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《飞雁图》（馬麟，mid-1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Landscape with Flying Geese (Ma Lin, mid-1200s) adds a Album leaf; ink and slight col sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and slight color on silk sample to the 中国 sequence, dated mid-1200s, for comparison with
-  related works across periods.
+why_here_zh: 馬麟的《飞雁图》（mid-1200s）出现在中国序列，凭的是绢本设色的质地与山水的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the China sequence, Landscape with Flying Geese (Ma Lin, mid-1200s) serves as an example of ink and colour
+  on silk and mountains and water imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: Within the China sequence, Landscape with Flying Geese (Ma Lin, mid-1200s) provides an ink and colour on silk
+  point of comparison on the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为mid-1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《飞雁图》为中国序列的绢本设色注脚：馬麟，mid-1200s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![飞雁图，绢本设色，mid-1200s](https://pre19century.chenhua.net/paintings/1220s/landscape-with-flying-geese-1225-8f71a128.jpg)

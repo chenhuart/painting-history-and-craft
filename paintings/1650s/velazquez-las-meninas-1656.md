@@ -94,17 +94,13 @@ note: '一幅巴洛克中期的巨型油画：《宫娥》，三二八×二七�
 
 
   看这幅画先做一件事：找到背景里那面镜子，再找画家自己站的位置。两个位置都不在正前方——它们的并置，就是这幅画几百年来被反复讨论的原因。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《宫娥》，作者或署名为迭戈·委拉斯开兹，年代著录为1656。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large oil painting from the mid-Baroque period: "La Las Meninas", 328 x 276 centimeters, is a masterpiece
-  of Diego Velasquez in 1656. It is now in the Prado Museum in Madrid and is in the public domain.
-
-  The picture superimposes multiple layers of reality in the same space: the little princess Margaret stands in the center,
-  with the maids, dwarfs, puppies and people in the studio beside her. The king and queen are reflected in the mirror in the
-  background, and the painter himself stands in front of the large easel. The three-meter-two-meter-long painting shows that
-  this is a work for the main'
-why_here_zh: 《宫娥》（迭戈·委拉斯开兹，1656）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Las Meninas (迭戈·委拉斯开兹, 1656) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《宫娥》（迭戈·委拉斯开兹，1656）以油画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Las Meninas (the maker, 1656) is an oil painting work from Europe, belonging to the faces theme under the
+  human world. Look first at how the subject is arranged and how the surface of the oil painting is handled; title, maker
+  and date follow the source record.
+why_here_zh: 在欧洲序列中，《宫娥》（迭戈·委拉斯开兹，1656）被当作油画与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Las Meninas (the maker, 1656) is in the Europe sequence because it turns the faces theme into an oil painting
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1656, for comparison with related works across periods.
+purpose_en: 'An oil painting entry for the Europe sequence: Las Meninas (the maker, 1656), set beside works of the same region
+  and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1656，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《宫娥》（迭戈·委拉斯开兹，1656），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《宫娥》](https://pre19century.chenhua.net/paintings/1650s/velazquez-las-meninas-1656-572c42cf.jpg)

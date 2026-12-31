@@ -84,14 +84,11 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 驾驭战车穿越岩石地貌的驭手，随行有步兵和乐师，出自《拉兹姆·纳玛》（《战争之书》）的一页，改编自梵文《摩诃婆罗多》和
-description_en: 'A page of South Asian miniatures from the Razim Nama (Book of War): a charioteer driving a chariot through
-  a rocky landscape, accompanied by infantry and musicians, painted in tempera on the page, with a center of 43.5 x 28.3 cm.
-  Record signed by Yusuf Ali, dated 1616-1617, now in the collection of the Cleveland Museum of Art, acquired through donations,
-  bequests and various funds from the collector, and is open under CC0.
-
-  The source description gives the source of the theme: the story is adapted from the Sanskrit "Mahabharata". The combination
-  of chariots, infantry and musicians is a standard'
+description_zh: 《驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多》（Yusuf Ali，1616–17）以蛋彩完成，属于南亚的文字题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A charioteer riding through a rocky landscape with an entourage of footmen and musicians, page from a Razm-nama
+  (Book of Wars) adapted from the Sanskrit Mahabharata and translated (Yusuf Ali, 1616–17) comes from South Asia and is made
+  in tempera. It belongs to the text theme under all things; read with other entries for differences in composition, light
+  and material.
 note: '一页南亚细密画，出自《拉兹姆·纳玛》（战争之书）：驾驭战车穿越岩石地貌的驭手，随行有步兵与乐师，蛋彩绘于纸页，画心四三点.五×二八点.三厘米。记录署名 Yusuf Ali，年代标为 1616 至 1617 年，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以
   CC0 开放。
 
@@ -156,19 +153,24 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多》（Yusuf Ali，1616–17）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A charioteer riding through a rocky landscape with an entourage of foo (Yusuf Ali, 1616–17) adds a Gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1616–17, for comparison with related
-  works across periods.
+why_here_zh: 在南亚序列里，《驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多》（Yusuf Ali，1616–17）是蛋彩与文字题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: 'Two things secure A charioteer riding through a rocky landscape with an entourage of footmen and musicians,
+  page from a Razm-nama (Book of Wars) adapted from the Sanskrit Mahabharata and translated (Yusuf Ali, 1616–17) its place
+  in the South Asia sequence: its tempera medium and its comparability on the text theme; set with works from elsewhere, painting
+  traditions can be seen in flux.'
+purpose_en: In the South Asia sequence, A charioteer riding through a rocky landscape with an entourage of footmen and musicians,
+  page from a Razm-nama (Book of Wars) adapted from the Sanskrit Mahabharata and translated (Yusuf Ali, 1616–17) serves as
+  a tempera example of text imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1616–17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多》为南亚序列的蛋彩注脚：Yusuf Ali，1616–17，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多，蛋彩，1616–17](https://pre19century.chenhua.net/paintings/1610s/a-charioteer-riding-through-a-rocky-landscape-with-an-entourag-1616-f4a6683a.jpg)

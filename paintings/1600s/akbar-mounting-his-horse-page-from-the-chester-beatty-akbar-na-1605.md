@@ -80,14 +80,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在“nim qalam”绘画中（波斯语的字面意思是“半支笔”），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以
-description_en: 'A page of Mughal miniature painting, from the Chester Beatty collection of Akbar''s Chronicle: "Akbar Mounted
-  on Horseback", full page 43.2 × 28.2 cm, center 23 × 12.4 cm. Attribution recorded to Sur Das Gujarati—one of the illustrators
-  of Akbar''s Chronicle; now in the collection of the Cleveland Museum of Art, purchased from the Dudley P. Allen Fund, and
-  available under CC0; written 1605–07.
-
-  Source Note: In a "nim qalam" painting (literally "half pen" in Persian), most of the composition is a monochromatic bloom,
-  with only a few areas being brightly colored or embellished with gold. This "half'
+description_zh: 南亚的装饰题材作品《阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页》（Sur Das Gujarati，1605–07）以蛋彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋彩特有的质感与痕迹。
+description_en: Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (History of Akbar), made by Sur Das Gujarati
+  in 1605–07, is from South Asia, in tempera, on the ornament theme. It sits within all things and the South Asia sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
 note: '一页莫卧儿细密画，出自《阿克巴纪事》切斯特·比提藏本：《阿克巴骑上马背》，整页 43.2×28.2 厘米，画心 23×12.4 厘米。记录署名 Sur Das Gujarati——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经
   Dudley P. Allen 基金购藏，以 CC0 开放；成书于 1605–07 年。
 
@@ -153,19 +149,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页》（Sur Das Gujarati，1605–07）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (His (Sur Das Gujarati, 1605–07) adds a Gum
-  tempera and ink on paper;  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and ink on paper; Nim qalam drawing sample to the 南亚 sequence, dated 1605–07, for comparison
-  with related works across periods.
+why_here_zh: 在南亚序列中，《阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页》（Sur Das Gujarati，1605–07）被当作蛋彩与装饰题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the South Asia sequence, Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (History of Akbar)
+  (Sur Das Gujarati, 1605–07) serves as an example of tempera and ornament imagery; set against works from the same region
+  and elsewhere, it shows how painting conventions carried on and changed over time.
+purpose_en: Brings Akbar Mounting his Horse; page from the Chester Beatty Akbar Nama (History of Akbar) (Sur Das Gujarati,
+  1605–07) into the South Asia sequence as a tempera reference point for the ornament theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1605–07，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件蛋彩：《阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页》（Sur Das Gujarati，1605–07），可与装饰题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页，蛋彩，1605–07](https://pre19century.chenhua.net/paintings/1600s/akbar-mounting-his-horse-page-from-the-chester-beatty-akbar-na-1605-3ef6b8b4.jpg)

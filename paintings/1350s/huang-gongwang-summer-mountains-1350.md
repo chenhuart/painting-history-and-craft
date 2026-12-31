@@ -94,17 +94,14 @@ note: '一幅 1290–1354 年间的绢本设色山水：夏山图。记录署名
   看这幅画先找皴法：黄公望的披麻皴像散开的麻缕，一层层把山石「搭」起来；再看设色的薄——浅绛不是上色，是给水墨加一层温度。
 
   补充：画面为夏山图，绢本设色的夏山草木构成主体；观看时先找山势的走向，再看草木的层次。'
-description_zh: 本页是一件收录于中国图像序列的绢本设色文献《夏山图》，作者或署名为黄公望，年代著录为1290–1354。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A landscape on silk: Summer Mountains, 1290–1354. Recorded signed by Huang Gongwang – the leading literati
-  landscape painter of the Yuan Dynasty – painting heart 131.7 x 55.6 cm, now in the collection of the Cleveland Museum of
-  Art, open under CC0.
-
-  Huang Gongwang''s landscapes are based on Fuchun Mountain, transforming the southern traditions of Dong Yuan and Ju Ran
-  into "literati landscapes" with hemp and light crimson colors: mountains and rocks are layered with lines, ink does not
-  cover the brush, and color does not take away the ink. He was a wanderer for most of his life, and only started'
-why_here_zh: 《夏山图》（黄公望，1290–1354）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Summer Mountains (after Dong Yuan [active c. 937–75]) (黄公望, 1290–1354) adds a 绢本设色 sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 《夏山图》由黄公望作于1290–1354，中国，绢本设色，风景题材。它被放进天地主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The China work Summer Mountains (after Dong Yuan [active c. 937–75]) (the maker, 1290–1354) is made in ink
+  and colour on silk. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  ink and colour on silk.
+why_here_zh: 黄公望的《夏山图》（1290–1354）出现在中国序列，凭的是绢本设色的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同地区与跨年代的作品都可以与它并读。
+why_here_en: Summer Mountains (after Dong Yuan [active c. 937–75]) (the maker, 1290–1354) is in the China sequence because
+  it turns the landscape theme into an ink and colour on silk image; read with other entries, differences of period and medium
+  come to the fore.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -126,15 +123,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 1290–1354, for comparison with related works across periods.
+purpose_en: Brings Summer Mountains (after Dong Yuan [active c. 937–75]) (the maker, 1290–1354) into the China sequence as
+  an ink and colour on silk reference point for the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1290–1354，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《夏山图》（黄公望，1290–1354）收入中国序列，让绢本设色在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《夏山图》](https://pre19century.chenhua.net/paintings/1350s/huang-gongwang-summer-mountains-1350-ca98d98d.jpg)
 

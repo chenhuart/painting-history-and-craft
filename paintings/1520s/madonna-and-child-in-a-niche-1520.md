@@ -79,14 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅圣母玛利亚抱着圣婴的画作经过多次修复，面貌已大为改观。
-description_en: 'An oil on wood panel, circa 1520s: Virgin and Child in a niche. Center 59.5 x 43.9 cm (with frame 87 x 72
-  cm), attributed to the sculptor and painter Antonio del Ceraiolo, now in the collection of the Cleveland Museum of Art,
-  via the Holden Collection, available under CC0.
-
-  Note from the source: This painting of the Virgin Mary holding the Holy Child has been restored many times, and its appearance
-  has been greatly changed - the history of restoration itself is part of this type of wood panel painting: repainting, cleaning
-  and complementary colors are layered on top of each other. Today''s "orig'
+description_zh: 作为欧洲的一件木板油画，《圣母子小壁龛像》（Antonio del Ceraiolo，c. 1520s）把信仰题材放在信仰主题里呈现。看画面时可先找到视线落点，再看木板油画的材质怎样改变观看的节奏。
+description_en: An oil on panel work from Europe, Madonna and Child in a Niche (Antonio del Ceraiolo, c. 1520s) presents the
+  faith theme under faith. Find where the eye settles first, then see how the oil on panel surface changes the pace of looking.
 note: '一幅约 1520 年代的木板油画：《圣母子小壁龛像》。画心 59.5×43.9 厘米（含框 87×72 厘米），记录署名雕塑家兼画家 Antonio del Ceraiolo，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0
   开放。
 
@@ -149,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母子小壁龛像》（Antonio del Ceraiolo，c. 1520s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Madonna and Child in a Niche (Antonio del Ceraiolo, c. 1520s) adds a oil on wood sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1520s, for comparison with related works across periods.
+why_here_zh: 在欧洲的信仰题材条目之间，《圣母子小壁龛像》（Antonio del Ceraiolo，c. 1520s）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Madonna and Child in a Niche (Antonio del Ceraiolo, c. 1520s) its place in the Europe sequence:
+  its oil on panel medium and its comparability on the faith theme; set with works from elsewhere, painting traditions can
+  be seen in flux.'
+purpose_en: In the Europe sequence, Madonna and Child in a Niche (Antonio del Ceraiolo, c. 1520s) serves as an oil on panel
+  example of faith imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1520s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件木板油画样本：《圣母子小壁龛像》，c. 1520s，可与同地区及跨时段的信仰题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母子小壁龛像，木板油画，c. 1520s](https://pre19century.chenhua.net/paintings/1520s/madonna-and-child-in-a-niche-1520-84108d81.jpg)

@@ -70,19 +70,24 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign
   of Sultan Mas’ud, - 1965.51.6 - Yale University Art Gallery.jpg；Public domain；数字复制件。
-description_zh: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Re》由佚名创作于约1425年，出自跨地域的图像传统，以壁画/手抄本呈现，题材偏向信仰。观看时可先看主体如何被安排、背景如何衬托，再留意壁画/手抄本在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
-description_en: 'Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Re by anonymous (c.
-  1425) is a Painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-note: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Re》由佚名创作于约1425年，出自跨地域的图像传统，以壁画/手抄本呈现，题材偏向信仰。观看时可先看主体如何被安排、背景如何衬托，再留意壁画/手抄本在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
-purpose_zh: 为跨地域序列补充一件壁画/手抄本样本，扩展该地区在1425年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Painting sample to the transregional contexts sequence, broadening the region's visual record around 1425
-  and supporting comparison with related works.
-why_here_zh: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-ll》（佚名，约1425年）纳入跨地域图像序列，作为壁画/手抄本与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the transregional contexts sequence, Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated
-  Dur (anonymous, 1425) serves as a Painting example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_zh: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud,
+  - 1965.51.6 - Yale University Art Gall》（anonymous，1425）出自anonymous之手，跨地域，壁画/手抄本。它属于信仰题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud,
+  - 1965.51.6 - Yale University Art Gall, made by anonymous in 1425, is from a transregional context, in mural or manuscript,
+  on the faith theme. It sits within the cosmos and the transregional sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+note: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, - 1965.51.6
+  - Yale University Art Gall》（anonymous，1425）出自anonymous之手，跨地域，壁画/手抄本。它属于信仰题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+purpose_zh: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud,
+  - 1965.51.6 - Yale University Art Gall》——跨地域序列中的壁画/手抄本条目（1425），供与同地区及跨区域的信仰题材作品对读。
+purpose_en: Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud,
+  - 1965.51.6 - Yale University Art Gall (anonymous, 1425) is added to the transregional sequence for its mural or manuscript
+  treatment of the faith theme.
+why_here_zh: 《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud,
+  - 1965.51.6 - Yale University Art Gall》（anonymous，1425）在跨地域序列中的位置由两点决定：壁画/手抄本的媒材身份，以及信仰题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud,
+  - 1965.51.6 - Yale University Art Gall (anonymous, 1425) joins the transregional sequence because it pairs mural or manuscript
+  with the faith theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -164,26 +169,31 @@ commons_verification:
   object_name: Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, from a
     Manuscript of Hafiz-i Abru’s Majma’ al-tawarikh title
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1425 一致。
 ---
 
 ## 中文
 
 ![《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, - 1965.51.6 - Yale University Art Gall》](https://pre19century.chenhua.net/paintings/1420s/curated-xrg-1425-anonymous-death-of-the-abbasid-c-e09dcc-bd2c15df.jpg)
 
-《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Re》由佚名创作于约1425年，出自跨地域的图像传统，以壁画/手抄本呈现，题材偏向信仰。观看时可先看主体如何被安排、背景如何衬托，再留意壁画/手抄本在表面留下的质感与痕迹，并将它放回跨地域传统绘画的脉络中理解。
+《Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, - 1965.51.6 - Yale University Art Gall》（anonymous，1425）出自anonymous之手，跨地域，壁画/手抄本。它属于信仰题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。壁画/手抄本作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的壁画/手抄本样本，用于扩展该地区在1425年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, - 1965.51.6 - Yale University Art Gall](https://pre19century.chenhua.net/paintings/1420s/curated-xrg-1425-anonymous-death-of-the-abbasid-c-e09dcc-bd2c15df.jpg)
 
-Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Re by anonymous (c. 1425) is a Painting work in the Traditional painting of Transregional tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Anonymous - Death of the Abbasid Caliph, Al-Mustarshid bi-llah, Assassinated During the Reign of Sultan Mas’ud, - 1965.51.6 - Yale University Art Gall, made by anonymous in 1425, is from a transregional context, in mural or manuscript, on the faith theme. It sits within the cosmos and the transregional sequence, to be read beside works of the same region and of other periods; details follow the source page.
 
 The visual history of Transregional spans many media, languages and political communities. Painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 跨地域. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

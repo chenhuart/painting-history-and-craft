@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 说法图佛像，618–1279年。中国，唐朝（618-907）-宋朝（960-1279）。壁画；整体尺寸：49 x 35厘米（19 5/16 x 13 3/4英寸）。
-description_en: 'A fragment of a mural painted between the 7th and 13th centuries: Buddha in a sermon posture, overall 49
-  x 35 cm. Record of unrecorded author and exact date, dating from Tang to Song Dynasty in China (618–1279), now in the collection
-  of the Cleveland Museum of Art, donated by John L. Severance, open under CC0.
-
-  The "Dharma Picture" is one of the most basic motifs of Buddhist images: the Buddha is in the center and preaches, often
-  surrounded by disciples, Bodhisattvas and gods. The composition unfolds in a centripetal order. During the six hundred years
-  from the Tang Dynasty to the Song Dynasty,'
+description_zh: 《说法佛像》（佚名，618–1279）为中国的壁画作品，题材属信仰，与同序列的信仰主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Buddha in the Preaching Attitude (作者不详（源站未著录）, 618–1279) is a work from China in mural on the faith theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 note: '一幅约作于七至十三世纪之间的壁画残片：佛陀作说法姿态，整体49×35厘米。记录未著录作者与确切年代，断代为中国唐至宋（618–1279），现藏克利夫兰艺术博物馆，为 John L. Severance 捐赠，以 CC0 开放。
 
 
@@ -146,18 +141,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《说法佛像》（作者不详（源站未著录），618–1279）为中国序列提供一件壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Buddha in the Preaching Attitude (作者不详（源站未著录）, 618–1279) adds a Fresco sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Fresco sample to the 中国 sequence, dated 618–1279, for comparison with related works across periods.
+why_here_zh: 《说法佛像》（佚名，618–1279）在中国序列中的位置由两点决定：壁画的媒材身份，以及信仰题材上的可比性；与跨地区作品并置，可见绘画传统的流变。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The China sequence keeps Buddha in the Preaching Attitude (作者不详（源站未著录）, 618–1279) for its mural handling of the
+  faith theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Buddha in the Preaching Attitude (作者不详（源站未著录）, 618–1279) enters the China sequence as a mural specimen for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件壁画样本，年代著录为618–1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《说法佛像》为中国序列的壁画注脚：佚名，618–1279，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![说法佛像，壁画，618–1279](https://pre19century.chenhua.net/paintings/610s/buddha-in-the-preaching-attitude-618-3822f45c.jpg)

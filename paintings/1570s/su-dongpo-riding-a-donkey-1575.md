@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 苏东坡（1037–1101）是宋代杰出的诗人兼艺术家。
-description_en: 'A hanging scroll of ink on paper from the late 16th to early 17th century: "Su Dongpo Riding a Donkey", 72
-  x 37.2 cm. Recorded and signed by 蘘月 (original site in English signed by Reietsu); now in the collection of the Cleveland
-  Museum of Art, donated to the collection of George Gund III, open under CC0.
-
-  Source Note: Su Dongpo (1037–1101) was an outstanding poet and artist in the Song Dynasty. Riding a donkey to visit friends
-  or walking in the snow in search of poetry are classic images of Dongpo''s stories - the relationship between the donkey
-  and the literati in the painting is a combination'
+description_zh: 《苏东坡骑驴》（茘閲，late 1500s to early 1600s）是东亚的一件纸本水墨作品，题材属馆藏，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理纸本水墨的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Su Dongpo Riding a Donkey (Reietsu, late 1500s to early 1600s) is a work from East Asia in ink on paper on
+  the museum collections theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
 note: '一幅约十六世纪末至十七世纪初的纸本水墨挂轴：《苏东坡骑驴》，72×37.2 厘米。记录署名茘閲（源站英文署名 Reietsu）；现藏克利夫兰艺术博物馆，经 George Gund III 收藏捐赠入藏，以 CC0 开放。
 
 
@@ -147,19 +143,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《苏东坡骑驴》（茘閲，late 1500s to early 1600s）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Su Dongpo Riding a Donkey (Reietsu, late 1500s to early 1600s) adds a hanging scroll; ink on paper sample to
-  the 东亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 东亚 sequence, dated late 1500s to early 1600s, for comparison
-  with related works across periods.
+why_here_zh: 《苏东坡骑驴》（茘閲，late 1500s to early 1600s）被收进东亚序列，看重的是它的纸本水墨质地与馆藏题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The East Asia sequence keeps Su Dongpo Riding a Donkey (Reietsu, late 1500s to early 1600s) for its ink on paper
+  handling of the museum collections theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
+purpose_en: Adds Su Dongpo Riding a Donkey (Reietsu, late 1500s to early 1600s) to the East Asia sequence as an ink on paper
+  sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1500s to early 1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《苏东坡骑驴》（茘閲，late 1500s to early 1600s）补入东亚序列，用来观察纸本水墨在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![苏东坡骑驴，纸本水墨，late 1500s to early 1600s](https://pre19century.chenhua.net/paintings/1570s/su-dongpo-riding-a-donkey-1575-3974a928.jpg)

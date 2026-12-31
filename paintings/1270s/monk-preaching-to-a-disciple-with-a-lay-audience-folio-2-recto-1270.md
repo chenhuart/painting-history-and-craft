@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 一位年长的僧侣正在教导他的弟子，这一场景强调了口头传承故事和知识的重要性。
-description_en: 'A palm-leaf manuscript dating from the late 13th to early 14th century (c. 1275–1300): Parshwanatha Charitra,
-  page 2 (front) - An elderly monk teaches his disciples in the presence of a lay audience. Overall 6.7×32.4 cm. Documented
-  by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available
-  under CC0.
-
-  The original description points out the purpose of the image: an elderly monk is teaching his disciples. This scene emphasizes
-  the importance of oral transmission of stories and knowledge. In the tradition of palm leaf manuscrip'
+description_zh: 《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面）》（佚名，c. 1275–1300）——南亚的蛋彩，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories
+  of Lord Parshva) of Bhavadeva-suri, made by 作者不详（源站未著录） in c. 1275–1300, is from South Asia, in tempera, on the text theme.
+  It sits within all things and the South Asia sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 note: '一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（正面）——一位年长的僧侣正在教导他的弟子，俗家听众在场。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -154,19 +151,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里》（作者不详（源站未著录），c. 1275–1300）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Monk preaching to a disciple with a lay audience, folio 2 (recto) from (作者不详（源站未著录）, c. 1275–1300) adds a Gum
-  tempera and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275–1300, for comparison with related
-  works across periods.
+why_here_zh: 给南亚序列添上《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面）》（佚名，c. 1275–1300），理由与蛋彩和文字有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories
+  of Lord Parshva) of Bhavadeva-suri (作者不详（源站未著录）, c. 1275–1300) joins the South Asia sequence because it pairs tempera with
+  the text theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds 作者不详（源站未著录）'s Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra
+  (Life and Stories of Lord Parshva) of Bhavadeva-suri (c. 1275–1300) to the South Asia sequence as a further tempera sample
+  to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋彩例证，《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面）》（c. 1275–1300）可与本序列万物主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/monk-preaching-to-a-disciple-with-a-lay-audience-folio-2-recto-1270-1d73421f.jpg)

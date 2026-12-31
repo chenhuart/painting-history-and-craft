@@ -86,17 +86,13 @@ note: '一幅1888年的布面油画：《罗讷河上的星夜》——阿尔勒
 
 
   看这幅画先找星光与灯光在水面的拖影：两种光各有颜色，在水里却融成一片；再数一数岸上的灯塔与房屋——城市的轮廓让夜空有了边界；最后比此幅与1889年的《星月夜》——涡卷更大、更疯，两幅对照着看，就是梵高夜空的演化史。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《罗讷河上的星夜》，作者或署名为文森特·梵高，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'In September 1888, Van Gogh painted this night scene on the banks of the Rhone River in Arles. The sky is
-  dark blue and green, with the Big Dipper in the upper left; the gas lamps on the shore are lined up, and the lights are
-  drawn into golden vertical lines on the water; there is a pair of people walking in the lower right corner, and in the distance
-  are the bridge and city lights. The entire painting uses only three colors: blue, green and yellow. The brush strokes are
-  short, thick and in the same direction.
-
-  An oil painting on canvas from 1888: "Starry Night on the Rhone" - On the banks of t'
-why_here_zh: 《罗讷河上的星夜》（文森特·梵高，1888）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Starry Night Over the Rhône (文森特·梵高, 1888) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《罗讷河上的星夜》（文森特·梵高，1888）——欧洲的油画（布面），风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Starry Night Over the Rhône, made by the maker in 1888, is from Europe, in oil on canvas, on the landscape
+  theme. It sits within the cosmos and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
+why_here_zh: 《罗讷河上的星夜》（文森特·梵高，1888）被收进欧洲序列，看重的是它的油画（布面）质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Starry Night Over the Rhône was chosen to give the Europe sequence an oil on canvas work on the landscape theme
+  (the maker, 1888); it reads well against entries from the same region and from other periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -118,15 +114,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+purpose_en: 'An oil on canvas entry for the Europe sequence: Starry Night Over the Rhône (the maker, 1888), set beside works
+  of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画（布面）：《罗讷河上的星夜》，文森特·梵高，1888——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1888 年 9 月，梵高在阿尔勒的罗讷河岸画下这张夜景。天空是深蓝与青绿，北斗七星在左上方；岸边的煤气灯排成一线，灯光在水面拉成金色的竖线；右下角有一对散步的人，远处是桥和城市的灯火。整幅画几乎只用蓝、绿、黄三种颜色，笔触短、厚，方向一致。

@@ -95,16 +95,12 @@ note: '一幅约作于十三世纪中后期（约1250–79年）的绢本水墨�
 
 
   看这幅龙，先找龙的首与爪——牧溪画龙，头爪最工、身躯最简，工处在神，简处在势；再看墨色浓淡与绢底的关系，龙身的隐现全在淡墨的层次里。'
-description_zh: 本页是一件收录于中国图像序列的绢本水墨文献《龙图》，作者或署名为牧溪（法常），年代著录为c. 1250–79。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A vertical ink scroll on silk painted in the mid-to-late 13th century (around 1250-79): "Dragon Picture"
-  - an ink painting of a dragon, causing clouds to rain on the silk. The heart of the painting is 125.2 x 57.2 cm. The record
-  is signed by Mu Xi (Fachang) - a Zen monk painter in the late Southern Song Dynasty. He is famous for his ink paintings
-  of dragons, tigers, apes and cranes. Several of the handed down "Dragon Pictures" and "Tiger" are collected in the United
-  States and Japan. He was a key figure in the spread of Zen painting eastward to Japan. Currently in the collection of the
-  Clevela'
-why_here_zh: 《龙图》（牧溪（法常），c. 1250–79）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Dragon (牧溪（法常）, c. 1250–79) adds a 绢本水墨 sample to the 中国 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 作为中国的一件绢本水墨，《龙图》（牧溪（法常），c. 1250–79）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看绢本水墨的材质怎样改变观看的节奏。
+description_en: 'Dragon (the maker, c. 1250–79) is executed in ink on silk and belongs to the landscape theme of China. There
+  is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 牧溪（法常）的《龙图》（c. 1250–79）出现在中国序列，凭的是绢本水墨的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Dragon was chosen to give the China sequence an ink on silk work on the landscape theme (the maker, c. 1250–79);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 绢本水墨 sample to the 中国 sequence, dated c. 1250–79, for comparison with related works across periods.
+purpose_en: Dragon (the maker, c. 1250–79) joins the China sequence as an ink on silk point of reference on the landscape
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1250–79，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《龙图》（牧溪（法常），c. 1250–79）收入中国序列，让绢本水墨在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《龙图》](https://pre19century.chenhua.net/paintings/1260s/muqi-dragon-1260-62baf32e.jpg)
 

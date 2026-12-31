@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《古诗图册·松下高士》，1745年。华岩（中国，1682–约1765）。
-description_en: 'A 1745 Chinese album with colors on paper: "Ancient Poetry as Picture Album: Matsushita Gaoshi''s Pictures",
-  each opening is 11.2 × 13.1 cm, and the album leaves are 15.4 × 18.5 cm when closed. Source station records: Hua Yan (Chinese,
-  1682-ca. 1765) painted "Ancient Poetry Album: Matsushita Gaoshi" in 1745; this album belongs to the series "Ancient Poetry
-  as an Album" and is in the collection of the Cleveland Museum of Art with the Perkins Memorial Fund, open to CC0.
-
-  The figure of Gao Shi under the pine is a classic configuration of figures and landscapes: the pine is as long as a hundred
-  tree'
+description_zh: 《古诗为画册：松下高士图》（華喦，1745）是中国的一件纸本设色作品，题材属文字，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理纸本设色的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'The China work Album of Landscape Paintings Illustrating Old Poems: Scholar under a Pine Tree (Hua Yan, 1745)
+  is made in ink and colour on paper. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the ink and colour on paper.'
 note: '一册1745年的中国纸本设色册页：《古诗为画册：松下高士图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《古诗图册·松下高士》，1745年；此册属《古诗为画册》系列，克利夫兰艺术博物馆以
   Perkins 纪念基金入藏，CC0 开放。
 
@@ -152,19 +148,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《古诗为画册：松下高士图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar under a P (Hua Yan, 1745) adds a album leaf, ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a album leaf, ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 在中国的文字题材条目之间，《古诗为画册：松下高士图》（華喦，1745）以纸本设色的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'In the China sequence, Album of Landscape Paintings Illustrating Old Poems: Scholar under a Pine Tree (Hua Yan,
+  1745) is used as an ink and colour on paper sample of the text theme; entries from the same region and from elsewhere can
+  be set against it, making shifts in painting tradition visible.'
+purpose_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar under a Pine Tree (Hua Yan, 1745) takes an ink and
+  colour on paper spot in the China sequence, linking works of the same region across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《古诗为画册：松下高士图》（華喦，1745）放进中国绘画的文字线索，与同序列的纸本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![古诗为画册：松下高士图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-scholar-un-1745-0fbab30c.jpg)

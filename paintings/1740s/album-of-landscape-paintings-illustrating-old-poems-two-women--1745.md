@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 两名正在做针线活的妇女被关在一个室内空间里。这本《华岩册页》中的另外11幅画作描绘了身处大自然的男子。
-description_en: 'An album of Chinese paper coloring from 1745: "Anti-Antique Poetic Album: Pictures of Embroidered Ladies
-  in the Garden", each opening is 11.2 × 13.1 cm, and the album closed is 15.4 × 18.5 cm. Source station description: Two
-  women doing needlework are locked in an indoor space; the other 11 paintings in this "Huayan Album" depict men in nature.
-  From the collection of the Cleveland Museum of Art to the Perkins Memorial Fund, open CC0.
-
-  The source site’s description points out the structural secret of this album: among the twelve pages, only this one depicts
-  a woman indoors, while the other eleve'
+description_zh: 中国的万物主题下收有文字题材的纸本设色作品《仿古诗意册页：园中刺绣仕女图》（華喦，1745）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'An ink and colour on paper work from China, Album of Landscape Paintings Illustrating Old Poems: Two Women
+  with Needlework in a Garden (Hua Yan, 1745) presents the text theme under all things. Find where the eye settles first,
+  then see how the ink and colour on paper surface changes the pace of looking.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意册页：园中刺绣仕女图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：两名正在做针线活的妇女被关在一个室内空间里；这本《华喦册页》中的另外11幅画作描绘了身处大自然的男子。克利夫兰艺术博物馆以
   Perkins 纪念基金入藏，CC0 开放。
 
@@ -152,19 +148,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意册页：园中刺绣仕女图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Two Women with Ne (Hua Yan, 1745) adds a Album leaf; ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 在中国序列中，《仿古诗意册页：园中刺绣仕女图》（華喦，1745）被当作纸本设色与文字题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden (Hua Yan, 1745) joins
+  the China sequence because it pairs ink and colour on paper with the text theme: it can be read against entries from other
+  periods and other regions alike.'
+purpose_en: 'Adds Hua Yan''s Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden (1745)
+  to the China sequence as a further ink and colour on paper sample to read alongside related works.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的纸本设色：《仿古诗意册页：园中刺绣仕女图》（華喦，1745），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意册页：园中刺绣仕女图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-two-women--1745-8c574558.jpg)

@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with color on paper from around 1490: a scene from the "Twelve Scenes of Gusu Terrace" called "The
-  Temple of the Five Sages", possibly titled "The Temple of the Five Sages in the Prosperity of Gusu". The center of the painting
-  is 31.5 × 41.4 cm (with frame 36.5 × 49.9 cm), signed Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired
-  through the Leonard C. Hanna Jr. Fund, and open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. Huqiu has built ancestral temples
-  throughout the ages, and the "Five Sages" refer to th'
+description_zh: 中国的万物主题下收有馆藏题材的纸本设色作品《姑苏繁华图中的五贤祠》（沈周，after 1490）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'The Five Sages Terrace, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) is executed in ink
+  and colour on paper and belongs to the museum collections theme of China. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
 note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「五贤祠」一景，题名或作《姑苏繁华图中的五贤祠》。画心 31.5×41.4 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard
   C. Hanna Jr. 基金入藏，CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏繁华图中的五贤祠》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Five Sages Terrace, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) adds a Album leaf; ink
-  on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 在中国的馆藏题材条目之间，《姑苏繁华图中的五贤祠》（沈周，after 1490）以纸本设色的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: Shen Zhou's The Five Sages Terrace, from Twelve Views of Tiger Hill, Suzhou (after 1490) appears in the China
+  sequence for the texture of its ink and colour on paper and its handling of the museum collections theme; placed with works
+  from other periods, lines of continuity and break become clearer.
+purpose_en: Adds The Five Sages Terrace, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after 1490) to the China sequence
+  as an ink and colour on paper sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《姑苏繁华图中的五贤祠》（沈周，after 1490）是中国序列新收的纸本设色样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏繁华图中的五贤祠，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-five-sages-terrace-from-twelve-views-of-tiger-hill-suzhou-1491-5e071e1f.jpg)

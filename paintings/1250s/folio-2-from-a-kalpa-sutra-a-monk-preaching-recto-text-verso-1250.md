@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 第2页，出自《劫世经》：僧侣布道（正面）；文字（背面），约 1275年。印度西部，古吉拉特邦。棕榈叶上的胶质蛋彩画和墨水；整体尺寸：5.7 x 18.4厘米（2 1/4 x 7
-description_en: 'A palm leaf manuscript dating from the late 13th century (around 1275): Page 2 of the Tribulation Sutra -
-  a picture of a monk preaching on the front and text on the back, painted on the palm leaf with gel tempera and ink. Overall
-  5.7×18.4 cm. From the western Indian state of Gujarat, to an unnamed author, now in the collection of the Cleveland Museum
-  of Art, acquired through the J. H. Wade Fund, and available under CC0.
-
-  The source description gives the history of the material: before the fifteenth century, palm leaves were the preferred material
-  for Indian sacred scriptures - the leaves were e'
+description_zh: 《劫经第2页：僧人布道（正面）；文字（背面）》（佚名，c. 1275）——南亚的蛋彩，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso) (作者不详（源站未著录）, c. 1275) is a tempera work
+  from South Asia on the text theme, set with the all things works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.'
 note: '一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《劫经》第2页——正面为僧人布道图，背面为文字，以胶质蛋彩与墨水绘于棕榈叶。整体5.7×18.4厘米。出自印度西部古吉拉特邦，记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H.
   Wade 基金购藏，以 CC0 开放。
 
@@ -140,19 +136,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《劫经第2页：僧人布道（正面）；文字（背面）》（作者不详（源站未著录），c. 1275）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso) (作者不详（源站未著录）, c. 1275) adds a gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275, for comparison with related
-  works across periods.
+why_here_zh: 在南亚序列里，《劫经第2页：僧人布道（正面）；文字（背面）》（佚名，c. 1275）是蛋彩与文字题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: 'Placed in the South Asia sequence, Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso) (作者不详（源站未著录）,
+  c. 1275) adds a tempera sample and a reference point for the text theme; read with works from the same region and beyond,
+  the thread becomes fuller.'
+purpose_en: 'Folio 2, from a Kalpa-sutra: A Monk Preaching (recto); Text (verso) (作者不详（源站未著录）, c. 1275) is added to the South
+  Asia sequence for its tempera treatment of the text theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《劫经第2页：僧人布道（正面）；文字（背面）》（c. 1275）放在南亚万物主题下，作为蛋彩样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![劫经第2页：僧人布道（正面）；文字（背面），蛋彩，c. 1275](https://pre19century.chenhua.net/paintings/1250s/folio-2-from-a-kalpa-sutra-a-monk-preaching-recto-text-verso-1250-ab773725.jpg)

@@ -114,21 +114,14 @@ note: '墨丘利以赫尔墨斯形象出现：翼帽、翼鞋、蛇杖与公鸡�
   看这枚牌先找翅膀：翼帽与翼鞋是墨丘利的身份指纹，也是全图最「轻」的元素。铜版画的线条让翅膀的羽毛以排线出现——这是印刷语言对神话的翻译。
 
   补充：牌面以铜版排线刻出信使神与翼帽翼鞋，蛇杖是画面最显眼的符号；观看时先找墨丘利的翅膀，再看公鸡的位置。'
-description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《墨丘利（水星），天球系列第42号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Mercury appears as Hermes: winged hat, winged shoes, snake staff and rooster, placing Mercury into a recognizable
-  mythological narrative.
-
-  In the "space" clue of "landscape and nature", planets are not abstract points, but complete characters with messenger identities,
-  animals and artifacts.
-
-  A pre-1467 etching: Mercury, Celestial Sphere Series No. 42. Record Signed E Series Talocchi Master, now in the collection
-  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
-  museum''s collection.
-
-  Mercury is the messenger god in Roman mytho'
-why_here_zh: 《墨丘利（水星），天球系列第42号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the E-Series Tarocchi, before
-  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 《墨丘利（水星），天球系列第42号》（E 系列塔罗奇大师，before 1467）以铜版画完成，属于欧洲的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'A copperplate engraving work from Europe, Mercury (from the Tarocchi, series A: Firmaments of the Universe,
+  #42) (Master of the E-Series Tarocchi, before 1467) presents the distance theme under the cosmos. Find where the eye settles
+  first, then see how the copperplate engraving surface changes the pace of looking.'
+why_here_zh: 欧洲序列用《墨丘利（水星），天球系列第42号》（E 系列塔罗奇大师，before 1467）来代表铜版画在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of the E-Series
+  Tarocchi, before 1467) its place in the Europe sequence: its copperplate engraving medium and its comparability on the distance
+  theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -150,15 +143,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+purpose_en: 'Within the Europe sequence, Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42) (Master of
+  the E-Series Tarocchi, before 1467) provides a copperplate engraving point of comparison on the distance theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+purpose_zh: before 1467的欧洲铜版画参照：《墨丘利（水星），天球系列第42号》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 墨丘利以赫尔墨斯形象出现：翼帽、翼鞋、蛇杖与公鸡，把水星放进可辨认的神话叙事。
 

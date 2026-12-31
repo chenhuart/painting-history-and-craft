@@ -84,16 +84,13 @@ note: '一幅1814年的布面油画：《1808年5月3日》——拿破仑军队
 
 
   临这幅画先数光：中央那盏灯把画面劈成明暗两半——举臂的人被灯照着，行刑的排枪隐在暗处；再看跪地者的手，那是全画最无辜的一笔。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《1808年5月3日》，作者或署名为弗朗西斯科·戈雅，年代著录为1814。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1814: "May 3, 1808" - a night scene of Napoleon''s troops shooting the revolting
-  people in Madrid. The record is signed by Francisco Goya - a Spanish court painter and a pioneer of realism who turned to
-  dark themes in the late period - now in the Prado Museum in Madrid. The painting is 268 × 347 cm. It is in the public domain.
-
-  On May 2-3, 1808, the people of Madrid resisted the French occupation, and the losers were executed. Goya personally witnessed
-  the French army entering Madrid, but did not paint this night until 1814 - after the liberation of Spain. On the s'
-why_here_zh: 《1808年5月3日》（弗朗西斯科·戈雅，1814）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1808年5月3日 (弗朗西斯科·戈雅, 1814) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 弗朗西斯科·戈雅的《1808年5月3日》（1814）以油画（布面）呈现战火题材，属于欧洲的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 《1808年5月3日》 (the maker, 1814) is an oil on canvas work from Europe, belonging to the war theme under human
+  affairs. Look first at how the subject is arranged and how the surface of the oil on canvas is handled; title, maker and
+  date follow the source record.
+why_here_zh: 把《1808年5月3日》（弗朗西斯科·戈雅，1814）放进欧洲序列，既补油画（布面）样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。同地区与跨年代的作品都可以与它并读。
+why_here_en: 《1808年5月3日》 was chosen to give the Europe sequence an oil on canvas work on the war theme (the maker, 1814);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -115,15 +112,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1814, for comparison with related works across periods.
+purpose_en: 《1808年5月3日》 (the maker, 1814) takes an oil on canvas spot in the Europe sequence, linking works of the same region
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1814，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《1808年5月3日》（弗朗西斯科·戈雅，1814）收入欧洲序列，让油画（布面）在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《1808年5月3日》](https://paint19c.chenhua.net/paintings/1810s/goya-third-of-may-1814-ff222668.jpg)

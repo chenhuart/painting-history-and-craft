@@ -63,12 +63,10 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Pieter de Wit, Portrait of Dirck Wilre in the slave-fort at Elmina, 1669.jpg；Public
-  domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Pieter de Wit, Portrait of Dirck Wilre in the slave-fort at Elmina, 1669.jpg；Public domain；数字复制件。
 description_zh: 1669年荷兰画家彼得·德·维特描绘荷兰西印度公司官员迪尔克·迪尔克松·维勒（Dirck Dircksz Wilre）在埃尔米纳城堡中的场景：欧洲官员身着深色礼服坐在椅上，身旁及周围是非洲侍从与奴隶形象，建筑拱券与帷幔构成殖民堡垒的室内背景。画面以明暗对比突出欧洲人物，同时把跨大西洋奴隶贸易的权力关系凝固在肖像构图中。
-description_en: Pieter de Wit's 1669 portrait shows Dutch West India Company official Dirck Dircksz Wilre seated
-  in Elmina Castle in dark formal dress, with African attendants and enslaved figures around him and the fort's
-  arches and drapery behind.
+description_en: Pieter de Wit's 1669 portrait shows Dutch West India Company official Dirck Dircksz Wilre seated in Elmina
+  Castle in dark formal dress, with African attendants and enslaved figures around him and the fort's arches and drapery behind.
 note: '1669年荷兰画家彼得·德·维特描绘荷兰西印度公司官员迪尔克·迪尔克松·维勒（Dirck Dircksz Wilre）在埃尔米纳城堡中的场景：欧洲官员身着深色礼服坐在椅上，身旁及周围是非洲侍从与奴隶形象，建筑拱券与帷幔构成殖民堡垒的室内背景。画面以明暗对比突出欧洲人物，同时把跨大西洋奴隶贸易的权力关系凝固在肖像构图中。
 
 
@@ -80,12 +78,12 @@ note: '1669年荷兰画家彼得·德·维特描绘荷兰西印度公司官员�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西非埃尔米纳城堡的17世纪殖民肖像锚点，补足大西洋奴隶贸易与殖民权力的图像证据。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入西非埃尔米纳城堡的17世纪殖民肖像锚点，补足大西洋奴隶贸易与殖民权力的图像证据。
-purpose_en: Adds a seventeenth-century Elmina Castle colonial portrait anchor, documenting visual evidence of the
-  Atlantic slave trade and colonial power in West Africa.
+purpose_en: Adds a seventeenth-century Elmina Castle colonial portrait anchor, documenting visual evidence of the Atlantic
+  slave trade and colonial power in West Africa.
 why_here_zh: 此前撒哈拉以南非洲绘画多为南部非洲风景与埃塞俄比亚宗教画，缺少西非海岸的殖民接触与奴隶贸易图像；维勒肖像把加纳埃尔米纳的堡垒、欧洲官员与非洲仆从放进同一画面，是理解大西洋奴隶贸易视觉史不可回避的锚点。
-why_here_en: Sub-Saharan painting in the archive centred on southern African scenery and Ethiopian religious art,
-  lacking West Africa's coastal encounter and slave-trade imagery; this Elmina portrait anchors that history in
-  one closely documented canvas.
+why_here_en: Sub-Saharan painting in the archive centred on southern African scenery and Ethiopian religious art, lacking
+  West Africa's coastal encounter and slave-trade imagery; this Elmina portrait anchors that history in one closely documented
+  canvas.
 story_routes:
 - pilgrimage-trade-colonization
 - orientalism-countergaze
@@ -128,17 +126,17 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: Amy Knight Powell -  Life and death according to the ‘episteme’ of the fort. A picture of the slave trader
-    Dirck Wilre in Elmina, 1669
-  description: Pieter de Wit's 1669 portrait shows Dutch West India Company official Dirck Dircksz Wilre seated
-    in Elmina Castle in dark formal dress, with African attendants and enslaved figures around him and the fort's
-    arches and drapery behind.
+  credit: Amy Knight Powell -  Life and death according to the ‘episteme’ of the fort. A picture of the slave trader Dirck
+    Wilre in Elmina, 1669
+  description: Pieter de Wit's 1669 portrait shows Dutch West India Company official Dirck Dircksz Wilre seated in Elmina
+    Castle in dark formal dress, with African attendants and enslaved figures around him and the fort's arches and drapery
+    behind.
   date_original: '1669'
   source_ref: File:Pieter de Wit, Portrait of Dirck Wilre in the slave-fort at Elmina, 1669.jpg
   file_or_record: File:Pieter de Wit, Portrait of Dirck Wilre in the slave-fort at Elmina, 1669.jpg
 evidence:
-  claim: 'Portrait of Dirck Wilre in the Slave-Fort at Elmina (1669), Pieter de Wit; Private collection (Sotheby''s
-    New York, 1994, see source page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Portrait of Dirck Wilre in the Slave-Fort at Elmina (1669), Pieter de Wit; Private collection (Sotheby''s New York,
+    1994, see source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Pieter de Wit, Portrait of Dirck Wilre in the slave-fort at Elmina, 1669.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Wit,_Portrait_of_Dirck_Wilre_in_the_slave-fort_at_Elmina,_1669.jpg
@@ -154,6 +152,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1669 一致。
 ---
 
 ## 中文

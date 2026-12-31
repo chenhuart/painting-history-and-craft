@@ -79,14 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画描绘的是观音，她是佛教中慈悲为怀的多相神祇。这幅画被认为是著名禅僧月翁宗久的作品，他擅长水墨画。
-description_en: 'A standing ink scroll on paper from around 1500: Water Moon Avalokitesvara, an incarnation of Avalokitesvara,
-  a multi-faceted and compassionate deity in Buddhism. The center of the painting is 104.8 × 44 cm, and the framed size is
-  207 × 62.5 cm. It is signed by Gakuō Zōkyū. This painting is believed to be the work of the famous Zen monk Gakuō Zōkyū.
-  It is now in the collection of the Cleveland Museum of Art, acquired by the Severance Fund, and is open to CC0.
-
-  Source Note: This painting depicts Guanyin, and the author is attributed to a Zen monk painter who was good at ink painting.
-  Water Moon'
+description_zh: 《水月观音》（岳翁蔵丘，c. 1500）出自岳翁蔵丘之手，东亚，纸本水墨。它属于信仰题材，归在信仰主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An ink on paper work from East Asia, Water-Moon Kannon (Gakuō Zōkyū, c. 1500) presents the faith theme under
+  faith. Find where the eye settles first, then see how the ink on paper surface changes the pace of looking.
 note: '一幅约 1500 年的纸本水墨立轴：水月观音——观音菩萨的一化身相，佛教中慈悲为怀的多相神祇。画心 104.8×44 厘米，装裱后 207×62.5 厘米，记录署名岳翁蔵丘（Gakuō Zōkyū），此画被认为出于著名禅僧月翁宗久之手，现藏克利夫兰艺术博物馆，经
   Severance 基金入藏，CC0 开放。
 
@@ -149,19 +144,21 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《水月观音》（岳翁蔵丘，c. 1500）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Water-Moon Kannon (Gakuō Zōkyū, c. 1500) adds a Hanging scroll; ink on paper sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on paper sample to the 东亚 sequence, dated c. 1500, for comparison with related works
+why_here_zh: 在东亚序列里，《水月观音》（岳翁蔵丘，c. 1500）是纸本水墨与信仰题材的一件样本；与同地区及跨地域的作品对读，可看出东亚绘画在年代与媒介上的延续。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Placed in the East Asia sequence, Water-Moon Kannon (Gakuō Zōkyū, c. 1500) adds an ink on paper sample and a
+  reference point for the faith theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: Water-Moon Kannon (Gakuō Zōkyū, c. 1500) enters the East Asia sequence as an ink on paper specimen for comparison
   across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为c. 1500，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为东亚序列添一件纸本水墨：《水月观音》，岳翁蔵丘，c. 1500——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![水月观音，纸本水墨，c. 1500](https://pre19century.chenhua.net/paintings/1490s/water-moon-kannon-1490-07a22085.jpg)

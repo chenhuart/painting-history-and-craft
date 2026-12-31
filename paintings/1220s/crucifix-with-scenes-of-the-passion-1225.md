@@ -81,14 +81,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这些大型彩绘十字架的历史可追溯至12世纪和13世纪，是现存最早的意大利板画之一。
-description_en: 'A tempera panel painting from around the 1330s to 1340s: "The Cross with a Crucifixion Scene". Framed 186.6×160.7×12.7
-  cm – a large painted cross of nearly two meters. Recorded by unnamed author, now in the collection of the Cleveland Museum
-  of Art, purchased from the Leonard C. Hanna Jr. Fund, and available under CC0.
-
-  The source description gives the key positioning: this type of large painted cross dates back to the twelfth and thirteenth
-  centuries and is one of the earliest surviving Italian panel paintings - "the earliest panel painting" means that it is
-  at the transition point from the fl'
+description_zh: 《带受难场景的十字架》（佚名，c. 1230–40）为欧洲的蛋彩作品，题材属馆藏，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Europe work Crucifix with Scenes of the Passion (作者不详（源站未著录）, c. 1230–40) is made in tempera. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the tempera.
 note: '一幅约作于十三世纪三十至四十年代的蛋彩板画：《带受难场景的十字架》。带框186.6×160.7×12.7厘米——近两米的大幅彩绘十字架。记录未著录作者，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund
   购藏，以 CC0 开放。
 
@@ -151,19 +146,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《带受难场景的十字架》（作者不详（源站未著录），c. 1230–40）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Crucifix with Scenes of the Passion (作者不详（源站未著录）, c. 1230–40) adds a tempera with gold on panel sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a tempera with gold on panel sample to the 欧洲 sequence, dated c. 1230–40, for comparison with related works
-  across periods.
+why_here_zh: 在欧洲的馆藏题材条目之间，《带受难场景的十字架》（佚名，c. 1230–40）以蛋彩的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: The Europe sequence keeps Crucifix with Scenes of the Passion (作者不详（源站未著录）, c. 1230–40) for its tempera handling
+  of the museum collections theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
+purpose_en: Crucifix with Scenes of the Passion (作者不详（源站未著录）, c. 1230–40) takes a tempera spot in the Europe sequence, linking
+  works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230–40，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《带受难场景的十字架》（佚名，c. 1230–40）收入欧洲序列，让蛋彩在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![带受难场景的十字架，蛋彩，c. 1230–40](https://pre19century.chenhua.net/paintings/1220s/crucifix-with-scenes-of-the-passion-1225-9f22cfda.jpg)

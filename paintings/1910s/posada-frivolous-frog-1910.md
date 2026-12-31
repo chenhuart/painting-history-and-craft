@@ -92,19 +92,13 @@ note: '何塞·瓜达卢佩·波萨达约 1910 年的版画，题为《轻浮的
 
 
   波萨达把青蛙画成穿礼服的角色，是把社会讽刺藏进动物寓言。在墨西哥版画的传统里，这类作品让大众印刷品承担了漫画与童话的双重功能。'
-description_zh: 本页是一件收录于中南美图像序列的版画文献《轻浮的青蛙》，作者或署名为何塞·瓜达卢佩·波萨达，年代著录为before 1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Posada''s woodcut depicts the frog as a ceremonial figure; the animal, clothing, and human gestures are pressed
-  into the same black and white outline.
-
-  José Guadalupe Posadayo’s 1910 engraving entitled “The Flirty Frog” is in the collection of the Honolulu Museum of Art and
-  is available under CC0. Posada''s woodcut depicts the frog as a ceremonial figure; the animal, clothing, and human gestures
-  are pressed into the same black and white outline.
-
-  Posada is a representative of Mexican popular prints, with themes ranging from skeletons to revolution to bestiaries. In
-  "The Flirty Frog", the frog is p'
-why_here_zh: 《轻浮的青蛙》（何塞·瓜达卢佩·波萨达，before 1913）为中南美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Frivolous Frog (José Guadalupe Posada, before 1913) adds a 版画 sample to the 中南美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《轻浮的青蛙》（何塞·瓜达卢佩·波萨达，before 1913）收在人间主题之下，中南美，版画，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的版画处理。
+description_en: 'The Frivolous Frog (José Guadalupe Posada, before 1913) is executed in print and belongs to the faces theme
+  of Central and South America. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 在中南美的面孔题材条目之间，《轻浮的青蛙》（何塞·瓜达卢佩·波萨达，before 1913）以版画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Adding The Frivolous Frog (José Guadalupe Posada, before 1913) to the Central and South America sequence has
+  to do with print and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - nature
 technique_tags:
@@ -126,15 +120,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 版画 sample to the 中南美 sequence, dated before 1913, for comparison with related works across periods.
+purpose_en: The Frivolous Frog (José Guadalupe Posada, before 1913) enters the Central and South America sequence as a print
+  specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为before 1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《轻浮的青蛙》（何塞·瓜达卢佩·波萨达，before 1913）收入中南美序列，让版画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 波萨达的木刻把青蛙画成穿礼服的角色；动物、衣冠和人的姿态被压进同一条黑白轮廓。

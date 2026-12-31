@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Ajanta Cave 1 Mahajanaka Jataka.jpg；CC BY 2.0；数字复制件。
 description_zh: 阿旃陀第1窟入口廊道的墙壁上保存着《摩诃迦那迦本生》的连续画面，讲述王子摩诃迦那迦历经海难、王位与修行考验的故事。人物以棕色轮廓与柔和晕染塑造，宫殿、山林、船只与海洋在同一个叙事空间中层层展开，形成早期印度绘画中高度成熟的叙事壁面。
-description_en: The entrance corridor of Ajanta Cave 1 preserves scenes from the Mahajanaka Jataka, tracing the
-  prince's sea voyage, kingship and renunciation through layered palaces, forests and ocean in soft modelling and
-  expressive contour.
+description_en: The entrance corridor of Ajanta Cave 1 preserves scenes from the Mahajanaka Jataka, tracing the prince's sea
+  voyage, kingship and renunciation through layered palaces, forests and ocean in soft modelling and expressive contour.
 note: '阿旃陀第1窟入口廊道的墙壁上保存着《摩诃迦那迦本生》的连续画面，讲述王子摩诃迦那迦历经海难、王位与修行考验的故事。人物以棕色轮廓与柔和晕染塑造，宫殿、山林、船只与海洋在同一个叙事空间中层层展开，形成早期印度绘画中高度成熟的叙事壁面。
 
 
@@ -79,11 +78,10 @@ note: '阿旃陀第1窟入口廊道的墙壁上保存着《摩诃迦那迦本生
 
   本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的壁画样本，用于完成区域配额并扩展该地区在475年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入南亚的壁画样本，用于完成区域配额并扩展该地区在475年前后图像脉络中的覆盖。
-purpose_en: Adds a mural painting sample from South Asia to complete the regional quota and broaden coverage around
-  475.
+purpose_en: Adds a mural painting sample from South Asia to complete the regional quota and broaden coverage around 475.
 why_here_zh: 阿旃陀是南亚绘画史的核心坐标，本条目补入其代表叙事壁画，可与敦煌、克孜尔及斯里兰卡锡吉里耶并读，展示亚洲佛教壁画如何把本生故事转化为大面积连续图像。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: Ajanta is a cornerstone of South Asian painting history; the Mahajanaka Jataka enables comparison with
-  Dunhuang, Kizil and Sigiriya on how Buddhist mural cycles turn Jataka narratives into continuous painted space.
+why_here_en: Ajanta is a cornerstone of South Asian painting history; the Mahajanaka Jataka enables comparison with Dunhuang,
+  Kizil and Sigiriya on how Buddhist mural cycles turn Jataka narratives into continuous painted space.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -127,15 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY 2.0
   credit: Detail of
-  description: The entrance corridor of Ajanta Cave 1 preserves scenes from the Mahajanaka Jataka, tracing the prince's
-    sea voyage, kingship and renunciation through layered palaces, forests and ocean in soft modelling and expressive
-    contour.
+  description: The entrance corridor of Ajanta Cave 1 preserves scenes from the Mahajanaka Jataka, tracing the prince's sea
+    voyage, kingship and renunciation through layered palaces, forests and ocean in soft modelling and expressive contour.
   date_original: 5th century
   source_ref: File:Ajanta Cave 1 Mahajanaka Jataka.jpg
   file_or_record: File:Ajanta Cave 1 Mahajanaka Jataka.jpg
 evidence:
-  claim: 'Mahajanaka Jataka, Cave 1, Ajanta (5th century), Unknown Indian workshop; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Mahajanaka Jataka, Cave 1, Ajanta (5th century), Unknown Indian workshop; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Ajanta Cave 1 Mahajanaka Jataka.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ajanta_Cave_1_Mahajanaka_Jataka.jpg
@@ -151,6 +148,9 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 2017-10-25（年 2017），与记录年份 475 不一致，待核。
 ---
 
 ## 中文

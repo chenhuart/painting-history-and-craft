@@ -94,17 +94,12 @@ note: '一幅 1509–1511 年的巨幅湿壁画：《雅典学院》，画心 50
 
 
   拉斐尔时年不到三十，把罗马最聪明的头脑都请进了这一堵墙。看这幅画先找中央的两个手势：一上一指，是整幅画的论点；再找画角那个斜倚栏杆、独自出神的人——据说以拉斐尔自己的脸入画。'
-description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《雅典学院》，作者或署名为拉斐尔，年代著录为1509–1511。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large fresco from 1509–1511: The School of Athens, center 500 x 770 cm - a painting of the entire north
-  wall of the Signature Hall in the Vatican. Record signed by Raphael, open to the public domain. The source site does not
-  provide a description of the picture. Here is an overview based on generally accepted art history knowledge.
-
-  The title of the picture is taken from "philosophy" itself: scholars from ancient Greece and Rome gathered in a three-story
-  arcaded palace, with two people walking side by side in the center - generally recognized as Plato (finger pointing upward)
-  and Aristotle (p'
-why_here_zh: 《雅典学院》（拉斐尔，1509–1511）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The School of Athens (拉斐尔, 1509–1511) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《雅典学院》（拉斐尔，1509–1511）出自拉斐尔之手，欧洲，湿壁画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Europe work The School of Athens (the maker, 1509–1511) is made in fresco. Note the arrangement of the
+  subject, the setting behind it, and the grain and marks particular to the fresco.
+why_here_zh: 在欧洲序列中，《雅典学院》（拉斐尔，1509–1511）被当作湿壁画与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, The School of Athens (the maker, 1509–1511) is used as a fresco sample of the faces theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 1509–1511, for comparison with related works across periods.
+purpose_en: The School of Athens (the maker, 1509–1511) takes a fresco spot in the Europe sequence, linking works of the same
+  region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1509–1511，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件湿壁画样本：《雅典学院》，1509–1511，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《雅典学院》](https://pre19century.chenhua.net/paintings/1510s/raphael-school-of-athens-1511-cf21c5c5.jpg)

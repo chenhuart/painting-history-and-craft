@@ -89,18 +89,14 @@ note: '恩斯特·路德维希·基尔希纳 1918 至 1919 年的素描，题为
 
 
   这张画的著录尺寸依馆藏记录。在表现主义一路，基尔希纳的山景不是风景写生，而是神经与山石的相互测绘：树越直，山越重，人越轻。达沃斯的山地给了基尔希纳第一次远离柏林的喘息。'
-description_zh: 本页是一件收录于欧洲图像序列的素描（石墨、毛笔、墨）文献《冷杉山景》，作者或署名为恩斯特·路德维希·基尔希纳，年代著录为1918/19。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1918/19, Davos, Switzerland. Drawing by Ernst Ludwig Kirchner, now in the collection of the Cleveland Museum
-  of Art. This is a sketch on paper, and the brush strokes and white space are more direct than the degree of completion.
-
-  Drawing by Ernst Ludwig Kirchner, 1918-1919, entitled Fir Mountain View, graphite, brush and ink, 34.6 × 50.7 cm paper,
-  Cleveland Museum of Art, open under CC0.
-
-  From 1918 to 1919, Kirchner convalesced in Davos, Switzerland, where mountain views were his dominant theme. He used brushes
-  and inks to paint fir trees: the tree trunks were pressed out with thick brushes, the'
-why_here_zh: 《冷杉山景》（恩斯特·路德维希·基尔希纳，1918/19）为欧洲序列提供一件素描（石墨、毛笔、墨）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mountain Landscape with Fir Trees (恩斯特·路德维希·基尔希纳, 1918/19) adds a 素描（石墨、毛笔、墨） sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《冷杉山景》由恩斯特·路德维希·基尔希纳作于1918/19，欧洲，素描（石墨、毛笔、墨），风景题材。它被放进天地主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Mountain Landscape with Fir Trees (the maker, 1918/19) comes from Europe and is made in drawing (graphite,
+  brush, ink). It belongs to the landscape theme under the cosmos; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 欧洲序列收下《冷杉山景》（恩斯特·路德维希·基尔希纳，1918/19），看的是它以素描（石墨、毛笔、墨）处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the Europe sequence, Mountain Landscape with Fir Trees (the maker, 1918/19) adds a drawing (graphite,
+  brush, ink) sample and a reference point for the landscape theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - city-architecture
 technique_tags:
@@ -122,15 +118,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 素描（石墨、毛笔、墨） sample to the 欧洲 sequence, dated 1918/19, for comparison with related works across periods.
+purpose_en: Brings Mountain Landscape with Fir Trees (the maker, 1918/19) into the Europe sequence as a drawing (graphite,
+  brush, ink) reference point for the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件素描（石墨、毛笔、墨）样本，年代著录为1918/19，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1918/19的欧洲素描（石墨、毛笔、墨）参照：《冷杉山景》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1918/19，瑞士 达沃斯。恩斯特·路德维希·基尔希纳的素描，今藏克利夫兰艺术博物馆。这是一件纸本素描，笔触和留白比完成度更直接。

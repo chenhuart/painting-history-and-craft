@@ -56,14 +56,10 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 北斋 1830 年代初的彩色木版画，25.4 × 38.4 厘米，克利夫兰艺术博物馆藏。富士山的山坡呈红褐与深黑，山脚沉在暗处；几道白色闪电从右下劈出，云在山腰两侧翻滚。
-description_en: 'The mountains are still, but the clouds are moving. Hokusai painted Mount Fuji as a piece of blue that suppresses
-  the picture, and painted the thunderstorm as a black mass at the foot of the mountain; you can''t see the rain, you can
-  only see the rain coming.
-
-  A color woodblock print from the early 1830s: "Rain Under the Mountains". The source station records: The slopes of Mount
-  Fuji are reddish brown and deep black, the foot of the mountain is in darkness, a few white lightnings split from the lower
-  right, and clouds roll on both sides of the mountainside. Recorded and signed by Katsushika Hok'
+description_zh: 《山下的雨》（葛饰北斋，early 1830s）是亚洲的一件版画（彩色木刻）作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理版画（彩色木刻）的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Katsushika Hokusai's Rain Below the Mountain (early 1830s) renders the landscape theme in colour woodcut,
+  within the cosmos line of Asia. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
 evidence:
   claim: 1830 年代初，Rain Below the Mountain，葛饰北斋，克利夫兰艺术博物馆；馆藏开放数据核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -111,11 +107,12 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《山下的雨》（葛饰北斋，early 1830s）为亚洲序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rain Below the Mountain (Katsushika Hokusai, early 1830s) adds a Color woodblock print sample to the 亚洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Color woodblock print sample to the 亚洲 sequence, dated early 1830s, for comparison with related works across
-  periods.
+why_here_zh: 亚洲序列用《山下的雨》（葛饰北斋，early 1830s）来代表版画（彩色木刻）在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the Asia sequence, Rain Below the Mountain (Katsushika Hokusai, early 1830s) adds a colour woodcut
+  sample and a reference point for the landscape theme; read with works from the same region and beyond, the thread becomes
+  fuller.
+purpose_en: Rain Below the Mountain (Katsushika Hokusai, early 1830s) joins the Asia sequence as a colour woodcut point of
+  reference on the landscape theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -127,10 +124,12 @@ image_bytes: 185602
 image_original_sha256: cf8c01bdc069c8d8dd79028fc55e74c58032eb09e7982fd95d38b7d3fd8ddbe9
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件版画（彩色木刻）样本，年代著录为early 1830s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《山下的雨》（葛饰北斋，early 1830s）是亚洲序列新收的版画（彩色木刻）样本，可与天地主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 山是静的，云是动的。北斋把富士山画成一块压住画面的蓝，把雷雨画成山脚下一团黑；你看不见雨，只看见雨要来。

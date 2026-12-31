@@ -56,16 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 基尔希纳 1915 年的油画，69 × 61 厘米，艾伦纪念美术馆藏。他穿着军装站在画室里，右手举着一截断掉的手腕；墙上挂着裸女画，地上散着画具。
-description_en: 'The military uniform is new and the hand is broken. The severed hand is a painted symbol, not a real amputation;
-  Kirchner painted himself as a man who can still stand but can no longer draw, and the nude woman on the wall is a life he
-  cannot return to.
-
-  Kirchner''s 1915 oil painting, 69 × 61 cm, entitled Self-Portrait as a Soldier, Oberlin Allen Memorial Art Museum, public
-  domain. He was standing in the studio wearing a military uniform, holding up a severed wrist in his right hand; paintings
-  of nude women were hung on the walls, and painting supplies were scattered on the floor.
-
-  Kirchner served'
+description_zh: 《作为士兵的自画像》（恩斯特·路德维希·基尔希纳，1915）是一件欧洲油画作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Self-Portrait as a Soldier (Ernst Ludwig Kirchner, 1915) sits under the human world: Europe, oil painting,
+  faces theme. It can be set against works on the faces theme from other periods to see how a different oil painting treats
+  the same subject.'
 evidence:
   claim: 1915，Self-Portrait as a Soldier，恩斯特·路德维希·基尔希纳，艾伦纪念美术馆；馆藏著录与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸、藏地）与共享资源文件页（许可、图像）
@@ -114,10 +108,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《作为士兵的自画像》（恩斯特·路德维希·基尔希纳，1915）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Self-Portrait as a Soldier (Ernst Ludwig Kirchner, 1915) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1915, for comparison with related works across periods.
+why_here_zh: 《作为士兵的自画像》归入欧洲序列，着眼点在油画与面孔两个面向：1915的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Ernst Ludwig Kirchner's Self-Portrait as a Soldier (1915) appears in the Europe sequence for the texture of its
+  oil painting and its handling of the faces theme; placed with works from other periods, lines of continuity and break become
+  clearer.
+purpose_en: 'An oil painting entry for the Europe sequence: Self-Portrait as a Soldier (Ernst Ludwig Kirchner, 1915), set
+  beside works of the same region and period.'
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +125,12 @@ image_bytes: 646129
 image_original_sha256: 2035f615a84c5e545ee23477259c91f87bb2ab0b024b065b886ca5eaab63eeaa
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《作为士兵的自画像》（恩斯特·路德维希·基尔希纳，1915），可与面孔题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 军装是新的，手是断的。断手是画出来的象征，不是真实的截肢；基尔希纳把自己画成一个还能站着、但已经不能画画的人，墙上那张裸女是他回不去的生活。

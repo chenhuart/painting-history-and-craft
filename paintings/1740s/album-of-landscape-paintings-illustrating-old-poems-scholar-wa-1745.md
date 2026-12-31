@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《仿古诗意山水册页：观鱼图》，1745年。华岩（中国，1682–约1765）。
-description_en: 'A 1745 Chinese album with colors on paper: "Ancient Poetry as a Painting Album: Watching Fish", each opening
-  is 11.2 × 13.1 cm, and the album closed is 15.4 × 18.5 cm. Source: Hua Yan (Chinese, 1682–ca. 1765), "Antique Poetic Landscape
-  Album: Watching Fish", 1745; acquired by the Cleveland Museum of Art from the Perkins Memorial Fund, open to CC0.
-
-  The Fish Watching Picture has a famous allusion source: Zhuangzi and Huizi were swimming on Haoliang, debating "the joy
-  of fish" - Fish Watching is therefore not just about watching fish, but a philosophical scene about happiness and cognition.
-  When'
+description_zh: 作为中国的一件纸本设色，《古诗为画册：观鱼图》（華喦，1745）把文字题材放在万物主题里呈现。看画面时可先找到视线落点，再看纸本设色的材质怎样改变观看的节奏。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar watching Fish (Hua Yan, 1745) is executed in
+  ink and colour on paper and belongs to the text theme of China. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
 note: '一册1745年的中国纸本设色册页：《古诗为画册：观鱼图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《仿古诗意山水册页：观鱼图》，1745年；克利夫兰艺术博物馆以
   Perkins 纪念基金入藏，CC0 开放。
 
@@ -151,19 +147,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《古诗为画册：观鱼图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar watching  (Hua Yan, 1745) adds a album leaf, ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a album leaf, ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 華喦的《古诗为画册：观鱼图》（1745）出现在中国序列，凭的是纸本设色的质地与文字的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar watching Fish was chosen to give the China sequence
+  an ink and colour on paper work on the text theme (Hua Yan, 1745); it reads well against entries from the same region and
+  from other periods.'
+purpose_en: 'Adds Hua Yan''s Album of Landscape Paintings Illustrating Old Poems: Scholar watching Fish (1745) to the China
+  sequence as a further ink and colour on paper sample to read alongside related works.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件纸本设色：《古诗为画册：观鱼图》，華喦，1745——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![古诗为画册：观鱼图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-scholar-wa-1745-65c3269b.jpg)

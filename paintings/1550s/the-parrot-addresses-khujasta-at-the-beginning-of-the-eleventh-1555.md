@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 当海洋的爱人——太阳——进入其在西方的归宿，而星辰的爱人——月亮——从新娘在东方的居所走出时，胡吉
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 7.7 x 10.1 cm, full page 20.1
-  x 13.6 cm. Record signature Banavari 2 - one of the painters of the album "The Parrot Story"; now in the collection of the
-  Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source note (truncated): When the sun, the lover of the sea, enters its home in the west, and the moon, the lover of the
-  stars, emerges from the bride''s abode in the east, Jujasta... Eleventh Night begins with the alternation of day and night
-  - the male parrot tells the story to the queen using the'
+description_zh: 南亚的馆藏题材作品《鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话》（Banavari 2，c. 1560）以蛋彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋彩特有的质感与痕迹。
+description_en: Banavari 2's The Parrot Addresses Khujasta at the Beginning of the Eleventh Night, from a Tuti-nama (Tales
+  of a Parrot) (c. 1560) renders the museum collections theme in tempera, within the all things line of South Asia. Note how
+  the view is framed, what is kept and what is left out, and the marks the material leaves.
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 7.7×10.1 厘米，整页 20.1×13.6 厘米。记录署名 Banavari 2——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
   Perry 捐赠入藏，以 CC0 开放。
 
@@ -154,19 +150,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话》（Banavari 2，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Parrot Addresses Khujasta at the Beginning of the Eleventh Night,  (Banavari 2, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 在南亚序列中，《鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话》（Banavari 2，c. 1560）被当作蛋彩与馆藏题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: The Parrot Addresses Khujasta at the Beginning of the Eleventh Night, from a Tuti-nama (Tales of a Parrot) was
+  chosen to give the South Asia sequence a tempera work on the museum collections theme (Banavari 2, c. 1560); it reads well
+  against entries from the same region and from other periods.
+purpose_en: Adds Banavari 2's The Parrot Addresses Khujasta at the Beginning of the Eleventh Night, from a Tuti-nama (Tales
+  of a Parrot) (c. 1560) to the South Asia sequence as a further tempera sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话》（Banavari 2，c. 1560）在南亚序列中占一个蛋彩的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-parrot-addresses-khujasta-at-the-beginning-of-the-eleventh-1555-4a832179.jpg)

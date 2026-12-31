@@ -96,19 +96,13 @@ note: '卡米耶·毕沙罗约 1900 年的作品，题为《咖啡壶静物》�
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在印象主义一路，毕沙罗把静物也当成光线研究的场所：壶、布与果物只是让光停下来的借口。咖啡壶的铜色、桌布的白与背景灰在一张小画里互相校准，这是印象派最日常的训练。'
-description_zh: 本页是一件收录于欧洲图像序列的绘画文献《咖啡壶静物》，作者或署名为Camille Pissarro，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Camille Pissarro''s circa 1900 work, titled Still Life with a Coffee Pot, falls within the Impressionist
-  tradition and is undocumented and the image is in the public domain.
-
-  Pissarro is famous for his Impressionist landscapes and city street scenes. There are not many still lifes in his works,
-  but they also adopt the Impressionist method: juxtaposition of colors, loose brushstrokes, and light dancing on the surface
-  of objects. The coffee pot is an everyday utensil in French households, and the metal reflection on the pot body is perfect
-  for testing the painter''s handling of light.
-
-  When looking'
-why_here_zh: 《咖啡壶静物》（Camille Pissarro，1900）为欧洲序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Still Life with a Coffeepot (Camille Pissarro, 1900) adds a 绘画 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Camille Pissarro, Still Life with a Coffeepot由Camille Pissarro作于1900，欧洲，绘画，痕迹题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Still Life with a Coffeepot (Camille Pissarro, 1900) is executed in painting and belongs to the traces theme
+  of Europe. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Camille Pissarro, Still Life with a Coffeepot（Camille Pissarro，1900）进入欧洲序列，补的是绘画与痕迹题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Still Life with a Coffeepot (Camille Pissarro, 1900) its place in the Europe sequence: its
+  painting medium and its comparability on the traces theme; set with works from elsewhere, painting traditions can be seen
+  in flux.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -130,15 +124,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 绘画 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Still Life with a Coffeepot (Camille Pissarro, 1900) serves as a painting example of traces
+  imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件绘画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Camille Pissarro, Still Life with a Coffeepot（Camille Pissarro，1900）放进欧洲绘画的痕迹线索，与同序列的绘画作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Camille Pissarro, Still Life with a Coffeepot](https://paint20c.chenhua.net/paintings/1900s/auto-27bcc7d5-97a8dc7e.jpg)

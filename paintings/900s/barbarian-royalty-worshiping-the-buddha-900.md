@@ -81,13 +81,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画从右侧开始，15个人跟随着一位戴着双雉羽头饰的威严人物。
-description_en: 'A tenth-century silk scroll with color: "Barbarian Royal Family Paying Respect to the Buddha" - Starting
-  from the right side of the picture, fifteen people are worshiping the Buddha, accompanied by a majestic figure wearing a
-  double pheasant feather headdress. The center of the painting is 28.6 × 103.5 cm, and the total size of the painting together
-  with the inscription and postscript is 28.6 × 667.7 cm. It is a rare large-scale Buddhist scroll. The record is signed by
-  Zhao Guangfu, a painter of flowers, birds, and figures from the Five Dynasties to the early Northern Song Dynasty. It is
-  now i'
+description_zh: 《蛮夷王族礼佛图》（趙光輔，900s）以绢本设色完成，属于中国的信仰题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: An ink and colour on silk work from China, Barbarian Royalty Worshiping the Buddha (Zhao Guangfu, 900s) presents
+  the faith theme under faith. Find where the eye settles first, then see how the ink and colour on silk surface changes the
+  pace of looking.
 note: '一幅十世纪的绢本设色长卷：《蛮夷王族礼佛图》——画面自右侧起，十五人随从一位头戴双雉羽头饰的威严人物，向佛礼拜。画心28.6×103.5厘米，连同题跋整体28.6×667.7厘米，是罕见的大幅礼佛长卷。记录署名趙光輔——五代至北宋初的花鸟、人物画家，现藏克利夫兰艺术博物馆，经
   Severance 与 Greta Millikin 捐赠，以 CC0 开放。
 
@@ -150,19 +147,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《蛮夷王族礼佛图》（趙光輔，900s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Barbarian Royalty Worshiping the Buddha (Zhao Guangfu, 900s) adds a Handscroll; ink and color on s sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Handscroll; ink and color on silk sample to the 中国 sequence, dated 900s, for comparison with related works
-  across periods.
+why_here_zh: 《蛮夷王族礼佛图》（趙光輔，900s）被收进中国序列，看重的是它的绢本设色质地与信仰题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Barbarian Royalty Worshiping the Buddha (Zhao Guangfu, 900s) joins the China sequence because it pairs ink and
+  colour on silk with the faith theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds Zhao Guangfu's Barbarian Royalty Worshiping the Buddha (900s) to the China sequence as a further ink and
+  colour on silk sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为900s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《蛮夷王族礼佛图》（趙光輔，900s）是中国序列新收的绢本设色样本，可与信仰主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![蛮夷王族礼佛图，绢本设色，900s](https://pre19century.chenhua.net/paintings/900s/barbarian-royalty-worshiping-the-buddha-900-3f4adc89.jpg)

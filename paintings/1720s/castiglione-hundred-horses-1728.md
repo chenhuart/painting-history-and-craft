@@ -94,17 +94,12 @@ note: '一幅1728年的绢本设色长卷：《百骏图》，高94.5厘米、�
   看这卷先注意观看方式：手卷要从右向左一段段展开，每段都是一幅独立画面；再看马的画法——欧洲的体积感叠上中国的线描与设色，两种传统在同一匹马身上握手。
 
   补充：长卷展开近八米，百骏姿态各异，马群与树石、坡岸相接，中西画法融合；观看时先找马群的分组，再看树石的穿插。'
-description_zh: 本页是一件收录于中国图像序列的绢本设色文献《百骏图》，作者或署名为郎世宁，年代著录为1728。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A long scroll with colors on silk from 1728: "Hundred Horses", 94.5 cm high and 776.2 cm long - nearly eight
-  meters wide. The record is signed by Castiglione - Italian missionary painter to China and court painter; now in the National
-  Palace Museum, Taipei, open to the public domain.
-
-  Castiglione combined Chinese silk materials with European perspective, light and shade, and anatomical knowledge, and was
-  a representative of the combination of Chinese and Western elements in Qing Dynasty court paintings. "Hundred Horses" is
-  based on the theme of herding horses. One hundred horses are in differen'
-why_here_zh: 《百骏图》（郎世宁，1728）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: One Hundred Horses (郎世宁, 1728) adds a 绢本设色 sample to the 中国 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 《百骏图》（郎世宁，1728）收在天地主题之下，中国，绢本设色，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的绢本设色处理。
+description_en: 'One Hundred Horses (the maker, 1728) is executed in ink and colour on silk and belongs to the landscape theme
+  of China. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在中国序列里，《百骏图》（郎世宁，1728）是绢本设色与风景题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding One Hundred Horses (the maker, 1728) to the China sequence has to do with ink and colour on silk and
+  landscape: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 1728, for comparison with related works across periods.
+purpose_en: In the China sequence, One Hundred Horses (the maker, 1728) serves as an ink and colour on silk example of landscape
+  imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1728，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件绢本设色：《百骏图》，郎世宁，1728——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《百骏图》](https://pre19century.chenhua.net/paintings/1720s/castiglione-hundred-horses-1728-0a759375.jpg)

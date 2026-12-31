@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在鹦鹉故事第八夜的结尾插图中，王子在音乐号角的伴奏下登基，位于构图的顶端。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 13 x 10.1 cm, full page 20.1 x
-  14.3 cm. Record signed by Suraju, one of the painters of the album "The Parrot Story"; now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: In the closing illustration of the Eighth Night of the Parrot Tale, the Prince is enthroned to the accompaniment
-  of musical trumpets, at the top of the composition. This is the conclusion of the Eighth Night: the prince is cleared of
-  false accusations, crowned, and the evil maid is executed.'
+description_zh: 《年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜》（Suraju，c. 1560）出自Suraju之手，南亚，蛋彩。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'The young prince is crowned and the wicked handmaiden is executed, from a Tuti-nama (Tales of a Parrot):
+  Eighth Night (Suraju, c. 1560) comes from South Asia and is made in tempera. It belongs to the faces theme under the human
+  world; read with other entries for differences in composition, light and material.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 13×10.1 厘米，整页 20.1×14.3 厘米。记录署名 Suraju——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry
   捐赠入藏，以 CC0 开放。
 
@@ -157,19 +153,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜》（Suraju，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The young prince is crowned and the wicked handmaiden is executed, fro (Suraju, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 《年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜》（Suraju，c. 1560）进入南亚序列，补的是蛋彩与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'The South Asia sequence keeps The young prince is crowned and the wicked handmaiden is executed, from a Tuti-nama
+  (Tales of a Parrot): Eighth Night (Suraju, c. 1560) for its tempera handling of the faces theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.'
+purpose_en: 'A tempera entry for the South Asia sequence: The young prince is crowned and the wicked handmaiden is executed,
+  from a Tuti-nama (Tales of a Parrot): Eighth Night (Suraju, c. 1560), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋彩例证，《年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜》（c. 1560）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-young-prince-is-crowned-and-the-wicked-handmaiden-is-execu-1555-96164f10.jpg)

@@ -56,14 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 透纳 1842 年的油画，91.4 × 121.9 厘米，泰特美术馆藏。画面被雪、浪和蒸汽搅成一团漩涡，船身只剩一个模糊的黑影；桅杆倾斜，几乎要被卷进中心。
-description_en: 'There is no horizon and no shore. Turner puts the audience into the center of the storm: you can''t tell
-  which is the wave and which is the smoke, you only know that the ship is in the middle, almost invisible.
-
-  An 1842 oil painting: "Snowstorm - Steamboats Outside the Harbor". Source station description: The picture was turned into
-  a whirlpool by snow, waves and steam, leaving only a blurry black shadow on the ship''s hull, the mast tilted, almost being
-  sucked into the center. Recorded and signed by Joseph Mallord William Turner - a master of British Romanticism - now in
-  the Tate Gallery, London'
+description_zh: 欧洲的灾变题材作品《暴风雪——港口外的汽船》（约瑟夫·马洛德·威廉·透纳，1842）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: Snow Storm — Steam-Boat off a Harbour's Mouth (J. M. W. Turner, 1842) is an oil painting work from Europe
+  on the disasters theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
 evidence:
   claim: 1842，Snow Storm — Steam-Boat off a Harbour's Mouth，J. M. W. 透纳，泰特美术馆；馆藏页与共享资源文件页核对。
   basis: 馆藏页（题名、年代、尺寸、编号）与共享资源文件页（许可、图像）
@@ -110,10 +106,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《暴风雪——港口外的汽船》（约瑟夫·马洛德·威廉·透纳，1842）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Snow Storm — Steam-Boat off a Harbour's Mouth (J. M. W. Turner, 1842) adds a Oil on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1842, for comparison with related works across periods.
+why_here_zh: 欧洲序列用《暴风雪——港口外的汽船》（约瑟夫·马洛德·威廉·透纳，1842）来代表油画在灾变题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Snow Storm — Steam-Boat off a Harbour's Mouth was chosen to give the Europe sequence an oil painting work on
+  the disasters theme (J. M. W. Turner, 1842); it reads well against entries from the same region and from other periods.
+purpose_en: Adds an oil painting work to the Europe sequence — Snow Storm — Steam-Boat off a Harbour's Mouth (J. M. W. Turner,
+  1842) — for comparison with related entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +122,12 @@ image_bytes: 323508
 image_original_sha256: b061495e8770e3454ba030469801e0f7c82336a4161c4bd17afc6e79a86cbbf6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1842，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《暴风雪——港口外的汽船》（约瑟夫·马洛德·威廉·透纳，1842）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 没有地平线，也没有岸。透纳把观众放进风暴中心：你分不清哪是浪、哪是烟，只知道船在中间，快要看不见了。

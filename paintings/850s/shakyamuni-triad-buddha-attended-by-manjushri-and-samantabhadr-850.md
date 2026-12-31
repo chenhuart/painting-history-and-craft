@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 普贤菩萨骑着一头六牙白象，文殊菩萨则端坐在狮子背上。
-description_en: 'A silk and color Buddha statue made around the 9th to 10th century: three statues of Sakyamuni - Manjushri
-  and Samantabhadra serving the Buddha; Manjushri sitting on the back of a lion, and Samantabhadra riding a six-tusked white
-  elephant. The center of the painting is 94 x 61 cm, and the entire axis together with the end is 179.5 x 87 cm. Record of
-  unnamed author. Now in the collection of the Cleveland Museum of Art. Acquired from the William H. Marlatt and Mrs. William
-  H. Marlatt Foundation. Open under CC0.
-
-  The "one Buddha and two Bodhisattvas" arrangement of three gorgeous statues is a clas'
+description_zh: 《释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀》（佚名，c. 900）以绢本设色完成，属于中国的信仰题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra, made by 作者不详（源站未著录） in c. 900, is from
+  China, in ink and colour on silk, on the faith theme. It sits within faith and the China sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.'
 note: '一幅约作于九至十世纪的绢本设色佛像：释迦牟尼三尊——文殊菩萨与普贤菩萨侍奉佛陀；文殊端坐狮子背上，普贤骑六牙白象。画心94×61厘米，连同轴端整体179.5×87厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 William H.
   Marlatt 夫妇基金购藏，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀》（作者不详（源站未著录），c. 900）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (作者不详（源站未著录）, c. 900) adds a Hanging scroll;
-  ink and color  sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Hanging scroll; ink and color on silk sample to the 中国 sequence, dated c. 900, for comparison with related
-  works across periods.
+why_here_zh: 给中国序列添上《释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀》（佚名，c. 900），理由与绢本设色和信仰有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Placed in the China sequence, Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (作者不详（源站未著录）,
+  c. 900) adds an ink and colour on silk sample and a reference point for the faith theme; read with works from the same region
+  and beyond, the thread becomes fuller.'
+purpose_en: 'Adds 作者不详（源站未著录）''s Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (c. 900) to the China sequence
+  as a further ink and colour on silk sample to read alongside related works.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国绢本设色在这一时期的样子，可以把《释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀》（佚名，c. 900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀，绢本设色，c. 900](https://pre19century.chenhua.net/paintings/850s/shakyamuni-triad-buddha-attended-by-manjushri-and-samantabhadr-850-c679b41e.jpg)

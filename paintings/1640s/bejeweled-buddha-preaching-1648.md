@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 尼泊尔的布面宗教绘画在新瓦尔语中被称为“帕乌巴”（paubha）。
-description_en: 'A religious painting on canvas from the mid-17th century: "The Jeweled Buddha Sermon", 109.5 x 82.5 cm in
-  width, painted in egg tempera on canvas. Uncited author, dated 1648, now in the collection of the Cleveland Museum of Art,
-  purchased from the J. H. Wade Fund and open under CC0.
-
-  The source description gives the place of origin and name: Nepal''s religious paintings on canvas are called "paubha" in
-  the New Var language. Nepali painters have had long-term relationships with Tibetan painters. Paupa is famous for his rich
-  colors, gold lines and fine decorations. The composition of the sermon pi'
+description_zh: 《宝石佛陀说法像》由佚名作于1648，跨地域，蛋彩，信仰题材。它被放进信仰主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 作者不详（源站未著录）'s Bejeweled Buddha Preaching (1648) renders the faith theme in tempera, within the faith line
+  of transregional. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 note: '一幅十七世纪中期的布面宗教绘画：《宝石佛陀说法像》，通幅一〇九.五×八二.五厘米，蛋彩绘于布面。作者未著录，年代标为 1648 年，现藏克利夫兰艺术博物馆，由 J. H. Wade 基金购置，以 CC0 开放。
 
 
@@ -147,19 +142,21 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《宝石佛陀说法像》（作者不详（源站未著录），1648）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Bejeweled Buddha Preaching (作者不详（源站未著录）, 1648) adds a Gum tempera, ink, and gold on  sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on cloth sample to the 跨地域 sequence, dated 1648, for comparison with related
-  works across periods.
+why_here_zh: 《宝石佛陀说法像》归入跨地域序列，着眼点在蛋彩与信仰两个面向：1648的这件作品可与同序列跨时段条目对照，也让跨地域绘画的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The transregional sequence keeps Bejeweled Buddha Preaching (作者不详（源站未著录）, 1648) for its tempera handling of the
+  faith theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Bejeweled Buddha Preaching (作者不详（源站未著录）, 1648) is added to the transregional sequence for its tempera treatment
+  of the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为1648，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的蛋彩一栏里添上《宝石佛陀说法像》（佚名，1648），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![宝石佛陀说法像，蛋彩，1648](https://pre19century.chenhua.net/paintings/1640s/bejeweled-buddha-preaching-1648-39ff885b.jpg)

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这位衣着优雅的男士的姿态令人费解。
-description_en: 'An oil painting from 1533–1534: Portrait of a Man, Possibly Girolamo Rosati. Center 108.2 × 100.5 cm - large,
-  nearly square (framed 135.9 × 128 cm), signed Lorenzo Lotto, now in the collection of the Cleveland Museum of Art, donated
-  by the Hanna Foundation, open to CC0.
-
-  Note from the source: The posture of this elegantly dressed man is puzzling - there seems to be a misalignment between gestures
-  and body orientation. This is one of the hallmarks of Lotto''s portraits: the characters in his paintings often have a bit
-  of indescribable tension or alienation, and the gaze and posture are inconsiste'
+description_zh: 《男子肖像，可能是吉罗拉莫·罗萨蒂》（Lorenzo Lotto，1533–34）是一件欧洲油画作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Portrait of a Man, Possibly Girolamo Rosati (Lorenzo Lotto, 1533–34) is an oil painting work from Europe,
+  belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface of the
+  oil painting is handled; title, maker and date follow the source record.
 note: '一幅 1533–1534 年的油画：《男子肖像，可能是吉罗拉莫·罗萨蒂》。画心 108.2×100.5 厘米——近正方形的大幅（含框 135.9×128 厘米），记录署名洛伦佐·洛托（Lorenzo Lotto），现藏克利夫兰艺术博物馆，经
   Hanna 基金捐赠入藏，CC0 开放。
 
@@ -148,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《男子肖像，可能是吉罗拉莫·罗萨蒂》（Lorenzo Lotto，1533–34）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Man, Possibly Girolamo Rosati (Lorenzo Lotto, 1533–34) adds a oil on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1533–34, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《男子肖像，可能是吉罗拉莫·罗萨蒂》（Lorenzo Lotto，1533–34）是油画与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: Portrait of a Man, Possibly Girolamo Rosati (Lorenzo Lotto, 1533–34) is in the Europe sequence because it turns
+  the faces theme into an oil painting image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Portrait of a Man, Possibly Girolamo Rosati (Lorenzo Lotto, 1533–34) joins the Europe sequence as an oil painting
+  point of reference on the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1533–34，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《男子肖像，可能是吉罗拉莫·罗萨蒂》（1533–34）放在欧洲人间主题下，作为油画样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![男子肖像，可能是吉罗拉莫·罗萨蒂，油画，1533–34](https://pre19century.chenhua.net/paintings/1530s/portrait-of-a-man-possibly-girolamo-rosati-1533-8965384b.jpg)

@@ -64,19 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Yogi with Sitar.Company school. 19th cent. BKB 1848.JPG；CC0；数字复制件。
-description_zh: 《Yogi with Sitar.Company school. 19th cent. BKB 1848》由Ismoon ( talk ) 22:29, 25 February 2012 (UTC)创作于约2012年，出自南亚的图像传统，以水彩呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意水彩在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
-description_en: 'Created around 2012 by Ismoon ( talk ) 22:29, 25 February 2012 (UTC), Yogi with Sitar.Company school. 19th
-  cent. BKB 1848 belongs to the visual tradition of South Asia and is rendered in Watercolour. It can be read as a landscape
-  image within Traditional painting of South Asia: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-note: 《Yogi with Sitar.Company school. 19th cent. BKB 1848》由Ismoon ( talk ) 22:29, 25 February 2012 (UTC)创作于约2012年，出自南亚的图像传统，以水彩呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意水彩在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
-purpose_zh: 为南亚序列补充一件水彩样本，扩展该地区在2012年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Watercolour sample to the South Asia sequence, broadening the region's visual record around 2012 and supporting
-  comparison with related works.
-why_here_zh: 《Yogi with Sitar.Company school. 19th cent. BKB 1848》（Ismoon ( talk ) 22:29, 25 Febr，约2012年）纳入南亚图像序列，作为水彩与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the South Asia sequence, Yogi with Sitar.Company school. 19th cent. BKB 1848 (Ismoon ( talk ) 22:29, 25 February
-  2012 , 2012) serves as a Watercolour example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+description_zh: 南亚的风景题材作品《Yogi with Sitar.Company school. 19th cent. BKB 1848》（Ismoon ( talk ) 22:29, 25 February 2012 (UTC)，2012）以水彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及水彩特有的质感与痕迹。
+description_en: Yogi with Sitar.Company school. 19th cent. BKB 1848, made by Ismoon ( talk ) 22:29, 25 February 2012 (UTC)
+  in 2012, is from South Asia, in watercolour, on the landscape theme. It sits within the cosmos and the South Asia sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
+note: 南亚的风景题材作品《Yogi with Sitar.Company school. 19th cent. BKB 1848》（Ismoon ( talk ) 22:29, 25 February 2012 (UTC)，2012）以水彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及水彩特有的质感与痕迹。
+purpose_zh: 南亚序列的水彩一栏里添上《Yogi with Sitar.Company school. 19th cent. BKB 1848》（Ismoon ( talk ) 22:29, 25 February 2012 (UTC)，2012），供同题材作品交错参照。
+purpose_en: Adds a watercolour work to the South Asia sequence — Yogi with Sitar.Company school. 19th cent. BKB 1848 (Ismoon
+  ( talk ) 22:29, 25 February 2012 (UTC), 2012) — for comparison with related entries.
+why_here_zh: 《Yogi with Sitar.Company school. 19th cent. BKB 1848》（Ismoon ( talk ) 22:29, 25 February 2012 (UTC)，2012）之所以在南亚序列里，是因为它把风景题材做成了水彩的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the South Asia sequence, Yogi with Sitar.Company school. 19th cent. BKB 1848 (Ismoon ( talk ) 22:29,
+  25 February 2012 (UTC), 2012) adds a watercolour sample and a reference point for the landscape theme; read with works from
+  the same region and beyond, the thread becomes fuller.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -150,26 +149,31 @@ commons_verification:
   license: CC0
   object_name: Yogi with Sitar.Company school. 19th cent. BKB 1848
   description: Yogi with Sitar. Company school. 19th cent. Watercolor on paper. Bharat Kala Bhavan, BKB 1848. Varanasi.
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 2012-01-20 一致。
 ---
 
 ## 中文
 
 ![《Yogi with Sitar.Company school. 19th cent. BKB 1848》](https://paint21c.chenhua.net/paintings/2010s/curated-sas-2012-yogi-with-sitar-company-school-1-7ca39f-6029078a.jpg)
 
-《Yogi with Sitar.Company school. 19th cent. BKB 1848》由Ismoon ( talk ) 22:29, 25 February 2012 (UTC)创作于约2012年，出自南亚的图像传统，以水彩呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意水彩在表面留下的质感与痕迹，并将它放回南亚传统绘画的脉络中理解。
+南亚的风景题材作品《Yogi with Sitar.Company school. 19th cent. BKB 1848》（Ismoon ( talk ) 22:29, 25 February 2012 (UTC)，2012）以水彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及水彩特有的质感与痕迹。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。水彩作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的水彩样本，用于扩展该地区在2012年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Yogi with Sitar.Company school. 19th cent. BKB 1848](https://paint21c.chenhua.net/paintings/2010s/curated-sas-2012-yogi-with-sitar-company-school-1-7ca39f-6029078a.jpg)
 
-Created around 2012 by Ismoon ( talk ) 22:29, 25 February 2012 (UTC), Yogi with Sitar.Company school. 19th cent. BKB 1848 belongs to the visual tradition of South Asia and is rendered in Watercolour. It can be read as a landscape image within Traditional painting of South Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Yogi with Sitar.Company school. 19th cent. BKB 1848, made by Ismoon ( talk ) 22:29, 25 February 2012 (UTC) in 2012, is from South Asia, in watercolour, on the landscape theme. It sits within the cosmos and the South Asia sequence, to be read beside works of the same region and of other periods; details follow the source page.
 
 The visual history of South Asia spans many media, languages and political communities. Watercolour works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

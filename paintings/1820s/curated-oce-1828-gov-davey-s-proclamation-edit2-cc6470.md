@@ -68,18 +68,21 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Gov Davey's proclamation-edit2.jpg；Public domain；数字复制件。
-description_zh: 《Gov Davey's proclamation-edit2》由Government of Van Diemen's Land, original concepti创作于约1828年，出自大洋洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
-description_en: 'Gov Davey''s proclamation-edit2 by Government of Van Diemen''s Land, original concepti (c. 1828) is a Oil
-  painting work in the Traditional painting of Oceania tradition of Oceania. The image opens a landscape theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-note: 《Gov Davey's proclamation-edit2》由Government of Van Diemen's Land, original concepti创作于约1828年，出自大洋洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
-purpose_zh: 为大洋洲序列补充一件油画样本，扩展该地区在1828年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Oceania sequence, broadening the region's visual record around 1828 and supporting
-  comparison with related works.
-why_here_zh: 《Gov Davey's proclamation-edit2》（Government of Van Diemen's Lan，约1828年）纳入大洋洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Oceania sequence, Gov Davey's proclamation-edit2 (Government of Van Diemen's Land, origina, 1828) serves
-  as a Oil painting example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_zh: 大洋洲的天地主题下收有风景题材的油画作品《Gov Davey's proclamation-edit2》（Government of Van Diemen's Land, original conception
+  by Surveyor General George，1828）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: An oil painting work from Oceania, Gov Davey's proclamation-edit2 (Government of Van Diemen's Land, original
+  conception by Surveyor General George, 1828) presents the landscape theme under the cosmos. Find where the eye settles first,
+  then see how the oil painting surface changes the pace of looking.
+note: 大洋洲的天地主题下收有风景题材的油画作品《Gov Davey's proclamation-edit2》（Government of Van Diemen's Land, original conception by Surveyor
+  General George，1828）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: Government of Van Diemen's Land, original conception by Surveyor General George的《Gov Davey's proclamation-edit2》（1828）为大洋洲序列补上一件油画，可与同代及后世的同类作品对看。
+purpose_en: Adds an oil painting work to the Oceania sequence — Gov Davey's proclamation-edit2 (Government of Van Diemen's
+  Land, original conception by Surveyor General George, 1828) — for comparison with related entries.
+why_here_zh: 大洋洲序列用《Gov Davey's proclamation-edit2》（Government of Van Diemen's Land, original conception by Surveyor General
+  George，1828）来代表油画在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Government of Van Diemen's Land, original conception by Surveyor General George's Gov Davey's proclamation-edit2
+  (1828) appears in the Oceania sequence for the texture of its oil painting and its handling of the landscape theme; placed
+  with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -158,26 +161,32 @@ commons_verification:
   description: 'Governor Arthur''s Proclamation to the Aborigines, c.1828-30, by unknown, oil on huon pine board, 35.7 x 22.6
     x 1 cm, State Library of New South Wales, purchased from J.W. Beattie, May 1919, SAFE/R 247 The image depicts four scenes:
     Peaceful'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between circa 1828 and circa 1830date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1828-0），记录年份
+  1828 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Gov Davey's proclamation-edit2》](https://paint19c.chenhua.net/paintings/1820s/curated-oce-1828-gov-davey-s-proclamation-edit2-cc6470-08629220.jpg)
 
-《Gov Davey's proclamation-edit2》由Government of Van Diemen's Land, original concepti创作于约1828年，出自大洋洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
+大洋洲的天地主题下收有风景题材的油画作品《Gov Davey's proclamation-edit2》（Government of Van Diemen's Land, original conception by Surveyor General George，1828）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲不是单一风格区域：澳大利亚原住民岩画、树皮画与丙烯画，波利尼西亚、密克罗尼西亚与美拉尼西亚的树皮布和木雕绘画传统，以及18世纪后欧洲探险版画、殖民风景、近代海德堡画派和太平洋现代主义彼此并存。观看时需区分原住民文化实践与探险、传教和殖民收藏的再再现。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入大洋洲的油画样本，用于扩展该地区在1828年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Gov Davey's proclamation-edit2](https://paint19c.chenhua.net/paintings/1820s/curated-oce-1828-gov-davey-s-proclamation-edit2-cc6470-08629220.jpg)
 
-Gov Davey's proclamation-edit2 by Government of Van Diemen's Land, original concepti (c. 1828) is a Oil painting work in the Traditional painting of Oceania tradition of Oceania. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+An oil painting work from Oceania, Gov Davey's proclamation-edit2 (Government of Van Diemen's Land, original conception by Surveyor General George, 1828) presents the landscape theme under the cosmos. Find where the eye settles first, then see how the oil painting surface changes the pace of looking.
 
 The visual history of Oceania spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 大洋洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

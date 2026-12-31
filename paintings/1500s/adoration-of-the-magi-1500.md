@@ -79,12 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画充满了写实的细节，例如骑手们努力让马和骡子保持不动，还有一只小狗在梁上撒尿。
-description_en: 'A large oil painting from the 16th century: the scene of the three wise men worshiping the Holy Child. Centerpiece
-  134.5 x 217 cm – a width of over two metres, meaning this was an altarpiece-quality work painted for a hall or church scene.
-  Record signature Titian (studio): In the tradition of Venetian studios, it is normal for the master to set the tone and
-  the division of labor between apprentices. Studio signature is not derogatory - the medium of oil painting makes it possible
-  to rewrite and adjust large-scale works. Now in the collection of the Cleveland Museum of Art, acquired through the'
+description_zh: 《博士来朝》（Titian、Workshop，1500s）——欧洲的油画，馆藏题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Titian、Workshop's Adoration of the Magi (1500s) renders the museum collections theme in oil painting, within
+  the all things line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
 note: '一幅十六世纪的巨幅油画：东方三博士朝拜圣婴的场面。画心 134.5×217 厘米——超过两米一的宽度，意味着这是为大厅或教堂场景绘制的祭坛画级作品。记录署名提香（工作室）：威尼斯画室传统里，大师定调、学徒分工是常态，工作室署名并非贬义——油画媒介让大幅作品的重写与调整成为可能。现藏克利夫兰艺术博物馆，经
   William H. Marlatt 夫妇基金入藏，CC0 开放。
 
@@ -137,18 +135,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《博士来朝》（Titian、Workshop，1500s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Adoration of the Magi (Titian、Workshop, 1500s) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1500s, for comparison with related works across periods.
+why_here_zh: 《博士来朝》（Titian、Workshop，1500s）在欧洲序列中的位置由两点决定：油画的媒材身份，以及馆藏题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: Adoration of the Magi was chosen to give the Europe sequence an oil painting work on the museum collections theme
+  (Titian、Workshop, 1500s); it reads well against entries from the same region and from other periods.
+purpose_en: Adoration of the Magi (Titian、Workshop, 1500s) enters the Europe sequence as an oil painting specimen for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Titian、Workshop的《博士来朝》（1500s）为欧洲序列补上一件油画，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![博士来朝，油画，1500s](https://pre19century.chenhua.net/paintings/1500s/adoration-of-the-magi-1500-25fc3c56.jpg)

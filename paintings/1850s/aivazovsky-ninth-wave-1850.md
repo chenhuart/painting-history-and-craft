@@ -84,17 +84,12 @@ note: '一幅1850年的布面油画：《九级浪》——风暴海面上，倾
 
 
   看这幅画先分清浪：浪峰、浪谷与船的位置各有光——他的海面光来自天与水的反射；再看幸存者抓住什么，那块漂浮的船板就是全画的支点。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《九级浪》，作者或署名为伊凡·艾瓦佐夫斯基，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1850: "Nine Waves" - On a stormy sea, a capsized ship hull and floating survivors
-  rise and fall in the waves. The record is signed by Ivan Aivazovsky (1817–1900)—a Russian-Armenian seascape painter who
-  left more than 6,000 seascapes in his lifetime—now in the Russian Museum in St. Petersburg. The painting is 221 × 332 cm.
-  It is in the public domain.
-
-  "Wave Level 9" is taken from the highest level of Beaufort''s wind scale, and is the romantic theme of "a ship fighting
-  against wind and waves"; Aivazovsky echoes Turner across the sea - he can draw the transparency of'
-why_here_zh: 《九级浪》（伊凡·艾瓦佐夫斯基，1850）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 九级浪 (伊凡·艾瓦佐夫斯基, 1850) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 欧洲的天地主题下收有风景题材的油画（布面）作品《九级浪》（伊凡·艾瓦佐夫斯基，1850）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The Europe work 《九级浪》 (the maker, 1850) is made in oil on canvas. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the oil on canvas.
+why_here_zh: 在欧洲的风景题材条目之间，《九级浪》（伊凡·艾瓦佐夫斯基，1850）以油画（布面）的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, 《九级浪》 (the maker, 1850) is used as an oil on canvas sample of the landscape theme; entries
+  from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -116,15 +111,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Adds an oil on canvas work to the Europe sequence — 《九级浪》 (the maker, 1850) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《九级浪》（伊凡·艾瓦佐夫斯基，1850）收入欧洲序列，让油画（布面）在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《九级浪》](https://paint19c.chenhua.net/paintings/1850s/aivazovsky-ninth-wave-1850-a2d42fc6.jpg)

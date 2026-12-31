@@ -67,21 +67,21 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters
   365 - Open B.jpg；Public domain；数字复制件。
-description_zh: 约1750年前后，Anonymous ( Ethiopia ) Unknown author以圣像完成了《Ethiopian - Front of a Double-Sided Diptych with Mary
-  and Her Son, and Saint George - Walt》，这件作品被归入撒哈拉以南非洲的撒哈拉以南非洲传统绘画序列，题材为面孔。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: Dated around 1750 and attributed to Anonymous ( Ethiopia ) Unknown author, Ethiopian - Front of a Double-Sided
-  Diptych with Mary and Her Son, and Saint George - Walt uses Icon painting to address selected themes imagery in the visual
-  culture of Sub-Saharan Africa. Read it as part of Traditional painting of Sub-Saharan Africa, comparing its composition
-  and surface with related works from the same region and period.
-note: 约1750年前后，Anonymous ( Ethiopia ) Unknown author以圣像完成了《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son,
-  and Saint George - Walt》，这件作品被归入撒哈拉以南非洲的撒哈拉以南非洲传统绘画序列，题材为面孔。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为撒哈拉以南非洲序列补充一件圣像样本，扩展该地区在1750年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Icon painting sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1750
-  and supporting comparison with related works.
-why_here_zh: 《Ethiopian - Front of a Double-Sided Diptych with Mary and He》（Anonymous ( Ethiopia ) Unknown，约1750年）纳入撒哈拉以南非洲图像序列，作为圣像与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Sub-Saharan Africa sequence, Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint
-  Geo (Anonymous ( Ethiopia ) Unknown author, 1750) serves as a Icon painting example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_zh: 撒哈拉以南非洲的人间主题下收有面孔题材的圣像作品《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George
+  - Walters 365 - Open B》（佚名，1750）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The sub-Saharan Africa work Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George
+  - Walters 365 - Open B (an unknown maker, 1750) is made in icon. Note the arrangement of the subject, the setting behind
+  it, and the grain and marks particular to the icon.
+note: 撒哈拉以南非洲的人间主题下收有面孔题材的圣像作品《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters
+  365 - Open B》（佚名，1750）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 把《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365 - Open B》（1750）放在撒哈拉以南非洲人间主题下，作为圣像样本与同序列作品互参。
+purpose_en: Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365 - Open B (an
+  unknown maker, 1750) joins the sub-Saharan Africa sequence as an icon point of reference on the faces theme.
+why_here_zh: 给撒哈拉以南非洲序列添上《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365
+  - Open B》（佚名，1750），理由与圣像和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the sub-Saharan Africa sequence, Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint
+  George - Walters 365 - Open B (an unknown maker, 1750) is used as an icon sample of the faces theme; entries from the same
+  region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -165,26 +165,32 @@ commons_verification:
   description: This small icon was worn around the neck to ward off evil; it could be hung with either side facing out. This
     is a small replica of the famous icon known as the "Kwerata Reesu" (Christ with the Crown of Thorns), believed to protect
     the whol
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（late 18th centurydate QS:P571,+1750-00-00T00:00:00Z/7 (Gondarine)），记录年份
+  1750 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365 - Open B》](https://pre19century.chenhua.net/paintings/1750s/curated-ssa-1750-ethiopian-front-of-a-double-side-893041-84bad479.jpg)
 
-约1750年前后，Anonymous ( Ethiopia ) Unknown author以圣像完成了《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walt》，这件作品被归入撒哈拉以南非洲的撒哈拉以南非洲传统绘画序列，题材为面孔。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+撒哈拉以南非洲的人间主题下收有面孔题材的圣像作品《Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365 - Open B》（佚名，1750）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。圣像作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的圣像样本，用于扩展该地区在1750年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365 - Open B](https://pre19century.chenhua.net/paintings/1750s/curated-ssa-1750-ethiopian-front-of-a-double-side-893041-84bad479.jpg)
 
-Dated around 1750 and attributed to Anonymous ( Ethiopia ) Unknown author, Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walt uses Icon painting to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of Traditional painting of Sub-Saharan Africa, comparing its composition and surface with related works from the same region and period.
+The sub-Saharan Africa work Ethiopian - Front of a Double-Sided Diptych with Mary and Her Son, and Saint George - Walters 365 - Open B (an unknown maker, 1750) is made in icon. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the icon.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Icon painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 撒哈拉以南非洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

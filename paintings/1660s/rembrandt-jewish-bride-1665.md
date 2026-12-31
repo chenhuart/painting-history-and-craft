@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 伦勃朗约 1665 年的油画，121.5 × 166.5 厘米，荷兰国立博物馆藏。一男一女并排站着，男人把手放在女人胸前，女人把手覆在他手上；两人的脸靠得很近，却不看对方。
-description_en: 'Two people are in the same beam of light, but they are silent. Rembrandt used impasto to pile the gold threads
-  on the sleeves into relief, making the touch speak louder than the expression.
-
-  A late Baroque oil painting: "Jewish Bride", 12.1.5 x 166.5 cm. This work by Rembrandt, circa 1665, is in the Rijksmuseum,
-  Amsterdam, and is in the public domain.
-
-  The scene is very specific: a man and a woman are standing side by side, the man puts his hand on the woman''s chest, and
-  the woman covers his hand; their faces are very close, but they don''t look at each other. This painting has long been called
-  "'
+description_zh: 《犹太新娘》（伦勃朗，c. 1665）以油画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Jewish Bride (Rembrandt van Rijn, c. 1665) — oil painting from Europe, faces theme, listed under the human
+  world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 evidence:
   claim: 约 1665，The Jewish Bride，伦勃朗，荷兰国立博物馆；馆藏著录与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《犹太新娘》（伦勃朗，c. 1665）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Jewish Bride (Rembrandt van Rijn, c. 1665) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated c. 1665, for comparison with related works across periods.
+why_here_zh: 伦勃朗的《犹太新娘》（c. 1665）出现在欧洲序列，凭的是油画的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: The Jewish Bride (Rembrandt van Rijn, c. 1665) is in the Europe sequence because it turns the faces theme into
+  an oil painting image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Within the Europe sequence, The Jewish Bride (Rembrandt van Rijn, c. 1665) provides an oil painting point of comparison
+  on the faces theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +120,12 @@ image_bytes: 272056
 image_original_sha256: b69b3dc075366c2ea9ddc7cae87bf321b7c1612c24a104540f6fccdf7adbf2a4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1665，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《犹太新娘》（伦勃朗，c. 1665）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 两个人在同一束光里，却各自沉默。伦勃朗用厚涂把袖子上的金线堆成浮雕，让触觉比表情更响。

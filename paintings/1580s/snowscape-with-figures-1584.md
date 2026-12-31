@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅挂轴是早期朝鲜王朝绘画中罕见的存世作品。画家金狮（1481–1537）是贵族阶层的一员，即高官显贵。
-description_en: 'A 1584 ink-on-silk hanging scroll: "Snow Scenery and Figures", the center of the painting is 53×67.3 cm,
-  and the entire scroll is 148.6×90.2 cm. Record Signed Golden Lion (Kim Si, 1481–1537) - Source Note: The painter was a member
-  of the aristocracy, that is, a high-ranking official; now in the collection of the Cleveland Museum of Art, through the
-  Mr. and Mrs. William H. Marlatt Fund, open under CC0.
-
-  Note from the source: This hanging scroll is a rare surviving work of early Joseon Dynasty painting. Figures in snow scenes
-  are the subject matter of Korean landscape paintings: cold forests, sno'
+description_zh: 《雪景与人物》（Kim Si，1584）收在天地主题之下，东亚，绢本水墨，山水题材。它可与同地区及跨年代的山水题材作品对照，看同一种题材怎样被不同的绢本水墨处理。
+description_en: Snowscape with Figures, made by Kim Si in 1584, is from East Asia, in ink on silk, on the mountains and water
+  theme. It sits within the cosmos and the East Asia sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 note: '一幅 1584 年的绢本水墨挂轴：《雪景与人物》，画心 53×67.3 厘米，整轴 148.6×90.2 厘米。记录署名金狮（Kim Si，1481–1537）——源注著录：画家为贵族阶层的一员，即高官显贵；现藏克利夫兰艺术博物馆，经
   Mr. and Mrs. William H. Marlatt 基金入藏，以 CC0 开放。
 
@@ -152,19 +148,21 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《雪景与人物》（Kim Si，1584）为东亚序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Snowscape with Figures (Kim Si, 1584) adds a hanging scroll; ink on silk sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on silk sample to the 东亚 sequence, dated 1584, for comparison with related works across
+why_here_zh: 在东亚序列中，《雪景与人物》（Kim Si，1584）被当作绢本水墨与山水题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Placed in the East Asia sequence, Snowscape with Figures (Kim Si, 1584) adds an ink on silk sample and a reference
+  point for the mountains and water theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: Adds Snowscape with Figures (Kim Si, 1584) to the East Asia sequence as an ink on silk sample for comparison across
   periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件绢本水墨样本，年代著录为1584，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《雪景与人物》（Kim Si，1584）放进东亚绘画的山水线索，与同序列的绢本水墨作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![雪景与人物，绢本水墨，1584](https://pre19century.chenhua.net/paintings/1580s/snowscape-with-figures-1584-c4a967a6.jpg)

@@ -70,19 +70,22 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial
   portrait. Mughal style, undated.png；Public domain；数字复制件。
-description_zh: 《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperi》（South Asia，约1750年）以细密画创作，属于南亚的面孔题材。它可作为理解南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperi (South Asia, c.
-  1750) is a Miniature painting work from South Asia, placed within Traditional painting of South Asia and centred on the
-  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-note: 《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperi》（South Asia，约1750年）以细密画创作，属于南亚的面孔题材。它可作为理解南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为南亚序列补充一件细密画样本，扩展该地区在1750年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the South Asia sequence, broadening the region's visual record around 1750
-  and supporting comparison with related works.
-why_here_zh: 《Portrait of a prince seated on a golden throne, facing left,》（South Asia，约1750年）纳入南亚图像序列，作为细密画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the South Asia sequence, Portrait of a prince seated on a golden throne, facing left, wearing a purple dr
-  (South Asia, 1750) serves as a Miniature painting example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_zh: 《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal
+  style, undated》（South Asia，1750）出自South Asia之手，南亚，细密画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal
+  style, undated (South Asia, 1750) comes from South Asia and is made in miniature. It belongs to the faces theme under the
+  human world; read with other entries for differences in composition, light and material.
+note: 《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal style,
+  undated》（South Asia，1750）出自South Asia之手，南亚，细密画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+purpose_zh: 把《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal
+  style, undated》（South Asia，1750）放进南亚绘画的面孔线索，与同序列的细密画作品互相参看。
+purpose_en: Adds Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal
+  style, undated (South Asia, 1750) to the South Asia sequence as a miniature sample for comparison across periods.
+why_here_zh: 在南亚序列中，《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait.
+  Mughal style, undated》（South Asia，1750）被当作细密画与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal
+  style, undated (South Asia, 1750) joins the South Asia sequence because it pairs miniature with the faces theme: it can
+  be read against entries from other periods and other regions alike.'
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -168,26 +171,31 @@ commons_verification:
   description: 'Portrait of a prince seated on a golden throne, facing left, wearing a purple dress. Formerly attributed to
     Miran Shah by Ouseley in the 19th century, reversed by the Bodleian Library: "Description: An album of 33 calligraphic
     specimens and'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（18th centurydate QS:P,+1750-00-00T00:00:00Z/7），记录年份 1750 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal style, undated》](https://pre19century.chenhua.net/paintings/1750s/curated-sas-1750-portrait-of-a-prince-seated-on-a-494627-4275a6e9.jpg)
 
-《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperi》（South Asia，约1750年）以细密画创作，属于南亚的面孔题材。它可作为理解南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal style, undated》（South Asia，1750）出自South Asia之手，南亚，细密画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖莫卧儿与拉杰普特细密画、帕哈里与德干画派、孟加拉与公司画派水彩、现代绘画以及多种手抄本与版画传统。作品常在宫廷、寺庙、商人与殖民市场之间流通，需注意赞助制度、诗歌与图像的关系以及殖民地收藏的重新编排。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南亚的细密画样本，用于扩展该地区在1750年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal style, undated](https://pre19century.chenhua.net/paintings/1750s/curated-sas-1750-portrait-of-a-prince-seated-on-a-494627-4275a6e9.jpg)
 
-Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperi (South Asia, c. 1750) is a Miniature painting work from South Asia, placed within Traditional painting of South Asia and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrait. Mughal style, undated (South Asia, 1750) comes from South Asia and is made in miniature. It belongs to the faces theme under the human world; read with other entries for differences in composition, light and material.
 
 The visual history of South Asia spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 南亚 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

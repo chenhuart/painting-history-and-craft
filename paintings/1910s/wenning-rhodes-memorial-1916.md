@@ -91,18 +91,12 @@ note: '皮特·温宁 1916 年的油画，题为《罗得斯纪念堂》，经 G
 
 
   建筑被山体压住，石阶和树影把视线一级级带上去。在南非风景画的传统里，这张画记录了殖民时代地标与自然的关系：纪念堂再大，也要向山低头。'
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的油画文献《罗得斯纪念堂》，作者或署名为皮特·温宁，年代著录为1916。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'What Wen Ning painted was the Rhodes Memorial Hall under Table Mountain in Cape Town; the building is pressed
-  down by the mountain, and the stone steps and tree shadows bring the view up step by step.
-
-  Pete Wenning''s 1916 oil painting entitled "Rhodes Memorial Hall" is in the public domain and is included in the Google
-  Art Project. What Wen Ning painted was the Rhodes Memorial Hall under Table Mountain in Cape Town; the building is pressed
-  down by the mountain, and the stone steps and tree shadows bring the view up step by step.
-
-  The Rhodes Memorial Hall is a memorial building built in Cape Town'
-why_here_zh: 《罗得斯纪念堂》（皮特·温宁，1916）为撒哈拉以南非洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Rhodes Memorial (Pieter Wenning, 1916) adds a 油画 sample to the 撒哈拉以南非洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 撒哈拉以南非洲的风景题材作品《罗得斯纪念堂》（皮特·温宁，1916）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: Under the cosmos comes the oil painting work Rhodes Memorial (Pieter Wenning, 1916) from sub-Saharan Africa,
+  on the landscape theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 《罗得斯纪念堂》（皮特·温宁，1916）进入撒哈拉以南非洲序列，补的是油画与风景题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The sub-Saharan Africa sequence keeps Rhodes Memorial (Pieter Wenning, 1916) for its oil painting handling of
+  the landscape theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -124,15 +118,18 @@ related:
 - curated-ssa-1248-icon-triptych-ewostatewos-and-ei-a2ff98
 - walters-ethiopian-diptych-st-george-1420
 - curated-ssa-1450-ethiopian-diptych-icon-with-sain-1f8265
-purpose_en: Adds a 油画 sample to the 撒哈拉以南非洲 sequence, dated 1916, for comparison with related works across periods.
+purpose_en: Within the sub-Saharan Africa sequence, Rhodes Memorial (Pieter Wenning, 1916) provides an oil painting point
+  of comparison on the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件油画样本，年代著录为1916，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看撒哈拉以南非洲油画在这一时期的样子，可以把《罗得斯纪念堂》（皮特·温宁，1916）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 温宁画的是开普敦桌山下的罗得斯纪念堂；建筑被山体压住，石阶和树影把视线一级级带上去。

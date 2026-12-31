@@ -111,20 +111,13 @@ note: '查尔斯·希勒 1920 年的布面油画，41 × 48.5 厘米，题为《
 
 
   在“城市与日常”的铁路线索里，希勒用精确主义的几何切面，把高架铁路和摩天楼压成同一套城市节奏：铁路不是风景的例外，而是风景的新骨架。希勒的精确主义把城市画成乐谱：明暗是音高，形状是节拍。'
-description_zh: 本页是一件收录于北美图像序列的布面油画文献《教堂街高架铁路》，作者或署名为查尔斯·希勒，年代著录为1920。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Starting from scenes from the movie "Manhattan," Hiller simplified Broadway, Wall Street, and the Church
-  Street Elevated Railway into the rhythm of light, dark, and shape.
-
-  In the "railway" clue of "city and daily life", the elevated railway and skyscrapers are pressed into the same urban rhythm
-  using precise geometric sections.
-
-  Charles Shearer’s 1920 oil on canvas, 41 × 48.5 cm, entitled Church Street Elevated Railway, Cleveland Museum of Art, acquired
-  with a grant from the Mr. and Mrs. William H. Marlatt Fund, available under CC0.
-
-  Starting from scenes from the movie "Manhattan," Hiller simpli'
-why_here_zh: 《教堂街高架铁路》（查尔斯·希勒，1920）为北美序列提供一件布面油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Church Street El (Charles Sheeler, 1920) adds a oil on canvas sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 北美的世事主题下收有街巷题材的布面油画作品《教堂街高架铁路》（查尔斯·希勒，1920）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under human affairs comes the oil on canvas work Church Street El (Charles Sheeler, 1920) from North America,
+  on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 查尔斯·希勒的《教堂街高架铁路》（1920）出现在北美序列，凭的是布面油画的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the North America sequence, Church Street El (Charles Sheeler, 1920) serves as an example of oil on canvas
+  and streets imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on
+  and changed over time.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -146,15 +139,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a oil on canvas sample to the 北美 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Brings Church Street El (Charles Sheeler, 1920) into the North America sequence as an oil on canvas reference
+  point for the streets theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件布面油画样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件布面油画：《教堂街高架铁路》，查尔斯·希勒，1920——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

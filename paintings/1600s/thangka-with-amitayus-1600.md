@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅唐卡包含一系列来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们为一座佛教寺庙赞助了这幅画。
-description_en: 'A seventeenth-century thangka: Amitayus Buddha and a series of portraits of donors painted on the same cloth,
-  with a heart of 68.6 x 67.6 cm and a frame of 99.1 x 87.6 cm. No author cited. Cleveland Museum of Art. Gift of Walter H.
-  Drew. Open under CC0.
-
-  The source description gives an unusual piece of information: this thangka contains portraits of donors from a group of
-  Hindu lay followers from Rajasthan who sponsored the painting for a Buddhist temple. Cross-religious donations were not
-  isolated in the Himalayas - trade routes and pilgrimage routes connected Hindu donors to Buddhist studios,'
+description_zh: 跨地域的信仰题材作品《无量寿佛唐卡》（佚名，1600s）以绘画完成。读这张图时不妨留意主体的安排、背景的衬托，以及绘画特有的质感与痕迹。
+description_en: Thangka with Amitayus (作者不详（源站未著录）, 1600s) comes from a transregional context and is made in painting. It
+  belongs to the faith theme under faith; read with other entries for differences in composition, light and material.
 note: '一幅十七世纪的唐卡：无量寿佛与一系列捐赠者肖像同绘一布，画心六八.六×六七.六厘米，装框后九九.一×八七.六厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Walter H. Drew 捐赠，以 CC0 开放。
 
 
@@ -148,18 +143,21 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《无量寿佛唐卡》（作者不详（源站未著录），1600s）为跨地域序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Thangka with Amitayus (作者不详（源站未著录）, 1600s) adds a painting on fabric sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a painting on fabric sample to the 跨地域 sequence, dated 1600s, for comparison with related works across periods.
+why_here_zh: 《无量寿佛唐卡》（佚名，1600s）进入跨地域序列，补的是绘画与信仰题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: 作者不详（源站未著录）'s Thangka with Amitayus (1600s) appears in the transregional sequence for the texture of its painting
+  and its handling of the faith theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Thangka with Amitayus (作者不详（源站未著录）, 1600s) joins the transregional sequence as a painting point of reference on
+  the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的绘画：《无量寿佛唐卡》（佚名，1600s），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![无量寿佛唐卡，绘画，1600s](https://pre19century.chenhua.net/paintings/1600s/thangka-with-amitayus-1600-af587e70.jpg)

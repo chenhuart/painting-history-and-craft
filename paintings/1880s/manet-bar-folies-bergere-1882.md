@@ -81,17 +81,13 @@ note: '一幅1882年的布面油画：《女神游乐厅的吧台》——女侍
 
 
   1882年马奈画下女神游乐厅的吧台：镜面反射成了主题本身——女侍的正面与舞厅的背面被玻璃折叠；电光与酒瓶构成现代室内。此画是马奈绝笔之一，次年他便去世；镜面把画面与观众也折叠了进去——你看画时也在镜中。看这幅画先找那面镜子：镜面把舞厅折叠进画面，现实与倒影难分；再看吧台顶——一杯啤酒是唯一的平物体，其余全在光里；最后问一句：镜中是否有你？马奈的答案是肯定的。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《女神游乐厅的吧台》，作者或署名为爱德华·马奈，年代著录为1882。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1882: "The Bar of the Goddess Recreation Hall" - a waitress stands behind
-  the marble bar, with the entire ballroom reflected in the mirror behind her, with guests and lights folded in the mirror.
-  Recorded and signed by Édouard Manet (1832–1883)—a key figure in the transition from French realism to modernism. This painting
-  is one of his last works—now in the Courtauld Gallery, London. The painting is 96 × 130 cm. It is in the public domain.
-
-  In 1882, Manet painted the bar of the Fountain Lounge: the mirror reflection became the theme itself - the front of the
-  waitr'
-why_here_zh: 《女神游乐厅的吧台》（爱德华·马奈，1882）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 女神游乐厅的吧台 (爱德华·马奈, 1882) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《女神游乐厅的吧台》（爱德华·马奈，1882）以油画（布面）完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 《女神游乐厅的吧台》 (the maker, 1882) is an oil on canvas work from Europe, belonging to the streets theme under the
+  human world. Look first at how the subject is arranged and how the surface of the oil on canvas is handled; title, maker
+  and date follow the source record.
+why_here_zh: 《女神游乐厅的吧台》（爱德华·马奈，1882）在欧洲序列中的位置由两点决定：油画（布面）的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: The Europe sequence keeps 《女神游乐厅的吧台》 (the maker, 1882) for its oil on canvas handling of the streets theme; set
+  beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -113,15 +109,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1882, for comparison with related works across periods.
+purpose_en: In the Europe sequence, 《女神游乐厅的吧台》 (the maker, 1882) serves as an oil on canvas example of streets imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1882，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画（布面）例证，《女神游乐厅的吧台》（1882）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《女神游乐厅的吧台》](https://paint19c.chenhua.net/paintings/1880s/manet-bar-folies-bergere-1882-4397cb99.jpg)

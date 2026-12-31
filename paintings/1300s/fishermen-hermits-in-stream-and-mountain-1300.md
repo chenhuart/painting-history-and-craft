@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这幅典型的南方河流分隔两岸的构图中，两位渔夫分别坐在各自带顶棚的船屋船尾，将鱼钩抛入漩涡般的水流中。
-description_en: 'A hanging scroll with colors on silk, circa the 14th century: "Picture of a fisherman hiding in a stream
-  or a mountain" - a fisherman is secluded among the streams and mountains. The center of the painting is 85.5 × 42.5 cm,
-  and the entire shaft end is 229 × 70 cm. The record is signed Zhao Yong - the source record records that he is the son of
-  Zhao Mengfu, a calligrapher and painter in the early Yuan Dynasty, who inherited the family''s learning and became his own
-  style. Currently in the collection of the Cleveland Museum of Art, bequeathed by Mrs. A. Dean Perry, open under CC0.
-
-  The source des'
+description_zh: 《溪山渔隐图》由趙雍作于1300s，中国，绢本设色，山水题材。它被放进天地主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Fishermen-Hermits in Stream and Mountain (Zhao Yong, 1300s) — ink and colour on silk from China, mountains
+  and water theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
 note: '一幅约作于十四世纪的绢本设色立轴：《溪山渔隐图》——溪山之间，渔父隐逸。画心85.5×42.5厘米，连同轴端整体229×70厘米。记录署名趙雍——源著录记为赵孟頫之子，元初书画家，承家学而自成一格。现藏克利夫兰艺术博物馆，为 A.
   Dean Perry 夫人遗赠，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《溪山渔隐图》（趙雍，1300s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Fishermen-Hermits in Stream and Mountain (Zhao Yong, 1300s) adds a Hanging scroll; ink and color  sample to the
-  中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and color on silk sample to the 中国 sequence, dated 1300s, for comparison with related
-  works across periods.
+why_here_zh: 给中国序列添上《溪山渔隐图》（趙雍，1300s），理由与绢本设色和山水有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the China sequence, Fishermen-Hermits in Stream and Mountain (Zhao Yong, 1300s) serves as an example of ink
+  and colour on silk and mountains and water imagery; set against works from the same region and elsewhere, it shows how painting
+  conventions carried on and changed over time.
+purpose_en: Adds Fishermen-Hermits in Stream and Mountain (Zhao Yong, 1300s) to the China sequence as an ink and colour on
+  silk sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国绢本设色在这一时期的样子，可以把《溪山渔隐图》（趙雍，1300s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![溪山渔隐图，绢本设色，1300s](https://pre19century.chenhua.net/paintings/1300s/fishermen-hermits-in-stream-and-mountain-1300-6805c929.jpg)

@@ -91,18 +91,12 @@ note: '皮特·蒙德里安 1927 年的油画，题为《红、黄、蓝构成�
 
 
   黑色线把画面切成不等大的矩形，红黄蓝只占少数面积；蒙德里安用最少的颜色测试平衡。这张画是新造型主义的标准样本：平衡不是对称，是力互相抵住。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《红、黄、蓝构成》，作者或署名为皮特·蒙德里安，年代著录为1927。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue occupying only
-  a small area; Mondrian used the fewest colors to test balance.
-
-  Piet Mondrian''s 1927 oil painting entitled "Composition in Red, Yellow and Blue" is in the collection of the Cleveland
-  Museum of Art, open under CC0. The black lines cut the picture into rectangles of varying sizes, with red, yellow and blue
-  occupying only a small area; Mondrian used the fewest colors to test balance.
-
-  Mondrian pushed New Plasticism to maturity in the 1920s: black lines cut out rectangles, the three primary col'
-why_here_zh: 《红、黄、蓝构成》（皮特·蒙德里安，1927）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Composition with Red, Yellow, and Blue (Piet Mondrian, 1927) adds a 油画 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 欧洲的痕迹题材作品《红、黄、蓝构成》（皮特·蒙德里安，1927）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: Piet Mondrian's Composition with Red, Yellow, and Blue (1927) renders the traces theme in oil painting, within
+  the craft line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 选入《红、黄、蓝构成》，是为了给欧洲序列的痕迹题材补一件油画（皮特·蒙德里安，1927）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Composition with Red, Yellow, and Blue was chosen to give the Europe sequence an oil painting work on the traces
+  theme (Piet Mondrian, 1927); it reads well against entries from the same region and from other periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -124,15 +118,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1927, for comparison with related works across periods.
+purpose_en: Composition with Red, Yellow, and Blue (Piet Mondrian, 1927) joins the Europe sequence as an oil painting point
+  of reference on the traces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《红、黄、蓝构成》（1927）可与本序列技艺主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 黑色线把画面切成不等大的矩形，红黄蓝只占少数面积；蒙德里安用最少的颜色测试平衡。

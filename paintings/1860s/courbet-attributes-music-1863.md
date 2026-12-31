@@ -56,15 +56,9 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 库尔贝 1863 年的油画，62.6 × 116 厘米，克利夫兰艺术博物馆藏。一把小提琴、乐谱、一支笛子和一只琴弓堆在深色台面上；背景是一块暗红布，光线从左边进来。
-description_en: 'The instruments have no sound, but their position speaks: the bow presses the score, the flute lies sideways.
-  Courbet painted the "end of performance" as a still moment.
-
-  An 1863 oil painting: "Attributes of Music". Source Station Record: A violin, sheet music, a flute and a bow are piled on
-  a dark table. The background is a dark red cloth, and the light comes in from the left. Recorded and signed by Gustave Courbet
-  - the standard bearer of French realism - now in the Cleveland Museum of Art, 62.6 × 116 cm, open to CC0 1.0.
-
-  This painting is an "attribute painting" in still life: musical instrum'
+description_zh: 欧洲的日常题材作品《音乐的属性》（居斯塔夫·库尔贝，1863）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: The Europe work Attributes of Music (Gustave Courbet, 1863) is made in oil painting. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the oil painting.
 evidence:
   claim: 1863，Attributes of Music，居斯塔夫·库尔贝，克利夫兰艺术博物馆；馆藏开放数据核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -112,10 +106,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《音乐的属性》（居斯塔夫·库尔贝，1863）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Attributes of Music (Gustave Courbet, 1863) adds a Oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1863, for comparison with related works across periods.
+why_here_zh: 《音乐的属性》归入欧洲序列，着眼点在油画与日常两个面向：1863的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Attributes of Music (Gustave Courbet, 1863) serves as an example of oil painting and
+  daily life imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and
+  changed over time.
+purpose_en: Attributes of Music (Gustave Courbet, 1863) fills an oil painting place in the Europe sequence, allowing comparison
+  of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -127,10 +123,12 @@ image_bytes: 93527
 image_original_sha256: 1c8a18abf96f7730a76bff543bf1834296a1d43e3e9b63bbf13593bc13de46be
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1863的欧洲油画参照：《音乐的属性》，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 乐器没有声音，但它们的位置在说话：琴弓压着乐谱，笛子横在旁边。库尔贝把“演奏结束”画成一个静止的瞬间。

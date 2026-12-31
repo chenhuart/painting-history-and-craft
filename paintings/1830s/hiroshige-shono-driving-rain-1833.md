@@ -86,17 +86,14 @@ note: '一幅1833年的彩色木版画：《庄野骤雨》，东海道途中庄
 
 
   看这幅画先找雨：广重的雨是「画出来的空白」——雨丝处反而留白，衬得云更黑；再看旅人弯腰的方向，雨从哪边来，人物的动势就往哪边倒。'
-description_zh: 本页是一件收录于东亚图像序列的版画（彩色木刻）文献《庄野骤雨》，作者或署名为歌川广重，年代著录为1833。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1833, Japan Tokaido. Prints by Utagawa Hiroshige, now in the collection of the Cleveland Museum of Art. This
-  is a printmaking work, with lines and impressions recording the path along which the image was copied.
-
-  A color woodblock print from 1833: "Shoye Shower", a sudden rain shower at Shono Station on the Tokaido Road. The record
-  is signed by Utagawa Hiroshige (1797–1858) - an ukiyo-e artist of the late Edo period, famous for his famous paintings and
-  rain scene series - now in the collection of the Cleveland Museum of Art, the painting is 38 × 25.4 cm, open to CC0 1.0.
-  The source station desc'
-why_here_zh: 《庄野骤雨》（歌川广重，1833）为东亚序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (歌川广重, 1833) adds a 版画（彩色木刻） sample to the 东亚
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 《庄野骤雨》（歌川广重，1833）以版画（彩色木刻）完成，属于东亚的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The East Asia work Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (the maker, 1833) is made
+  in colour woodcut. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  colour woodcut.
+why_here_zh: 《庄野骤雨》（歌川广重，1833）之所以在东亚序列里，是因为它把风景题材做成了版画（彩色木刻）的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the East Asia sequence, Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (the maker, 1833)
+  is used as a colour woodcut sample of the landscape theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in painting tradition visible.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -118,15 +115,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 版画（彩色木刻） sample to the 东亚 sequence, dated 1833, for comparison with related works across periods.
+purpose_en: Adds the maker's Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō (1833) to the East Asia sequence
+  as a further colour woodcut sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件版画（彩色木刻）样本，年代著录为1833，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在东亚风景线索里加入《庄野骤雨》（歌川广重，1833），作为版画（彩色木刻）的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1833，日本 东海道。歌川广重的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。

@@ -109,18 +109,12 @@ note: '丰斯·海恩斯布鲁克 2004 年的纸本水粉，54.9 × 42.5 厘米�
 
 
   标题里的“crosslings”指的不是图案，而是笔触之间的关系。在“材料与技法”的开放许可线索里，这张纸本水粉是海恩斯布鲁克把绘画还原为动作的样本：画不是画出来的，是画“出来”的。Crosslings 3 的编号说明它是系列中的一张，系列化让海恩斯布鲁克可以把同一组笔画关系反复变奏。'
-description_zh: 本页是一件收录于欧洲图像序列的纸本水粉文献《Crosslings 3（交错 3）》，作者或署名为丰斯·海恩斯布鲁克，年代著录为2004。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gouache on paper 2004. Thick brushstrokes cross, cover, and give way to the blank space. The "crosslings"
-  in the title refers not to the pattern, but to the relationship between the brushstrokes.
-
-  In the "open license" clue of "Materials and Techniques", red, blue, black and yellow strokes cross each other, like digital
-  layers being pressed back onto the paper.
-
-  Fons Hainsbrouck’s 2004 gouache on paper, 54.9 × 42.5 cm, titled Crosslings 3, self-published by the artist and available
-  under CC0. Thick brushstrokes cross, cover, and give way to the blank space. The "crosslings" in the title refers n'
-why_here_zh: 《Crosslings 3（交错 3）》（丰斯·海恩斯布鲁克，2004）为欧洲序列提供一件纸本水粉样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Crosslings 3 (Fons Heijnsbroek, 2004) adds a gouache on paper sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为欧洲的一件纸本水粉，《Crosslings 3（交错 3）》（丰斯·海恩斯布鲁克，2004）把痕迹题材放在技艺主题里呈现。看画面时可先找到视线落点，再看纸本水粉的材质怎样改变观看的节奏。
+description_en: Crosslings 3 (Fons Heijnsbroek, 2004) comes from Europe and is made in gouache on paper. It belongs to the
+  traces theme under craft; read with other entries for differences in composition, light and material.
+why_here_zh: 在欧洲序列中，《Crosslings 3（交错 3）》（丰斯·海恩斯布鲁克，2004）被当作纸本水粉与痕迹题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: Fons Heijnsbroek's Crosslings 3 (2004) appears in the Europe sequence for the texture of its gouache on paper
+  and its handling of the traces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -142,15 +136,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a gouache on paper sample to the 欧洲 sequence, dated 2004, for comparison with related works across periods.
+purpose_en: Crosslings 3 (Fons Heijnsbroek, 2004) joins the Europe sequence as a gouache on paper point of reference on the
+  traces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纸本水粉样本，年代著录为2004，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纸本水粉：《Crosslings 3（交错 3）》，丰斯·海恩斯布鲁克，2004——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

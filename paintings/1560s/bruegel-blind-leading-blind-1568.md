@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 勃鲁盖尔 1568 年的布面油画，86 × 154 厘米，卡波迪蒙特博物馆藏。六个盲人手搭肩膀排成一列，领头的人已经跌倒；后面的人还在往前走，脚边是一条水沟。
-description_en: 'The first one has fallen, the second one is losing balance, and the ones behind are unknown. Bruegel drew
-  a line of scripture as a diagonal line: Disaster comes from the left.
-
-  A 1568 oil on canvas: The Parable of the Blind Man, 86 x 154 cm. Record signed by Pieter Bruegel the Elder, one of the greatest
-  Dutch painters of the 16th century; now in the Capodimonte Museum, Naples, in the public domain.
-
-  The source notes: Six blind men lined up with their hands on their shoulders. The leader had fallen down; the people behind
-  were still walking forward, with a ditch at their feet. The picture is take'
+description_zh: 《盲人的寓言》（老彼得·勃鲁盖尔，1568）是一件欧洲油画（布）作品，题材为灾变。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Europe work The Blind Leading the Blind (Pieter Bruegel the Elder, 1568) is made in oil on canvas. Note
+  the arrangement of the subject, the setting behind it, and the grain and marks particular to the oil on canvas.
 evidence:
   claim: 1568，The Blind Leading the Blind，老彼得·勃鲁盖尔，卡波迪蒙特博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,10 +107,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《盲人的寓言》（老彼得·勃鲁盖尔，1568）为欧洲序列提供一件油画（布）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Blind Leading the Blind (Pieter Bruegel the Elder, 1568) adds a Oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1568, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《盲人的寓言》（老彼得·勃鲁盖尔，1568）是油画（布）与灾变题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The Blind Leading the Blind was chosen to give the Europe sequence an oil on canvas work on the disasters theme
+  (Pieter Bruegel the Elder, 1568); it reads well against entries from the same region and from other periods.
+purpose_en: In the Europe sequence, The Blind Leading the Blind (Pieter Bruegel the Elder, 1568) serves as an oil on canvas
+  example of disasters imagery.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -128,10 +123,12 @@ image_bytes: 269206
 image_original_sha256: eb23b0a8dfaa9916472e974fa5a53bc5173816dcef89967a5666139feb2e491d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布）样本，年代著录为1568，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《盲人的寓言》（老彼得·勃鲁盖尔，1568）补入欧洲序列，用来观察油画（布）在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 第一个已经倒下，第二个正在失去平衡，后面的还不知道。勃鲁盖尔把一句经文画成一条斜线：灾难从左边传过来。

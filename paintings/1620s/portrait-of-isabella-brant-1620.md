@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 伊莎贝拉·勃兰特是鲁本斯的元配。
-description_en: 'An early Baroque oil painting portrait on wood: "Portrait of Isabella Brant", 53 x 46 cm at center, 83 x
-  73.5 cm after framed. Record signed Peter Paul Rubens, dated circa 1620-1625, now in the collection of the Cleveland Museum
-  of Art, purchased from the Mr. and Mrs. William H. Marlatt Fund, and open under CC0.
-
-  The source of the work explains the relationship in one sentence: Isabella Brandt was Rubens’ first wife. The marriage lasted
-  from 1609 to her death in 1611, so any portrait of her attributed to Rubens faces the question of who exactly it was painted
-  and when. There are two common type'
+description_zh: 《伊莎贝拉·布兰特肖像》（Peter Paul Rubens，c. 1620–25）以木板油画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Europe work Portrait of Isabella Brant (Peter Paul Rubens, c. 1620–25) is made in oil on panel. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the oil on panel.
 note: '一幅巴洛克早期的木板油画肖像：《伊莎贝拉·布兰特肖像》，画心五三×四六厘米，装框后八三×七三点.五厘米。记录署名彼得·保罗·鲁本斯，年代标为约 1620 至 1625 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William
   H. Marlatt 基金购置，以 CC0 开放。
 
@@ -138,18 +133,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《伊莎贝拉·布兰特肖像》（Peter Paul Rubens，c. 1620–25）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Isabella Brant (Peter Paul Rubens, c. 1620–25) adds a oil on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1620–25, for comparison with related works across periods.
+why_here_zh: 《伊莎贝拉·布兰特肖像》归入欧洲序列，着眼点在木板油画与面孔两个面向：c. 1620–25的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, Portrait of Isabella Brant (Peter Paul Rubens, c. 1620–25) is used as an oil on panel
+  sample of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting
+  tradition visible.
+purpose_en: Adds Peter Paul Rubens's Portrait of Isabella Brant (c. 1620–25) to the Europe sequence as a further oil on panel
+  sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1620–25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Peter Paul Rubens的《伊莎贝拉·布兰特肖像》（c. 1620–25）为欧洲序列补上一件木板油画，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![伊莎贝拉·布兰特肖像，木板油画，c. 1620–25](https://pre19century.chenhua.net/paintings/1620s/portrait-of-isabella-brant-1620-6d528f12.jpg)

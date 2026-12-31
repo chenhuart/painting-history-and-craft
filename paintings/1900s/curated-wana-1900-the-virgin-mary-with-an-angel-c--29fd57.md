@@ -64,19 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:The Virgin Mary with an Angel - c. mid 17th-century.jpg；Public domain；数字复制件。
-description_zh: 《The Virgin Mary with an Angel - c. mid 17th-century》（佚名，约1900年）以细密画创作，属于西亚·北非的面孔题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'The Virgin Mary with an Angel - c. mid 17th-century by Unknown (c. 1900) is a Miniature painting work in
-  the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-note: 《The Virgin Mary with an Angel - c. mid 17th-century》（佚名，约1900年）以细密画创作，属于西亚·北非的面孔题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为西亚·北非序列补充一件细密画样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1900 and supporting comparison with related works.
-why_here_zh: 《The Virgin Mary with an Angel - c. mid 17th-century》（佚名，约1900年）纳入西亚·北非图像序列，作为细密画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, The Virgin Mary with an Angel - c. mid 17th-century (Unknown, 1900)
-  serves as a Miniature painting example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_zh: 西亚·北非的人间主题下收有面孔题材的细密画作品《The Virgin Mary with an Angel - c. mid 17th-century》（Unknown，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'The Virgin Mary with an Angel - c. mid 17th-century (Unknown, 1900) sits under the human world: West Asia
+  and North Africa, miniature, faces theme. It can be set against works on the faces theme from other periods to see how a
+  different miniature treats the same subject.'
+note: 西亚·北非的人间主题下收有面孔题材的细密画作品《The Virgin Mary with an Angel - c. mid 17th-century》（Unknown，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 把《The Virgin Mary with an Angel - c. mid 17th-century》（Unknown，1900）放进西亚·北非绘画的面孔线索，与同序列的细密画作品互相参看。
+purpose_en: The Virgin Mary with an Angel - c. mid 17th-century (Unknown, 1900) enters the West Asia and North Africa sequence
+  as a miniature specimen for comparison across periods.
+why_here_zh: 选入《The Virgin Mary with an Angel - c. mid 17th-century》，是为了给西亚·北非序列的面孔题材补一件细密画（Unknown，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'The Virgin Mary with an Angel - c. mid 17th-century (Unknown, 1900) joins the West Asia and North Africa sequence
+  because it pairs miniature with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -151,26 +149,31 @@ commons_verification:
   license: Public domain
   object_name: The Virgin Mary with an Angel - c. mid 17th-century
   description: The Virgin Mary with an Angel
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1900 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《The Virgin Mary with an Angel - c. mid 17th-century》](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-the-virgin-mary-with-an-angel-c--29fd57-c27862e1.jpg)
 
-《The Virgin Mary with an Angel - c. mid 17th-century》（佚名，约1900年）以细密画创作，属于西亚·北非的面孔题材。它可作为理解西亚·北非传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+西亚·北非的人间主题下收有面孔题材的细密画作品《The Virgin Mary with an Angel - c. mid 17th-century》（Unknown，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![The Virgin Mary with an Angel - c. mid 17th-century](https://paint20c.chenhua.net/paintings/1900s/curated-wana-1900-the-virgin-mary-with-an-angel-c--29fd57-c27862e1.jpg)
 
-The Virgin Mary with an Angel - c. mid 17th-century by Unknown (c. 1900) is a Miniature painting work in the Traditional painting of West Asia and North Africa tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+The Virgin Mary with an Angel - c. mid 17th-century (Unknown, 1900) sits under the human world: West Asia and North Africa, miniature, faces theme. It can be set against works on the faces theme from other periods to see how a different miniature treats the same subject.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 西亚·北非 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

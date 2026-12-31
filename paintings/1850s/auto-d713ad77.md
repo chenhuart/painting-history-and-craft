@@ -90,17 +90,12 @@ note: '一幅约1850年的油画：《教室》（Classroom），十九世纪英
 
 
   看这幅画先排座位：座位的疏密与高低说明课堂秩序；再看光线从哪扇窗进来——风俗画的窗总是叙事的方向，光落在谁身上，谁就是主角。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《十九世纪英国学校教室》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from around 1850: "Classroom", a genre painting from the British School of painting in the
-  19th century. The author of the record is unknown (the source site does not describe it), the current location and size
-  are not described, and it is in the public domain; the source site does not include details of the scene, so this article
-  is condensed into the text of the file card according to the general conventions of field and subject matter.
-
-  Victorian classrooms are common scenes in genre paintings: reading, writing, memorizing, and corporal punishment constitute
-  the image archive'
-why_here_zh: 《十九世纪英国学校教室》（作者不详（源站未著录），1850）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Nineteenth-Century English Classroom (作者不详（源站未著录）, 1850) adds a 油画 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 欧洲的人间主题下收有街巷题材的油画作品Classroom 19th century English School（佚名，1850）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The Europe work A Nineteenth-Century English Classroom (作者不详（源站未著录）, 1850) is made in oil painting. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the oil painting.
+why_here_zh: Classroom 19th century English School（佚名，1850）进入欧洲序列，补的是油画与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: The Europe sequence keeps A Nineteenth-Century English Classroom (作者不详（源站未著录）, 1850) for its oil painting handling
+  of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - body
 technique_tags:
@@ -122,15 +117,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: A Nineteenth-Century English Classroom (作者不详（源站未著录）, 1850) enters the Europe sequence as an oil painting specimen
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Classroom 19th century English School（佚名，1850）补入欧洲序列，用来观察油画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Classroom 19th century English School](https://paint19c.chenhua.net/paintings/1850s/auto-d713ad77-87c143a8.jpg)

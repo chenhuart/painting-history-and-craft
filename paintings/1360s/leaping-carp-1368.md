@@ -81,14 +81,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅作品以细腻的墨线和层次分明的晕染，栩栩如生地描绘了游动迅捷的鲤鱼，体现了明代宫廷画家刘珏作品的高超品质。
-description_en: 'A Ming Dynasty (1368–1644) silk scroll with color: Leaping Carp. Note from the source: Depicting the swiftly
-  swimming carp with delicate ink lines and distinct layers of smudge, it reflects the extremely high standard of the Ming
-  Dynasty court painters. Recorded and signed by Liu Jie, the center of the painting is 140.5×83.7 cm, and the height including
-  the axis head is 226×109.5 cm. It is currently in the collection of the Cleveland Museum of Art, acquired by the John L.
-  Severance Fund, and is open under CC0.
-
-  Carp is the protagonist of "Leaping over the Dragon Gate" in Chinese culture: Legend'
+description_zh: 《跃鲤》（劉節，1368–1644）是一件中国绢本设色作品，题材为日常。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Leaping Carp (Liu Jie, 1368–1644) is an ink and colour on silk work from China on the daily life theme, set
+  with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅明代（1368–1644）绢本设色：跃鲤图。源注著录：以细腻的墨线与层次分明的晕染，描绘游动迅捷的鲤鱼，体现明代宫廷画家的超高水准。记录署名劉節，画心 140.5×83.7 厘米，连同轴头通高 226×109.5 厘米，现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -151,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《跃鲤》（劉節，1368–1644）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Leaping Carp (Liu Jie, 1368–1644) adds a hanging scroll, ink and color  sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll, ink and color on silk sample to the 中国 sequence, dated 1368–1644, for comparison with related
-  works across periods.
+why_here_zh: 在中国序列里，《跃鲤》（劉節，1368–1644）是绢本设色与日常题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Leaping Carp (Liu Jie, 1368–1644) is in the China sequence because it turns the daily life theme into an ink
+  and colour on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Leaping Carp (Liu Jie, 1368–1644) takes an ink and colour on silk spot in the China sequence, linking works of
+  the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 劉節的《跃鲤》（1368–1644）为中国序列补上一件绢本设色，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![跃鲤，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/leaping-carp-1368-d4fb611a.jpg)

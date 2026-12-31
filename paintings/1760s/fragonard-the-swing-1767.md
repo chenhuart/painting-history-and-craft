@@ -94,17 +94,12 @@ note: '一幅约1767至1768年的油画：《秋千》，81×64.2厘米。记录
   看这幅画先找那只飞出去的鞋：它把视线引向画外的摇绳人——情节在画框之外完成；再看丘比特雕像的手指，那是画师给观者的一个「保密」手势。
 
   补充：画面为荡秋千的少女，裙摆与树影构成动势，洛可可的轻快笔触；观看时先找裙摆的位置，再看树影的呼应。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《秋千》，作者或署名为让-奥诺雷·弗拉戈纳尔，年代著录为约1767–1768。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from about 1767 to 1768: "Swing", 81 x 64.2 cm. Record signed as Jean-Honoré Fragonard -
-  a representative painter of the late Rococo; now in the Wallace Collection, London, open to the public domain.
-
-  "Swing" is one of the most famous images of the Rococo: deep in the garden, a young woman sits on a swing and kicks off
-  one of her shoes. In the shadows outside the picture, an old man pulls the rope; the Cupid statue "hisses" in the shadow
-  of the trees. The whole picture is a game - frivolous, sweet, a little provocative, the ultimate in joyful Rococo themes
-  after Watteau. Fragona'
-why_here_zh: 《秋千》（让-奥诺雷·弗拉戈纳尔，约1767–1768）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Swing (让-奥诺雷·弗拉戈纳尔, 约1767–1768) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 让-奥诺雷·弗拉戈纳尔的《秋千》（约1767–1768）以油画呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'The Swing (the maker, 约1767–1768) is executed in oil painting and belongs to the faces theme of Europe. There
+  is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 《秋千》（让-奥诺雷·弗拉戈纳尔，约1767–1768）进入欧洲序列，补的是油画与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The Swing was chosen to give the Europe sequence an oil painting work on the faces theme (the maker, 约1767–1768);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1767–1768, for comparison with related works across periods.
+purpose_en: Adds The Swing (the maker, 约1767–1768) to the Europe sequence as an oil painting sample for comparison across
+  periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1767–1768，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《秋千》（让-奥诺雷·弗拉戈纳尔，约1767–1768）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《秋千》](https://pre19century.chenhua.net/paintings/1760s/fragonard-the-swing-1767-29b54f65.jpg)

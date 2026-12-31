@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 巴布伦是乌得勒支的本土画家，他是最早将卡拉瓦乔的革命性风格引入荷兰的画家之一。
-description_en: 'An early Baroque oil painting: "Violinist Holding a Wine Glass", 80.4 x 67.1 cm. Record signed Dirck van
-  Baburen, dated 1623, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund,
-  open under CC0.
-
-  The source description explains the painter''s position: Babrun was a native painter of Utrecht and one of the first painters
-  to introduce Caravaggio''s revolutionary style to the Netherlands. He, Te Bruggen, Hornst and others lived together in Rome
-  and brought the chiaroscuro and half-length close-up figures back to the north, forming the so-called Utrech'
+description_zh: 《拿着酒杯的小提琴手》（Dirck van Baburen，1623）出自Dirck van Baburen之手，欧洲，油画。它属于馆藏题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An oil painting work from Europe, Violin Player with a Wine Glass (Dirck van Baburen, 1623) presents the museum
+  collections theme under all things. Find where the eye settles first, then see how the oil painting surface changes the
+  pace of looking.
 note: '一幅巴洛克早期的油画：《拿着酒杯的小提琴手》，八〇.四×六七.一厘米。记录署名 Dirck van Baburen（德克·范·巴布伦），年代标为 1623 年，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr.
   基金购置，以 CC0 开放。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《拿着酒杯的小提琴手》（Dirck van Baburen，1623）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Violin Player with a Wine Glass (Dirck van Baburen, 1623) adds a Oil on canvas sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1623, for comparison with related works across periods.
+why_here_zh: 《拿着酒杯的小提琴手》归入欧洲序列，着眼点在油画与馆藏两个面向：1623的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Violin Player with a Wine Glass (Dirck van Baburen, 1623) its place in the Europe sequence:
+  its oil painting medium and its comparability on the museum collections theme; set with works from elsewhere, painting traditions
+  can be seen in flux.'
+purpose_en: Violin Player with a Wine Glass (Dirck van Baburen, 1623) joins the Europe sequence as an oil painting point of
+  reference on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1623，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《拿着酒杯的小提琴手》（Dirck van Baburen，1623）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![拿着酒杯的小提琴手，油画，1623](https://pre19century.chenhua.net/paintings/1620s/violin-player-with-a-wine-glass-1623-d52813d1.jpg)

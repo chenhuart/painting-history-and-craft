@@ -56,16 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 曼特尼亚约 1480 年的布面蛋彩，68 × 81 厘米，布雷拉美术馆藏。基督的尸体横躺在画面下方，脚底朝向我们，身体被透视缩短；左边两个人低头，右边一个人张嘴哭。
-description_en: 'Perspective pushes the body towards the viewer: the feet are the largest, the head is the smallest. Mantegna
-  doesn''t make death dignified, he makes you stand at the end of the bed, facing the wound.
-
-  A tempera on canvas from around 1480: Christ''s corpse lies at the bottom of the picture, with the soles of his feet facing
-  the viewer, and the body is extremely flattened by foreshortening; two people on the left lower their heads in mourning,
-  and one on the right opens his mouth to cry. Centerpiece 68 x 81 cm, signed Mantegna, now in the Brera Museum of Art, Milan,
-  open to the public domain.
-
-  This'
+description_zh: 《死去的基督》（安德烈亚·曼特尼亚，约1480）是欧洲的一件蛋彩（布面）作品，题材属身体，归在信仰主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋彩（布面）的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A tempera on canvas work from Europe, The Lamentation over the Dead Christ (Andrea Mantegna, 约1480) presents
+  the body theme under faith. Find where the eye settles first, then see how the tempera on canvas surface changes the pace
+  of looking.
 evidence:
   claim: 约 1480，The Lamentation over the Dead Christ，安德烈亚·曼特尼亚，布雷拉美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +105,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《死去的基督》（安德烈亚·曼特尼亚，约1480）为欧洲序列提供一件蛋彩（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Lamentation over the Dead Christ (Andrea Mantegna, 约1480) adds a Tempera on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Tempera on canvas sample to the 欧洲 sequence, dated 约1480, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《死去的基督》（安德烈亚·曼特尼亚，约1480），理由与蛋彩（布面）和身体有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'The Lamentation over the Dead Christ (Andrea Mantegna, 约1480) joins the Europe sequence because it pairs tempera
+  on canvas with the body theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Brings The Lamentation over the Dead Christ (Andrea Mantegna, 约1480) into the Europe sequence as a tempera on
+  canvas reference point for the body theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +121,12 @@ image_bytes: 374305
 image_original_sha256: a338fdb6ffbd04259553c65e399e8e0381b89bc74c659b62ba14cc83df4882fc
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩（布面）样本，年代著录为约1480，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《死去的基督》（安德烈亚·曼特尼亚，约1480）补入欧洲序列，用来观察蛋彩（布面）在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 透视把尸体推向观众：脚最大，头最小。曼特尼亚没有让死亡变得体面，他让你站在床尾，正对着伤口。

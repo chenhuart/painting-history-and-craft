@@ -82,14 +82,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 三个男人跪在一个黑暗洞穴的深处，他们在寻找隐藏的宝藏时被困在这里。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 11.1 x 10.2 cm, full page 20 x
-  13.3 cm. Record Signed Bihzad - Source listed as the name of a master of the Persian miniature tradition; now in the collection
-  of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: Three men knelt in the depths of a dark cave where they were trapped while searching for hidden treasure. The
-  cave, the rolling stone, and the kneeling figure form the allegory of the Thirty-Second Night—the figures in the depths
-  of darkness are established through chiarosc'
+description_zh: 《鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事》（Bihzad，c. 1560）收在万物主题之下，南亚，蛋彩，馆藏题材。它可与同地区及跨年代的馆藏题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+  Night (Bihzad, c. 1560) — tempera from South Asia, museum collections theme, listed under all things. Composition, light
+  and material can all serve as entry points for comparison with other works in the sequence.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 11.1×10.2 厘米，整页 20×13.3 厘米。记录署名 Bihzad（比赫扎德）——源站著录为波斯细密画传统的大师之名；现藏克利夫兰艺术博物馆，经 Mrs.
   A. Dean Perry 捐赠入藏，以 CC0 开放。
 
@@ -156,19 +152,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事》（Bihzad，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The tale of the three men trapped in a cave by a rolling boulder, from (Bihzad, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 《鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事》（Bihzad，c. 1560）被收进南亚序列，看重的是它的蛋彩质地与馆藏题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+  Night (Bihzad, c. 1560) is in the South Asia sequence because it turns the museum collections theme into a tempera image;
+  read with other entries, differences of period and medium come to the fore.'
+purpose_en: 'The tale of the three men trapped in a cave by a rolling boulder, from a Tuti-nama (Tales of a Parrot): Thirty-second
+  Night (Bihzad, c. 1560) joins the South Asia sequence as a tempera point of reference on the museum collections theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件蛋彩：《鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事》（Bihzad，c. 1560），可与馆藏题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-tale-of-the-three-men-trapped-in-a-cave-by-a-rolling-bould-1555-a29e9a39.jpg)

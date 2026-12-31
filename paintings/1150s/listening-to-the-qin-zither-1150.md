@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《听琴图》再现了伯牙为钟子期鼓琴的故事。伯牙是一位喜欢弹琴（七弦琴）的琴师，而钟子期则是一位善于鉴赏的听众。
-description_en: 'An album with colors on silk painted around the late 12th to early 13th century (1150-after 1225): "Listening
-  to the Qin" - reproduces the allusion of Boya playing the guqin during the Zhong Zi period. The painting core is 23.8×24.6
-  cm, and the cardboard is 33.3×40.5 cm. The record is signed by Liu Songnian - the Southern Song Dynasty Painting Academy,
-  where he studied under Zhang Dunli. He was an expert in landscapes and figures, and was known as "Liu Xueshi". Currently
-  in the collection of the Cleveland Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and released under CC0.
-
-  Bo'
+description_zh: 《听琴》（劉松年，1150–after 1225）是一件中国绢本设色作品，题材为馆藏。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Listening to the Qin (Zither) (Liu Songnian, 1150–after 1225) sits under all things: China, ink and colour
+  on silk, museum collections theme. It can be set against works on the museum collections theme from other periods to see
+  how a different ink and colour on silk treats the same subject.'
 note: '一幅约作于十二世纪后期至十三世纪初（1150–1225年后）的绢本设色册页：《听琴图》——再现伯牙为钟子期鼓琴的典故。画芯23.8×24.6厘米，连同卡纸33.3×40.5厘米。记录署名劉松年——南宋画院待诏，师从张敦礼，山水人物俱精，人称「刘学士」。现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
@@ -150,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《听琴》（劉松年，1150–after 1225）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Listening to the Qin (Zither) (Liu Songnian, 1150–after 1225) adds a Album leaf; ink and slight col sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and slight color on silk sample to the 中国 sequence, dated 1150–after 1225, for comparison
-  with related works across periods.
+why_here_zh: 《听琴》（劉松年，1150–after 1225）在中国序列中的位置由两点决定：绢本设色的媒材身份，以及馆藏题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: In the China sequence, Listening to the Qin (Zither) (Liu Songnian, 1150–after 1225) serves as an example of
+  ink and colour on silk and museum collections imagery; set against works from the same region and elsewhere, it shows how
+  painting conventions carried on and changed over time.
+purpose_en: Listening to the Qin (Zither) (Liu Songnian, 1150–after 1225) takes an ink and colour on silk spot in the China
+  sequence, linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1150–after 1225，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《听琴》（劉松年，1150–after 1225）补入中国序列，用来观察绢本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![听琴，绢本设色，1150–after 1225](https://pre19century.chenhua.net/paintings/1150s/listening-to-the-qin-zither-1150-9b91308b.jpg)

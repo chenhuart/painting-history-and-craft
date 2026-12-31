@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这些书页来自一本长长的横向书籍，共包含355片棕榈叶，现已分散在许多收藏中。
-description_en: 'Seven pages of a Bayeux manuscript from the 11th to 12th century: loose pages from the "Entering the Dharma
-  Realm" (The Avatamsaka Sutra), painted in egg tempera on palm leaves. The overall size is 4.2 x 52.4 centimeters - a slender
-  strip, which is the typical shape of the Bay-leaf Sutra. Documented by unnamed author, now in the collection of the Cleveland
-  Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
-
-  The source description gives the key background: these pages originally belonged to a long horizontal book with 355 palm
-  leaves in total, and are now scattered'
+description_zh: 跨地域的万物主题下收有文字题材的蛋彩作品《入法界品（华严经）手稿的七页》（佚名，1000s-1100s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array) (作者不详（源站未著录）, 1000s-1100s)
+  comes from a transregional context and is made in tempera. It belongs to the text theme under all things; read with other
+  entries for differences in composition, light and material.
 note: '七页十一至十二世纪的贝叶手稿：《入法界品》（华严经）的散页，以蛋彩绘于棕榈叶。整体4.2×52.4厘米——细长一条，正是贝叶经的典型形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
 
@@ -149,19 +145,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《入法界品（华严经）手稿的七页》（作者不详（源站未著录），1000s-1100s）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of t (作者不详（源站未著录）, 1000s-1100s) adds a Gum
-  tempera and ink on palm le sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and ink on palm leaves sample to the 跨地域 sequence, dated 1000s-1100s, for comparison with related
-  works across periods.
+why_here_zh: 《入法界品（华严经）手稿的七页》归入跨地域序列，着眼点在蛋彩与文字两个面向：1000s-1100s的这件作品可与同序列跨时段条目对照，也让跨地域绘画的脉络多一个坐标。
+why_here_en: In the transregional sequence, Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme
+  Array) (作者不详（源站未著录）, 1000s-1100s) serves as an example of tempera and text imagery; set against works from the same region
+  and elsewhere, it shows how painting conventions carried on and changed over time.
+purpose_en: Adds a tempera work to the transregional sequence — Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture
+  of the Supreme Array) (作者不详（源站未著录）, 1000s-1100s) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为1000s-1100s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《入法界品（华严经）手稿的七页》为跨地域序列的蛋彩注脚：佚名，1000s-1100s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![入法界品（华严经）手稿的七页，蛋彩，1000s-1100s](https://pre19century.chenhua.net/paintings/1000s/seven-leaves-from-a-manuscript-of-the-gandavyuha-sutra-scriptu-1000-523c741b.jpg)

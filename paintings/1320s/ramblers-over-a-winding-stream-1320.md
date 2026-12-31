@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅册页是罗钦顺为数不多的存世画作之一。
-description_en: 'An ink-on-silk album from around 1330 shows a wanderer walking through a winding valley. Recorded and signed
-  by Luo Zhichuan (also known as Luo Qinshun in the source note), the painting is only 24.5×25.2 cm in diameter. It is now
-  in the collection of the Cleveland Museum of Art, donated by the John Huntington Art and Polytechnic Trust, and is open
-  under CC0.
-
-  The source note points out its weight: it is one of the few surviving paintings by the artist. The album page is the smallest
-  unit for mounting calligraphy and painting - one scene per page, which is easy to play with and collect. Since th'
+description_zh: 中国的万物主题下收有文字题材的绢本水墨作品《漫步者穿过蜿蜒的小溪》（羅稚川，before 1330）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Ramblers over a Winding Stream (Luo Zhichuan, before 1330) is an ink on silk work from China on the text theme,
+  set with the all things works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅约 1330 年前的绢本水墨册页：漫步者穿过蜿蜒溪谷。记录署名羅稚川（源注又作罗钦顺），画心仅 24.5×25.2 厘米，现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust
   捐赠入藏，以 CC0 开放。
 
@@ -148,19 +143,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《漫步者穿过蜿蜒的小溪》（羅稚川，before 1330）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ramblers over a Winding Stream (Luo Zhichuan, before 1330) adds a Album leaf; ink on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on silk sample to the 中国 sequence, dated before 1330, for comparison with related works
-  across periods.
+why_here_zh: 在中国序列中，《漫步者穿过蜿蜒的小溪》（羅稚川，before 1330）被当作绢本水墨与文字题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: The China sequence keeps Ramblers over a Winding Stream (Luo Zhichuan, before 1330) for its ink on silk handling
+  of the text theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Adds an ink on silk work to the China sequence — Ramblers over a Winding Stream (Luo Zhichuan, before 1330) —
+  for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为before 1330，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《漫步者穿过蜿蜒的小溪》为中国序列的绢本水墨注脚：羅稚川，before 1330，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![漫步者穿过蜿蜒的小溪，绢本水墨，before 1330](https://pre19century.chenhua.net/paintings/1320s/ramblers-over-a-winding-stream-1320-1f97ceb3.jpg)

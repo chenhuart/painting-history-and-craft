@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
-description_en: 'A tempera painting from around the 1320s to 1340s: "Christ in an almond-shaped halo with the instruments
-  of crucifixion, with Saints Stephen and Saint Lawrence below." Unframed size 42.4 x 12 cm - narrow and tall panel painting.
-  The record is signed by Berlinghiero - the origin is recorded as a pioneer of the Tuscan School of painting and a representative
-  of the "Mannera" tradition in Pisa and Lucca. Currently in the collection of the Cleveland Museum of Art, donated by the
-  John Huntington Art and Polytechnic Trust, open under CC0.
-
-  The source description points out the nature of this type of w'
+description_zh: 作为欧洲的一件蛋彩，《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》（Berlinghiero，c. 1230s）把信仰题材放在信仰主题里呈现。看画面时可先找到视线落点，再看蛋彩的材质怎样改变观看的节奏。
+description_en: Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence below (Berlinghiero,
+  c. 1230s) — tempera from Europe, faith theme, listed under faith. Composition, light and material can all serve as entry
+  points for comparison with other works in the sequence.
 note: '一幅约作于十三世纪二十至四十年代的蛋彩画：《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》。无框尺寸42.4×12厘米——窄而高的板画。记录署名 Berlinghiero（贝林圭耶罗）——源站记为托斯卡纳画派先驱、比萨与卢卡地区的「曼涅拉」传统代表。现藏克利夫兰艺术博物馆，经
   John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
 
@@ -141,19 +137,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》（Berlinghiero，c. 1230s）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Christ in a Mandorla, with the instruments of the Passion, with St. St (Berlinghiero, c. 1230s) adds a tempera
-  and gold on wood sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a tempera and gold on wood sample to the 欧洲 sequence, dated c. 1230s, for comparison with related works across
-  periods.
+why_here_zh: 欧洲序列收下《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》（Berlinghiero，c. 1230s），看的是它以蛋彩处理信仰题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the Europe sequence, Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence
+  below (Berlinghiero, c. 1230s) is used as a tempera sample of the faith theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in painting tradition visible.
+purpose_en: Within the Europe sequence, Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St.
+  Lawrence below (Berlinghiero, c. 1230s) provides a tempera point of comparison on the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》（Berlinghiero，c. 1230s）收入欧洲序列，让蛋彩在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐，蛋彩，c. 1230s](https://pre19century.chenhua.net/paintings/1220s/christ-in-a-mandorla-with-the-instruments-of-the-passion-with--1225-bdbb0a03.jpg)

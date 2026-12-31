@@ -96,17 +96,12 @@ note: '一幅 1514 年的铜版画：《忧郁 I》。刻线版 23.8×18.9 厘�
 
 
   看这幅版先找那个多面体：它出现在画面下缘，从下方角度看会变成一个不规则的「变形」——数学的谜题就藏在版画里；再看人物的手：圆规在握，思想却停在半空。'
-description_zh: 本页是一件收录于欧洲图像序列的版画文献《忧郁 I》，作者或署名为阿尔布雷希特·丢勒，年代著录为1514。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1514 etching: Melancholy I. Engraved plate 23.8 x 18.9 cm, signed Albrecht Dürer, now in the collection
-  of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview
-  based on generally accepted art history knowledge.
-
-  The painting shows a winged meditator seated among tools and geometric objects: compasses, saws, chisels, hourglasses, polyhedrons
-  and a ladder are scattered around, with a rainbow and a distant view of the city in the background. This painting is often
-  read by art historians as a "portrait of the creative soul" -'
-why_here_zh: 《忧郁 I》（阿尔布雷希特·丢勒，1514）为欧洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Melencolia I (Albrecht Dürer, 1514) adds a 版画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《忧郁 I》由阿尔布雷希特·丢勒作于1514，欧洲，版画，痕迹题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A print work from Europe, Melencolia I (Albrecht Dürer, 1514) presents the traces theme under craft. Find
+  where the eye settles first, then see how the print surface changes the pace of looking.
+why_here_zh: 把《忧郁 I》（阿尔布雷希特·丢勒，1514）放进欧洲序列，既补版画样本，也给痕迹题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Melencolia I (Albrecht Dürer, 1514) is in the Europe sequence because it turns the traces theme into a print
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -128,15 +123,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 版画 sample to the 欧洲 sequence, dated 1514, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Melencolia I (Albrecht Dürer, 1514) serves as a print example of traces imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1514，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的版画例证，《忧郁 I》（1514）可与本序列技艺主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《忧郁 I》](https://pre19century.chenhua.net/paintings/1510s/durer-melencolia-i-1514-1e585170.jpg)
 

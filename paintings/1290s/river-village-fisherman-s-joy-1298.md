@@ -79,12 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅青绿山水画的作者赵孟頫是南方人，精通书法、鉴赏等文人雅士的各种爱好。
-description_en: 'An album with colors on silk painted between the end of the 13th century and the beginning of the 14th century
-  (around 1302-3): "Village by the River: Fisherman''s Joy" - green landscape depicts the joy of a fishing village. Overall
-  28.6×30 cm. The record is signed by Zhao Mengfu - the source records record that he was a southerner, proficient in calligraphy,
-  appreciation and other literati hobbies. After the Song Dynasty and the early Yuan Dynasty, the leader of the painting circle
-  advocated "painting with ancient ideas". Currently in the collection of the Cleveland Museum of Art, acquired thr'
+description_zh: 作为中国的一件绢本设色，《河畔村庄：渔夫的喜悦》（趙孟頫，c. 1302–3）把文字题材放在万物主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: 'River Village: Fisherman''s Joy (Zhao Mengfu, c. 1302–3) is a work from China in ink and colour on silk on
+  the text theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the
+  source page.'
 note: '一幅约作于十三世纪末至十四世纪初（约1302–3年）的绢本设色册页：《河畔村庄：渔夫的喜悦》——青绿山水写渔村之乐。整体28.6×30厘米。记录署名趙孟頫——源著录记其为南方人，精通书法、鉴赏等文人雅士的各种爱好，宋室之后、元初画坛领袖，倡「作画贵有古意」。现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
@@ -148,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《河畔村庄：渔夫的喜悦》（趙孟頫，c. 1302–3）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'River Village: Fisherman''s Joy (Zhao Mengfu, c. 1302–3) adds a Fan painting mounted as album  sample to the
-  中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Fan painting mounted as album leaf; ink and color on silk sample to the 中国 sequence, dated c. 1302–3, for
-  comparison with related works across periods.
+why_here_zh: 给中国序列添上《河畔村庄：渔夫的喜悦》（趙孟頫，c. 1302–3），理由与绢本设色和文字有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Zhao Mengfu''s River Village: Fisherman''s Joy (c. 1302–3) appears in the China sequence for the texture of
+  its ink and colour on silk and its handling of the text theme; placed with works from other periods, lines of continuity
+  and break become clearer.'
+purpose_en: 'River Village: Fisherman''s Joy (Zhao Mengfu, c. 1302–3) fills an ink and colour on silk place in the China sequence,
+  allowing comparison of composition and materials.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1302–3，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列又多了一件绢本设色：《河畔村庄：渔夫的喜悦》（趙孟頫，c. 1302–3），可与文字题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![河畔村庄：渔夫的喜悦，绢本设色，c. 1302–3](https://pre19century.chenhua.net/paintings/1290s/river-village-fisherman-s-joy-1298-f00aa686.jpg)

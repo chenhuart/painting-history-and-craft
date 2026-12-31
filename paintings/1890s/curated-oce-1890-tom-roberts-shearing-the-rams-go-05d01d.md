@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Tom Roberts - Shearing the rams - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 画面是一间光线昏暗的剪毛棚：几名剪毛工弯身操作，羊毛从绵羊身上剥落，地板堆满蓬松毛团，一只牧羊犬守在栏杆旁。罗伯茨以清晰的人物动作和阳光斜射的尘土描绘澳大利亚牧业劳动，把普通的棚屋变成民族劳动的纪念性场景。
-description_en: Inside a dim shearing shed, workers bend over sheep as fleeces fall onto the board and a sheepdog
-  watches at the rails; Tom Roberts turns ordinary pastoral labour into a monumental image of Australian rural industry
-  through bright slanted light and concentrated gesture.
+description_en: Inside a dim shearing shed, workers bend over sheep as fleeces fall onto the board and a sheepdog watches
+  at the rails; Tom Roberts turns ordinary pastoral labour into a monumental image of Australian rural industry through bright
+  slanted light and concentrated gesture.
 note: '画面是一间光线昏暗的剪毛棚：几名剪毛工弯身操作，羊毛从绵羊身上剥落，地板堆满蓬松毛团，一只牧羊犬守在栏杆旁。罗伯茨以清晰的人物动作和阳光斜射的尘土描绘澳大利亚牧业劳动，把普通的棚屋变成民族劳动的纪念性场景。
 
 
@@ -81,8 +81,8 @@ note: '画面是一间光线昏暗的剪毛棚：几名剪毛工弯身操作，�
 purpose_zh: 补入大洋洲的布面油画样本，用于完成区域配额并扩展该地区在1890年前后图像脉络中的覆盖。
 purpose_en: Adds a painting sample from Oceania to complete the regional quota and broaden coverage around 1890.
 why_here_zh: 此作是大洋洲绘画史中少数进入教科书的劳动题材作品，补入后可与法国现实主义、美国乡村绘画及拉美历史画比较，展示澳大利亚如何用油画建立民族叙事。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: It brings a canonical settler-colonial labour painting from Oceania into the global narrative, useful
-  for comparing French Realism, American rural painting and Latin American history painting.
+why_here_en: It brings a canonical settler-colonial labour painting from Oceania into the global narrative, useful for comparing
+  French Realism, American rural painting and Latin American history painting.
 story_routes:
 - landscape-empire-survey
 - revolution-industry-city
@@ -125,15 +125,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: lQEDjT-_MXaMJQ at Google Cultural Institute  maximum zoom level
-  description: Inside a dim shearing shed, workers bend over sheep as fleeces fall onto the board and a sheepdog
-    watches at the rails; Tom Roberts turns ordinary pastoral labour into a monumental image of Australian rural
-    industry through bright slanted light and concentrated gesture.
+  description: Inside a dim shearing shed, workers bend over sheep as fleeces fall onto the board and a sheepdog watches at
+    the rails; Tom Roberts turns ordinary pastoral labour into a monumental image of Australian rural industry through bright
+    slanted light and concentrated gesture.
   date_original: '1890'
   source_ref: File:Tom Roberts - Shearing the rams - Google Art Project.jpg
   file_or_record: File:Tom Roberts - Shearing the rams - Google Art Project.jpg
 evidence:
-  claim: 'Shearing the Rams by Tom Roberts (1890), Tom Roberts; Source collection (see Wikimedia Commons file page);
-    source: Wikimedia Commons file page and license metadata.'
+  claim: 'Shearing the Rams by Tom Roberts (1890), Tom Roberts; Source collection (see Wikimedia Commons file page); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Tom Roberts - Shearing the rams - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg
@@ -149,6 +149,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1890date QS:P571,+1890-00-00T00:00:00Z/9），记录年份 1890 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

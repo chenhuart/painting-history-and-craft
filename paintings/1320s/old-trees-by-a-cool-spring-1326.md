@@ -79,15 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《清泉乔木图》，1326 年。李士行（中国，1283–1328）。
-description_en: 'An ink on silk from 1326: an ancient tree standing alone by a clear spring. The source notes record it as
-  "Clear Spring Trees" by Li Shixing (1283–1328) - a painter famous for his landscapes in the early Yuan Dynasty and close
-  to Zhao Mengfu. The work is now in the Cleveland Museum of Art. It was acquired through the J. H. Wade Fund. The center
-  of the painting is 165.7 × 108.6 cm, and the height with the axis head is 280.5 × 117.5 cm. It is open to the public as
-  CC0.
-
-  Both clear springs and trees are traditional personified themes: the spring means "source of confusion", and the wood means
-  "tre'
+description_zh: 《清泉旁的古树》（李士行，1326）是一件中国绢本水墨作品，题材为山水。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The China work Old Trees by a Cool Spring (Li Shixing, 1326) is made in ink on silk. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the ink on silk.
 note: '一幅 1326 年的绢本水墨：清泉之畔古树独立。源注著录为《清泉乔木图》，作者李士行（1283–1328）——元代前期以山水名世、与赵孟頫过从密切的画家——作品现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，画心
   165.7×108.6 厘米，连同轴头通高 280.5×117.5 厘米，以 CC0 开放。
 
@@ -149,19 +143,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《清泉旁的古树》（李士行，1326）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Old Trees by a Cool Spring (Li Shixing, 1326) adds a hanging scroll; ink on silk sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on silk sample to the 中国 sequence, dated 1326, for comparison with related works across
-  periods.
+why_here_zh: 《清泉旁的古树》（李士行，1326）之所以在中国序列里，是因为它把山水题材做成了绢本水墨的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure Old Trees by a Cool Spring (Li Shixing, 1326) its place in the China sequence: its ink on
+  silk medium and its comparability on the mountains and water theme; set with works from elsewhere, painting traditions can
+  be seen in flux.'
+purpose_en: Adds Li Shixing's Old Trees by a Cool Spring (1326) to the China sequence as a further ink on silk sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1326，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的绢本水墨：《清泉旁的古树》（李士行，1326），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![清泉旁的古树，绢本水墨，1326](https://pre19century.chenhua.net/paintings/1320s/old-trees-by-a-cool-spring-1326-aa45a4dc.jpg)

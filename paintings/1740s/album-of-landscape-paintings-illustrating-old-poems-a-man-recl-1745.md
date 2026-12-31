@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《山水画册：古诗意境》：倚坐观景图，1745年。华岩（中国，1682–约1765）。
-description_en: 'A 1745 Chinese album with colors on paper: "Anti-Antique Poetic Album: Leaning on a Rock and Viewing a Spring",
-  each opening is 11.2 x 13.1 cm, and the album together is 15.4 x 18.5 cm. Source: Hua Yan (Chinese, 1682–ca. 1765), Seated
-  Viewing Picture from "Landscape Painting Album: Artistic Conception of Ancient Poetry"; acquired by the Cleveland Museum
-  of Art through the Perkins Memorial Fund, open to CC0.
-
-  Leaning on a rock and observing a spring is a common scene in literati albums: a scholar is leaning on a stone, listening
-  to the spring and looking at the water. The painting depicts the cl'
+description_zh: 《仿古诗意册页：倚石观泉图》（華喦，1745）为中国的纸本设色作品，题材属文字，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: A Man Reclining and Enjoying the View (Hua Yan, 1745)
+  sits under all things: China, ink and colour on paper, text theme. It can be set against works on the text theme from other
+  periods to see how a different ink and colour on paper treats the same subject.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意册页：倚石观泉图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《山水画册：古诗意境》之倚坐观景图；克利夫兰艺术博物馆以
   Perkins 纪念基金入藏，CC0 开放。
 
@@ -152,19 +148,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意册页：倚石观泉图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: A Man Reclining a (Hua Yan, 1745) adds a album leaf, ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a album leaf, ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 在中国序列里，《仿古诗意册页：倚石观泉图》（華喦，1745）是纸本设色与文字题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Placed in the China sequence, Album of Landscape Paintings Illustrating Old Poems: A Man Reclining and Enjoying
+  the View (Hua Yan, 1745) adds an ink and colour on paper sample and a reference point for the text theme; read with works
+  from the same region and beyond, the thread becomes fuller.'
+purpose_en: 'Album of Landscape Paintings Illustrating Old Poems: A Man Reclining and Enjoying the View (Hua Yan, 1745) fills
+  an ink and colour on paper place in the China sequence, allowing comparison of composition and materials.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《仿古诗意册页：倚石观泉图》（華喦，1745）是中国序列新收的纸本设色样本，可与万物主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意册页：倚石观泉图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-a-man-recl-1745-d2f249d6.jpg)

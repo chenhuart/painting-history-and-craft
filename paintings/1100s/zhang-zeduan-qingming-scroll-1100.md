@@ -94,17 +94,13 @@ note: '一幅约作于十一世纪末至十二世纪中叶（约1085–1145）�
 
 
   看这卷画，建议从虹桥看起：船桅与桥面形成的「交通阻塞」是全卷最戏剧的一幕；再看城门段的驴队与酒旗，市声的细节比情节更耐看。'
-description_zh: 本页是一件收录于中国图像序列的绢本设色文献《清明上河图》，作者或署名为张择端，年代著录为约1085–1145。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '"Along the River During the Qingming Festival" is a long scroll with colors on silk painted between the end
-  of the 11th century and the middle of the 12th century (approximately 1085-1145). It is 24.8 centimeters high and 528.7
-  centimeters long - nearly six meters long. It is the pinnacle of Chinese genre paintings. The record is signed by Zhang
-  Zeduan, and the history of painting in the Northern Song Dynasty records that he "especially worked on Zhouche, Shiqiao
-  and Guojing, forming a family of his own". Now in the collection of the Palace Museum, Beijing, public domain.
-
-  The whole volume can'
-why_here_zh: 《清明上河图》（张择端，约1085–1145）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Along the River During the Qingming Festival (张择端, 约1085–1145) adds a 绢本设色 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 《清明上河图》（张择端，约1085–1145）为中国的绢本设色作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Along the River During the Qingming Festival (the maker, 约1085–1145) is an ink and colour on silk work from
+  China on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 中国序列用《清明上河图》（张择端，约1085–1145）来代表绢本设色在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Along the River During the Qingming Festival (the maker, 约1085–1145) joins the China sequence because it pairs
+  ink and colour on silk with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 绢本设色 sample to the 中国 sequence, dated 约1085–1145, for comparison with related works across periods.
+purpose_en: Along the River During the Qingming Festival (the maker, 约1085–1145) joins the China sequence as an ink and colour
+  on silk point of reference on the streets theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1085–1145，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国绢本设色在这一时期的样子，可以把《清明上河图》（张择端，约1085–1145）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《清明上河图》](https://pre19century.chenhua.net/paintings/1100s/zhang-zeduan-qingming-scroll-1100-9c843a38.jpg)

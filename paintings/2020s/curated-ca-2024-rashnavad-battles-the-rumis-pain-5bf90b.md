@@ -70,21 +70,24 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great
   Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circa 1335.jpg；Public domain；数字复制件。
-description_zh: 约2024年前后，Circa 1335 artist, Tabriz以细密画完成了《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated
-  folio from the Gre》，这件作品被归入中亚的中亚传统绘画序列，题材为战火。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-description_en: 'Created around 2024 by Circa 1335 artist, Tabriz, Rashnavad Battles the Rumis (painting, verso; text, recto),
-  illustrated folio from the Gre belongs to the visual tradition of Central Asia and is rendered in Miniature painting. It
-  can be read as a selected themes image within Traditional painting of Central Asia and the Irano-Central A: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-note: 约2024年前后，Circa 1335 artist, Tabriz以细密画完成了《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio
-  from the Gre》，这件作品被归入中亚的中亚传统绘画序列，题材为战火。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
-purpose_zh: 为中亚序列补充一件细密画样本，扩展该地区在2024年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Miniature painting sample to the Central Asia sequence, broadening the region's visual record around 2024
-  and supporting comparison with related works.
-why_here_zh: 《Rashnavad Battles the Rumis (painting, verso; text, recto), 》（Circa 1335 artist, Tabriz，约2024年）纳入中亚图像序列，作为细密画与战火题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Central Asia sequence, Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio fr
-  (Circa 1335 artist, Tabriz, 2024) serves as a Miniature painting example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_zh: 《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama
+  (Book of Kings), Shahnama, Tabriz, circ》（Circa 1335 artist, Tabriz，2024）是中亚的一件细密画作品，题材属战火，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理细密画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the human world comes the miniature work Rashnavad Battles the Rumis (painting, verso; text, recto),
+  illustrated folio from the Great Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circ (Circa 1335 artist, Tabriz, 2024)
+  from Central Asia, on the war theme. Watch how the eye is led, how light and dark are spread, and how the surface of the
+  material reads.
+note: 《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama (Book
+  of Kings), Shahnama, Tabriz, circ》（Circa 1335 artist, Tabriz，2024）是中亚的一件细密画作品，题材属战火，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理细密画的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 2024的中亚细密画参照：《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid
+  Shahnama (Book of Kings), Shahnama, Tabriz, circ》，可与相邻时段的作品并置阅读。
+purpose_en: Adds Circa 1335 artist, Tabriz's Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio
+  from the Great Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circ (2024) to the Central Asia sequence as a further
+  miniature sample to read alongside related works.
+why_here_zh: 选入《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama
+  (Book of Kings), Shahnama, Tabriz, circ》，是为了给中亚序列的战火题材补一件细密画（Circa 1335 artist, Tabriz，2024）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama
+  (Book of Kings), Shahnama, Tabriz, circ (Circa 1335 artist, Tabriz, 2024) joins the Central Asia sequence because it pairs
+  miniature with the war theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - war-disaster-witness
 - pilgrimage-trade-colonization
@@ -165,26 +168,31 @@ commons_verification:
     (Book of Kings), Shahnama, Tabriz, circa 1335
   description: Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama
     (Book of Kings), Shahnama, Tabriz, circa 1335
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 2024-11-23 一致。
 ---
 
 ## 中文
 
 ![《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circ》](https://paint21c.chenhua.net/paintings/2020s/curated-ca-2024-rashnavad-battles-the-rumis-pain-5bf90b-9d4f8006.jpg)
 
-约2024年前后，Circa 1335 artist, Tabriz以细密画完成了《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Gre》，这件作品被归入中亚的中亚传统绘画序列，题材为战火。观看时可先辨认画面中最吸引视线的主体，再看它如何与周围空间形成关系，最后回到来源页核对作品信息与许可说明。
+《Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circ》（Circa 1335 artist, Tabriz，2024）是中亚的一件细密画作品，题材属战火，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理细密画的表面与层次；题名、作者与年代均依来源页著录。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。细密画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的细密画样本，用于扩展该地区在2024年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circ](https://paint21c.chenhua.net/paintings/2020s/curated-ca-2024-rashnavad-battles-the-rumis-pain-5bf90b-9d4f8006.jpg)
 
-Created around 2024 by Circa 1335 artist, Tabriz, Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Gre belongs to the visual tradition of Central Asia and is rendered in Miniature painting. It can be read as a selected themes image within Traditional painting of Central Asia and the Irano-Central A: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Under the human world comes the miniature work Rashnavad Battles the Rumis (painting, verso; text, recto), illustrated folio from the Great Ilkhanid Shahnama (Book of Kings), Shahnama, Tabriz, circ (Circa 1335 artist, Tabriz, 2024) from Central Asia, on the war theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 
 The visual history of Central Asia and the Irano-Central Asian sphere spans many media, languages and political communities. Miniature painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 中亚 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

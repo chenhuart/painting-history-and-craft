@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画中描绘了西藏佛教萨迦派的创始人和著名大师，他们是传承其知识的传承上师的一部分。
-description_en: 'A tempera thangka from circa 1450: Four Masters Seated - Source Note depicts the founders and famous masters
-  of the Sakya school of Tibetan Buddhism, part of the lineage of masters who passed down their knowledge. Overall 57.7 ×
-  52 cm, unknown author (original site not listed), now in the collection of the Cleveland Museum of Art, acquired through
-  the J. H. Wade Fund, open under CC0.
-
-  The Sakya Sect is an important lineage of Tibetan Buddhism. Its "Tao-Fruit" teachings and guru correspondence constitute
-  the core function of thangka images: the guru image is the object of visualization and praye'
+description_zh: 《四位大师就座》（佚名，c. 1450）是跨地域的一件蛋彩作品，题材属馆藏，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋彩的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Four seated Masters (作者不详（源站未著录）, c. 1450) is a tempera work from a transregional context, belonging to the
+  museum collections theme under all things. Look first at how the subject is arranged and how the surface of the tempera
+  is handled; title, maker and date follow the source record.
 note: '一幅约 1450 年的蛋彩唐卡：四位大师就座——源注著录，画中描绘西藏佛教萨迦派的创始人与著名大师，他们是传承其知识的传承上师的一部分。整体 57.7×52 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade
   Fund 购藏入馆，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《四位大师就座》（作者不详（源站未著录），c. 1450）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Four seated Masters (作者不详（源站未著录）, c. 1450) adds a Gum tempera and gold on cotton sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and gold on cotton sample to the 跨地域 sequence, dated c. 1450, for comparison with related works
-  across periods.
+why_here_zh: 佚名的《四位大师就座》（c. 1450）出现在跨地域序列，凭的是蛋彩的质地与馆藏的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the transregional sequence, Four seated Masters (作者不详（源站未著录）, c. 1450) serves as an example of tempera and
+  museum collections imagery; set against works from the same region and elsewhere, it shows how painting conventions carried
+  on and changed over time.
+purpose_en: 'A tempera entry for the transregional sequence: Four seated Masters (作者不详（源站未著录）, c. 1450), set beside works
+  of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1450，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域馆藏线索里加入《四位大师就座》（佚名，c. 1450），作为蛋彩的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![四位大师就座，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/four-seated-masters-1445-d6a135ee.jpg)

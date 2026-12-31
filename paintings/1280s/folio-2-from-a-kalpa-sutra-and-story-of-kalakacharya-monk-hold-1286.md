@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 该文本描述了摩诃毗罗从天上降临到婆罗门女子提婆南陀的子宫中。
-description_en: 'A palm leaf manuscript written in 1287: Page 2 of the Kalpa Sutra and the Story of Kalakacha - a monk holding
-  flowers on the front and text on the back. The overall size is 5.3 x 17.1 cm, a slender banner in the shape of a bay leaf.
-  Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation,
-  and available under CC0.
-
-  The source description gives the content of the text: This text describes the descent of Mahavira (Mahavira) from the sky
-  into the womb of the Brahmin woman Devananda - this is the standard plot of the Jain Lord''s en'
+description_zh: 《第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面）》（佚名，1287）出自佚名之手，南亚，蛋彩。它属于文字题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso) (作者不详（源站未著录）,
+  1287) comes from South Asia and is made in tempera. It belongs to the text theme under all things; read with other entries
+  for differences in composition, light and material.'
 note: '一叶作于1287年的棕榈叶手稿：《劫经》与《迦拉迦查的故事》第2页——正面为手持鲜花的僧侣，背面为文字。整体5.3×17.1厘米，贝叶形制的细长条幅。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以
   CC0 开放。
 
@@ -140,19 +136,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面）》（作者不详（源站未著录），1287）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a  (作者不详（源站未著录）, 1287) adds a gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1287, for comparison with related works
-  across periods.
+why_here_zh: 《第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面）》（佚名，1287）被收进南亚序列，看重的是它的蛋彩质地与文字题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso) (作者不详（源站未著录）,
+  1287) is in the South Asia sequence because it turns the text theme into a tempera image; read with other entries, differences
+  of period and medium come to the fore.'
+purpose_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso) (作者不详（源站未著录）,
+  1287) is added to the South Asia sequence for its tempera treatment of the text theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1287，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋彩例证，《第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面）》（1287）可与本序列万物主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面），蛋彩，1287](https://pre19century.chenhua.net/paintings/1280s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-monk-hold-1286-d03ba399.jpg)

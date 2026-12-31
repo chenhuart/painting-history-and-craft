@@ -56,15 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 达·芬奇约 1483–1486 年的油画，199 × 122 厘米，卢浮宫藏。圣母、圣婴、施洗约翰和天使坐在岩洞里，背景是蓝灰色的山与水面；四个人物被安排成一个三角形。
-description_en: 'The cave is dark and the figures are bright. Leonardo da Vinci arranged four people in a triangle, pointing
-  their gestures at each other; the landscape in the background is larger and quieter than the people.
-
-  An oil painting on wood, circa 1483–1486, later converted to canvas: the Virgin, the Holy Child, John the Baptist and angels
-  sit around in a cave, with blue-gray rocks and water in the background. The four people are arranged in a stable triangle.
-  Signed Leonardo da Vinci, 199 × 122 cm, now in the Louvre, Paris, in the public domain.
-
-  The source note describes the skeleton of the painting:'
+description_zh: 《岩间圣母》（卢浮宫本）（列奥纳多·达·芬奇，约1483–1486）——欧洲的油画（木板，后转布），信仰题材，列在信仰主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: An oil on panel, transferred to canvas work from Europe, The Virgin of the Rocks (Louvre) (Leonardo da Vinci,
+  约1483–1486) presents the faith theme under faith. Find where the eye settles first, then see how the oil on panel, transferred
+  to canvas surface changes the pace of looking.
 evidence:
   claim: 约 1483–86，The Virgin of the Rocks，列奥纳多·达·芬奇，卢浮宫；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -110,11 +105,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《岩间圣母》（卢浮宫本）》（列奥纳多·达·芬奇，约1483–1486）为欧洲序列提供一件油画（木板，后转布）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Virgin of the Rocks (Louvre) (Leonardo da Vinci, 约1483–1486) adds a Oil on panel, transferred to c sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel, transferred to canvas sample to the 欧洲 sequence, dated 约1483–1486, for comparison with related
-  works across periods.
+why_here_zh: 《岩间圣母》（卢浮宫本）（列奥纳多·达·芬奇，约1483–1486）在欧洲序列中的位置由两点决定：油画（木板，后转布）的媒材身份，以及信仰题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: In the Europe sequence, The Virgin of the Rocks (Louvre) (Leonardo da Vinci, 约1483–1486) serves as an example
+  of oil on panel, transferred to canvas and faith imagery; set against works from the same region and elsewhere, it shows
+  how painting conventions carried on and changed over time.
+purpose_en: Brings The Virgin of the Rocks (Louvre) (Leonardo da Vinci, 约1483–1486) into the Europe sequence as an oil on
+  panel, transferred to canvas reference point for the faith theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +122,12 @@ image_bytes: 406838
 image_original_sha256: bcf358ac74c7aa31f4d1dc868ee552e36cb7351fdcc7518fca1cefcb581386ef
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板，后转布）样本，年代著录为约1483–1486，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件油画（木板，后转布）样本：《岩间圣母》（卢浮宫本），约1483–1486，可与同地区及跨时段的信仰题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 岩洞是暗的，人物是亮的。达·芬奇把四个人排成一个三角形，让手势互相指向；背景的山水比人更大，也更安静。

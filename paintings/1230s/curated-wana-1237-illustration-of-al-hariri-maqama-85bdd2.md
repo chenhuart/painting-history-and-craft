@@ -58,17 +58,15 @@ image_processing: long-edge-1600-q82
 image_alt_zh: 哈里里〈玛卡梅〉插图（叶海亚·伊本·马哈茂德·瓦西提（传），1237年）
 image_alt_en: Illustration from al-Hariri's Maqamat (Yahya ibn Mahmud al-Wasiti (attributed), 1237)
 image_credit: 维基共享资源，Public domain；原作：叶海亚·伊本·马哈茂德·瓦西提（传）；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: Yahya ibn Mahmud al-Wasiti (attributed); file page checked
-  2026-12-29'
+image_credit_en: 'Wikimedia Commons, Public domain; maker: Yahya ibn Mahmud al-Wasiti (attributed); file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Illustration of al-Hariri Maqamat spinning wheel.jpg；Public domain；数字复制件。
 description_zh: 13世纪阿拉伯语《哈里里玛卡梅》写本中的细密画插图，以清晰轮廓、平涂色彩和紧凑构图描绘商人、法官、旅人与市井场景。人物围绕船只、骆驼或庭院展开，画面把文学故事中的机智对答与都市生活转化为可视的舞台。
-description_en: The 13th-century illustrated Maqamat al-Hariri uses crisp contours, flat colour and compact staging
-  to picture merchants, judges, travellers and urban encounters, turning the literary debates of the maqama into
-  a vivid visual stage.
+description_en: The 13th-century illustrated Maqamat al-Hariri uses crisp contours, flat colour and compact staging to picture
+  merchants, judges, travellers and urban encounters, turning the literary debates of the maqama into a vivid visual stage.
 note: '13世纪阿拉伯语《哈里里玛卡梅》写本中的细密画插图，以清晰轮廓、平涂色彩和紧凑构图描绘商人、法官、旅人与市井场景。人物围绕船只、骆驼或庭院展开，画面把文学故事中的机智对答与都市生活转化为可视的舞台。
 
 
@@ -80,11 +78,11 @@ note: '13世纪阿拉伯语《哈里里玛卡梅》写本中的细密画插图�
 
   本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1237年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入西亚·北非的细密画样本，用于完成区域配额并扩展该地区在1237年前后图像脉络中的覆盖。
-purpose_en: Adds a miniature painting sample from West Asia and North Africa to complete the regional quota and
-  broaden coverage around 1237.
+purpose_en: Adds a miniature painting sample from West Asia and North Africa to complete the regional quota and broaden coverage
+  around 1237.
 why_here_zh: 这是阿拉伯细密画与手抄本叙事的核心作品，补入后可与伊尔汗《沙赫纳梅》、奥斯曼细密画比较，纠正把伊斯兰绘画只理解为几何装饰的刻板印象。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: It is a key witness to Arabic miniature painting and manuscript narrative, useful for comparison with
-  Ilkhanid and Ottoman painting and against reducing Islamic art to geometric ornament.
+why_here_en: It is a key witness to Arabic miniature painting and manuscript narrative, useful for comparison with Ilkhanid
+  and Ottoman painting and against reducing Islamic art to geometric ornament.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -128,15 +126,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Wikimedia Commons
-  description: The 13th-century illustrated Maqamat al-Hariri uses crisp contours, flat colour and compact staging
-    to picture merchants, judges, travellers and urban encounters, turning the literary debates of the maqama into
-    a vivid visual stage.
+  description: The 13th-century illustrated Maqamat al-Hariri uses crisp contours, flat colour and compact staging to picture
+    merchants, judges, travellers and urban encounters, turning the literary debates of the maqama into a vivid visual stage.
   date_original: '1237'
   source_ref: File:Illustration of al-Hariri Maqamat spinning wheel.jpg
   file_or_record: File:Illustration of al-Hariri Maqamat spinning wheel.jpg
 evidence:
-  claim: 'Illustration from al-Hariri''s Maqamat (1237), Yahya ibn Mahmud al-Wasiti (attributed); Source collection
-    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Illustration from al-Hariri''s Maqamat (1237), Yahya ibn Mahmud al-Wasiti (attributed); Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Illustration of al-Hariri Maqamat spinning wheel.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Illustration_of_al-Hariri_Maqamat_spinning_wheel.jpg
@@ -152,6 +149,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1237 属估计/占位，待核。
 ---
 
 ## 中文

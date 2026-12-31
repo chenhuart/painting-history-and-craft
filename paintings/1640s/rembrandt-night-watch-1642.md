@@ -94,17 +94,13 @@ note: '一幅巴洛克中期的巨幅油画：《夜巡》，三七九.五×四�
 
 
   看这幅画先退远再走近：远看找光的节拍，近看找面孔。团体肖像的常规是人人有脸，《夜巡》偏不——先接受它不是一份名单，再决定要不要找齐每个人。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《夜巡》，作者或署名为伦勃朗，年代著录为1642。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large oil painting from the mid-Baroque period: "The Night Watch", 379.5 x 453.5 cm, is a group portrait
-  commissioned by the Shooters'' Guild of Amsterdam and is Rembrandt''s most famous commission in 1642. Now in the Rijksmuseum,
-  Amsterdam, it is in the public domain.
-
-  Conventionally, the picture should paint each investor with a clearly identifiable image, but Rembrandt''s treatment breaks
-  the rules: Captain Kirk and the deputy captain set off with the people, and the whole team changed from a static sitting
-  to a dynamic assembly. The light pushed the characters out of the darkness and was rea'
-why_here_zh: 《夜巡》（伦勃朗，1642）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Night Watch (伦勃朗, 1642) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 欧洲的面孔题材作品《夜巡》（伦勃朗，1642）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: The Night Watch (the maker, 1642) is an oil painting work from Europe, belonging to the faces theme under
+  the human world. Look first at how the subject is arranged and how the surface of the oil painting is handled; title, maker
+  and date follow the source record.
+why_here_zh: 《夜巡》（伦勃朗，1642）在欧洲序列中的位置由两点决定：油画的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure The Night Watch (the maker, 1642) its place in the Europe sequence: its oil painting medium
+  and its comparability on the faces theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1642, for comparison with related works across periods.
+purpose_en: The Night Watch (the maker, 1642) enters the Europe sequence as an oil painting specimen for comparison across
+  periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1642，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《夜巡》（伦勃朗，1642）放进欧洲绘画的面孔线索，与同序列的油画作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《夜巡》](https://pre19century.chenhua.net/paintings/1640s/rembrandt-night-watch-1642-22e6717c.jpg)

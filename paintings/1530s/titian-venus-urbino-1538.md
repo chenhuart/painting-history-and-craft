@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 提香 1538 年的油画，119 × 165 厘米，乌菲齐美术馆藏。女人躺在床榻上，手放在腿间，直视画外；脚边一只小狗，背景是女仆在箱子里找衣服。
-description_en: 'She watches you, the dog sleeping, the maid looking for clothes. Titian put the mythical Venus into the bedroom:
-  nudity is no longer distant, but right in front of you, with a dog and an afternoon of housework.
-
-  An oil painting from 1538: Venus of Urbino. Center 119 x 165 cm, signed Titian, now in the Uffizi Gallery, Florence, public
-  domain.
-
-  Yuan Zhu recorded the scene: a woman lying on a bed, her hands between her legs, looking straight out of the painting; a
-  puppy at her feet, and a maid looking for clothes in a box in the background. This is a painting commissioned by Titian
-  for the Duke of'
+description_zh: 作为欧洲的一件油画，《乌尔比诺的维纳斯》（提香，1538）把身体题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
+description_en: Venus of Urbino (Titian, 1538) is an oil painting work from Europe on the body theme, set with the human world
+  works of the sequence. Begin with the overall layout, then move to local detail and surface.
 evidence:
   claim: 1538，Venus of Urbino，提香，乌菲齐美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +104,10 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《乌尔比诺的维纳斯》（提香，1538）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Venus of Urbino (Titian, 1538) adds a Oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1538, for comparison with related works across periods.
+why_here_zh: 《乌尔比诺的维纳斯》（提香，1538）被收进欧洲序列，看重的是它的油画质地与身体题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Titian's Venus of Urbino (1538) appears in the Europe sequence for the texture of its oil painting and its handling
+  of the body theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Adds Venus of Urbino (Titian, 1538) to the Europe sequence as an oil painting sample for comparison across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +119,12 @@ image_bytes: 308338
 image_original_sha256: 94ce6a53542618df1284fdf83d3c0de5bfe76c32bd2b3b889e3ba75bc5c3cb5e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1538，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《乌尔比诺的维纳斯》（1538）可与本序列人间主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 她看着你，狗睡着，女仆在找衣服。提香把神话里的维纳斯放进了卧室：裸体不再遥远，而是就在你面前，带着一只狗和一个家务的下午。

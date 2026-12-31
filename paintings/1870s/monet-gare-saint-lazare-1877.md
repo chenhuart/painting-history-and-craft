@@ -56,14 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫奈 1877 年的油画，60.3 × 80.2 厘米，芝加哥艺术博物馆藏。玻璃顶棚下的站台，蒸汽从机车侧面喷出，把人和铁架一起吞掉一半；蓝灰的烟里露出几块橙黄的光。
-description_en: 'Steam is stronger than people. Monet painted the station as a house of glass and iron, with artificial clouds
-  falling inside; the white smoke of the locomotive, the reflection of the roof, and the blue-grey of the platform are three
-  temperatures of the same thing.
-
-  An 1877 oil painting: "Normandy Train Arrival, Gare Saint-Lazare". Source station description: On the platform under the
-  glass roof, steam spurted out from the side of the locomotive, swallowing half of the people and iron frame together; a
-  few patches of orange light emerged from the blue-gray smoke. The record is signed by Claude M'
+description_zh: 《诺曼底列车进站，圣拉扎尔车站》由克劳德·莫奈作于1877，欧洲，油画，街巷题材。它被放进世事主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Claude Monet's Arrival of the Normandy Train, Gare Saint-Lazare (1877) renders the streets theme in oil painting,
+  within the human affairs line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
 evidence:
   claim: 1877，Arrival of the Normandy Train, Gare Saint-Lazare，克劳德·莫奈，芝加哥艺术博物馆；馆藏 API 与共享资源文件页核对。
   basis: 馆藏 API（题名、年代、尺寸、馆藏号）与共享资源文件页（许可、图像）
@@ -110,10 +106,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《诺曼底列车进站，圣拉扎尔车站》（克劳德·莫奈，1877）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Arrival of the Normandy Train, Gare Saint-Lazare (Claude Monet, 1877) adds a Oil on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+why_here_zh: 克劳德·莫奈的《诺曼底列车进站，圣拉扎尔车站》（1877）出现在欧洲序列，凭的是油画的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Europe sequence, Arrival of the Normandy Train, Gare Saint-Lazare (Claude Monet, 1877) is used as an oil
+  painting sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in painting tradition visible.
+purpose_en: Adds Arrival of the Normandy Train, Gare Saint-Lazare (Claude Monet, 1877) to the Europe sequence as an oil painting
+  sample for comparison across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -125,10 +123,12 @@ image_bytes: 335705
 image_original_sha256: 7a41da8101d0f7ff38b97df5d4d237db1fe8c3abec2e7be8e0c896cc100f1f77
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画在这一时期的样子，可以把《诺曼底列车进站，圣拉扎尔车站》（克劳德·莫奈，1877）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 蒸汽比人更结实。莫奈把车站画成一间玻璃和铁的房子，里面下着人造的云；机车的白烟、屋顶的反光、站台的蓝灰，是同一件事的三个温度。

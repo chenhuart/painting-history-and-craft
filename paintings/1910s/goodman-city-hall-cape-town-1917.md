@@ -63,12 +63,11 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Robert Gwelo Goodman - City Hall, Cape Town 1917 - Google Art Project.jpg；Public
-  domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Robert Gwelo Goodman - City Hall, Cape Town 1917 - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 古德曼1917年绘制的开普敦市政厅：爱德华巴洛克风格的钟楼与穹顶位于画面上方，浅色石材立面在阳光下明亮，前景是大阅兵场（Grand Parade）开阔的广场与活动人群。画家以清晰建筑轮廓和松动色块处理广场与街道，把市政地标放进城市公共生活之中。
-description_en: Goodman's 1917 view of Cape Town City Hall sets its Edwardian Baroque clock tower and dome above
-  a pale stone façade, with the open Grand Parade and its passing figures in the foreground; architectural outline
-  and loose blocks of colour place the civic landmark within public life.
+description_en: Goodman's 1917 view of Cape Town City Hall sets its Edwardian Baroque clock tower and dome above a pale stone
+  façade, with the open Grand Parade and its passing figures in the foreground; architectural outline and loose blocks of
+  colour place the civic landmark within public life.
 note: '古德曼1917年绘制的开普敦市政厅：爱德华巴洛克风格的钟楼与穹顶位于画面上方，浅色石材立面在阳光下明亮，前景是大阅兵场（Grand Parade）开阔的广场与活动人群。画家以清晰建筑轮廓和松动色块处理广场与街道，把市政地标放进城市公共生活之中。
 
 
@@ -80,12 +79,10 @@ note: '古德曼1917年绘制的开普敦市政厅：爱德华巴洛克风格的
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入开普敦市政厅与公共广场的城市建筑样本，补足南非绘画中的公共空间维度。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入开普敦市政厅与公共广场的城市建筑样本，补足南非绘画中的公共空间维度。
-purpose_en: Adds a Cape Town City Hall and Grand Parade view, expanding the public-space dimension of South African
-  painting.
+purpose_en: Adds a Cape Town City Hall and Grand Parade view, expanding the public-space dimension of South African painting.
 why_here_zh: 站内已有桌湾、街区和山景，但缺少市政地标与广场公共生活的画面；此作把市政厅建筑、广场和人群放在同一构图，可与清真寺街景对照，呈现同一座殖民城市里不同的公共空间。
-why_here_en: The archive had harbour, quarter and mountain views but lacked a civic landmark with its public square;
-  this painting puts City Hall, the Grand Parade and people into one composition, complementing the Malay Quarter
-  street view.
+why_here_en: The archive had harbour, quarter and mountain views but lacked a civic landmark with its public square; this
+  painting puts City Hall, the Grand Parade and people into one composition, complementing the Malay Quarter street view.
 story_routes:
 - city-architecture
 - landscape-empire-survey
@@ -128,15 +125,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: eQH3nWGIVRdJzw at Google Cultural Institute  maximum zoom level
-  description: Goodman's 1917 view of Cape Town City Hall sets its Edwardian Baroque clock tower and dome above
-    a pale stone façade, with the open Grand Parade and its passing figures in the foreground; architectural outline
-    and loose blocks of colour place the civic landmark within public life.
+  description: Goodman's 1917 view of Cape Town City Hall sets its Edwardian Baroque clock tower and dome above a pale stone
+    façade, with the open Grand Parade and its passing figures in the foreground; architectural outline and loose blocks of
+    colour place the civic landmark within public life.
   date_original: '1917'
   source_ref: File:Robert Gwelo Goodman - City Hall, Cape Town 1917 - Google Art Project.jpg
   file_or_record: File:Robert Gwelo Goodman - City Hall, Cape Town 1917 - Google Art Project.jpg
 evidence:
-  claim: 'City Hall, Cape Town, 1917 (1917), Robert Gwelo Goodman; Iziko South African National Gallery, Cape Town;
-    source: Wikimedia Commons file page and license metadata.'
+  claim: 'City Hall, Cape Town, 1917 (1917), Robert Gwelo Goodman; Iziko South African National Gallery, Cape Town; source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Robert Gwelo Goodman - City Hall, Cape Town 1917 - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Robert_Gwelo_Goodman_-_City_Hall,_Cape_Town_1917_-_Google_Art_Project.jpg
@@ -152,6 +149,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1917date QS:P571,+1917-00-00T00:00:00Z/9），记录年份 1917 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

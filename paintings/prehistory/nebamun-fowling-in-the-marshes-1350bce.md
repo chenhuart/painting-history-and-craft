@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 古埃及底比斯内巴蒙墓室壁画残片《沼泽捕禽图》，约前 1350 年。
-description_en: 'This fragment comes from the tomb of Nebamun in Thebes and was painted around 1350 BC. The owner of the tomb,
-  Nebamun, stood on a small boat, holding a curved wooden staff, hunting water birds in the papyrus bushes; there were cats,
-  fish and lotus flowers beside the boat, and the surroundings were filled with images.
-
-  The murals in ancient Egyptian tombs do not pursue instant reality, but present an idealized swamp hunt to the viewer: the
-  bodies of the characters are spliced ​​according to the symbols on the front and side, the sizes are arranged according
-  to their identities, and the animals a'
+description_zh: 西亚·北非的日常题材作品《内巴蒙沼泽捕禽图》（古埃及新王国无名画师（摄影：SpeakingArch），约前 1350）以灰泥壁画完成。读这张图时不妨留意主体的安排、背景的衬托，以及灰泥壁画特有的质感与痕迹。
+description_en: 'The West Asia and North Africa work Fowling in the Marshes (Anonymous New Kingdom Egyptian painter (photo:
+  SpeakingArch), 约前 1350) is made in wall painting on plaster. Note the arrangement of the subject, the setting behind it,
+  and the grain and marks particular to the wall painting on plaster.'
 note: '这幅残片来自底比斯的内巴蒙墓室，约作于公元前 1350 年。墓主人内巴蒙站在小船上，举着弯曲的木杖，在纸莎草丛中捕猎水鸟；船边有猫、鱼与莲花，四周填满图像。
 
 
@@ -100,19 +96,22 @@ related:
 - curated-wana-1130-mummy-portrait-man-with-balteus--22fe2b
 - curated-wana-1130-mummy-portrait-woman-with-antoni-aa839c
 - curated-wana-1163-karim-khan-zand-with-ottoman-amb-006396
-why_here_zh: 《内巴蒙沼泽捕禽图》（古埃及新王国无名画师（摄影：SpeakingArch），约前 1350）为西亚·北非序列提供一件灰泥壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fowling in the Marshes (Anonymous New Kingdom Egyptian pain, 约前 1350) adds a Wall painting on plaster sample
-  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Wall painting on plaster sample to the 西亚·北非 sequence, dated 约前 1350, for comparison with related works
-  across periods.
+why_here_zh: 古埃及新王国无名画师（摄影：SpeakingArch）的《内巴蒙沼泽捕禽图》（约前 1350）出现在西亚·北非序列，凭的是灰泥壁画的质地与日常的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Fowling in the Marshes (Anonymous New Kingdom Egyptian painter (photo: SpeakingArch), 约前 1350)
+  its place in the West Asia and North Africa sequence: its wall painting on plaster medium and its comparability on the daily
+  life theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: 'Adds Fowling in the Marshes (Anonymous New Kingdom Egyptian painter (photo: SpeakingArch), 约前 1350) to the West
+  Asia and North Africa sequence as a wall painting on plaster sample for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件灰泥壁画样本，年代著录为约前 1350，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《内巴蒙沼泽捕禽图》（古埃及新王国无名画师（摄影：SpeakingArch），约前 1350）是西亚·北非序列新收的灰泥壁画样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

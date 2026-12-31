@@ -63,12 +63,12 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Rosa Bonheur - Le marché aux chevaux (The Horse Fair) - 1927-16 - Albright–Knox
-  Art Gallery.tiff；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Rosa Bonheur - Le marché aux chevaux (The Horse Fair) - 1927-16 - Albright–Knox Art Gallery.tiff；Public
+  domain；数字复制件。
 description_zh: 画面描绘巴黎马市上被牵引、展示与交易的一队佩尔什马：马匹肌肉紧绷，鬃毛翻飞，驯马人穿着工作服在尘土与阳光下与马同行。横向长幅构图让观众仿佛随着马群从右向左移动，既写实又带有纪念碑式的节奏。
-description_en: Bonheur depicts Percheron horses being paraded and traded at the Paris horse market, their muscles
-  taut and manes flying as handlers walk beside them; the wide frieze-like canvas makes the viewer move with the
-  herd from right to left.
+description_en: Bonheur depicts Percheron horses being paraded and traded at the Paris horse market, their muscles taut and
+  manes flying as handlers walk beside them; the wide frieze-like canvas makes the viewer move with the herd from right to
+  left.
 note: '画面描绘巴黎马市上被牵引、展示与交易的一队佩尔什马：马匹肌肉紧绷，鬃毛翻飞，驯马人穿着工作服在尘土与阳光下与马同行。横向长幅构图让观众仿佛随着马群从右向左移动，既写实又带有纪念碑式的节奏。
 
 
@@ -82,9 +82,8 @@ note: '画面描绘巴黎马市上被牵引、展示与交易的一队佩尔什�
 purpose_zh: 补入欧洲的布面油画样本，用于完成区域配额并扩展该地区在1853年前后图像脉络中的覆盖。
 purpose_en: Adds a painting sample from Europe to complete the regional quota and broaden coverage around 1853.
 why_here_zh: 此作补入19世纪女性职业画家与动物画传统，让本站的沙龙与现实主义叙事不只围绕法国男性大师；可与库尔贝、巴比松画派及英国动物画比较，理解女性如何进入公共艺术市场。
-why_here_en: It restores a women professional painter and animal painting to the nineteenth-century Salon narrative,
-  enabling comparison with Courbet, Barbizon and British animal painting and showing how women entered the public
-  art market.
+why_here_en: It restores a women professional painter and animal painting to the nineteenth-century Salon narrative, enabling
+  comparison with Courbet, Barbizon and British animal painting and showing how women entered the public art market.
 story_routes:
 - city-streets
 - who-paints-anonymous-women
@@ -127,15 +126,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Buffalo AKG Art Museum
-  description: Bonheur depicts Percheron horses being paraded and traded at the Paris horse market, their muscles
-    taut and manes flying as handlers walk beside them; the wide frieze-like canvas makes the viewer move with the
-    herd from right to left.
+  description: Bonheur depicts Percheron horses being paraded and traded at the Paris horse market, their muscles taut and
+    manes flying as handlers walk beside them; the wide frieze-like canvas makes the viewer move with the herd from right
+    to left.
   date_original: 1852–1855
   source_ref: File:Rosa Bonheur - Le marché aux chevaux (The Horse Fair) - 1927-16 - Albright–Knox Art Gallery.tiff
   file_or_record: File:Rosa Bonheur - Le marché aux chevaux (The Horse Fair) - 1927-16 - Albright–Knox Art Gallery.tiff
 evidence:
-  claim: 'The Horse Fair by Rosa Bonheur (1852–1855), Rosa Bonheur; Source collection (see Wikimedia Commons file
-    page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'The Horse Fair by Rosa Bonheur (1852–1855), Rosa Bonheur; Source collection (see Wikimedia Commons file page); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Rosa Bonheur - Le marché aux chevaux (The Horse Fair) - 1927-16 - Albright–Knox Art Gallery.tiff
   reference_url: https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Le_march%C3%A9_aux_chevaux_(The_Horse_Fair)_-_1927-16_-_Albright%E2%80%93Knox_Art_Gallery.tiff
@@ -151,6 +150,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 1852（年 1852），与记录年份 1853 不一致，待核。
 ---
 
 ## 中文

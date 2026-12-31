@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始，
-description_en: 'A tempera thangka from about 1450: Vajrapani, Naropa and the two great siddhas Virupa and Khampa. Source
-  note: This painting is the first in a series of paintings by the master depicting the teachings of the path to Buddhahood,
-  starting with the dark blue Vajrapani in the upper left corner... Center 57.5 x 50.2 cm, with frame 74.8 x 59.8 cm, unknown
-  author (source not listed), now in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Fund,
-  open under CC0.
-
-  The function of the "Master Series" thangka is to present a complete dharma lineage: from the root holder (Vajra'
+description_zh: 《金刚手、那洛巴和两位大成就者毗卢巴和康巴》（佚名，c. 1450）——跨地域的蛋彩，馆藏题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha (作者不详（源站未著录）, c. 1450) is a tempera work from a transregional
+  context, belonging to the museum collections theme under all things. Look first at how the subject is arranged and how the
+  surface of the tempera is handled; title, maker and date follow the source record.
 note: '一幅约 1450 年的蛋彩唐卡：金刚手、那洛巴和两位大成就者毗卢巴与康巴。源注著录：这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始……画心 57.5×50.2 厘米，连同框 74.8×59.8 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经
   J. H. Wade Fund 购藏入馆，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《金刚手、那洛巴和两位大成就者毗卢巴和康巴》（作者不详（源站未著录），c. 1450）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha (作者不详（源站未著录）, c. 1450) adds a Gum tempera and gold on
-  cotton sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and gold on cotton sample to the 跨地域 sequence, dated c. 1450, for comparison with related works
-  across periods.
+why_here_zh: 跨地域序列用《金刚手、那洛巴和两位大成就者毗卢巴和康巴》（佚名，c. 1450）来代表蛋彩在馆藏题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The transregional sequence keeps Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha (作者不详（源站未著录）, c. 1450)
+  for its tempera handling of the museum collections theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
+purpose_en: Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha (作者不详（源站未著录）, c. 1450) enters the transregional sequence
+  as a tempera specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1450，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《金刚手、那洛巴和两位大成就者毗卢巴和康巴》（佚名，c. 1450）补入跨地域序列，用来观察蛋彩在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![金刚手、那洛巴和两位大成就者毗卢巴和康巴，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/vajradhara-nairatmya-and-mahasiddhas-virupa-and-kanha-1445-a19cf25c.jpg)

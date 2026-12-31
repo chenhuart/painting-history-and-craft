@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 圣母子与施洗约翰和天使，约 1500年左右。彼得罗·德尔·东泽洛（意大利，1452–1509）。
-description_en: 'An oil on wood panel from about 1500, in the form of a tondo: the Virgin and Child, John the Baptist and
-  angels in the same frame. The diameter of the center of the painting is about 95.2×92.8 cm, and the frame is 120×120 cm.
-  It is signed by Pietro del Donzello (Italy, 1452–1509). It is currently in the collection of the Cleveland Museum of Art,
-  acquired through the Holden Collection, and is open to CC0.
-
-  Circle paintings were a popular form in Renaissance Florence, and were mostly used for home devozione worship: the round
-  frame puts the figures into a universe without edges and corners, makin'
+description_zh: 《圣母子与施洗约翰和天使》（Pietro del Donzello，c. 1500）是欧洲的一件木板油画作品，题材属信仰，归在信仰主题之下。看的时候可留意它怎样安排画面主体、如何处理木板油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Virgin and Child with John the Baptist and Angels (Pietro del Donzello, c. 1500) is executed in oil on panel
+  and belongs to the faith theme of Europe. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
 note: '一幅约 1500 年的木板油画，圆形画（tondo）形制：圣母子与施洗约翰、天使同框。画心直径约 95.2×92.8 厘米，含框 120×120 厘米，记录署名彼得罗·德尔·东泽洛（Pietro del Donzello，意大利，1452–1509），现藏克利夫兰艺术博物馆，经
   Holden 收藏入藏，CC0 开放。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母子与施洗约翰和天使》（Pietro del Donzello，c. 1500）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Virgin and Child with John the Baptist and Angels (Pietro del Donzello, c. 1500) adds a oil on wood sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1500, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《圣母子与施洗约翰和天使》（Pietro del Donzello，c. 1500），理由与木板油画和信仰有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Virgin and Child with John the Baptist and Angels (Pietro del Donzello, c. 1500) to the Europe sequence
+  has to do with oil on panel and faith: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
+purpose_en: Virgin and Child with John the Baptist and Angels (Pietro del Donzello, c. 1500) enters the Europe sequence as
+  an oil on panel specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1500，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《圣母子与施洗约翰和天使》（c. 1500）放在欧洲信仰主题下，作为木板油画样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母子与施洗约翰和天使，木板油画，c. 1500](https://pre19century.chenhua.net/paintings/1490s/virgin-and-child-with-john-the-baptist-and-angels-1495-c64ceb03.jpg)

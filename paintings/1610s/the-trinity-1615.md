@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅色彩鲜艳的祭坛画创作于安特卫普，这里是天主教佛兰德斯地区的宗教学习中心。
-description_en: 'An early Baroque oil-on-wood panel altarpiece: "Trinity", with a center of 114.6 x 73.9 cm. After being framed,
-  it is 134 cm high and 107 cm wide. Record signed Hendrik van Balen, dated circa 1620, now in the collection of the Cleveland
-  Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt, and released under CC0.
-
-  The source description gives context: this brightly colored altarpiece was painted in Antwerp, a center of religious learning
-  in the Catholic Flanders region. There are several fixed patterns of the Trinity in Catholic iconography - the Father, Son
-  and Holy Spi'
+description_zh: 《三位一体》（Hendrik van Balen，c. 1620）——欧洲的木板油画，馆藏题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Trinity, made by Hendrik van Balen in c. 1620, is from Europe, in oil on panel, on the museum collections
+  theme. It sits within all things and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 note: '一幅巴洛克早期的木板油画祭坛画：《三位一体》，画心一一四点.六×七三点.九厘米，装框后高一三四厘米、宽一〇七厘米。记录署名 Hendrik van Balen（亨德里克·范·巴伦），年代标为约 1620 年，现藏克利夫兰艺术博物馆，经
   Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -148,18 +144,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《三位一体》（Hendrik van Balen，c. 1620）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Trinity (Hendrik van Balen, c. 1620) adds a oil on wood sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1620, for comparison with related works across periods.
+why_here_zh: 选入《三位一体》，是为了给欧洲序列的馆藏题材补一件木板油画（Hendrik van Balen，c. 1620）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure The Trinity (Hendrik van Balen, c. 1620) its place in the Europe sequence: its oil on panel
+  medium and its comparability on the museum collections theme; set with works from elsewhere, painting traditions can be
+  seen in flux.'
+purpose_en: Adds an oil on panel work to the Europe sequence — The Trinity (Hendrik van Balen, c. 1620) — for comparison with
+  related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1620，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件木板油画：《三位一体》，Hendrik van Balen，c. 1620——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![三位一体，木板油画，c. 1620](https://pre19century.chenhua.net/paintings/1610s/the-trinity-1615-68cf8158.jpg)

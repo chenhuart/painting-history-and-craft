@@ -84,17 +84,12 @@ note: '一幅1857年的布面油画：《拾穗者》——三名农妇在收割
 
 
   看这幅画先看三个背影：她们占满画面下半，弯腰的动作重复成节奏，像一组雕刻；再看背景——满载的马车与监督的人站在高处，拾穗者离他们只有几步，这几步就是米勒的全部立场。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《拾穗者》，作者或署名为让-弗朗索瓦·米勒，年代著录为1857。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1857: "The Gleaners" - three peasant women bend down to pick up leftover ears
-  in a wheat field after harvest, with a fully loaded carriage and overseer in the background. The record is signed by Jean-François
-  Millet—a representative of the Barbizon School and the author of French peasant themes—now in the Musée d''Orsay, Paris.
-  The painting is 83.5 × 110 cm and is in the public domain.
-
-  "Gleaning" is a reference to the Book of Ruth in the Bible: Gleaning is a legitimate way of survival for the poor. The subject
-  has existed in French paintings since ancient times, b'
-why_here_zh: 《拾穗者》（让-弗朗索瓦·米勒，1857）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 拾穗者 (让-弗朗索瓦·米勒, 1857) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《拾穗者》（让-弗朗索瓦·米勒，1857）出自让-弗朗索瓦·米勒之手，欧洲，油画（布面）。它属于劳作题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 《拾穗者》 (the maker, 1857) is an oil on canvas work from Europe on the labour theme, set with the human world
+  works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 把《拾穗者》（让-弗朗索瓦·米勒，1857）放进欧洲序列，既补油画（布面）样本，也给劳作题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: '《拾穗者》 (the maker, 1857) joins the Europe sequence because it pairs oil on canvas with the labour theme: it can
+  be read against entries from other periods and other regions alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1857, for comparison with related works across periods.
+purpose_en: Adds the maker's 《拾穗者》 (1857) to the Europe sequence as a further oil on canvas sample to read alongside related
+  works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《拾穗者》（让-弗朗索瓦·米勒，1857）收入欧洲序列，让油画（布面）在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《拾穗者》](https://paint19c.chenhua.net/paintings/1850s/millet-the-gleaners-1857-996d806a.jpg)

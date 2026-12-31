@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 描绘早春盛开的梅树等应季绘画作品，被用于装饰文人的书房或宅邸内的其他室内空间。
-description_en: 'An ink hanging scroll on silk made around the end of the 15th century to the beginning of the 16th century:
-  Plum trees in early spring are written in ink without coloring, and the painting is filled with sparse branches and numerous
-  flowers. The record is signed by Peng Xu. The work is now in the collection of the Cleveland Museum of Art. It was acquired
-  through the John L. Severance Foundation. The center of the painting is 127.2 × 66.8 cm. The height including the axis head
-  is 218.8 cm. It is open under CC0.
-
-  Source notes indicate its use: seasonal paintings depicting plum trees blooming in e'
+description_zh: 彭勖的《墨梅》（late 1400s–early 1500s）以绢本水墨呈现山水题材，属于中国的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Ink Plum, made by Peng Xu in late 1400s–early 1500s, is from China, in ink on silk, on the mountains and water
+  theme. It sits within the cosmos and the China sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 note: '一幅约作于十五世纪末至十六世纪初的绢本水墨挂轴：早春梅树以水墨写成，不设色，疏枝繁花占满画面。记录署名彭勖，作品现藏克利夫兰艺术博物馆，经 John L. Severance 基金入藏，画心 127.2×66.8 厘米，连同轴头通高
   218.8 厘米，以 CC0 开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《墨梅》（彭勖，late 1400s–early 1500s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ink Plum (Peng Xu, late 1400s–early 1500s) adds a hanging scroll, ink on silk sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll, ink on silk sample to the 中国 sequence, dated late 1400s–early 1500s, for comparison with
-  related works across periods.
+why_here_zh: 中国序列用《墨梅》（彭勖，late 1400s–early 1500s）来代表绢本水墨在山水题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Ink Plum was chosen to give the China sequence an ink on silk work on the mountains and water theme (Peng Xu,
+  late 1400s–early 1500s); it reads well against entries from the same region and from other periods.
+purpose_en: Adds an ink on silk work to the China sequence — Ink Plum (Peng Xu, late 1400s–early 1500s) — for comparison with
+  related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为late 1400s–early 1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件绢本水墨：《墨梅》，彭勖，late 1400s–early 1500s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![墨梅，绢本水墨，late 1400s–early 1500s](https://pre19century.chenhua.net/paintings/1480s/ink-plum-1488-6bdeb5fc.jpg)

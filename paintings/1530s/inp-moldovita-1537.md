@@ -94,14 +94,10 @@ object_year: 1537
 attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
-description_zh: 《摩尔多维察修道院南墙：君士坦丁堡之围》，1537年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'A fresco from 1537: "The Siege of Constantinople" on the south wall of the Moldovica Monastery. Mural scene,
-  the scale and composition of the painting are detailed in the image description; the record is signed by Nicolae Ionescu,
-  the image was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0.
-
-  "The Siege of Constantinople" is a unique theme of Moldovan murals: the Ottoman army captured Constantinople in 1453, and
-  the city''s fall has been recounted repeatedly in European memory since then. For a Christian fringe principality like Moldavia,
-  the fall of Constan'
+description_zh: Nicolae Ionescu的《摩尔多维察修道院南墙：君士坦丁堡之围》（1537）以湿壁画呈现痕迹题材，属于欧洲的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului (Nicolae Ionescu, 1537) — fresco
+  from Europe, traces theme, listed under craft. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.'
 note: '一幅 1537 年的湿壁画：摩尔多维察修道院南墙上的《君士坦丁堡之围》。壁画现场，画面尺度与构图详见图像著录；记录署名 Nicolae Ionescu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放。
 
 
@@ -154,19 +150,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《摩尔多维察修道院南墙：君士坦丁堡之围》（Nicolae Ionescu，1537）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolulu (Nicolae Ionescu, 1537) adds a fresco
-  (exterior wall) sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a fresco (exterior wall) sample to the 欧洲 sequence, dated 1537, for comparison with related works across
-  periods.
+why_here_zh: 《摩尔多维察修道院南墙：君士坦丁堡之围》（Nicolae Ionescu，1537）被收进欧洲序列，看重的是它的湿壁画质地与痕迹题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'The Europe sequence keeps Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului (Nicolae Ionescu,
+  1537) for its fresco handling of the traces theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.'
+purpose_en: 'Adds Nicolae Ionescu''s Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului (1537) to the
+  Europe sequence as a further fresco sample to read alongside related works.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1537，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《摩尔多维察修道院南墙：君士坦丁堡之围》（1537）放在欧洲技艺主题下，作为湿壁画样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![摩尔多维察修道院南墙：君士坦丁堡之围，湿壁画（外墙），1537年](https://pre19century.chenhua.net/paintings/1530s/inp-moldovita-1537-0c6195cb.jpg)
 

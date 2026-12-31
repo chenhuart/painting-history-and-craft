@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《竹溪试浴》，1127–1279年。马远（中国，约1150年—1255年后）。挂轴；绢本水墨浅设色；整体尺寸：61 x 37厘米（24 x 14 9
-description_en: 'A hanging scroll with ink and light color on silk painted around the 13th century: "Testing Bath in Bamboo
-  Stream" - bamboos, streams, ducks and bathers form a summer stream scene. Overall 61 x 37 cm. The record is signed by Ma
-  Yuan - the Painting Academy of the Southern Song Dynasty was waiting for an edict. After Li and Tang Dynasties, he and Xia
-  Gui were called "Ma Xia", and the "half angle" of the landscape was called "Ma Yijiao". Currently in the collection of the
-  Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
-
-  The landscape of the courtyard in'
+description_zh: 《湍流旁的竹子和鸭子》（馬遠，1127–1279）出自馬遠之手，中国，绢本设色。它属于山水题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Bamboo and Ducks by a Rushing Stream (Ma Yuan, 1127–1279) is an ink and colour on silk work from China on
+  the mountains and water theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
 note: '一幅约作于十三世纪的绢本水墨浅设色挂轴：《竹溪试浴》——竹、溪、鸭与浴者构成一段夏日溪景。整体61×37厘米。记录署名馬遠——南宋画院待诏，李唐之后，与夏圭并称「马夏」，山水「偏角半边」人称「马一角」。现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《湍流旁的竹子和鸭子》（馬遠，1127–1279）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Bamboo and Ducks by a Rushing Stream (Ma Yuan, 1127–1279) adds a hanging scroll; ink and light  sample to the
-  中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and light color on silk sample to the 中国 sequence, dated 1127–1279, for comparison
-  with related works across periods.
+why_here_zh: 给中国序列添上《湍流旁的竹子和鸭子》（馬遠，1127–1279），理由与绢本设色和山水有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The China sequence keeps Bamboo and Ducks by a Rushing Stream (Ma Yuan, 1127–1279) for its ink and colour on
+  silk handling of the mountains and water theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
+purpose_en: Bamboo and Ducks by a Rushing Stream (Ma Yuan, 1127–1279) joins the China sequence as an ink and colour on silk
+  point of reference on the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《湍流旁的竹子和鸭子》（馬遠，1127–1279）补入中国序列，用来观察绢本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![湍流旁的竹子和鸭子，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/bamboo-and-ducks-by-a-rushing-stream-1127-b3b1ed4f.jpg)

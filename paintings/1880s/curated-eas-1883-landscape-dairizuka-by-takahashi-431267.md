@@ -64,18 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum).jpg；Public domain；数字复制件。
-description_zh: 《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，约1883年）以油画创作，属于东亚的风景题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum) by Takahashi Yuichi (1828-1894) (c. 1883) is
-  a Oil painting work in the Traditional painting of East Asia tradition of East Asia. The image opens a landscape theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-note: 《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，约1883年）以油画创作，属于东亚的风景题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为东亚序列补充一件油画样本，扩展该地区在1883年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the East Asia sequence, broadening the region's visual record around 1883 and supporting
-  comparison with related works.
-why_here_zh: 《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，约1883年）纳入东亚图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东亚传统绘画在不同年代与媒介条件下的延续与变化。
+description_zh: 《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，1883）是东亚的一件油画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum) (Takahashi Yuichi (1828-1894), 1883) sits under
+  the cosmos: East Asia, oil painting, landscape theme. It can be set against works on the landscape theme from other periods
+  to see how a different oil painting treats the same subject.'
+note: 《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，1883）是东亚的一件油画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 收进东亚序列的油画：《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，1883），与同一脉络的其他条目互相参照。
+purpose_en: Within the East Asia sequence, Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum) (Takahashi Yuichi
+  (1828-1894), 1883) provides an oil painting point of comparison on the landscape theme.
+why_here_zh: 在东亚序列中，《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，1883）被当作油画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
 why_here_en: In the East Asia sequence, Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum) (Takahashi Yuichi (1828-1894),
-  1883) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+  1883) is used as an oil painting sample of the landscape theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in painting tradition visible.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -151,26 +151,31 @@ commons_verification:
   object_name: Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)
   description: Landscape (Dairizuka Mound in Note-mura, Shimousa Province), by Takahashi Yuichi, Shimane Art Museum, Matsue,
     Shimane, Japan
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1883 一致。
 ---
 
 ## 中文
 
 ![《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》](https://paint19c.chenhua.net/paintings/1880s/curated-eas-1883-landscape-dairizuka-by-takahashi-431267-8eda94a9.jpg)
 
-《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，约1883年）以油画创作，属于东亚的风景题材。它可作为理解东亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)》（Takahashi Yuichi (1828-1894)，1883）是东亚的一件油画作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
 
 东亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东亚的油画样本，用于扩展该地区在1883年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum)](https://paint19c.chenhua.net/paintings/1880s/curated-eas-1883-landscape-dairizuka-by-takahashi-431267-8eda94a9.jpg)
 
-Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum) by Takahashi Yuichi (1828-1894) (c. 1883) is a Oil painting work in the Traditional painting of East Asia tradition of East Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Landscape Dairizuka by Takahashi Yuichi (Shimane Art Museum) (Takahashi Yuichi (1828-1894), 1883) sits under the cosmos: East Asia, oil painting, landscape theme. It can be set against works on the landscape theme from other periods to see how a different oil painting treats the same subject.
 
 The visual history of East Asia spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 东亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

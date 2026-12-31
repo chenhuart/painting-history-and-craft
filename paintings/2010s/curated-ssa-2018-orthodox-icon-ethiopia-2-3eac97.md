@@ -64,17 +64,16 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Orthodox icon (Ethiopia) 2.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 《Orthodox icon (Ethiopia) 2》是撒哈拉以南非洲撒哈拉以南非洲传统绘画中的一件圣像作品，作者为Felitsata，年代约2018年。画面属于面孔题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: Dated around 2018 and attributed to Felitsata, Orthodox icon (Ethiopia) 2 uses Icon painting to address selected
-  themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of Traditional painting of Sub-Saharan Africa,
-  comparing its composition and surface with related works from the same region and period.
-note: 《Orthodox icon (Ethiopia) 2》是撒哈拉以南非洲撒哈拉以南非洲传统绘画中的一件圣像作品，作者为Felitsata，年代约2018年。画面属于面孔题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为撒哈拉以南非洲序列补充一件圣像样本，扩展该地区在2018年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Icon painting sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 2018
-  and supporting comparison with related works.
-why_here_zh: 《Orthodox icon (Ethiopia) 2》（Felitsata，约2018年）纳入撒哈拉以南非洲图像序列，作为圣像与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Sub-Saharan Africa sequence, Orthodox icon (Ethiopia) 2 (Felitsata, 2018) serves as a Icon painting example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《Orthodox icon (Ethiopia) 2》（Felitsata，2018）是一件撒哈拉以南非洲圣像作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Orthodox icon (Ethiopia) 2 (Felitsata, 2018) is executed in icon and belongs to the faces theme of sub-Saharan
+  Africa. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+note: 《Orthodox icon (Ethiopia) 2》（Felitsata，2018）是一件撒哈拉以南非洲圣像作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+purpose_zh: 撒哈拉以南非洲序列的一件圣像样本：《Orthodox icon (Ethiopia) 2》，2018，可与同地区及跨时段的面孔题材作品对照。
+purpose_en: Adds an icon work to the sub-Saharan Africa sequence — Orthodox icon (Ethiopia) 2 (Felitsata, 2018) — for comparison
+  with related entries.
+why_here_zh: 撒哈拉以南非洲序列用《Orthodox icon (Ethiopia) 2》（Felitsata，2018）来代表圣像在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Orthodox icon (Ethiopia) 2 (Felitsata, 2018) is in the sub-Saharan Africa sequence because it turns the faces
+  theme into an icon image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -149,26 +148,31 @@ commons_verification:
   license: CC BY-SA 4.0
   object_name: Orthodox icon (Ethiopia) 2
   description: Orthodox icon in the main church of the Betremariam monastery (Lake Tana, Ethiopia).
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2018-05-12 09:25:46），记录年份 2018 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Orthodox icon (Ethiopia) 2》](https://paint21c.chenhua.net/paintings/2010s/curated-ssa-2018-orthodox-icon-ethiopia-2-3eac97-c93c2ced.jpg)
 
-《Orthodox icon (Ethiopia) 2》是撒哈拉以南非洲撒哈拉以南非洲传统绘画中的一件圣像作品，作者为Felitsata，年代约2018年。画面属于面孔题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《Orthodox icon (Ethiopia) 2》（Felitsata，2018）是一件撒哈拉以南非洲圣像作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。圣像作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲图像史包括撒哈拉与南部非洲岩画、努比亚与埃塞俄比亚基督教壁画和手抄本、西非与中非宫廷/仪式图像、殖民时期风景与肖像，以及20世纪以来的现代和当代艺术。观看时既要避免把非洲当成单一整体，也要追问收藏、传教、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入撒哈拉以南非洲的圣像样本，用于扩展该地区在2018年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Orthodox icon (Ethiopia) 2](https://paint21c.chenhua.net/paintings/2010s/curated-ssa-2018-orthodox-icon-ethiopia-2-3eac97-c93c2ced.jpg)
 
-Dated around 2018 and attributed to Felitsata, Orthodox icon (Ethiopia) 2 uses Icon painting to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of Traditional painting of Sub-Saharan Africa, comparing its composition and surface with related works from the same region and period.
+Orthodox icon (Ethiopia) 2 (Felitsata, 2018) is executed in icon and belongs to the faces theme of sub-Saharan Africa. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Icon painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 撒哈拉以南非洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

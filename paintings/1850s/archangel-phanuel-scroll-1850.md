@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Archangel Phanuel, Ethiopian scroll.jpg；Public domain；数字复制件。
 description_zh: 这幅纸本/羊皮纸卷轴插图描绘天使长法努埃尔（Phanuel）：天使正面升起，双翼展开，身着以红、蓝和米白平涂的长袍，周围以深色线条划分衣褶与羽翼；图像前方配有祈求驱邪与护佑的祷文。卷轴形制狭长，图像与文字沿纵向排列，是埃塞俄比亚治疗卷轴的典型视觉结构。
-description_en: This illumination from an Ethiopian scroll depicts Archangel Phanuel rising frontally with outspread
-  wings and a robe in red, blue and cream, outlined in dark line; protective prayers against evil invoking the archangel
-  accompany the image on the narrow vertical parchment.
+description_en: This illumination from an Ethiopian scroll depicts Archangel Phanuel rising frontally with outspread wings
+  and a robe in red, blue and cream, outlined in dark line; protective prayers against evil invoking the archangel accompany
+  the image on the narrow vertical parchment.
 note: '这幅纸本/羊皮纸卷轴插图描绘天使长法努埃尔（Phanuel）：天使正面升起，双翼展开，身着以红、蓝和米白平涂的长袍，周围以深色线条划分衣褶与羽翼；图像前方配有祈求驱邪与护佑的祷文。卷轴形制狭长，图像与文字沿纵向排列，是埃塞俄比亚治疗卷轴的典型视觉结构。
 
 
@@ -79,11 +79,11 @@ note: '这幅纸本/羊皮纸卷轴插图描绘天使长法努埃尔（Phanuel�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入埃塞俄比亚治疗卷轴与天使长图像，补足非洲宗教物质文化与护佑实践。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入埃塞俄比亚治疗卷轴与天使长图像，补足非洲宗教物质文化与护佑实践。
-purpose_en: Adds an Ethiopian healing scroll and archangel image, expanding African religious material culture and
-  protective practice.
+purpose_en: Adds an Ethiopian healing scroll and archangel image, expanding African religious material culture and protective
+  practice.
 why_here_zh: 此前埃塞俄比亚条目以圣像、福音书与历史画为主，缺少便于携带的卷轴形制；法努埃尔卷轴把天使图像、驱邪祷文和长条物质载体放在一起，能让读者看到非洲基督教图像如何进入日常生活与身体护佑。
-why_here_en: Existing Ethiopian entries centred on icons, Gospel Books and history painting; the Phanuel scroll
-  brings portable parchment, angelic imagery and protective prayer into view as lived religious practice.
+why_here_en: Existing Ethiopian entries centred on icons, Gospel Books and history painting; the Phanuel scroll brings portable
+  parchment, angelic imagery and protective prayer into view as lived religious practice.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -128,15 +128,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: http://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W845/description.html
-  description: This illumination from an Ethiopian scroll depicts Archangel Phanuel rising frontally with outspread
-    wings and a robe in red, blue and cream, outlined in dark line; protective prayers against evil invoking the
-    archangel accompany the image on the narrow vertical parchment.
+  description: This illumination from an Ethiopian scroll depicts Archangel Phanuel rising frontally with outspread wings
+    and a robe in red, blue and cream, outlined in dark line; protective prayers against evil invoking the archangel accompany
+    the image on the narrow vertical parchment.
   date_original: 19th century
   source_ref: File:Archangel Phanuel, Ethiopian scroll.jpg
   file_or_record: File:Archangel Phanuel, Ethiopian scroll.jpg
 evidence:
-  claim: 'Archangel Phanuel, Ethiopian Scroll (19th century), Unknown Ethiopian artist; Walters Art Museum, Baltimore
-    (W.845); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Archangel Phanuel, Ethiopian Scroll (19th century), Unknown Ethiopian artist; Walters Art Museum, Baltimore (W.845);
+    source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Archangel Phanuel, Ethiopian scroll.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Archangel_Phanuel,_Ethiopian_scroll.jpg
@@ -152,6 +152,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（19th centurydate QS:P,+1850-00-00T00:00:00Z/7），记录年份 1850 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

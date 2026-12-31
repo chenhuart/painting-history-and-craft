@@ -94,17 +94,13 @@ note: '一幅约 1598–99 年的布面油画：《朱迪斯斩首荷罗孚尼�
 
 
   看这幅画先找光：刀锋与脸上。再看三人的位置关系：按压、挥剑、协助，动作的链条就是叙事——朱迪斯的表情是全画最不经修饰的一笔。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《朱迪斯斩首荷罗孚尼》，作者或署名为卡拉瓦乔，年代著录为约1598–1599。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Oil on canvas, circa 1598–99: Judith Beheading Holofernes, 145 × 195 cm. Recorded signed by Caravaggio, the
-  founder of Italian Baroque painting; now in the Palazzo Barberini, Rome, open to the public domain. The source site does
-  not provide a description of the scene, but here is an overview based on the subject matter tradition and Caravaggio''s
-  recognized style.
-
-  Judith''s beheading of Holofernes is taken from the "Apocrypha": The widow Judith sneaked into the Assyrian military camp,
-  trapped and killed the commander Holofernes, and saved the city. Caravaggio used strong chiaroscuro to handle th'
-why_here_zh: 《朱迪斯斩首荷罗孚尼》（卡拉瓦乔，约1598–1599）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Judith Beheading Holofernes (卡拉瓦乔, 约1598–1599) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《朱迪斯斩首荷罗孚尼》（卡拉瓦乔，约1598–1599）收在世事主题之下，欧洲，油画，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: Judith Beheading Holofernes (the maker, 约1598–1599) is an oil painting work from Europe on the war theme,
+  set with the human affairs works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲的战火题材条目之间，《朱迪斯斩首荷罗孚尼》（卡拉瓦乔，约1598–1599）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, Judith Beheading Holofernes (the maker, 约1598–1599) is used as an oil painting sample
+  of the war theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1598–1599, for comparison with related works across periods.
+purpose_en: Judith Beheading Holofernes (the maker, 约1598–1599) is added to the Europe sequence for its oil painting treatment
+  of the war theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1598–1599，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《朱迪斯斩首荷罗孚尼》（卡拉瓦乔，约1598–1599）补入欧洲序列，用来观察油画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《朱迪斯斩首荷罗孚尼》](https://pre19century.chenhua.net/paintings/1590s/caravaggio-judith-1599-af594aa0.jpg)

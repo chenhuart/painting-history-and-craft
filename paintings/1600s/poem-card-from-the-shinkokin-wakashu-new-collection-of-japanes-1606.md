@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 俵屋宗达和本阿弥光悦都与日本绘画的琳派的创立有关。
-description_en: 'A Japanese Momoyama period waka card: Waka card from the New Imperial Collection of Waka, with a seaside
-  pine pattern, ink on paper, 1606. The center of the painting is only 20 x 17.4 centimeters, and the full width is 1.32.1
-  centimeters high and 43.2 centimeters wide. Record signed Tawaraya Sotatsu, now in the collection of the Cleveland Museum
-  of Art, acquired through the John L. Severance Foundation, and available under CC0.
-
-  The source notes point out the painter''s position in the history of painting: Tawaraya Sotatsu and Motoami Koetsu are both
-  related to the founding of the Rin School of'
+description_zh: 东亚的文字题材作品《新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案》（俵屋宗達，1606）以纸本水墨完成。读这张图时不妨留意主体的安排、背景的衬托，以及纸本水墨特有的质感与痕迹。
+description_en: Under all things comes the ink on paper work Poem-card from the Shinkokin wakashu (New Collection of Japanese
+  Poems from Ancient and Modern Times) with Design of Pine on a Beach (Tawaraya Sōtatsu, 1606) from East Asia, on the text
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 note: '一件日本桃山时代的和歌卡：《新敕撰和歌集》的和歌卡，绘有海滨松树图案，纸本水墨，1606 年。画心仅二十×十七.四厘米，通幅则高一三二.一厘米、宽四三点二厘米。记录署名俵屋宗達，现藏克利夫兰艺术博物馆，经 John L. Severance
   基金购置，以 CC0 开放。
 
@@ -153,19 +149,23 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案》（俵屋宗達，1606）为东亚序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Poem-card from the Shinkokin wakashu (New Collection of Japanese Poems (Tawaraya Sōtatsu, 1606) adds a card mounted
-  on a hanging scro sample to the 东亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a card mounted on a hanging scroll; gold, silver, and ink on paper sample to the 东亚 sequence, dated 1606,
-  for comparison with related works across periods.
+why_here_zh: 东亚序列收下《新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案》（俵屋宗達，1606），看的是它以纸本水墨处理文字题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Poem-card from the Shinkokin wakashu (New Collection of Japanese Poems from Ancient and Modern Times)
+  with Design of Pine on a Beach (Tawaraya Sōtatsu, 1606) to the East Asia sequence has to do with ink on paper and text:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Poem-card from the Shinkokin wakashu (New Collection of Japanese Poems from Ancient and Modern Times) with Design
+  of Pine on a Beach (Tawaraya Sōtatsu, 1606) joins the East Asia sequence as an ink on paper point of reference on the text
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为1606，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看东亚纸本水墨在这一时期的样子，可以把《新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案》（俵屋宗達，1606）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案，纸本水墨，1606](https://pre19century.chenhua.net/paintings/1600s/poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606-29aad41a.jpg)

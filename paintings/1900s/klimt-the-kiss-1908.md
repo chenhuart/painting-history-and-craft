@@ -87,18 +87,13 @@ note: '古斯塔夫·克里姆特 1907 至 1908 年的布面油画，180 × 180 
 
 
   在“人物与自我”的线索里，《吻》把爱情画成仪式：不是瞬间的激情，而是被金箔封存的永恒。它也是新艺术运动最为人熟知的图像之一。《吻》的原题即《吻》，与《贝多芬横幅》《茱迪斯》同属美景宫收藏的金色组画。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面，金箔）文献《吻》，作者或署名为古斯塔夫·克里姆特，年代著录为1907–1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Oil on canvas by Gustav Klimt, 1907-1908, 180 × 180 cm, entitled The Kiss, Belvedere Museum, Vienna, public
-  domain.
-
-  "The Kiss" is a representative work from Klimt''s "golden period": the picture is covered with real gold leaf and gold powder,
-  two people embracing each other stand on the edge of a cliff, the man''s robe is painted with rectangles and eye-like circles,
-  and the woman''s robe is painted with flowers and spirals. The background is a golden void, with no sky or ground.
-
-  When looking at this painting, first look for gold: the gold foil undulates slightly under the light, and the edges of'
-why_here_zh: 《吻》（古斯塔夫·克里姆特，1907–1908）为欧洲序列提供一件油画（布面，金箔）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 吻 (古斯塔夫·克里姆特, 1907–1908) adds a 油画（布面，金箔） sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 欧洲的人间主题下收有面孔题材的油画（布面，金箔）作品《吻》（古斯塔夫·克里姆特，1907–1908）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: An oil on canvas with gold leaf work from Europe, 《吻》 (the maker, 1907–1908) presents the faces theme under
+  the human world. Find where the eye settles first, then see how the oil on canvas with gold leaf surface changes the pace
+  of looking.
+why_here_zh: 在欧洲序列中，《吻》（古斯塔夫·克里姆特，1907–1908）被当作油画（布面，金箔）与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Adding 《吻》 (the maker, 1907–1908) to the Europe sequence has to do with oil on canvas with gold leaf and faces:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -120,15 +115,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面，金箔） sample to the 欧洲 sequence, dated 1907–1908, for comparison with related works across periods.
+purpose_en: Brings 《吻》 (the maker, 1907–1908) into the Europe sequence as an oil on canvas with gold leaf reference point
+  for the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面，金箔）样本，年代著录为1907–1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《吻》（古斯塔夫·克里姆特，1907–1908）是欧洲序列新收的油画（布面，金箔）样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《吻》](https://paint20c.chenhua.net/paintings/1900s/klimt-the-kiss-1908-19170a76.jpg)

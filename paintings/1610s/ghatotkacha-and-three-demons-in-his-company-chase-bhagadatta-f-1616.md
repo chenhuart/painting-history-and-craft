@@ -84,14 +84,11 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 骑着大象的红色恶魔是由《战争之书》中一位主角的儿子伽陀德迦（Ghatotkacha）以魔法方式大量制造出来的。
-description_en: 'A page of South Asian miniature painting from the Bhishma Chapter (Volume 6) of the Razim Nama (Book of War):
-  "Kadhotaka and the accompanying three demons pursue Bhagadatta", painted in tempera on the page, with a heart of 36.7 x
-  24 centimeters. Record signed Fazl, dated 1616-1617, now in the collection of the Cleveland Museum of Art, acquired through
-  donations, bequests and various funds from the collector, and is open under CC0.
-
-  The source description explains a seemingly exaggerated image in the picture: the red demon riding an elephant was created
-  in large quantities by the protagonist''s s'
+description_zh: 《迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔，选自拉兹姆·纳玛（战争之书）的毗湿摩篇（第六卷），改编自梵文摩诃婆罗多》（Fazl，1616–17）是一件南亚蛋彩作品，题材为文字。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Ghatotkacha and three demons in his company chase Bhagadatta, from Bhishma-parva (volume six) of a Razm-nama
+  (Book of Wars) adapted from the Sanskrit Mahabharata and translated int (Fazl, 1616–17) is executed in tempera and belongs
+  to the text theme of South Asia. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
 note: '一页南亚细密画，出自《拉兹姆·纳玛》（战争之书）毗湿摩篇（第六卷）：《迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔》，蛋彩绘于纸页，画心三六.七×二十四厘米。记录署名 Fazl，年代标为 1616 至 1617 年，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以
   CC0 开放。
 
@@ -156,19 +153,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔，选自拉兹姆·纳玛（战争之书）的毗湿摩篇（第六卷），改编自梵文》（Fazl，1616–17）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ghatotkacha and three demons in his company chase Bhagadatta, from Bhi (Fazl, 1616–17) adds a Gum tempera, ink,
-  and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1616–17, for comparison with related
-  works across periods.
+why_here_zh: 《迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔，选自拉兹姆·纳玛（战争之书）的毗湿摩篇（第六卷），改编自梵文摩诃婆罗多》（Fazl，1616–17）之所以在南亚序列里，是因为它把文字题材做成了蛋彩的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Ghatotkacha and three demons in his company chase Bhagadatta, from Bhishma-parva (volume six) of a Razm-nama
+  (Book of Wars) adapted from the Sanskrit Mahabharata and translated int (Fazl, 1616–17) joins the South Asia sequence because
+  it pairs tempera with the text theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Ghatotkacha and three demons in his company chase Bhagadatta, from Bhishma-parva (volume six) of a Razm-nama (Book
+  of Wars) adapted from the Sanskrit Mahabharata and translated int (Fazl, 1616–17) enters the South Asia sequence as a tempera
+  specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1616–17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔，选自拉兹姆·纳玛（战争之书）的毗湿摩篇（第六卷），改编自梵文摩诃婆罗多》（Fazl，1616–17）放进南亚绘画的文字线索，与同序列的蛋彩作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔，选自拉兹姆·纳玛（战争之书）的毗湿摩篇（第六卷），改编自梵文摩诃婆罗多，蛋彩，1616–17](https://pre19century.chenhua.net/paintings/1610s/ghatotkacha-and-three-demons-in-his-company-chase-bhagadatta-f-1616-fc2e4931.jpg)

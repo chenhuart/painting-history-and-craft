@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《古诗意山水画册：竹下幽篁图》，1745年。华岩（中国，1682–约1765）。
-description_en: 'An album of Chinese paper coloring from 1745: "Album of Antique Poetry: Seclusion Under the Bamboo", each
-  opening is 11.2 × 13.1 cm, and the album leaves are 15.4 × 18.5 cm when closed. Source site records: Hua Yan (Chinese, 1682-ca.
-  1765), "Ancient Poetic Landscape Painting Album: Under the Bamboo Bamboo"; acquired by the Cleveland Museum of Art through
-  the Perkins Memorial Fund, open to CC0.
-
-  The secluded place under the bamboo is a standard picture of the literati''s seclusion theme: sitting alone in a bamboo
-  forest, hiding from the world, and the origin can be traced back to the allusion of'
+description_zh: 《仿古诗意图册：竹下幽栖图》（華喦，1745）——中国的纸本设色，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo (Hua Yan, 1745) comes from
+  China and is made in ink and colour on paper. It belongs to the text theme under all things; read with other entries for
+  differences in composition, light and material.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意图册：竹下幽栖图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《古诗意山水画册：竹下幽篁图》；克利夫兰艺术博物馆以 Perkins
   纪念基金入藏，CC0 开放。
 
@@ -151,19 +147,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意图册：竹下幽栖图》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under (Hua Yan, 1745) adds a album leaf, ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a album leaf, ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 《仿古诗意图册：竹下幽栖图》（華喦，1745）进入中国序列，补的是纸本设色与文字题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'The China sequence keeps Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo (Hua
+  Yan, 1745) for its ink and colour on paper handling of the text theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.'
+purpose_en: 'In the China sequence, Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo (Hua Yan,
+  1745) serves as an ink and colour on paper example of text imagery.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《仿古诗意图册：竹下幽栖图》（華喦，1745）在中国序列中占一个纸本设色的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意图册：竹下幽栖图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-man-restin-1745-3af23206.jpg)

@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 安杰利科约 1438–1445 年的湿壁画，230 × 321 厘米，圣马可博物馆藏。天使与圣母在廊下相对，背景是一间简朴的修士房间；两人的手势在中间相遇，光线均匀，没有戏剧性的阴影。
-description_en: 'No golden light, no clouds. Angelico painted the most important moment in a quiet corridor: two people standing,
-  gestures having just met.
-
-  A fresco from about 1438–1445: The Annunciation - Angel and Madonna face each other in a gallery, with a simple monk''s
-  room in the background; their gestures meet in the center, the light is even and there are no dramatic shadows. 230 × 321
-  cm, signed Fra Angelico, now in the San Marco Museum, Florence, in the public domain.
-
-  Angelico was a friar painter at the Dominican monastery of San Marco in Florence: his frescoes combine the perspective of
-  the early Re'
+description_zh: 欧洲的信仰主题下收有信仰题材的湿壁画作品《天使报喜》（弗拉·安杰利科，约1438–1445）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A fresco work from Europe, The Annunciation (Fra Angelico, 约1438–1445) presents the faith theme under faith.
+  Find where the eye settles first, then see how the fresco surface changes the pace of looking.
 evidence:
   claim: 约 1438–45，The Annunciation，弗拉·安杰利科，圣马可博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《天使报喜》（弗拉·安杰利科，约1438–1445）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Annunciation (Fra Angelico, 约1438–1445) adds a Fresco sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Fresco sample to the 欧洲 sequence, dated 约1438–1445, for comparison with related works across periods.
+why_here_zh: 《天使报喜》（弗拉·安杰利科，约1438–1445）进入欧洲序列，补的是湿壁画与信仰题材交叉处的位置；它可与同序列的相邻年代作品相互印证。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Two things secure The Annunciation (Fra Angelico, 约1438–1445) its place in the Europe sequence: its fresco medium
+  and its comparability on the faith theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: The Annunciation (Fra Angelico, 约1438–1445) takes a fresco spot in the Europe sequence, linking works of the same
+  region across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +120,12 @@ image_bytes: 338298
 image_original_sha256: 0340fe9e771bf3dfc6daa19960e14d887e704f0664e0dd1504ed989e019a399e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约1438–1445，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件湿壁画：《天使报喜》（弗拉·安杰利科，约1438–1445），可与信仰题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 没有金光，没有云。安杰利科把最重要的一刻画成一间安静的走廊：两个人站着，手势刚刚相遇。

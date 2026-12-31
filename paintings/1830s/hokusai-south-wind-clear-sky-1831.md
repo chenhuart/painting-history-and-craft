@@ -86,17 +86,14 @@ note: '一幅1830年代初的彩色木版画：《南风晴空》（赤富士）
 
 
   看这幅画先找云带：山腰那几抹横向的云如何把山体切出层次；再看山顶的留白——赤富士的「赤」全靠山顶的雪与高光反衬，红是「画」出来的雪线。'
-description_zh: 本页是一件收录于东亚图像序列的版画（彩色木刻）文献《南风晴空》（赤富士）》，作者或署名为葛饰北斋，年代著录为early 1830s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Early 1830s, Edo, Japan. Print by Katsushika Hokusai, now in the collection of the Cleveland Museum of Art.
-  This is a printmaking work, with lines and impressions recording the path along which the image was copied.
-
-  A color woodblock print from the early 1830s: "Southern Clear Sky" (Red Fuji) - Mount Fuji is reddish-brown on a sunny day,
-  with clouds growing at the foot of the mountain. The record is signed by Katsushika Hokusai - a late Edo ukiyo-e artist
-  and author of "Thirty-six Views of Mount Fuji" - now in the collection of the Cleveland Museum of Art. The painting is 25.6
-  × 37.5 cm. It is'
-why_here_zh: 《南风晴空》（赤富士）》（葛饰北斋，early 1830s）为东亚序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (葛饰北斋, early 1830s) adds a 版画（彩色木刻） sample to the
-  东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 《南风晴空》（赤富士）（葛饰北斋，early 1830s）是东亚的一件版画（彩色木刻）作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理版画（彩色木刻）的表面与层次；题名、作者与年代均依来源页著录。
+description_en: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji, made by the maker in early 1830s, is from East
+  Asia, in colour woodcut, on the landscape theme. It sits within the cosmos and the East Asia sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: 葛饰北斋的《南风晴空》（赤富士）（early 1830s）出现在东亚序列，凭的是版画（彩色木刻）的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Adding South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (the maker, early 1830s) to the East Asia
+  sequence has to do with colour woodcut and landscape: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -118,15 +115,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 版画（彩色木刻） sample to the 东亚 sequence, dated early 1830s, for comparison with related works across periods.
+purpose_en: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (the maker, early 1830s) takes a colour woodcut spot
+  in the East Asia sequence, linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件版画（彩色木刻）样本，年代著录为early 1830s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的一件版画（彩色木刻）样本：《南风晴空》（赤富士），early 1830s，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 early 1830s，日本 江户。葛饰北斋的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。

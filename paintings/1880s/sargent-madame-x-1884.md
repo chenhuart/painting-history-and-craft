@@ -84,17 +84,12 @@ note: '一幅1883–1884年的布面油画：《X夫人》——黑衣黑纱的�
 
 
   看这幅画先找那黑纱：纱衣让皮肤半透，白与黑之间只有灰；再看目光——她看向画外右侧，不在看你。'
-description_zh: 本页是一件收录于北美图像序列的油画（布面）文献《X夫人》，作者或署名为约翰·辛格·萨金特，年代著录为1883–1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1883-1884: "Madame X" - a lady in black and black veil stands sideways at
-  the edge of the frame, looking beyond the viewer. The record is signed by John Singer Sargent (1856–1925) - a British portrait
-  painter living in the United States - now in the Metropolitan Museum of Art, New York. The painting is 208.6 × 109.9 cm.
-  It is in the public domain.
-
-  In 1884, Sargent was invited by Mrs. The contrast between black gauze and white skin is the signature of Sargent''s tonal
-  portraits: he rejected the smoothness of academics throughout his life, and used loose brushstroke'
-why_here_zh: 《X夫人》（约翰·辛格·萨金特，1883–1884）为北美序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: X夫人 (约翰·辛格·萨金特, 1883–1884) adds a 油画（布面） sample to the 北美 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《X夫人》（约翰·辛格·萨金特，1883–1884）为北美的油画（布面）作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 《X夫人》 (the maker, 1883–1884) is a work from North America in oil on canvas on the faces theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 《X夫人》（约翰·辛格·萨金特，1883–1884）进入北美序列，补的是油画（布面）与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。
+why_here_en: Placed in the North America sequence, 《X夫人》 (the maker, 1883–1884) adds an oil on canvas sample and a reference
+  point for the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画（布面） sample to the 北美 sequence, dated 1883–1884, for comparison with related works across periods.
+purpose_en: Adds the maker's 《X夫人》 (1883–1884) to the North America sequence as a further oil on canvas sample to read alongside
+  related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件油画（布面）样本，年代著录为1883–1884，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美油画（布面）在这一时期的样子，可以把《X夫人》（约翰·辛格·萨金特，1883–1884）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《X夫人》](https://paint19c.chenhua.net/paintings/1880s/sargent-madame-x-1884-20e712bf.jpg)

@@ -59,14 +59,10 @@ curation_theme: 山水与自然
 attribution_status: attributed
 version_status: original
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 范宽（传）《秋林飞瀑图》轴，北宋，绢本淡设色，181 × 99.5 厘米，台北故宫博物院藏。画面中央巨岩耸立，秋林密布，瀑布从岩脚跌落；远处山峰以淡墨写出，近景树根盘曲，山路与木桥相连。
-description_en: 'The waterfall fell from the foot of the rock, and the sound was drawn into a white line. The mountains have
-  no language, but the water speaks for them; autumn dyes the trees dark red and makes the mountains darker.
-
-  A vertical scroll with pale colors on silk painted in the early Northern Song Dynasty (about 1000-1030): "Falling Waterfall
-  in the Autumn Forest" - a huge rock stands in the center, densely covered with autumn forest, a waterfall falls from the
-  foot of the rock, the distant peaks are written in light ink, the roots of the trees are twisted in the foreground, and
-  the mountain road is'
+description_zh: 《秋林飞瀑图》（范宽（传），约1000–1030）以绢本设色完成，属于中国的山水题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Fan Kuan's Autumn Forest and Flying Waterfall (约1000–1030) renders the mountains and water theme in ink and
+  colour on silk, within the cosmos line of China. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
 evidence:
   claim: 约1000–1030，《秋林飞瀑图》轴，范宽（传），台北·国立故宫博物院；共享资源文件页与通行著录核对。
   basis: 馆藏著录（题名、年代、尺寸、材质）与共享资源文件页（许可、图像）
@@ -113,11 +109,12 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《秋林飞瀑图》（范宽（传），约1000–1030）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Autumn Forest and Flying Waterfall (Fan Kuan, 约1000–1030) adds a Ink and light colour on silk sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Ink and light colour on silk sample to the 中国 sequence, dated 约1000–1030, for comparison with related works
-  across periods.
+why_here_zh: 《秋林飞瀑图》（范宽（传），约1000–1030）在中国序列中的位置由两点决定：绢本设色的媒材身份，以及山水题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: The China sequence keeps Autumn Forest and Flying Waterfall (Fan Kuan, 约1000–1030) for its ink and colour on
+  silk handling of the mountains and water theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
+purpose_en: Brings Autumn Forest and Flying Waterfall (Fan Kuan, 约1000–1030) into the China sequence as an ink and colour
+  on silk reference point for the mountains and water theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +126,12 @@ image_bytes: 229468
 image_original_sha256: 7ce79e13d0630082ddaa43a86c3ed018d174c95c7915c8773304448895a82cdc
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1000–1030，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《秋林飞瀑图》——中国序列中的绢本设色条目（约1000–1030），供与同地区及跨区域的山水题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 瀑布从岩脚跌下来，声音被画成了白色的线。山不语言，水替它说话；秋天把树染成暗红，又把山衬得更黑。

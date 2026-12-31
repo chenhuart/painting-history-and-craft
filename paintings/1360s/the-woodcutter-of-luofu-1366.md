@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅山水画展现了中国画的传统性：虽然笔法新颖，但构图仍以早期的宋代（960-1127年）范本为基础。
-description_en: 'A 1366 ink landscape on silk: The Woodcutter of Luofu. Notes on the source: The brushwork is novel and the
-  composition is still based on the early Song Dynasty (960–1127) model. The center of the painting is 107.2 × 53.6 cm, and
-  the total height including the axis head is 253.5 × 88.7 cm. It is signed by Chen Ruyan, a painter from the late Yuan Dynasty
-  to the early Ming Dynasty. It is now in the collection of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, and
-  is open under CC0.
-
-  Luofu is a famous mountain in Lingnan with a profound tradition of Taoism and hermitage. The woodcutter'
+description_zh: 《罗浮樵夫》（陳汝言，1366）——中国的绢本水墨，山水题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the cosmos comes the ink on silk work The Woodcutter of Luofu (Chen Ruyan, 1366) from China, on the
+  mountains and water theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
 note: '一幅 1366 年的绢本水墨山水：罗浮樵夫。源注著录：笔法新颖，构图仍以早期宋代（960–1127）范本为基础。画心 107.2×53.6 厘米，连同轴头通高 253.5×88.7 厘米，记录署名陳汝言——元末明初的画家——现藏克利夫兰艺术博物馆，经
   A. Dean Perry 夫人捐赠入藏，以 CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《罗浮樵夫》（陳汝言，1366）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Woodcutter of Luofu (Chen Ruyan, 1366) adds a Hanging scroll; ink on silk sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 1366, for comparison with related works across
-  periods.
+why_here_zh: 《罗浮樵夫》归入中国序列，着眼点在绢本水墨与山水两个面向：1366的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'The Woodcutter of Luofu (Chen Ruyan, 1366) joins the China sequence because it pairs ink on silk with the mountains
+  and water theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: The Woodcutter of Luofu (Chen Ruyan, 1366) takes an ink on silk spot in the China sequence, linking works of the
+  same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1366，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《罗浮樵夫》（陳汝言，1366）在中国序列中占一个绢本水墨的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![罗浮樵夫，绢本水墨，1366](https://pre19century.chenhua.net/paintings/1360s/the-woodcutter-of-luofu-1366-8a26642e.jpg)

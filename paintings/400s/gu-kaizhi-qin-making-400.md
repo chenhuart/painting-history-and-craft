@@ -59,14 +59,9 @@ curation_theme: 人物与自我
 attribution_status: attributed
 version_status: copy
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 顾恺之（传）《斫琴图》卷的宋摹本，绢本设色，29.4 × 130 厘米，故宫博物院藏。画卷描绘文人制作古琴的过程：断板、制弦、调琴、试音，人物或坐或立，侍者执扇。引首有篆书“斫琴图”三字。
-description_en: 'This is not a story painting, but a process: the wood is cut open, the strings are stretched one by one,
-  and finally someone bends down to listen to the music. The characters are each busy with one thing, and the long scroll
-  spreads the time of making the piano into the same space.
-
-  A hand scroll with color on silk, dating from the early fifth century (Song copy): It depicts the complete process of literati
-  making the guqin - breaking the board, making strings, tuning the instrument, and trying out the sound. The characters are
-  sitting or standing, and the waiter is holding a fan. At the beginn'
+description_zh: 《斫琴图》（顾恺之（传），约400（宋摹本））收在人间主题之下，中国，绢本设色，劳作题材。它可与同地区及跨年代的劳作题材作品对照，看同一种题材怎样被不同的绢本设色处理。
+description_en: Making the Qin (Gu Kaizhi, 约400（宋摹本）) is a work from China in ink and colour on silk on the labour theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 evidence:
   claim: 约400（宋摹本），《斫琴图》卷，顾恺之（传），北京·故宫博物院；故宫博物院数字文物库与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸、材质）与共享资源文件页（许可、图像）
@@ -113,11 +108,12 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《斫琴图》（顾恺之（传），约400（宋摹本））为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Making the Qin (Gu Kaizhi, 约400（宋摹本）) adds a Ink and colour on silk sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated 约400（宋摹本）, for comparison with related works across
-  periods.
+why_here_zh: 在中国序列中，《斫琴图》（顾恺之（传），约400（宋摹本））被当作绢本设色与劳作题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the China sequence, Making the Qin (Gu Kaizhi, 约400（宋摹本）) serves as an example of ink and colour on silk and
+  labour imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
+purpose_en: Making the Qin (Gu Kaizhi, 约400（宋摹本）) fills an ink and colour on silk place in the China sequence, allowing comparison
+  of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +125,12 @@ image_bytes: 31915
 image_original_sha256: 33336b388a8f8019b5c10599e30400c2547f62b2e69b69b6612574d196c43684
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约400（宋摹本），便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《斫琴图》（顾恺之（传），约400（宋摹本））补入中国序列，用来观察绢本设色在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 这不是故事画，是一道工序：木料被剖开，弦一根根绷上，最后有人俯身听音。人物各自忙着一件事，长卷把制琴的时间摊平在同一个空间里。

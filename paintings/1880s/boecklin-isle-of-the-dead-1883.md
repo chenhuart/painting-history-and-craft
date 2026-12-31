@@ -84,16 +84,12 @@ note: '一幅1883年的布面油画：《死之岛》——一座岩岛耸立在
 
 
   看这幅画先找那个白衣人：船夫的白衣与岛上的白墙呼应，是全画仅有的两个生者颜色；再听寂静——海面无风，没有水手的号子，死亡被画得很安静，安静得像一首慢板。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《死之岛》，作者或署名为阿诺德·勃克林，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1883: "Island of the Dead" - a rock island stands on the still sea, with a
-  boatman in white punting a boat to the shore. The island is covered with dark cypress trees and white tombs. The record
-  is signed by Arnold Böcklin (1827–1901) - a Swiss Symbolist painter who painted this subject repeatedly - now in the Alte
-  Nationalgalerie, Berlin. The painting is 80 x 150 cm and is in the public domain.
-
-  The composition of "Island of the Dead" is based on the classical theme of boatman''s rendition: the rocky island is like
-  a sarcophagus, the cypress trees and tombs are sy'
-why_here_zh: 《死之岛》（阿诺德·勃克林，1883）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 死之岛 (阿诺德·勃克林, 1883) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 阿诺德·勃克林的《死之岛》（1883）以油画（布面）呈现风景题材，属于欧洲的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: An oil on canvas work from Europe, 《死之岛》 (the maker, 1883) presents the landscape theme under the cosmos.
+  Find where the eye settles first, then see how the oil on canvas surface changes the pace of looking.
+why_here_zh: 在欧洲的风景题材条目之间，《死之岛》（阿诺德·勃克林，1883）以油画（布面）的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 《死之岛》 was chosen to give the Europe sequence an oil on canvas work on the landscape theme (the maker, 1883);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -115,15 +111,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1883, for comparison with related works across periods.
+purpose_en: 'An oil on canvas entry for the Europe sequence: 《死之岛》 (the maker, 1883), set beside works of the same region
+  and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《死之岛》（阿诺德·勃克林，1883）补入欧洲序列，用来观察油画（布面）在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《死之岛》](https://paint19c.chenhua.net/paintings/1880s/boecklin-isle-of-the-dead-1883-0e91fe19.jpg)

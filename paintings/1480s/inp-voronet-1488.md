@@ -94,14 +94,9 @@ object_year: 1488
 attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
-description_zh: 《沃罗内茨修道院：最后的审判》，1488年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'A fresco from 1488: "The Last Judgment" on the outer wall of Voronets Monastery. Details of the scale and
-  composition of the painting can be found in the on-site image description. The record is signed by Ion Petcu, the image
-  was collected by the Romanian Heritage Institute (CIMEC), and is open under CC BY-SA 4.0, indicating that the original work
-  was on the mural site.
-
-  The Last Judgment is one of the most typical themes on the exterior walls of Orthodox monasteries: the resurrection of the
-  dead, Christ riding the judge, the righteous entering heaven and the wicked falling to hell are on both'
+description_zh: 《沃罗内茨修道院：最后的审判》（Ion Petcu，1488）是欧洲的一件湿壁画作品，题材属痕迹，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理湿壁画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'A fresco work from Europe, Biserica Voroneț (sec XV) - Fresca: Judecata de apoi (Ion Petcu, 1488) presents
+  the traces theme under craft. Find where the eye settles first, then see how the fresco surface changes the pace of looking.'
 note: '一幅 1488 年的湿壁画：沃罗内茨修道院外墙上的《最后的审判》，画面尺度与构图详见现场图像著录。记录署名 Ion Petcu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放，注明原作于壁画现场。
 
 
@@ -151,19 +146,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《沃罗内茨修道院：最后的审判》（Ion Petcu，1488）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Biserica Voroneț (sec XV) - Fresca: Judecata de apoi (Ion Petcu, 1488) adds a fresco (exterior wall) sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a fresco (exterior wall) sample to the 欧洲 sequence, dated 1488, for comparison with related works across
-  periods.
+why_here_zh: 在欧洲的痕迹题材条目之间，《沃罗内茨修道院：最后的审判》（Ion Petcu，1488）以湿壁画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Placed in the Europe sequence, Biserica Voroneț (sec XV) - Fresca: Judecata de apoi (Ion Petcu, 1488) adds a
+  fresco sample and a reference point for the traces theme; read with works from the same region and beyond, the thread becomes
+  fuller.'
+purpose_en: 'Adds Ion Petcu''s Biserica Voroneț (sec XV) - Fresca: Judecata de apoi (1488) to the Europe sequence as a further
+  fresco sample to read alongside related works.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1488，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件湿壁画：《沃罗内茨修道院：最后的审判》，Ion Petcu，1488——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![沃罗内茨修道院：最后的审判，湿壁画（外墙），1488年](https://pre19century.chenhua.net/paintings/1480s/inp-voronet-1488-785797ce.jpg)
 

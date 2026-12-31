@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画描绘了著名的“潇湘八景”主题。我们收藏的其他画作中也有描绘这一主题的作品。
-description_en: 'A color on paper circa 1478–1506: "Landscape of Xiaoxiang" - the theme of the famous "Eight Scenes of Xiaoxiang".
-  Source Note: There are other works in this collection depicting this theme. Heart, 26.8 x 30.6 cm, now in the collection
-  of the Cleveland Museum of Art, bequested by Mrs. A. Dean Perry, open under CC0.
-
-  The "Eight Scenes of Xiaoxiang" originated from Song Di''s landscape paintings and Shen Kuo''s poems. By the Muromachi period
-  in Japan, it had become a popular theme for paintings and renditions: wild geese falling on the sand, returning to the sails
-  of Toura, and Seiran from Yamashich'
+description_zh: 《潇湘景观》（賢江 祥啓，c. 1478–1506）以纸本设色完成，属于东亚的山水题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'View of Xiao Xiang (Kenkō Shōkei, c. 1478–1506) sits under the cosmos: East Asia, ink and colour on paper,
+  mountains and water theme. It can be set against works on the mountains and water theme from other periods to see how a
+  different ink and colour on paper treats the same subject.'
 note: '一幅约 1478–1506 年间的纸本设色：《潇湘景观》——著名的「潇湘八景」主题。源注著录：本收藏中还有其他描绘这一主题的作品。画心 26.8×30.6 厘米，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以
   CC0 开放。
 
@@ -139,19 +135,21 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《潇湘景观》（賢江 祥啓，c. 1478–1506）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: View of Xiao Xiang (Kenkō Shōkei, c. 1478–1506) adds a album leaf; ink and light colo sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf; ink and light color on paper sample to the 东亚 sequence, dated c. 1478–1506, for comparison
-  with related works across periods.
+why_here_zh: 《潇湘景观》（賢江 祥啓，c. 1478–1506）在东亚序列中的位置由两点决定：纸本设色的媒材身份，以及山水题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'Adding View of Xiao Xiang (Kenkō Shōkei, c. 1478–1506) to the East Asia sequence has to do with ink and colour
+  on paper and mountains and water: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Brings View of Xiao Xiang (Kenkō Shōkei, c. 1478–1506) into the East Asia sequence as an ink and colour on paper
+  reference point for the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为c. 1478–1506，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列又多了一件纸本设色：《潇湘景观》（賢江 祥啓，c. 1478–1506），可与山水题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![潇湘景观，纸本设色，c. 1478–1506](https://pre19century.chenhua.net/paintings/1470s/view-of-xiao-xiang-1478-89957b77.jpg)

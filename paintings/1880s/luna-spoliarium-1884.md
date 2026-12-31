@@ -66,8 +66,8 @@ version_status: original
 provenance_note: 维基共享资源文件页：File:Juan Luna Spoliarium.jpg；Public domain；数字复制件。
 description_zh: 胡安·卢纳1884年完成的巨幅油画：罗马斗兽场地下室的“斯波利亚里乌姆”里，被剥去盔甲的角斗士与战败者遗体被拖向黑暗；画面以强烈明暗对照和沉重的人体堆叠，把殖民处境下的民族悲剧转化为古典历史寓言。
 description_en: Juan Luna's monumental 1884 canvas shows the spoliarium, the Roman arena cellar where defeated gladiators
-  were stripped and dragged away; its stark chiaroscuro and piled bodies turn a classical subject into an allegory
-  of colonial suffering.
+  were stripped and dragged away; its stark chiaroscuro and piled bodies turn a classical subject into an allegory of colonial
+  suffering.
 note: '胡安·卢纳1884年完成的巨幅油画：罗马斗兽场地下室的“斯波利亚里乌姆”里，被剥去盔甲的角斗士与战败者遗体被拖向黑暗；画面以强烈明暗对照和沉重的人体堆叠，把殖民处境下的民族悲剧转化为古典历史寓言。
 
 
@@ -81,9 +81,8 @@ note: '胡安·卢纳1884年完成的巨幅油画：罗马斗兽场地下室的�
 purpose_zh: 补入东南亚19世纪学院派与民族意识交汇的锚点作品，改变此前东南亚绘画仅见暹罗风俗与抄本插图的格局。
 purpose_en: Adds a nineteenth-century Southeast Asian anchor where academic painting meets emergent national consciousness.
 why_here_zh: 此前东南亚绘画只有暹罗风俗水彩与巴利抄本，缺少能与欧洲学院派对话的菲律宾历史画；卢纳的《斯波利亚里乌姆》以1884年马德里金奖作品的身份补上这一空位，并为战争、身体与殖民地反凝视三条线索提供核心锚点。
-why_here_en: Southeast Asian painting previously lacked a Philippine academic history painting in dialogue with
-  European salons; Luna's gold-medal Spoliarium fills that gap and anchors the war, body and anti-colonial gaze
-  routes.
+why_here_en: Southeast Asian painting previously lacked a Philippine academic history painting in dialogue with European salons;
+  Luna's gold-medal Spoliarium fills that gap and anchors the war, body and anti-colonial gaze routes.
 story_routes:
 - war-disaster-witness
 - labour-body
@@ -128,15 +127,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Own work
-  description: Juan Luna's monumental 1884 canvas shows the spoliarium, the Roman arena cellar where defeated gladiators
-    were stripped and dragged away; its stark chiaroscuro and piled bodies turn a classical subject into an allegory
-    of colonial suffering.
+  description: Juan Luna's monumental 1884 canvas shows the spoliarium, the Roman arena cellar where defeated gladiators were
+    stripped and dragged away; its stark chiaroscuro and piled bodies turn a classical subject into an allegory of colonial
+    suffering.
   date_original: '1884'
   source_ref: File:Juan Luna Spoliarium.jpg
   file_or_record: File:Juan Luna Spoliarium.jpg
 evidence:
-  claim: 'Spoliarium (1884), Juan Luna; National Museum of Fine Arts, Manila; source: Wikimedia Commons file page
-    and license metadata.'
+  claim: 'Spoliarium (1884), Juan Luna; National Museum of Fine Arts, Manila; source: Wikimedia Commons file page and license
+    metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Juan Luna Spoliarium.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Juan_Luna_Spoliarium.jpg
@@ -152,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1884date QS:P571,+1884-00-00T00:00:00Z/9），记录年份 1884 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

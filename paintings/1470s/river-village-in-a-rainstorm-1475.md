@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这个场景中，狂风暴雨肆虐村庄，巧妙的构图捕捉到了大自然的力量。
-description_en: 'A color on silk, circa 1480–1507: "Riverside Village in Heavy Rain." Source Note: A violent storm ravages
-  the village, and the clever composition captures the power of nature. The center of the painting is 170.5 × 103.4 cm, and
-  the total height including the axis head is 279.6 × 134.3 cm. It is recorded and signed by Lu Wenying. It is now in the
-  collection of the Cleveland Museum of Art, acquired by the John L. Severance Fund, and is open under CC0.
-
-  The theme of heavy rain belongs to the branch of "meteorological landscape" in Chinese painting: what is painted is not
-  a landscape but a "weather'
+description_zh: 《暴雨中的河畔村庄》（呂文英，c. 1480–1507）为中国的绢本设色作品，题材属山水，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: An ink and colour on silk work from China, River Village in a Rainstorm (Lu Wenying, c. 1480–1507) presents
+  the mountains and water theme under the cosmos. Find where the eye settles first, then see how the ink and colour on silk
+  surface changes the pace of looking.
 note: '一幅约 1480–1507 年间的绢本设色：《暴雨中的河畔村庄》。源注著录：狂风暴雨肆虐村庄，巧妙的构图捕捉到了大自然的力量。画心 170.5×103.4 厘米，连同轴头通高 279.6×134.3 厘米，记录署名呂文英，现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《暴雨中的河畔村庄》（呂文英，c. 1480–1507）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: River Village in a Rainstorm (Lu Wenying, c. 1480–1507) adds a Hanging scroll; ink and slight sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and slight color on silk sample to the 中国 sequence, dated c. 1480–1507, for comparison
-  with related works across periods.
+why_here_zh: 在中国序列里，《暴雨中的河畔村庄》（呂文英，c. 1480–1507）是绢本设色与山水题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。
+why_here_en: 'River Village in a Rainstorm (Lu Wenying, c. 1480–1507) joins the China sequence because it pairs ink and colour
+  on silk with the mountains and water theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Brings River Village in a Rainstorm (Lu Wenying, c. 1480–1507) into the China sequence as an ink and colour on
+  silk reference point for the mountains and water theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1480–1507，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《暴雨中的河畔村庄》——中国序列中的绢本设色条目（c. 1480–1507），供与同地区及跨区域的山水题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![暴雨中的河畔村庄，绢本设色，c. 1480–1507](https://pre19century.chenhua.net/paintings/1470s/river-village-in-a-rainstorm-1475-875cbfc1.jpg)

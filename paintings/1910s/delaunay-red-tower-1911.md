@@ -59,16 +59,10 @@ curation_theme: 城市与日常
 attribution_status: confirmed
 version_status: original
 provenance_note: 公版图像；本页不作真伪或完残状态鉴定。
-description_zh: 德劳内《战神广场：红塔》，1911，布面油画，160.7 × 128.6 厘米，芝加哥艺术博物馆。埃菲尔铁塔被拆成斜切的铁架与色面，红色塔身从城市屋顶间升起；天空、房屋和塔身在同一平面上旋转。
-description_en: 'The tower did not fall, but the way you watched it rotated. Delaunay pressed the tower body, roof and sky
-  into the same plane, letting the red burn out of the gray city; Cubism here is not just dismantling, but also giving a new
-  light to modern life.
-
-  Delaunay, Champ de Mars: Red Tower, 1911, oil on canvas, 160.7 × 128.6 cm, Collection of the Art Institute of Chicago. The
-  Eiffel Tower is dismantled into chamfered iron frames and colored surfaces, with the red tower rising from the city rooftops;
-  the sky, houses and tower rotate on the same plane.
-
-  This is another picture from the Delaunay Tower'
+description_zh: 罗贝尔·德劳内的《战神广场：红塔》（1911）以油画呈现街巷题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Champs de Mars: The Red Tower, made by Robert Delaunay in 1911, is from Europe, in oil painting, on the streets
+  theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.'
 evidence:
   claim: 1911；oil on canvas；160.7 × 128.6 cm；Art Institute of Chicago
   basis: 芝加哥艺术博物馆藏品页与维基共享资源文件页逐项核对
@@ -118,10 +112,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《战神广场：红塔》（罗贝尔·德劳内，1911）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Champs de Mars: The Red Tower (Robert Delaunay, 1911) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.'
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1911, for comparison with related works across periods.
+why_here_zh: 在欧洲的街巷题材条目之间，《战神广场：红塔》（罗贝尔·德劳内，1911）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Champs de Mars: The Red Tower (Robert Delaunay, 1911) is in the Europe sequence because it turns the streets
+  theme into an oil painting image; read with other entries, differences of period and medium come to the fore.'
+purpose_en: 'Champs de Mars: The Red Tower (Robert Delaunay, 1911) is added to the Europe sequence for its oil painting treatment
+  of the streets theme.'
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -133,10 +128,12 @@ image_bytes: 269256
 image_original_sha256: f0f180fe737595fb530660a1d479e123221756c6b50766b0297f29b8a69251bd
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 罗贝尔·德劳内的《战神广场：红塔》（1911）为欧洲序列补上一件油画，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 铁塔没有倒，是观看它的方式在旋转。德劳内把塔身、屋顶和天空压进同一个平面，让红色从灰色的城市里烧起来；立体主义在这里不只是拆解，也是给现代生活一种新的光。

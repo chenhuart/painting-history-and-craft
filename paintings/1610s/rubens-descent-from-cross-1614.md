@@ -94,17 +94,12 @@ note: '一幅巴洛克早期的巨型祭坛画：《下十字架》，画心四�
 
 
   看这幅画先退到能看清整体的距离：找出基督身体那条从右上落向左下的斜线，再看接住他的人的手臂角度。巨幅祭坛画的构图是给远处的人设计的——凑近看笔触，退远看结构，两者不能同时做到。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《下十字架》，作者或署名为彼得·保罗·鲁本斯，年代著录为1612–1614。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large early Baroque altarpiece: "Descending from the Cross", with a center of 421 × 311 cm, more than four
-  meters high and three meters wide. It is a large oil painting made by Rubens for the main altar of the Notre Dame Cathedral
-  in Antwerp. Dated from 1612 to 1614, it is now in the Cathedral of Our Lady in Antwerp and is in the public domain.
-
-  "Descending from the Cross" is taken from a classic moment in church art outside the gospel tradition: the body of Christ
-  is removed from the cross and received by Nicodemus and John, with the Virgin and Mary Magdalene by his side. Rubens'' triptych
-  of'
-why_here_zh: 《下十字架》（彼得·保罗·鲁本斯，1612–1614）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Descent from the Cross (彼得·保罗·鲁本斯, 1612–1614) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《下十字架》（彼得·保罗·鲁本斯，1612–1614）是一件欧洲油画作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Descent from the Cross (the maker, 1612–1614) comes from Europe and is made in oil painting. It belongs
+  to the faces theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: 欧洲序列收下《下十字架》（彼得·保罗·鲁本斯，1612–1614），看的是它以油画处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'The Descent from the Cross (the maker, 1612–1614) joins the Europe sequence because it pairs oil painting with
+  the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1612–1614, for comparison with related works across periods.
+purpose_en: Adds the maker's The Descent from the Cross (1612–1614) to the Europe sequence as a further oil painting sample
+  to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1612–1614，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《下十字架》（彼得·保罗·鲁本斯，1612–1614）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《下十字架》](https://pre19century.chenhua.net/paintings/1610s/rubens-descent-from-cross-1614-bedb9e27.jpg)

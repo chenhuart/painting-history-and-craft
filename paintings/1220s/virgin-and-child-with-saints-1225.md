@@ -81,14 +81,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
-description_en: 'A three-fold egg tempera panel painting made around the 1320s to 1340s: "The Virgin and Child with All Saints"
-  - the center is the Virgin and Child, and the wings on both sides are all saints. The overall size is 42.6×51.5 cm; the
-  central panel is 42.8×27 cm, the left wing is 42.5×12.5 cm, and the right wing is 42.4×12 cm. Record signed Berlinghiero
-  - pioneer of the Tuscan School. Currently in the collection of the Cleveland Museum of Art, donated by the John Huntington
-  Art and Polytechnic Trust, open under CC0.
-
-  The source description once again points out its function: a small altarpiece, wit'
+description_zh: 《圣母子与诸圣》（Berlinghiero，c. 1230s）收在信仰主题之下，欧洲，蛋彩，信仰题材。它可与同地区及跨年代的信仰题材作品对照，看同一种题材怎样被不同的蛋彩处理。
+description_en: Virgin and Child with Saints (Berlinghiero, c. 1230s) is a tempera work from Europe on the faith theme, set
+  with the faith works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅约作于十三世纪二十至四十年代的三折蛋彩板画：《圣母子与诸圣》——中央为圣母子，两侧翼板为诸圣。整体42.6×51.5厘米；中央板42.8×27厘米、左翼42.5×12.5厘米、右翼42.4×12厘米。记录署名 Berlinghiero——托斯卡纳画派先驱。现藏克利夫兰艺术博物馆，经
   John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
 
@@ -142,19 +137,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母子与诸圣》（Berlinghiero，c. 1230s）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Virgin and Child with Saints (Berlinghiero, c. 1230s) adds a triptych (tabernacle); tempera sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a triptych (tabernacle); tempera and gold on poplar panel sample to the 欧洲 sequence, dated c. 1230s, for
-  comparison with related works across periods.
+why_here_zh: 《圣母子与诸圣》（Berlinghiero，c. 1230s）在欧洲序列中的位置由两点决定：蛋彩的媒材身份，以及信仰题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: In the Europe sequence, Virgin and Child with Saints (Berlinghiero, c. 1230s) is used as a tempera sample of
+  the faith theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Virgin and Child with Saints (Berlinghiero, c. 1230s) joins the Europe sequence as a tempera point of reference
+  on the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Berlinghiero的《圣母子与诸圣》（c. 1230s）为欧洲序列补上一件蛋彩，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母子与诸圣，蛋彩，c. 1230s](https://pre19century.chenhua.net/paintings/1220s/virgin-and-child-with-saints-1225-181baa12.jpg)

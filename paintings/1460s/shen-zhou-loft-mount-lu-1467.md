@@ -94,17 +94,13 @@ note: '一幅 1467 年的纸本设色巨轴：《庐山高图》——为老师�
   看这幅画先找瀑布：那是全画唯一的「动线」，从上贯到下，把满山的密树与屋宇串成一气。再看题跋的位置——沈周的画常以题诗占满上半，诗与画互相解释，这是文人画的完整格式。
 
   补充：画面为庐山高图，纸本设色的巨轴山水构成主体，为祝寿而作；观看时先找瀑布的位置，再看山体的层叠。'
-description_zh: 本页是一件收录于中国图像序列的纸本设色文献《庐山高图》，作者或署名为沈周，年代著录为1467。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A giant scroll with color on paper from 1467: "The High Picture of Mount Lu" - a birthday celebration of
-  the teacher Chen Kuan on his 70th birthday. The painting is 193.8×98.1 cm, signed by Shen Zhou. It is now in the collection
-  of the National Palace Museum in Taipei and is in the public domain.
-
-  Shen Zhou (1427–1509) was the founder of the Wu School of Painting. This "High Picture of Mount Lu" was his masterpiece
-  when he was forty-one years old. It uses Wang Meng''s dense and dense texture to depict the five old peaks of Mount Lu,
-  with waterfalls falling straight down the mountain, and the com'
-why_here_zh: 《庐山高图》（沈周，1467）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Lofty Mount Lu (沈周, 1467) adds a 纸本设色 sample to the 中国 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 中国的风景题材作品《庐山高图》（沈周，1467）以纸本设色完成。读这张图时不妨留意主体的安排、背景的衬托，以及纸本设色特有的质感与痕迹。
+description_en: Lofty Mount Lu (the maker, 1467) is a work from China in ink and colour on paper on the landscape theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 《庐山高图》（沈周，1467）在中国序列中的位置由两点决定：纸本设色的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the China sequence, Lofty Mount Lu (the maker, 1467) serves as an example of ink and colour on paper and landscape
+  imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -126,15 +122,18 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-purpose_en: Adds a 纸本设色 sample to the 中国 sequence, dated 1467, for comparison with related works across periods.
+purpose_en: Adds Lofty Mount Lu (the maker, 1467) to the China sequence as an ink and colour on paper sample for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1467，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件纸本设色：《庐山高图》，沈周，1467——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《庐山高图》](https://pre19century.chenhua.net/paintings/1460s/shen-zhou-loft-mount-lu-1467-0aca33de.jpg)

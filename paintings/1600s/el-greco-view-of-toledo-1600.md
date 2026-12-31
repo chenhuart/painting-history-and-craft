@@ -97,17 +97,12 @@ note: '一幅约 1599–1600 年的布面油画：《托莱多风景》，121.3�
 
 
   读这幅画先找云层的走向：天空的动势决定画面的节奏；再看托莱多城墙的轮廓——城市与山岩的轮廓线，就是这幅画的骨架。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《托莱多风景》，作者或署名为埃尔·格列柯，年代著录为约1599–1600。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Oil on canvas, circa 1599–1600: Landscape of Toledo, 121.3 × 108.6 cm. Recorded and signed by El Greco; now
-  in the collection of the Metropolitan Museum of Art, New York, in the public domain. The source site does not provide a
-  description of the scene. Here is an overview based on the subject matter tradition and Greco''s recognized style.
-
-  The Landscape of Toledo is one of the first independent landscape paintings in the history of Western art: the city, mountains
-  and rocks and the thunderstorm sky confront each other in the painting - the landscape is not the background, but the subject
-  itsel'
-why_here_zh: 《托莱多风景》（埃尔·格列柯，约1599–1600）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: View of Toledo (埃尔·格列柯, 约1599–1600) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《托莱多风景》（埃尔·格列柯，约1599–1600）——欧洲的油画，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'View of Toledo (the maker, 约1599–1600) is executed in oil painting and belongs to the landscape theme of
+  Europe. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在欧洲序列中，《托莱多风景》（埃尔·格列柯，约1599–1600）被当作油画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Adding View of Toledo (the maker, 约1599–1600) to the Europe sequence has to do with oil painting and landscape:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -129,15 +124,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1599–1600, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, View of Toledo (the maker, 约1599–1600) provides an oil painting point of comparison
+  on the landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1599–1600，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件油画样本：《托莱多风景》，约1599–1600，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《托莱多风景》](https://pre19century.chenhua.net/paintings/1600s/el-greco-view-of-toledo-1600-efe0ef1b.jpg)

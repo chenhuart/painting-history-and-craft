@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死。
-description_en: 'A palm-leaf manuscript from 1279: Pages of the Kalpa Sutra and Devachandra''s Kalakacharya Story - text on
-  the front, Brahman Shanti Yaksha on the back. Overall 5.1×34.8 cm. Documented by unnamed author, now in the collection of
-  the Cleveland Museum of Art, purchased from the J. H. Wade Foundation, and available under CC0.
-
-  The source description gives the background of the plot: This page comes from the end of "The Story of Kalakacharya" and
-  tells the story of Kalakacharya''s death due to a hunger strike. Kalakacharya is a typical example of martyrdom on hunger
-  strike due to his faith in the Jai'
+description_zh: 《劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面）》（佚名，1279）是南亚的一件蛋彩作品，题材属文字，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋彩的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Text (recto); Brahmanshanti Yaksha (verso),
+  made by 作者不详（源站未著录） in 1279, is from South Asia, in tempera, on the text theme. It sits within all things and the South
+  Asia sequence, to be read beside works of the same region and of other periods; details follow the source page.'
 note: '一叶作于1279年的棕榈叶手稿：《劫经》与《德瓦钱德拉的卡拉卡查雅故事》书页——正面为文字，背面为布拉曼尚蒂夜叉像。整体5.1×34.8厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0
   开放。
 
@@ -140,19 +136,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面）》（作者不详（源站未著录），1279）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Tex (作者不详（源站未著录）, 1279) adds a gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a gum tempera and ink on palm leaf sample to the 南亚 sequence, dated 1279, for comparison with related works
-  across periods.
+why_here_zh: 南亚序列用《劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面）》（佚名，1279）来代表蛋彩在文字题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Text (recto); Brahmanshanti
+  Yaksha (verso) (作者不详（源站未著录）, 1279) its place in the South Asia sequence: its tempera medium and its comparability on the
+  text theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: 'A tempera entry for the South Asia sequence: Folio from a Kalpa-sutra and Story of Kalakacharya of Devachandra:
+  Text (recto); Brahmanshanti Yaksha (verso) (作者不详（源站未著录）, 1279), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面）》（佚名，1279）放进南亚绘画的文字线索，与同序列的蛋彩作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devachan-1279-4bd85494.jpg)

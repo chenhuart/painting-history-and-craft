@@ -67,21 +67,19 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso
   Museum of Art.JPG；Public domain；数字复制件。
-description_zh: 《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso 》（Anonymous Unknown
-  author , Mexican painter，约1850年）以油画创作，属于东南亚的面孔题材。它可作为理解东南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: '''Saint Andrew, Apostle'', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso  by Anonymous
-  Unknown author , Mexican painter (c. 1850) is a Oil painting work in the Traditional painting of Southeast Asia tradition
-  of Southeast Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-note: 《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso 》（Anonymous Unknown author
-  , Mexican painter，约1850年）以油画创作，属于东南亚的面孔题材。它可作为理解东南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为东南亚序列补充一件油画样本，扩展该地区在1850年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Southeast Asia sequence, broadening the region's visual record around 1850 and
-  supporting comparison with related works.
-why_here_zh: 《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on t》（Anonymous Unknown author , Mex，约1850年）纳入东南亚图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Southeast Asia sequence, 'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century
-  (Anonymous Unknown author , Mexican paint, 1850) serves as a Oil painting example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_zh: 《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art》由佚名作于1850，东南亚，油画，面孔题材。它被放进人间主题与东南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: an unknown maker's 'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso
+  Museum of Art (1850) renders the faces theme in oil painting, within the human world line of Southeast Asia. Note how the
+  view is framed, what is kept and what is left out, and the marks the material leaves.
+note: 《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art》由佚名作于1850，东南亚，油画，面孔题材。它被放进人间主题与东南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+purpose_zh: 东南亚序列的油画一栏里添上《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum
+  of Art》（佚名，1850），供同题材作品交错参照。
+purpose_en: Adds an oil painting work to the Southeast Asia sequence — 'Saint Andrew, Apostle', anonymous Mexican retablo,
+  oil on tin, mid 19th century, El Paso Museum of Art (an unknown maker, 1850) — for comparison with related entries.
+why_here_zh: 东南亚序列收下《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art》（佚名，1850），看的是它以油画处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: '''Saint Andrew, Apostle'', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art was
+  chosen to give the Southeast Asia sequence an oil painting work on the faces theme (an unknown maker, 1850); it reads well
+  against entries from the same region and from other periods.'
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -158,26 +156,31 @@ commons_verification:
   license: Public domain
   object_name: Saint Andrew, Apostle
   description: retablo
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（mid 19th centurydate QS:P571,+1850-00-00T00:00:00Z/7），记录年份 1850 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art》](https://paint19c.chenhua.net/paintings/1850s/curated-sea-1850-saint-andrew-apostle-anonymous-m-d6d94e-e72577a6.jpg)
 
-《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso 》（Anonymous Unknown author , Mexican painter，约1850年）以油画创作，属于东南亚的面孔题材。它可作为理解东南亚传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art》由佚名作于1850，东南亚，油画，面孔题材。它被放进人间主题与东南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚的绘画传统横跨岛屿与大陆：从爪哇、巴厘、暹罗到菲律宾，既有本地手抄本与寺庙壁画，也有19世纪进入马德里、阿姆斯特丹学院的画家。把作品放回群岛海洋贸易、西班牙与荷兰殖民体系以及本地宫廷与宗教赞助中，能避免只用欧洲旅行者视角看东南亚。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东南亚的油画样本，用于扩展该地区在1850年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 !['Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art](https://paint19c.chenhua.net/paintings/1850s/curated-sea-1850-saint-andrew-apostle-anonymous-m-d6d94e-e72577a6.jpg)
 
-'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso  by Anonymous Unknown author , Mexican painter (c. 1850) is a Oil painting work in the Traditional painting of Southeast Asia tradition of Southeast Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+an unknown maker's 'Saint Andrew, Apostle', anonymous Mexican retablo, oil on tin, mid 19th century, El Paso Museum of Art (1850) renders the faces theme in oil painting, within the human world line of Southeast Asia. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 东南亚 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

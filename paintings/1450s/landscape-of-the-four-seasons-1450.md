@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 李松云被认为是于1424年20岁时移居日本的朝鲜画家。这对屏风是艺术家在这方面最重要的作品。
-description_en: 'A late fifteenth-century color screen on paper: Landscape of the Four Seasons. Source note: Yi Songyun is
-  believed to be a Korean painter who immigrated to Japan in 1424 (at the age of 20). This pair of screens is the artist''s
-  most important work in this regard. Each painting measures 93 × 57.1 cm, and the entire painting measures 92.7 × 348.7 cm.
-  It is now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, and is open under
-  CC0.
-
-  "Four Seasons Landscape" is a classic theme of East Asian painting: spring mountains, summer mountains, autumn mountains,'
+description_zh: 东亚的山水题材作品《四季风景》（Yi Sumun，late 1400s）以纸本设色完成。读这张图时不妨留意主体的安排、背景的衬托，以及纸本设色特有的质感与痕迹。
+description_en: Landscape of the Four Seasons (Yi Sumun, late 1400s) is an ink and colour on paper work from East Asia, belonging
+  to the mountains and water theme under the cosmos. Look first at how the subject is arranged and how the surface of the
+  ink and colour on paper is handled; title, maker and date follow the source record.
 note: '一幅十五世纪晚期的纸本设色屏风：四季风景。源注著录：李松云被认为是于 1424 年（20 岁）移居日本的朝鲜画家，这对屏风是艺术家在这方面最重要的作品。画心每幅 93×57.1 厘米，整堂 92.7×348.7 厘米，现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《四季风景》（Yi Sumun，late 1400s）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Landscape of the Four Seasons (Yi Sumun, late 1400s) adds a Pair of six-panel screens; ink sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Pair of six-panel screens; ink and slight color on paper sample to the 东亚 sequence, dated late 1400s, for
-  comparison with related works across periods.
+why_here_zh: Yi Sumun的《四季风景》（late 1400s）出现在东亚序列，凭的是纸本设色的质地与山水的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the East Asia sequence, Landscape of the Four Seasons (Yi Sumun, late 1400s) serves as an example of ink and
+  colour on paper and mountains and water imagery; set against works from the same region and elsewhere, it shows how painting
+  conventions carried on and changed over time.
+purpose_en: Landscape of the Four Seasons (Yi Sumun, late 1400s) enters the East Asia sequence as an ink and colour on paper
+  specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《四季风景》（Yi Sumun，late 1400s）补入东亚序列，用来观察纸本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![四季风景，纸本设色，late 1400s](https://pre19century.chenhua.net/paintings/1450s/landscape-of-the-four-seasons-1450-d3d48973.jpg)

@@ -86,14 +86,12 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这张册页的正面描绘了《优素福与祖莱卡的故事》中的两个情节。在第一幕中，祖莱卡在她为他们建造的房子里等待着约瑟。
-description_en: 'A page of South Asian miniatures from Panj Ganj: the image of Zuleika in the palace and the scene with Joseph
-  in her old age. Tempera painted on the page. The whole page is 31.6 x 20.4 centimeters. The record is signed Mushfiq and
-  dated 1603; the date field indicates that the text was copied by Sultan-Ali Mashhadi (1453–1520) for Badi al-Zaman Mirza.
-  It is now in the collection of the Cleveland Museum of Art. It has been acquired through donations, bequests, and various
-  funds. It is open under CC0.
-
-  The source description states that this page depicts two scenes on the front: In the first scene'
+description_zh: 《潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉》（Mushfiq，Text copied by Sultan-Ali
+  Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza）为南亚的蛋彩作品，题材属文字，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman
+  Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami ( (Mushfiq, Text copied by Sultan-Ali Mashhadi (Persian,
+  1453–1520) for Badi al-Zaman Mirza) comes from South Asia and is made in tempera. It belongs to the text theme under all
+  things; read with other entries for differences in composition, light and material.
 note: '一页南亚细密画，同出《潘吉·甘吉》：祖莱卡在宫殿中的形象与她年老时与约瑟夫在一起的场景，蛋彩绘于纸页，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为 1603 年；记录年代字段另著录文本由 Sultan-Ali Mashhadi（1453–1520）为
   Badi al-Zaman Mirza 抄写，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
 
@@ -159,21 +157,26 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-》（Mushfiq，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520)
-  for Badi al-Zaman Mirza）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zulaykha in her palace and as an old woman with Joseph, from a Panj Ga (Mushfiq, Text copied by Sultan-Ali Mashhadi
-  (Persian, 1453–1520) for Badi al-Zaman Mirza) adds a Gum tempera, ink, and gold on  sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated Text copied by Sultan-Ali Mashhadi
-  (Persian, 1453–1520) for Badi al-Zaman Mirza, for comparison with related works across periods.
+why_here_zh: 《潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉》（Mushfiq，Text copied by Sultan-Ali
+  Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza）之所以在南亚序列里，是因为它把文字题材做成了蛋彩的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the South Asia sequence, Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures)
+  of Abd al-Rahman Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami ( (Mushfiq, Text copied by Sultan-Ali
+  Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza) is used as a tempera sample of the text theme; entries from the same
+  region and from elsewhere can be set against it, making shifts in painting tradition visible.
+purpose_en: Adds Zulaykha in her palace and as an old woman with Joseph, from a Panj Ganj (Five Treasures) of Abd al-Rahman
+  Jami (Persian, 1414–1492); verso from a Panj Ganj of Abd al-Rahman Jami ( (Mushfiq, Text copied by Sultan-Ali Mashhadi (Persian,
+  1453–1520) for Badi al-Zaman Mirza) to the South Asia sequence as a tempera sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的蛋彩：《潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉》（Mushfiq，Text copied by
+  Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，蛋彩，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-old-woman-with-joseph-from-a--1603-9d7b4d52.jpg)

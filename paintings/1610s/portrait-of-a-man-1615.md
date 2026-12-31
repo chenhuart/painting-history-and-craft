@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅佚名男子的肖像画中，细致地描绘了一把细剑，这种剑通常与便装搭配，用于决斗。
-description_en: 'An early Baroque portrait oil painting: "Portrait of a Man", the center of the painting is 97.8 × 72.2 cm,
-  and the framed size is 125 × 99.5 cm. Record signed Tanzio da Varallo, dated circa 1620, now in the collection of the Cleveland
-  Museum of Art, acquired through the Leonard C. Hanna Jr. Fund, and open under CC0.
-
-  The source description gives a key prop: a rapier, which is often worn with casual clothing and used in duels, is detailed
-  in the painting. In seventeenth-century portraits, the personal belongings almost always indicate status and position: casual
-  clothes and a rapier point to the'
+description_zh: 《男子肖像》（Tanzio da Varallo，c. 1620）出自Tanzio da Varallo之手，欧洲，油画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Tanzio da Varallo's Portrait of a Man (c. 1620) renders the faces theme in oil painting, within the human
+  world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 note: '一幅巴洛克早期的肖像油画：《男子肖像》，画心九七.八×七二.二厘米，装框后一二五×九十九点五厘米。记录署名 Tanzio da Varallo（丹齐奥·达·瓦拉洛），年代标为约 1620 年，现藏克利夫兰艺术博物馆，经 Leonard
   C. Hanna Jr. 基金购置，以 CC0 开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《男子肖像》（Tanzio da Varallo，c. 1620）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Man (Tanzio da Varallo, c. 1620) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1620, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《男子肖像》（Tanzio da Varallo，c. 1620），理由与油画和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Portrait of a Man (Tanzio da Varallo, c. 1620) to the Europe sequence has to do with oil painting and
+  faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: 'An oil painting entry for the Europe sequence: Portrait of a Man (Tanzio da Varallo, c. 1620), set beside works
+  of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1620，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1620的欧洲油画参照：《男子肖像》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![男子肖像，油画，c. 1620](https://pre19century.chenhua.net/paintings/1610s/portrait-of-a-man-1615-d6079e6b.jpg)

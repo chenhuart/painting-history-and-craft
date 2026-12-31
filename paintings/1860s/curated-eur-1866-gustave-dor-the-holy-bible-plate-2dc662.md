@@ -64,18 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Gustave Doré - The Holy Bible - Plate I, The Deluge.jpg；Public domain；数字复制件。
-description_zh: 《Gustave Doré - The Holy Bible - Plate I, The Deluge》是欧洲欧洲传统绘画中的一件版画作品，作者为Gustave Doré / Adam Cuerden，年代约1866年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: 'Gustave Doré - The Holy Bible - Plate I, The Deluge by Gustave Doré / Adam Cuerden (c. 1866) is a Print work
-  in the Traditional painting of Europe tradition of Europe. The image opens a landscape theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-note: 《Gustave Doré - The Holy Bible - Plate I, The Deluge》是欧洲欧洲传统绘画中的一件版画作品，作者为Gustave Doré / Adam Cuerden，年代约1866年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为欧洲序列补充一件版画样本，扩展该地区在1866年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Print sample to the Europe sequence, broadening the region's visual record around 1866 and supporting comparison
-  with related works.
-why_here_zh: 《Gustave Doré - The Holy Bible - Plate I, The Deluge》（Gustave Doré / Adam Cuerden，约1866年）纳入欧洲图像序列，作为版画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Gustave Doré - The Holy Bible - Plate I, The Deluge (Gustave Doré / Adam Cuerden, 1866)
-  serves as a Print example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_zh: 《Gustave Doré - The Holy Bible - Plate I, The Deluge》（Gustave Doré / Adam Cuerden，1866）为欧洲的版画作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Gustave Doré - The Holy Bible - Plate I, The Deluge (Gustave Doré / Adam Cuerden, 1866) — print from Europe,
+  landscape theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
+note: 《Gustave Doré - The Holy Bible - Plate I, The Deluge》（Gustave Doré / Adam Cuerden，1866）为欧洲的版画作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+purpose_zh: 欧洲序列的版画一栏里添上《Gustave Doré - The Holy Bible - Plate I, The Deluge》（Gustave Doré / Adam Cuerden，1866），供同题材作品交错参照。
+purpose_en: Brings Gustave Doré - The Holy Bible - Plate I, The Deluge (Gustave Doré / Adam Cuerden, 1866) into the Europe
+  sequence as a print reference point for the landscape theme.
+why_here_zh: Gustave Doré / Adam Cuerden的《Gustave Doré - The Holy Bible - Plate I, The Deluge》（1866）出现在欧洲序列，凭的是版画的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The Europe sequence keeps Gustave Doré - The Holy Bible - Plate I, The Deluge (Gustave Doré / Adam Cuerden, 1866)
+  for its print handling of the landscape theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -156,26 +156,31 @@ commons_verification:
   description: '"The Deluge", Frontispiece to Doré''s illustrated edition of the Bible. Based on the story of Noah''s Ark,
     this shows humans and a tiger doomed by the flood futilely attempting to save their children and cubs. label QS:Len,""The
     Deluge", Fron'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 The first edition was 1866. This edition is probably from about that time - may  一致。
 ---
 
 ## 中文
 
 ![《Gustave Doré - The Holy Bible - Plate I, The Deluge》](https://paint19c.chenhua.net/paintings/1860s/curated-eur-1866-gustave-dor-the-holy-bible-plate-2dc662-4d80db7a.jpg)
 
-《Gustave Doré - The Holy Bible - Plate I, The Deluge》是欧洲欧洲传统绘画中的一件版画作品，作者为Gustave Doré / Adam Cuerden，年代约1866年。画面属于风景题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+《Gustave Doré - The Holy Bible - Plate I, The Deluge》（Gustave Doré / Adam Cuerden，1866）为欧洲的版画作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。版画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的版画样本，用于扩展该地区在1866年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Gustave Doré - The Holy Bible - Plate I, The Deluge](https://paint19c.chenhua.net/paintings/1860s/curated-eur-1866-gustave-dor-the-holy-bible-plate-2dc662-4d80db7a.jpg)
 
-Gustave Doré - The Holy Bible - Plate I, The Deluge by Gustave Doré / Adam Cuerden (c. 1866) is a Print work in the Traditional painting of Europe tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Gustave Doré - The Holy Bible - Plate I, The Deluge (Gustave Doré / Adam Cuerden, 1866) — print from Europe, landscape theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 
 The visual history of Europe spans many media, languages and political communities. Print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 欧洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

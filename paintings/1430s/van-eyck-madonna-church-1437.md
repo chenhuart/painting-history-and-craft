@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 凡·艾克约 1437 年的木板油画，31 × 14 厘米，柏林绘画陈列馆藏。圣母抱着圣婴站在教堂中殿，身体被画得比柱子还高；阳光从高窗斜射进来，落在她的脸上。
-description_en: 'A painting, only 31 centimeters high, fits a cathedral. The Madonna stands in the nave, and the proportions
-  of people and buildings are deliberately wrong; Van Eyck used impossible proportions to paint the "holy" thing.
-
-  An oil painting on wood circa 1437: "The Virgin in the Church" - the Virgin stands in the nave of the church holding the
-  Holy Child, her body is painted higher than the pillars; sunlight slants in from the high window and falls on her face.
-  The painting is only 31×14 cm in size and is signed by Jan van Eyck. It is now in the Pinakothek Berlin and is in the public
-  domain.
-
-  This s'
+description_zh: 《教堂中的圣母》（扬·凡·艾克，约1437）是一件欧洲油画（木板）作品，题材为信仰。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Madonna in the Church (Jan van Eyck, 约1437) is a work from Europe in oil on panel on the faith theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 evidence:
   claim: 约 1437，The Madonna in the Church，扬·凡·艾克，柏林绘画陈列馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《教堂中的圣母》（扬·凡·艾克，约1437）为欧洲序列提供一件油画（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Madonna in the Church (Jan van Eyck, 约1437) adds a Oil on panel sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 约1437, for comparison with related works across periods.
+why_here_zh: 欧洲序列收下《教堂中的圣母》（扬·凡·艾克，约1437），看的是它以油画（木板）处理信仰题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: The Europe sequence keeps The Madonna in the Church (Jan van Eyck, 约1437) for its oil on panel handling of the
+  faith theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: 'An oil on panel entry for the Europe sequence: The Madonna in the Church (Jan van Eyck, 约1437), set beside works
+  of the same region and period.'
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +120,12 @@ image_bytes: 410402
 image_original_sha256: a616bc0c33fe85a8797500b0a1b293fce41b5228178350b5d869ce8e9d6b3499
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为约1437，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《教堂中的圣母》（扬·凡·艾克，约1437）收入欧洲序列，让油画（木板）在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 一张只有 31 厘米高的画，装下了一座大教堂。圣母站在中殿里，人和建筑的比例被故意弄错；凡·艾克用不可能的比例，画出了“神圣”这件事。

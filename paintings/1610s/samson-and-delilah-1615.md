@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 为了报复参孙单枪匹马歼灭他们的军队，非利士人贿赂了他的情人大利拉，让她探出参孙力量的源泉：他的头发，自他出生以来从未剪过。
-description_en: 'An early Baroque oil painting: "Samson and Delilah", the center of the painting is 129 x 94 centimeters,
-  the framed height is 158.4 centimeters and the width is 122.5 centimeters. Record signed Gerrit van Honthorst, dated circa
-  1616, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and Mrs. William H. Marlatt,
-  and open as CC0.
-
-  The source book compresses the plot into a sentence of cause and effect: In revenge for Samson single-handedly annihilating
-  their army, the Philistines bribed his lover Delilah to let her find out the source of his strength-his hair'
+description_zh: 《参孙与大莉拉》（Gerrit van Honthorst，c. 1616）是欧洲的一件油画作品，题材属馆藏，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Samson and Delilah (Gerrit van Honthorst, c. 1616) is a work from Europe in oil painting on the museum collections
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
 note: '一幅巴洛克早期的油画：《参孙与大莉拉》，画心一二九×九十四厘米，装框后高一五八.四厘米、宽一二二.五厘米。记录署名 Gerrit van Honthorst（亨德里克·霍恩斯特），年代标为约 1616 年，现藏克利夫兰艺术博物馆，经
   Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -151,18 +147,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《参孙与大莉拉》（Gerrit van Honthorst，c. 1616）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Samson and Delilah (Gerrit van Honthorst, c. 1616) adds a oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1616, for comparison with related works across periods.
+why_here_zh: 《参孙与大莉拉》（Gerrit van Honthorst，c. 1616）在欧洲序列中的位置由两点决定：油画的媒材身份，以及馆藏题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: Placed in the Europe sequence, Samson and Delilah (Gerrit van Honthorst, c. 1616) adds an oil painting sample
+  and a reference point for the museum collections theme; read with works from the same region and beyond, the thread becomes
+  fuller.
+purpose_en: Samson and Delilah (Gerrit van Honthorst, c. 1616) takes an oil painting spot in the Europe sequence, linking
+  works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1616，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《参孙与大莉拉》（Gerrit van Honthorst，c. 1616）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![参孙与大莉拉，油画，c. 1616](https://pre19century.chenhua.net/paintings/1610s/samson-and-delilah-1615-98382ada.jpg)

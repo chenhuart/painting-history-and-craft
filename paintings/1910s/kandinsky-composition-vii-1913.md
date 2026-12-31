@@ -87,18 +87,12 @@ note: '瓦西里·康定斯基 1913 年的布面油画，200.5 × 302 厘米，�
 
 
   康定斯基把绘画比作音乐：不是描述世界，而是直接作用于感情。在抽象艺术的历史里，《构成第七号》常被当作第一张“纯音乐”的画。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《构成第七号》，作者或署名为瓦西里·康定斯基，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Wassily Kandinsky’s 1913 oil on canvas, 200.5 × 302 cm, entitled Composition No. 7, Tretyakov Gallery, Moscow,
-  public domain.
-
-  "Composition No. 7" is the pinnacle of Kandinsky''s abstract painting. There are no identifiable objects in the painting,
-  just huge blocks of color, arcs, black lines and dense rotating brushstrokes; the center is like an explosion, and the edges
-  are like fragments being attracted in. Colors collide; red, blue, yellow and green argue and reconcile in the same space.
-
-  When looking at this painting, first look for the center: the middle of the painting is the area with the'
-why_here_zh: 《构成第七号》（瓦西里·康定斯基，1913）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 构成第七号 (瓦西里·康定斯基, 1913) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《构成第七号》（瓦西里·康定斯基，1913）出自瓦西里·康定斯基之手，欧洲，油画（布面）。它属于痕迹题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Europe work 《构成第七号》 (the maker, 1913) is made in oil on canvas. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the oil on canvas.
+why_here_zh: 欧洲序列用《构成第七号》（瓦西里·康定斯基，1913）来代表油画（布面）在痕迹题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: '《构成第七号》 (the maker, 1913) joins the Europe sequence because it pairs oil on canvas with the traces theme: it
+  can be read against entries from other periods and other regions alike.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -120,15 +114,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: 《构成第七号》 (the maker, 1913) enters the Europe sequence as an oil on canvas specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1913的欧洲油画（布面）参照：《构成第七号》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《构成第七号》](https://paint20c.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg)

@@ -97,17 +97,12 @@ note: '一幅 1563 年的木板油画：《巴别塔》，114×155 厘米。记�
 
 
   把视线交给脚手架：石材的堆放、人力的分工与拱门的层叠，让「未完工」有了社会学的意味。一座塔的倒塌，先从语言的断裂开始——画面里那些看不清面孔的工人，就是变乱之后的众生。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《巴别塔》，作者或署名为老彼得·勃鲁盖尔，年代著录为1563。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Oil on panel from 1563: Tower of Babel, 114 x 155 cm. Recorded and signed by Pieter Bruegel the Elder; now
-  in the Kunsthistorisches Museum, Vienna, open to the public domain. The source site does not provide a description of the
-  scene. Here is an overview based on the subject matter tradition and Bruegel''s recognized style.
-
-  The Tower of Babel is taken from the Book of Genesis: Human beings joined forces to build a tower reaching the sky, but
-  God confused the language and the project was stopped. Bruegel painted this unfinished tower as a large-scale construction
-  site - arches, scaffolding, sto'
-why_here_zh: 《巴别塔》（老彼得·勃鲁盖尔，1563）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Tower of Babel (老彼得·勃鲁盖尔, 1563) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《巴别塔》（老彼得·勃鲁盖尔，1563）以油画完成，属于欧洲的灾变题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: the maker's The Tower of Babel (1563) renders the disasters theme in oil painting, within the human affairs
+  line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在欧洲的灾变题材条目之间，《巴别塔》（老彼得·勃鲁盖尔，1563）以油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Adding The Tower of Babel (the maker, 1563) to the Europe sequence has to do with oil painting and disasters:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -129,15 +124,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1563, for comparison with related works across periods.
+purpose_en: The Tower of Babel (the maker, 1563) enters the Europe sequence as an oil painting specimen for comparison across
+  periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1563，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《巴别塔》（老彼得·勃鲁盖尔，1563）补入欧洲序列，用来观察油画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《巴别塔》](https://pre19century.chenhua.net/paintings/1560s/bruegel-tower-of-babel-1563-8d7238dc.jpg)

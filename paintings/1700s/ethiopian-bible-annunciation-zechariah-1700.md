@@ -63,12 +63,10 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Annunciation to Zechariah British Library Add. MS 59874 Ethiopian Bible.jpg；Public
-  domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Annunciation to Zechariah British Library Add. MS 59874 Ethiopian Bible.jpg；Public domain；数字复制件。
 description_zh: 大英图书馆藏埃塞俄比亚圣经Add. MS 59874插图《天使向撒迦利亚报喜》：带翼天使站在祭坛前向年迈的撒迦利亚显现，人物以深色轮廓勾勒，衣袍施以红、褐、黄色，周围配有吉兹文经文。
-description_en: From British Library Add. MS 59874, an Ethiopian Bible illumination shows the winged angel appearing
-  to the aged Zechariah at the altar, figures outlined in dark line with red, brown and yellow robes beside Ge'ez
-  text.
+description_en: From British Library Add. MS 59874, an Ethiopian Bible illumination shows the winged angel appearing to the
+  aged Zechariah at the altar, figures outlined in dark line with red, brown and yellow robes beside Ge'ez text.
 note: '大英图书馆藏埃塞俄比亚圣经Add. MS 59874插图《天使向撒迦利亚报喜》：带翼天使站在祭坛前向年迈的撒迦利亚显现，人物以深色轮廓勾勒，衣袍施以红、褐、黄色，周围配有吉兹文经文。
 
 
@@ -82,8 +80,8 @@ note: '大英图书馆藏埃塞俄比亚圣经Add. MS 59874插图《天使向撒
 purpose_zh: 补入埃塞俄比亚圣经叙事插图，与已有手抄本单叶形成连续叙事与文字线索的补充。
 purpose_en: Adds an Ethiopian biblical narrative illumination to extend the region's manuscript and narrative coverage.
 why_here_zh: 此前撒哈拉以南非洲已有若干埃塞俄比亚手抄本单叶，但缺少明确呈现“天使向撒迦利亚报喜”这一叙事节点的页面；大英图书馆这件约1700年插图把圣经叙事、吉兹文文字与埃塞俄比亚绘画语言结合起来，可为连续叙事和文字线索提供直观样本。
-why_here_en: Earlier Ethiopian manuscript leaves lacked a clear Annunciation to Zechariah narrative; this British
-  Library page joins biblical sequence, Ge'ez script and Ethiopian painting language.
+why_here_en: Earlier Ethiopian manuscript leaves lacked a clear Annunciation to Zechariah narrative; this British Library
+  page joins biblical sequence, Ge'ez script and Ethiopian painting language.
 story_routes:
 - faith-visualized
 - continuous-narrative
@@ -127,15 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: British Library  Ethiopic Bible Selections
-  description: From British Library Add. MS 59874, an Ethiopian Bible illumination shows the winged angel appearing
-    to the aged Zechariah at the altar, figures outlined in dark line with red, brown and yellow robes beside Ge'ez
-    text.
+  description: From British Library Add. MS 59874, an Ethiopian Bible illumination shows the winged angel appearing to the
+    aged Zechariah at the altar, figures outlined in dark line with red, brown and yellow robes beside Ge'ez text.
   date_original: c. 1700
   source_ref: File:Annunciation to Zechariah British Library Add. MS 59874 Ethiopian Bible.jpg
   file_or_record: File:Annunciation to Zechariah British Library Add. MS 59874 Ethiopian Bible.jpg
 evidence:
-  claim: 'Annunciation to Zechariah, Ethiopian Bible (c. 1700), Ethiopian, anonymous; British Library, London (Add.
-    MS 59874); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Annunciation to Zechariah, Ethiopian Bible (c. 1700), Ethiopian, anonymous; British Library, London (Add. MS 59874);
+    source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Annunciation to Zechariah British Library Add. MS 59874 Ethiopian Bible.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Annunciation_to_Zechariah_British_Library_Add._MS_59874_Ethiopian_Bible.jpg
@@ -151,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1700 一致。
 ---
 
 ## 中文

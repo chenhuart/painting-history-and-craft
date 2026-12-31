@@ -79,12 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 杭州宫廷画家李嵩擅长细腻地描绘儿童、小贩及其各种商品。
-description_en: 'An album with color on silk painted in the early 13th century (1212): "The Little Knick-knack Seller" - a
-  peddler with a load of goods and a common man. The painting core is 24.1×26 cm, and the cardboard is 33.3×40.5 cm. The record
-  is signed by Li Song - the source records record that he was a court painter in Hangzhou. He was good at delicately depicting
-  children, vendors and various products. He was a painter and entered the art academy, and was known as "Li Sanlang". Currently
-  in the collection of the Cleveland Museum of Art, purchased from the Andrew R. and Martha Holden Jennings Fund, and'
+description_zh: 作为中国的一件绢本设色，《小玩意儿贩子》（李嵩，1212）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: 'The Knickknack Peddler (Li Song, 1212) sits under the human world: China, ink and colour on silk, daily life
+  theme. It can be set against works on the daily life theme from other periods to see how a different ink and colour on silk
+  treats the same subject.'
 note: '一幅作于十三世纪初（1212年）的绢本设色册页：《小玩意儿贩子》——货担小贩与市井小民。画芯24.1×26厘米，连同卡纸33.3×40.5厘米。记录署名李嵩——源著录记其为杭州宫廷画家，擅长细腻地描绘儿童、小贩及其各种商品，出身画工而入画院，人称「李三郎」。现藏克利夫兰艺术博物馆，经
   Andrew R. and Martha Holden Jennings Fund 购藏，以 CC0 开放。
 
@@ -147,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《小玩意儿贩子》（李嵩，1212）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Knickknack Peddler (Li Song, 1212) adds a Album leaf; ink and color on s sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated 1212, for comparison with related works
+why_here_zh: 《小玩意儿贩子》（李嵩，1212）进入中国序列，补的是绢本设色与日常题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'The Knickknack Peddler (Li Song, 1212) joins the China sequence because it pairs ink and colour on silk with
+  the daily life theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: The Knickknack Peddler (Li Song, 1212) enters the China sequence as an ink and colour on silk specimen for comparison
   across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1212，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中国的绢本设色例证，《小玩意儿贩子》（1212）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![小玩意儿贩子，绢本设色，1212](https://pre19century.chenhua.net/paintings/1210s/the-knickknack-peddler-1212-7213ba49.jpg)

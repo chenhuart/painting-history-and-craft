@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 菩萨头像残片，600–650年。中亚，克孜尔。壁画；图像：16.8 x 15.5厘米（6 5/8 x 6 1/8英寸）；整体：23.2 x 20.6厘米（9 1/8 x 8 1/8英寸）。
-description_en: 'A fragment of a mural painted around the beginning of the seventh century: only the head of the Bodhisattva
-  remains. The image part is 16.8 × 15.5 cm, and the entire edge is 23.2 × 20.6 cm. It comes from the Kizil Grottoes in the
-  Western Regions and dates from about 600-650. Documented by unnamed author, now in the collection of the Cleveland Museum
-  of Art, through the John L. Severance Fund, open under CC0.
-
-  The Kizil Grottoes, located in Baicheng County, Xinjiang today, are the center of Qiuci Buddhist art, which flourished from
-  about the third to the eighth century. Its murals are famous for'
+description_zh: 作为中国的一件壁画，《菩萨头像残片》（佚名，600–650）把信仰题材放在信仰主题里呈现。看画面时可先找到视线落点，再看壁画的材质怎样改变观看的节奏。
+description_en: Fragment with a Head of Bodhisattva (作者不详（源站未著录）, 600–650) — mural from China, faith theme, listed under faith.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 note: '一幅约作于七世纪初的壁画残片：仅存菩萨头像，图像部分16.8×15.5厘米，连同边缘整体23.2×20.6厘米。出自西域克孜尔石窟，年代约600–650年。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance
   基金入藏，以 CC0 开放。
 
@@ -148,18 +143,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《菩萨头像残片》（作者不详（源站未著录），600–650）为中国序列提供一件壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Fragment with a Head of Bodhisattva (作者不详（源站未著录）, 600–650) adds a fresco sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a fresco sample to the 中国 sequence, dated 600–650, for comparison with related works across periods.
+why_here_zh: 《菩萨头像残片》（佚名，600–650）之所以在中国序列里，是因为它把信仰题材做成了壁画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Fragment with a Head of Bodhisattva (作者不详（源站未著录）, 600–650) joins the China sequence because it pairs mural with
+  the faith theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Within the China sequence, Fragment with a Head of Bodhisattva (作者不详（源站未著录）, 600–650) provides a mural point of
+  comparison on the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件壁画样本，年代著录为600–650，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件壁画：《菩萨头像残片》，佚名，600–650——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![菩萨头像残片，壁画，600–650](https://pre19century.chenhua.net/paintings/600s/fragment-with-a-head-of-bodhisattva-600-5d1df031.jpg)

@@ -56,14 +56,9 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 库尔贝 1872 年之后的油画，54.5 × 65.5 厘米，克利夫兰艺术博物馆藏。白色悬崖从右侧伸进海面，海水是深绿与灰蓝；崖顶的草被画成几笔横线，天空占了大半。
-description_en: 'The cliff is hard and the sea is soft. Courbet used a scraper to stack the chalk rocks to give the stones
-  weight; the seawater only moved in a few strokes.
-
-  An oil painting after 1872: "Cliffs of Etretat". The source station records: The white cliff stretches into the sea from
-  the right side, and the sea water is dark green and gray-blue; the grass on the top of the cliff is drawn into several horizontal
-  lines, and the sky takes up most of it. Recorded and signed by Gustave Courbet - the standard bearer of realism, who sketched
-  on the coast of Normandy, France in his later years - now in the co'
+description_zh: 《埃特勒塔的悬崖》（居斯塔夫·库尔贝，after 1872）是一件欧洲油画作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under the cosmos comes the oil painting work The Cliff at Étretat (Gustave Courbet, after 1872) from Europe,
+  on the landscape theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 evidence:
   claim: 1872 年后，The Cliff at Étretat，居斯塔夫·库尔贝，克利夫兰艺术博物馆；馆藏开放数据核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -111,10 +106,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《埃特勒塔的悬崖》（居斯塔夫·库尔贝，after 1872）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Cliff at Étretat (Gustave Courbet, after 1872) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated after 1872, for comparison with related works across periods.
+why_here_zh: 在欧洲序列中，《埃特勒塔的悬崖》（居斯塔夫·库尔贝，after 1872）被当作油画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the Europe sequence, The Cliff at Étretat (Gustave Courbet, after 1872) is used as an oil painting sample
+  of the landscape theme; entries from the same region and from elsewhere can be set against it, making shifts in painting
+  tradition visible.
+purpose_en: The Cliff at Étretat (Gustave Courbet, after 1872) takes an oil painting spot in the Europe sequence, linking
+  works of the same region across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +123,12 @@ image_bytes: 155858
 image_original_sha256: 7e7c7a486e4d8c9541771e3b7941033f5111c5351c667e497ffaace1ba69a0ae
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为after 1872，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件油画：《埃特勒塔的悬崖》（居斯塔夫·库尔贝，after 1872），可与风景题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 悬崖是硬的，海是软的。库尔贝用刮刀把白垩岩堆起来，让石头有重量；海水只几笔，却一直在动。

@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Bowler - Table Bay - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 鲍勒从海湾一侧描绘桌湾：桌山平顶横亘于背景，山脚的城镇建筑与码头沿岸展开，前景及中景散布帆船、小艇与桅杆。画家以清晰的地平线、淡蓝灰海面与暖色建筑形成层次，把港口日常与桌山地标结合成一幅典型的开普敦城市海景。
-description_en: Bowler views Table Bay with the flat massif of Table Mountain behind, town buildings and the waterfront
-  spread along its base, and sailing craft and small boats dotting the foreground water. A clear horizon and pale
-  blue-grey sea frame the busy harbour beneath the mountain.
+description_en: Bowler views Table Bay with the flat massif of Table Mountain behind, town buildings and the waterfront spread
+  along its base, and sailing craft and small boats dotting the foreground water. A clear horizon and pale blue-grey sea frame
+  the busy harbour beneath the mountain.
 note: '鲍勒从海湾一侧描绘桌湾：桌山平顶横亘于背景，山脚的城镇建筑与码头沿岸展开，前景及中景散布帆船、小艇与桅杆。画家以清晰的地平线、淡蓝灰海面与暖色建筑形成层次，把港口日常与桌山地标结合成一幅典型的开普敦城市海景。
 
 
@@ -81,8 +81,8 @@ note: '鲍勒从海湾一侧描绘桌湾：桌山平顶横亘于背景，山脚�
 purpose_zh: 补入鲍勒的桌湾港口全景，与贝恩斯的海景形成同城、同时代的互文。
 purpose_en: Adds Bowler's Table Bay harbour view as a same-city, same-period counterpart to Baines's seascapes.
 why_here_zh: 贝恩斯与鲍勒都以开普敦港湾为主题，但鲍勒更侧重城镇、码头与日常航运；两件并置可以比较同一景观如何在殖民港口画中被反复描绘，也能补足站内南非城市海景的样本厚度与城市史层次。
-why_here_en: Baines and Bowler both painted Cape Town's harbour, but Bowler gives more weight to town, quay and
-  everyday shipping; pairing them lets readers compare how the same colonial port was repeatedly pictured.
+why_here_en: Baines and Bowler both painted Cape Town's harbour, but Bowler gives more weight to town, quay and everyday shipping;
+  pairing them lets readers compare how the same colonial port was repeatedly pictured.
 story_routes:
 - sky-sea-mountain-sublime
 - city-architecture
@@ -126,15 +126,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: VwGLDWHq16QW_A at Google Cultural Institute  maximum zoom level
-  description: Bowler views Table Bay with the flat massif of Table Mountain behind, town buildings and the waterfront
-    spread along its base, and sailing craft and small boats dotting the foreground water. A clear horizon and pale
-    blue-grey sea frame the busy harbour beneath the mountain.
+  description: Bowler views Table Bay with the flat massif of Table Mountain behind, town buildings and the waterfront spread
+    along its base, and sailing craft and small boats dotting the foreground water. A clear horizon and pale blue-grey sea
+    frame the busy harbour beneath the mountain.
   date_original: c. 1850s (before 1869)
   source_ref: File:Thomas Bowler - Table Bay - Google Art Project.jpg
   file_or_record: File:Thomas Bowler - Table Bay - Google Art Project.jpg
 evidence:
-  claim: 'Table Bay (c. 1850s (before 1869)), Thomas Bowler; Iziko South African National Gallery, Cape Town; source:
-    Wikimedia Commons file page and license metadata.'
+  claim: 'Table Bay (c. 1850s (before 1869)), Thomas Bowler; Iziko South African National Gallery, Cape Town; source: Wikimedia
+    Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Bowler - Table Bay - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Bowler_-_Table_Bay_-_Google_Art_Project.jpg
@@ -150,6 +150,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 1900date QS:P571,+1900-00-00T00:00:00Z/9（年 1900），与记录年份 1855 不一致，待核。
 ---
 
 ## 中文

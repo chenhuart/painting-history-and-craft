@@ -107,20 +107,12 @@ note: '卡米耶·毕沙罗 1897 年的石版画，图像 21 × 14.2 厘米，�
 
 
   在“城市与日常”的铁路线索里，圣拉扎尔街是印象派观察城市速度的样本：铁路车站周边的街道，是 19 世纪末巴黎新旧生活交汇的现场，毕沙罗用版画把它留了下来。'
-description_zh: 本页是一件收录于欧洲图像序列的石版画文献《巴黎圣拉扎尔街》，作者或署名为卡米耶·毕沙罗，年代著录为1897。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'One of Pissarro''s series of lithographs from the 1890s, using quick lines to record the flow of people and
-  street scenes around the Gare Saint-Lazare.
-
-  In the "railway" clue of "City and Everyday Life", the streets around the railway station are the entrance for the Impressionists
-  to observe the speed of the city.
-
-  Camille Pissarro’s 1897 lithograph, image 21 × 14.2 cm, entitled Rue Saint-Lazare, Paris, Cleveland Museum of Art, acquired
-  with a grant from the John L. Severance Fund, available under CC0.
-
-  This is one of Pissarro''s series of lithographs from the 1890s, using quick lines to record th'
-why_here_zh: 《巴黎圣拉扎尔街》（卡米耶·毕沙罗，1897）为欧洲序列提供一件石版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Rue Saint-Lazare, Paris (Camille Pissarro, 1897) adds a lithograph sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《巴黎圣拉扎尔街》（卡米耶·毕沙罗，1897）出自卡米耶·毕沙罗之手，欧洲，石版画。它属于街巷题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Rue Saint-Lazare, Paris (Camille Pissarro, 1897) — lithograph from Europe, streets theme, listed under human
+  affairs. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 欧洲序列用《巴黎圣拉扎尔街》（卡米耶·毕沙罗，1897）来代表石版画在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Camille Pissarro's Rue Saint-Lazare, Paris (1897) appears in the Europe sequence for the texture of its lithograph
+  and its handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -142,15 +134,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a lithograph sample to the 欧洲 sequence, dated 1897, for comparison with related works across periods.
+purpose_en: Adds Rue Saint-Lazare, Paris (Camille Pissarro, 1897) to the Europe sequence as a lithograph sample for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件石版画样本，年代著录为1897，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《巴黎圣拉扎尔街》（卡米耶·毕沙罗，1897）补入欧洲序列，用来观察石版画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 印度阿旃陀石窟第一窟《莲花手菩萨》壁画，约 5 世纪。
-description_en: 'The Ajanta Caves are located in Maharashtra, India. The mural of the Buddha with Lotus Hands in the first
-  cave was painted around the 5th century AD. The Bodhisattva wears a crown and gauze, holds a lotus in his right hand, his
-  body is slightly turned sideways, his eyes are lowered, and the background is dense branches and leaves and figures.
-
-  Ajanta painters used ocher, cinnabar, blue-green and white to cover the rock walls in layers, and then used thin lines to
-  outline the facial features and clothing patterns. The figure of the Bodhisattva is soft and full, with flowing lines. It
-  not only fo'
+description_zh: 古印度无名画师的《阿旃陀第一窟：莲花手菩萨》（约 5 世纪（450—500））以岩壁壁画呈现信仰题材，属于南亚的信仰一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Bodhisattva Padmapani, Ajanta Cave 1 (Anonymous Indian painter, 约 5 世纪（450—500）) — rock-wall mural from South
+  Asia, faith theme, listed under faith. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
 note: '阿旃陀石窟位于印度马哈拉施特拉邦，第一窟的莲花手菩萨壁画约作于公元 5 世纪。菩萨头戴宝冠、身披轻纱，右手持莲花，身体微微侧转，目光低垂，背景是浓密的枝叶与人物群像。
 
 
@@ -100,19 +96,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《阿旃陀第一窟：莲花手菩萨》（古印度无名画师，约 5 世纪（450—500））为南亚序列提供一件岩壁壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bodhisattva Padmapani, Ajanta Cave 1 (Anonymous Indian painter, 约 5 世纪（450—500）) adds a Mural painting on rock
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Mural painting on rock sample to the 南亚 sequence, dated 约 5 世纪（450—500）, for comparison with related works
-  across periods.
+why_here_zh: 选入《阿旃陀第一窟：莲花手菩萨》，是为了给南亚序列的信仰题材补一件岩壁壁画（古印度无名画师，约 5 世纪（450—500））；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Anonymous Indian painter's Bodhisattva Padmapani, Ajanta Cave 1 (约 5 世纪（450—500）) appears in the South Asia sequence
+  for the texture of its rock-wall mural and its handling of the faith theme; placed with works from other periods, lines
+  of continuity and break become clearer.
+purpose_en: Bodhisattva Padmapani, Ajanta Cave 1 (Anonymous Indian painter, 约 5 世纪（450—500）) joins the South Asia sequence
+  as a rock-wall mural point of reference on the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件岩壁壁画样本，年代著录为约 5 世纪（450—500），便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《阿旃陀第一窟：莲花手菩萨》——南亚序列中的岩壁壁画条目（约 5 世纪（450—500）），供与同地区及跨区域的信仰题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

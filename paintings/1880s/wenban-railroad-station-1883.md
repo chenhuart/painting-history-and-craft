@@ -105,19 +105,12 @@ note: '一幅 1883 年的蚀刻版画，题为《火车站》，作者是北美�
 
 
   车站是 19 世纪下半叶新技术的门户，也是身份交错的公共空间：旅客、搬运工、送行的人在同一屋顶下。温班没有画任何一场具体的出发，他画的是“出发”这件事本身。'
-description_zh: 本页是一件收录于北美图像序列的蚀刻版画文献《火车站》，作者或署名为西昂·朗利·温班，年代著录为1883。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Wenbaan used etchings to record the interior of the train station: steam, luggage, waiting people and architectural
-  structures together formed the entrance to the industrial era.
-
-  In the "railway" clue of "city and daily life", platforms, rooftops and crowds make "departure" an urban space that can
-  be viewed repeatedly.
-
-  An 1883 etching titled "The Railway Station" by the North American artist Sion Longley Wimbain, classified in the Realist
-  tradition, is in the collection of the Cleveland Museum of Art, donated by George P. Bradley and is open under CC0. The
-  picture records the interior of the t'
-why_here_zh: 《火车站》（西昂·朗利·温班，1883）为北美序列提供一件蚀刻版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Railroad Station (Sion Longley Wenban, 1883) adds a etching sample to the 北美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《火车站》（西昂·朗利·温班，1883）出自西昂·朗利·温班之手，北美，蚀刻版画。它属于街巷题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Railroad Station (Sion Longley Wenban, 1883) is an etching work from North America on the streets theme, set
+  with the human affairs works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 北美序列收下《火车站》（西昂·朗利·温班，1883），看的是它以蚀刻版画处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Sion Longley Wenban's Railroad Station (1883) appears in the North America sequence for the texture of its etching
+  and its handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -139,15 +132,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a etching sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Railroad Station (Sion Longley Wenban, 1883) provides an etching point of comparison
+  on the streets theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件蚀刻版画样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《火车站》（西昂·朗利·温班，1883）补入北美序列，用来观察蚀刻版画在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

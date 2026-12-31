@@ -111,21 +111,14 @@ note: '卢娜手持新月、驾双马战车越过地景；这是前望远镜时�
   看这枚牌先看月相：月亮牌的识别度全在「月」的形状——新月、满月或月轮中的女性侧脸。再看铜版线条：印刷的均匀线条与手画的差异，正是版画的签名。
 
   补充：牌面以铜版排线刻出月亮女神与双马战车，新月的形状是画面最显眼的符号；观看时先找卢娜的手持物，再看战车的朝向。'
-description_zh: 本页是一件收录于欧洲图像序列的铜版画文献《卢娜（月亮），天球系列第41号》，作者或署名为E 系列塔罗奇大师，年代著录为before 1467。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Luna holds the crescent moon and rides a chariot across the landscape; this is a pictorial understanding
-  of the moon in the pre-telescope era.
-
-  In the "space" clue of "landscape and nature", the moon is written as a goddess driving across the sky, and the night sky
-  has a narrative role.
-
-  A pre-1467 etching: Luna, Celestial Sphere Series No. 41. Record Signed E Series Talocchi Master, now in the collection
-  of the Cleveland Museum of Art, acquired by the Dudley P. Allen Fund, open under CC0, dimensions listed according to the
-  museum''s collection.
-
-  Luna is the moon goddess in Roman mythology and cor'
-why_here_zh: 《卢娜（月亮），天球系列第41号》（E 系列塔罗奇大师，before 1467）为欧洲序列提供一件铜版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series Tarocchi, before
-  1467) adds a engraving sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 《卢娜（月亮），天球系列第41号》（E 系列塔罗奇大师，before 1467）为欧洲的铜版画作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41), made by Master of the E-Series Tarocchi
+  in before 1467, is from Europe, in copperplate engraving, on the distance theme. It sits within the cosmos and the Europe
+  sequence, to be read beside works of the same region and of other periods; details follow the source page.'
+why_here_zh: 《卢娜（月亮），天球系列第41号》（E 系列塔罗奇大师，before 1467）被收进欧洲序列，看重的是它的铜版画质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) was chosen to give the Europe sequence a
+  copperplate engraving work on the distance theme (Master of the E-Series Tarocchi, before 1467); it reads well against entries
+  from the same region and from other periods.'
 story_routes:
 - material
 technique_tags:
@@ -147,15 +140,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a engraving sample to the 欧洲 sequence, dated before 1467, for comparison with related works across periods.
+purpose_en: 'In the Europe sequence, Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) (Master of the E-Series
+  Tarocchi, before 1467) serves as a copperplate engraving example of distance imagery.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲远方线索里加入《卢娜（月亮），天球系列第41号》（E 系列塔罗奇大师，before 1467），作为铜版画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 卢娜手持新月、驾双马战车越过地景；这是前望远镜时代对月亮的图像化理解。
 

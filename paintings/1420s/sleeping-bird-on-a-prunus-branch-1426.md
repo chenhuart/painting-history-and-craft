@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《梅花喜鹊图》，15世纪。边文进（中国，约1354–1428）。册页；绢本水墨；整体尺寸：24.3 x 21厘米（9 9/16 x 8 1/4英寸）。
-description_en: 'A fifteenth-century ink album on silk: plum blossoms and perching birds. The source note describes it as
-  "Picture of Plum Blossoms and Magpies" by Bian Wenjin (ca. 1354–1428), a representative of court flower-and-bird paintings
-  in the early fifteenth century. The overall size is 24.3 × 21 cm. It is now in the collection of the Cleveland Museum of
-  Art, donated by Dr. Sherman E. Lee and his wife, and is open under CC0.
-
-  This album page depicts plum blossoms and birds in ink without using color - the sparse branches of the plum blossoms and
-  the curled up bodies of the birds form a "quiet" structur'
+description_zh: 《栖息在梅枝上的睡鸟》（邊文進，1400s）——中国的绢本水墨，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under all things comes the ink on silk work Sleeping Bird on a Prunus Branch (Bian Wenjin, 1400s) from China,
+  on the text theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 note: '一幅十五世纪的绢本水墨册页：梅花与栖息的鸟。源注著录为《梅花喜鹊图》，作者边文进（约 1354–1428）——十五世纪前期宫廷花鸟画的代表——整体 24.3×21 厘米，现藏克利夫兰艺术博物馆，经 Sherman E. Lee 医生夫妇捐赠入藏，以
   CC0 开放。
 
@@ -149,19 +144,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《栖息在梅枝上的睡鸟》（邊文進，1400s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Sleeping Bird on a Prunus Branch (Bian Wenjin, 1400s) adds a album leaf; ink on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a album leaf; ink on silk sample to the 中国 sequence, dated 1400s, for comparison with related works across
-  periods.
+why_here_zh: 《栖息在梅枝上的睡鸟》归入中国序列，着眼点在绢本水墨与文字两个面向：1400s的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the China sequence, Sleeping Bird on a Prunus Branch (Bian Wenjin, 1400s) serves as an example of ink on silk
+  and text imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and
+  changed over time.
+purpose_en: Sleeping Bird on a Prunus Branch (Bian Wenjin, 1400s) joins the China sequence as an ink on silk point of reference
+  on the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中国的绢本水墨例证，《栖息在梅枝上的睡鸟》（1400s）可与本序列万物主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![栖息在梅枝上的睡鸟，绢本水墨，1400s](https://pre19century.chenhua.net/paintings/1420s/sleeping-bird-on-a-prunus-branch-1426-31937649.jpg)

@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 一位莫卧儿王子在荒野中遇到了一只狮子，他镇定自若，一剑将其斩杀。
-description_en: 'A Mughal miniature page, circa 1600: Prince on Horseback Hunting a Lion in a Rocky Landscape, 33 x 22.2 cm,
-  tempera, ink and gold on paper. Record signed Khem Karan - Mughal court painter; now in the Cleveland Museum of Art, donated
-  to the collection by several collectors, open under CC0.
-
-  Source Note: A Mughal prince encountered a lion in the wilderness. He calmly killed it with one sword. Lion hunting is a
-  classic metaphor for royal power: the confrontation between the prince and the lion is borne by the position and posture
-  in the picture - the man is small and the mountain is huge, but the'
+description_zh: 《骑马的王子在岩石景观中猎狮》（Khem Karan，c. 1600）为南亚的蛋彩作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A Mounted Prince Hunting Lion in a Rocky Landscape (Khem Karan, c. 1600) is a tempera work from South Asia,
+  belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface of the
+  tempera is handled; title, maker and date follow the source record.
 note: '一幅约 1600 年的莫卧儿细密画画页：《骑马的王子在岩石景观中猎狮》，整页 33×22.2 厘米，蛋彩、墨与金施于纸上。记录署名 Khem Karan——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放。
 
 
@@ -153,19 +149,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《骑马的王子在岩石景观中猎狮》（Khem Karan，c. 1600）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Mounted Prince Hunting Lion in a Rocky Landscape (Khem Karan, c. 1600) adds a Gum tempera, ink, and gold on  sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1600, for comparison with related
-  works across periods.
+why_here_zh: 在南亚序列里，《骑马的王子在岩石景观中猎狮》（Khem Karan，c. 1600）是蛋彩与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: Placed in the South Asia sequence, A Mounted Prince Hunting Lion in a Rocky Landscape (Khem Karan, c. 1600) adds
+  a tempera sample and a reference point for the faces theme; read with works from the same region and beyond, the thread
+  becomes fuller.
+purpose_en: Adds Khem Karan's A Mounted Prince Hunting Lion in a Rocky Landscape (c. 1600) to the South Asia sequence as a
+  further tempera sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1600，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《骑马的王子在岩石景观中猎狮》（Khem Karan，c. 1600）补入南亚序列，用来观察蛋彩在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![骑马的王子在岩石景观中猎狮，蛋彩，c. 1600](https://pre19century.chenhua.net/paintings/1590s/a-mounted-prince-hunting-lion-in-a-rocky-landscape-1595-1f986822.jpg)

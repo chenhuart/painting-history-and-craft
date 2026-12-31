@@ -91,17 +91,12 @@ note: '一幅1815年的静物画：《橙子与书》。记录署名 Raphaelle P
 
 
   看这幅画先找光源：橙子的高光落在哪一侧、书脊的暗面多深——皮尔的静物以「摸得着」的质感著称；再看橙子与书的位置关系：水果与书并置，是那个年代静物画惯用的「感官与理智」的对话。'
-description_zh: 本页是一件收录于跨地域图像序列的绘画文献《橙与书》静物》，作者或署名为Raphaelle Peale，年代著录为1815。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A still life from 1815: "Oranges and Books". Record signed by Raphaelle Peale (Raphaelle Peale, 1774–1825)—the
-  first professional still life painter in the United States and brother of Charles Wilson Peale—currently in the Los Angeles
-  County Museum of Art (LACMA 83.1.13), public domain; the source site does not record the size and painting details. This
-  article is condensed into the text of the file card according to the field and subject matter.
-
-  Peale started with miniature portraits in Philadelphia in his early years, and later specialized in still lifes after suffering
-  from alcoholism. He i'
-why_here_zh: 《橙与书》静物》（Raphaelle Peale，1815）为跨地域序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Still Life with Orange and Book (Raphaelle Peale, 1815) adds a 绘画 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Raphaelle Peale的Still life with orange and book（1815）以绘画呈现痕迹题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The transregional work Still Life with Orange and Book (Raphaelle Peale, 1815) is made in painting. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the painting.
+why_here_zh: 把Still life with orange and book（Raphaelle Peale，1815）放进跨地域序列，既补绘画样本，也给痕迹题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The transregional sequence keeps Still Life with Orange and Book (Raphaelle Peale, 1815) for its painting handling
+  of the traces theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -123,15 +118,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 绘画 sample to the 跨地域 sequence, dated 1815, for comparison with related works across periods.
+purpose_en: Still Life with Orange and Book (Raphaelle Peale, 1815) fills a painting place in the transregional sequence,
+  allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1815，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Still life with orange and book（Raphaelle Peale，1815）收入跨地域序列，让绘画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Still life with orange and book](https://paint19c.chenhua.net/paintings/1810s/auto-d49e9fd0-31a6f0d2.jpg)

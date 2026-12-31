@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 雅各布·范·胡尔斯东克（Jacob van Hulsdonck）描绘了一系列色彩缤纷的食物和餐具，从陶制餐盘到精致的中国瓷器应有尽有，后者是一种昂贵的奢侈品，
-description_en: 'An early Baroque oil painting on wood still life: "Meat, Fish, Vegetables and Fruits", 7.5 x 1.04 cm. Record
-  signed Jacob van Hulsdonck, dated circa 1615-1620, now in the collection of the Cleveland Museum of Art, gifted by Janice
-  Hammond and Edward Hemmelgarn, open under CC0.
-
-  The source book highlights a class clue in the picture: the colorful food and tableware on the table range from earthenware
-  plates to exquisite Chinese porcelain, which was an expensive luxury item at the time. Dutch still life in the early seventeenth
-  century had just become an independent subject from the corner of mur'
+description_zh: 《静物：肉类、鱼类、蔬菜和水果》由Jacob van Hulsdonck作于c. 1615–20，欧洲，木板油画，馆藏题材。它被放进万物主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Still Life with Meat, Fish, Vegetables, and Fruit (Jacob van Hulsdonck, c. 1615–20) sits under all things:
+  Europe, oil on panel, museum collections theme. It can be set against works on the museum collections theme from other periods
+  to see how a different oil on panel treats the same subject.'
 note: '一幅巴洛克早期的木板油画静物：《肉类、鱼类、蔬菜和水果》，七一点.五×一〇四厘米。记录署名 Jacob van Hulsdonck（雅各布·范·胡尔斯东克），年代标为约 1615 至 1620 年，现藏克利夫兰艺术博物馆，由 Janice
   Hammond 与 Edward Hemmelgarn 捐赠，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《静物：肉类、鱼类、蔬菜和水果》（Jacob van Hulsdonck，c. 1615–20）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Still Life with Meat, Fish, Vegetables, and Fruit (Jacob van Hulsdonck, c. 1615–20) adds a Oil on panel, the
-  reverse prep sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on panel, the reverse prepared with gesso sample to the 欧洲 sequence, dated c. 1615–20, for comparison
-  with related works across periods.
+why_here_zh: 把《静物：肉类、鱼类、蔬菜和水果》（Jacob van Hulsdonck，c. 1615–20）放进欧洲序列，既补木板油画样本，也给馆藏题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the Europe sequence, Still Life with Meat, Fish, Vegetables, and Fruit (Jacob van Hulsdonck, c. 1615–20) serves
+  as an example of oil on panel and museum collections imagery; set against works from the same region and elsewhere, it shows
+  how painting conventions carried on and changed over time.
+purpose_en: Within the Europe sequence, Still Life with Meat, Fish, Vegetables, and Fruit (Jacob van Hulsdonck, c. 1615–20)
+  provides an oil on panel point of comparison on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1615–20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件木板油画样本：《静物：肉类、鱼类、蔬菜和水果》，c. 1615–20，可与同地区及跨时段的馆藏题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![静物：肉类、鱼类、蔬菜和水果，木板油画，c. 1615–20](https://pre19century.chenhua.net/paintings/1610s/still-life-with-meat-fish-vegetables-and-fruit-1615-f7960f95.jpg)

@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这幅挂轴中，鸟儿在松、竹、梅花（“岁寒三友”）之间栖息嬉戏。由于它们在冬季的耐寒性，它们象征着
-description_en: 'A hanging scroll with colors on silk from the early 15th century: pine, bamboo and plum blossoms, the "Three
-  Friends of Suihan" occupy the frame of the painting, with hundreds of birds perching, flying and preening. The record is
-  signed by Bian Wenjin, a painter famous for his flower and bird themes in the early fifteenth century. The work was painted
-  between 1400 and 1425. It is now in the collection of the Cleveland Museum of Art. It was acquired through the Severance
-  and Greta Millikin Collection Fund. The painting is 153.5 × 95.4 cm. It is open under CC0.
-
-  The three friends are all cold-res'
+description_zh: 《百鸟与三友》（邊文進，1400–1425）是一件中国绢本设色作品，题材为馆藏。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The China work A Hundred Birds and the Three Friends (Bian Wenjin, 1400–1425) is made in ink and colour on
+  silk. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the ink and colour
+  on silk.
 note: '一幅十五世纪初的绢本设色挂轴：松、竹、梅「岁寒三友」占据画面骨架，上百只禽鸟栖息、飞鸣、理羽其间。记录署名邊文進——十五世纪前期以花鸟题材见长的画家——作品约作于 1400 至 1425 年间，现藏克利夫兰艺术博物馆，经 Severance
   与 Greta Millikin 购藏基金入藏，画心 153.5×95.4 厘米，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《百鸟与三友》（邊文進，1400–1425）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: A Hundred Birds and the Three Friends (Bian Wenjin, 1400–1425) adds a hanging scroll; ink and color  sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and color on silk sample to the 中国 sequence, dated 1400–1425, for comparison with related
-  works across periods.
+why_here_zh: 邊文進的《百鸟与三友》（1400–1425）出现在中国序列，凭的是绢本设色的质地与馆藏的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Placed in the China sequence, A Hundred Birds and the Three Friends (Bian Wenjin, 1400–1425) adds an ink and
+  colour on silk sample and a reference point for the museum collections theme; read with works from the same region and beyond,
+  the thread becomes fuller.
+purpose_en: Brings A Hundred Birds and the Three Friends (Bian Wenjin, 1400–1425) into the China sequence as an ink and colour
+  on silk reference point for the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1400–1425，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国绢本设色在这一时期的样子，可以把《百鸟与三友》（邊文進，1400–1425）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![百鸟与三友，绢本设色，1400–1425](https://pre19century.chenhua.net/paintings/1400s/a-hundred-birds-and-the-three-friends-1400-f9a7883c.jpg)

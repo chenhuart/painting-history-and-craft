@@ -94,17 +94,14 @@ note: '一幅巴洛克晚期的小型油画：《戴珍珠耳环的少女》，�
 
 
   看这幅小画先做一件事：只找那颗珍珠，再看它的反光。维米尔的珍珠被画成两三个光点——先看光点怎么排，再看它把视线引回眼睛的那条线。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《戴珍珠耳环的少女》，作者或署名为约翰内斯·维米尔，年代著录为约1665。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A small oil painting from the late Baroque period: "Girl with a Pearl Earring", 44.5 x 39 cm. This work by
-  Johannes Vermeer circa 1665 is in the public domain at the Mauritshuis, The Hague.
-
-  On the screen, which is less than half a meter long, a girl looking sideways and looking back occupies the entire space:
-  a dark blue headscarf, a yellow top, a hanging pearl, and the background is almost completely black. Only about thirty of
-  Vermeer''s works have survived, and this one has been repeatedly discussed due to its small size and soft lighting; the
-  identity of the "Girl" is uncertain, and it is c'
-why_here_zh: 《戴珍珠耳环的少女》（约翰内斯·维米尔，约1665）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Girl with a Pearl Earring (约翰内斯·维米尔, 约1665) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《戴珍珠耳环的少女》（约翰内斯·维米尔，约1665）为欧洲的油画作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Girl with a Pearl Earring (the maker, 约1665) is an oil painting work from Europe, belonging to the faces theme
+  under the human world. Look first at how the subject is arranged and how the surface of the oil painting is handled; title,
+  maker and date follow the source record.
+why_here_zh: 欧洲序列收下《戴珍珠耳环的少女》（约翰内斯·维米尔，约1665），看的是它以油画处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Girl with a Pearl Earring (the maker, 约1665) serves as an example of oil painting and
+  faces imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -126,15 +123,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1665, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Girl with a Pearl Earring (the maker, 约1665) serves as an oil painting example of faces
+  imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1665，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《戴珍珠耳环的少女》（约翰内斯·维米尔，约1665）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《戴珍珠耳环的少女》](https://pre19century.chenhua.net/paintings/1660s/vermeer-girl-pearl-earring-1665-c77be6fc.jpg)

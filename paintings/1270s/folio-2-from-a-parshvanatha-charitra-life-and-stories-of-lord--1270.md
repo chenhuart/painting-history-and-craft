@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（耆那教中的解脱者）帕什瓦（Parshva）的一生和九世前生。
-description_en: 'A palm leaf manuscript dated from the late 13th to the early 14th century (around 1275–1300): Page 2 of Parshwanatha
-  Charitra - the front shows a monk preaching to his disciples and lay people, and the back has text. Overall 6.7×32.4 cm.
-  Documented by unnamed author, now in the collection of the Cleveland Museum of Art, purchased from the J. H. Wade Foundation,
-  and available under CC0.
-
-  The source description gives the background of the subject matter: This leaf comes from the beginning of a manuscript, which
-  tells the life and nine previous lives of Parshva, the penultimate Jain (liberator) -'
+description_zh: 《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面）》（佚名，c. 1275–1300）是一件南亚蛋彩作品，题材为文字。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching
+  to a disciple with a lay audience (recto); Text (verso) (作者不详（源站未著录）, c. 1275–1300) sits under all things: South Asia, tempera,
+  text theme. It can be set against works on the text theme from other periods to see how a different tempera treats the same
+  subject.'
 note: '一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页——正面为僧侣向弟子和俗众宣讲，背面为文字。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H.
   Wade 基金购藏，以 CC0 开放。
 
@@ -144,19 +141,24 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）》（作者不详（源站未著录），c. 1275–1300）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva (作者不详（源站未著录）, c. 1275–1300) adds a Gum
-  tempera and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275–1300, for comparison with related
-  works across periods.
+why_here_zh: 南亚序列用《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面）》（佚名，c. 1275–1300）来代表蛋彩在文字题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'In the South Asia sequence, Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri:
+  Monk preaching to a disciple with a lay audience (recto); Text (verso) (作者不详（源站未著录）, c. 1275–1300) serves as an example
+  of tempera and text imagery; set against works from the same region and elsewhere, it shows how painting conventions carried
+  on and changed over time.'
+purpose_en: 'Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to
+  a disciple with a lay audience (recto); Text (verso) (作者不详（源站未著录）, c. 1275–1300) enters the South Asia sequence as a tempera
+  specimen for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件蛋彩：《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面）》，佚名，c. 1275–1300——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-parshvanatha-charitra-life-and-stories-of-lord--1270-dbfcfff4.jpg)

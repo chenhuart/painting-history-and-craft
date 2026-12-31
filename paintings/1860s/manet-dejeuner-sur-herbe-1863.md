@@ -84,17 +84,12 @@ note: '一幅1863年的布面油画：《草地上的午餐》——两名衣冠
 
 
   看这幅画先找那道目光：裸女的眼睛直接对着画外——模特不是女神，是女人；再看前景沐浴者与中景野餐的关系，纵深被压成一个平面舞台，透视让位给了观看。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《草地上的午餐》，作者或署名为爱德华·马奈，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1863 oil painting on canvas: "Luncheon on the Grass" - two well-dressed men and a naked woman sitting
-  on the grass in the countryside, with another naked woman bathing by the water in the foreground. Recorded signed by Édouard
-  Manet (1832–1883) - a key figure in France''s transition from realism to modernism - now in the Musée d''Orsay, Paris, 207
-  x 265 cm, public domain.
-
-  This painting was exhibited at the Salon of the Unfaithful in 1863 and became a scandal: the nude woman''s gaze is directed
-  towards the viewer, with no mythical excuse - the nudity is no longer hidden behind the name of Venus'
-why_here_zh: 《草地上的午餐》（爱德华·马奈，1863）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 草地上的午餐 (爱德华·马奈, 1863) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《草地上的午餐》（爱德华·马奈，1863）出自爱德华·马奈之手，欧洲，油画（布面）。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: An oil on canvas work from Europe, 《草地上的午餐》 (the maker, 1863) presents the faces theme under the human world.
+  Find where the eye settles first, then see how the oil on canvas surface changes the pace of looking.
+why_here_zh: 爱德华·马奈的《草地上的午餐》（1863）出现在欧洲序列，凭的是油画（布面）的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 《草地上的午餐》 (the maker, 1863) is in the Europe sequence because it turns the faces theme into an oil on canvas image;
+  read with other entries, differences of period and medium come to the fore.
 story_routes:
 - nature
 technique_tags:
@@ -116,15 +111,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1863, for comparison with related works across periods.
+purpose_en: 《草地上的午餐》 (the maker, 1863) enters the Europe sequence as an oil on canvas specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《草地上的午餐》（爱德华·马奈，1863）放进欧洲绘画的面孔线索，与同序列的油画（布面）作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《草地上的午餐》](https://paint19c.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg)

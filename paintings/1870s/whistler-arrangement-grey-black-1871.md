@@ -84,17 +84,12 @@ note: '一幅1871年的布面油画：《灰与黑的协奏曲：画家母亲肖
 
 
   看这幅画先读标题：协奏曲意味着音乐而非叙述，人物只是色调的乐器；再看母亲搭在扶手上的手与膝上的书——那两块灰白的色块，就是整支灰与黑曲子的两个主音，门外的街道是低音部。'
-description_zh: 本页是一件收录于北美图像序列的油画（布面）文献《灰与黑的协奏曲：画家母亲肖像》，作者或署名为詹姆斯·麦克尼尔·惠斯勒，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas from 1871: "Concerto in Gray and Black: Portrait of the Painter''s Mother" - the
-  mother is sitting in a gray-toned interior, with white curtains hanging behind her and an open door revealing the street.
-  The record is signed by James McNeill Whistler (1834–1903) - a British painter living in the United States, famous for his
-  nocturnes and concerto-style compositions - now in the Musée d''Orsay, Paris, the painting is 144.3 × 162.4 cm, public domain.
-
-  Whistler titled this painting "Concerto of Gray and Black": the portrait is treated as a composition of tones rather than
-  a'
-why_here_zh: 《灰与黑的协奏曲：画家母亲肖像》（詹姆斯·麦克尼尔·惠斯勒，1871）为北美序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 灰与黑的协奏曲：画家母亲肖像 (詹姆斯·麦克尼尔·惠斯勒, 1871) adds a 油画（布面） sample to the 北美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《灰与黑的协奏曲：画家母亲肖像》（詹姆斯·麦克尼尔·惠斯勒，1871）是一件北美油画（布面）作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 《灰与黑的协奏曲：画家母亲肖像》 (the maker, 1871) — oil on canvas from North America, faces theme, listed under the human
+  world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 《灰与黑的协奏曲：画家母亲肖像》（詹姆斯·麦克尼尔·惠斯勒，1871）被收进北美序列，看重的是它的油画（布面）质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the North America sequence, 《灰与黑的协奏曲：画家母亲肖像》 (the maker, 1871) adds an oil on canvas sample and a reference
+  point for the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -116,15 +111,18 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-purpose_en: Adds a 油画（布面） sample to the 北美 sequence, dated 1871, for comparison with related works across periods.
+purpose_en: Adds the maker's 《灰与黑的协奏曲：画家母亲肖像》 (1871) to the North America sequence as a further oil on canvas sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件油画（布面）样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的一件油画（布面）样本：《灰与黑的协奏曲：画家母亲肖像》，1871，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《灰与黑的协奏曲：画家母亲肖像》](https://paint19c.chenhua.net/paintings/1870s/whistler-arrangement-grey-black-1871-8bb68f0f.jpg)

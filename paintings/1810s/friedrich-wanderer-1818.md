@@ -84,17 +84,12 @@ note: '一幅约1818年的布面油画：《雾海上的漫游者》——黑衣
 
 
   看这幅画先走一遍层次：近景的岩、中景的树与雾、远景的山尖，三层之间只隔着云；再想那个背影——他站的地方，正是你此刻站的地方。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《雾海上的漫游者》，作者或署名为卡斯帕·大卫·弗里德里希，年代著录为约1818。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting on canvas circa 1818: "Wanderer on the Sea of ​​Fog" - a man in black stands with his back
-  to the viewer, standing on the top of a rugged rock, overlooking the sea of ​​clouds flowing over the mountains. Recorded
-  signed by Caspar David Friedrich - the founder of German Romantic landscape painting - now in the Hamburg Kunsthalle, Hamburg.
-  The painting is 94.8 × 74.8 cm. It is in the public domain.
-
-  Deeply influenced by Lutheran piety and Enlightenment natural philosophy, Friedrich painted landscapes as "inner mirrors":
-  mountains, fog, and light are all spiritual signposts. The fi'
-why_here_zh: 《雾海上的漫游者》（卡斯帕·大卫·弗里德里希，约1818）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 雾海上的漫游者 (卡斯帕·大卫·弗里德里希, 约1818) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 《雾海上的漫游者》（卡斯帕·大卫·弗里德里希，约1818）是欧洲的一件油画（布面）作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理油画（布面）的表面与层次；题名、作者与年代均依来源页著录。
+description_en: '《雾海上的漫游者》 (the maker, 约1818) sits under the cosmos: Europe, oil on canvas, landscape theme. It can be set
+  against works on the landscape theme from other periods to see how a different oil on canvas treats the same subject.'
+why_here_zh: 在欧洲序列里，《雾海上的漫游者》（卡斯帕·大卫·弗里德里希，约1818）是油画（布面）与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: Placed in the Europe sequence, 《雾海上的漫游者》 (the maker, 约1818) adds an oil on canvas sample and a reference point
+  for the landscape theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -116,15 +111,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 约1818, for comparison with related works across periods.
+purpose_en: Adds 《雾海上的漫游者》 (the maker, 约1818) to the Europe sequence as an oil on canvas sample for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为约1818，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《雾海上的漫游者》（卡斯帕·大卫·弗里德里希，约1818）补入欧洲序列，用来观察油画（布面）在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《雾海上的漫游者》](https://paint19c.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg)

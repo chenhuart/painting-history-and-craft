@@ -56,20 +56,20 @@ image_repo: pre19century
 image_original_sha256: 4d4c71d07c096a4e8451edf2d9d8323efbf6705ff2e46301275a232ae2d43973
 image_processing: long-edge-1600-q82
 image_alt_zh: 《圣母圣婴与天使、基督生平及诸圣》（埃塞俄比亚佚名画师，17世纪初）
-image_alt_en: The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints (Ethiopian, anonymous,
-  early 17th century)
+image_alt_en: The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints (Ethiopian, anonymous, early
+  17th century)
 image_credit: 维基共享资源，Public domain；原作：埃塞俄比亚佚名画师；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Ethiopian, anonymous; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ,
-  and Saints - Walters 364 - Back.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints
+  - Walters 364 - Back.jpg；Public domain；数字复制件。
 description_zh: 沃尔特斯藏埃塞俄比亚三联画背板（17世纪初）：中央为圣母玛利亚怀抱圣婴，两侧由天使护卫，周围分格排列基督生平场景与圣徒；人物正面端坐，眼睛大而对称，红、黄、蓝用色鲜明。
-description_en: The back of an early seventeenth-century Ethiopian triptych centres on Mary and the Christ Child
-  flanked by archangels, surrounded by compartments of Christ's life and saints; frontal figures with large symmetrical
-  eyes use vivid red, yellow and blue.
+description_en: The back of an early seventeenth-century Ethiopian triptych centres on Mary and the Christ Child flanked by
+  archangels, surrounded by compartments of Christ's life and saints; frontal figures with large symmetrical eyes use vivid
+  red, yellow and blue.
 note: '沃尔特斯藏埃塞俄比亚三联画背板（17世纪初）：中央为圣母玛利亚怀抱圣婴，两侧由天使护卫，周围分格排列基督生平场景与圣徒；人物正面端坐，眼睛大而对称，红、黄、蓝用色鲜明。
 
 
@@ -84,8 +84,8 @@ purpose_zh: 补入埃塞俄比亚17世纪多格叙述圣像，补足该区域木
 purpose_en: Adds a seventeenth-century Ethiopian narrative icon, strengthening the region's tempera panel and Christological
   imagery.
 why_here_zh: 此前撒哈拉以南非洲已有若干单叶手抄本，缺少把圣母圣像与基督生平分格叙事合在一件木板上的样本；沃尔特斯36.4让读者同时看到埃塞俄比亚圣像的拜占庭渊源与本地多格叙事，补强信仰与连续叙事线索。
-why_here_en: Earlier Sub-Saharan entries had several manuscript leaves but no wooden icon combining Marian image
-  and compartmented Christ narrative; Walters 36.4 shows both Byzantine ancestry and local narrative structure.
+why_here_en: Earlier Sub-Saharan entries had several manuscript leaves but no wooden icon combining Marian image and compartmented
+  Christ narrative; Walters 36.4 shows both Byzantine ancestry and local narrative structure.
 story_routes:
 - faith-visualized
 - death-afterlife-dream
@@ -129,21 +129,20 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 'Walters Art Museum  :        Home page         Info about artwork'
-  description: The back of an early seventeenth-century Ethiopian triptych centres on Mary and the Christ Child
-    flanked by archangels, surrounded by compartments of Christ's life and saints; frontal figures with large symmetrical
-    eyes use vivid red, yellow and blue.
+  description: The back of an early seventeenth-century Ethiopian triptych centres on Mary and the Christ Child flanked by
+    archangels, surrounded by compartments of Christ's life and saints; frontal figures with large symmetrical eyes use vivid
+    red, yellow and blue.
   date_original: early 17th century
-  source_ref: File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints
-    - Walters 364 - Back.jpg
-  file_or_record: File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints
-    - Walters 364 - Back.jpg
+  source_ref: File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints - Walters
+    364 - Back.jpg
+  file_or_record: File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints - Walters
+    364 - Back.jpg
 evidence:
-  claim: 'The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints (early 17th century),
-    Ethiopian, anonymous; Walters Art Museum, Baltimore (Walters 36.4); source: Wikimedia Commons file page and
-    license metadata.'
+  claim: 'The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints (early 17th century), Ethiopian,
+    anonymous; Walters Art Museum, Baltimore (Walters 36.4); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints
-    - Walters 364 - Back.jpg
+  catalog_id: File:Ethiopian - The Virgin and Child with Archangels, Scenes from the Life of Christ, and Saints - Walters
+    364 - Back.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ethiopian_-_The_Virgin_and_Child_with_Archangels,_Scenes_from_the_Life_of_Christ,_and_Saints_-_Walters_364_-_Back.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -157,6 +156,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 early 17th centurydate QS:P571,+1650-00-00T00:00:00Z/7 (Early Gondarine)（年 1650），与记录年份
+  1620 不一致，待核。
 ---
 
 ## 中文

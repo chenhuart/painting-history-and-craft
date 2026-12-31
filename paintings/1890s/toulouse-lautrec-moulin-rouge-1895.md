@@ -56,15 +56,10 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 洛特雷克 1892–1895 年的油画，123 × 141 厘米，芝加哥艺术博物馆藏。舞厅里一群人围桌而坐，右侧高个女人戴着帽子，远处舞池被一道斜栏切开；灯光把脸压成绿、黄、粉三块。
-description_en: 'The light is green and so is the face. Lautrec painted nightlife as a row of seated people: everyone is present,
-  everyone is distracted.
-
-  Oil on canvas by Lautrec, 1892-1895, 123 × 141 cm, entitled "At the Moulin Rouge", Art Institute of Chicago, public domain.
-  A group of people were sitting around a table in the ballroom. The tall woman on the right was wearing a hat. The dance
-  floor in the distance was cut by a diagonal railing; the lights made her face appear green, yellow and pink.
-
-  Lautrec was a chronicler of Parisian nightlife, and the Moulin Rouge and ballrooms were the places he painted'
+description_zh: 《在红磨坊》（亨利·德·图卢兹-洛特雷克，1892–95）是欧洲的一件油画作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Henri de Toulouse-Lautrec's At the Moulin Rouge (1892–95) renders the daily life theme in oil painting, within
+  the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
 evidence:
   claim: 1892–95，At the Moulin Rouge，亨利·德·图卢兹-洛特雷克，芝加哥艺术博物馆；馆藏 API 与共享资源文件页核对。
   basis: 馆藏 API（题名、年代、尺寸、编号）与共享资源文件页（许可、图像）
@@ -114,10 +109,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《在红磨坊》（亨利·德·图卢兹-洛特雷克，1892–95）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: At the Moulin Rouge (Henri de Toulouse-Lautrec, 1892–95) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1892–95, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《在红磨坊》（亨利·德·图卢兹-洛特雷克，1892–95）是油画与日常题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: In the Europe sequence, At the Moulin Rouge (Henri de Toulouse-Lautrec, 1892–95) serves as an example of oil
+  painting and daily life imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: At the Moulin Rouge (Henri de Toulouse-Lautrec, 1892–95) joins the Europe sequence as an oil painting point of
+  reference on the daily life theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +126,12 @@ image_bytes: 309697
 image_original_sha256: 66dd4907bf13a552a7c29f68d1379cf094ca3bae5ab733d9ce434c57c643e826
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1892–95，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件油画：《在红磨坊》，亨利·德·图卢兹-洛特雷克，1892–95——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 灯是绿的，脸也是绿的。洛特雷克把夜生活画成一排坐着的人：每个人都在场，每个人都在走神。

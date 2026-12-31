@@ -94,17 +94,12 @@ note: '一幅约 1534–1540 年的油画：《长颈圣母》。画心 216×132
 
 
   看这幅画先看比例：从圣母的肩到下巴有几倍于常人的长度——先接受它，再看它如何把视线引向圣婴；再看背景的拱与透视：对称的秩序是矫饰主义的信仰。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《长颈圣母》，作者或署名为帕米贾尼诺，年代著录为约1534–1540。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting circa 1534–1540: Madonna with a Long Neck. Center 216 x 132 cm, signed Parmigianino, now
-  in the Uffizi Gallery, Florence, open to the public domain. The source site does not provide a description of the picture.
-  Here is an overview based on generally accepted art history knowledge.
-
-  This piece is an iconic work of Mannerism: the Madonna’s neck is elongated to unanatomical proportions, and her fingers
-  and shoulder lines are equally slender and extraordinary—the elongation is not for the sake of realism, but for “grazia”:
-  Mannerists believe that art should transcend nature and ach'
-why_here_zh: 《长颈圣母》（帕米贾尼诺，约1534–1540）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Madonna with the Long Neck (帕米贾尼诺, 约1534–1540) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为欧洲的一件油画，《长颈圣母》（帕米贾尼诺，约1534–1540）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画的材质怎样改变观看的节奏。
+description_en: Madonna with the Long Neck (the maker, 约1534–1540) is a work from Europe in oil painting on the faces theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 在欧洲序列里，《长颈圣母》（帕米贾尼诺，约1534–1540）是油画与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Adding Madonna with the Long Neck (the maker, 约1534–1540) to the Europe sequence has to do with oil painting
+  and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1534–1540, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Madonna with the Long Neck (the maker, 约1534–1540) serves as an oil painting example of
+  faces imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1534–1540，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《长颈圣母》（帕米贾尼诺，约1534–1540）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《长颈圣母》](https://pre19century.chenhua.net/paintings/1530s/parmigianino-madonna-long-neck-1535-192c94b4.jpg)

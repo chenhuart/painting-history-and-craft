@@ -112,20 +112,12 @@ note: '马克斯·贝克曼 1949 年的布面油画，89.4 × 142 厘米，题�
 
 
   在“人物与自我”的战后线索里，战后神话不是胜利叙事，而是控诉：贝克曼用神话的壳，装下战争与暴行的核。'
-description_zh: 本页是一件收录于欧洲图像序列的布面油画文献《珀耳修斯的最后一役》，作者或署名为马克斯·贝克曼，年代著录为1949。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Beckmann rewrites the Perseus myth in the aftermath of World War II and the nuclear threat: the hero dresses
-  in women''s clothing, surrounded by carnage that does not exist in the myth, and victory is turned into an indictment.
-
-  In the "post-war" clue of "character and self", post-war myth is not a narrative of victory, but a dismantling of massacre,
-  violence and heroic images.
-
-  Max Beckmann’s 1949 oil on canvas, 89.4 × 142 cm, entitled The Last Battle of Perseus, Cleveland Museum of Art, donated
-  in exchange by Mrs. Henry White Cannon, open under CC0.
-
-  Beckmann rewrites the Perseus myth in the aft'
-why_here_zh: 《珀耳修斯的最后一役》（马克斯·贝克曼，1949）为欧洲序列提供一件布面油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Perseus's Last Duty (Max Beckmann, 1949) adds a oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 《珀耳修斯的最后一役》（马克斯·贝克曼，1949）是欧洲的一件布面油画作品，题材属战火，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理布面油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Perseus''s Last Duty (Max Beckmann, 1949) is executed in oil on canvas and belongs to the war theme of Europe.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 把《珀耳修斯的最后一役》（马克斯·贝克曼，1949）放进欧洲序列，既补布面油画样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Perseus's Last Duty (Max Beckmann, 1949) is used as an oil on canvas sample of the war
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -147,15 +139,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1949, for comparison with related works across periods.
+purpose_en: Adds Max Beckmann's Perseus's Last Duty (1949) to the Europe sequence as a further oil on canvas sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件布面油画样本，年代著录为1949，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1949的欧洲布面油画参照：《珀耳修斯的最后一役》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

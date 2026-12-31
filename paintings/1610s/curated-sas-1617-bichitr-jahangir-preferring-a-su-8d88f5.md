@@ -63,12 +63,12 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album
-  - Google Art Project.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google
+  Art Project.jpg；Public domain；数字复制件。
 description_zh: 莫卧儿皇帝贾汉吉尔坐在沙漏形状的金色宝座上，将一本古兰经递向面前的苏菲长老；宝座下方依次站着奥斯曼苏丹、英国国王詹姆斯一世的使臣与印度教苦行者，一旁还有画家比奇特拉的自画像。画面把莫卧儿宫廷的全球想象与等级秩序压缩在同一页空间中。
-description_en: Emperor Jahangir sits on an hourglass throne handing a Quran to a Sufi shaikh, while the Ottoman
-  sultan, King James I of England and a Hindu ascetic stand below; Bichitr also inserts his own portrait, compressing
-  global hierarchy and courtly self-fashioning into one album page.
+description_en: Emperor Jahangir sits on an hourglass throne handing a Quran to a Sufi shaikh, while the Ottoman sultan, King
+  James I of England and a Hindu ascetic stand below; Bichitr also inserts his own portrait, compressing global hierarchy
+  and courtly self-fashioning into one album page.
 note: '莫卧儿皇帝贾汉吉尔坐在沙漏形状的金色宝座上，将一本古兰经递向面前的苏菲长老；宝座下方依次站着奥斯曼苏丹、英国国王詹姆斯一世的使臣与印度教苦行者，一旁还有画家比奇特拉的自画像。画面把莫卧儿宫廷的全球想象与等级秩序压缩在同一页空间中。
 
 
@@ -82,8 +82,8 @@ note: '莫卧儿皇帝贾汉吉尔坐在沙漏形状的金色宝座上，将一�
 purpose_zh: 补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1617年前后图像脉络中的覆盖。
 purpose_en: Adds a painting sample from South Asia to complete the regional quota and broaden coverage around 1617.
 why_here_zh: 此作是理解莫卧儿全球宫廷文化、细密画空间与画家自我意识的重要作品，补入后可与萨法维、奥斯曼细密画及欧洲巴洛克宫廷肖像比较。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
-why_here_en: It illuminates Mughal global court culture, miniature space and painters' self-consciousness, linking
-  South Asian painting to Safavid, Ottoman and European court portraiture.
+why_here_en: It illuminates Mughal global court culture, miniature space and painters' self-consciousness, linking South Asian
+  painting to Safavid, Ottoman and European court portraiture.
 story_routes:
 - pilgrimage-trade-court
 - orientalism-countergaze
@@ -127,20 +127,17 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Google Arts &amp; Culture    —  7QF0PV3LXqTQbw
-  description: Emperor Jahangir sits on an hourglass throne handing a Quran to a Sufi shaikh, while the Ottoman
-    sultan, King James I of England and a Hindu ascetic stand below; Bichitr also inserts his own portrait, compressing
-    global hierarchy and courtly self-fashioning into one album page.
+  description: Emperor Jahangir sits on an hourglass throne handing a Quran to a Sufi shaikh, while the Ottoman sultan, King
+    James I of England and a Hindu ascetic stand below; Bichitr also inserts his own portrait, compressing global hierarchy
+    and courtly self-fashioning into one album page.
   date_original: c. 1615–1618
-  source_ref: File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google
-    Art Project.jpg
-  file_or_record: File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google
-    Art Project.jpg
+  source_ref: File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg
+  file_or_record: File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg
 evidence:
-  claim: 'Jahangir Preferring a Sufi Shaikh to Kings by Bichitr (c. 1615–1618), Bichitr; Source collection (see
-    Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Jahangir Preferring a Sufi Shaikh to Kings by Bichitr (c. 1615–1618), Bichitr; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google
-    Art Project.jpg
+  catalog_id: File:Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Bichitr_-_Jahangir_Preferring_a_Sufi_Shaikh_to_Kings,_from_the_St._Petersburg_album_-_Google_Art_Project.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -154,6 +151,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 from 1615 until 1618date QS:P571,+1615-00-00T00:00:00Z/8,P580,+1615-00-00T00:00:（年
+  1615），与记录年份 1617 不一致，待核。
 ---
 
 ## 中文

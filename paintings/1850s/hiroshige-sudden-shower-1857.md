@@ -84,16 +84,12 @@ note: '一幅1857年的木版画：《大桥骤雨》——江户大桥（今日
 
 
   看这幅画先找留白：雨丝处反而空出来，衬得云更黑、人更急；再看伞被风掀翻的角度与桥身的斜线——广重的雨不是画出来的，是感觉出来的，人物倾斜的方向就是风向。'
-description_zh: 本页是一件收录于东亚图像序列的木版画文献《大桥骤雨》，作者或署名为歌川广重，年代著录为1857。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1857 woodblock print: "Sudden Rain on the Bridge" - A sudden heavy rain broke out on Edo Bridge (today''s
-  Honbashi). Pedestrians ran and hid, and ships under the bridge turned sharply. The record is signed by Utagawa Hiroshige
-  (1797–1858) - an ukiyo-e artist in the late Edo period and the author of "One Hundred Famous Scenes of Edo" - there are
-  many prints and are collected by many museums. The frame is 36.6 × 24.4 cm. It is in the public domain.
-
-  Hiroshige never relies on lines when painting rain: he uses white space and gradient ink to press out the rain curtain,
-  and uses human postures and'
-why_here_zh: 《大桥骤雨》（歌川广重，1857）为东亚序列提供一件木版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 大桥骤雨 (歌川广重, 1857) adds a 木版画 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 《大桥骤雨》（歌川广重，1857）收在天地主题之下，东亚，木版画，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的木版画处理。
+description_en: the maker's 《大桥骤雨》 (1857) renders the landscape theme in woodblock print, within the cosmos line of East Asia.
+  Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在东亚的风景题材条目之间，《大桥骤雨》（歌川广重，1857）以木版画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the East Asia sequence, 《大桥骤雨》 (the maker, 1857) is used as a woodblock print sample of the landscape theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -115,15 +111,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 木版画 sample to the 东亚 sequence, dated 1857, for comparison with related works across periods.
+purpose_en: Within the East Asia sequence, 《大桥骤雨》 (the maker, 1857) provides a woodblock print point of comparison on the
+  landscape theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件木版画样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《大桥骤雨》——东亚序列中的木版画条目（1857），供与同地区及跨区域的风景题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《大桥骤雨》](https://paint19c.chenhua.net/paintings/1850s/hiroshige-sudden-shower-1857-a651a578.jpg)

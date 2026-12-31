@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画是所谓“世界风景画”的一个范例，这个术语由艺术史学家创造，用于描述一种具有广阔全景的北方风景画。
-description_en: 'An oil on wood panel, circa 1540: Landscape with John the Baptist. Center 30.5 × 42.3 cm (with frame 43.2
-  × 54.9 cm), signed by the Flemish painter Herri met de Bles, now in the collection of the Cleveland Museum of Art, through
-  the Andrew R. and Martha Holden Jennings Fund, open to CC0.
-
-  Source Note: This painting is an example of so-called "world landscape painting" - a term coined by art historians to describe
-  northern landscapes with vast panoramas. Flemish painting in the 16th century liberated landscapes from the background:
-  Bresse was the representative of this type of panoramic landscap'
+description_zh: 欧洲的信仰主题下收有信仰题材的木板油画作品《风景与施洗约翰》（Herri met de Bles，c. 1540）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Landscape with Saint John the Baptist, made by Herri met de Bles in c. 1540, is from Europe, in oil on panel,
+  on the faith theme. It sits within faith and the Europe sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
 note: '一幅约 1540 年的木板油画：《风景与施洗约翰》。画心 30.5×42.3 厘米（含框 43.2×54.9 厘米），记录署名弗拉芒画家赫里·梅特·德·布雷斯（Herri met de Bles），现藏克利夫兰艺术博物馆，经 Andrew
   R. and Martha Holden Jennings 基金入藏，CC0 开放。
 
@@ -149,18 +145,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《风景与施洗约翰》（Herri met de Bles，c. 1540）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Landscape with Saint John the Baptist (Herri met de Bles, c. 1540) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1540, for comparison with related works across periods.
+why_here_zh: 《风景与施洗约翰》（Herri met de Bles，c. 1540）之所以在欧洲序列里，是因为它把信仰题材做成了木板油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Landscape with Saint John the Baptist (Herri met de Bles, c. 1540) joins the Europe sequence because it pairs
+  oil on panel with the faith theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds an oil on panel work to the Europe sequence — Landscape with Saint John the Baptist (Herri met de Bles, c.
+  1540) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲信仰线索里加入《风景与施洗约翰》（Herri met de Bles，c. 1540），作为木板油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![风景与施洗约翰，木板油画，c. 1540](https://pre19century.chenhua.net/paintings/1530s/landscape-with-saint-john-the-baptist-1535-747a748e.jpg)

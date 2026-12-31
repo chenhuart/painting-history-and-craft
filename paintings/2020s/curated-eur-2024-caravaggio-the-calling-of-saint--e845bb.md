@@ -64,17 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Caravaggio — The Calling of Saint Matthew.jpg；CC0；数字复制件。
-description_zh: 《Caravaggio — The Calling of Saint Matthew》由Gleb Simonov创作于约2024年，出自欧洲的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
-description_en: 'Caravaggio — The Calling of Saint Matthew by Gleb Simonov (c. 2024) is a Oil painting work in the Traditional
-  painting of Europe tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-note: 《Caravaggio — The Calling of Saint Matthew》由Gleb Simonov创作于约2024年，出自欧洲的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在2024年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 2024 and supporting
-  comparison with related works.
-why_here_zh: 《Caravaggio — The Calling of Saint Matthew》（Gleb Simonov，约2024年）纳入欧洲图像序列，作为油画与面孔题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Caravaggio — The Calling of Saint Matthew (Gleb Simonov, 2024) serves as a Oil painting
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 欧洲的面孔题材作品《Caravaggio — The Calling of Saint Matthew》（Gleb Simonov，2024）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: 'Caravaggio — The Calling of Saint Matthew (Gleb Simonov, 2024) is executed in oil painting and belongs to
+  the faces theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the texture
+  of the material.'
+note: 欧洲的面孔题材作品《Caravaggio — The Calling of Saint Matthew》（Gleb Simonov，2024）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+purpose_zh: Gleb Simonov的《Caravaggio — The Calling of Saint Matthew》（2024）为欧洲序列补上一件油画，可与同代及后世的同类作品对看。
+purpose_en: Caravaggio — The Calling of Saint Matthew (Gleb Simonov, 2024) is added to the Europe sequence for its oil painting
+  treatment of the faces theme.
+why_here_zh: 欧洲序列用《Caravaggio — The Calling of Saint Matthew》（Gleb Simonov，2024）来代表油画在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Caravaggio — The Calling of Saint Matthew (Gleb Simonov, 2024) its place in the Europe sequence:
+  its oil painting medium and its comparability on the faces theme; set with works from elsewhere, painting traditions can
+  be seen in flux.'
 story_routes:
 - who-paints-anonymous-women
 - orientalism-countergaze
@@ -148,26 +149,31 @@ commons_verification:
   license: CC0
   object_name: Caravaggio — The Calling of Saint Matthew
   description: The Calling of Saint Matthew, by Caravaggio
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 2024-01-18 一致。
 ---
 
 ## 中文
 
 ![《Caravaggio — The Calling of Saint Matthew》](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2024-caravaggio-the-calling-of-saint--e845bb-776ee3d7.jpg)
 
-《Caravaggio — The Calling of Saint Matthew》由Gleb Simonov创作于约2024年，出自欧洲的图像传统，以油画呈现，题材偏向面孔。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回欧洲传统绘画的脉络中理解。
+欧洲的面孔题材作品《Caravaggio — The Calling of Saint Matthew》（Gleb Simonov，2024）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在2024年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Caravaggio — The Calling of Saint Matthew](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2024-caravaggio-the-calling-of-saint--e845bb-776ee3d7.jpg)
 
-Caravaggio — The Calling of Saint Matthew by Gleb Simonov (c. 2024) is a Oil painting work in the Traditional painting of Europe tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Caravaggio — The Calling of Saint Matthew (Gleb Simonov, 2024) is executed in oil painting and belongs to the faces theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 欧洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

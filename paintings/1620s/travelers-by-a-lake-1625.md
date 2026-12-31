@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在17世纪初之前，荷兰艺术家通常将风景画成理想化或人为的背景，以装饰更重要的宗教或神话叙事。
-description_en: 'A small early Baroque round oil painting on wood: "Traveler by the Lake", 17.7 centimeters in diameter, 33.5
-  centimeters square when framed. Record signed Esaias van de Velde, dated 1625, now in the collection of the Cleveland Museum
-  of Art, purchased from the John L. Severance Fund, and released under CC0.
-
-  Source descriptions give a delineation of landscape history: before the beginning of the seventeenth century, Dutch artists
-  usually painted landscapes as idealized or artificial backgrounds to decorate more important religious or mythological narratives.
-  This small round painting is at the'
+description_zh: 《湖畔的旅人》（Esaias van de Velde，1625）是一件欧洲木板油画作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Europe work Travelers by a Lake (Esaias van de Velde, 1625) is made in oil on panel. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the oil on panel.
 note: '一幅巴洛克早期的小型圆形木板油画：《湖畔的旅人》，直径一七.七厘米，装框后三三点.五厘米见方。记录署名 Esaias van de Velde（以赛亚·范·德·维尔德），年代标为 1625 年，现藏克利夫兰艺术博物馆，经 John
   L. Severance 基金购置，以 CC0 开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《湖畔的旅人》（Esaias van de Velde，1625）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Travelers by a Lake (Esaias van de Velde, 1625) adds a oil on wood sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1625, for comparison with related works across periods.
+why_here_zh: 《湖畔的旅人》归入欧洲序列，着眼点在木板油画与风景两个面向：1625的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Travelers by a Lake (Esaias van de Velde, 1625) joins the Europe sequence because it pairs oil on panel with
+  the landscape theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Adds Travelers by a Lake (Esaias van de Velde, 1625) to the Europe sequence as an oil on panel sample for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1625，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的木板油画例证，《湖畔的旅人》（1625）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![湖畔的旅人，木板油画，1625](https://pre19century.chenhua.net/paintings/1620s/travelers-by-a-lake-1625-04701e19.jpg)

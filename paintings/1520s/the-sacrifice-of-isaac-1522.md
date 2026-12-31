@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在旧约《创世记》中这场对信仰的严峻考验中，亚伯拉罕遵照上帝的旨意同意献祭自己的儿子以撒。
-description_en: 'An oil on wood panel from about 1527: The Sacrifice of Isaac. Center 178 x 138 cm (with frame 208 x 171 cm),
-  signed Andrea del Sarto, now in the collection of the Cleveland Museum of Art, through the Delia E. Holden and L. E. Holden
-  Fund, open to CC0.
-
-  The source note records the subject matter: In this severe test in the Old Testament "Genesis", Abraham agreed to sacrifice
-  his son Isaac in accordance with God''s will. The picture usually shows the moment when Abraham holds Isaac down with his
-  sword - the cross-shaped tension formed by the father and son, the angel and the altar wood is a popula'
+description_zh: 欧洲的文字题材作品《以撒的献祭》（Andrea del Sarto，c. 1527）以木板油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及木板油画特有的质感与痕迹。
+description_en: Under all things comes the oil on panel work The Sacrifice of Isaac (Andrea del Sarto, c. 1527) from Europe,
+  on the text theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 note: '一幅约 1527 年的木板油画：《以撒的献祭》。画心 178×138 厘米（含框 208×171 厘米），记录署名安德烈亚·德尔·萨尔托，现藏克利夫兰艺术博物馆，经 Delia E. Holden 与 L. E. Holden 基金入藏，CC0
   开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《以撒的献祭》（Andrea del Sarto，c. 1527）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Sacrifice of Isaac (Andrea del Sarto, c. 1527) adds a oil on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1527, for comparison with related works across periods.
+why_here_zh: Andrea del Sarto的《以撒的献祭》（c. 1527）出现在欧洲序列，凭的是木板油画的质地与文字的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'The Sacrifice of Isaac (Andrea del Sarto, c. 1527) joins the Europe sequence because it pairs oil on panel with
+  the text theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: The Sacrifice of Isaac (Andrea del Sarto, c. 1527) joins the Europe sequence as an oil on panel point of reference
+  on the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1527，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《以撒的献祭》为欧洲序列的木板油画注脚：Andrea del Sarto，c. 1527，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![以撒的献祭，木板油画，c. 1527](https://pre19century.chenhua.net/paintings/1520s/the-sacrifice-of-isaac-1522-a00982ba.jpg)

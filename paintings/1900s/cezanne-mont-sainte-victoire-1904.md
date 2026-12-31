@@ -87,19 +87,13 @@ note: '塞尚 1902 至 1904 年的布面油画，65.4 × 81.3 厘米，题为《
 
 
   塞尚同一个景色画了几十次，不是为了记录风景，而是为了找到结构。他把绘画从“看到的东西”转向“视觉如何被组织”，这是立体主义将要采纳的一步。圣维克多山因此不是一座山，而是塞尚反复校准的坐标系。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《圣维克多山》，作者或署名为保罗·塞尚，年代著录为1902–1904。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Oil on canvas by Cézanne, 1902-1904, 65.4 × 81.3 cm, entitled Mont Sainte-Victoire, Philadelphia Museum of
-  Art, public domain.
-
-  Mont Sainte-Victoire was a subject that Cézanne painted repeatedly in his later years. The mountain could be seen from his
-  studio, and he painted dozens of them. The mountains are broken down into parallel strokes—ochre, grey-green, light blue—like
-  stones, but also like breathing; the trees and fields in the foreground have no clear boundaries, only advancing and receding
-  patches of color.
-
-  When looking at this painting, first look for the direction of the brush strokes'
-why_here_zh: 《圣维克多山》（保罗·塞尚，1902–1904）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 圣维克多山 (保罗·塞尚, 1902–1904) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 欧洲的风景题材作品《圣维克多山》（保罗·塞尚，1902–1904）以油画（布面）完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画（布面）特有的质感与痕迹。
+description_en: 《圣维克多山》, made by the maker in 1902–1904, is from Europe, in oil on canvas, on the landscape theme. It sits
+  within the cosmos and the Europe sequence, to be read beside works of the same region and of other periods; details follow
+  the source page.
+why_here_zh: 《圣维克多山》（保罗·塞尚，1902–1904）在欧洲序列中的位置由两点决定：油画（布面）的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: In the Europe sequence, 《圣维克多山》 (the maker, 1902–1904) is used as an oil on canvas sample of the landscape theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -121,15 +115,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1902–1904, for comparison with related works across periods.
+purpose_en: Adds an oil on canvas work to the Europe sequence — 《圣维克多山》 (the maker, 1902–1904) — for comparison with related
+  entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1902–1904，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1902–1904的欧洲油画（布面）参照：《圣维克多山》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《圣维克多山》](https://paint20c.chenhua.net/paintings/1900s/cezanne-mont-sainte-victoire-1904-0629aae6.jpg)

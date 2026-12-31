@@ -94,17 +94,13 @@ note: '一幅 1529–1530 年的版画：《下葬》。整页 27.1×20.4 厘米
 
 
   看这幅版先找人体比例：帕米贾尼诺的人物比真人长出四分之一——注意腿与躯干的比；再看构图的高与窄：纵向的画幅把悲伤压成一个竖直的通道，观者的视线只能顺着往下走，直到墓口。'
-description_zh: 本页是一件收录于欧洲图像序列的版画文献《下葬》，作者或署名为帕米贾尼诺，年代著录为1529–30。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An engraving from 1529–1530: Burial. Full page 27.1 × 20.4 cm, signed Parmigianino, now in the collection
-  of the Cleveland Museum of Art, open to CC0. The source site does not provide a description of the picture. Here is an overview
-  based on generally accepted art history knowledge.
-
-  "Burial" is the final scene of the Passion narrative of Christ: the body is lifted off the cross and placed in the tomb,
-  surrounded by mourners - unlike the embrace in the arms of "Pieta", "Burial" treats death as placement. Parmigianino is
-  a representative of Mannerism: the elongated human body, the closed space,'
-why_here_zh: 《下葬》（帕米贾尼诺，1529–30）为欧洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Entombment (帕米贾尼诺, 1529–30) adds a 版画 sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 《下葬》（帕米贾尼诺，1529–30）是欧洲的一件版画作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理版画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Entombment, made by the maker in 1529–30, is from Europe, in print, on the faces theme. It sits within
+  the human world and the Europe sequence, to be read beside works of the same region and of other periods; details follow
+  the source page.
+why_here_zh: 在欧洲序列里，《下葬》（帕米贾尼诺，1529–30）是版画与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。同地区与跨年代的作品都可以与它并读。
+why_here_en: the maker's The Entombment (1529–30) appears in the Europe sequence for the texture of its print and its handling
+  of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -126,15 +122,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 版画 sample to the 欧洲 sequence, dated 1529–30, for comparison with related works across periods.
+purpose_en: The Entombment (the maker, 1529–30) enters the Europe sequence as a print specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1529–30，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲面孔线索里加入《下葬》（帕米贾尼诺，1529–30），作为版画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 ![《下葬》](https://pre19century.chenhua.net/paintings/1520s/parmigianino-entombment-1529-9df74760.jpg)
 

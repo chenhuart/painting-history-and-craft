@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Baines-Walvis Bay-0621.jpg；Public domain；数字复制件。
 description_zh: 贝恩斯1861年4月11日描绘鲸湾（Walvisch Bay，今纳米比亚沃尔维斯湾）：前景是沙地与低矮海岸植被，中景展开泻湖与平静海湾，远处低平沙丘与海平线在浅蓝、灰白和沙黄色调中相接。画面以宽阔而克制的地平线呈现纳米比亚海岸的荒凉与港口水域的对照。
-description_en: Painted on 11 April 1861, Baines's Walvisch Bay shows a sandy foreground with low coastal scrub,
-  a lagoon and sheltered bay in the middle distance, and low dunes meeting the horizon in pale blues, greys and
-  sand yellows.
+description_en: Painted on 11 April 1861, Baines's Walvisch Bay shows a sandy foreground with low coastal scrub, a lagoon
+  and sheltered bay in the middle distance, and low dunes meeting the horizon in pale blues, greys and sand yellows.
 note: '贝恩斯1861年4月11日描绘鲸湾（Walvisch Bay，今纳米比亚沃尔维斯湾）：前景是沙地与低矮海岸植被，中景展开泻湖与平静海湾，远处低平沙丘与海平线在浅蓝、灰白和沙黄色调中相接。画面以宽阔而克制的地平线呈现纳米比亚海岸的荒凉与港口水域的对照。
 
 
@@ -79,11 +78,10 @@ note: '贝恩斯1861年4月11日描绘鲸湾（Walvisch Bay，今纳米比亚沃
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入纳米比亚鲸湾海岸绘画锚点，补足南部非洲西海岸风景与港湾样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入纳米比亚鲸湾海岸绘画锚点，补足南部非洲西海岸风景与港湾样本。
-purpose_en: Adds a Walvis Bay coastal anchor for Namibia, expanding southern Africa's west-coast scenery and harbour
-  views.
+purpose_en: Adds a Walvis Bay coastal anchor for Namibia, expanding southern Africa's west-coast scenery and harbour views.
 why_here_zh: 站内撒哈拉以南非洲绘画几乎集中在南非与埃塞俄比亚，纳米比亚此前没有绘画锚点；鲸湾作为天然良港与殖民接触点，以海岸、泻湖与沙丘补上西海岸地理维度，也为后续比较南非与纳米比亚海岸画提供起点。
-why_here_en: Sub-Saharan painting in the archive concentrated on South Africa and Ethiopia, leaving Namibia without
-  an anchor; Walvis Bay's lagoon, dunes and harbour add the west-coast dimension to southern African coastal painting.
+why_here_en: Sub-Saharan painting in the archive concentrated on South Africa and Ethiopia, leaving Namibia without an anchor;
+  Walvis Bay's lagoon, dunes and harbour add the west-coast dimension to southern African coastal painting.
 story_routes:
 - sky-sea-mountain-sublime
 - landscape-empire-survey
@@ -127,15 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Own work
-  description: Painted on 11 April 1861, Baines's Walvisch Bay shows a sandy foreground with low coastal scrub,
-    a lagoon and sheltered bay in the middle distance, and low dunes meeting the horizon in pale blues, greys and
-    sand yellows.
+  description: Painted on 11 April 1861, Baines's Walvisch Bay shows a sandy foreground with low coastal scrub, a lagoon and
+    sheltered bay in the middle distance, and low dunes meeting the horizon in pale blues, greys and sand yellows.
   date_original: 11 April 1861
   source_ref: File:Thomas Baines-Walvis Bay-0621.jpg
   file_or_record: File:Thomas Baines-Walvis Bay-0621.jpg
 evidence:
-  claim: 'Walvisch Bay (Walvis Bay) (11 April 1861), Thomas Baines; Iziko William Fehr Collection, Cape Town (CB
-    8); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Walvisch Bay (Walvis Bay) (11 April 1861), Thomas Baines; Iziko William Fehr Collection, Cape Town (CB 8); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Baines-Walvis Bay-0621.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Baines-Walvis_Bay-0621.jpg
@@ -151,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（11 April 1861date QS:P571,+1861-04-11T00:00:00Z/11），记录年份 1861 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

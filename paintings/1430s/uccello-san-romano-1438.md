@@ -56,16 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 乌切洛约 1438 年的木板蛋彩，182 × 323 厘米，乌菲齐美术馆藏。骑兵在果园般的场地上交战，长矛像栅栏一样排开；倒下的马和折断的矛把画面切成几何块。
-description_en: 'The fighting men are like chess pieces, and the spears are like perspective lines. Uccello loved geometry
-  more than war: he wanted to paint space, not victory or defeat.
-
-  A tempera on wood panel, circa 1438: The Battle of San Romano - cavalry engage in battle in an orchard-like field, spears
-  arrayed like palisades; fallen horses and broken spears cut into geometric pieces. 182 × 323 cm, signed Paolo Uccello, now
-  in the Uffizi Gallery, Florence, open to the public domain.
-
-  The Battle of San Romano commemorates Florence''s victory over Siena in 1364, but what Uccello painted was not a historical
-  fa'
+description_zh: 作为欧洲的一件蛋彩（木板），《圣罗马诺之战》（保罗·乌切洛，约1438）把战火题材放在世事主题里呈现。看画面时可先找到视线落点，再看蛋彩（木板）的材质怎样改变观看的节奏。
+description_en: The Battle of San Romano (Paolo Uccello, 约1438) is a tempera on panel work from Europe on the war theme, set
+  with the human affairs works of the sequence. Begin with the overall layout, then move to local detail and surface.
 evidence:
   claim: 约 1438，The Battle of San Romano，保罗·乌切洛，乌菲齐美术馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -111,10 +104,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣罗马诺之战》（保罗·乌切洛，约1438）为欧洲序列提供一件蛋彩（木板）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Battle of San Romano (Paolo Uccello, 约1438) adds a Tempera on panel sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Tempera on panel sample to the 欧洲 sequence, dated 约1438, for comparison with related works across periods.
+why_here_zh: 在欧洲序列中，《圣罗马诺之战》（保罗·乌切洛，约1438）被当作蛋彩（木板）与战火题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Adding The Battle of San Romano (Paolo Uccello, 约1438) to the Europe sequence has to do with tempera on panel
+  and war: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Adds The Battle of San Romano (Paolo Uccello, 约1438) to the Europe sequence as a tempera on panel sample for comparison
+  across periods.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +120,12 @@ image_bytes: 290142
 image_original_sha256: 059823667c720ccecd9008155807ad75b755b909a5eb8736cf005cae64e1cc5c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩（木板）样本，年代著录为约1438，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲蛋彩（木板）在这一时期的样子，可以把《圣罗马诺之战》（保罗·乌切洛，约1438）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 打仗的人像棋子，长矛像透视线。乌切洛爱几何胜过爱战争：他要画的是空间，不是胜负。

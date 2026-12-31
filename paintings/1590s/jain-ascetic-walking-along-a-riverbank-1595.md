@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这位身着白袍的耆那教僧侣左臂下夹着一本红色封面的手稿，暗示着他的智慧。
-description_en: 'Page of a Mughal miniature painting from about 1600: "Jain Dervishes Walking Along the River Bank", center
-  14.7 x 9.8 cm, full page 38.8 x 26.3 cm. Record signed Basavana - Mughal court painter; now in the collection of the Cleveland
-  Museum of Art, via the Severance and Greta Millikin Collection, available under CC0.
-
-  Source Note: This Jain monk in white robes holds a red-covered manuscript under his left arm, implying his wisdom. Jain
-  ascetics use white robes, manuscripts and travel as icons: walking on the river bank is both spiritual practice and narrative
-  - the contrast between the white ro'
+description_zh: Basavana的《沿着河岸行走的耆那教苦行僧》（c. 1600）以蛋彩呈现文字题材，属于南亚的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Jain Ascetic Walking Along a Riverbank (Basavana, c. 1600) is executed in tempera and belongs to the text
+  theme of South Asia. There is much to compare: the placing of the subject, the handling of empty space and the texture of
+  the material.'
 note: '一幅约 1600 年的莫卧儿细密画画页：《沿着河岸行走的耆那教苦行僧》，画心 14.7×9.8 厘米，整页 38.8×26.3 厘米。记录署名 Basavana——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经 Severance 与
   Greta Millikin Collection 入藏，以 CC0 开放。
 
@@ -148,19 +144,21 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《沿着河岸行走的耆那教苦行僧》（Basavana，c. 1600）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jain Ascetic Walking Along a Riverbank (Basavana, c. 1600) adds a gum tempera, ink, and gold on  sample to the
-  南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1600, for comparison with related
-  works across periods.
+why_here_zh: 《沿着河岸行走的耆那教苦行僧》（Basavana，c. 1600）进入南亚序列，补的是蛋彩与文字题材交叉处的位置；它可与同序列的相邻年代作品相互印证。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: The South Asia sequence keeps Jain Ascetic Walking Along a Riverbank (Basavana, c. 1600) for its tempera handling
+  of the text theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: In the South Asia sequence, Jain Ascetic Walking Along a Riverbank (Basavana, c. 1600) serves as a tempera example
+  of text imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1600，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《沿着河岸行走的耆那教苦行僧》（Basavana，c. 1600）补入南亚序列，用来观察蛋彩在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![沿着河岸行走的耆那教苦行僧，蛋彩，c. 1600](https://pre19century.chenhua.net/paintings/1590s/jain-ascetic-walking-along-a-riverbank-1595-1f3e6840.jpg)

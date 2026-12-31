@@ -64,17 +64,16 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Patterdale Glover SLNSW FL8952827.jpg；Public domain；数字复制件。
-description_zh: 《Patterdale Glover SLNSW FL8952827》由John Glover创作于约1833年，出自大洋洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
-description_en: 'Created around 1833 by John Glover, Patterdale Glover SLNSW FL8952827 belongs to the visual tradition of
-  Oceania and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of Oceania: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-note: 《Patterdale Glover SLNSW FL8952827》由John Glover创作于约1833年，出自大洋洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
-purpose_zh: 为大洋洲序列补充一件油画样本，扩展该地区在1833年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Oceania sequence, broadening the region's visual record around 1833 and supporting
-  comparison with related works.
-why_here_zh: 《Patterdale Glover SLNSW FL8952827》（John Glover，约1833年）纳入大洋洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Oceania sequence, Patterdale Glover SLNSW FL8952827 (John Glover, 1833) serves as a Oil painting example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 大洋洲的天地主题下收有风景题材的油画作品《Patterdale Glover SLNSW FL8952827》（John Glover，1833）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The Oceania work Patterdale Glover SLNSW FL8952827 (John Glover, 1833) is made in oil painting. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the oil painting.
+note: 大洋洲的天地主题下收有风景题材的油画作品《Patterdale Glover SLNSW FL8952827》（John Glover，1833）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 作为大洋洲的油画例证，《Patterdale Glover SLNSW FL8952827》（1833）可与本序列天地主题下的作品并读。
+purpose_en: Patterdale Glover SLNSW FL8952827 (John Glover, 1833) fills an oil painting place in the Oceania sequence, allowing
+  comparison of composition and materials.
+why_here_zh: 在大洋洲序列中，《Patterdale Glover SLNSW FL8952827》（John Glover，1833）被当作油画与风景题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: Patterdale Glover SLNSW FL8952827 (John Glover, 1833) is in the Oceania sequence because it turns the landscape
+  theme into an oil painting image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -150,26 +149,32 @@ commons_verification:
   object_name: Patterdale Glover SLNSW FL8952827
   description: Patterdale landscape, Tasmania, 1833-1834, oil painting by John Glover, State Library of New South Wales, DG
     230
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1833 and 1834date QS:P,+1833-00-00T00:00:00Z/8,P1319,+1833-00-00T00:00:0），记录年份
+  1833 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Patterdale Glover SLNSW FL8952827》](https://paint19c.chenhua.net/paintings/1830s/curated-oce-1833-patterdale-glover-slnsw-fl895282-eafb81-9db7b9d0.jpg)
 
-《Patterdale Glover SLNSW FL8952827》由John Glover创作于约1833年，出自大洋洲的图像传统，以油画呈现，题材偏向风景。观看时可先看主体如何被安排、背景如何衬托，再留意油画在表面留下的质感与痕迹，并将它放回大洋洲传统绘画的脉络中理解。
+大洋洲的天地主题下收有风景题材的油画作品《Patterdale Glover SLNSW FL8952827》（John Glover，1833）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的油画样本，用于扩展该地区在1833年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Patterdale Glover SLNSW FL8952827](https://paint19c.chenhua.net/paintings/1830s/curated-oce-1833-patterdale-glover-slnsw-fl895282-eafb81-9db7b9d0.jpg)
 
-Created around 1833 by John Glover, Patterdale Glover SLNSW FL8952827 belongs to the visual tradition of Oceania and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of Oceania: begin with composition, light and surface, then check the source page for cataloguing and rights.
+The Oceania work Patterdale Glover SLNSW FL8952827 (John Glover, 1833) is made in oil painting. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the oil painting.
 
 The visual history of Oceania spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 大洋洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

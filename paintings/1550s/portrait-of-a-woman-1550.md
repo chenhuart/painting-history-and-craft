@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 勃龙齐诺是佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家。虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。
-description_en: 'Oil on panel, circa 1550: Portrait of a Woman, center 60 x 48.8 cm. Record signed Agnolo Bronzino, court
-  painter to Cosimo I de’ Medici, Duke of Florence, known for his cool and precise portraits; now in the collection of the
-  Cleveland Museum of Art, through the Leonard C. Hanna Jr. Fund, open under CC0.
-
-  Source Note: Although this woman cannot be identified with certainty, she was likely related to the Medici court. In Florence
-  in the mid-16th century, court portraits served the dual functions of recording and declaring: clothing, jewelry and gestures
-  jointly explained identity. Bronzino''s por'
+description_zh: 作为欧洲的一件木板油画，《妇女肖像》（Agnolo Bronzino，c. 1550）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看木板油画的材质怎样改变观看的节奏。
+description_en: Portrait of a Woman (Agnolo Bronzino, c. 1550) comes from Europe and is made in oil on panel. It belongs to
+  the faces theme under the human world; read with other entries for differences in composition, light and material.
 note: '一幅约 1550 年的木板油画：《妇女肖像》，画心 60×48.8 厘米。记录署名阿尼奥洛·布龙齐诺——佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家，以冷冽精确的肖像著称；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna
   Jr. 基金入藏，以 CC0 开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《妇女肖像》（Agnolo Bronzino，c. 1550）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman (Agnolo Bronzino, c. 1550) adds a oil on wood sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1550, for comparison with related works across periods.
+why_here_zh: 《妇女肖像》（Agnolo Bronzino，c. 1550）被收进欧洲序列，看重的是它的木板油画质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Agnolo Bronzino's Portrait of a Woman (c. 1550) appears in the Europe sequence for the texture of its oil on
+  panel and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Adds Agnolo Bronzino's Portrait of a Woman (c. 1550) to the Europe sequence as a further oil on panel sample to
+  read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1550，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的木板油画：《妇女肖像》（Agnolo Bronzino，c. 1550），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![妇女肖像，木板油画，c. 1550](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-woman-1550-8efd16ba.jpg)

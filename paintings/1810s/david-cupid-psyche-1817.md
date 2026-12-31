@@ -86,17 +86,12 @@ note: '一幅1817年的布面油画：《丘比特与普绪克》——爱神丘
 
 
   看这幅画先看两人的手：神话画的手是「无声的台词」——丘比特与普绪克的触碰、依偎各落在何处；再看背景夜色与人物肤色的对照，晚年的大卫把光越来越集中在地上的两个人身上。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《丘比特与普绪克》，作者或署名为雅克-路易·大卫，年代著录为1817。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1817, Paris, France. Painting by Jacques-Louis David, now in the collection of the Cleveland Museum of Art.
-  The picture is based on the open data released by the museum, and the characters, clothing and light are all retained within
-  the scale of the work itself.
-
-  An 1817 oil painting on canvas: "Cupid and Psyche" - the love myth of the meeting between Cupid, the god of love, and Psyche,
-  a human woman. Recorded signed by Jacques-Louis David - the standard bearer of neoclassicism, who was in exile in Brussels
-  at this time - now in the Cleveland Museum of Art, frame size 221 × 282 cm, open to CC0'
-why_here_zh: 《丘比特与普绪克》（雅克-路易·大卫，1817）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Cupid and Psyche (雅克-路易·大卫, 1817) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《丘比特与普绪克》（雅克-路易·大卫，1817）出自雅克-路易·大卫之手，欧洲，油画（布面）。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Europe work Cupid and Psyche (the maker, 1817) is made in oil on canvas. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the oil on canvas.
+why_here_zh: 在欧洲序列里，《丘比特与普绪克》（雅克-路易·大卫，1817）是油画（布面）与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: the maker's Cupid and Psyche (1817) appears in the Europe sequence for the texture of its oil on canvas and its
+  handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - city-streets
 technique_tags:
@@ -118,15 +113,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1817, for comparison with related works across periods.
+purpose_en: Adds Cupid and Psyche (the maker, 1817) to the Europe sequence as an oil on canvas sample for comparison across
+  periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1817，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《丘比特与普绪克》（雅克-路易·大卫，1817）是欧洲序列新收的油画（布面）样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1817，法国 巴黎。雅克-路易·大卫的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

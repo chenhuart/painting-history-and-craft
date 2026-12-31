@@ -65,9 +65,9 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Baines-The settlement or homestead of Chief Sandile-0685.jpg；Public domain；数字复制件。
 description_zh: 画面呈现科萨酋长姆戈隆巴内·桑迪莱（Mgolombane Sandile）居所的聚落景观：圆形茅屋、围栏、人物与牲畜散布在山谷间，远处是连绵的东开普丘陵。画面中央偏右那位披着豹皮的坐姿人物，据来源页考证才是桑迪莱本人；另一位站立人物长期被误认作酋长。
-description_en: 'The canvas shows the homestead of Xhosa chief Mgolombane Sandile: round thatched huts, enclosures,
-  people and cattle spread across a valley below the eastern Cape hills. As the source page notes, Sandile is the
-  seated figure draped in a leopard skin, not the standing man long misidentified as the chief.'
+description_en: 'The canvas shows the homestead of Xhosa chief Mgolombane Sandile: round thatched huts, enclosures, people
+  and cattle spread across a valley below the eastern Cape hills. As the source page notes, Sandile is the seated figure draped
+  in a leopard skin, not the standing man long misidentified as the chief.'
 note: '画面呈现科萨酋长姆戈隆巴内·桑迪莱（Mgolombane Sandile）居所的聚落景观：圆形茅屋、围栏、人物与牲畜散布在山谷间，远处是连绵的东开普丘陵。画面中央偏右那位披着豹皮的坐姿人物，据来源页考证才是桑迪莱本人；另一位站立人物长期被误认作酋长。
 
 
@@ -79,12 +79,12 @@ note: '画面呈现科萨酋长姆戈隆巴内·桑迪莱（Mgolombane Sandile�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入科萨聚落与桑迪莱形象的锚点画作，补足南非绘画中黑人主体与殖民再现在场的问题。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入科萨聚落与桑迪莱形象的锚点画作，补足南非绘画中黑人主体与殖民再现在场的问题。
-purpose_en: Adds an anchor painting of a Xhosa homestead and Chief Sandile, deepening questions of Black subjects
-  and colonial representation in South African art.
+purpose_en: Adds an anchor painting of a Xhosa homestead and Chief Sandile, deepening questions of Black subjects and colonial
+  representation in South African art.
 why_here_zh: 此前南非绘画多为港口、山脉与白人殖民者的风景；这件作品让科萨酋长与聚落成为画面中心，同时保留“复合图像、酋长并未在场”的史料注记，适合用来讨论殖民风景中的主体、误认与再现权力。
-why_here_en: South African painting in the archive was dominated by harbours, mountains and settler landscapes;
-  this work centres a Xhosa chief and homestead while preserving the crucial note that the image is a composite
-  made without the chief present.
+why_here_en: South African painting in the archive was dominated by harbours, mountains and settler landscapes; this work
+  centres a Xhosa chief and homestead while preserving the crucial note that the image is a composite made without the chief
+  present.
 story_routes:
 - landscape-empire-survey
 - orientalism-countergaze
@@ -128,15 +128,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Own work
-  description: 'The canvas shows the homestead of Xhosa chief Mgolombane Sandile: round thatched huts, enclosures,
-    people and cattle spread across a valley below the eastern Cape hills. As the source page notes, Sandile is
-    the seated figure draped in a leopard skin, not the standing man long misidentified as the chief.'
+  description: 'The canvas shows the homestead of Xhosa chief Mgolombane Sandile: round thatched huts, enclosures, people
+    and cattle spread across a valley below the eastern Cape hills. As the source page notes, Sandile is the seated figure
+    draped in a leopard skin, not the standing man long misidentified as the chief.'
   date_original: 7 November 1849
   source_ref: File:Thomas Baines-The settlement or homestead of Chief Sandile-0685.jpg
   file_or_record: File:Thomas Baines-The settlement or homestead of Chief Sandile-0685.jpg
 evidence:
-  claim: 'The Settlement or Homestead of Chief Sandile (7 November 1849), Thomas Baines; Iziko William Fehr Collection,
-    Cape Town; source: Wikimedia Commons file page and license metadata.'
+  claim: 'The Settlement or Homestead of Chief Sandile (7 November 1849), Thomas Baines; Iziko William Fehr Collection, Cape
+    Town; source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Baines-The settlement or homestead of Chief Sandile-0685.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Baines-The_settlement_or_homestead_of_Chief_Sandile-0685.jpg
@@ -152,6 +152,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（7 November 1849date QS:P571,+1849-11-07T00:00:00Z/11），记录年份 1849 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

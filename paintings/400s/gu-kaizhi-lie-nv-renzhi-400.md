@@ -59,14 +59,9 @@ curation_theme: 人物与自我
 attribution_status: attributed
 version_status: copy
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 顾恺之（传）《列女仁智图》卷的南宋摹本，绢本墨笔淡着色，25.8 × 417.8 厘米，故宫博物院藏。画卷依刘向《列女传》的“仁智”部分绘制，现存二十八人、八段，每段人物旁写有名号与颂文；衣纹用较粗的铁线描，部分衣冠保留汉代样式。本图为两段画面的拼合展示。
-description_en: 'The characters stand on the silk one after another, with their names and chants written next to them. The
-  painting tells a story not by expressions, but by who is facing whom, whose hands are raised halfway, and whose clothes
-  are pulled back; etiquette is broken down into visible gestures.
-
-  A long scroll with colors on silk made around the beginning of the fifth century (a copy of the Southern Song Dynasty):
-  It depicts characters from the "Benevolence and Wisdom" chapter of Liu Xiang''s "Biography of Women". There are 28 people
-  and eight sections in existence. Each section of the character has a'
+description_zh: 《列女仁智图》（顾恺之（传），约400（南宋摹本））出自顾恺之（传）之手，中国，绢本设色。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The China work Wise and Benevolent Women (Gu Kaizhi, 约400（南宋摹本）) is made in ink and colour on silk. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the ink and colour on silk.
 evidence:
   claim: 约400（南宋摹本），《列女仁智图》卷，顾恺之（传），北京·故宫博物院；故宫博物院著录与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸、材质）与共享资源文件页（许可、图像）
@@ -113,11 +108,11 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《列女仁智图》（顾恺之（传），约400（南宋摹本））为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Wise and Benevolent Women (Gu Kaizhi, 约400（南宋摹本）) adds a Ink and light colour on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Ink and light colour on silk sample to the 中国 sequence, dated 约400（南宋摹本）, for comparison with related works
-  across periods.
+why_here_zh: 中国序列收下《列女仁智图》（顾恺之（传），约400（南宋摹本）），看的是它以绢本设色处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Wise and Benevolent Women (Gu Kaizhi, 约400（南宋摹本）) joins the China sequence because it pairs ink and colour on
+  silk with the faces theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Within the China sequence, Wise and Benevolent Women (Gu Kaizhi, 约400（南宋摹本）) provides an ink and colour on silk
+  point of comparison on the faces theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +124,12 @@ image_bytes: 64686
 image_original_sha256: bce7229a6eafab4b95993cf6410d4850c78d374422f1c57a719e8f9c84ddeb2c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约400（南宋摹本），便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《列女仁智图》（顾恺之（传），约400（南宋摹本））放进中国绘画的面孔线索，与同序列的绢本设色作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 人物一个接一个站在绢上，名字和颂文写在旁边。画不靠表情讲故事，而靠谁面向谁、谁的手抬到一半、谁的衣摆向后退；礼制被拆成可以看见的姿态。

@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画描绘了鹦鹉妈妈向幼崽讲述的一个寓言故事的场景，她告诫幼崽，像它们与狐狸幼崽这样的跨物种友谊是
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.2 x 10.6 cm, full page 20 x
-  14.2 cm. Recorded and signed by Dasavanta, one of the painters of the "Parrot Tale" album; now in the collection of the
-  Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source note (truncated): This painting depicts a scene from a fable told by a mother parrot to her young, admonishing them
-  that cross-species friendships such as theirs with fox cubs are... This page belongs to Night Five - The injured monkey
-  bites the hand of the prince (his chess partner) in front o'
+description_zh: 《受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜》（Dasavanta，c. 1560）以蛋彩完成，属于南亚的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'The wounded monkey bites the hand of the prince, his chessmate, in the presence of guests, from a Tuti-nama
+  (Tales of a Parrot): Fifth Night (Dasavanta, c. 1560) — tempera from South Asia, faces theme, listed under the human world.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.6 厘米，整页 20×14.2 厘米。记录署名 Dasavanta——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
   Perry 捐赠入藏，以 CC0 开放。
 
@@ -157,19 +153,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜》（Dasavanta，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The wounded monkey bites the hand of the prince, his chessmate, in the (Dasavanta, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 《受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜》（Dasavanta，c. 1560）在南亚序列中的位置由两点决定：蛋彩的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'The wounded monkey bites the hand of the prince, his chessmate, in the presence of guests, from a Tuti-nama
+  (Tales of a Parrot): Fifth Night (Dasavanta, c. 1560) is in the South Asia sequence because it turns the faces theme into
+  a tempera image; read with other entries, differences of period and medium come to the fore.'
+purpose_en: 'The wounded monkey bites the hand of the prince, his chessmate, in the presence of guests, from a Tuti-nama (Tales
+  of a Parrot): Fifth Night (Dasavanta, c. 1560) is added to the South Asia sequence for its tempera treatment of the faces
+  theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在南亚面孔线索里加入《受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜》（Dasavanta，c. 1560），作为蛋彩的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-wounded-monkey-bites-the-hand-of-the-prince-his-chessmate--1555-c29c2cc5.jpg)

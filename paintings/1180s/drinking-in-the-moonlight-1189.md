@@ -79,13 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 待到月上中天，酒尽杯空，或许这位微醺的躺卧君子会回到石桌旁，那里摆着墨、纸和毛笔。
-description_en: 'An ink-and-wash hanging scroll on silk painted around the end of the twelfth century to the beginning of
-  the thirteenth century: "Drinking in the Moonlight" - a slightly tipsy gentleman lies under the moonlight. The source record
-  continues: When the moon reaches the zenith and the wine is gone and the cup is empty, perhaps the lying man will return
-  to the stone table where ink, paper and brushes are placed. The painting center is 24.5 x 25 cm. The record is signed by
-  Ma Yuan - the Southern Song Dynasty Painting Academy is waiting for the imperial edict. He is an expert in landscapes and
-  figure'
+description_zh: 《月光下小酌》（馬遠，late 1100s–early 1200s）——中国的绢本水墨，装饰题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Drinking in the Moonlight (Ma Yuan, late 1100s–early 1200s) is an ink on silk work from China on the ornament
+  theme, set with the all things works of the sequence. Begin with the overall layout, then move to local detail and surface.
 note: '一幅约作于十二世纪末至十三世纪初的绢本水墨挂轴：《月光下小酌》——一位微醺的君子躺卧于月色之下，源著录续道：待到月上中天、酒尽杯空，或许这位躺卧者会回到石桌旁，那里摆着墨、纸和毛笔。画心24.5×25厘米。记录署名馬遠——南宋画院待诏，山水人物兼精，与夏圭并称「马夏」。现藏克利夫兰艺术博物馆，为
   A. Dean Perry 夫人遗赠，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《月光下小酌》（馬遠，late 1100s–early 1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Drinking in the Moonlight (Ma Yuan, late 1100s–early 1200s) adds a Album leaf; ink on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on silk sample to the 中国 sequence, dated late 1100s–early 1200s, for comparison with related
-  works across periods.
+why_here_zh: 《月光下小酌》（馬遠，late 1100s–early 1200s）进入中国序列，补的是绢本水墨与装饰题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Two things secure Drinking in the Moonlight (Ma Yuan, late 1100s–early 1200s) its place in the China sequence:
+  its ink on silk medium and its comparability on the ornament theme; set with works from elsewhere, painting traditions can
+  be seen in flux.'
+purpose_en: Adds an ink on silk work to the China sequence — Drinking in the Moonlight (Ma Yuan, late 1100s–early 1200s) —
+  for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为late 1100s–early 1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 馬遠的《月光下小酌》（late 1100s–early 1200s）为中国序列补上一件绢本水墨，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![月光下小酌，绢本水墨，late 1100s–early 1200s](https://pre19century.chenhua.net/paintings/1180s/drinking-in-the-moonlight-1189-6c80ef34.jpg)

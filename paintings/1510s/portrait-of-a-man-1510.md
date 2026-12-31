@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这位年轻人可能是斯福尔扎家族的一员，该家族是文艺复兴时期米兰的统治家族。他的帽子上佩戴着一块小饰牌，表明了他的贵族身份。
-description_en: 'An oil on wood panel circa 1510s: Portrait of a Man. Center 39.4 × 29.2 cm (with frame 74.9 × 57.8 cm), signed
-  by the Venetian painter Bartolomeo Veneto, now in the collection of the Cleveland Museum of Art, acquired through the bequest
-  of James Parmelee, open to CC0.
-
-  Source notes: The young man in the painting may be a member of the Sforza family, the ruling family of Milan during the
-  Renaissance; the small plaque on his hat indicates his aristocratic status. Milan under Sforza was one of the artistic centers
-  of Italy at the end of the 15th century. Portraits of nobles often used hats, chains'
+description_zh: 《男子肖像》由Bartolomeo Veneto作于c. 1510s，欧洲，木板油画，面孔题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Portrait of a Man (Bartolomeo Veneto, c. 1510s) is a work from Europe in oil on panel on the faces theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 note: '一幅约 1510 年代的木板油画：男子肖像。画心 39.4×29.2 厘米（含框 74.9×57.8 厘米），记录署名威尼斯画家 Bartolomeo Veneto，现藏克利夫兰艺术博物馆，经 James Parmelee 遗赠入藏，CC0
   开放。
 
@@ -150,19 +145,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《男子肖像》（Bartolomeo Veneto，c. 1510s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Man (Bartolomeo Veneto, c. 1510s) adds a oil on wood, transferred to wo sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood, transferred to wood sample to the 欧洲 sequence, dated c. 1510s, for comparison with related
-  works across periods.
+why_here_zh: 《男子肖像》归入欧洲序列，着眼点在木板油画与面孔两个面向：c. 1510s的这件作品可与同序列跨时段条目对照，也让欧洲绘画的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Portrait of a Man (Bartolomeo Veneto, c. 1510s) is in the Europe sequence because it turns the faces theme into
+  an oil on panel image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Brings Portrait of a Man (Bartolomeo Veneto, c. 1510s) into the Europe sequence as an oil on panel reference point
+  for the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1510s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲面孔线索里加入《男子肖像》（Bartolomeo Veneto，c. 1510s），作为木板油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![男子肖像，木板油画，c. 1510s](https://pre19century.chenhua.net/paintings/1510s/portrait-of-a-man-1510-b43c0724.jpg)

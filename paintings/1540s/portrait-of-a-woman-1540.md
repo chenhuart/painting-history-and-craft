@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 科尔内耶·德·里昂（Corneille de Lyon）曾为法国宫廷和富商创作肖像。
-description_en: 'An oil on wood panel from about 1540: Portrait of a Woman. The center of the painting is 16.5 × 14.8 cm -
-  less than the size of the palm of your hand (framed 39 × 26 cm), signed by Corneille de Lyon, now in the collection of the
-  Cleveland Museum of Art, acquired through a donation from Grace Rainey Rogers in memory of her father, William J. Rainey,
-  open to CC0.
-
-  Source Note: Corneille de Lyon once created portraits for the French court and wealthy businessmen. His miniature portraits
-  are a unique category in France in the 16th century: the face is carved with extremely fine brushstrokes on a wo'
+description_zh: 《妇女肖像》（Corneille de Lyon，c. 1540）是欧洲的一件木板油画作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理木板油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: An oil on panel work from Europe, Portrait of a Woman (Corneille de Lyon, c. 1540) presents the faces theme
+  under the human world. Find where the eye settles first, then see how the oil on panel surface changes the pace of looking.
 note: '一幅约 1540 年的木板油画：《妇女肖像》。画心 16.5×14.8 厘米——不足掌心大小（含框 39×26 厘米），记录署名科尔内耶·德·里昂（Corneille de Lyon），现藏克利夫兰艺术博物馆，经 Grace Rainey
   Rogers 纪念其父 William J. Rainey 的捐赠入藏，CC0 开放。
 
@@ -148,18 +143,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《妇女肖像》（Corneille de Lyon，c. 1540）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman (Corneille de Lyon, c. 1540) adds a oil on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1540, for comparison with related works across periods.
+why_here_zh: 在欧洲的面孔题材条目之间，《妇女肖像》（Corneille de Lyon，c. 1540）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the Europe sequence, Portrait of a Woman (Corneille de Lyon, c. 1540) is used as an oil on panel sample of
+  the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Adds Portrait of a Woman (Corneille de Lyon, c. 1540) to the Europe sequence as an oil on panel sample for comparison
+  across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件木板油画：《妇女肖像》（Corneille de Lyon，c. 1540），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![妇女肖像，木板油画，c. 1540](https://pre19century.chenhua.net/paintings/1540s/portrait-of-a-woman-1540-f038381c.jpg)

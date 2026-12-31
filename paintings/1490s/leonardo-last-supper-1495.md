@@ -94,17 +94,12 @@ note: '一幅约 1495–1498 年的巨幅湿壁画：《最后的晚餐》，画
 
 
   这是文艺复兴盛期最具决定性的壁画之一。看这幅画先退到门口：全画的比例要在远处才成立；再看犹大与基督同侧的那一组手——手势的呼应就是叙事的线索。'
-description_zh: 本页是一件收录于欧洲图像序列的湿壁画文献《最后的晚餐》，作者或署名为列奥纳多·达·芬奇，年代著录为约1495–1498。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A huge fresco from about 1495–1498: "The Last Supper", with a center of 460 × 880 cm - a wall nearly nine
-  meters long and four and six meters high, which is the entire north wall of the refectory of the Church of Santa Maria delle
-  Grazie in Milan. Record signed Leonardo da Vinci, now in its original location, open to the public domain.
-
-  The title of the picture is taken from the moment of Jesus'' betrayal and crucifixion in the dinner preview: thirteen people
-  spread out along the long table, with Christ in the middle, and two groups of disciples lined up on the left and right,
-  forming a space th'
-why_here_zh: 《最后的晚餐》（列奥纳多·达·芬奇，约1495–1498）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Last Supper (列奥纳多·达·芬奇, 约1495–1498) adds a 湿壁画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 列奥纳多·达·芬奇的《最后的晚餐》（约1495–1498）以湿壁画呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Last Supper (the maker, 约1495–1498) is a work from Europe in fresco on the faces theme. Composition, light
+  and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 欧洲序列收下《最后的晚餐》（列奥纳多·达·芬奇，约1495–1498），看的是它以湿壁画处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure The Last Supper (the maker, 约1495–1498) its place in the Europe sequence: its fresco medium
+  and its comparability on the faces theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - faces
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 湿壁画 sample to the 欧洲 sequence, dated 约1495–1498, for comparison with related works across periods.
+purpose_en: Adds a fresco work to the Europe sequence — The Last Supper (the maker, 约1495–1498) — for comparison with related
+  entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约1495–1498，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件湿壁画：《最后的晚餐》（列奥纳多·达·芬奇，约1495–1498），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《最后的晚餐》](https://pre19century.chenhua.net/paintings/1490s/leonardo-last-supper-1495-caeeb6f8.jpg)

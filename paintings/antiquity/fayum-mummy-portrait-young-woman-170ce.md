@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 法尤姆木乃伊肖像板《年轻女子》，约 170—200 年，盖蒂博物馆藏。
-description_en: 'This wood panel portrait comes from the Fayoum region of Egypt and was painted around 170-200 AD. The young
-  woman stares forward, with dark eyes, thick eyebrows and slightly parted lips carefully depicted. Her hair is fixed with
-  gold ornaments and beads, and the dark red background highlights her face.
-
-  The Fayoum portrait belongs to the Egyptian tradition under ancient Roman rule: after a person dies, the portrait plate
-  is fixed on the mummy wrapping layer, so that the face of the deceased can be preserved in the tomb and home for a long
-  time. The artist mixed the paint with hot wax and shaped'
+description_zh: 《法尤姆木乃伊肖像：年轻女子》（罗马埃及时期无名画师，约 170—200）收在人间主题之下，西亚·北非，木板蜡彩，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的木板蜡彩处理。
+description_en: An encaustic on panel work from West Asia and North Africa, Mummy Portrait of a Young Woman (Fayum) (Anonymous
+  Roman-Egyptian painter, 约 170—200) presents the faces theme under the human world. Find where the eye settles first, then
+  see how the encaustic on panel surface changes the pace of looking.
 note: '这幅木板肖像来自埃及法尤姆地区，约作于公元 170 至 200 年。年轻女子正面凝视前方，深色眼睛、浓眉与微张的嘴唇被细致描绘，头发以金饰与珠串固定，暗红色背景衬出面部。
 
 
@@ -100,19 +96,22 @@ related:
 - curated-wana-1130-mummy-portrait-man-with-balteus--22fe2b
 - curated-wana-1130-mummy-portrait-woman-with-antoni-aa839c
 - curated-wana-1163-karim-khan-zand-with-ottoman-amb-006396
-why_here_zh: 《法尤姆木乃伊肖像：年轻女子》（罗马埃及时期无名画师，约 170—200）为西亚·北非序列提供一件木板蜡彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mummy Portrait of a Young Woman (Fayum) (Anonymous Roman-Egyptian painter, 约 170—200) adds a Encaustic on wood
-  sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Encaustic on wood sample to the 西亚·北非 sequence, dated 约 170—200, for comparison with related works across
-  periods.
+why_here_zh: 《法尤姆木乃伊肖像：年轻女子》归入西亚·北非序列，着眼点在木板蜡彩与面孔两个面向：约 170—200的这件作品可与同序列跨时段条目对照，也让西亚·北非绘画的脉络多一个坐标。
+why_here_en: Anonymous Roman-Egyptian painter's Mummy Portrait of a Young Woman (Fayum) (约 170—200) appears in the West Asia
+  and North Africa sequence for the texture of its encaustic on panel and its handling of the faces theme; placed with works
+  from other periods, lines of continuity and break become clearer.
+purpose_en: Adds Anonymous Roman-Egyptian painter's Mummy Portrait of a Young Woman (Fayum) (约 170—200) to the West Asia and
+  North Africa sequence as a further encaustic on panel sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件木板蜡彩样本，年代著录为约 170—200，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 约 170—200的西亚·北非木板蜡彩参照：《法尤姆木乃伊肖像：年轻女子》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

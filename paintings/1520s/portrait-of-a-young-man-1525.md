@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 与多西画室的其他画作一样，这幅作品传达了肖像人物的社会地位和自信心。他手里拿着一封皱巴巴的意大利文信。
-description_en: 'Oil on wood (gold leaf), circa 1530: Portrait of a Youth. The center of the painting is 97.2 × 77.5 cm (including
-  frame 128.2 × 102.2 cm), signed by the Ferrara painter Dosso Dossi, now in the collection of the Cleveland Museum of Art,
-  acquired through the Holden Collection, and open to CC0.
-
-  Source Note: Like other paintings from Doshi''s studio, this work conveys the social status and self-confidence of the figure
-  holding a crumpled Italian letter. The letter was a common prop in Renaissance portraits: a letter not only illustrates
-  the character''s connection to the outside world, but also hint'
+description_zh: 《青年肖像》（Dosso Dossi，c. 1530）为欧洲的金箔作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Portrait of a Young Man, made by Dosso Dossi in c. 1530, is from Europe, in gold leaf, on the faces theme.
+  It sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 note: '一幅约 1530 年的木板油画（金箔）：《青年肖像》。画心 97.2×77.5 厘米（含框 128.2×102.2 厘米），记录署名费拉腊画家多索·多西（Dosso Dossi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0
   开放。
 
@@ -139,19 +135,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《青年肖像》（Dosso Dossi，c. 1530）为欧洲序列提供一件金箔样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Portrait of a Young Man (Dosso Dossi, c. 1530) adds a oil and gold on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil and gold on wood sample to the 欧洲 sequence, dated c. 1530, for comparison with related works across
-  periods.
+why_here_zh: 在欧洲的面孔题材条目之间，《青年肖像》（Dosso Dossi，c. 1530）以金箔的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Dosso Dossi's Portrait of a Young Man (c. 1530) appears in the Europe sequence for the texture of its gold leaf
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
+purpose_en: Portrait of a Young Man (Dosso Dossi, c. 1530) takes a gold leaf spot in the Europe sequence, linking works of
+  the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件金箔样本，年代著录为c. 1530，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《青年肖像》（c. 1530）放在欧洲人间主题下，作为金箔样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![青年肖像，金箔，c. 1530](https://pre19century.chenhua.net/paintings/1520s/portrait-of-a-young-man-1525-5aa3678f.jpg)

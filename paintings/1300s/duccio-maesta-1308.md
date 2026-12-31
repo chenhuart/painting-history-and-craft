@@ -94,17 +94,14 @@ note: '一幅作于1308–1311年的巨幅蛋彩祭坛画：《圣母登宝座�
 
 
   看这幅巨作，先找圣母宝座的透视——中世纪的「假透视」以台阶与顶篷制造深度；再看天使衣纹的弧线，杜乔的线已开始「包裹」身体，这是哥特式的优雅先于乔托的体积。'
-description_zh: 本页是一件收录于欧洲图像序列的蛋彩文献《圣母登宝座》（《马埃斯塔》）》，作者或署名为杜乔·迪·博宁塞尼亚，年代著录为1308–1311。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A large tempera altarpiece painted between 1308 and 1311: "The Enthronement of the Virgin" ("Maesta") - the
-  jewel of the Siena Cathedral, with the Virgin and Child enthroned, surrounded by angels and saints. The painting is 214
-  x 412 centimeters - more than two meters high and four meters wide. It is one of the largest altarpieces in medieval Italy.
-  The record is signed by Duccio di Buoninsegna (c. 1255–1319) - founder of the Sienese school of painting and the bridge
-  between Gothic and Renaissance. Now in the Opera Museum of Siena Cathedral, public domain.
-
-  "Maestà" (meaning "Supreme") is a vot'
-why_here_zh: 《圣母登宝座》（《马埃斯塔》）》（杜乔·迪·博宁塞尼亚，1308–1311）为欧洲序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maestà (Madonna Enthroned with Saints and Angels) (杜乔·迪·博宁塞尼亚, 1308–1311) adds a 蛋彩 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 欧洲的人间主题下收有信仰题材的蛋彩作品《圣母登宝座》（《马埃斯塔》）（杜乔·迪·博宁塞尼亚，1308–1311）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A tempera work from Europe, Maestà (Madonna Enthroned with Saints and Angels) (the maker, 1308–1311) presents
+  the faith theme under the human world. Find where the eye settles first, then see how the tempera surface changes the pace
+  of looking.
+why_here_zh: 在欧洲序列里，《圣母登宝座》（《马埃斯塔》）（杜乔·迪·博宁塞尼亚，1308–1311）是蛋彩与信仰题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: Placed in the Europe sequence, Maestà (Madonna Enthroned with Saints and Angels) (the maker, 1308–1311) adds
+  a tempera sample and a reference point for the faith theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -126,15 +123,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 蛋彩 sample to the 欧洲 sequence, dated 1308–1311, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Maestà (Madonna Enthroned with Saints and Angels) (the maker, 1308–1311) provides
+  a tempera point of comparison on the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为1308–1311，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《圣母登宝座》（《马埃斯塔》）为欧洲序列的蛋彩注脚：杜乔·迪·博宁塞尼亚，1308–1311，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《圣母登宝座》（《马埃斯塔》）](https://pre19century.chenhua.net/paintings/1300s/duccio-maesta-1308-3658b927.jpg)

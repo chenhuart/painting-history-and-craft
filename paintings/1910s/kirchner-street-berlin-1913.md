@@ -87,19 +87,12 @@ note: '恩斯特·路德维希·基尔希纳 1913 年的布面油画，121.3 × 
 
 
   基尔希纳将城市的刺激、速度和不安转化为视觉张力。表现主义并不在意街道是否正确，它在意的是城市在身体中产生的震动。这张画是柏林作为现代都市的神经图。1913 年的柏林是德意志帝国的首都，街头的时尚与不安在基尔希纳笔下同时成立。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《柏林街景》，作者或署名为恩斯特·路德维希·基尔希纳，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ernst Ludwig Kirchner''s 1913 oil on canvas, 121.3 × 91.1 cm, entitled Berlin Street Scene, Museum of Modern
-  Art, New York, public domain.
-
-  Berlin Street shows two intersecting city streets. In the foreground are two women dressed in stylish black and exaggerated
-  hats, their faces reduced to sharp, almost mask-like triangles; the street is cut into diagonals, and pedestrians bend like
-  pieces of paper in the wind.
-
-  When looking at this painting, first look for the colors: acid pink, green and black are juxtaposed, and the short and sharp
-  brushstrokes make the entire street scene tremble; then look'
-why_here_zh: 《柏林街景》（恩斯特·路德维希·基尔希纳，1913）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 柏林街景 (恩斯特·路德维希·基尔希纳, 1913) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 《柏林街景》由恩斯特·路德维希·基尔希纳作于1913，欧洲，油画（布面），街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Europe work 《柏林街景》 (the maker, 1913) is made in oil on canvas. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the oil on canvas.
+why_here_zh: 选入《柏林街景》，是为了给欧洲序列的街巷题材补一件油画（布面）（恩斯特·路德维希·基尔希纳，1913）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The Europe sequence keeps 《柏林街景》 (the maker, 1913) for its oil on canvas handling of the streets theme; set beside
+  neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -121,15 +114,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: In the Europe sequence, 《柏林街景》 (the maker, 1913) serves as an oil on canvas example of streets imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 恩斯特·路德维希·基尔希纳的《柏林街景》（1913）为欧洲序列补上一件油画（布面），可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《柏林街景》](https://paint20c.chenhua.net/paintings/1910s/kirchner-street-berlin-1913-6d5a48f5.jpg)

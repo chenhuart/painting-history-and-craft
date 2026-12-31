@@ -91,18 +91,13 @@ note: '奥迪隆·雷东约 1905 年的油画，题为《瓶花》，藏克利�
 
 
   1905 年前后，雷东把花瓶放在画面中央，花瓣的边缘几乎融进背景。在象征主义一路，雷东证明静物可以不是物，而是一种情绪的外壳。雷东晚年失明加重，他的花因此更像记忆里的花：边缘融化，中心发光。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《瓶花》，作者或署名为奥迪隆·雷东，年代著录为c. 1905。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Around 1905, Redon placed the vase in the center of the painting, with the edges of the petals almost blending
-  into the background; symbolism treated the visible flowers as shells of invisible emotions.
-
-  Odilon Redon’s circa 1905 oil painting entitled Vase of Flowers is in the collection of the Cleveland Museum of Art, open
-  under CC0. The painting places the vase in the center, with the edges of the petals almost blending into the background;
-  symbolism treats the visible flowers as shells of invisible emotions.
-
-  Lei Dong is a representative painter of Symbolism. He painted flowers, eyes and plan'
-why_here_zh: 《瓶花》（奥迪隆·雷东，c. 1905）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Vase of Flowers (Odilon Redon, c. 1905) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 《瓶花》（奥迪隆·雷东，c. 1905）是一件欧洲油画作品，题材为痕迹。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Vase of Flowers (Odilon Redon, c. 1905) is a work from Europe in oil painting on the traces theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 给欧洲序列添上《瓶花》（奥迪隆·雷东，c. 1905），理由与油画和痕迹有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, Vase of Flowers (Odilon Redon, c. 1905) serves as an example of oil painting and traces
+  imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -124,15 +119,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated c. 1905, for comparison with related works across periods.
+purpose_en: Vase of Flowers (Odilon Redon, c. 1905) joins the Europe sequence as an oil painting point of reference on the
+  traces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1905，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的油画一栏里添上《瓶花》（奥迪隆·雷东，c. 1905），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 1905年前后，雷东把花瓶放在画面中央，花瓣的边缘几乎融进背景；象征主义把可见的花当成不可见情绪的外壳。

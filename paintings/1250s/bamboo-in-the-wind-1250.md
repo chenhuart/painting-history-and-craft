@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 竹子是一种常绿植物，不会因积雪的重量或风力而折断，因此成为文人画和禅宗佛教中的常见主题。
-description_en: 'A hanging scroll of ink on silk painted around the 14th century: "Bamboo in the Wind" - Bamboo is blowing
-  in the wind, its leaves fluttering. The center of the painting is 77.6 × 45.7 cm, and the entire shaft end is 209.5 × 75.5
-  cm. The record is signed by Pu Ming (Xue Chuang) - a Zen monk painter of the Yuan Dynasty who is famous for his ink bamboo.
-  He painted many bamboos and adopted the Zen method of "direct pointing". Currently in the collection of the Cleveland Museum
-  of Art, acquired through the John L. Severance Foundation, and released under CC0.
-
-  The source description gives the subjec'
+description_zh: 作为中国的一件绢本水墨，《风中竹》（普明（雪窗），1300s）把山水题材放在天地主题里呈现。看画面时可先找到视线落点，再看绢本水墨的材质怎样改变观看的节奏。
+description_en: The China work Bamboo in the Wind (Puming, 1300s) is made in ink on silk. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the ink on silk.
 note: '一幅约作于十四世纪的绢本水墨挂轴：《风中竹》——竹在风中，叶叶翻飞。画心77.6×45.7厘米，连同轴端整体209.5×75.5厘米。记录署名普明（雪窗）——元代禅僧画家，以墨竹名世，画竹多得禅门「直指」之法。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -150,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《风中竹》（普明（雪窗），1300s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Bamboo in the Wind (Puming, 1300s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 1300s, for comparison with related works across
-  periods.
+why_here_zh: 在中国的山水题材条目之间，《风中竹》（普明（雪窗），1300s）以绢本水墨的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: Bamboo in the Wind was chosen to give the China sequence an ink on silk work on the mountains and water theme
+  (Puming, 1300s); it reads well against entries from the same region and from other periods.
+purpose_en: Bamboo in the Wind (Puming, 1300s) fills an ink on silk place in the China sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1300s的中国绢本水墨参照：《风中竹》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![风中竹，绢本水墨，1300s](https://pre19century.chenhua.net/paintings/1250s/bamboo-in-the-wind-1250-c771b5ec.jpg)

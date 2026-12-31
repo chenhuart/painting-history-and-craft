@@ -86,17 +86,12 @@ note: '一幅约1868–1873年的布面油画：《红围巾》——系着红�
 
 
   看这幅画先找那块红：它在脸旁燃烧，皮肤与背景都冷——色彩的经济让红承担全画的重量；再看目光的方向，是直视画外还是偏向一侧，决定这幅肖像的温度。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《红围巾》，作者或署名为克劳德·莫奈，年代著录为c. 1868–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'c. 1868–73, France. Painting by Claude Monet, now in the collection of the Cleveland Museum of Art. The picture
-  is based on the open data released by the museum, and the characters, clothing and light are all retained within the scale
-  of the work itself.
-
-  An oil painting on canvas, circa 1868–1873: "Red Scarf" - Portrait of a woman wearing a red scarf. Recorded and signed by
-  Claude Monet - leader of French Impressionism, famous for his series of landscapes and portraits - now in the collection
-  of the Cleveland Museum of Art, frame size 128.3 × 105.7 cm, open to CC0 1.0. The original description'
-why_here_zh: 《红围巾》（克劳德·莫奈，c. 1868–73）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Red Kerchief (克劳德·莫奈, c. 1868–73) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《红围巾》（克劳德·莫奈，c. 1868–73）——欧洲的油画（布面），面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Red Kerchief (the maker, c. 1868–73) is a work from Europe in oil on canvas on the faces theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 《红围巾》（克劳德·莫奈，c. 1868–73）在欧洲序列中的位置由两点决定：油画（布面）的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'The Red Kerchief (the maker, c. 1868–73) joins the Europe sequence because it pairs oil on canvas with the faces
+  theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -118,15 +113,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated c. 1868–73, for comparison with related works across periods.
+purpose_en: Adds the maker's The Red Kerchief (c. 1868–73) to the Europe sequence as a further oil on canvas sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为c. 1868–73，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《红围巾》（c. 1868–73）放在欧洲人间主题下，作为油画（布面）样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 c. 1868–73，法国。克劳德·莫奈的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

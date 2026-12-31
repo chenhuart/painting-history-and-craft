@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 罗汉（仙人），17世纪。西藏，汉藏风格，17世纪。
-description_en: 'A thangka from the seventeenth century: a portrait of an Arhat (immortal), Sino-Tibetan style in Tibet. The
-  center of the painting is 84.4×52.2 cm, and the height with the outer edge is 111.1×69.5 cm. Author not cited, Cleveland
-  Museum of Art, bequest of Lillian M. Kern, open under CC0.
-
-  The source description states both the region and the style: Tibet, Sino-Tibetan style, seventeenth century. The Sino-Tibetan
-  style was the mainstream style in Tibetan painting studios in the 17th century. The landscape background, green coloring
-  and courtyard tree and stone method of Han paintings in the Ming'
+description_zh: 《罗汉（仙人）》（佚名，1600s）是跨地域的一件绘画作品，题材属馆藏，归在万物主题之下。看的时候可留意它怎样安排画面主体、如何处理绘画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Lohan (Immortal) (作者不详（源站未著录）, 1600s) — painting from a transregional context, museum collections theme, listed
+  under all things. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 note: '一幅十七世纪的唐卡：罗汉（仙人）像，西藏地区汉藏风格，画心 84.4×52.2 厘米，连外缘通高 111.1×69.5 厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Lillian M. Kern 遗赠，以 CC0 开放。
 
 
@@ -147,19 +142,21 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《罗汉（仙人）》（作者不详（源站未著录），1600s）为跨地域序列提供一件绘画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Lohan (Immortal) (作者不详（源站未著录）, 1600s) adds a ink and slight color on cotton sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a ink and slight color on cotton sample to the 跨地域 sequence, dated 1600s, for comparison with related works
-  across periods.
+why_here_zh: 在跨地域的馆藏题材条目之间，《罗汉（仙人）》（佚名，1600s）以绘画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Lohan (Immortal) (作者不详（源站未著录）, 1600s) joins the transregional sequence because it pairs painting with the museum
+  collections theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: Brings Lohan (Immortal) (作者不详（源站未著录）, 1600s) into the transregional sequence as a painting reference point for
+  the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1600s的跨地域绘画参照：《罗汉（仙人）》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![罗汉（仙人），绘画，1600s](https://pre19century.chenhua.net/paintings/1600s/lohan-immortal-1600-81c4e5fb.jpg)

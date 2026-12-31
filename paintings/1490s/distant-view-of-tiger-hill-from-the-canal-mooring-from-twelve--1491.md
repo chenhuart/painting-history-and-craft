@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《虎丘图》描绘的是位于苏州西北方几英里处的一处历史遗迹。
-description_en: 'An album with colors on paper from about 1490: the scene "View of Tiger Hill from afar" in "Twelve Scenes
-  of Gusu Terrace" - looking at Tiger Hill from a boat on the canal. The center of the painting is 31.5×40.6 cm (with frame
-  36.5×49.9 cm), signed by Shen Zhou, now in the collection of the Cleveland Museum of Art, acquired through the Leonard C.
-  Hanna Jr. Fund, and open to CC0.
-
-  Source Note: "Tiger Hill Picture" depicts a historical site a few miles northwest of Suzhou. The special feature of this
-  opening lies in the perspective: the viewer is not on the mountain, but on the canal where the b'
+description_zh: 《姑苏台十二景·虎丘远眺》（沈周，after 1490）以纸本设色完成，属于中国的馆藏题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after
+  1490) is executed in ink and colour on paper and belongs to the museum collections theme of China. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
 note: '一幅约 1490 年后的纸本设色册页：《姑苏台十二景》中「虎丘远眺」一景——自运河舟次远望虎丘。画心 31.5×40.6 厘米（连同裱件 36.5×49.9 厘米），记录署名沈周，现藏克利夫兰艺术博物馆，经 Leonard C.
   Hanna Jr. 基金入藏，CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《姑苏台十二景·虎丘远眺》（沈周，after 1490）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Distant View of Tiger Hill from the Canal Mooring, from Twelve Views o (Shen Zhou, after 1490) adds a Album leaf;
-  ink on paper or in sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on paper or ink and slight color on paper sample to the 中国 sequence, dated after 1490,
-  for comparison with related works across periods.
+why_here_zh: 给中国序列添上《姑苏台十二景·虎丘远眺》（沈周，after 1490），理由与纸本设色和馆藏有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou (Shen Zhou, after
+  1490) joins the China sequence because it pairs ink and colour on paper with the museum collections theme: it can be read
+  against entries from other periods and other regions alike.'
+purpose_en: In the China sequence, Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou
+  (Shen Zhou, after 1490) serves as an ink and colour on paper example of museum collections imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纸本设色一栏里添上《姑苏台十二景·虎丘远眺》（沈周，after 1490），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![姑苏台十二景·虎丘远眺，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/distant-view-of-tiger-hill-from-the-canal-mooring-from-twelve--1491-cb90f263.jpg)

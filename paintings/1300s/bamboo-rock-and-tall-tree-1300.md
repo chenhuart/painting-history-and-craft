@@ -79,13 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《筠石乔柯》，约14世纪。倪瓒（中国，1301–1374）。
-description_en: 'A vertical ink scroll on paper made around the 14th century: "Bamboos, Rocks and Tall Trees" ("Junshi Qiao
-  Ke") - a clear scene of the juxtaposition of bamboo, rocks and tall trees. The center of the painting is 67.3 × 36.8 cm,
-  and the entire shaft end is 231.4 × 64.2 cm. The record is signed Ni Zan - the source of the record is Ni Zan (1301-1374),
-  one of the four great painters in the late Yuan Dynasty. He is famous for his "easy brushstrokes" in landscapes and his
-  paintings of bamboo and stone, especially on bamboo slips. Currently in the collection of the Cleveland Museum of Art, acquired
-  t'
+description_zh: 中国的天地主题下收有山水题材的纸本水墨作品《竹子、岩石和高树》（倪瓚，c. 1300s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the cosmos comes the ink on paper work Bamboo, Rock, and Tall Tree (Ni Zan, c. 1300s) from China, on
+  the mountains and water theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
 note: '一幅约作于十四世纪的纸本水墨立轴：《竹子、岩石和高树》（《筠石乔柯》）——竹、石、高树并置的清景。画心67.3×36.8厘米，连同轴端整体231.4×64.2厘米。记录署名倪瓚——源著录记倪瓒（1301–1374），元末四大画家之一，山水以「逸笔草草」名世，写竹石尤简。现藏克利夫兰艺术博物馆，经
   Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
@@ -148,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《竹子、岩石和高树》（倪瓚，c. 1300s）为中国序列提供一件纸本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Bamboo, Rock, and Tall Tree (Ni Zan, c. 1300s) adds a hanging scroll; ink on paper sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink on paper sample to the 中国 sequence, dated c. 1300s, for comparison with related works
-  across periods.
+why_here_zh: 在中国序列中，《竹子、岩石和高树》（倪瓚，c. 1300s）被当作纸本水墨与山水题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: In the China sequence, Bamboo, Rock, and Tall Tree (Ni Zan, c. 1300s) serves as an example of ink on paper and
+  mountains and water imagery; set against works from the same region and elsewhere, it shows how painting conventions carried
+  on and changed over time.
+purpose_en: In the China sequence, Bamboo, Rock, and Tall Tree (Ni Zan, c. 1300s) serves as an ink on paper example of mountains
+  and water imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为c. 1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《竹子、岩石和高树》（倪瓚，c. 1300s）收入中国序列，让纸本水墨在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![竹子、岩石和高树，纸本水墨，c. 1300s](https://pre19century.chenhua.net/paintings/1300s/bamboo-rock-and-tall-tree-1300-bf8ef620.jpg)

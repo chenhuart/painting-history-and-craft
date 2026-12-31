@@ -79,14 +79,9 @@ object_year: null
 attribution_status: copy
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 扇形册页画，1368–1644年。范宽（中国，活跃于约990–约 1030年左右）。绢本水墨设色；整体尺寸：27.9 x 23厘米（11 x 9 1/16英寸）。
-description_en: 'A fan-shaped album: a small landscape scene in ink and color on silk. Recorded signed by Fan Kuan, a Northern
-  Song landscape master whose activity in the source notes is attributed to circa 990–1030, the work is attributed to 1368–1644
-  (Ming Dynasty). Overall, 27.9 x 23 centimeters, is in the collection of the Cleveland Museum of Art, acquired through the
-  John L. Severance Fund, and is available under CC0.
-
-  There is a layer of attribution worth noting here: Fan Kuan was born in the early Northern Song Dynasty, and together with
-  Li Cheng and Guan Tong, he was known as one of the "Three Northern'
+description_zh: 中国的万物主题下收有文字题材的绢本设色作品《扇形册页画》（范寬，1368–1644）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Fan-shaped Album Painting (Fan Kuan, 1368–1644) — ink and colour on silk from China, text theme, listed under
+  all things. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 note: '一幅扇形册页：绢本水墨设色的山水小景。记录署名范寬——源注著录其活跃于约 990–1030 年的北宋山水大师——作品被归入 1368–1644 年（明代）名下，整体 27.9×23 厘米，现藏克利夫兰艺术博物馆，经 John L.
   Severance Fund 入藏，以 CC0 开放。
 
@@ -139,19 +134,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《扇形册页画》（范寬，1368–1644）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Fan-shaped Album Painting (Fan Kuan, 1368–1644) adds a ink and slight color on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a ink and slight color on silk sample to the 中国 sequence, dated 1368–1644, for comparison with related works
-  across periods.
+why_here_zh: 选入《扇形册页画》，是为了给中国序列的文字题材补一件绢本设色（范寬，1368–1644）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding Fan-shaped Album Painting (Fan Kuan, 1368–1644) to the China sequence has to do with ink and colour on
+  silk and text: it gives this thread one more comparable work and gives transregional comparison a foothold.'
+purpose_en: Adds Fan-shaped Album Painting (Fan Kuan, 1368–1644) to the China sequence as an ink and colour on silk sample
+  for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1368–1644，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《扇形册页画》——中国序列中的绢本设色条目（1368–1644），供与同地区及跨区域的文字题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![扇形册页画，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/fan-shaped-album-painting-1368-e3ab36e6.jpg)

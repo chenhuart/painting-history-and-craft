@@ -81,14 +81,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 本页出自一份阿克巴传记的副本，该传记于1605年阿克巴去世前不久完成。
-description_en: 'A page of Mughal miniature painting from the Akbar-nama, Illustration 126: "The Circumcision Ceremony of
-  Akbar''s Sons", center 22.9 x 12.1 cm, full page 34.7 x 22.5 cm including border. Attribution recorded to Dharam Das, one
-  of the illustrators of Akbar''s Chronicle; now in the collection of the Cleveland Museum of Art through the Andrew R. and
-  Martha Holden Jennings Fund, available under CC0; dated c. 1602–3.
-
-  Source Note: This page comes from a copy of Akbar''s biography, completed shortly before Akbar''s death in 1605. Circumcision
-  is a royal ceremony: figures, musical instruments and ritual p'
+description_zh: 《阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式》（Dharam Das，c. 1602–3）出自Dharam Das之手，南亚，蛋彩。它属于文字题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian,
+  1551–1602) (Dharam Das, c. 1602–3) comes from South Asia and is made in tempera. It belongs to the text theme under all
+  things; read with other entries for differences in composition, light and material.
 note: '一页莫卧儿细密画，出自《阿克巴纪事》（Akbar-nama）第 126 幅插图：《阿克巴的儿子们行割礼仪式》，画心 22.9×12.1 厘米，含边框整页 34.7×22.5 厘米。记录署名 Dharam Das——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经
   Andrew R. and Martha Holden Jennings 基金购藏，以 CC0 开放；成书年代约 1602–3 年。
 
@@ -155,19 +151,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的》（Dharam Das，c. 1602–3）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nam (Dharam Das, c. 1602–3) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1602–3, for comparison with related
-  works across periods.
+why_here_zh: 在南亚的文字题材条目之间，《阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式》（Dharam Das，c. 1602–3）以蛋彩的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Circumcision ceremony for Akbar’s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian,
+  1551–1602) (Dharam Das, c. 1602–3) is in the South Asia sequence because it turns the text theme into a tempera image; read
+  with other entries, differences of period and medium come to the fore.
+purpose_en: Adds a tempera work to the South Asia sequence — Circumcision ceremony for Akbar’s sons, painting 126 from an
+  Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602) (Dharam Das, c. 1602–3) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1602–3，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式》（c. 1602–3）放在南亚万物主题下，作为蛋彩样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式，蛋彩，c. 1602–3](https://pre19century.chenhua.net/paintings/1600s/circumcision-ceremony-for-akbar-s-sons-painting-126-from-an-ak-1600-8350c2ff.jpg)

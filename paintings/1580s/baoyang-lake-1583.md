@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这本山水画册描绘了中国东南部吴兴市及其周边地区的著名风景区。
-description_en: 'An album with color on silk, "Poyang Lake", circa 1588, 26.4 x 28.4 cm per page. Recorded and signed by Song
-  Xu, a Ming Dynasty painter, this album is a page from an album of landscape paintings depicting Wuxing and its surrounding
-  scenic spots. It is now in the collection of the Cleveland Museum of Art, acquired through the Severance and Greta Millikin
-  Acquisition Fund, and is open under CC0.
-
-  Source Note: This landscape painting album depicts famous scenic spots in Wuxing City and its surrounding areas in southeastern
-  China. In the late 16th century, albums of gardens and landscapes in the so'
+description_zh: 《鄱阳湖》（宋旭，c. 1588）是一件中国绢本设色作品，题材为文字。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Song Xu's Baoyang Lake (c. 1588) renders the text theme in ink and colour on silk, within the all things line
+  of China. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 note: '一幅约 1588 年的绢本设色册页：《鄱阳湖》，每开 26.4×28.4 厘米。记录署名宋旭——明代画家，此册为描绘吴兴及其周边名胜的山水画册之一页；现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin
   购藏基金入藏，以 CC0 开放。
 
@@ -149,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《鄱阳湖》（宋旭，c. 1588）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Baoyang Lake (Song Xu, c. 1588) adds a Album leaf; ink and color on s sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated c. 1588, for comparison with related
-  works across periods.
+why_here_zh: 《鄱阳湖》（宋旭，c. 1588）在中国序列中的位置由两点决定：绢本设色的媒材身份，以及文字题材上的可比性；与跨地区作品并置，可见绘画传统的流变。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Baoyang Lake (Song Xu, c. 1588) its place in the China sequence: its ink and colour on silk
+  medium and its comparability on the text theme; set with works from elsewhere, painting traditions can be seen in flux.'
+purpose_en: Within the China sequence, Baoyang Lake (Song Xu, c. 1588) provides an ink and colour on silk point of comparison
+  on the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1588，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《鄱阳湖》（宋旭，c. 1588）放进中国绘画的文字线索，与同序列的绢本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鄱阳湖，绢本设色，c. 1588](https://pre19century.chenhua.net/paintings/1580s/baoyang-lake-1583-d52c80a7.jpg)

@@ -63,12 +63,11 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden
-  Saleh', Raden Saleh, 1841.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden
+  Saleh, 1841.jpg；Public domain；数字复制件。
 description_zh: 拉登·萨利赫1841年自画像：年轻画家身着深色外套、白色领巾，侧身回首望向观者，面部以细腻明暗塑形，背景压暗以突出人物；画中既有欧洲学院派肖像的程式，也保留了爪哇贵族的自我意识。
-description_en: In this 1841 self-portrait the young painter turns to face the viewer in dark coat and white cravat,
-  his face modelled in fine chiaroscuro against a dark ground, combining European academic portraiture with Javanese
-  aristocratic self-awareness.
+description_en: In this 1841 self-portrait the young painter turns to face the viewer in dark coat and white cravat, his face
+  modelled in fine chiaroscuro against a dark ground, combining European academic portraiture with Javanese aristocratic self-awareness.
 note: '拉登·萨利赫1841年自画像：年轻画家身着深色外套、白色领巾，侧身回首望向观者，面部以细腻明暗塑形，背景压暗以突出人物；画中既有欧洲学院派肖像的程式，也保留了爪哇贵族的自我意识。
 
 
@@ -80,11 +79,11 @@ note: '拉登·萨利赫1841年自画像：年轻画家身着深色外套、白�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是与老虎题材成对，补入东南亚画家自我形象与肖像实践的早期样本，补充“面孔”与反凝视线索。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 与老虎题材成对，补入东南亚画家自我形象与肖像实践的早期样本，补充“面孔”与反凝视线索。
-purpose_en: Pairs with the tiger painting to add an early Southeast Asian painter's self-image and portrait practice
-  to the faces and counter-gaze threads.
+purpose_en: Pairs with the tiger painting to add an early Southeast Asian painter's self-image and portrait practice to the
+  faces and counter-gaze threads.
 why_here_zh: 站内东南亚绘画没有画家自画像，更缺少本地创作者自我呈现的样本；萨利赫1841年自画像让“谁在画、谁被看”的问题具体落到一位爪哇贵族画家身上，也为面孔与反凝视路线补上关键一环。
-why_here_en: The archive had no Southeast Asian artist's self-portrait; Saleh's 1841 image makes the questions of
-  who paints and who is seen concrete and anchors the faces and counter-gaze routes.
+why_here_en: The archive had no Southeast Asian artist's self-portrait; Saleh's 1841 image makes the questions of who paints
+  and who is seen concrete and anchors the faces and counter-gaze routes.
 story_routes:
 - faces
 - orientalism-countergaze
@@ -127,20 +126,18 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: View this image on the website of the Nationaal Museum van Wereldculturen
-  description: In this 1841 self-portrait the young painter turns to face the viewer in dark coat and white cravat,
-    his face modelled in fine chiaroscuro against a dark ground, combining European academic portraiture with Javanese
-    aristocratic self-awareness.
+  description: In this 1841 self-portrait the young painter turns to face the viewer in dark coat and white cravat, his face
+    modelled in fine chiaroscuro against a dark ground, combining European academic portraiture with Javanese aristocratic
+    self-awareness.
   date_original: '1841'
-  source_ref: File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden
-    Saleh, 1841.jpg
-  file_or_record: File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden
-    Saleh, 1841.jpg
+  source_ref: File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden Saleh, 1841.jpg
+  file_or_record: File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden Saleh,
+    1841.jpg
 evidence:
   claim: 'Self-Portrait of Raden Saleh (1841), Raden Saleh; Nationaal Museum van Wereldculturen, Netherlands (TM-6448-1);
     source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden
-    Saleh, 1841.jpg
+  catalog_id: File:Collectie NMvWereldculturen, TM-6448-1, Olieverfschildering, 'Zelfportret Raden Saleh', Raden Saleh, 1841.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Collectie_NMvWereldculturen,_TM-6448-1,_Olieverfschildering,_%27Zelfportret_Raden_Saleh%27,_Raden_Saleh,_1841.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -154,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1841date QS:P571,+1841-00-00T00:00:00Z/9），记录年份 1841 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

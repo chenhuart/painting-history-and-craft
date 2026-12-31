@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 克拉纳赫的这幅宏伟画作以细腻的笔触描绘，其中包含了16世纪德国艺术中典型的风景元素：郁郁葱葱的森林、山顶上的城市和远处的山脉。
-description_en: 'An oil painting on wood from the 1630s: "The Baptism of Christ." Center 15 x 20.5 cm (framed 24.4 x 29.2
-  cm), signed Lucas Cranach the Elder, now in the collection of the Cleveland Museum of Art, courtesy of a memorial gift from
-  Charles E. Roseman, open to CC0.
-
-  Source Note: This painting is painted with delicate brushwork and contains typical landscape elements of sixteenth-century
-  German art - lush forests, a city on a hilltop and mountains in the distance. The theme of baptism is taken from the Gospel
-  of Matthew: John baptized Jesus in the Jordan River, and the Holy Spirit descended like a d'
+description_zh: 《基督受洗》（Lucas Cranach the Elder，1530s）是欧洲的一件木板油画作品，题材属信仰，归在信仰主题之下。看的时候可留意它怎样安排画面主体、如何处理木板油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Europe work The Baptism of Christ (Lucas Cranach the Elder, 1530s) is made in oil on panel. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the oil on panel.
 note: '一幅十六世纪三十年代的木板油画：《基督受洗》。画心 15×20.5 厘米（含框 24.4×29.2 厘米），记录署名老卢卡斯·克拉纳赫（Lucas Cranach the Elder），现藏克利夫兰艺术博物馆，经 Charles
   E. Roseman 纪念捐赠入藏，CC0 开放。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《基督受洗》（Lucas Cranach the Elder，1530s）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Baptism of Christ (Lucas Cranach the Elder, 1530s) adds a oil on wood sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1530s, for comparison with related works across periods.
+why_here_zh: 在欧洲的信仰题材条目之间，《基督受洗》（Lucas Cranach the Elder，1530s）以木板油画的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'The Baptism of Christ (Lucas Cranach the Elder, 1530s) joins the Europe sequence because it pairs oil on panel
+  with the faith theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: In the Europe sequence, The Baptism of Christ (Lucas Cranach the Elder, 1530s) serves as an oil on panel example
+  of faith imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1530s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《基督受洗》（Lucas Cranach the Elder，1530s）放进欧洲绘画的信仰线索，与同序列的木板油画作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![基督受洗，木板油画，1530s](https://pre19century.chenhua.net/paintings/1530s/the-baptism-of-christ-1530-de4a3911.jpg)

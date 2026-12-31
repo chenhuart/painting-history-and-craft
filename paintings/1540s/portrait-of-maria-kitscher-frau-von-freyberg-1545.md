@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 玛丽亚·冯·弗莱贝格（Maria von Freyberg）曾在巴伐利亚公爵阿尔布雷希特五世（Albert V）的宫廷任职。
-description_en: 'An oil on wood panel from 1545: Portrait of Maria Kitcher, Frau Freiberg. Center 61.4 x 46 cm (with frame
-  81 x 62.5 cm), signed Hans Mielich, now in the collection of the Cleveland Museum of Art, through the collection of Elisabeth
-  Severance Prentiss, open to CC0.
-
-  Source note: Maria von Freiberg served in the court of Duke Albrecht V of Bavaria - the identity of the person in the painting
-  is confirmed by the inscription and clothing. Millich was a Bavarian court painter who had served at the Munich court for
-  a long time. His portraits were famous for their exquisite clothing and rich colors: t'
+description_zh: 《玛丽亚·基彻肖像，弗赖贝格夫人》（Hans Mielich，1545）是欧洲的一件木板油画作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理木板油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: An oil on panel work from Europe, Portrait of Maria Kitscher, Frau von Freyberg (Hans Mielich, 1545) presents
+  the faces theme under the human world. Find where the eye settles first, then see how the oil on panel surface changes the
+  pace of looking.
 note: '一幅 1545 年的木板油画：《玛丽亚·基彻肖像，弗赖贝格夫人》。画心 61.4×46 厘米（含框 81×62.5 厘米），记录署名汉斯·米利希（Hans Mielich），现藏克利夫兰艺术博物馆，经 Elisabeth Severance
   Prentiss 收藏入藏，CC0 开放。
 
@@ -149,18 +145,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《玛丽亚·基彻肖像，弗赖贝格夫人》（Hans Mielich，1545）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Maria Kitscher, Frau von Freyberg (Hans Mielich, 1545) adds a oil on wood sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated 1545, for comparison with related works across periods.
+why_here_zh: 欧洲序列用《玛丽亚·基彻肖像，弗赖贝格夫人》（Hans Mielich，1545）来代表木板油画在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Portrait of Maria Kitscher, Frau von Freyberg (Hans Mielich, 1545) its place in the Europe
+  sequence: its oil on panel medium and its comparability on the faces theme; set with works from elsewhere, painting traditions
+  can be seen in flux.'
+purpose_en: 'An oil on panel entry for the Europe sequence: Portrait of Maria Kitscher, Frau von Freyberg (Hans Mielich, 1545),
+  set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1545，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《玛丽亚·基彻肖像，弗赖贝格夫人》——欧洲序列中的木板油画条目（1545），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![玛丽亚·基彻肖像，弗赖贝格夫人，木板油画，1545](https://pre19century.chenhua.net/paintings/1540s/portrait-of-maria-kitscher-frau-von-freyberg-1545-ae9145dc.jpg)

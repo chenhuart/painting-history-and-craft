@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 在这里，一位牧童正照看一头带着小牛的母牛，他坐在树下，身边是他的宠物八哥。这幅画可以被解读为一幅田园风光。
-description_en: 'An album with color on silk painted in the mid-twelfth century (about 1145): a shepherd boy sits under a
-  tree, tending a cow with a calf, and a pet starling stands beside him - a pastoral scene of its own. The painting core is
-  25×26.7 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Li You - a painter in the early Southern Song Dynasty,
-  whose life is unknown. Currently in the collection of the Cleveland Museum of Art, acquired through the Severance and Greta
-  Millikin Acquisition Fund, open under CC0.
-
-  The source description suggests two levels of reading: first, this is a pastoral'
+description_zh: 《人、水牛和小牛》（李祐，1145）收在人间主题之下，中国，绢本设色，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的绢本设色处理。
+description_en: 'Man, Buffalo, and Calf (Li You, 1145) sits under the human world: China, ink and colour on silk, faces theme.
+  It can be set against works on the faces theme from other periods to see how a different ink and colour on silk treats the
+  same subject.'
 note: '一幅作于十二世纪中叶（约1145年）的绢本设色册页：一位牧童坐于树下，照看一头带着小牛的母牛，身畔立着宠物八哥——田园之景自成一幅。画芯25×26.7厘米，连同卡纸33.3×40.5厘米。记录署名李祐——南宋初期画家，生平未详。现藏克利夫兰艺术博物馆，经
   Severance 与 Greta Millikin 购藏基金入藏，以 CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《人、水牛和小牛》（李祐，1145）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Man, Buffalo, and Calf (Li You, 1145) adds a album leaf; ink and color on s sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a album leaf; ink and color on silk sample to the 中国 sequence, dated 1145, for comparison with related works
-  across periods.
+why_here_zh: 在中国序列里，《人、水牛和小牛》（李祐，1145）是绢本设色与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出中国绘画在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The China sequence keeps Man, Buffalo, and Calf (Li You, 1145) for its ink and colour on silk handling of the
+  faces theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Adds an ink and colour on silk work to the China sequence — Man, Buffalo, and Calf (Li You, 1145) — for comparison
+  with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1145，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《人、水牛和小牛》（李祐，1145）放进中国绘画的面孔线索，与同序列的绢本设色作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![人、水牛和小牛，绢本设色，1145](https://pre19century.chenhua.net/paintings/1140s/man-buffalo-and-calf-1145-a1f44bce.jpg)

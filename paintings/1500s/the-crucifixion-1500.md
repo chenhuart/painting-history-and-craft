@@ -79,15 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《耶稣受难》，16世纪。索多玛的追随者（意大利，1477–1549）。布面油画；带框：72 x 59 x 4厘米（28 3/8 x 23 1/4 x 1 9/16英寸）；不带框：59 x 47厘米（23 1/4
-  x 18 1
-description_en: 'An oil painting on canvas from the 16th century: "The Crucifixion", the subject of the Crucifixion of Jesus.
-  Center 59 × 47 cm (with frame 72 × 59 cm), attributed to Sodoma (Italy, 1477–1549) and his followers, now in the Cleveland
-  Museum of Art, through the Holden Collection, open to CC0.
-
-  Sodom was a painter born in Siena who later worked in Rome and Genoa. His style combines the softness of Umbria with the
-  light and dark treatment of Lombardy. The signature of "Follower of Sodom" suggests that this piece may have come from his
-  workshop or the hands of an influenced painter. The crucifixion i'
+description_zh: 《钉十字架》（Sodoma，1500s）出自Sodoma之手，欧洲，油画。它属于馆藏题材，归在万物主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Crucifixion (Sodoma, 1500s) is an oil painting work from Europe, belonging to the museum collections theme
+  under all things. Look first at how the subject is arranged and how the surface of the oil painting is handled; title, maker
+  and date follow the source record.
 note: '一幅十六世纪的布面油画：《钉十字架》，即耶稣受难题材。画心 59×47 厘米（含框 72×59 厘米），记录归于索多玛（Sodoma，意大利，1477–1549）及其追随者，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0
   开放。
 
@@ -150,18 +145,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《钉十字架》（Sodoma，1500s）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Crucifixion (Sodoma, 1500s) adds a oil on canvas sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated 1500s, for comparison with related works across periods.
+why_here_zh: 欧洲序列用《钉十字架》（Sodoma，1500s）来代表油画在馆藏题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Europe sequence, The Crucifixion (Sodoma, 1500s) serves as an example of oil painting and museum collections
+  imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
+purpose_en: Adds Sodoma's The Crucifixion (1500s) to the Europe sequence as a further oil painting sample to read alongside
+  related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲馆藏线索里加入《钉十字架》（Sodoma，1500s），作为油画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![钉十字架，油画，1500s](https://pre19century.chenhua.net/paintings/1500s/the-crucifixion-1500-83d0b94a.jpg)

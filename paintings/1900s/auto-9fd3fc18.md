@@ -94,18 +94,12 @@ note: '安德斯·佐恩约 1900 年的版画，题为 Billy Mason（比利·梅
 
 
   此件未著录馆藏与尺寸，观看以画面为准。在现实主义传统里，佐恩的肖像版画把普通人画得有尊严：不美化，也不贬低，只是一次认真的观看。佐恩的铜版与石版技术当时属欧洲一流，他的线能在黑白之间留出呼吸的空隙。'
-description_zh: 本页是一件收录于大洋洲图像序列的版画文献《比利·梅森》，作者或署名为Anders Zorn，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Anders Zorn''s circa 1900 engraving, entitled Billy Mason, falls within the realist tradition, is undocumented,
-  and the image is in the public domain.
-
-  Zorn was a Swedish painter and printmaker, known for his portraits, nudes and landscape prints, with copperplate and lithograph
-  being his main media. The lines of his prints are smooth and rhythmic, and the characters often have a Nordic silence.
-
-  When looking at this kind of prints, first look for lines: Zorn uses the density of lines to express light and shade. The
-  bright parts of the face are almost not lined up, and the dark parts are superimp'
-why_here_zh: 《比利·梅森》（Anders Zorn，1900）为大洋洲序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Billy Mason (Anders Zorn, 1900) adds a 版画 sample to the 大洋洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: Anders Zorn - Billy Mason (1900)（Anders Zorn，1900）出自Anders Zorn之手，大洋洲，版画。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Oceania work Billy Mason (Anders Zorn, 1900) is made in print. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the print.
+why_here_zh: 在大洋洲序列里，Anders Zorn - Billy Mason (1900)（Anders Zorn，1900）是版画与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出大洋洲绘画在年代与媒介上的延续。
+why_here_en: Billy Mason (Anders Zorn, 1900) is in the Oceania sequence because it turns the faces theme into a print image;
+  read with other entries, differences of period and medium come to the fore.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -127,15 +121,17 @@ related:
 - hodges-tahiti-war-galleys-1776
 - webber-death-captain-cook-1790
 - webber-queen-charlotte-sound-1790
-purpose_en: Adds a 版画 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a print work to the Oceania sequence — Billy Mason (Anders Zorn, 1900) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件版画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Anders Zorn - Billy Mason (1900)（Anders Zorn，1900）在大洋洲序列中占一个版画的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《女史箴图》](https://paint19c.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)

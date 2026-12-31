@@ -82,14 +82,11 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 鹦鹉第八夜的故事以一位印度国王为开端，这位国王在晚年终于有了一个儿子。
-description_en: 'A Mughal miniature page from about 1560: tempera, ink and gold on paper, center measuring only 6.3 x 9.9
-  cm, full page 20.3 x 14 cm. Record signature Banavari 1 - one of the painters of the album "Parrot Tale"; now in the collection
-  of the Cleveland Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source Note: The Eighth Night of the Parrot Story begins with an Indian king who finally had a son in his later years. What
-  this page depicts is the scene where the astrologer predicts disaster for the newborn prince - whether the prediction can
-  be fulfilled is the suspense of the story'
+description_zh: 《占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记）》（Banavari 1，c. 1560）为南亚的蛋彩作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would
+  be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night (Banavari 1, c. 1560) is a tempera work from South
+  Asia, belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface
+  of the tempera is handled; title, maker and date follow the source record.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心仅 6.3×9.9 厘米，整页 20.3×14 厘米。记录署名 Banavari 1——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
   Perry 捐赠入藏，以 CC0 开放。
 
@@ -156,19 +153,23 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记）》（Banavari 1，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The astrologer predicts a calamity for the newly born prince in his th (Banavari 1, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 在南亚序列里，《占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记）》（Banavari 1，c. 1560）是蛋彩与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出南亚绘画在年代与媒介上的延续。
+why_here_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would
+  be able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night (Banavari 1, c. 1560) joins the South Asia sequence
+  because it pairs tempera with the faces theme: it can be read against entries from other periods and other regions alike.'
+purpose_en: 'The astrologer predicts a calamity for the newly born prince in his thirteenth year, but one which he would be
+  able to overcome, from a Tuti-nama (Tales of a Parrot): Eighth Night (Banavari 1, c. 1560) enters the South Asia sequence
+  as a tempera specimen for comparison across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记）》（c. 1560）放在南亚人间主题下，作为蛋彩样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记），蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-astrologer-predicts-a-calamity-for-the-newly-born-prince-i-1555-ff34ed10.jpg)

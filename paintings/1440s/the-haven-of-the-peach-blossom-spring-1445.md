@@ -79,14 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅小品画的灵感源自《桃花源记》，描绘了隐士诗人陶渊明（公元365–427年）所著的著名故事，故事中一位渔夫
-description_en: 'A sketch with color on silk from the mid-fifteenth century: "Peach Blossom Spring". Note from the source:
-  This sketch was inspired by "The Peach Blossom Spring", a famous story by the hermit poet Tao Yuanming (365–427 AD), in
-  which a fisherman... Center 24.7 x 22.2 cm, frame 66.7 x 40.4 cm, signed Shi Rui - court painter of the Ming Dynasty - now
-  in the collection of the Cleveland Museum of Art, through the John L. Severance Fund, open under CC0.
-
-  "Peach Blossom Spring" is Tao Yuanming''s fictional utopia to avoid the chaos of the Qin Dynasty: a fisherman is walking
-  along a stream, and suddenly'
+description_zh: 《桃花源》（石銳，mid-1400s）收在万物主题之下，中国，绢本设色，馆藏题材。它可与同地区及跨年代的馆藏题材作品对照，看同一种题材怎样被不同的绢本设色处理。
+description_en: The Haven of the Peach-Blossom Spring (Shi Rui, mid-1400s) is a work from China in ink and colour on silk
+  on the museum collections theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
 note: '一幅十五世纪中叶的绢本设色小品：《桃花源》。源注著录：这幅小品画的灵感源自《桃花源记》，描绘隐士诗人陶渊明（公元 365–427）所著的著名故事，故事中一位渔夫……画心 24.7×22.2 厘米，连同裱件 66.7×40.4 厘米，记录署名石銳——明代宫廷画家——现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《桃花源》（石銳，mid-1400s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Haven of the Peach-Blossom Spring (Shi Rui, mid-1400s) adds a Album leaf; ink and slight col sample to the
-  中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and slight color on silk sample to the 中国 sequence, dated mid-1400s, for comparison with
-  related works across periods.
+why_here_zh: 《桃花源》（石銳，mid-1400s）被收进中国序列，看重的是它的绢本设色质地与馆藏题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Adding The Haven of the Peach-Blossom Spring (Shi Rui, mid-1400s) to the China sequence has to do with ink and
+  colour on silk and museum collections: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
+purpose_en: The Haven of the Peach-Blossom Spring (Shi Rui, mid-1400s) is added to the China sequence for its ink and colour
+  on silk treatment of the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为mid-1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的绢本设色一栏里添上《桃花源》（石銳，mid-1400s），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![桃花源，绢本设色，mid-1400s](https://pre19century.chenhua.net/paintings/1440s/the-haven-of-the-peach-blossom-spring-1445-ecd945bd.jpg)

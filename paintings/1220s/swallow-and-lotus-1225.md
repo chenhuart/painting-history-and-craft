@@ -79,13 +79,9 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 一只燕子展开双翼翱翔，飞越一朵翠绿的莲花，莲花从两片宽大的叶子和草芽中亭亭玉立。
-description_en: 'A hanging scroll of ink on silk painted around the middle of the 13th century: "Swallow and Lotus" - a swallow
-  spreads its wings and soars over the green lotus, which stands out from two wide lotus leaves and grass buds. The heart
-  of the painting is 91.8 x 47 cm and 195.5 x 63.6 cm after mounting. The record is signed by Fa Chang (Muxi) - a Zen monk
-  painter in the late Southern Song Dynasty. He is excellent in ink paintings of flowers and birds, landscapes, and Taoism.
-  His simple paintings have a profound influence on the Japanese painting world. Currently in the collection of the Cleveland
-  Mu'
+description_zh: 中国的馆藏题材作品《燕子和莲花》（法常 牧谿，mid-1200s）以绢本水墨完成。读这张图时不妨留意主体的安排、背景的衬托，以及绢本水墨特有的质感与痕迹。
+description_en: An ink on silk work from China, Swallow and Lotus (Fachang Muqi, mid-1200s) presents the museum collections
+  theme under all things. Find where the eye settles first, then see how the ink on silk surface changes the pace of looking.
 note: '一幅约作于十三世纪中叶的绢本水墨挂轴：《燕子和莲花》——一只燕子展翅翱翔，飞越翠绿的莲花，莲花从两片宽大荷叶与草芽中亭亭而立。画心91.8×47厘米，装裱后195.5×63.6厘米。记录署名法常（牧谿）——南宋末禅僧画家，水墨花鸟、山水、道释皆妙，简笔画影响日本画坛极深。现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -149,19 +145,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《燕子和莲花》（法常 牧谿，mid-1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Swallow and Lotus (Fachang Muqi, mid-1200s) adds a Hanging scroll; ink on silk sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated mid-1200s, for comparison with related works
-  across periods.
+why_here_zh: 选入《燕子和莲花》，是为了给中国序列的馆藏题材补一件绢本水墨（法常 牧谿，mid-1200s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Swallow and Lotus (Fachang Muqi, mid-1200s) is in the China sequence because it turns the museum collections
+  theme into an ink on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: Adds Fachang Muqi's Swallow and Lotus (mid-1200s) to the China sequence as a further ink on silk sample to read
+  alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为mid-1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《燕子和莲花》——中国序列中的绢本水墨条目（mid-1200s），供与同地区及跨区域的馆藏题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![燕子和莲花，绢本水墨，mid-1200s](https://pre19century.chenhua.net/paintings/1220s/swallow-and-lotus-1225-57de1b2a.jpg)

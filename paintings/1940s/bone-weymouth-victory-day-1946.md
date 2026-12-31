@@ -108,20 +108,14 @@ note: '缪尔黑德·博恩 1946 年的作品，用水彩、石墨、钢笔与�
 
 
   战争结束后的海滩人群，让“胜利”落地成具体的日常：泳装、彩旗与拥挤。在“城市与日常”的战后线索里，这张画记录的不是英雄，而是普通人重新学会松弛的那一刻。水彩、石墨、钢笔与墨水四种媒材同用，说明这张画在速写与完成稿之间的中间状态。'
-description_zh: 本页是一件收录于欧洲图像序列的水彩、石墨、钢笔与墨水文献《威茅斯湾，胜利日庆典》，作者或署名为缪尔黑德·博恩，年代著录为1946。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Bowen, the official war artist of World War II, recorded the beach crowds at Weymouth Bay on the first anniversary
-  of Victory: bunting, swimsuits, crowding and relaxation.
-
-  In the "post-war" clue of "City and Everyday Life", the crowd on the beach after the war brings "victory" back to the day
-  of ordinary people.
-
-  Muirhead Bone''s 1946 watercolor, graphite, pen and ink painting, Weymouth Bay, VE Day Celebration, is in the collection
-  of the Cleveland Museum of Art, acquired with a grant from the John L. Severance Fund, and is available under CC0.
-
-  Bowen, the official war artist of World War II, rec'
-why_here_zh: 《威茅斯湾，胜利日庆典》（缪尔黑德·博恩，1946）为欧洲序列提供一件水彩、石墨、钢笔与墨水样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) adds a watercolor, graphite, pen and  sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 《威茅斯湾，胜利日庆典》（缪尔黑德·博恩，1946）是一件欧洲水彩、石墨、钢笔与墨水作品，题材为日常。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Europe work Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) is made in watercolour, graphite,
+  pen and ink. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the watercolour,
+  graphite, pen and ink.
+why_here_zh: 给欧洲序列添上《威茅斯湾，胜利日庆典》（缪尔黑德·博恩，1946），理由与水彩、石墨、钢笔与墨水和日常有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the Europe sequence, Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) adds a watercolour,
+  graphite, pen and ink sample and a reference point for the daily life theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -143,16 +137,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a watercolor, graphite, pen and ink sample to the 欧洲 sequence, dated 1946, for comparison with related works
-  across periods.
+purpose_en: Weymouth Bay, Victory Day Celebrations (Muirhead Bone, 1946) enters the Europe sequence as a watercolour, graphite,
+  pen and ink specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件水彩、石墨、钢笔与墨水样本，年代著录为1946，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《威茅斯湾，胜利日庆典》——欧洲序列中的水彩、石墨、钢笔与墨水条目（1946），供与同地区及跨区域的日常题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -81,14 +81,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅描绘一对欧洲夫妇的画作似乎源于对外国人的细致观察和记录其相貌的愿望。
-description_en: 'A page from a Mughal miniature painting, "A European Couple", circa 1610–27, tempera, ink and gold on paper.
-  Recorded and signed by Ali Riza, known as the "Bodleian Painter" in the world; now in the Cleveland Museum of Art. It has
-  been donated to the collection by many collectors and is open under CC0; the source site does not record the size.
-
-  Source Note: This painting of a European couple seems to have originated from a careful observation of foreigners and a
-  desire to record their appearance. In the early 17th century, South Asian ports and palaces were frequented by European
-  merchants and'
+description_zh: 南亚的馆藏题材作品《一对欧洲夫妇》（Ali Riza, the "Bodleian Painter"，c. 1610–27）以蛋彩完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋彩特有的质感与痕迹。
+description_en: 'An European Couple (Ali Riza, the "Bodleian Painter", c. 1610–27) is executed in tempera and belongs to the
+  museum collections theme of South Asia. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
 note: '一幅约 1610–27 年的莫卧儿细密画画页：《一对欧洲夫妇》，蛋彩、墨与金施于纸上。记录署名 Ali Riza，世称「博德利安画家」（Bodleian Painter）；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；源站未著录尺幅。
 
 
@@ -150,19 +146,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《一对欧洲夫妇》（Ali Riza, the "Bodleian Pain，c. 1610–27）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A European Couple (Ali Riza, the "Bodleian Painter", c. 1610–27) adds a Gum tempera and gold on paper sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and gold on paper sample to the 南亚 sequence, dated c. 1610–27, for comparison with related
-  works across periods.
+why_here_zh: 把《一对欧洲夫妇》（Ali Riza, the "Bodleian Painter"，c. 1610–27）放进南亚序列，既补蛋彩样本，也给馆藏题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The South Asia sequence keeps An European Couple (Ali Riza, the "Bodleian Painter", c. 1610–27) for its tempera
+  handling of the museum collections theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
+purpose_en: Adds Ali Riza, the "Bodleian Painter"'s An European Couple (c. 1610–27) to the South Asia sequence as a further
+  tempera sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1610–27，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《一对欧洲夫妇》为南亚序列的蛋彩注脚：Ali Riza, the "Bodleian Painter"，c. 1610–27，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一对欧洲夫妇，蛋彩，c. 1610–27](https://pre19century.chenhua.net/paintings/1600s/a-european-couple-1605-4e781fc3.jpg)

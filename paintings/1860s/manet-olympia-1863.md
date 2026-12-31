@@ -84,16 +84,13 @@ note: '一幅1863年的布面油画：《奥林匹亚》——裸女斜倚床上
 
 
   看这幅画先迎上那道目光：她的眼睛不躲，平涂的光不塑造身体——立体感被压平成剪纸；再看女侍手中的卡片，那是小费的记录，交易被画得明白无误。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《奥林匹亚》，作者或署名为爱德华·马奈，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1863 oil painting on canvas: "Olympia" - a nude woman reclines on a bed looking directly at the viewer,
-  a black waitress comes forward to present flowers, and the male figure is blurred in the background. Recorded and signed
-  by Edouard Manet - the starting point of modern French painting - now in the Musée d''Orsay, Paris. The painting is 130
-  x 190 cm and is in the public domain.
-
-  This painting and "Luncheon on the Grass" were exhibited at the Salon of the Losers in 1863. The scandal was doubled: the
-  naked woman was flat-painted, pale, and staring directly, with no mythological excuse; the bl'
-why_here_zh: 《奥林匹亚》（爱德华·马奈，1863）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 奥林匹亚 (爱德华·马奈, 1863) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 《奥林匹亚》（爱德华·马奈，1863）——欧洲的油画（布面），面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 《奥林匹亚》 (the maker, 1863) is an oil on canvas work from Europe, belonging to the faces theme under the human
+  world. Look first at how the subject is arranged and how the surface of the oil on canvas is handled; title, maker and date
+  follow the source record.
+why_here_zh: 爱德华·马奈的《奥林匹亚》（1863）出现在欧洲序列，凭的是油画（布面）的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, 《奥林匹亚》 (the maker, 1863) is used as an oil on canvas sample of the faces theme; entries
+  from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -115,15 +112,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1863, for comparison with related works across periods.
+purpose_en: Adds an oil on canvas work to the Europe sequence — 《奥林匹亚》 (the maker, 1863) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《奥林匹亚》——欧洲序列中的油画（布面）条目（1863），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《奥林匹亚》](https://paint19c.chenhua.net/paintings/1860s/manet-olympia-1863-79c369d7.jpg)

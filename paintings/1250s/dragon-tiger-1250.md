@@ -79,13 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 龙和虎与阴阳的哲学概念紧密相连，阴阳描述的是相互对立但又相互补充的力量。
-description_en: 'A hanging scroll of ink on silk painted in the mid-to-late 13th century (around 1250-79): "Dragon and Tiger"
-  - a dragon and a tiger confronting each other in the same frame. The center of the painting is 125.2×57.2 cm, and the overall
-  size is 226.8×71.8 cm. The record is signed by Fachang (Muxi) - a Zen monk painter in the late Southern Song Dynasty. Currently
-  in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
-
-  The source description gives the philosophical skeleton of the subject matter: dragons and tigers are closely connected'
+description_zh: 《龙虎》（法常 牧谿，c. 1250–79）以绢本水墨完成，属于中国的馆藏题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under all things comes the ink on silk work Dragon; Tiger (Fachang Muqi, c. 1250–79) from China, on the museum
+  collections theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 note: '一幅约作于十三世纪中后期（约1250–79年）的绢本水墨挂轴：《龙虎》——龙与虎同帧对峙。画心125.2×57.2厘米，整体226.8×71.8厘米。记录署名法常（牧谿）——南宋末禅僧画家。现藏克利夫兰艺术博物馆，经 J. H.
   Wade 基金购藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《龙虎》（法常 牧谿，c. 1250–79）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Dragon; Tiger (Fachang Muqi, c. 1250–79) adds a Pair of hanging scrolls; ink o sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Pair of hanging scrolls; ink on silk sample to the 中国 sequence, dated c. 1250–79, for comparison with related
-  works across periods.
+why_here_zh: 《龙虎》（法常 牧谿，c. 1250–79）被收进中国序列，看重的是它的绢本水墨质地与馆藏题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the China sequence, Dragon; Tiger (Fachang Muqi, c. 1250–79) is used as an ink on silk sample of the museum
+  collections theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Dragon; Tiger (Fachang Muqi, c. 1250–79) joins the China sequence as an ink on silk point of reference on the
+  museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1250–79，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中国序列的绢本水墨：《龙虎》（法常 牧谿，c. 1250–79），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![龙虎，绢本水墨，c. 1250–79](https://pre19century.chenhua.net/paintings/1250s/dragon-tiger-1250-d7ec9381.jpg)

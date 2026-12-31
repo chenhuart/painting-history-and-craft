@@ -91,19 +91,14 @@ note: '神坂雪佳 1909 年的素描，题为《百世界之花：菊童》，�
 
 
   1909 年的这件作品属于设计性绘画：它不是为观看而画，而是为图案与装饰而画。在“工艺与图案”的线索里，菊童证明日本画的线描可以怎样变成现代设计的骨架。明治日本的图案设计需要大量可复制的画稿，神坂雪佳的工作正是这一需求的回应。'
-description_zh: 本页是一件收录于东亚图像序列的素描文献《百世界之花：菊童》，作者或署名为神坂雪佳，年代著录为1909。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Lines and patterns are almost as important as the chrysanthemums painted by Yuki Kanzaka for "Flower of a
-  Hundred Worlds"; this is a design painting from 1909.
-
-  Yukika Kamisaka’s 1909 sketch, entitled Flower of the World: Chrysanthemum Child, is in the collection of the Cleveland
-  Museum of Art and is available under CC0.
-
-  "Flowers of a Hundred Worlds" is a collection of flower pattern designs by Yuki Kanzaka, and the chrysanthemum boy is one
-  of the pages: to draw a boy among the chrysanthemums, lines and patterns are almost equally important. Yukika Kamisaka was
-  a representative figure of Japane'
-why_here_zh: 《百世界之花：菊童》（神坂雪佳，1909）为东亚序列提供一件素描样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, 1909) adds a 素描 sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.'
+description_zh: 《百世界之花：菊童》（神坂雪佳，1909）为东亚的素描作品，题材属痕迹，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka Sekka, 1909) is a drawing
+  work from East Asia on the traces theme, set with the craft works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.'
+why_here_zh: 在东亚的痕迹题材条目之间，《百世界之花：菊童》（神坂雪佳，1909）以素描的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Kamisaka Sekka''s Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (1909) appears in the
+  East Asia sequence for the texture of its drawing and its handling of the traces theme; placed with works from other periods,
+  lines of continuity and break become clearer.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -125,15 +120,18 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-purpose_en: Adds a 素描 sample to the 东亚 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: 'Within the East Asia sequence, Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō) (Kamisaka
+  Sekka, 1909) provides a drawing point of comparison on the traces theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件素描样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《百世界之花：菊童》（神坂雪佳，1909）放进东亚绘画的痕迹线索，与同序列的素描作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 神坂雪佳为《百世界之花》画的菊童，线条和图案几乎同等重要；这是1909年的设计性绘画。

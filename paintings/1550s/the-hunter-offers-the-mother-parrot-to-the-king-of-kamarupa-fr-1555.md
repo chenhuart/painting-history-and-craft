@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 卡马拉帕国王患有麻风病，而“卡马拉帕”的字面意思讽刺地是“情欲之躯”。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。
-description_en: 'A Mughal miniature page circa 1560: tempera, ink and gold on paper, center 10.2 x 10.7 cm, full page 20 x
-  14.3 cm. Record signed Basavana - one of the painters of the "Parrot Story" album; now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Source notes record that King Kamalapa suffered from leprosy, and the literal meaning of "Kamalapa" is ironically "the body
-  of lust." The hunter brought the captured female parrot to the king, assuring him that the bird knew how to cure his illness.
-  The Fifth Night revolves around the loyalty and deception of'
+description_zh: 《猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜》（Basavana，c. 1560）出自Basavana之手，南亚，蛋彩。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Under the human world comes the tempera work The hunter offers the mother parrot to the king of Kamarupa,
+  from a Tuti-nama (Tales of a Parrot): Fifth Night (Basavana, c. 1560) from South Asia, on the faces theme. Watch how the
+  eye is led, how light and dark are spread, and how the surface of the material reads.'
 note: '一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.7 厘米，整页 20×14.3 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean
   Perry 捐赠入藏，以 CC0 开放。
 
@@ -156,19 +152,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜》（Basavana，c. 1560）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The hunter offers the mother parrot to the king of Kamarupa, from a Tu (Basavana, c. 1560) adds a gum tempera,
-  ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated c. 1560, for comparison with related
-  works across periods.
+why_here_zh: 把《猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜》（Basavana，c. 1560）放进南亚序列，既补蛋彩样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'The South Asia sequence keeps The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama
+  (Tales of a Parrot): Fifth Night (Basavana, c. 1560) for its tempera handling of the faces theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.'
+purpose_en: 'Adds a tempera work to the South Asia sequence — The hunter offers the mother parrot to the king of Kamarupa,
+  from a Tuti-nama (Tales of a Parrot): Fifth Night (Basavana, c. 1560) — for comparison with related entries.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在南亚面孔线索里加入《猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜》（Basavana，c. 1560），作为蛋彩的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-hunter-offers-the-mother-parrot-to-the-king-of-kamarupa-fr-1555-fde9fec6.jpg)

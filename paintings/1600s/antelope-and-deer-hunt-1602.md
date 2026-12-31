@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 莫卧儿王朝的人们在野外狩猎时会使用训练有素的猎豹（如这只戴着红色项圈的猎豹）来捕捉猎物。
-description_en: 'Page of a Mughal miniature from about 1602–4: Antelope and Deer Hunting, center 20 × 11.8 cm, full page 37
-  × 25.3 cm. Recorded as Govardhan—Mughal court painter; now in the collection of the Cleveland Museum of Art, acquired through
-  the Dudley P. Allen Foundation, and available under CC0.
-
-  Source Note: People of the Mughal Dynasty would use trained cheetahs (such as this one wearing a red collar) to capture
-  prey when hunting in the wild. Cheetah hunting is a classic scene of Mughal court life: hunting on horseback, driving and
-  releasing leopards form a queue in the picture; the red collar is th'
+description_zh: 《羚羊和鹿狩猎》（Govardhan，c. 1602–4）是南亚的一件蛋彩作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋彩的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The South Asia work Antelope and deer hunt (Govardhan, c. 1602–4) is made in tempera. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the tempera.
 note: '一幅约 1602–4 年的莫卧儿细密画画页：《羚羊和鹿狩猎》，画心 20×11.8 厘米，整页 37×25.3 厘米。记录署名 Govardhan——莫卧儿宫廷画家；现藏克利夫兰艺术博物馆，经 Dudley P. Allen 基金购藏，以
   CC0 开放。
 
@@ -149,19 +144,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《羚羊和鹿狩猎》（Govardhan，c. 1602–4）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Antelope and deer hunt (Govardhan, c. 1602–4) adds a Gum tempera and gold on paper sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera and gold on paper sample to the 南亚 sequence, dated c. 1602–4, for comparison with related works
-  across periods.
+why_here_zh: 南亚序列用《羚羊和鹿狩猎》（Govardhan，c. 1602–4）来代表蛋彩在日常题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure Antelope and deer hunt (Govardhan, c. 1602–4) its place in the South Asia sequence: its tempera
+  medium and its comparability on the daily life theme; set with works from elsewhere, painting traditions can be seen in
+  flux.'
+purpose_en: Antelope and deer hunt (Govardhan, c. 1602–4) joins the South Asia sequence as a tempera point of reference on
+  the daily life theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1602–4，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《羚羊和鹿狩猎》（Govardhan，c. 1602–4）收入南亚序列，让蛋彩在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![羚羊和鹿狩猎，蛋彩，c. 1602–4](https://pre19century.chenhua.net/paintings/1600s/antelope-and-deer-hunt-1602-2cff30f2.jpg)

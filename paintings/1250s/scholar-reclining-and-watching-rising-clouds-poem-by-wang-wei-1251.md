@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 诗与画曾被装裱在一把扇子上，体现了皇室赞助者与宫廷画师之间的合作。
-description_en: 'An ink-on-silk album made around the middle of the 13th century (about 1256): "Wang Wei of Zhongnan Mountain"
-  - a poetic take on Wang Wei''s "Zhongnan Mountain", depicting a scholar lying down to watch the rising clouds. The drawing
-  heart is 25.1×25.3 cm, and the cardboard is 33.3×40.5 cm. The record is signed by Ma Lin - a painter from the Painting Academy
-  of the Southern Song Dynasty and the son of Ma Yuan. Currently in the collection of the Cleveland Museum of Art, acquired
-  through the John L. Severance Foundation, and released under CC0.
-
-  The source description gives the key background: the'
+description_zh: 《终南山王维》（馬麟，c. 1256）为中国的绢本水墨作品，题材属文字，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei (Ma Lin, c. 1256) is an ink on silk work from
+  China, belonging to the text theme under all things. Look first at how the subject is arranged and how the surface of the
+  ink on silk is handled; title, maker and date follow the source record.
 note: '一幅约作于十三世纪中期（约1256年）的绢本水墨册页：《终南山王维》——诗意取王维《终南山》，写文人卧观云起之意。画心25.1×25.3厘米，连同卡纸33.3×40.5厘米。记录署名馬麟——南宋画院画家，马远之子。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《终南山王维》（馬麟，c. 1256）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei (Ma Lin, c. 1256) adds a Album leaf; ink on silk
-  sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink on silk sample to the 中国 sequence, dated c. 1256, for comparison with related works across
-  periods.
+why_here_zh: 《终南山王维》（馬麟，c. 1256）之所以在中国序列里，是因为它把文字题材做成了绢本水墨的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei was chosen to give the China sequence an ink on
+  silk work on the text theme (Ma Lin, c. 1256); it reads well against entries from the same region and from other periods.
+purpose_en: 'An ink on silk entry for the China sequence: Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei (Ma
+  Lin, c. 1256), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1256，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《终南山王维》为中国序列的绢本水墨注脚：馬麟，c. 1256，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![终南山王维，绢本水墨，c. 1256](https://pre19century.chenhua.net/paintings/1250s/scholar-reclining-and-watching-rising-clouds-poem-by-wang-wei-1251-9a4b4548.jpg)

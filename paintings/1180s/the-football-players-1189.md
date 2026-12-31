@@ -79,14 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《蹴鞠图》，约1100年代末至1200年代初。传为马远（中国，约1150年—1255年后）所作。
-description_en: 'A hanging scroll with colors on silk painted around the end of the 12th century and the beginning of the
-  13th century: "Football Players" ("Cuju Picture") - two players are playing Juju. The heart of the painting is 115.6 x 55.3
-  cm, and the whole frame is 214.8 x 78 cm. The record is attributed to Ma Yuan - The Painting Academy of the Southern Song
-  Dynasty was waiting for the imperial edict, and the figures and landscapes are all exquisite. Now in the collection of the
-  Cleveland Museum of Art, donated by Mr. and Mrs. Wilbur Cowett, open under CC0.
-
-  Cuju was a ball game played by both the milita'
+description_zh: 《足球运动员》（馬遠，c. late 1100s–1st quarter 1200s）为中国的绢本设色作品，题材属馆藏，与同序列的万物主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Football Players (Ma Yuan, c. late 1100s–1st quarter 1200s) is an ink and colour on silk work from China,
+  belonging to the museum collections theme under all things. Look first at how the subject is arranged and how the surface
+  of the ink and colour on silk is handled; title, maker and date follow the source record.
 note: '一幅约作于十二世纪末至十三世纪初的绢本设色挂轴：《足球运动员》（《蹴鞠图》）——两名球员正在踢鞠。画心115.6×55.3厘米，连同装裱整体214.8×78厘米。记录传为馬遠所作——南宋画院待诏，人物、山水皆精。现藏克利夫兰艺术博物馆，经
   Wilbur Cowett 夫妇捐赠，以 CC0 开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《足球运动员》（馬遠，c. late 1100s–1st quarter 1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Football Players (Ma Yuan, c. late 1100s–1st quarter 1200s) adds a Hanging scroll; ink and light  sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and light color on silk sample to the 中国 sequence, dated c. late 1100s–1st quarter
-  1200s, for comparison with related works across periods.
+why_here_zh: 《足球运动员》（馬遠，c. late 1100s–1st quarter 1200s）之所以在中国序列里，是因为它把馆藏题材做成了绢本设色的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Ma Yuan's The Football Players (c. late 1100s–1st quarter 1200s) appears in the China sequence for the texture
+  of its ink and colour on silk and its handling of the museum collections theme; placed with works from other periods, lines
+  of continuity and break become clearer.
+purpose_en: 'An ink and colour on silk entry for the China sequence: The Football Players (Ma Yuan, c. late 1100s–1st quarter
+  1200s), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. late 1100s–1st quarter 1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《足球运动员》（馬遠，c. late 1100s–1st quarter 1200s）在中国序列中占一个绢本设色的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![足球运动员，绢本设色，c. late 1100s–1st quarter 1200s](https://pre19century.chenhua.net/paintings/1180s/the-football-players-1189-69e85c21.jpg)

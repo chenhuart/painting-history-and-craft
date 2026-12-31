@@ -56,14 +56,10 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或残属鉴定。
-description_zh: 库尔贝 1877 年的油画，151.2 × 210.2 厘米，克利夫兰艺术博物馆藏。深色的山脊横过画面，山顶还亮着；天空和水面几乎是同一种灰蓝，只有一道浅色的云把两边分开。
-description_en: 'The mountains are black, the sky is gray, and the lake connects the two. The landscapes of Courbet''s later
-  years no longer tell stories, leaving only weight and distance.
-
-  An 1877 oil painting: "Alpine Panorama: South Cog". Source station description: The dark ridge crosses the picture, and
-  the top of the mountain is still lit; the sky and the water are almost the same gray-blue, with only a light cloud separating
-  the two sides. The record is signed by Gustave Courbet - the standard bearer of French realism, who lived in exile in Switzerland
-  in his later years - now in the collection of the Cle'
+description_zh: 《阿尔卑斯全景：南齿峰》（居斯塔夫·库尔贝，1877）收在天地主题之下，欧洲，油画，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: 'Panoramic View of the Alps, Les Dents du Midi (Gustave Courbet, 1877) is executed in oil painting and belongs
+  to the landscape theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
 evidence:
   claim: 1877，Panoramic View of the Alps, Les Dents du Midi，居斯塔夫·库尔贝，克利夫兰艺术博物馆；馆藏开放数据核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -111,10 +107,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《阿尔卑斯全景：南齿峰》（居斯塔夫·库尔贝，1877）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Panoramic View of the Alps, Les Dents du Midi (Gustave Courbet, 1877) adds a Oil on canvas sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+why_here_zh: 在欧洲序列里，《阿尔卑斯全景：南齿峰》（居斯塔夫·库尔贝，1877）是油画与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: In the Europe sequence, Panoramic View of the Alps, Les Dents du Midi (Gustave Courbet, 1877) serves as an example
+  of oil painting and landscape imagery; set against works from the same region and elsewhere, it shows how painting conventions
+  carried on and changed over time.
+purpose_en: Panoramic View of the Alps, Les Dents du Midi (Gustave Courbet, 1877) fills an oil painting place in the Europe
+  sequence, allowing comparison of composition and materials.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +124,12 @@ image_bytes: 184876
 image_original_sha256: f3b3c8a4df4a3c9b750098c6ab4e0a55b6c6efbd880876490404c77e580b9dc8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的油画：《阿尔卑斯全景：南齿峰》（居斯塔夫·库尔贝，1877），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 山是黑的，天是灰的，湖面把两者接在一起。库尔贝晚年的风景不再讲故事，只留下重量和距离。

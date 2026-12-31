@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅插图描绘的场景发生在伊斯凡迪亚尔故事的早期，他注定要成为波斯国王，而鲁斯塔姆则是他的勇士。
-description_en: 'An Indian miniature from the early seventeenth century: the scene in Ferdowsi''s Shahnameh in which Isfandiyar
-  kills Arjaspur, King of Turan, tempera on paper, center 36.7 x 24.4 cm. Record signed Haidar Kashmiri, dated 1600-1605,
-  now in the collection of the Cleveland Museum of Art, acquired through various donations, exchanges and bequests from the
-  collector, and is open under CC0.
-
-  The source account clarifies the scene''s place in the narrative: this occurs early in the story of Isfandiyar - he is destined
-  to become the king of Persia, and Rustam is his rival warrior. "Kings" is a national ep'
+description_zh: 作为南亚的一件蛋彩，《菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景》（Haidar Kashmiri，1600–1605）把文字题材放在万物主题里呈现。看画面时可先找到视线落点，再看蛋彩的材质怎样改变观看的节奏。
+description_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020)
+  (Haidar Kashmiri, 1600–1605) is a work from South Asia in tempera on the text theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
 note: '一幅十七世纪初的印度细密画：菲尔多西《列王纪》中伊斯凡迪亚尔杀死图兰国王阿尔贾斯普的场面，蛋彩绘于纸页，画心 36.7×24.4 厘米。记录署名 Haidar Kashmiri，年代标为 1600 至 1605 年，现藏克利夫兰艺术博物馆，经藏家捐赠、交换与遗赠多项基金入藏，以
   CC0 开放。
 
@@ -154,19 +150,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfand》（Haidar Kashmiri，1600–1605）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of  (Haidar Kashmiri, 1600–1605) adds a Gum
-  tempera, ink, and gold on  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Gum tempera, ink, and gold on paper sample to the 南亚 sequence, dated 1600–1605, for comparison with related
-  works across periods.
+why_here_zh: 《菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景》（Haidar Kashmiri，1600–1605）进入南亚序列，补的是蛋彩与文字题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: The South Asia sequence keeps Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of
+  Firdausi (Persian, about 934–1020) (Haidar Kashmiri, 1600–1605) for its tempera handling of the text theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
+purpose_en: Brings Isfandiyar slays Arjasp, the king of Turan, from a Shah-nama (Book of Kings) of Firdausi (Persian, about
+  934–1020) (Haidar Kashmiri, 1600–1605) into the South Asia sequence as a tempera reference point for the text theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1600–1605，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景》（1600–1605）放在南亚万物主题下，作为蛋彩样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景，蛋彩，1600–1605](https://pre19century.chenhua.net/paintings/1600s/isfandiyar-slays-arjasp-the-king-of-turan-from-a-shah-nama-boo-1600-2155a5f6.jpg)

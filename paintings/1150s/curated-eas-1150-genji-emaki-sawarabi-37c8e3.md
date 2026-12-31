@@ -64,17 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Genji emaki SAWARABI.jpg；Public domain；数字复制件。
-description_zh: 《Genji emaki SAWARABI》是东亚东亚传统绘画中的一件绘卷作品，作者为Imperial court in Kyoto，年代约1150年。画面属于战火题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-description_en: 'Created around 1150 by Imperial court in Kyoto, Genji emaki SAWARABI belongs to the visual tradition of East
-  Asia and is rendered in Handscroll. It can be read as a selected themes image within Traditional painting of East Asia:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-note: 《Genji emaki SAWARABI》是东亚东亚传统绘画中的一件绘卷作品，作者为Imperial court in Kyoto，年代约1150年。画面属于战火题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
-purpose_zh: 为东亚序列补充一件绘卷样本，扩展该地区在1150年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Handscroll sample to the East Asia sequence, broadening the region's visual record around 1150 and supporting
-  comparison with related works.
-why_here_zh: 《Genji emaki SAWARABI》（Imperial court in Kyoto，约1150年）纳入东亚图像序列，作为绘卷与战火题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东亚传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the East Asia sequence, Genji emaki SAWARABI (Imperial court in Kyoto, 1150) serves as a Handscroll example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 东亚的战火题材作品《Genji emaki SAWARABI》（Imperial court in Kyoto，1150）以绘卷完成。读这张图时不妨留意主体的安排、背景的衬托，以及绘卷特有的质感与痕迹。
+description_en: A painted handscroll work from East Asia, Genji emaki SAWARABI (Imperial court in Kyoto, 1150) presents the
+  war theme under the human world. Find where the eye settles first, then see how the painted handscroll surface changes the
+  pace of looking.
+note: 东亚的战火题材作品《Genji emaki SAWARABI》（Imperial court in Kyoto，1150）以绘卷完成。读这张图时不妨留意主体的安排、背景的衬托，以及绘卷特有的质感与痕迹。
+purpose_zh: 把《Genji emaki SAWARABI》（1150）放在东亚人间主题下，作为绘卷样本与同序列作品互参。
+purpose_en: Genji emaki SAWARABI (Imperial court in Kyoto, 1150) enters the East Asia sequence as a painted handscroll specimen
+  for comparison across periods.
+why_here_zh: 《Genji emaki SAWARABI》（Imperial court in Kyoto，1150）进入东亚序列，补的是绘卷与战火题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Imperial court in Kyoto's Genji emaki SAWARABI (1150) appears in the East Asia sequence for the texture of its
+  painted handscroll and its handling of the war theme; placed with works from other periods, lines of continuity and break
+  become clearer.
 story_routes:
 - war-disaster-witness
 - pilgrimage-trade-colonization
@@ -152,26 +153,31 @@ commons_verification:
   description: 'A scene of the Chapter "SAWARABI "(SPROUT) of Illustrated handscroll of Tale of Genji (written by MURASAKI
     SHIKIBU(11th cent.). The handscroll was made in about ACE1130 and stored in TOKUGAWA Museum, Japan. The handscroll were
     separated to '
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（12th centurydate QS:P,+1150-00-00T00:00:00Z/7），记录年份 1150 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Genji emaki SAWARABI》](https://pre19century.chenhua.net/paintings/1150s/curated-eas-1150-genji-emaki-sawarabi-37c8e3-2ff62d64.jpg)
 
-《Genji emaki SAWARABI》是东亚东亚传统绘画中的一件绘卷作品，作者为Imperial court in Kyoto，年代约1150年。画面属于战火题材，阅读时可从构图重心、明暗层次与色彩关系入手，再对照来源页核对题名、材质与收藏著录，理解它在区域图像史中的位置。
+东亚的战火题材作品《Genji emaki SAWARABI》（Imperial court in Kyoto，1150）以绘卷完成。读这张图时不妨留意主体的安排、背景的衬托，以及绘卷特有的质感与痕迹。
 
 东亚的图像历史跨越多种媒介、语言与政治共同体。绘卷作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东亚绘画涵盖日本大和绘、绘卷、狩野派、琳派、浮世绘与近代洋风画，朝鲜半岛高丽佛画、朝鲜风俗画，以及蒙古唐卡等宫廷与宗教图像。汉文化圈的水墨、书法与卷轴形制在各地被重新吸收，并与本土装饰传统、版画出版和近代民族国家美术制度相遇。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东亚的绘卷样本，用于扩展该地区在1150年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Genji emaki SAWARABI](https://pre19century.chenhua.net/paintings/1150s/curated-eas-1150-genji-emaki-sawarabi-37c8e3-2ff62d64.jpg)
 
-Created around 1150 by Imperial court in Kyoto, Genji emaki SAWARABI belongs to the visual tradition of East Asia and is rendered in Handscroll. It can be read as a selected themes image within Traditional painting of East Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.
+A painted handscroll work from East Asia, Genji emaki SAWARABI (Imperial court in Kyoto, 1150) presents the war theme under the human world. Find where the eye settles first, then see how the painted handscroll surface changes the pace of looking.
 
 The visual history of East Asia spans many media, languages and political communities. Handscroll works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 东亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

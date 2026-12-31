@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 画家卞守民以描绘野雁、水和芦苇而闻名。
-description_en: 'A "Calligraphy and Painting Album" dating from the first half of the 18th century, ink and color on paper,
-  each page 18.6 cm long and 27.6 cm wide. Record signature Bian Shoumin - Source Station Records: The painter is famous for
-  his depictions of wild geese, water and reeds; now in the Cleveland Museum of Art, donated by the Xu family in memory of
-  Robert P. Bergman, open to CC0.
-
-  Album pages are the standard carrier for literati’s calligraphy and painting: one scene per page, one title per scene, and
-  calligraphy and images grow mutually on the same piece of paper. Wild geese are one of the cla'
+description_zh: 邊壽民的《书法绘画册》（first half of the 1700s）以纸本设色呈现文字题材，属于中国的万物一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Album of Calligraphy and Paintings (Bian Shoumin, first half of the 1700s) is executed in ink and colour
+  on paper and belongs to the text theme of China. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
 note: '一册约十八世纪上半的《书法绘画册》，纸本设色，每开纵18.6、横27.6厘米。记录署名邊壽民——源站著录：画家以描绘野雁、水和芦苇而闻名；現藏克利夫兰艺术博物馆，经徐氏家族纪念 Robert P. Bergman 的赠予入藏，CC0
   开放。
 
@@ -138,19 +134,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《书法绘画册》（邊壽民，first half of the 1700s）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Album of Calligraphy and Paintings (Bian Shoumin, first half of the 1700s) adds a Album of twelve leaves, ink
-  an sample to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album of twelve leaves, ink and color on paper sample to the 中国 sequence, dated first half of the 1700s,
-  for comparison with related works across periods.
+why_here_zh: 把《书法绘画册》（邊壽民，first half of the 1700s）放进中国序列，既补纸本设色样本，也给文字题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the China sequence, Album of Calligraphy and Paintings (Bian Shoumin, first half of the 1700s) is used as
+  an ink and colour on paper sample of the text theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in painting tradition visible.
+purpose_en: Adds Bian Shoumin's Album of Calligraphy and Paintings (first half of the 1700s) to the China sequence as a further
+  ink and colour on paper sample to read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为first half of the 1700s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《书法绘画册》（邊壽民，first half of the 1700s）收入中国序列，让纸本设色在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![书法绘画册，纸本设色，first half of the 1700s](https://pre19century.chenhua.net/paintings/1700s/album-of-calligraphy-and-paintings-1700-5fd7502e.jpg)

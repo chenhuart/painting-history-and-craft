@@ -80,13 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 唐朝（618-906）的著名皇帝明皇及其妃子杨贵妃，在中国后来的文化中激发了许多传奇、绘画和诗歌。
-description_en: 'A color on paper from the late 15th to early 16th century: "The Ming Emperor Teaching Yang Guifei to Play
-  the Flute". Source Note: The famous emperor Minghuang of the Tang Dynasty (618–906) and his concubine Yang Guifei inspired
-  many legends, paintings, and poems in later Chinese culture. The center of the painting is 91 x 45.2 cm, and the frame is
-  188 x 63.5 cm. It is signed Choryusai (Japanese flower and bird painter Suzuki Chiashiba, active in the 18th century) -
-  there is a tension between the era recorded in the source station and the artist''s era, and the attribution and dating
-  of this pi'
+description_zh: 东亚的人间主题下收有面孔题材的纸本设色作品《明皇授杨贵妃吹笛图》（Choryusai，late 1400s–early 1500s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Choryusai's Emperor Minghuang Teaching Yang Gueifei to Play the Flute (late 1400s–early 1500s) renders the
+  faces theme in ink and colour on paper, within the human world line of East Asia. Note how the view is framed, what is kept
+  and what is left out, and the marks the material leaves.
 note: '一幅十五世纪末至十六世纪初的纸本设色：《明皇授杨贵妃吹笛图》。源注著录：唐朝（618–906）的著名皇帝明皇及其妃子杨贵妃，在中国后来的文化中激发了许多传奇、绘画和诗歌。画心 91×45.2 厘米，连同裱件 188×63.5 厘米，记录署名
   Choryusai（日本花鸟画家铃木茅柴，活跃于十八世纪）——源站著录的年代与画家年代存在张力，此件的归属与断代仍待考。
 
@@ -149,19 +146,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《明皇授杨贵妃吹笛图》（Choryusai，late 1400s–early 1500s）为东亚序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Emperor Minghuang Teaching Yang Gueifei to Play the Flute (Choryusai, late 1400s–early 1500s) adds a hanging
-  scroll; ink and color  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a hanging scroll; ink and color on paper sample to the 东亚 sequence, dated late 1400s–early 1500s, for comparison
-  with related works across periods.
+why_here_zh: 在东亚序列中，《明皇授杨贵妃吹笛图》（Choryusai，late 1400s–early 1500s）被当作纸本设色与面孔题材的样本使用；同地区与跨地域条目都可与它对照，绘画传统在不同年代的变化由此显形。
+why_here_en: 'Emperor Minghuang Teaching Yang Gueifei to Play the Flute (Choryusai, late 1400s–early 1500s) joins the East
+  Asia sequence because it pairs ink and colour on paper with the faces theme: it can be read against entries from other periods
+  and other regions alike.'
+purpose_en: Emperor Minghuang Teaching Yang Gueifei to Play the Flute (Choryusai, late 1400s–early 1500s) fills an ink and
+  colour on paper place in the East Asia sequence, allowing comparison of composition and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为late 1400s–early 1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的一件纸本设色样本：《明皇授杨贵妃吹笛图》，late 1400s–early 1500s，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![明皇授杨贵妃吹笛图，纸本设色，late 1400s–early 1500s](https://pre19century.chenhua.net/paintings/1460s/emperor-minghuang-teaching-yang-gueifei-to-play-the-flute-1460-cf34490f.jpg)

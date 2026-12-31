@@ -59,14 +59,10 @@ curation_theme: 山水与自然
 attribution_status: attributed
 version_status: original
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 范宽《雪景寒林图》轴，北宋，绢本设色，193.5 × 160.3 厘米，天津博物馆藏。三拼绢大幅，画雪峰屏立、寒林密布，山谷间藏寺院与村落，水面与云气留白，是大陆现存最重要的范宽传称作品之一。
-description_en: 'The snow divides the mountain into several layers: the cold forest nearby is black, the temple in the middle
-  ground is gray, and the peaks in the distance are light. Fan Kuan does not paint the snow itself, he paints the blank space
-  left after the snow has passed over it.
-
-  A giant silk scroll made in the early Northern Song Dynasty (approximately 1000-1030): "Snow Scenery and Cold Forest" -
-  a three-piece silk painting depicting snow peaks standing on the screen, cold forests densely covered, temples and villages
-  hidden in the valleys, and the water surface and clouds left blank. The painting is'
+description_zh: 《雪景寒林图》（范宽，约1000–1030）收在天地主题之下，中国，绢本设色，山水题材。它可与同地区及跨年代的山水题材作品对照，看同一种题材怎样被不同的绢本设色处理。
+description_en: Snow Scene with Cold Forest (Fan Kuan, 约1000–1030) is an ink and colour on silk work from China, belonging
+  to the mountains and water theme under the cosmos. Look first at how the subject is arranged and how the surface of the
+  ink and colour on silk is handled; title, maker and date follow the source record.
 evidence:
   claim: 约1000–1030，《雪景寒林图》轴，范宽，天津博物馆；天津博物馆著录与共享资源文件页核对。
   basis: 馆藏著录（题名、年代、尺寸、材质）与共享资源文件页（许可、图像）
@@ -113,11 +109,12 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《雪景寒林图》（范宽，约1000–1030）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Snow Scene with Cold Forest (Fan Kuan, 约1000–1030) adds a Ink and colour on silk sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
-purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated 约1000–1030, for comparison with related works across
-  periods.
+why_here_zh: 给中国序列添上《雪景寒林图》（范宽，约1000–1030），理由与绢本设色和山水有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Snow Scene with Cold Forest (Fan Kuan, 约1000–1030) is in the China sequence because it turns the mountains and
+  water theme into an ink and colour on silk image; read with other entries, differences of period and medium come to the
+  fore.
+purpose_en: In the China sequence, Snow Scene with Cold Forest (Fan Kuan, 约1000–1030) serves as an ink and colour on silk
+  example of mountains and water imagery.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +126,12 @@ image_bytes: 789236
 image_original_sha256: 9fdaad1eb3dccdcf5777ba1abc02a0fa9bce0cef1905125cf443f76e4480a2ba
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1000–1030，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《雪景寒林图》（范宽，约1000–1030）是中国序列新收的绢本设色样本，可与天地主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 雪把山分成几层：近处的寒林是黑的，中景的寺院是灰的，远处的峰是淡的。范宽不画雪本身，他画雪压过之后留下的空白。

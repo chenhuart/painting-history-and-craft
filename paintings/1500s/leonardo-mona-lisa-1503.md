@@ -94,17 +94,12 @@ note: '一幅约 1503–1519 年的木板油画：《蒙娜丽莎》，画心 77
 
 
   看这幅画先盯住嘴角：别聚焦，让视线散着扫过去——那抹笑会在余光里出现；再看手：两只手的安详与背景山水的荒率形成整幅画的张力。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《蒙娜丽莎》，作者或署名为列奥纳多·达·芬奇，年代著录为约1503–1519。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Oil on wood panel, circa 1503–1519: Mona Lisa, center 77 x 53 cm. Record signed Leonardo da Vinci, now in
-  the Louvre, Paris, in the public domain. The source site does not provide a description of the picture. Here is an overview
-  based on generally accepted art history knowledge.
-
-  The identity of the woman in the painting has been in doubt for a long time. The mainstream theory points to Lisa Gradini,
-  the wife of the Florentine merchant Giocondo. The source note has not been confirmed and will not be discussed here. The
-  picture shows a three-quarter-length seated figure with his hands folded in'
-why_here_zh: 《蒙娜丽莎》（列奥纳多·达·芬奇，约1503–1519）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Mona Lisa (列奥纳多·达·芬奇, 约1503–1519) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 欧洲的面孔题材作品《蒙娜丽莎》（列奥纳多·达·芬奇，约1503–1519）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: Mona Lisa (the maker, 约1503–1519) is a work from Europe in oil painting on the faces theme. Composition, light
+  and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 欧洲序列用《蒙娜丽莎》（列奥纳多·达·芬奇，约1503–1519）来代表油画在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Two things secure Mona Lisa (the maker, 约1503–1519) its place in the Europe sequence: its oil painting medium
+  and its comparability on the faces theme; set with works from elsewhere, painting traditions can be seen in flux.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1503–1519, for comparison with related works across periods.
+purpose_en: Brings Mona Lisa (the maker, 约1503–1519) into the Europe sequence as an oil painting reference point for the faces
+  theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1503–1519，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 约1503–1519的欧洲油画参照：《蒙娜丽莎》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《蒙娜丽莎》](https://pre19century.chenhua.net/paintings/1500s/leonardo-mona-lisa-1503-27686884.jpg)

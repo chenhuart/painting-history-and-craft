@@ -70,21 +70,22 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza
   D2 del complesso D, 01.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 在欧洲的欧洲传统绘画脉络里，《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla st》（Francesco
-  Bini，约2023年）是一件以湿壁画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿壁画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla st by Francesco Bini
-  (c. 2023) is a Fresco work in the Traditional painting of Europe tradition of Europe. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-note: 在欧洲的欧洲传统绘画脉络里，《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla st》（Francesco
-  Bini，约2023年）是一件以湿壁画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿壁画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为欧洲序列补充一件湿壁画样本，扩展该地区在2023年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Fresco sample to the Europe sequence, broadening the region's visual record around 2023 and supporting
-  comparison with related works.
-why_here_zh: 《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca》（Francesco Bini，约2023年）纳入欧洲图像序列，作为湿壁画与信仰题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile (Francesco
-  Bini, 2023) serves as a Fresco example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_zh: 《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso
+  D, 01》（Francesco Bini，2023）为欧洲的湿壁画作品，题材属信仰，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso
+  D, 01 (Francesco Bini, 2023) sits under the cosmos: Europe, fresco, faith theme. It can be set against works on the faith
+  theme from other periods to see how a different fresco treats the same subject.'
+note: 《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso D,
+  01》（Francesco Bini，2023）为欧洲的湿壁画作品，题材属信仰，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+purpose_zh: Francesco Bini的《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza
+  D2 del complesso D, 01》（2023）为欧洲序列补上一件湿壁画，可与同代及后世的同类作品对看。
+purpose_en: Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso
+  D, 01 (Francesco Bini, 2023) takes a fresco spot in the Europe sequence, linking works of the same region across periods.
+why_here_zh: 欧洲序列用《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso
+  D, 01》（Francesco Bini，2023）来代表湿壁画在信仰题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del
+  complesso D, 01 (Francesco Bini, 2023) to the Europe sequence has to do with fresco and faith: it gives this thread one
+  more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -163,26 +164,31 @@ commons_verification:
   object_name: Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso
     D, 01
   description: Ancient Greek frescos in the National Archaeological Museum of Athens
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2023-07-25 16:04:33），记录年份 2023 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso D, 01》](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2023-affreschi-da-akrotiri-su-thera-s-becb53-e273c204.jpg)
 
-在欧洲的欧洲传统绘画脉络里，《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla st》（Francesco Bini，约2023年）是一件以湿壁画完成的信仰题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿壁画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso D, 01》（Francesco Bini，2023）为欧洲的湿壁画作品，题材属信仰，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。湿壁画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的湿壁画样本，用于扩展该地区在2023年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso D, 01](https://paint21c.chenhua.net/paintings/2020s/curated-eur-2023-affreschi-da-akrotiri-su-thera-s-becb53-e273c204.jpg)
 
-Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla st by Francesco Bini (c. 2023) is a Fresco work in the Traditional painting of Europe tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Affreschi da akrotiri, su thera (santorini), 1650-1500 ac ca, veduta primaverile, dalla stanza D2 del complesso D, 01 (Francesco Bini, 2023) sits under the cosmos: Europe, fresco, faith theme. It can be set against works on the faith theme from other periods to see how a different fresco treats the same subject.
 
 The visual history of Europe spans many media, languages and political communities. Fresco works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 欧洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at composition, gesture, light and space, then verify title, maker, date, medium and holding on the source page.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

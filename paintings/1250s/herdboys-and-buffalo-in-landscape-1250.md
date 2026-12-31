@@ -79,13 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 牧牛男孩在蜿蜒小溪旁的田园风光中照看水牛。
-description_en: 'An ink-on-silk hanging scroll from about the 13th century: "Landscape with a Cowherd Boy and a Buffalo" -
-  a cowherd boy tending buffaloes in an idyllic scene beside a winding stream. The center of the painting is 92 x 56.5 cm,
-  and the entire axis together with the end is 196 x 76 cm. The record is signed by Guo Min - a painter from the late Song
-  Dynasty to the early Yuan Dynasty. His life is unknown. There are many works of cattle herding that have been handed down
-  from generation to generation. Currently in the collection of the Cleveland Museum of Art, acquired through the John L.
-  Severance'
+description_zh: 《牧童与水牛风景画》（郭敏，1200s）以绢本水墨完成，属于中国的山水题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Herdboys and Buffalo in Landscape (Guo Min, 1200s) is an ink on silk work from China, belonging to the mountains
+  and water theme under the cosmos. Look first at how the subject is arranged and how the surface of the ink on silk is handled;
+  title, maker and date follow the source record.
 note: '一幅约作于十三世纪的绢本水墨挂轴：《牧童与水牛风景画》——牧牛男孩在蜿蜒小溪旁的田园风光中照看水牛。画心92×56.5厘米，连同轴端整体196×76厘米。记录署名郭敏——宋末元初画家，生平未详，传世牧牛题材多件。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -147,19 +144,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《牧童与水牛风景画》（郭敏，1200s）为中国序列提供一件绢本水墨样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Herdboys and Buffalo in Landscape (Guo Min, 1200s) adds a Hanging scroll; ink on silk sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink on silk sample to the 中国 sequence, dated 1200s, for comparison with related works across
-  periods.
+why_here_zh: 《牧童与水牛风景画》归入中国序列，着眼点在绢本水墨与山水两个面向：1200s的这件作品可与同序列跨时段条目对照，也让中国绘画的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Herdboys and Buffalo in Landscape (Guo Min, 1200s) is in the China sequence because it turns the mountains and
+  water theme into an ink on silk image; read with other entries, differences of period and medium come to the fore.
+purpose_en: 'An ink on silk entry for the China sequence: Herdboys and Buffalo in Landscape (Guo Min, 1200s), set beside works
+  of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《牧童与水牛风景画》（郭敏，1200s）是中国序列新收的绢本水墨样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![牧童与水牛风景画，绢本水墨，1200s](https://pre19century.chenhua.net/paintings/1250s/herdboys-and-buffalo-in-landscape-1250-f082a96c.jpg)

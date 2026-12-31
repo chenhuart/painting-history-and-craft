@@ -94,17 +94,12 @@ note: '一幅1717年的油画：《舟发西苔岛》，129.5×194厘米。记�
   看这幅画先找那艘船与登船的人群：整个画面都在出发与停留之间摆荡——洛可可的甜里藏着一点哀伤，华托的晚年尤其如此。
 
   补充：画面为舟发西苔岛，洛可可的人物群与船构成主体；观看时先找船的方位，再看人物群的关系。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《舟发西苔岛》，作者或署名为让-安托万·华托，年代著录为1717。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An oil painting from 1717: "The Boat Leaving Xita Island", 129.5×194 cm. Record signed as Jean-Antoine Watteau
-  - a representative Rococo painter; now in the Louvre, Paris, open to the public domain.
-
-  This painting was a milestone in Watteau''s artistic career: in 1717, he was awarded the piece de reception (piece de reception)
-  of the French Royal Academy of Painting and Sculpture with this painting. The theme comes from Watteau''s contemporary drama
-  "The Boat to the Island of West Moss": aristocratic men and women in love sail in groups to the Island of Cupid, the island
-  of love. The hesitation a'
-why_here_zh: 《舟发西苔岛》（让-安托万·华托，1717）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Pilgrimage to Cythera (让-安托万·华托, 1717) adds a 油画 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 欧洲的面孔题材作品《舟发西苔岛》（让-安托万·华托，1717）以油画完成。读这张图时不妨留意主体的安排、背景的衬托，以及油画特有的质感与痕迹。
+description_en: 'Pilgrimage to Cythera (the maker, 1717) is executed in oil painting and belongs to the faces theme of Europe.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 让-安托万·华托的《舟发西苔岛》（1717）出现在欧洲序列，凭的是油画的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding Pilgrimage to Cythera (the maker, 1717) to the Europe sequence has to do with oil painting and faces:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 1717, for comparison with related works across periods.
+purpose_en: Pilgrimage to Cythera (the maker, 1717) joins the Europe sequence as an oil painting point of reference on the
+  faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1717，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《舟发西苔岛》（1717）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《舟发西苔岛》](https://pre19century.chenhua.net/paintings/1710s/watteau-pilgrimage-cythera-1717-1a35288d.jpg)

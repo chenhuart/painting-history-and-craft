@@ -81,14 +81,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 圣母与圣子以半身像的形式出现，倚靠在深色墙壁上。圣婴的身体笼罩在阴影中，他回头看着母亲。
-description_en: 'An oil on wood panel from about 1500: a bust of the Virgin and Child leaning against a dark wall, the Child''s
-  body shrouded in shadow, looking back at his mother. The center of the painting is 41.5×30.3 cm, signed Leonardo da Vinci,
-  now in the collection of the Cleveland Museum of Art, acquired through the Holden Collection, open to CC0.
-
-  The source note recorded the scene: the Madonna and the Child appear in the form of busts, leaning against the dark wall;
-  the Child looks back to his mother in the shadows - this "turning back" is the dramatic point of the whole painting, and
-  the mother and ch'
+description_zh: 《圣母与圣婴》（Leonardo da Vinci，c. 1500）是欧洲的一件木板油画作品，题材属信仰，归在信仰主题之下。看的时候可留意它怎样安排画面主体、如何处理木板油画的表面与层次；题名、作者与年代均依来源页著录。
+description_en: An oil on panel work from Europe, Virgin and Child (Leonardo da Vinci, c. 1500) presents the faith theme under
+  faith. Find where the eye settles first, then see how the oil on panel surface changes the pace of looking.
 note: '一幅约 1500 年的木板油画：圣母子半身像倚在深色墙壁前，圣婴的身体笼罩在阴影中，回头望着母亲。画心 41.5×30.3 厘米，记录署名达·芬奇，现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。
 
 
@@ -140,18 +135,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣母与圣婴》（Leonardo da Vinci，c. 1500）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Virgin and Child (Leonardo da Vinci, c. 1500) adds a oil on wood sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1500, for comparison with related works across periods.
+why_here_zh: Leonardo da Vinci的《圣母与圣婴》（c. 1500）出现在欧洲序列，凭的是木板油画的质地与信仰的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Europe sequence, Virgin and Child (Leonardo da Vinci, c. 1500) is used as an oil on panel sample of the
+  faith theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition
+  visible.
+purpose_en: Adds Leonardo da Vinci's Virgin and Child (c. 1500) to the Europe sequence as a further oil on panel sample to
+  read alongside related works.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1500，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲木板油画在这一时期的样子，可以把《圣母与圣婴》（Leonardo da Vinci，c. 1500）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣母与圣婴，木板油画，c. 1500](https://pre19century.chenhua.net/paintings/1490s/virgin-and-child-1495-b8097f6f.jpg)

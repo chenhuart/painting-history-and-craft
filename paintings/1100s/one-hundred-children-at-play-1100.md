@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 以“百子”为主题的绘画通常描绘了许多儿童，即使不是正好100个。
-description_en: 'A color album on silk, "Hundred Children Playing", made around the 12th to 13th century, depicts the theme
-  of many children playing. The painting core is 28.7 × 31.2 cm, and the total size including the cardboard is 33.3 × 40.5
-  cm. The record is signed by Su Hanchen and Wang Juzhen - Su Hanchen worked for the Southern Song Dynasty Painting Academy
-  and was famous for his infant and genre paintings; Wang Juzhen was also a famous artist in the painting academy. Currently
-  in the collection of the Cleveland Museum of Art, acquired through the J. H. Wade Foundation, and released under CC0.
-
-  The theme'
+description_zh: 作为中国的一件绢本设色，《百子嬉戏图》（蘇漢臣、Wang Juzhen，1100s–1200s）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看绢本设色的材质怎样改变观看的节奏。
+description_en: Su Hanchen、Wang Juzhen's One Hundred Children at Play (1100s–1200s) renders the daily life theme in ink and
+  colour on silk, within the human world line of China. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
 note: '一幅约作于十二至十三世纪的绢本设色册页：《百子嬉戏图》——以众多孩童嬉游为题材。画芯28.7×31.2厘米，连同卡纸整体33.3×40.5厘米。记录署名蘇漢臣与 Wang Juzhen（王居真）——蘇漢臣为南宋画院待诏，以婴儿、风俗画名世；王居真亦为画院名家。现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《百子嬉戏图》（蘇漢臣、Wang Juzhen，1100s–1200s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: One Hundred Children at Play (Su Hanchen、Wang Juzhen, 1100s–1200s) adds a Album leaf; ink and color on s sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on silk sample to the 中国 sequence, dated 1100s–1200s, for comparison with related
-  works across periods.
+why_here_zh: 中国序列用《百子嬉戏图》（蘇漢臣、Wang Juzhen，1100s–1200s）来代表绢本设色在日常题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the China sequence, One Hundred Children at Play (Su Hanchen、Wang Juzhen, 1100s–1200s) adds an ink
+  and colour on silk sample and a reference point for the daily life theme; read with works from the same region and beyond,
+  the thread becomes fuller.
+purpose_en: 'An ink and colour on silk entry for the China sequence: One Hundred Children at Play (Su Hanchen、Wang Juzhen,
+  1100s–1200s), set beside works of the same region and period.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1100s–1200s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《百子嬉戏图》（蘇漢臣、Wang Juzhen，1100s–1200s）收入中国序列，让绢本设色在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![百子嬉戏图，绢本设色，1100s–1200s](https://pre19century.chenhua.net/paintings/1100s/one-hundred-children-at-play-1100-02186243.jpg)

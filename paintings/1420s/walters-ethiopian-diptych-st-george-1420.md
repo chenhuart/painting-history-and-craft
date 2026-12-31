@@ -63,12 +63,12 @@ year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters
-  3616 - Back.jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616
+  - Back.jpg；Public domain；数字复制件。
 description_zh: 沃尔特斯艺术博物馆藏埃塞俄比亚双联圣像（约15世纪初）：两扇小木板以铰链相合，背面绘圣乔治骑白马刺龙，另一侧为圣母抱圣婴与天使；人物以清晰黑线勾边，红、绿、蓝矿物色在木板上仍鲜亮。
-description_en: 'A small hinged Ethiopian diptych of the early fifteenth century: Saint George spears the dragon
-  on one panel while the Virgin holds the Christ Child with angels on the other, outlined in dark line with vivid
-  mineral reds, greens and blues.'
+description_en: 'A small hinged Ethiopian diptych of the early fifteenth century: Saint George spears the dragon on one panel
+  while the Virgin holds the Christ Child with angels on the other, outlined in dark line with vivid mineral reds, greens
+  and blues.'
 note: '沃尔特斯艺术博物馆藏埃塞俄比亚双联圣像（约15世纪初）：两扇小木板以铰链相合，背面绘圣乔治骑白马刺龙，另一侧为圣母抱圣婴与天使；人物以清晰黑线勾边，红、绿、蓝矿物色在木板上仍鲜亮。
 
 
@@ -80,11 +80,11 @@ note: '沃尔特斯艺术博物馆藏埃塞俄比亚双联圣像（约15世纪�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入埃塞俄比亚早期圣像实物锚点，补足撒哈拉以南非洲15世纪宗教绘画与木材蛋彩样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入埃塞俄比亚早期圣像实物锚点，补足撒哈拉以南非洲15世纪宗教绘画与木材蛋彩样本。
-purpose_en: Adds an early Ethiopian panel anchor, strengthening fifteenth-century Sub-Saharan religious painting
-  and tempera practice.
+purpose_en: Adds an early Ethiopian panel anchor, strengthening fifteenth-century Sub-Saharan religious painting and tempera
+  practice.
 why_here_zh: 此前撒哈拉以南非洲已有埃塞俄比亚手抄本单叶，缺少可随身携带的双联木板圣像；这件约1420年沃尔特斯藏品把圣乔治屠龙与圣母圣婴并置，能补“信仰的视觉化”与15世纪木材蛋彩技法样本。
-why_here_en: The archive already had Ethiopian manuscript leaves but no portable wooden diptych; Walters 36.16 pairs
-  Saint George with the Virgin and Child and adds a fifteenth-century tempera icon anchor.
+why_here_en: The archive already had Ethiopian manuscript leaves but no portable wooden diptych; Walters 36.16 pairs Saint
+  George with the Virgin and Child and adds a fifteenth-century tempera icon anchor.
 story_routes:
 - faith-visualized
 - fresco-mosaic-manuscript
@@ -128,16 +128,15 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: 'Walters Art Museum  :        Home page         Info about artwork'
-  description: 'A small hinged Ethiopian diptych of the early fifteenth century: Saint George spears the dragon
-    on one panel while the Virgin holds the Christ Child with angels on the other, outlined in dark line with vivid
-    mineral reds, greens and blues.'
+  description: 'A small hinged Ethiopian diptych of the early fifteenth century: Saint George spears the dragon on one panel
+    while the Virgin holds the Christ Child with angels on the other, outlined in dark line with vivid mineral reds, greens
+    and blues.'
   date_original: early 15th century
   source_ref: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Back.jpg
-  file_or_record: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616
-    - Back.jpg
+  file_or_record: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Back.jpg
 evidence:
-  claim: 'Diptych Icon with Saint George, and Mary and the Infant Christ (early 15th century), Ethiopian, anonymous;
-    Walters Art Museum, Baltimore (Walters 36.16); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Diptych Icon with Saint George, and Mary and the Infant Christ (early 15th century), Ethiopian, anonymous; Walters
+    Art Museum, Baltimore (Walters 36.16); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Ethiopian - Diptych Icon with Saint George, and Mary and the Infant Christ - Walters 3616 - Back.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ethiopian_-_Diptych_Icon_with_Saint_George,_and_Mary_and_the_Infant_Christ_-_Walters_3616_-_Back.jpg
@@ -153,6 +152,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 early 15th centurydate QS:P571,+1450-00-00T00:00:00Z/7（年 1450），与记录年份 1420 不一致，待核。
 ---
 
 ## 中文

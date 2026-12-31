@@ -79,13 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 《花鸟》，14世纪上半叶。钱选（中国，1235–1307）的风格。册页；纸本水墨设色；画心：29.4 x 28.8厘米（11 9/16 x 11 5/16英寸）
-description_en: 'An album of ink and color on paper made around the first half of the 14th century: "Flowers and Birds" -
-  a small scene of flowers and birds on a branch. The painting center is 29.4 x 28.8 cm. The record is signed as the style
-  of Qian Xuan (1235–1307) - Qian Xuan was a painter in the late Song Dynasty and early Yuan Dynasty. He was friendly with
-  Zhao Mengfu. He could do landscapes, flowers and birds, and figures. He advocated "paintings with ancient meanings" and
-  was a pioneer of literati flower and bird paintings. Currently in the collection of the Cleveland Museum of Art, acquired
-  through the'
+description_zh: 《花鸟》（錢選，first half of the 14th Century）是一件中国纸本设色作品，题材为文字。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: An ink and colour on paper work from China, Flowers and Birds (Qian Xuan, first half of the 14th Century)
+  presents the text theme under all things. Find where the eye settles first, then see how the ink and colour on paper surface
+  changes the pace of looking.
 note: '一幅约作于十四世纪上半叶的纸本水墨设色册页：《花鸟》——花与鸟的折枝小景。画心29.4×28.8厘米。记录署名为钱选（1235–1307）风格——钱选为宋末元初画家，与赵孟頫友善，山水、花鸟、人物皆能，主张「作画贵有古意」，为文人花鸟画的先行者。现藏克利夫兰艺术博物馆，经
   John L. Severance 基金购藏，以 CC0 开放。
 
@@ -149,19 +146,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《花鸟》（錢選，first half of the 14th Century）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flowers and Birds (Qian Xuan, first half of the 14th Century) adds a Album leaf; ink and color on p sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Album leaf; ink and color on paper sample to the 中国 sequence, dated first half of the 14th Century, for
-  comparison with related works across periods.
+why_here_zh: 《花鸟》（錢選，first half of the 14th Century）在中国序列中的位置由两点决定：纸本设色的媒材身份，以及文字题材上的可比性；与跨地区作品并置，可见绘画传统的流变。
+why_here_en: 'Two things secure Flowers and Birds (Qian Xuan, first half of the 14th Century) its place in the China sequence:
+  its ink and colour on paper medium and its comparability on the text theme; set with works from elsewhere, painting traditions
+  can be seen in flux.'
+purpose_en: Adds an ink and colour on paper work to the China sequence — Flowers and Birds (Qian Xuan, first half of the 14th
+  Century) — for comparison with related entries.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为first half of the 14th Century，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《花鸟》（錢選，first half of the 14th Century）补入中国序列，用来观察纸本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![花鸟，纸本设色，first half of the 14th Century](https://pre19century.chenhua.net/paintings/1300s/flowers-and-birds-1300-d72df94a.jpg)

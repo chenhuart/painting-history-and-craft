@@ -79,14 +79,9 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 弗朗索瓦一世对意大利文艺复兴文化的浓厚兴趣不仅体现在收藏重要艺术作品上，还体现在他将知名建筑师、
-description_en: 'An oil on wood panel from about 1518: Portrait of a Woman. Center 82.5 × 62.2 cm (framed 108 × 86.5 cm),
-  signed Andrea del Sarto, now in the collection of the Cleveland Museum of Art, through the collection of Elisabeth Severance
-  Prentiss, open to CC0. There are only fragments of the source note, mentioning Francois I''s interest in Italian Renaissance
-  culture - the French king''s habit of hiring Italian artists. This should be a contextual reminder of the exchange between
-  the figure in the painting and Italian and French culture.
-
-  Salto was a painter in the Florentine period. He was famous for t'
+description_zh: 《妇女肖像》（Andrea del Sarto，c. 1518）是一件欧洲木板油画作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Portrait of a Woman (Andrea del Sarto, c. 1518) comes from Europe and is made in oil on panel. It belongs
+  to the faces theme under the human world; read with other entries for differences in composition, light and material.
 note: '一幅约 1518 年的木板油画：《妇女肖像》。画心 82.5×62.2 厘米（含框 108×86.5 厘米），记录署名安德烈亚·德尔·萨尔托（Andrea del Sarto），现藏克利夫兰艺术博物馆，经 Elisabeth Severance
   Prentiss 收藏入藏，CC0 开放。源注仅存残句，提及弗朗索瓦一世对意大利文艺复兴文化的兴趣——法国国王延聘意大利艺术家成风，此当为画中人与意法文化交流的语境提示。
 
@@ -149,18 +144,21 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《妇女肖像》（Andrea del Sarto，c. 1518）为欧洲序列提供一件木板油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman (Andrea del Sarto, c. 1518) adds a oil on wood sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on wood sample to the 欧洲 sequence, dated c. 1518, for comparison with related works across periods.
+why_here_zh: 把《妇女肖像》（Andrea del Sarto，c. 1518）放进欧洲序列，既补木板油画样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Portrait of a Woman was chosen to give the Europe sequence an oil on panel work on the faces theme (Andrea del
+  Sarto, c. 1518); it reads well against entries from the same region and from other periods.
+purpose_en: In the Europe sequence, Portrait of a Woman (Andrea del Sarto, c. 1518) serves as an oil on panel example of faces
+  imagery.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1518，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1518的欧洲木板油画参照：《妇女肖像》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![妇女肖像，木板油画，c. 1518](https://pre19century.chenhua.net/paintings/1510s/portrait-of-a-woman-1513-eb012679.jpg)

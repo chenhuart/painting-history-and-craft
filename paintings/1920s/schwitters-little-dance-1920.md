@@ -56,16 +56,9 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 施维特斯 1920 年的拼贴，13.1 × 10.4 厘米。车票、报纸、色纸和印刷字被贴在一起，边缘参差；他把这类作品叫作“Merz”。
-description_en: 'Tickets, newspapers, and colored paper were put together with jagged edges. Schwitters doesn''t paint "garbage",
-  he rearranges it into rhythm; the title of "Little Dance" refers to this rhythm.
-
-  Schwitters’ 1920 collage, 13.1 × 10.4 cm, entitled Little Dance, is in the collection of the Cleveland Museum of Art, open
-  under CC0. Tickets, newspapers, colored paper and printed words are pasted together with jagged edges; he calls this type
-  of work "Merz".
-
-  Schwitters was a central figure in Berlin Dada, and "Merz" is a word he coined to refer to the practice of using junk materials
-  to re-collage the'
+description_zh: 《小舞蹈》（库尔特·施维特斯，1920）为欧洲的拼贴作品，题材属痕迹，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Europe work Little Dance (Kurt Schwitters, 1920) is made in collage. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the collage.
 evidence:
   claim: 1920，Little Dance，库尔特·施维特斯，克利夫兰艺术博物馆；馆藏开放数据著录。
   basis: 馆藏开放数据（题名、年代、材质、尺寸、馆藏编号）
@@ -115,10 +108,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《小舞蹈》（库尔特·施维特斯，1920）为欧洲序列提供一件拼贴样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Little Dance (Kurt Schwitters, 1920) adds a Collage sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Collage sample to the 欧洲 sequence, dated 1920, for comparison with related works across periods.
+why_here_zh: 库尔特·施维特斯的《小舞蹈》（1920）出现在欧洲序列，凭的是拼贴的质地与痕迹的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同地区与跨年代的作品都可以与它并读。
+why_here_en: The Europe sequence keeps Little Dance (Kurt Schwitters, 1920) for its collage handling of the traces theme;
+  set beside neighbouring periods in the same sequence, both change and continuity come into view.
+purpose_en: Adds a collage work to the Europe sequence — Little Dance (Kurt Schwitters, 1920) — for comparison with related
+  entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -130,10 +124,12 @@ image_bytes: 95458
 image_original_sha256: 05a99f92ff04ad06b9e4c3ce9e53459db14abecde6dbb1d76f9c9e0bf2c81b71
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件拼贴样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲痕迹线索里加入《小舞蹈》（库尔特·施维特斯，1920），作为拼贴的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 车票、报纸、色纸拼在一起，边缘参差。施维特斯不画“垃圾”，他把垃圾重新排成节奏；《小舞蹈》的名字说的就是这种节奏。

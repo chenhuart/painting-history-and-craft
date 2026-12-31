@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承。
-description_en: 'A palm leaf manuscript dating from the late 13th century (circa 1275): page 22 of the Hemachandra Yoga Sutra
-  - a Jain monk and disciple, two lay followers, two nuns and a lay woman on the front, with text on the reverse. Overall
-  7.5×31.1 cm. From Western India, to an unnamed author, now in the collection of the Cleveland Museum of Art, acquired through
-  the J. H. Wade Fund, and available under CC0.
-
-  The source description clarifies its content: This painting comes from a later Sanskrit document on yoga and meditation,
-  depicting the inheritance of the teachings - Hemachandra was a 13th-century Ja'
+description_zh: 南亚的万物主题下收有文字题材的蛋彩作品《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面）》（佚名，c. 1275）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman
+  (recto); Text (verso) (作者不详（源站未著录）, c. 1275) sits under all things: South Asia, tempera, text theme. It can be set against
+  works on the text theme from other periods to see how a different tempera treats the same subject.'
 note: '一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《Hemachandra 瑜伽经》第22页——正面绘耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒，背面为文字。整体7.5×31.1厘米。出自印度西部，记录未著录作者，现藏克利夫兰艺术博物馆，经
   J. H. Wade 基金购藏，以 CC0 开放。
 
@@ -154,19 +150,22 @@ related:
 - alchi-monastery-mural-1100ce
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-05c318
 - curated-sas-1423-beato-angelico-pala-strozzi-dell-2a2cea
-why_here_zh: 《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正》（作者不详（源站未著录），c. 1275）为南亚序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple a (作者不详（源站未著录）, c. 1275) adds a Gum tempera
-  and ink on palm le sample to the 南亚 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Gum tempera and ink on palm leaf sample to the 南亚 sequence, dated c. 1275, for comparison with related
-  works across periods.
+why_here_zh: 《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面）》归入南亚序列，着眼点在蛋彩与文字两个面向：c. 1275的这件作品可与同序列跨时段条目对照，也让南亚绘画的脉络多一个坐标。
+why_here_en: 'In the South Asia sequence, Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen,
+  two Nuns, and a laywoman (recto); Text (verso) (作者不详（源站未著录）, c. 1275) serves as an example of tempera and text imagery;
+  set against works from the same region and elsewhere, it shows how painting conventions carried on and changed over time.'
+purpose_en: 'Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman
+  (recto); Text (verso) (作者不详（源站未著录）, c. 1275) is added to the South Asia sequence for its tempera treatment of the text theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋彩例证，《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面）》（c. 1275）可与本序列万物主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面），蛋彩，c. 1275](https://pre19century.chenhua.net/paintings/1250s/folio-22-from-a-yoga-shastra-of-hemachandra-jain-monk-with-dis-1250-5437af79.jpg)

@@ -110,18 +110,14 @@ note: '一幅1888年的布面油画：《高架铁路的建造：万塞讷大道
 
 
   看这幅画先找铁架的几何：拱的弧线与支架的直线互相咬合；再看工人与桥的比例——人在桥下小得如蚁，建设的宏大就在这个比例里；最后看天空占了多少——工业时代的风景，天比人多，空气比钢铁更抢戏。'
-description_zh: 本页是一件收录于欧洲图像序列的布面油画文献《高架铁路的建造：万塞讷大道桥》，作者或署名为保罗·德西雷·特鲁耶贝尔，年代著录为1888。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Construction site of the elevated railway on Boulevard Vincennes in Paris in 1888. Railroads are both speed
-  and everyday space that cities must rearrange.
-
-  In the "railway" clue of "city and daily life", railway construction is brought back from the engineering drawings to the
-  streets: bridge piers, fences, and pedestrians enter the picture at the same time.
-
-  An 1888 oil painting on canvas: "Construction of the Elevated Railway: Avenue Vincennes Bridge" - the iron frame and workers
-  are under construction, and the bridge arch spans the picture. Recorded signed as Paul Desiree Trouyerbert (1813–19'
-why_here_zh: 《高架铁路的建造：万塞讷大道桥》（保罗·德西雷·特鲁耶贝尔，1888）为欧洲序列提供一件布面油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Construction of an Elevated Railway: Bridge over the Cours de Vincenne (Paul Désiré Trouillebert, 1888) adds
-  a oil on fabric sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 《高架铁路的建造：万塞讷大道桥》（保罗·德西雷·特鲁耶贝尔，1888）出自保罗·德西雷·特鲁耶贝尔之手，欧洲，布面油画。它属于街巷题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Construction of an Elevated Railway: Bridge over the Cours de Vincennes, made by Paul Désiré Trouillebert
+  in 1888, is from Europe, in oil on canvas, on the streets theme. It sits within human affairs and the Europe sequence, to
+  be read beside works of the same region and of other periods; details follow the source page.'
+why_here_zh: 《高架铁路的建造：万塞讷大道桥》（保罗·德西雷·特鲁耶贝尔，1888）之所以在欧洲序列里，是因为它把街巷题材做成了布面油画的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Construction of an Elevated Railway: Bridge over the Cours de Vincennes (Paul Désiré Trouillebert, 1888) joins
+  the Europe sequence because it pairs oil on canvas with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -143,15 +139,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a oil on fabric sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+purpose_en: 'Construction of an Elevated Railway: Bridge over the Cours de Vincennes (Paul Désiré Trouillebert, 1888) takes
+  an oil on canvas spot in the Europe sequence, linking works of the same region across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件布面油画样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件布面油画：《高架铁路的建造：万塞讷大道桥》，保罗·德西雷·特鲁耶贝尔，1888——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

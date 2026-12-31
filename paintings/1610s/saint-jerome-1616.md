@@ -81,14 +81,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 并非所有主体都容易识别。
-description_en: 'An early Baroque oil painting: "Saint Jerome", the canvas is 125.5 × 102 cm (including the original canvas
-  seam edge, it is 131.5 × 107 cm). After being framed, it is 149.2 cm high and 125.4 cm wide. Record signed Hendrick ter
-  Brugghen, dated circa 1621, now in the collection of the Cleveland Museum of Art, acquired through the funds of Mr. and
-  Mrs. William H. Marlatt, and open under CC0.
-
-  The source description leaves only a frank reminder: not all subjects are easy to identify. St. Jerome is one of the Fathers
-  of the Latin Church and is famous for his translation of the Vulgate Bible. In trad'
+description_zh: 欧洲的信仰主题下收有信仰题材的油画作品《圣杰罗姆》（Hendrick ter Brugghen，c. 1621）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Saint Jerome, made by Hendrick ter Brugghen in c. 1621, is from Europe, in oil painting, on the faith theme.
+  It sits within faith and the Europe sequence, to be read beside works of the same region and of other periods; details follow
+  the source page.
 note: '一幅巴洛克早期的油画：《圣杰罗姆》，画布一二五点.五×一〇二厘米（含原画布缝边则为一三一点.五×一〇七厘米），装框后高一四九.二厘米、宽一二五点.四厘米。记录署名 Hendrick ter Brugghen（亨德里克·特·布鲁根），年代标为约
   1621 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
@@ -150,18 +146,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《圣杰罗姆》（Hendrick ter Brugghen，c. 1621）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Saint Jerome (Hendrick ter Brugghen, c. 1621) adds a oil on canvas sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
-purpose_en: Adds a oil on canvas sample to the 欧洲 sequence, dated c. 1621, for comparison with related works across periods.
+why_here_zh: 欧洲序列收下《圣杰罗姆》（Hendrick ter Brugghen，c. 1621），看的是它以油画处理信仰题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the Europe sequence, Saint Jerome (Hendrick ter Brugghen, c. 1621) serves as an example of oil painting and
+  faith imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on and changed
+  over time.
+purpose_en: Within the Europe sequence, Saint Jerome (Hendrick ter Brugghen, c. 1621) provides an oil painting point of comparison
+  on the faith theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1621，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《圣杰罗姆》（Hendrick ter Brugghen，c. 1621）收入欧洲序列，让油画在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![圣杰罗姆，油画，c. 1621](https://pre19century.chenhua.net/paintings/1610s/saint-jerome-1616-26771edd.jpg)

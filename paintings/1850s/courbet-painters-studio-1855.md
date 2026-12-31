@@ -84,16 +84,12 @@ note: '一幅1855年的布面油画：库尔贝的画室全景——他把自己
 
 
   看这幅画先找中央的画架：库尔贝的背影挡住了他正在画的内容——他拒绝天才自画像，让劳动与旁观者平分画面；再看左边的人群与右边的梦境，那是他立场的两极。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《画室》，作者或署名为居斯塔夫·库尔贝，年代著录为1855。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1855 oil painting on canvas: Panoramic view of Courbet''s studio - he painted seven years of his artistic
-  life into a room together with the crowd around him. Recorded and signed by Gustave Courbet - the standard bearer of realism
-  - now in the Musée d''Orsay, Paris. The painting is 361 x 598 cm. It is in the public domain. The original recording does
-  not include a detailed description of the painting, and the description of the painting follows the usual conventions in
-  the history of painting.
-
-  In 1855, Courbet built his own realism exhibition hall outside the official salon. This painting stu'
-why_here_zh: 《画室》（居斯塔夫·库尔贝，1855）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 画室 (居斯塔夫·库尔贝, 1855) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 《画室》（居斯塔夫·库尔贝，1855）是一件欧洲油画（布面）作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: '《画室》 (the maker, 1855) sits under the human world: Europe, oil on canvas, labour theme. It can be set against
+  works on the labour theme from other periods to see how a different oil on canvas treats the same subject.'
+why_here_zh: 《画室》（居斯塔夫·库尔贝，1855）在欧洲序列中的位置由两点决定：油画（布面）的媒材身份，以及劳作题材上的可比性；与跨地区作品并置，可见绘画传统的流变。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 《画室》 (the maker, 1855) is in the Europe sequence because it turns the labour theme into an oil on canvas image;
+  read with other entries, differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -115,15 +111,17 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1855, for comparison with related works across periods.
+purpose_en: Brings 《画室》 (the maker, 1855) into the Europe sequence as an oil on canvas reference point for the labour theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的油画（布面）：《画室》（居斯塔夫·库尔贝，1855），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《画室》](https://paint19c.chenhua.net/paintings/1850s/courbet-painters-studio-1855-cf782d13.jpg)

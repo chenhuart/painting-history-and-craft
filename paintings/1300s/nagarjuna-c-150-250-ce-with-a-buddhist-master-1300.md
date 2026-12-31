@@ -79,14 +79,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 来自印度南部的佛教哲学家龙树（Nagarjuna）坐在与他同名的红黑双蛇（即那伽）之上。与他交谈的人可能是他的弟子龙树。
-description_en: 'A Buddhist image from around the 13th century: the southern Indian philosopher Nagarjuna sits on two red
-  and black snakes, and his interlocutor may be his disciple of the same name. Screen 57.8×45.1 cm, unknown author (original
-  site not listed), now in the collection of the Cleveland Museum of Art, donated by George P. Bickford, open under CC0.
-
-  Nagarjuna was active around the second to third centuries AD and is regarded by Mahayana Buddhism as the founder of the
-  Madhyamaka school; the source notes record that he sat on "two red and black snakes (i.e. Nagas)" - Nagas are not only the
-  snake clan'
+description_zh: 跨地域的万物主题下收有馆藏题材的蛋彩作品《龙树（约公元150–250年）与一位佛教大师》（佚名，c. 1300s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Nagarjuna (c. 150–250 CE) with a Buddhist Master (作者不详（源站未著录）, c. 1300s) sits under all things: transregional,
+  tempera, museum collections theme. It can be set against works on the museum collections theme from other periods to see
+  how a different tempera treats the same subject.'
 note: '一幅约十三世纪的佛教图像：印度南部哲学家龙树坐于红黑双蛇之上，与他对谈者可能是与他同名的弟子。画面 57.8×45.1 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 George P. Bickford 捐赠入藏，以
   CC0 开放。
 
@@ -149,19 +145,22 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《龙树（约公元150–250年）与一位佛教大师》（作者不详（源站未著录），c. 1300s）为跨地域序列提供一件蛋彩样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nagarjuna (c. 150–250 CE) with a Buddhist Master (作者不详（源站未著录）, c. 1300s) adds a gum tempera on sized cotton sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a gum tempera on sized cotton sample to the 跨地域 sequence, dated c. 1300s, for comparison with related works
-  across periods.
+why_here_zh: 把《龙树（约公元150–250年）与一位佛教大师》（佚名，c. 1300s）放进跨地域序列，既补蛋彩样本，也给馆藏题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure Nagarjuna (c. 150–250 CE) with a Buddhist Master (作者不详（源站未著录）, c. 1300s) its place in the
+  transregional sequence: its tempera medium and its comparability on the museum collections theme; set with works from elsewhere,
+  painting traditions can be seen in flux.'
+purpose_en: Within the transregional sequence, Nagarjuna (c. 150–250 CE) with a Buddhist Master (作者不详（源站未著录）, c. 1300s) provides
+  a tempera point of comparison on the museum collections theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1300s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把《龙树（约公元150–250年）与一位佛教大师》（c. 1300s）放在跨地域万物主题下，作为蛋彩样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![龙树（约公元150–250年）与一位佛教大师，蛋彩，c. 1300s](https://pre19century.chenhua.net/paintings/1300s/nagarjuna-c-150-250-ce-with-a-buddhist-master-1300-6bf85694.jpg)

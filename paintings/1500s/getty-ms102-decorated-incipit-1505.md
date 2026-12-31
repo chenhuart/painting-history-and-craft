@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Decorated Incipit Page - Google Art Project (4180300).jpg；Public domain；数字复制件。
 description_zh: 盖蒂 Ms. 102《埃塞俄比亚福音书》的起首装饰页：正文开篇的吉兹文书写被几何边饰与交织纹样包围，页首或页边布置红、蓝、黄与米白色的装饰性构件，线条细密、对称而富节奏。页面没有大幅人物叙事，却通过边框、彩饰与字体层级把“开始阅读福音书”这一动作视觉化。
-description_en: 'A decorated incipit page from the Ethiopian Gospel Book (Getty Ms. 102): the opening Ge''ez text
-  is framed by geometric borders and interlace, with red, blue, yellow and cream ornamental forms articulating the
-  start of the Gospel.'
+description_en: 'A decorated incipit page from the Ethiopian Gospel Book (Getty Ms. 102): the opening Ge''ez text is framed
+  by geometric borders and interlace, with red, blue, yellow and cream ornamental forms articulating the start of the Gospel.'
 note: '盖蒂 Ms. 102《埃塞俄比亚福音书》的起首装饰页：正文开篇的吉兹文书写被几何边饰与交织纹样包围，页首或页边布置红、蓝、黄与米白色的装饰性构件，线条细密、对称而富节奏。页面没有大幅人物叙事，却通过边框、彩饰与字体层级把“开始阅读福音书”这一动作视觉化。
 
 
@@ -81,8 +80,8 @@ note: '盖蒂 Ms. 102《埃塞俄比亚福音书》的起首装饰页：正文�
 purpose_zh: 补入手抄本起首装饰页，补足埃塞俄比亚书籍艺术中非人物图像的装饰传统。
 purpose_en: Adds a decorated incipit page to represent non-figurative ornament in Ethiopian book art.
 why_here_zh: 同批已收同书的《圣母圣子》和《圣路加》，但缺少起首装饰与文字页；三者合看可恢复一本福音书从开篇装饰、圣像到作者肖像的完整视觉结构，避免把非洲手抄本只理解为单幅插图。
-why_here_en: The batch already includes Getty Ms. 102's Virgin and Child and Saint Luke but lacked its decorated
-  text opening; together the three pages reconstruct the visual sequence of an Ethiopian Gospel Book.
+why_here_en: The batch already includes Getty Ms. 102's Virgin and Child and Saint Luke but lacked its decorated text opening;
+  together the three pages reconstruct the visual sequence of an Ethiopian Gospel Book.
 story_routes:
 - fresco-mosaic-manuscript
 - faith-visualized
@@ -126,15 +125,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: RwFaPo6vGzi48Q at Google Cultural Institute  maximum zoom level
-  description: 'A decorated incipit page from the Ethiopian Gospel Book (Getty Ms. 102): the opening Ge''ez text
-    is framed by geometric borders and interlace, with red, blue, yellow and cream ornamental forms articulating
-    the start of the Gospel.'
+  description: 'A decorated incipit page from the Ethiopian Gospel Book (Getty Ms. 102): the opening Ge''ez text is framed
+    by geometric borders and interlace, with red, blue, yellow and cream ornamental forms articulating the start of the Gospel.'
   date_original: c. 1504–1505
   source_ref: File:Decorated Incipit Page - Google Art Project (4180300).jpg
   file_or_record: File:Decorated Incipit Page - Google Art Project (4180300).jpg
 evidence:
-  claim: 'Decorated Incipit Page (Getty Ms. 102) (c. 1504–1505), Unknown Ethiopian illuminator; J. Paul Getty Museum,
-    Los Angeles (Ms. 102); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Decorated Incipit Page (Getty Ms. 102) (c. 1504–1505), Unknown Ethiopian illuminator; J. Paul Getty Museum, Los
+    Angeles (Ms. 102); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Decorated Incipit Page - Google Art Project (4180300).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Decorated_Incipit_Page_-_Google_Art_Project_(4180300).jpg
@@ -150,6 +148,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 about 1504 - 1505（年 1504），与记录年份 1505 不一致，待核。
 ---
 
 ## 中文

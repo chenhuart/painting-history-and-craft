@@ -79,14 +79,10 @@ object_year: null
 attribution_status: attributed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 这是两幅可能出自雪舟等杨之手的画作之一。它们曾与一幅描绘水墨山水的中央卷轴并列。
-description_en: 'A color painting of flowers and birds on silk from the mid-15th to early 16th century: Birds singing and
-  flowers fragrant. Note from the source: This is one of two paintings that may have been by Sesshu et al. It was once alongside
-  a central scroll depicting an ink landscape. Heart 55.9 x 53.4 cm, frame 117 x 58 cm, now in the collection of the Cleveland
-  Museum of Art, donated by Mrs. A. Dean Perry, open under CC0.
-
-  Sesshu Toyo (1420–1506) was the pinnacle of Japanese ink painting during the Muromachi period: he was a monk at Tendai Temple
-  and entered the Ming Dynasty to seek Dharma. After retu'
+description_zh: 《鸟语花香》（雪舟等楊，mid-1400s-early 1500s）是东亚的一件绢本设色作品，题材属山水，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理绢本设色的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Birds and Flowers (Sesshū Tōyō, mid-1400s-early 1500s) is executed in ink and colour on silk and belongs
+  to the mountains and water theme of East Asia. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
 note: '一幅十五世纪中至十六世纪初的绢本设色花鸟画：鸟语花香。源注著录：这是两幅可能出自雪舟等杨之手的画作之一，曾与一幅描绘水墨山水的中央卷轴并列。画心 55.9×53.4 厘米，连同裱件 117×58 厘米，现藏克利夫兰艺术博物馆，经
   A. Dean Perry 夫人捐赠入藏，以 CC0 开放。
 
@@ -148,19 +144,22 @@ related:
 - curated-eas-1000-travelers-among-mountains-and-st-a94178
 - curated-eas-1000-work-1853a2
 - curated-eas-1000-xsxlt-fankuan-0ca2d4
-why_here_zh: 《鸟语花香》（雪舟等楊，mid-1400s-early 1500s）为东亚序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Birds and Flowers (Sesshū Tōyō, mid-1400s-early 1500s) adds a Hanging scroll from a triptych sample to the 东亚
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll from a triptych; ink and color on silk sample to the 东亚 sequence, dated mid-1400s-early
-  1500s, for comparison with related works across periods.
+why_here_zh: 选入《鸟语花香》，是为了给东亚序列的山水题材补一件绢本设色（雪舟等楊，mid-1400s-early 1500s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the East Asia sequence, Birds and Flowers (Sesshū Tōyō, mid-1400s-early 1500s) is used as an ink and colour
+  on silk sample of the mountains and water theme; entries from the same region and from elsewhere can be set against it,
+  making shifts in painting tradition visible.
+purpose_en: Birds and Flowers (Sesshū Tōyō, mid-1400s-early 1500s) takes an ink and colour on silk spot in the East Asia sequence,
+  linking works of the same region across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件绢本设色样本，年代著录为mid-1400s-early 1500s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为东亚序列添一件绢本设色：《鸟语花香》，雪舟等楊，mid-1400s-early 1500s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![鸟语花香，绢本设色，mid-1400s-early 1500s](https://pre19century.chenhua.net/paintings/1440s/birds-and-flowers-1440-650e45c2.jpg)

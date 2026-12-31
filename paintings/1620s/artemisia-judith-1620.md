@@ -94,17 +94,12 @@ note: '一幅巴洛克早期的油画：《朱迪斯斩首荷罗孚尼》，一�
 
 
   看这幅画先做一件事：只看手臂。真蒂莱斯基笔下的用力从来不是装饰性的——找出那只握剑的手与那只撑住身体的手，两者用力的方式不同，画面里的紧张感就全在那里。'
-description_zh: 本页是一件收录于欧洲图像序列的油画文献《朱迪斯斩首荷罗孚尼》，作者或署名为阿尔泰米西娅·真蒂莱斯基，年代著录为约1620。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An early Baroque oil painting: "Judith Beheading Holofernes", 146.5 x 108 cm. Record signed Artemisia Gentileschi,
-  dated circa 1620, now in the Uffizi Gallery, Florence, and in the public domain.
-
-  The theme is taken from the "Old Testament Apocrypha": During the Jewish siege, Judith entered the Assyrian camp alone,
-  approached the female general Holofernes with her beauty, waited for him to lie down drunk, and beheaded him, thus saving
-  the city. This story of "a widow saving the city" was particularly popular in the seventeenth century because it simultaneously
-  accommodated violence, resourceful'
-why_here_zh: 《朱迪斯斩首荷罗孚尼》（阿尔泰米西娅·真蒂莱斯基，约1620）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Judith Slaying Holofernes (阿尔泰米西娅·真蒂莱斯基, 约1620) adds a 油画 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 《朱迪斯斩首荷罗孚尼》（阿尔泰米西娅·真蒂莱斯基，约1620）收在世事主题之下，欧洲，油画，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的油画处理。
+description_en: An oil painting work from Europe, Judith Slaying Holofernes (the maker, 约1620) presents the war theme under
+  human affairs. Find where the eye settles first, then see how the oil painting surface changes the pace of looking.
+why_here_zh: 欧洲序列用《朱迪斯斩首荷罗孚尼》（阿尔泰米西娅·真蒂莱斯基，约1620）来代表油画在战火题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Judith Slaying Holofernes was chosen to give the Europe sequence an oil painting work on the war theme (the maker,
+  约1620); it reads well against entries from the same region and from other periods.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -126,15 +121,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画 sample to the 欧洲 sequence, dated 约1620, for comparison with related works across periods.
+purpose_en: Judith Slaying Holofernes (the maker, 约1620) is added to the Europe sequence for its oil painting treatment of
+  the war theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1620，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 约1620的欧洲油画参照：《朱迪斯斩首荷罗孚尼》，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《朱迪斯斩首荷罗孚尼》](https://pre19century.chenhua.net/paintings/1620s/artemisia-judith-1620-76e1124c.jpg)

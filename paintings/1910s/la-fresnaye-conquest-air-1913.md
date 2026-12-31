@@ -59,16 +59,10 @@ curation_theme: 城市与日常
 attribution_status: confirmed
 version_status: original
 provenance_note: 公版图像；本页不作真伪或完残状态鉴定。
-description_zh: 拉弗雷内《征服天空》，1913，布面油画，235.9 × 195.6 厘米，纽约现代艺术博物馆。三个男人围坐在桌前，背景是蓝天空、白云和一架双翼飞机的剪影；人物、桌子和风景都被切成明亮的几何块面。
-description_en: 'Three people are sitting at the table, and the plane is in the clouds. Lafrenet did not paint flight as a
-  myth, but as a daily occurrence: the sky was cut into pieces, the table was lifted, and the red clothes resembled a small
-  flag. Cubism can also be breezy.
-
-  Lafrenet, "Conquering the Sky", 1913, oil on canvas, 235.9 × 195.6 cm, collection of the Museum of Modern Art, New York.
-  Three men sit around a table against a background of blue sky, white clouds and the silhouette of a biplane; the figures,
-  table and landscape are cut into bright geometric panels.
-
-  Lafrenet was an early "golden period"'
+description_zh: 《征服天空》（罗歇·德·拉弗雷内，1913）以油画完成，属于欧洲的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Conquest of the Air, made by Roger de La Fresnaye in 1913, is from Europe, in oil painting, on the distance
+  theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 evidence:
   claim: 1913；oil on canvas；235.9 × 195.6 cm；The Museum of Modern Art, New York
   basis: 纽约现代艺术博物馆藏品页与维基共享资源文件页逐项核对
@@ -118,10 +112,12 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《征服天空》（罗歇·德·拉弗雷内，1913）为欧洲序列提供一件油画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Conquest of the Air (Roger de La Fresnaye, 1913) adds a Oil on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1913, for comparison with related works across periods.
+why_here_zh: 选入《征服天空》，是为了给欧洲序列的远方题材补一件油画（罗歇·德·拉弗雷内，1913）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, The Conquest of the Air (Roger de La Fresnaye, 1913) serves as an example of oil painting
+  and distance imagery; set against works from the same region and elsewhere, it shows how painting conventions carried on
+  and changed over time.
+purpose_en: Within the Europe sequence, The Conquest of the Air (Roger de La Fresnaye, 1913) provides an oil painting point
+  of comparison on the distance theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -133,10 +129,12 @@ image_bytes: 267488
 image_original_sha256: e032e8fe6feaaaac3777d47033f8563923ad8aced0ed1563808e85420c8392b0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的油画例证，《征服天空》（1913）可与本序列人间主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 三个人坐在桌边，飞机在云里。拉弗雷内没有把飞行画成神话，而是画成一场正在发生的日常：天空被切成块，桌子被抬起来，红色的衣服像一面小旗。立体主义也可以轻快。

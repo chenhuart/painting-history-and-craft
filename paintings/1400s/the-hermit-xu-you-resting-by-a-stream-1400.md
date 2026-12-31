@@ -80,14 +80,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 许由是一位隐士，他拒绝了传说中的尧帝所赐的王位，而是选择在箕山耕田。
-description_en: 'A 15th-century silk painting with figures and landscapes: Gao Shixu resting by a stream. Source notes: Xu
-  You was a hermit who refused the throne given by the legendary Emperor Yao and chose to farm in Jishan. The center of the
-  painting measures 138.2 × 75.2 cm, and the total height including the axis head is 232.5 × 96.3 cm. The painting is signed
-  by Dai Jin. It is now in the collection of the Cleveland Museum of Art, acquired through the John L. Severance Fund, and
-  is open under CC0.
-
-  Xu You let the world be the first cornerstone of China''s hermit tradition: ancient books record that Yao want'
+description_zh: 《高士许由溪边憩息图》（戴进，1400s）收在人间主题之下，中国，绢本设色，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的绢本设色处理。
+description_en: The Hermit Xu You Resting by a Stream, made by Dai Jin in 1400s, is from China, in ink and colour on silk,
+  on the faces theme. It sits within the human world and the China sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
 note: '一幅十五世纪的绢本设色人物山水：高士许由溪边憩息图。源注著录：许由是一位隐士，他拒绝了传说中的尧帝所赐的王位，选择在箕山耕田。画心 138.2×75.2 厘米，连同轴头通高 232.5×96.3 厘米，记录署名戴进，现藏克利夫兰艺术博物馆，经
   John L. Severance Fund 入藏，以 CC0 开放。
 
@@ -150,19 +146,21 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《高士许由溪边憩息图》（戴进，1400s）为中国序列提供一件绢本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Hermit Xu You Resting by a Stream (Dai Jin, 1400s) adds a Hanging scroll; ink and slight sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
-purpose_en: Adds a Hanging scroll; ink and slight color on silk sample to the 中国 sequence, dated 1400s, for comparison with
-  related works across periods.
+why_here_zh: 把《高士许由溪边憩息图》（戴进，1400s）放进中国序列，既补绢本设色样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。同地区与跨年代的作品都可以与它并读。
+why_here_en: The Hermit Xu You Resting by a Stream was chosen to give the China sequence an ink and colour on silk work on
+  the faces theme (Dai Jin, 1400s); it reads well against entries from the same region and from other periods.
+purpose_en: The Hermit Xu You Resting by a Stream (Dai Jin, 1400s) enters the China sequence as an ink and colour on silk
+  specimen for comparison across periods.
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1400s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件绢本设色：《高士许由溪边憩息图》，戴进，1400s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![高士许由溪边憩息图，绢本设色，1400s](https://pre19century.chenhua.net/paintings/1400s/the-hermit-xu-you-resting-by-a-stream-1400-a5ef1467.jpg)

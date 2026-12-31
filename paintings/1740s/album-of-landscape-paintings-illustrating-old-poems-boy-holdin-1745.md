@@ -82,14 +82,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 华岩是“扬州八怪”之一，他摒弃了正统的绘画观念。
-description_en: 'A 1745 Chinese album with color on paper: "Anti-Antique Poetic Album: Shepherd Boy", each opening is 11.2
-  × 13.1 cm, and the album closed is 15.4 × 18.5 cm. The record is signed by Hua Yan - the source station records: one of
-  the Eight Eccentrics of Yangzhou, who abandoned the orthodox concept of painting; acquired by the Cleveland Museum of Art
-  through the Perkins Memorial Fund, open to CC0.
-
-  The shepherd boy is a common theme in poetry and painting since the Tang and Song Dynasties: I asked where the restaurant
-  is, and the shepherd boy points to Xinghua Village - the child on the cow''s back i'
+description_zh: 《仿古诗意册页：牧童》（華喦，1745）——中国的纸本设色，文字题材，列在万物主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse (Hua Yan, 1745) — ink and colour
+  on paper from China, text theme, listed under all things. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.'
 note: '一册1745年的中国纸本设色册页：《仿古诗意册页：牧童》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0
   开放。
 
@@ -151,19 +147,22 @@ related:
 - curated-chn-1368-qingming-in-brief-3024ae
 - curated-chn-1550-unknown-china-the-lotus-sutra-in-6bc00f
 - curated-chn-1553-birds-and-flowers-of-the-twelve--02a078
-why_here_zh: 《仿古诗意册页：牧童》（華喦，1745）为中国序列提供一件纸本设色样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 'Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Hor (Hua Yan, 1745) adds a Album leaf; ink
-  and light colo sample to the 中国 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Album leaf; ink and light color on paper sample to the 中国 sequence, dated 1745, for comparison with related
-  works across periods.
+why_here_zh: 选入《仿古诗意册页：牧童》，是为了给中国序列的文字题材补一件纸本设色（華喦，1745）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse (Hua Yan, 1745) to the China
+  sequence has to do with ink and colour on paper and text: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
+purpose_en: 'Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse (Hua Yan, 1745) takes an ink and colour
+  on paper spot in the China sequence, linking works of the same region across periods.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《仿古诗意册页：牧童》（華喦，1745）补入中国序列，用来观察纸本设色在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![仿古诗意册页：牧童，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-boy-holdin-1745-a87cefce.jpg)

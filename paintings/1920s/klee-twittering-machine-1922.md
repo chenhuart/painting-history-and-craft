@@ -56,15 +56,9 @@ image_credit_en: Wikimedia Commons, Public domain
 year_basis: object
 attribution_status: confirmed
 provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
-description_zh: 克利 1922 年的水彩与墨，63.8 × 48.1 厘米，纽约现代艺术博物馆藏。四只鸟站在一根摇柄上，嘴张着；摇柄连着一个曲柄，像一台会唱歌的机器。
-description_en: 'Birds are painted, machines are painted, and sounds are also painted. Klee put "nature" and "machine" on
-  the same crank, making it difficult for you to tell whether it is a toy or a trap.
-
-  Klee’s 1922 watercolor and ink, 63.8 × 48.1 cm, entitled Chirping Machine, Museum of Modern Art, New York, public domain.
-  Four birds stood on a crank with their mouths open; the crank was connected to a crank, like a singing machine.
-
-  "Chirping Machine" is one of the most famous images from the early Klee Bauhaus period: four birds standing on a crank with
-  their mouths open, and the crank is connected to a cra'
+description_zh: 《叽叽喳喳的机器》（保罗·克利，1922）为欧洲的水彩与墨（纸）作品，题材属痕迹，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Europe work Twittering Machine (Paul Klee, 1922) is made in watercolour and ink on paper. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the watercolour and ink on paper.
 evidence:
   claim: 1922，Twittering Machine，保罗·克利，纽约现代艺术博物馆；共享资源文件页与馆藏著录核对。
   basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
@@ -113,11 +107,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《叽叽喳喳的机器》（保罗·克利，1922）为欧洲序列提供一件水彩与墨（纸）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Twittering Machine (Paul Klee, 1922) adds a Watercolour and ink on paper sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
-purpose_en: Adds a Watercolour and ink on paper sample to the 欧洲 sequence, dated 1922, for comparison with related works across
-  periods.
+why_here_zh: 欧洲序列用《叽叽喳喳的机器》（保罗·克利，1922）来代表水彩与墨（纸）在痕迹题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Placed in the Europe sequence, Twittering Machine (Paul Klee, 1922) adds a watercolour and ink on paper sample
+  and a reference point for the traces theme; read with works from the same region and beyond, the thread becomes fuller.
+purpose_en: Adds a watercolour and ink on paper work to the Europe sequence — Twittering Machine (Paul Klee, 1922) — for comparison
+  with related entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -129,10 +123,12 @@ image_bytes: 309664
 image_original_sha256: 6a4d6275125de95730331355e8bea38c75ca8eb8e00d24a7c6ab9d35f6e643fc
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件水彩与墨（纸）样本，年代著录为1922，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以《叽叽喳喳的机器》（保罗·克利，1922）补入欧洲序列，用来观察水彩与墨（纸）在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 鸟是画的，机器是画的，叫声也是画的。克利把“自然”和“机械”放在同一根摇柄上，让你分不清这是玩具还是陷阱。

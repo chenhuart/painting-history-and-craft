@@ -109,18 +109,12 @@ note: '丰斯·海恩斯布鲁克 1987 年的布面丙烯，约 66 × 50 厘米�
 
 
   在“人物与自我”的开放许可线索里，一张带自画像性质的画：艺术家把自己放进公园的星期日下午，把“战后绘画”从宏大叙事拉回到一个人的散步。'
-description_zh: 本页是一件收录于欧洲图像序列的布面丙烯文献《一个星期日下午》，作者或署名为丰斯·海恩斯布鲁克，年代著录为1987。它来自Wikimedia Commons / 艺术家自发布，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1987 Acrylic on canvas, approx. 66 × 50 cm. The picture is a self-portrait record of the artist walking in
-  Vondelpark; the color arrives before the form, and the characters are left behind in the light and crowd of the park.
-
-  In the "Open License" clue of "Character and Self", there is a painting with the nature of a self-portrait: the artist puts
-  himself into a Sunday afternoon in Vondelpark in Amsterdam, where the characters, tree shadows and colors tilt together.
-  It brings "postwar painting" back from a grand narrative to a person''s walk.
-
-  Fons Hainsbrouck’s 1987 acrylic on canvas, ca. 66 × 5'
-why_here_zh: 《一个星期日下午》（丰斯·海恩斯布鲁克，1987）为欧洲序列提供一件布面丙烯样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: A Sunday Afternoon (Fons Heijnsbroek, 1987) adds a acrylic on canvas sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 丰斯·海恩斯布鲁克的《一个星期日下午》（1987）以布面丙烯呈现面孔题材，属于欧洲的面孔一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A Sunday Afternoon (Fons Heijnsbroek, 1987) is an acrylic on canvas work from Europe on the faces theme, set
+  with the faces works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 《一个星期日下午》（丰斯·海恩斯布鲁克，1987）进入欧洲序列，补的是布面丙烯与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'A Sunday Afternoon (Fons Heijnsbroek, 1987) joins the Europe sequence because it pairs acrylic on canvas with
+  the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -142,15 +136,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a acrylic on canvas sample to the 欧洲 sequence, dated 1987, for comparison with related works across periods.
+purpose_en: A Sunday Afternoon (Fons Heijnsbroek, 1987) is added to the Europe sequence for its acrylic on canvas treatment
+  of the faces theme.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件布面丙烯样本，年代著录为1987，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲面孔线索里加入《一个星期日下午》（丰斯·海恩斯布鲁克，1987），作为布面丙烯的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

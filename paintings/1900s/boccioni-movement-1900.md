@@ -56,16 +56,9 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 波丘尼 20 世纪初的石版画。骑手俯身在车把上，身体与车轮被拉成速度的斜线，纸张上留下石版颗粒。
-description_en: 'A rider leans over the handlebars, body and wheel pulled into a diagonal line of speed. What Boccioni painted
-  was not the bicycle, but the matter of "passing": man and machine together become directions.
-
-  Boccioni''s early 20th-century lithograph, entitled Movement, is in the collection of the Cleveland Museum of Art, open
-  under CC0. The rider leans over the handlebars, and the body and the wheel are pulled into a diagonal line of speed, leaving
-  stone particles on the paper.
-
-  Boccioni was a representative figure of Futurism. He published the Futurist Manifesto in 1910, advocating the aesthetics
-  o'
+description_zh: 《运动》（翁贝托·波丘尼，early 1900s）收在技艺主题之下，欧洲，石版画，痕迹题材。它可与同地区及跨年代的痕迹题材作品对照，看同一种题材怎样被不同的石版画处理。
+description_en: Movement (Umberto Boccioni, early 1900s) is a lithograph work from Europe on the traces theme, set with the
+  craft works of the sequence. Begin with the overall layout, then move to local detail and surface.
 evidence:
   claim: 20 世纪初，Movement，翁贝托·波丘尼，克利夫兰艺术博物馆；馆藏开放数据著录。
   basis: 馆藏开放数据（题名、年代、材质、馆藏编号）
@@ -115,10 +108,11 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《运动》（翁贝托·波丘尼，early 1900s）为欧洲序列提供一件石版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Movement (Umberto Boccioni, early 1900s) adds a Lithograph sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
-purpose_en: Adds a Lithograph sample to the 欧洲 sequence, dated early 1900s, for comparison with related works across periods.
+why_here_zh: 选入《运动》，是为了给欧洲序列的痕迹题材补一件石版画（翁贝托·波丘尼，early 1900s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, Movement (Umberto Boccioni, early 1900s) is used as a lithograph sample of the traces
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in painting tradition visible.
+purpose_en: Movement (Umberto Boccioni, early 1900s) is added to the Europe sequence for its lithograph treatment of the traces
+  theme.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -130,10 +124,12 @@ image_bytes: 122992
 image_original_sha256: af8d1984c6c5526f12d055f58abb3754b6a445886d47e2e6da45008a5122270b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件石版画样本，年代著录为early 1900s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《运动》（翁贝托·波丘尼，early 1900s）收入欧洲序列，让石版画在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 一个骑手俯身在车把上，身体和车轮被拉成速度的斜线。波丘尼画的不是自行车，是“经过”这件事：人和机器一起变成方向。

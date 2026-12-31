@@ -56,20 +56,20 @@ image_repo: 19century
 image_original_sha256: 23396b8c8ad037923f5dd331abdccd2be1b9eb14c92849200ab363b3f4b937a8
 image_processing: long-edge-1600-q82
 image_alt_zh: 《1851年6月24日扎营于楚米河支流基萨尼的英军第74团》（托马斯·贝恩斯，1851年6月24日）
-image_alt_en: The 74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851 (Thomas
-  Baines, 24 June 1851)
+image_alt_en: The 74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851 (Thomas Baines, 24
+  June 1851)
 image_credit: 维基共享资源，Public domain；原作：托马斯·贝恩斯；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Thomas Baines; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June
-  1851. Oil on artist's board; 16.5 × 25 cm (excluding frame).jpg；Public domain；数字复制件。
+provenance_note: 维基共享资源文件页：File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil
+  on artist's board; 16.5 × 25 cm (excluding frame).jpg；Public domain；数字复制件。
 description_zh: 贝恩斯以小幅画板油画记录1851年6月24日英军第74团在基萨尼溪畔的营地：白色帐篷、辎重车辆、士兵与马匹散布在起伏的东开普丘陵之间，溪谷与远山以灰绿和土黄铺开。画面尺度不大，却把军营的临时秩序嵌入殖民地边境地形之中。
-description_en: 'A small oil on artist''s board records the 74th Regiment''s camp beside the Quisanie on 24 June
-  1851: white tents, wagons, soldiers and horses are scattered across the rolling eastern Cape hills, with grey-green
-  slopes and ochre earth receding into the distance.'
+description_en: 'A small oil on artist''s board records the 74th Regiment''s camp beside the Quisanie on 24 June 1851: white
+  tents, wagons, soldiers and horses are scattered across the rolling eastern Cape hills, with grey-green slopes and ochre
+  earth receding into the distance.'
 note: '贝恩斯以小幅画板油画记录1851年6月24日英军第74团在基萨尼溪畔的营地：白色帐篷、辎重车辆、士兵与马匹散布在起伏的东开普丘陵之间，溪谷与远山以灰绿和土黄铺开。画面尺度不大，却把军营的临时秩序嵌入殖民地边境地形之中。
 
 
@@ -81,11 +81,10 @@ note: '贝恩斯以小幅画板油画记录1851年6月24日英军第74团在基�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入东开普边境战争的营地风景样本，补足南非绘画对殖民军事日常与地形的记录。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入东开普边境战争的营地风景样本，补足南非绘画对殖民军事日常与地形的记录。
-purpose_en: Adds an encampment view from the eastern Cape frontier wars, documenting colonial military routine and
-  terrain.
+purpose_en: Adds an encampment view from the eastern Cape frontier wars, documenting colonial military routine and terrain.
 why_here_zh: 站内南非19世纪绘画偏海港与风景，缺少直接对应边境冲突的营地场景；此画把战争的后勤空间、临时建筑与东开普地形放在同一画面，可与贝恩斯其他风景及南非历史画形成对照。
-why_here_en: Existing South African works lean toward harbours and scenery rather than frontier-war encampments;
-  this small board painting places military logistics and eastern Cape terrain together.
+why_here_en: Existing South African works lean toward harbours and scenery rather than frontier-war encampments; this small
+  board painting places military logistics and eastern Cape terrain together.
 story_routes:
 - war-disaster-witness
 - landscape-empire-survey
@@ -128,21 +127,20 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://www.straussart.co.za/auctions/lot/268-19-feb-2024/83
-  description: 'A small oil on artist''s board records the 74th Regiment''s camp beside the Quisanie on 24 June
-    1851: white tents, wagons, soldiers and horses are scattered across the rolling eastern Cape hills, with grey-green
-    slopes and ochre earth receding into the distance.'
+  description: 'A small oil on artist''s board records the 74th Regiment''s camp beside the Quisanie on 24 June 1851: white
+    tents, wagons, soldiers and horses are scattered across the rolling eastern Cape hills, with grey-green slopes and ochre
+    earth receding into the distance.'
   date_original: 24 June 1851
-  source_ref: File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil on
-    artist's board; 16.5 × 25 cm (excluding frame).jpg
-  file_or_record: File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil
-    on artist's board; 16.5 × 25 cm (excluding frame).jpg
+  source_ref: File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil on artist's
+    board; 16.5 × 25 cm (excluding frame).jpg
+  file_or_record: File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil on artist's
+    board; 16.5 × 25 cm (excluding frame).jpg
 evidence:
-  claim: 'The 74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851 (24 June 1851),
-    Thomas Baines; Private collection (2024 auction record, see source page); source: Wikimedia Commons file page
-    and license metadata.'
+  claim: 'The 74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851 (24 June 1851), Thomas
+    Baines; Private collection (2024 auction record, see source page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil on
-    artist's board; 16.5 × 25 cm (excluding frame).jpg
+  catalog_id: File:74th Regiment Encamped on the Quisanie, a Tributary of the Chumie River, 24 June 1851. Oil on artist's
+    board; 16.5 × 25 cm (excluding frame).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:74th_Regiment_Encamped_on_the_Quisanie,_a_Tributary_of_the_Chumie_River,_24_June_1851._Oil_on_artist%27s_board;_16.5_%C3%97_25_cm_(excluding_frame).jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -156,6 +154,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1851 一致。
 ---
 
 ## 中文

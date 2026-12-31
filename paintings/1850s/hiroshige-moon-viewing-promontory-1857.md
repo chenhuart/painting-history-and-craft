@@ -56,14 +56,10 @@ image_credit_en: Cleveland Museum of Art, CC0
 year_basis: object
 attribution_status: confirmed
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 广重 1857 年的彩色木版画，33.9 × 22.8 厘米，克利夫兰艺术博物馆藏。画面是一间空茶屋：绿色榻榻米上散着烟盒、茶碗和红布，纸灯立在中央；窗外是海湾、帆船与初升的月亮，左边墙上有一个人影。
-description_en: 'The person is not in the picture, but the shadow is. Hiroshige painted "Waiting for the Moon" as an empty
-  room: everything is laid out and the moon has just risen.
-
-  A color woodblock print from 1857: "Moon Viewing Platform". The source station records: The picture is of an empty teahouse
-  - cigarette boxes, tea bowls and red cloth are scattered on the green tatami, and a paper lamp stands in the center; outside
-  the window are the bay, the sailboat and the rising moon, and there is a figure on the left wall. The record is signed by
-  Utagawa Hiroshige (1797–1858) - an ukiyo-e painter of the late Ed'
+description_zh: 《月见台》（歌川广重，1857）是一件亚洲版画（彩色木刻）作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Moon-Viewing Promontory, made by Utagawa Hiroshige in 1857, is from Asia, in colour woodcut, on the landscape
+  theme. It sits within the cosmos and the Asia sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
 evidence:
   claim: 1857，The Moon-Viewing Promontory，歌川广重，克利夫兰艺术博物馆；馆藏开放数据核对。
   basis: 馆藏开放数据（题名、年代、材质、尺寸）
@@ -111,10 +107,11 @@ related:
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--0b091a
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--1dc3d1
 - curated-xrg-1000-bamberg-apocalypse-msc-bibl-140--3cce7b
-why_here_zh: 《月见台》（歌川广重，1857）为亚洲序列提供一件版画（彩色木刻）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: The Moon-Viewing Promontory (Utagawa Hiroshige, 1857) adds a Color woodblock print sample to the 亚洲 sequence
-  for comparison across periods, media and visual conventions.
-purpose_en: Adds a Color woodblock print sample to the 亚洲 sequence, dated 1857, for comparison with related works across periods.
+why_here_zh: 亚洲序列用《月见台》（歌川广重，1857）来代表版画（彩色木刻）在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: The Moon-Viewing Promontory was chosen to give the Asia sequence a colour woodcut work on the landscape theme
+  (Utagawa Hiroshige, 1857); it reads well against entries from the same region and from other periods.
+purpose_en: Adds a colour woodcut work to the Asia sequence — The Moon-Viewing Promontory (Utagawa Hiroshige, 1857) — for
+  comparison with related entries.
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
@@ -126,10 +123,12 @@ image_bytes: 148002
 image_original_sha256: 9330ce9c099a78d892c638ddc0dcf3194f94805c01b77d271b04feeacadd0042
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件版画（彩色木刻）样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 《月见台》（歌川广重，1857）收入亚洲序列，让版画（彩色木刻）在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 人不在画面里，影子在。广重把“等月亮”画成一间空房间：东西都摆好了，月亮刚升起来。

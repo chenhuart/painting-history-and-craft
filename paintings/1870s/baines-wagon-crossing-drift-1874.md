@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Thomas Baines - Wagon Crossing a Drift - Natal - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 托马斯·贝恩斯《纳塔尔：涉水过河的牛车》：一队牛牵引的篷车正在纳塔尔河的浅滩中涉水，赶车人站在水中引导牲畜，河岸两侧树木与灌木郁郁葱葱；画面记录19世纪南部非洲内陆运输的日常场景。
-description_en: 'Thomas Baines''s 1874 view shows an ox-wagon crossing a drift in Natal, the driver standing in
-  the water to guide the span amid dense riverbank vegetation: a record of nineteenth-century Southern African overland
-  transport.'
+description_en: 'Thomas Baines''s 1874 view shows an ox-wagon crossing a drift in Natal, the driver standing in the water
+  to guide the span amid dense riverbank vegetation: a record of nineteenth-century Southern African overland transport.'
 note: '托马斯·贝恩斯《纳塔尔：涉水过河的牛车》：一队牛牵引的篷车正在纳塔尔河的浅滩中涉水，赶车人站在水中引导牲畜，河岸两侧树木与灌木郁郁葱葱；画面记录19世纪南部非洲内陆运输的日常场景。
 
 
@@ -79,11 +78,11 @@ note: '托马斯·贝恩斯《纳塔尔：涉水过河的牛车》：一队牛�
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入南部非洲19世纪内陆运输与河流风景的油画样本，补强殖民开拓与交通基础设施线索。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
 purpose_zh: 补入南部非洲19世纪内陆运输与河流风景的油画样本，补强殖民开拓与交通基础设施线索。
-purpose_en: Adds an oil record of Southern African overland transport and river landscape, strengthening colonial
-  expansion and infrastructure threads.
+purpose_en: Adds an oil record of Southern African overland transport and river landscape, strengthening colonial expansion
+  and infrastructure threads.
 why_here_zh: 此前撒哈拉以南非洲绘画以埃塞俄比亚圣像和少量开普敦风景为主，缺少内陆牛车与河流运输样本；贝恩斯这件1874年纳塔尔作品把牛车、渡口与植被带到画面中心，补上非洲内陆日常交通与殖民生态的视觉证据。
-why_here_en: Sub-Saharan African painting previously had Ethiopian icons and a few Cape views but no inland ox-wagon
-  scene; Baines adds transport, river crossing and vegetation to the region's colonial ecology.
+why_here_en: Sub-Saharan African painting previously had Ethiopian icons and a few Cape views but no inland ox-wagon scene;
+  Baines adds transport, river crossing and vegetation to the region's colonial ecology.
 story_routes:
 - orientalism-countergaze
 - pilgrimage-trade-colonization
@@ -127,15 +126,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: WgFInJ8NfhMeQw at Google Cultural Institute  maximum zoom level
-  description: 'Thomas Baines''s 1874 view shows an ox-wagon crossing a drift in Natal, the driver standing in the
-    water to guide the span amid dense riverbank vegetation: a record of nineteenth-century Southern African overland
-    transport.'
+  description: 'Thomas Baines''s 1874 view shows an ox-wagon crossing a drift in Natal, the driver standing in the water to
+    guide the span amid dense riverbank vegetation: a record of nineteenth-century Southern African overland transport.'
   date_original: '1874'
   source_ref: File:Thomas Baines - Wagon Crossing a Drift - Natal - Google Art Project.jpg
   file_or_record: File:Thomas Baines - Wagon Crossing a Drift - Natal - Google Art Project.jpg
 evidence:
-  claim: 'Wagon Crossing a Drift – Natal (1874), Thomas Baines; Public collection (see source page); source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'Wagon Crossing a Drift – Natal (1874), Thomas Baines; Public collection (see source page); source: Wikimedia Commons
+    file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Thomas Baines - Wagon Crossing a Drift - Natal - Google Art Project.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Baines_-_Wagon_Crossing_a_Drift_-_Natal_-_Google_Art_Project.jpg
@@ -151,6 +149,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1874date QS:P571,+1874-00-00T00:00:00Z/9），记录年份 1874 疑取自该日期；创作年代待核。
 ---
 
 ## 中文

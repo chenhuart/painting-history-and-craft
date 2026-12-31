@@ -64,14 +64,10 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-description_zh: 庞贝宅邸壁画《特伦提乌斯·尼奥夫妇像》，约 50—79 年，那不勒斯国家考古博物馆藏。
-description_en: 'This fresco was painted on the wall of a baker''s house in Pompeii and was painted around AD 50-79. In the
-  picture, the man is wearing a white toga and holding a scroll; the woman is holding a pen in one hand and a wax tablet in
-  the other. The two look directly at the viewer, with confident and calm expressions.
-
-  In ancient Rome, portraits were often used to express status and upbringing. The woman holding a writing instrument and
-  the man holding a scroll emphasizes the couple''s literacy and civic status, but does not necessarily indicate their occupations.
-  Pompeii''s muralists used soft light an'
+description_zh: 《特伦提乌斯·尼奥夫妇像》（庞贝无名画师（摄影：Jebulon），约 50—79）以湿壁画完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Portrait of Terentius Neo and His Wife (Anonymous Pompeian painter (photo: Jebulon), 约 50—79) comes from
+  Europe and is made in fresco. It belongs to the faces theme under the human world; read with other entries for differences
+  in composition, light and material.'
 note: '这幅壁画绘在庞贝城一户面包师宅邸的墙上，约作于公元 50 至 79 年。画面中，男子身穿白色托加袍，手持卷轴；女子一手持笔、一手托着蜡板，两人目光直视观者，神情自信而平静。
 
 
@@ -100,18 +96,22 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-why_here_zh: 《特伦提乌斯·尼奥夫妇像》（庞贝无名画师（摄影：Jebulon），约 50—79）为欧洲序列提供一件湿壁画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Portrait of Terentius Neo and His Wife (Anonymous Pompeian painter (photo: , 约 50—79) adds a Fresco sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.'
-purpose_en: Adds a Fresco sample to the 欧洲 sequence, dated 约 50—79, for comparison with related works across periods.
+why_here_zh: 给欧洲序列添上《特伦提乌斯·尼奥夫妇像》（庞贝无名画师（摄影：Jebulon），约 50—79），理由与湿壁画和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Placed in the Europe sequence, Portrait of Terentius Neo and His Wife (Anonymous Pompeian painter (photo: Jebulon),
+  约 50—79) adds a fresco sample and a reference point for the faces theme; read with works from the same region and beyond,
+  the thread becomes fuller.'
+purpose_en: 'Within the Europe sequence, Portrait of Terentius Neo and His Wife (Anonymous Pompeian painter (photo: Jebulon),
+  约 50—79) provides a fresco point of comparison on the faces theme.'
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为约 50—79，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件湿壁画：《特伦提乌斯·尼奥夫妇像》（庞贝无名画师（摄影：Jebulon），约 50—79），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ## 中文

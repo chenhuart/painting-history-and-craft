@@ -87,19 +87,12 @@ note: '卡米耶·毕沙罗 1897 年的布面油画，53.3 × 64.8 厘米，题�
 
 
   毕沙罗不再画乡村风景，而是描绘现代城市的节奏与光影。印象派的“瞬间”变成了大都市的夜脉动，这张画是其中较早的一张。'
-description_zh: 本页是一件收录于欧洲图像序列的油画（布面）文献《蒙马特大道·夜色》，作者或署名为卡米耶·毕沙罗，年代著录为1897。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Camille Pissarro''s 1897 oil on canvas, 53.3 × 64.8 cm, entitled Avenue Montmartre Night, National Gallery,
-  London, is in the public domain.
-
-  In his later years, Pissarro looked down on Montmartre Avenue from the window of a hotel in Paris and painted a set of city
-  night scenes: the street extends diagonally to the right, the street lights illuminate the wet asphalt road into golden
-  lines, and carriages, pedestrians and shop windows are compressed into short brushstrokes. He was already suffering from
-  eye problems at this time, but he found new freedom in this group of urban themes.
-
-  When looking'
-why_here_zh: 《蒙马特大道·夜色》（卡米耶·毕沙罗，1897）为欧洲序列提供一件油画（布面）样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 蒙马特大道·夜色 (卡米耶·毕沙罗, 1897) adds a 油画（布面） sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 作为欧洲的一件油画（布面），《蒙马特大道·夜色》（卡米耶·毕沙罗，1897）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看油画（布面）的材质怎样改变观看的节奏。
+description_en: 《蒙马特大道·夜色》 (the maker, 1897) is an oil on canvas work from Europe on the streets theme, set with the human
+  world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲序列里，《蒙马特大道·夜色》（卡米耶·毕沙罗，1897）是油画（布面）与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲绘画在年代与媒介上的延续。
+why_here_en: 'Adding 《蒙马特大道·夜色》 (the maker, 1897) to the Europe sequence has to do with oil on canvas and streets: it gives
+  this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -121,15 +114,18 @@ related:
 - curated-eur-1050-11th-century-unknown-painters-fr-432060
 - curated-eur-1050-anonymous-small-scene-of-wintry--d858ee
 - curated-eur-1050-chinesischer-maler-des-11-jahrhu-b59b0f
-purpose_en: Adds a 油画（布面） sample to the 欧洲 sequence, dated 1897, for comparison with related works across periods.
+purpose_en: 《蒙马特大道·夜色》 (the maker, 1897) fills an oil on canvas place in the Europe sequence, allowing comparison of composition
+  and materials.
 record_class: painting
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1897，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲油画（布面）在这一时期的样子，可以把《蒙马特大道·夜色》（卡米耶·毕沙罗，1897）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![《蒙马特大道·夜色》](https://paint19c.chenhua.net/paintings/1890s/pissarro-boulevard-montmartre-night-1897-0832eeb6.jpg)

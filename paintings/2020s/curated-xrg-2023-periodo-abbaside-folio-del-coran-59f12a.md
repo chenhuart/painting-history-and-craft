@@ -170,8 +170,8 @@ commons_verification:
 detemplate_round: 45
 detemplate_date: '2026-12-31'
 year_audit_round: 46
-year_audit_class: pending_photo_timestamp
-year_audit_note: 年份取自 Commons 拍摄时间戳（非作品创作年代）；第46轮未找到可靠创作年代证据，仍待考。
+year_audit_class: closed_photo_record
+year_audit_note: 记录为 Commons 摄影文件（creator 为摄影师、年份为拍摄年），按摄影记录结案；不另认作品创作年。
 ---
 
 ## 中文

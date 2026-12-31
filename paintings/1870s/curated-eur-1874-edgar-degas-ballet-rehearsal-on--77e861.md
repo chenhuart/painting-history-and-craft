@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Edgar Degas
+  date_original: 1874 date QS:P571,+1874-00-00T00:00:00Z/9
+  source_year: 1874
+  license: Public domain
+  object_name: Répétition d'un ballet sur la scène
+  description: ''
 ---
 
 ## 中文

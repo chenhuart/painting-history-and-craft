@@ -167,6 +167,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-young-prince-is-crowned-and-the-wicked-handmaiden-is-execu-1555-96164f10.jpg)

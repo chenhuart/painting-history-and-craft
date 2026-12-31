@@ -147,8 +147,15 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown 佚名 After Zhao Mengfu 倣趙孟頫 (1254–1322)
+  date_original: The album is dated to the 14th century (?). This specific album leaf (depicted in the image file) is a later
+    replacement
+  source_year: null
+  license: CC0
+  object_name: Nine Songs 九歌圖
+  description: 'The Metropolitan Museum of Art states: The Nine Songs are lyrical, shamanistic incantations dedicated to nine
+    classes of deities worshipped by the Chu people of south China during the first millennium B.C. The original text consists
+    of elev'
 ---
 
 ## 中文

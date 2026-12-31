@@ -152,8 +152,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author Unknown author Born in Unknown artist Unknown artist . Died in unknown.
+  date_original: between 161 and 192 AD date QS:P571,+150-00-00T00:00:00Z/7,P1319,+0161-00-00T00:00:00Z/9,P1326,+0192-00-00T00:00:00Z/9
+  source_year: 1319
+  license: Public domain
+  object_name: 'Mummy Portrait: Woman with Necklace title QS:P1476,en:"Mummy Portrait: Woman with Necklace" label QS:Len,"Mummy
+    Portrait: Woman with Necklace"'
+  description: ''
 ---
 
 ## 中文

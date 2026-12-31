@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: cleveland
 classification: 现实主义核心作品（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1929.465/1929.465_web.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/courbet-cliff-etretat-1872-8e09913a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1929.465/1929.465_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated after 1872
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1073
+image_height: 893
+image_bytes: 155858
+image_original_sha256: 7e7c7a486e4d8c9541771e3b7941033f5111c5351c667e497ffaace1ba69a0ae
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为after 1872，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 悬崖是硬的，海是软的。库尔贝用刮刀把白垩岩堆起来，让石头有重量；海水只几笔，却一直在动。

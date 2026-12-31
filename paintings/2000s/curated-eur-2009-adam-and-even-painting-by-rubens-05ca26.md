@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: JERRYE AND ROY KLOTZ MD
+  date_original: '2009-01-15 15:13:17'
+  source_year: 2009
+  license: CC BY-SA 3.0
+  object_name: ADAM AND EVEN PAINTING BY RUBENS - ANTWERP - BELGIUM
+  description: THIS IS PROBABLY THE MOST FAMOUS OF RUBENS' PAINTING IN HIS HOUSE IN ANTWERP. PAINTED CIRCA 1600
 ---
 
 ## 中文

@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Ibex73
+  date_original: '2020-02-21 18:18:24'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Madame Vigée Le Brun et sa fille, 1786, Elisabeth Louise Vigée Le Brun (2)
+  description: Madame Vigée Le Brun et sa fille (détail), 1786, Elisabeth Louise Vigée Le Brun , musée du Louvre, Paris, huile
+    sur toile, don de Mme Tripier le Franc suivant le voeu de sa tante Mme Vigée Le Brun, 1843, INV 3069
 ---
 
 ## 中文

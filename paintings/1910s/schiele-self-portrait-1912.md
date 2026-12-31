@@ -127,6 +127,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《与中国灯笼花自画像》](https://paint20c.chenhua.net/paintings/1910s/schiele-self-portrait-1912-20fc522b.jpg)

@@ -122,6 +122,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（壁画转布面）样本，年代著录为1819–1823，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《农神吞噬其子》](https://paint19c.chenhua.net/paintings/1820s/goya-saturn-1820-3e796e54.jpg)

@@ -148,6 +148,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1550，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![拉撒路和财主，油画，c. 1550](https://pre19century.chenhua.net/paintings/1540s/lazarus-and-the-rich-man-1545-b7cb997d.jpg)

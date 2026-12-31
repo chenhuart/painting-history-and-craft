@@ -132,6 +132,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1511–1512，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《创造亚当》](https://pre19century.chenhua.net/paintings/1510s/michelangelo-creation-of-adam-1511-52d393f2.jpg)

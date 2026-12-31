@@ -122,6 +122,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为约1818，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《雾海上的漫游者》](https://paint19c.chenhua.net/paintings/1810s/friedrich-wanderer-1818-07b2a4d8.jpg)
@@ -134,6 +137,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-An oil painting on canvas circa 1818: "Wanderer on the Sea of ​​Fog" - a man in black stands with his back to the viewer, standing on the top of a rugged rock, overlooking the sea of ​​clouds flowing over the mountains. Recorded signed by Caspar David Friedrich - the founder of German Romantic landscape painting - now in the Hamburg Kunsthalle, Hamburg. The painting is 94.8 × 74.8 cm. It is in the public domain.
+An oil painting on canvas circa 1818: "Wanderer on the Sea of Fog" - a man in black stands with his back to the viewer, standing on the top of a rugged rock, overlooking the sea of clouds flowing over the mountains. Recorded signed by Caspar David Friedrich - the founder of German Romantic landscape painting - now in the Hamburg Kunsthalle, Hamburg. The painting is 94.8 × 74.8 cm. It is in the public domain.
 Deeply influenced by Lutheran piety and Enlightenment natural philosophy, Friedrich painted landscapes as "inner mirrors": mountains, fog, and light are all spiritual signposts. The figure with his back to the viewer is a viewing device invented by him - the person in the painting looks for you, and you look for him, so the viewer stands inside the painting. This painting was created around the time when the Romanticism movement was emerging in Germany. It is often associated with themes such as "infinity" and "reverence for nature". It is the most copied painting in the German-speaking world.
 When looking at this painting, first walk through the layers: the rocks in the close-up, the trees and fog in the mid-ground, and the mountain tops in the distance. There are only clouds between the three levels. Then think about the figure in the back - where he is standing is exactly where you are standing at the moment.

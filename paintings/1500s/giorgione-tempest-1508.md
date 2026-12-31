@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 盛期文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Giorgione%2C_The_tempest.jpg/1280px-Giorgione%2C_The_tempest.jpg
+image: https://pre19century.chenhua.net/paintings/1500s/giorgione-tempest-1508-6c8fa21c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fa/Giorgione%2C_The_tempest.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -117,6 +117,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 约1508, f
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 1431
+image_bytes: 601145
+image_original_sha256: 7a1abf1b85cd687234f102fb813cf6c23e9bd138e39fb80e6bfd49489c696221
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1508，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 风景第一次不看人脸色：天要下雨，城在远处，两个人各做各的事。乔尔乔内把“天气”变成了画的主角。

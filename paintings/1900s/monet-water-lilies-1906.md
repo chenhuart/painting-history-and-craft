@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/1280px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/monet-water-lilies-1906-b2e77bb5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1906, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 1230
+image_bytes: 666698
+image_original_sha256: 466944d016b5ddb7c9573edb766d38ec14f97884eff8d151a29506d87a3ba4b7
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 没有岸，也没有地平线。看久了，水和天会调换位置：你以为自己在看池塘，其实是蹲在水面下方往上看。

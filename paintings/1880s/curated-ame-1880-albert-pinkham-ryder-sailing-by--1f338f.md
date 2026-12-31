@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Albert Pinkham Ryder
+  date_original: Unknown date
+  source_year: null
+  license: Public domain
+  object_name: Sailing by Moonlight title QS:P1476,en:"Sailing by Moonlight" label QS:Len,"Sailing by Moonlight"
+  description: ''
 ---
 
 ## 中文

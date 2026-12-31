@@ -147,8 +147,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Osman Hamdi Bey
+  date_original: '1902'
+  source_year: 1902
+  license: Public domain
+  object_name: 'German: Islamischer Theologe mit Koran Islamic theologian with Koran title QS:P1476,de:"Islamischer Theologe
+    mit Koran " label QS:Lde,"Islamischer Theologe mit '
+  description: ''
 ---
 
 ## 中文

@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Gobierno CDMX
+  date_original: 2017-07-05 02:20
+  source_year: 2017
+  license: CC0
+  object_name: José María Velasco en el MUNAL DSC0280 (2) (35357413930)
+  description: Obra de José María Velasco en el Museo Nacional de Arte de la Ciudad de México
 ---
 
 ## 中文

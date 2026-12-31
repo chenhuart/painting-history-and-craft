@@ -164,6 +164,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/monk-preaching-to-a-disciple-with-a-lay-audience-folio-2-recto-1270-1d73421f.jpg)

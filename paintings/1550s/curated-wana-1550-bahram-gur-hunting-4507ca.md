@@ -148,8 +148,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: 16 th century date QS:P571,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Bahram Gur hunting
+  description: This painting represents an episode drawn from Nizami's "Haft Paykar" (The Seven Thrones), the fourth book
+    of his "Khamsah" (Quintet). The great Sasanian king Bahram Gur (r. 430-38), famous for his hunting powers and thus nicknamed
+    "wild as
 ---
 
 ## 中文

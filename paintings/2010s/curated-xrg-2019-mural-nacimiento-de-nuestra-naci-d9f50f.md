@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Luis Alvaz
+  date_original: '2019-11-01 16:14:25'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Mural Nacimiento de nuestra nacionalidad de Rufino Tamayo en el Palacio de Bellas Artes
+  description: Mural Nacimiento de nuestra nacionalidad de Rufino Tamayo en el Palacio de Bellas Artes
 ---
 
 ## 中文

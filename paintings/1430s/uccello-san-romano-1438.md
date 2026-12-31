@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 早期文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Battle_of_San_Romano%2C_by_Paolo_Uccello_%28Uffizi_Gallery%2C_Florence%29.jpg/1280px-Battle_of_San_Romano%2C_by_Paolo_Uccello_%28Uffizi_Gallery%2C_Florence%29.jpg
+image: https://pre19century.chenhua.net/paintings/1430s/uccello-san-romano-1438-68e22e75.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/42/Battle_of_San_Romano%2C_by_Paolo_Uccello_%28Uffizi_Gallery%2C_Florence%29.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -118,6 +118,18 @@ purpose_en: Adds a Tempera on panel sample to the 欧洲 sequence, dated 约1438
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 725
+image_bytes: 290142
+image_original_sha256: 059823667c720ccecd9008155807ad75b755b909a5eb8736cf005cae64e1cc5c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件蛋彩（木板）样本，年代著录为约1438，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 打仗的人像棋子，长矛像透视线。乌切洛爱几何胜过爱战争：他要画的是空间，不是胜负。

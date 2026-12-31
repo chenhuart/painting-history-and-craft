@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 盛期文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg/1280px-Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+image: https://pre19century.chenhua.net/paintings/1530s/titian-venus-urbino-1538-249d99a6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1538, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 900
+image_bytes: 308338
+image_original_sha256: 94ce6a53542618df1284fdf83d3c0de5bfe76c32bd2b3b889e3ba75bc5c3cb5e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1538，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 她看着你，狗睡着，女仆在找衣服。提香把神话里的维纳斯放进了卧室：裸体不再遥远，而是就在你面前，带着一只狗和一个家务的下午。

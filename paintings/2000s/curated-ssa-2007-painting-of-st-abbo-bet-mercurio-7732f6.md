@@ -153,8 +153,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: 'A. Davey from Where I Live Now: Pacific Northwest'
+  date_original: 2007-11-02 10:28
+  source_year: 2007
+  license: CC BY 2.0
+  object_name: Painting of St. Abbo, Bet Mercurios, Lalibela, Ethiopia (3308088226)
+  description: This painting of St. Abbo hangs directly above the one shown in the preceding photographs. The painting has
+    all the necessary elements, right down to the lions, leopards, and fluttering little bird, but it seems more austere than
+    the exampl
 ---
 
 ## 中文

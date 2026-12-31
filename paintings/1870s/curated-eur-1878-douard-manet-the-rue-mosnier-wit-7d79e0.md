@@ -146,8 +146,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Édouard Manet
+  date_original: 1878 date QS:P571,+1878-00-00T00:00:00Z/9
+  source_year: 1878
+  license: Public domain
+  object_name: The Rue Mosnier with Flags
+  description: To commemorate the recent Exposition Universelle, itself a celebration of luxury and prosperity, the French
+    government declared June 30, 1878, a national holiday. The holiday, called the Fête de la Paix (Celebration of Peace),
+    also marked F
 ---
 
 ## 中文

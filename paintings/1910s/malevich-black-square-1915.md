@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg/1280px-Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/malevich-black-square-1915-f859b88d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Oil on linen canvas sample to the 欧洲 sequence, dated 1915
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1594
+image_bytes: 422109
+image_original_sha256: f859b88d988c89a74e98456e231affe498ae6938e34500ab600fd16fcfaf58ce
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一块黑，四个边，什么都没有。马列维奇把它挂在墙角，像一张圣像；他要的不是“画得像”，是“把世界减到零”。

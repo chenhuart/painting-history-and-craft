@@ -158,6 +158,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1530s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![基督受洗，木板油画，1530s](https://pre19century.chenhua.net/paintings/1530s/the-baptism-of-christ-1530-de4a3911.jpg)

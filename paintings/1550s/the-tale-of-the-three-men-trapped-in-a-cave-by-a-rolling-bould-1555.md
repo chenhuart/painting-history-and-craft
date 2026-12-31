@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![鹦鹉记（Tuti-nama）：第三十二夜，三个人被滚落的巨石困在洞穴中的故事，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-tale-of-the-three-men-trapped-in-a-cave-by-a-rolling-bould-1555-a29e9a39.jpg)

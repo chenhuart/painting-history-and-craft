@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg/1280px-Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/monet-rouen-cathedral-1894-3a126ca8.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1894, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1048
+image_height: 1600
+image_bytes: 624941
+image_original_sha256: bd18fa7989da1df406b067850313881443d38d64119e75a260738bf3c6366ecd
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1894，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 石头的凹槽不是画出来的，是堆出来的。莫奈在同一位置支起十几张画布，等光换一种颜色就换一张；教堂在这里不是建筑，是一天的天气。

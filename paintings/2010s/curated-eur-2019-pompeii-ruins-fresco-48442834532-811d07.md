@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Gary Todd from Xinzheng, China
+  date_original: 2019-08-02 18:26
+  source_year: 2019
+  license: Public domain
+  object_name: Pompeii Ruins Fresco (48442834532)
+  description: Ancient Roman fresco in Room 15 of the House of Menander (Pompeii).
 ---
 
 ## 中文

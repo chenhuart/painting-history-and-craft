@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: 'Photo: Andreas Praefcke'
+  date_original: '2010-12-24 13:20:11'
+  source_year: 2010
+  license: Public domain
+  object_name: Mumienporträt KHM X 301
+  description: ''
 ---
 
 ## 中文

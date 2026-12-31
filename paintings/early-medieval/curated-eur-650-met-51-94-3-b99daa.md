@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: ca. 6th–7th century
+  source_year: null
+  license: CC0
+  object_name: MET 51 94 3
+  description: China, Xinjiang Uyghur Autonomous Region; Wall painting; Paintings
 ---
 
 ## 中文

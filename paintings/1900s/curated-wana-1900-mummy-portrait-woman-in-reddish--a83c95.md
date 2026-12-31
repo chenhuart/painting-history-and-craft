@@ -154,8 +154,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Allan Gluck
+  date_original: 98-117 CE
+  source_year: null
+  license: CC BY-SA 4.0
+  object_name: Mummy portrait woman in reddish purple garment Trajan period hairstyle wood Manchester Museum 98-117 CE AN
+    2264
+  description: Mummy portrait woman in reddish purple garment Trajan period hairstyle wood Manchester Museum 98-117 CE AN
+    2264
 ---
 
 ## 中文

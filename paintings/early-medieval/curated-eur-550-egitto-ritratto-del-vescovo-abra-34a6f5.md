@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Sailko
+  date_original: '2018-02-04 10:40:27'
+  source_year: 2018
+  license: CC BY 3.0
+  object_name: Egitto, ritratto del vescovo abraham di hermonthis, 590-600 dc ca
+  description: painting
 ---
 
 ## 中文

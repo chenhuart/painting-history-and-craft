@@ -129,6 +129,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件版画（手工上色木刻）样本，年代著录为1896，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 1896，挪威 奥斯陆。爱德华·蒙克的版画，今藏克利夫兰艺术博物馆。这是一件版画作品，线条与印痕记录了图像被复制的路径。

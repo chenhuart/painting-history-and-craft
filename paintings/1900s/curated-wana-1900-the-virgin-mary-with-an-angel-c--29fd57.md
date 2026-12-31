@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown
+  date_original: c. mid 17th-century
+  source_year: null
+  license: Public domain
+  object_name: The Virgin Mary with an Angel - c. mid 17th-century
+  description: The Virgin Mary with an Angel
 ---
 
 ## 中文

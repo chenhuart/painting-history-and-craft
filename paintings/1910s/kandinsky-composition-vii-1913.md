@@ -126,6 +126,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《构成第七号》](https://paint20c.chenhua.net/paintings/1910s/kandinsky-composition-vii-1913-c7fb3345.jpg)

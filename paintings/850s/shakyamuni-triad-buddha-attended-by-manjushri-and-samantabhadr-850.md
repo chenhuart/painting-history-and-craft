@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀，绢本设色，c. 900](https://pre19century.chenhua.net/paintings/850s/shakyamuni-triad-buddha-attended-by-manjushri-and-samantabhadr-850-c679b41e.jpg)

@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: met
 classification: 后印象主义核心作品（馆藏开放数据）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Card_Players_MET_DP231550.jpg/1280px-The_Card_Players_MET_DP231550.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/cezanne-card-players-1892-b96140dd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/08/The_Card_Players_MET_DP231550.jpg
 image_credit: 大都会艺术博物馆，CC0
 image_credit_en: The Metropolitan Museum of Art, CC0
@@ -121,6 +121,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1890–92,
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 1019
+image_bytes: 338746
+image_original_sha256: e23ce409e32ad8ebc6ee90eb0439d080d845cf883c7a0f74e96ad5d181f413e3
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1890–92，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 四个人不说话，牌也不重要。塞尚把背、肩、手臂量成几何，把一局牌画成一座安静的建筑。

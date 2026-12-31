@@ -154,6 +154,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275–1300，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-parshvanatha-charitra-life-and-stories-of-lord--1270-dbfcfff4.jpg)

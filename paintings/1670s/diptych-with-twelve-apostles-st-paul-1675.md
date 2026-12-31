@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为撒哈拉以南非洲图像序列补充一件蛋彩样本，年代著录为c. 1700，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![十二使徒与圣保罗双联画，蛋彩，c. 1700](https://pre19century.chenhua.net/paintings/1670s/diptych-with-twelve-apostles-st-paul-1675-953ab467.jpg)

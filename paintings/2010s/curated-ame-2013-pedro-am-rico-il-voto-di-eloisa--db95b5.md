@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Sailko
+  date_original: '2013-11-12 14:59:12'
+  source_year: 2013
+  license: Public domain
+  object_name: Pedro amèrico, il voto di eloisa, 1880, 01
+  description: Museu Nacional de Belas Artes, Rio
 ---
 
 ## 中文

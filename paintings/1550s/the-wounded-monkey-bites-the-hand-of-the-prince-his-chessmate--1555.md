@@ -167,6 +167,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-wounded-monkey-bites-the-hand-of-the-prince-his-chessmate--1555-c29c2cc5.jpg)

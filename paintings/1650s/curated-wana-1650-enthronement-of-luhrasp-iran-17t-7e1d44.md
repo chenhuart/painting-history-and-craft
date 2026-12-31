@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: San Diego Museum of Art
+  date_original: 17 th century date QS:P,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: Public domain
+  object_name: Enthronement of Luhrasp, Iran, 17th century
+  description: 'Enthronement of Luhrasp, Iran, 17th century Type: Manuscript Painting Medium and Support: Opaque watercolor
+    and gold on paper Credit Line: Museum purchase with funds provided by the Asian Arts Council and the Elsie S. Kimberly
+    Bequest Acces'
 ---
 
 ## 中文

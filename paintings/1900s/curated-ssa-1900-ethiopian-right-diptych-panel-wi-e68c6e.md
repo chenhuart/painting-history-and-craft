@@ -154,8 +154,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous ( Ethiopia ) Unknown author
+  date_original: late 17th-early 18th century (Early Gondarine)
+  source_year: null
+  license: Public domain
+  object_name: Right Diptych Panel with Virgin and Child Flanked by Archangels
+  description: The paired holes along the outer edge of the right panel indicate that this painting was originally a triptych,
+    now missing its right panel. What is seen here as a right wing is standard iconography for central panels, combining a
+    Virgin an
 ---
 
 ## 中文

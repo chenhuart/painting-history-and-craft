@@ -145,8 +145,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Diego Velázquez
+  date_original: between 1656 and 1657 date QS:P571,+1656-00-00T00:00:00Z/8,P1319,+1656-00-00T00:00:00Z/9,P1326,+1657-00-00T00:00:00Z/9
+  source_year: 1656
+  license: Public domain
+  object_name: 'Spanish: Las Meninas The Maids of Honour title QS:P1476,es:"Las Meninas" label QS:Les,"Las Meninas" label
+    QS:Lsk,"Dvorné dámy" label QS:Lcs,"Dvorní dámy" label '
+  description: ''
 ---
 
 ## 中文

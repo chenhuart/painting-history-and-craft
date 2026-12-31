@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Aviyud613
+  date_original: '2024-09-18'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Avi ten Sefirot
+  description: Sefirot
 ---
 
 ## 中文

@@ -171,6 +171,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纸本设色样本，年代著录为c. 1602–3; borders added c. 1700s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![阿克巴大帝监督在马尔瓦捕捉野生大象（1564年），出自阿布·法兹尔（印度，1551–1602年）的阿克巴大帝纪事（阿克巴大帝之书）第90幅画，纸本设色，c. 1602–3; borders added c. 1700s](https://pre19century.chenhua.net/paintings/1590s/akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596-47f27edc.jpg)

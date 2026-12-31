@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: met
 classification: 现实主义核心作品（馆藏开放数据）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Third-Class_Carriage_MET_DT2142.jpg/1280px-The_Third-Class_Carriage_MET_DT2142.jpg
+image: https://paint19c.chenhua.net/paintings/1860s/daumier-third-class-carriage-1864-57363ef9.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Third-Class_Carriage_MET_DT2142.jpg
 image_credit: 大都会艺术博物馆，CC0
 image_credit_en: The Metropolitan Museum of Art, CC0
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated c. 1862–
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 926
+image_bytes: 325575
+image_original_sha256: e9607f3fa2ae7490ae0dea79e621835df24f613ac9933f8f279c39eb201fb4c1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1862–64，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 三等车厢里没有故事，只有姿势：哺乳的手臂、提篮的手、垂下的头。杜米埃把穷人画成一片安静的山。

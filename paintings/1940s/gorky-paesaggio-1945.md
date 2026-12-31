@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 战后补画（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/5/56/Arshile_Gorky_Paesaggio_1945.jpg
+image: https://paint20c.chenhua.net/paintings/1940s/gorky-paesaggio-1945-f1656e41.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/56/Arshile_Gorky_Paesaggio_1945.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -122,6 +122,18 @@ purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1945, for c
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 832
+image_height: 632
+image_bytes: 104980
+image_original_sha256: c527a070ab50b827bf8b5bf0ae8b9c8de948d3c1feac897a63b3d87d1bdaa620
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 戈尔基把风景画成器官：细线像茎，色块像叶，也像身体里的东西。1945 年的他站在具象和抽象之间，脚下还有地面，但地面正在融化。

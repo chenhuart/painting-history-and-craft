@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 北方文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Pieter_Bruegel_the_Elder_%281568%29_The_Blind_Leading_the_Blind.jpg/1280px-Pieter_Bruegel_the_Elder_%281568%29_The_Blind_Leading_the_Blind.jpg
+image: https://pre19century.chenhua.net/paintings/1560s/bruegel-blind-leading-blind-1568-7532dfcc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2f/Pieter_Bruegel_the_Elder_%281568%29_The_Blind_Leading_the_Blind.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -120,6 +120,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1568, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 710
+image_bytes: 269206
+image_original_sha256: eb23b0a8dfaa9916472e974fa5a53bc5173816dcef89967a5666139feb2e491d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（布）样本，年代著录为1568，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 第一个已经倒下，第二个正在失去平衡，后面的还不知道。勃鲁盖尔把一句经文画成一条斜线：灾难从左边传过来。

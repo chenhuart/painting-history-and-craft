@@ -145,8 +145,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Dosseman
+  date_original: '2009-04-04 13:25:27'
+  source_year: 2009
+  license: CC BY-SA 4.0
+  object_name: Damascus Western entrance to Umayyad Mosque 8143
+  description: This would be the view just after entering and having taken some ten steps. To the right are some interesting
+    and often overlooked mosaics, the Barada Mosaics.
 ---
 
 ## 中文

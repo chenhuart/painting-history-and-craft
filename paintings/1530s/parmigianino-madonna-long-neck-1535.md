@@ -132,6 +132,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为约1534–1540，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《长颈圣母》](https://pre19century.chenhua.net/paintings/1530s/parmigianino-madonna-long-neck-1535-192c94b4.jpg)

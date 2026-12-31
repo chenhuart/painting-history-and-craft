@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 浪漫主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/J.M.W._Turner_%E2%80%93_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth.jpg/1280px-J.M.W._Turner_%E2%80%93_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth.jpg
+image: https://paint19c.chenhua.net/paintings/1840s/turner-snow-storm-1842-bc9f734a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e4/J.M.W._Turner_%E2%80%93_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -117,6 +117,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1842, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 962
+image_bytes: 323508
+image_original_sha256: b061495e8770e3454ba030469801e0f7c82336a4161c4bd17afc6e79a86cbbf6
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1842，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 没有地平线，也没有岸。透纳把观众放进风暴中心：你分不清哪是浪、哪是烟，只知道船在中间，快要看不见了。

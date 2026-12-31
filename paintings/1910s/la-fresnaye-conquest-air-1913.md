@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Fresnaye-la_conquete_de_l_air.png/1280px-Fresnaye-la_conquete_de_l_air.png
+image: https://paint20c.chenhua.net/paintings/1910s/la-fresnaye-conquest-air-1913-4baa97d6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/1d/Fresnaye-la_conquete_de_l_air.png
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -125,6 +125,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1913, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1221
+image_height: 1600
+image_bytes: 267488
+image_original_sha256: e032e8fe6feaaaac3777d47033f8563923ad8aced0ed1563808e85420c8392b0
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 三个人坐在桌边，飞机在云里。拉弗雷内没有把飞行画成神话，而是画成一场正在发生的日常：天空被切成块，桌子被抬起来，红色的衣服像一面小旗。立体主义也可以轻快。

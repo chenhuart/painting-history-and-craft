@@ -159,8 +159,15 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Olusola David, Ayibiowu
+  date_original: '2000'
+  source_year: 2000
+  license: CC BY-SA 4.0
+  object_name: Aina Onabolu Complex at National Theater Iganmu Lagos Nigeria label QS:Len,"Aina Onabolu Complex at National
+    Theater Iganmu Lagos Nigeria"
+  description: Many years ago when Olusola David, Ayibiowu was one of the resident artists at Aina Onabolu Complex at National
+    Theater Iganmu Lagos Nigeria. He did a Painting Oil on Canvas during the resident artist's program at Aina Onabolu Complex
+    in th
 ---
 
 ## 中文

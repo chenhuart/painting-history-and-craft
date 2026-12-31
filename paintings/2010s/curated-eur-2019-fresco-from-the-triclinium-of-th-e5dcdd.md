@@ -155,8 +155,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Richard Mortel
+  date_original: Taken on 16 June 2019, 11:08:40
+  source_year: 2019
+  license: CC BY 2.0
+  object_name: Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus, 30-20 BCE; Palazzo Massimo
+    alle Terme, Rome (2)
+  description: On display at the Palazzo Massimo alle Terme, Rome
 ---
 
 ## 中文

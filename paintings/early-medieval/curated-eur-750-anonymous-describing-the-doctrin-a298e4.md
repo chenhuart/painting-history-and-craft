@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: anonymous
+  date_original: 8 th century date QS:P571,+750-00-00T00:00:00Z/7
+  source_year: null
+  license: Public domain
+  object_name: Anonymous-Describing the Doctrine Under a Tree
+  description: Describing the Doctrine Under a Tree . The image was discovered at Dun Huang . Located at the British Museum
+    Department of Asia .
 ---
 
 ## 中文

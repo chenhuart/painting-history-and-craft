@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件纸本设色样本，年代著录为late 1400s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![四季风景，纸本设色，late 1400s](https://pre19century.chenhua.net/paintings/1450s/landscape-of-the-four-seasons-1450-d3d48973.jpg)

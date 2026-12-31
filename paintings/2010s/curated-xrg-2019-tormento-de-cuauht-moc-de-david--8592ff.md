@@ -146,8 +146,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Luis Alvaz
+  date_original: '2019-11-01 16:30:20'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Tormento de Cuauhtémoc de David Alfaro Siqueiros en el Palacio de Bellas Artes 02
+  description: Tormento de Cuauhtémoc de David Alfaro Siqueiros en el Palacio de Bellas Artes. Es parte del díptico Monumento
+    a Cuauhtémoc .
 ---
 
 ## 中文

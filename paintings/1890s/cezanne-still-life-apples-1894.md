@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 后印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg
+image: https://paint19c.chenhua.net/paintings/1890s/cezanne-still-life-apples-1894-8a2cce64.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/29/Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1893–94,
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 1023
+image_bytes: 281038
+image_original_sha256: 706e8159aa7611ed5be3e7f22147bb928c200fde2990cce993ad77d272afbd05
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1893–94，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 苹果没有滚，罐子也没有倒；桌沿根本看不见，白布自己撑起了一片地形。塞尚把一只眼睛看到的稳定，换成了两只眼睛同时看到的不稳定。

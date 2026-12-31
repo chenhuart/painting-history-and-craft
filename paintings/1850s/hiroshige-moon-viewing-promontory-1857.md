@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 浮世绘核心作品（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1985.320/1985.320_web.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/hiroshige-moon-viewing-promontory-1857-6f459ae4.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1985.320/1985.320_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -118,6 +118,18 @@ purpose_en: Adds a Color woodblock print sample to the 亚洲 sequence, dated 18
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 613
+image_height: 900
+image_bytes: 148002
+image_original_sha256: 9330ce9c099a78d892c638ddc0dcf3194f94805c01b77d271b04feeacadd0042
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件版画（彩色木刻）样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 人不在画面里，影子在。广重把“等月亮”画成一间空房间：东西都摆好了，月亮刚升起来。

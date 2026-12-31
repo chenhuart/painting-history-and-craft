@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 浮世绘核心作品（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1940.1002/1940.1002_web.jpg
+image: https://paint19c.chenhua.net/paintings/1830s/hokusai-rain-below-mountain-1832-3113f46f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1940.1002/1940.1002_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -119,6 +119,18 @@ purpose_en: Adds a Color woodblock print sample to the 亚洲 sequence, dated ea
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1263
+image_height: 852
+image_bytes: 185602
+image_original_sha256: cf8c01bdc069c8d8dd79028fc55e74c58032eb09e7982fd95d38b7d3fd8ddbe9
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件版画（彩色木刻）样本，年代著录为early 1830s，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 山是静的，云是动的。北斋把富士山画成一块压住画面的蓝，把雷雨画成山脚下一团黑；你看不见雨，只看见雨要来。

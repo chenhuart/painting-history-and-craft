@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为960–85，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![溪山旁的佛教静修地，绢本水墨，960–85](https://pre19century.chenhua.net/paintings/960s/buddhist-retreat-by-stream-and-mountains-960-6553f905.jpg)

@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纸本水墨样本，年代著录为1618，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自第36首和第40首多哈拉；背面：摘自第40首和第42首多，纸本水墨，1618](https://pre19century.chenhua.net/paintings/1610s/dohras-songs-from-the-kitab-i-nauras-of-sultan-ibrahim-adil-sh-1617-ab62efbc.jpg)

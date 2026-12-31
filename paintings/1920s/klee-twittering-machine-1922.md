@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Paul_Klee%2C_Die_Zwitscher-Maschine%27.jpg/1280px-Paul_Klee%2C_Die_Zwitscher-Maschine%27.jpg
+image: https://paint20c.chenhua.net/paintings/1920s/klee-twittering-machine-1922-a9b1d96d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Paul_Klee%2C_Die_Zwitscher-Maschine%27.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Watercolour and ink on paper sample to the 欧洲 sequence, d
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1209
+image_height: 1600
+image_bytes: 309664
+image_original_sha256: 6a4d6275125de95730331355e8bea38c75ca8eb8e00d24a7c6ab9d35f6e643fc
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件水彩与墨（纸）样本，年代著录为1922，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 鸟是画的，机器是画的，叫声也是画的。克利把“自然”和“机械”放在同一根摇柄上，让你分不清这是玩具还是陷阱。

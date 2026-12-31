@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 北方文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project.jpg
+image: https://pre19century.chenhua.net/paintings/1560s/bruegel-rebel-angels-1562-0c90ae74.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -120,6 +120,18 @@ purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1562, for c
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 924
+image_bytes: 393093
+image_original_sha256: 2aa0ff80c93c831cce4cd55bd972b240e59d01ef4956e3043473f2da84998486
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1562，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 上面是天堂，下面是沼泽。勃鲁盖尔把“堕落”画成一场变形：翅膀变成甲虫，脸变成肚子；越往下，越不像人。

@@ -146,8 +146,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Ethiopian Orthodox
+  date_original: '2002-08-14 05:15:58'
+  source_year: 2002
+  license: CC0
+  object_name: NMAfA-D20020015
+  description: 'The diptych''s composition of registers containing depictions of multiple events is complex. Particularly
+    appealing are the artist''s references to Ethiopian life: Mary spinning thread seated on a three-legged stool; the ball
+    game; the style '
 ---
 
 ## 中文

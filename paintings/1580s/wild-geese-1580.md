@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1500s-early 1600s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![野雁，纸本水墨，late 1500s-early 1600s](https://pre19century.chenhua.net/paintings/1580s/wild-geese-1580-e143e869.jpg)

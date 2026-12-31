@@ -130,6 +130,9 @@ collection_tier: core
 purpose_zh: 为撒哈拉以南非洲图像序列补充一件油画样本，年代著录为1916，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 温宁画的是开普敦桌山下的罗得斯纪念堂；建筑被山体压住，石阶和树影把视线一级级带上去。

@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1611，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![法国国王路易十三肖像，油画，1611](https://pre19century.chenhua.net/paintings/1610s/portrait-of-king-louis-xiii-of-france-1611-138f3193.jpg)

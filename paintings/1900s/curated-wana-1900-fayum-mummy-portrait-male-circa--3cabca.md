@@ -148,8 +148,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous Unknown author
+  date_original: CIRCA LATE 2ND CENTURY A.D.
+  source_year: null
+  license: Public domain
+  object_name: Fayum mummy portrait, male (circa late 2nd century), Christie's
+  description: AN EGYPTIAN PAINTED WOOD MUMMY PORTRAIT OF A YOUNG MAN ROMAN PERIOD, CIRCA LATE 2ND CENTURY A.D. Painted in
+    the encaustic technique, depicting a young man, on a cream ground, his thick curly black hair falling in wisps onto his
+    forehead, wi
 ---
 
 ## 中文

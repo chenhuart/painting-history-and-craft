@@ -145,8 +145,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Mizael Contreras
+  date_original: '2024-12-20 15:47:03'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Revolución Rusa o Tercera Internacional
+  description: Russian revolution a.k.a. Third international, a fresco mural created by mexican artist Diego Rivera in 1933
+    for the New Workers School in New York. Relocated in 1977 to Palacio de Bellas Artes in Mexico City it measures 69 x 139
+    cm.
 ---
 
 ## 中文

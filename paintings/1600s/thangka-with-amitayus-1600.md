@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件绘画样本，年代著录为1600s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![无量寿佛唐卡，绘画，1600s](https://pre19century.chenhua.net/paintings/1600s/thangka-with-amitayus-1600-af587e70.jpg)

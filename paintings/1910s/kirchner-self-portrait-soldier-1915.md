@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 表现主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg/1280px-Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/kirchner-self-portrait-soldier-1915-27018b31.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9a/Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1915, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 1480
+image_bytes: 646129
+image_original_sha256: 2035f615a84c5e545ee23477259c91f87bb2ab0b024b065b886ca5eaab63eeaa
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 军装是新的，手是断的。断手是画出来的象征，不是真实的截肢；基尔希纳把自己画成一个还能站着、但已经不能画画的人，墙上那张裸女是他回不去的生活。

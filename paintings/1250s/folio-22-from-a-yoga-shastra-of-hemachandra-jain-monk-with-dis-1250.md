@@ -164,6 +164,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1275，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面），蛋彩，c. 1275](https://pre19century.chenhua.net/paintings/1250s/folio-22-from-a-yoga-shastra-of-hemachandra-jain-monk-with-dis-1250-5437af79.jpg)

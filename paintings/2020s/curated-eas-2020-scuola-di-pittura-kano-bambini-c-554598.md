@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Sailko
+  date_original: '2020-01-29 12:40:55'
+  source_year: 2020
+  license: CC BY 3.0
+  object_name: Scuola di pittura kano, bambini con grande palla di neve, 1600 ca
+  description: Art of Japan in the National Museum of Ireland, Collins Barracks
 ---
 
 ## 中文

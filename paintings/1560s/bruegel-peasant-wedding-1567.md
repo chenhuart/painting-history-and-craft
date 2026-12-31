@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 北方文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg
+image: https://pre19century.chenhua.net/paintings/1560s/bruegel-peasant-wedding-1567-f85c65b3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/af/Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -120,6 +120,18 @@ purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 约1567, fo
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 885
+image_bytes: 337916
+image_original_sha256: c9af6ee3da92caeecd34c73776eb635956d9ac656e504b7506e449b6af86102c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为约1567，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 没有人看镜头。吃饭的、倒酒的、抬盘的、看热闹的，各忙各的；勃鲁盖尔把一场婚礼画成一个正在运转的村子。

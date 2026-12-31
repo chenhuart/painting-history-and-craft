@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 后印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Gauguin_-_Vision_after_the_Sermon_%281888%29.jpg/1280px-Gauguin_-_Vision_after_the_Sermon_%281888%29.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/gauguin-vision-sermon-1888-ef2c7848.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/12/Gauguin_-_Vision_after_the_Sermon_%281888%29.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -117,6 +117,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1888, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 1003
+image_bytes: 412337
+image_original_sha256: cfa5438759c51a5dbca77fb9bc4d317c5645e156102b75c0e759ab6e6f325868
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 红色没有深度，白色也没有阴影。高更把幻象和现实压在同一块平面上：农妇看见的，和她们站着的，是同一张画。

@@ -143,8 +143,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Rastaman3000
+  date_original: '2009-12-13'
+  source_year: 2009
+  license: CC BY-SA 3.0
+  object_name: Scrovegni
+  description: Model of Capella degli Scrovegni , which is a church in Padua, Italy. This reproduction on the scale of 1:4
+    was exhibited in Eretz Israel Museum in Tel Aviv , Israel, during November 2009 - February 9, 2010
 ---
 
 ## 中文

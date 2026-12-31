@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为1127–1279，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![秋景中的水牛与男孩，绢本设色，1127–1279](https://pre19century.chenhua.net/paintings/1120s/buffalo-and-boy-in-autumnal-landscape-1127-6b2df243.jpg)

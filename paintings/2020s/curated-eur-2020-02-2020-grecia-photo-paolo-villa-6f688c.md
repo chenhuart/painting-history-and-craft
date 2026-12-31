@@ -158,8 +158,15 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Paolo Villa
+  date_original: '2020-02-18 18:18:29'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: 02 2020 Grecia photo Paolo Villa FO190102 (Museo archeologico di Atene) Affresco della primavera da Akrotiri,
+    Arte Minoica NAMA BE 1974.29, rondini, gigli, senz
+  description: 02 2020 Grecia photo Paolo Villa (Museo archeologico di Atene) Affresco della primavera da Akrotiri, Arte Minoica
+    NAMA BE 1974.29, rondini, gigli, no gimp 02 2020 Greece photo Paolo Villa (Archaeological Museum of Athens) The Spring
+    Fresco,
 ---
 
 ## 中文

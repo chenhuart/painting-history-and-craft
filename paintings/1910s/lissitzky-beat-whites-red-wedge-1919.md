@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 现代主义补画（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/1/13/Beat_the_Whites_with_the_Red_Wedge.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/lissitzky-beat-whites-red-wedge-1919-cfe1addc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/13/Beat_the_Whites_with_the_Red_Wedge.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -122,6 +122,18 @@ purpose_en: Adds a Lithograph poster sample to the 欧洲 sequence, dated 1919, 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1310
+image_bytes: 223885
+image_original_sha256: 53140320d8a49dfb52f9d149b02ecac7110cd15f417365a47a6df53decd441c2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件石版画海报样本，年代著录为1919，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 红三角从右侧楔入白圆，白色区域被切开。利西茨基把内战画成一张几何图：不需要人脸，颜色和方向就足够站队。

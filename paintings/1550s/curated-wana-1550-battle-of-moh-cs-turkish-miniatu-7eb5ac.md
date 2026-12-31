@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author Unknown author
+  date_original: 16 th century date QS:P,+1550-00-00T00:00:00Z/7
+  source_year: 1550
+  license: Public domain
+  object_name: Battle of Mohács, Turkish miniature
+  description: Battle of Mohács (1526), Turkish miniature, currently on display at the Castle of Szigetvar, Hungary
 ---
 
 ## 中文

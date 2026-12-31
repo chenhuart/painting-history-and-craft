@@ -145,8 +145,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Eamonn O'Mahony, The Hunt Museum
+  date_original: 6 th century date QS:P571,+550-00-00T00:00:00Z/7
+  source_year: null
+  license: CC0
+  object_name: Irish Dress Handpin
+  description: 'This type of dress pin is known as a handpin, its head resembles the palm of the hand with fingers bent forward.
+    Like the zoomorphic penannular brooches, this form of small dress pin originated in late Roman Britain and was later developed '
 ---
 
 ## 中文

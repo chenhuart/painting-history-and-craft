@@ -8,9 +8,9 @@ title: 《Libro de las claras e virtuosas mugeres》
 title_en: Libro de las claras e virtuosas mugeres
 title_original: Libro de las claras e virtuosas mugeres
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1300
-date_label: '1300'
-date_label_en: '1300'
+year: 1499
+date_label: '1499'
+date_label_en: '1499'
 era: 19世纪前
 period: 400-1300
 kind: 尘世
@@ -55,26 +55,26 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 8ccd2647b90a6e702da419a264d43a597150e4defa6aa9e669268637fc66ef05
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of Castile，1300）
-image_alt_en: Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, 1300)
+image_alt_zh: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of Castile，1499）
+image_alt_en: Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, 1499)
 image_credit: 维基共享资源，Public domain；原作：Álvaro de Luna, Constable of Castile；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Álvaro de Luna, Constable of Castile; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Libro de las claras e virtuosas mugeres.jpg；Public domain；数字复制件。
-description_zh: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of Castile，约1300年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1300) is a Oil painting
+description_zh: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of Castile，约1499年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1499) is a Oil painting
   work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the
   organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
   details.
-note: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of Castile，约1300年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1300年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1300 and supporting
+note: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of Castile，约1499年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1499年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1499 and supporting
   comparison with related works.
-why_here_zh: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of C，约1300年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Europe sequence, Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, 1300)
+why_here_zh: 《Libro de las claras e virtuosas mugeres》（Álvaro de Luna, Constable of C，约1499年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Europe sequence, Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, 1499)
   serves as a Oil painting example of landscape imagery and a point of comparison with related works from the same region
   and across regions.
 story_routes:
@@ -87,12 +87,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Álvaro de Luna, Constable of Castile（欧洲）
-- 年代：1300；媒材：油画
+- 年代：1499；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Álvaro de Luna, Constable of Castile (欧洲)'
-- 'Date: 1300; medium: Oil painting'
+- 'Date: 1499; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -120,11 +120,11 @@ license_snapshot:
   raw_license: Public domain
   credit: http://www.spanisharts.com/books/literature/ampliaciones/evthpg.htm
   description: Libro de las claras e virtuosas mugeres
-  date_original: '1300'
+  date_original: '1499'
   source_ref: File:Libro de las claras e virtuosas mugeres.jpg
   file_or_record: File:Libro de las claras e virtuosas mugeres.jpg
 evidence:
-  claim: 'Libro de las claras e virtuosas mugeres (1300), Álvaro de Luna, Constable of Castile; Source collection (see Wikimedia
+  claim: 'Libro de las claras e virtuosas mugeres (1499), Álvaro de Luna, Constable of Castile; Source collection (see Wikimedia
     Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Libro de las claras e virtuosas mugeres.jpg
@@ -150,25 +150,31 @@ commons_verification:
   license: Public domain
   object_name: Libro de las claras e virtuosas mugeres
   description: Libro de las claras e virtuosas mugeres
+year_previous: 1300
+year_revision:
+  date: '2026-12-31'
+  from: 1300
+  to: 1499
+  basis: 'Round 44 manual review: 1499 book'
 ---
 
 ## 中文
 
-![《Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1300) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.》](https://pre19century.chenhua.net/paintings/1300s/curated-eur-1300-libro-de-las-claras-e-virtuosas--753b00-3a43c414.jpg)
+![《Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1499) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.》](https://pre19century.chenhua.net/paintings/1300s/curated-eur-1300-libro-de-las-claras-e-virtuosas--753b00-3a43c414.jpg)
 
-《Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1300) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.》（Álvaro de Luna, Constable of Castile，约1300年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1499) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.》（Álvaro de Luna, Constable of Castile，约1499年）以油画创作，属于欧洲的风景题材。它可作为理解欧洲传统绘画的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 欧洲绘画史并非单一线索，而是由地中海、拉丁区、日耳曼地区、不列颠群岛、伊比利亚、北欧、中东欧与巴尔干等多重传统交织而成。洞穴壁画、古典壁画、手抄本、文艺复兴与巴洛克、十九世纪民族画派和现代先锋派之间既有继承也有断裂。阅读时要把宫廷、城市行会、宗教赞助、印刷市场与博物馆制度一并放回画面所处时代。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1300年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入欧洲的油画样本，用于扩展该地区在1499年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
-![Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1300) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.](https://pre19century.chenhua.net/paintings/1300s/curated-eur-1300-libro-de-las-claras-e-virtuosas--753b00-3a43c414.jpg)
+![Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1499) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.](https://pre19century.chenhua.net/paintings/1300s/curated-eur-1300-libro-de-las-claras-e-virtuosas--753b00-3a43c414.jpg)
 
-Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1300) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Libro de las claras e virtuosas mugeres (Álvaro de Luna, Constable of Castile, c. 1499) is a Oil painting work from Europe, placed within Traditional painting of Europe and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

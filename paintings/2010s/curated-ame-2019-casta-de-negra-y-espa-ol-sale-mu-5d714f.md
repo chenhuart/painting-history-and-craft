@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous Unknown author
+  date_original: '2019-12-28 18:13:16'
+  source_year: 2019
+  license: Public domain
+  object_name: Casta - de Negra y Español sale Mulato, s. XVIII - Anónimo
+  description: Casta - de Negra y Español sale Mulato, s. XVIII - Anónimo
 ---
 
 ## 中文

@@ -134,6 +134,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为约1705，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《黄山三十六峰图》](https://pre19century.chenhua.net/paintings/1700s/shitao-thirty-six-peaks-1705-ca3d9dc7.jpg)

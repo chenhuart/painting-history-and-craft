@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jebulon
+  date_original: '2015-07-21 09:24:03'
+  source_year: 2015
+  license: CC0
+  object_name: Painted plants fresco Pompeii Italy
+  description: Painted plants fresco, garden of the Menander house, Pompeii, Italy.
 ---
 
 ## 中文

@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jimmy Wright
+  date_original: '2013-12-05 13:17:27'
+  source_year: 2013
+  license: CC BY-SA 4.0
+  object_name: Anvil-No1, ink on paper
+  description: Anvil-No1, ink on paper 10 1/4 × 10 3/16in Whitney Museum of American Art
 ---
 
 ## 中文

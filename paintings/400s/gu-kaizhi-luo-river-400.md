@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 中国早期人物画核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Gu_Kaizhi_river_Lo.jpg
+image: https://pre19century.chenhua.net/paintings/400s/gu-kaizhi-luo-river-400-a0601f45.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bd/Gu_Kaizhi-Nymph_of_the_Luo_River_%28full%29%2C_Palace_Museum%2C_Beijing.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated �
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1432
+image_height: 973
+image_bytes: 334960
+image_original_sha256: d5cc3006305e28c07069829ea4a77daddfa3170c885688c6970897c4e2275255
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约400（宋摹本），便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 画卷从曹植的《洛神赋》出发，把文字里的相遇、迟疑和离别拆成一段段可以展开的画面。人物不大，山水也不是背景，而是把人和神隔开、又让他们彼此看见的距离。

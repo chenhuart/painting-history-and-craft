@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 巴洛克核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg/1280px-Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg
+image: https://pre19century.chenhua.net/paintings/1630s/rembrandt-anatomy-lesson-1632-30975532.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/52/Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -119,6 +119,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1632, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 964
+image_bytes: 216163
+image_original_sha256: bbaf7ca846659c405a85040094f4d3ae1d1752f350f8e95eaa66703e270e061f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1632，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一堂解剖课被画成一次肖像合影：每个人付了钱，每个人都要被认出来，但尸体才是光落下的地方。

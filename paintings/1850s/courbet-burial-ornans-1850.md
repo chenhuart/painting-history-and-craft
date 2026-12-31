@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 现实主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg/1280px-Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
+image: https://paint19c.chenhua.net/paintings/1850s/courbet-burial-ornans-1850-335d4d42.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/50/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -116,6 +116,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1849–50,
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 588
+image_bytes: 198816
+image_original_sha256: 26318f826ed29826aa57713c482c07531c0a82e083619aee463e703c8d5bd19a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1849–50，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一场没有主角的葬礼。每个人都在场，每个人都在看别处；库尔贝把历史画的高度借来，却拒绝给它一个英雄。

@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jan van Eyck
+  date_original: 1434 date QS:P571,+1434-00-00T00:00:00Z/9
+  source_year: 1434
+  license: Public domain
+  object_name: 'Untitled, known in English as The Arnolfini Portrait , The Arnolfini Wedding , The Arnolfini Marriage , The
+    Arnolfini Double Portrait , or Portrait of Giovanni '
+  description: ''
 ---
 
 ## 中文

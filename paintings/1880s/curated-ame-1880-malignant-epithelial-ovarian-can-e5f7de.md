@@ -142,8 +142,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Gretchen Andrew
+  date_original: 21 July 2017, 03:00:17
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Malignant epithelial ovarian cancer 02 label QS:Len,"Malignant epithelial ovarian cancer 02" label QS:Lpt-br,"Malignant
+    epithelial ovarian cancer 02" label QS:L
+  description: Painting about the personal experience of Malignant epithelial ovarian cancer
 ---
 
 ## 中文

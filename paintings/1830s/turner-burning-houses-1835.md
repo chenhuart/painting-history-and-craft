@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1835，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 1835，英国 伦敦。约瑟夫·马洛德·威廉·透纳的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。
@@ -138,6 +141,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 1835, London, England. Painting by Joseph Mallord William Turner, now in the collection of the Cleveland Museum of Art. The picture is based on the open data released by the museum, and the characters, clothing and light are all retained within the scale of the work itself.
-An 1835 oil painting on canvas: "The Fire of the Houses of Lords" - a night scene of the Burnt Houses of Parliament in London, with flames and smoke columns engulfing the building and the sky burning orange. Recorded and signed by Joseph Mallord William Turner - a master of British Romantic landscape painting, famous for "light and atmosphere" - now in the collection of the Cleveland Museum of Art, frame size 123.5×153.5 cm, open to CC0 1.0. The original description does not include a detailed description of the scene, and the scene is described in a condensed manner according to the subject matter.
+An 1835 oil painting on canvas: "The Burning of the Houses of Lords and Commons" - a night scene of the Burnt Houses of Parliament in London, with flames and smoke columns engulfing the building and the sky burning orange. Recorded and signed by Joseph Mallord William Turner - a master of British Romantic landscape painting, famous for "light and atmosphere" - now in the collection of the Cleveland Museum of Art, frame size 123.5×153.5 cm, open to CC0 1.0. The original description does not include a detailed description of the scene, and the scene is described in a condensed manner according to the subject matter.
 In October 1834, a fire in the Palace of Westminster almost destroyed both Houses of Parliament. Turner drew this scene based on the news: the picture does not describe the facts, but the flame itself - the fire is the only source of light, and the outline of the building is half melted in the glare. The viewer is pushed to the position of a spectator, standing on the other side of the Thames River and looking up at the fire. In his later years, Turner pushed the atmosphere to the extreme, and this painting is the forerunner of the "light pollution style".
 When looking at this painting, first squint your eyes: where the flames have eaten up the building, the outline has dissolved; then look at the color transition between sky and fire - how orange and red gradually fade into soot. Turner's color scale is the temperature curve of the fire.

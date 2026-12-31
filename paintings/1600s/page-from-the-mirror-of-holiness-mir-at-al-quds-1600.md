@@ -150,6 +150,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1605–10，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![圣洁之镜（Mir’at al-quds）中的一页，蛋彩，c. 1605–10](https://pre19century.chenhua.net/paintings/1600s/page-from-the-mirror-of-holiness-mir-at-al-quds-1600-c62cf402.jpg)

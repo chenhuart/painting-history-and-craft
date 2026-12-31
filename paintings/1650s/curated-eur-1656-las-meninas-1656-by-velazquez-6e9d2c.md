@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: '2013-04-27 19:02:37'
+  source_year: 2013
+  license: Public domain
+  object_name: Las Meninas (1656), by Velazquez
+  description: «Менины», или «Семья Филиппа IV» — картина Диего Веласкеса, написанная в 1656 году
 ---
 
 ## 中文

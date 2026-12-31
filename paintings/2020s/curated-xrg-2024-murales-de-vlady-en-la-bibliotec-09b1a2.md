@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Luisalvaz
+  date_original: 13 December 2024 (according to Exif data)
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Murales de Vlady en la Biblioteca Miguel Lerdo de Tejada 14
+  description: Murales de Vlady en la Biblioteca Miguel Lerdo de Tejada
 ---
 
 ## 中文

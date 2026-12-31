@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为大洋洲图像序列补充一件油画（布面）样本，年代著录为1897–1898，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《我们从何处来？我们是谁？我们向何处去？》](https://paint19c.chenhua.net/paintings/1890s/gauguin-where-do-we-come-from-1898-e5db7c1c.jpg)

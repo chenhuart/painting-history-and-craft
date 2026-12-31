@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Zhang Zeduan
+  date_original: 8 November 2006, 09:39 (UTC)
+  source_year: 2006
+  license: Public domain
+  object_name: Qingming shanghe tu gate tower
+  description: part of the Qingming Scroll
 ---
 
 ## 中文

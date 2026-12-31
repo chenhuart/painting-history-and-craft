@@ -147,8 +147,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: SpeakingArch
+  date_original: '2026-04-08'
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Mummy portrait of a woman, 100-150 CE, Hawara, Fitzwilliam Museum, Cambridge
+  description: The portrait is painted using the encaustic technique on to lime panels. This was an imported Mediterranean
+    wood and was used for the majority of the Hawara portraits. This panel would have been placed over the face of a mummy.
 ---
 
 ## 中文

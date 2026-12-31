@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author
+  date_original: 17 th century date QS:P571,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: Public domain
+  object_name: A seated youth holding a cup of Coffee, Safavid Persia, Mid–17th century
+  description: This figure of a youth seated in a landscape is typical of the work of artists of the Isfahan School associated
+    with followers of Reza-i Abbasi in the second quarter of the seventeeth century. In his right hand the youth holds a porcelain
+    c
 ---
 
 ## 中文

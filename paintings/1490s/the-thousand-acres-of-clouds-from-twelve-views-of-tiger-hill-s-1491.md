@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为after 1490，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![姑苏台十二景·云岩千顷，纸本设色，after 1490](https://pre19century.chenhua.net/paintings/1490s/the-thousand-acres-of-clouds-from-twelve-views-of-tiger-hill-s-1491-c1257a8b.jpg)

@@ -147,8 +147,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Master of the Registrum Gregorii
+  date_original: circa 985 date QS:P571,+0985-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1480
+  license: Public domain
+  object_name: 'Registrum Gregorii, Szene: Porträt Kaiser Otto II., mit den Symbolen der vier Teile seines Reiches'
+  description: ''
 ---
 
 ## 中文

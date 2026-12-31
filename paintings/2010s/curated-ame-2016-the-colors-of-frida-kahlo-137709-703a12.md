@@ -143,8 +143,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Mariana Cueva
+  date_original: before 26 January 2016, 15:10:53 (UTC)
+  source_year: 2016
+  license: CC BY 3.0
+  object_name: The Colors Of Frida Kahlo
+  description: '500px provided description: Frida Kahlo Museum in Coyoac?n, full of history and inspiration. [#travel ,#paint
+    ,#colors ,#art ,#painting ,#historic ,#Frida]'
 ---
 
 ## 中文

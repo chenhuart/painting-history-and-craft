@@ -150,8 +150,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Christies.com
+  date_original: last quarter 16th century
+  source_year: null
+  license: Public domain
+  object_name: A ruler in a landscape, school of Reza 'Abbasi, probably Qazvin, Safavid Iran, last quarter 16th century
+  description: 'A RULER IN A LANDSCAPE SCHOOL OF REZA ''ABBASI, PROBABLY QAZVIN, SAFAVID IRAN, LAST QUARTER 16TH CENTURY Gouache
+    heightened with gold on paper, a turbanned royal figure sits beneath a tented canopy being served refreshments as musicians
+    and '
 ---
 
 ## 中文

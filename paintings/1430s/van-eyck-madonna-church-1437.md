@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 北方文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg/1280px-Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg
+image: https://pre19century.chenhua.net/paintings/1430s/van-eyck-madonna-church-1437-ec0f830d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 约1437, fo
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 770
+image_height: 1600
+image_bytes: 410402
+image_original_sha256: a616bc0c33fe85a8797500b0a1b293fce41b5228178350b5d869ce8e9d6b3499
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为约1437，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一张只有 31 厘米高的画，装下了一座大教堂。圣母站在中殿里，人和建筑的比例被故意弄错；凡·艾克用不可能的比例，画出了“神圣”这件事。

@@ -148,6 +148,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件绘画（媒材未载）样本，年代著录为1984，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -165,9 +168,9 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-Landscape painted in the winter of 1984 in the area of ​​d'Achthoek. The artist would later break up the same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction: first remembering the horizon, then letting it disappear.
+Landscape painted in the winter of 1984 in the area of d'Achthoek. The artist would later break up the same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction: first remembering the horizon, then letting it disappear.
 In the clue of "Open License" of "Landscape and Nature", the winter landscape of East Holland in 1984 is one of the few paintings in Hainesbruck's early period that directly faces the landscape. The snow, farmhouses, and low tree lines are still discernible, but the brushstrokes have begun to push the landscape into flat patches of color.
 Fons Hainsbruck's 1984 work, medium not listed, titled "Winter Landscape in the East of the Netherlands", self-published by the artist and open under CC0.
-Landscape painted in the winter of 1984 in the area of ​​d'Achthoek. The artist would later break up the same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction: first remembering the horizon, then letting it disappear.
+Landscape painted in the winter of 1984 in the area of d'Achthoek. The artist would later break up the same landscape into abstract patches of color; this early work preserves the way he saw before he moved toward abstraction: first remembering the horizon, then letting it disappear.
 When looking at this painting, first look for the horizon: the snow, farmhouses and low tree lines are still identifiable, but the brushstrokes have begun to push the landscape into flat color blocks; look at the color again: the gray, brown and light blue of the winter landscape are juxtaposed, and the boundaries between the sky and the snow are bitten open by the brushstrokes.
 The snow, farmhouses, and low tree lines are still discernible, but the brushstrokes have begun to push the landscape into flat patches of color. In the open license thread of "Landscape and Nature", this is one of the few early paintings by Haynes Brooke that directly faces the landscape: a painting that records the last look before the way of seeing changes. The winter landscape of East Holland of 1984 is therefore a watershed in the genealogy of Hainesbruck's work: since then the same landscape has been broken down into abstract blocks of color, and this painting retains the last shape of the horizon line.

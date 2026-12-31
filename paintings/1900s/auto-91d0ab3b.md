@@ -132,6 +132,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件油画样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Vilhelm Arnesen - Under Ceylon - 1900](https://paint20c.chenhua.net/paintings/1900s/auto-91d0ab3b-8ed37887.png)
@@ -146,7 +149,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-Vilhelm Arnesen's oil painting from around 1900, originally entitled Under Ceylon (Sea of ​​Ceylon), belongs to the maritime painting tradition. The current collection of information is undocumented and the image is in the public domain.
+Vilhelm Arnesen's oil painting from around 1900, originally entitled Under Ceylon (Sea of Ceylon), belongs to the maritime painting tradition. The current collection of information is undocumented and the image is in the public domain.
 Arnesen is a Danish marine painter whose works focus on ports, steamships and tropical waters. Around 1900, the Indian Ocean route in Ceylon (now Sri Lanka) was a transit point for European steamships, and maritime themes became part of marine paintings: sea surface, light and distant ship shadows.
 When looking at this kind of seascape, first look for the horizontal line: the skyline in the Ceylon Sea is usually flat, and the sea surface is divided into light and dark parts; then look at the ship: the shadow of a sail or steamer in the distance is the only vertical element in the picture, and the tropical clouds are low and thick.
 The collection and size of this piece are not recorded, please refer to the picture for viewing. In the tradition of marine painting, the documentary value of the Ceylon subject lies in its marked route: the sea is not a landscape but part of the map. Ceylon is a coaling station for the Indian Ocean route, so the shadows of ships on the sea illustrate the busyness of the route more directly than any words.

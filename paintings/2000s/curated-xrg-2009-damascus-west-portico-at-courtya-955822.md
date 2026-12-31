@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Dosseman
+  date_original: '2009-04-04 13:20:04'
+  source_year: 2009
+  license: CC BY-SA 4.0
+  object_name: Damascus west portico at courtyard of Umayyad Mosque 8135
+  description: Note the mosaic adorning the arches of the portico.
 ---
 
 ## 中文

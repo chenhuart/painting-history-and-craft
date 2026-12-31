@@ -124,6 +124,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1817，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 1817，法国 巴黎。雅克-路易·大卫的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

@@ -164,6 +164,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1600–1605，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![菲尔多西（波斯，约 934–1020 年）的列王纪（Shah-nama）中伊斯凡迪亚尔（Isfandiyar）杀死图兰国王阿尔贾斯普（Arjasp）的场景，蛋彩，1600–1605](https://pre19century.chenhua.net/paintings/1600s/isfandiyar-slays-arjasp-the-king-of-turan-from-a-shah-nama-boo-1600-2155a5f6.jpg)

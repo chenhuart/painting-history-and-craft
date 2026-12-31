@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-young-prince-recounts-his-experiences-to-his-father-the-ki-1555-eb215099.jpg)

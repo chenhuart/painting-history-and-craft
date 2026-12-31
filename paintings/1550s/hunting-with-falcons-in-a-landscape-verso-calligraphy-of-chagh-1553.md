@@ -170,6 +170,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1558–60; borders added probably 1700s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约，蛋彩，c. 1558–60; borders added probably 1700s](https://pre19century.chenhua.net/paintings/1550s/hunting-with-falcons-in-a-landscape-verso-calligraphy-of-chagh-1553-c18f444c.jpg)

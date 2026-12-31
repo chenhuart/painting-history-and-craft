@@ -8,9 +8,9 @@ title: 《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》
 title_en: Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall
 title_original: Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1880
-date_label: '1880'
-date_label_en: '1880'
+year: 1874
+date_label: '1874'
+date_label_en: '1874'
 era: 19世纪
 period: 1880s
 kind: 尘世
@@ -55,27 +55,27 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e07889912c14e73d0f9453d4a2abf5e35b38b3912f04166e73163c2677c15a3d
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，1880）
-image_alt_en: Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall (Abbott Handerson Thayer, 1880)
+image_alt_zh: 《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，1874）
+image_alt_en: Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall (Abbott Handerson Thayer, 1874)
 image_credit: 维基共享资源，Public domain；原作：Abbott Handerson Thayer；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Abbott Handerson Thayer; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall.jpg；Public domain；数字复制件。
-description_zh: 在美洲的美洲传统绘画脉络里，《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，约1880年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Dated around 1880 and attributed to Abbott Handerson Thayer, Brooklyn Museum - Chadwick's Dog - Abbott H.
+description_zh: 在美洲的美洲传统绘画脉络里，《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，约1874年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: Dated around 1874 and attributed to Abbott Handerson Thayer, Brooklyn Museum - Chadwick's Dog - Abbott H.
   Thayer - overall uses Oil painting to address landscape imagery in the visual culture of the Americas. Read it as part of
   Traditional painting of The Americas, comparing its composition and surface with related works from the same region and
   period.
-note: 在美洲的美洲传统绘画脉络里，《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，约1880年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为美洲序列补充一件油画样本，扩展该地区在1880年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the the Americas sequence, broadening the region's visual record around 1880 and
+note: 在美洲的美洲传统绘画脉络里，《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，约1874年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为美洲序列补充一件油画样本，扩展该地区在1874年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the the Americas sequence, broadening the region's visual record around 1874 and
   supporting comparison with related works.
-why_here_zh: 《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overal》（Abbott Handerson Thayer，约1880年）纳入美洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_zh: 《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overal》（Abbott Handerson Thayer，约1874年）纳入美洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲传统绘画在不同年代与媒介条件下的延续与变化。
 why_here_en: In the the Americas sequence, Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall (Abbott Handerson
-  Thayer, 1880) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the
+  Thayer, 1874) serves as a Oil painting example of landscape imagery and a point of comparison with related works from the
   same region and across regions.
 story_routes:
 - mountains-landscape
@@ -87,12 +87,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Abbott Handerson Thayer（美洲）
-- 年代：1880；媒材：油画
+- 年代：1874；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Abbott Handerson Thayer (美洲)'
-- 'Date: 1880; medium: Oil painting'
+- 'Date: 1874; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -120,12 +120,12 @@ license_snapshot:
   raw_license: Public domain
   credit: 'Online Collection  of  Brooklyn Museum ; Photo: Brooklyn Museum, 29.62_SL1.jpg'
   description: Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall is a oil painting from The Americas, dated around
-    1880; see the Wikimedia Commons file page for cataloguing.
-  date_original: '1880'
+    1874; see the Wikimedia Commons file page for cataloguing.
+  date_original: '1874'
   source_ref: File:Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall.jpg
   file_or_record: File:Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall.jpg
 evidence:
-  claim: 'Brooklyn Museum - Chadwick''s Dog - Abbott H. Thayer - overall (1880), Abbott Handerson Thayer; Source collection
+  claim: 'Brooklyn Museum - Chadwick''s Dog - Abbott H. Thayer - overall (1874), Abbott Handerson Thayer; Source collection
     (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall.jpg
@@ -145,27 +145,37 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Abbott Handerson Thayer
+  date_original: circa 1874 date QS:P571,+1874-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1874
+  license: Public domain
+  object_name: Chadwick's Dog label QS:Len,"Chadwick's Dog"
+  description: ''
+year_previous: 1880
+year_revision:
+  date: '2026-12-31'
+  from: 1880
+  to: 1874
+  basis: 'Round 44 manual review: Abbott H. Thayer, circa 1874'
 ---
 
 ## 中文
 
 ![《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》](https://paint19c.chenhua.net/paintings/1880s/curated-ame-1880-brooklyn-museum-chadwick-s-dog-a-0b3ab5-7106f481.jpg)
 
-在美洲的美洲传统绘画脉络里，《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，约1880年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+在美洲的美洲传统绘画脉络里，《Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall》（Abbott Handerson Thayer，约1874年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的油画样本，用于扩展该地区在1880年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的油画样本，用于扩展该地区在1874年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall](https://paint19c.chenhua.net/paintings/1880s/curated-ame-1880-brooklyn-museum-chadwick-s-dog-a-0b3ab5-7106f481.jpg)
 
-Dated around 1880 and attributed to Abbott Handerson Thayer, Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall uses Oil painting to address landscape imagery in the visual culture of the Americas. Read it as part of Traditional painting of The Americas, comparing its composition and surface with related works from the same region and period.
+Dated around 1874 and attributed to Abbott Handerson Thayer, Brooklyn Museum - Chadwick's Dog - Abbott H. Thayer - overall uses Oil painting to address landscape imagery in the visual culture of the Americas. Read it as part of Traditional painting of The Americas, comparing its composition and surface with related works from the same region and period.
 
 The visual history of The Americas spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

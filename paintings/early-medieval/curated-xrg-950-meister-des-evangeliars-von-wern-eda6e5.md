@@ -147,8 +147,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Meister des Evangeliars von Wernigerode
+  date_original: circa 950-975
+  source_year: null
+  license: Public domain
+  object_name: Wernigerode Gospels, 10th Century. Initial page with large gilded capital letters (INITIUM); produced at Corvey
+    Abbey
+  description: ''
 ---
 
 ## 中文

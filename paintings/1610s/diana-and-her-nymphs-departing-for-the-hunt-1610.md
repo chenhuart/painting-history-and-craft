@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1615，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![狄安娜和她的仙女们出发去狩猎，油画，c. 1615](https://pre19century.chenhua.net/paintings/1610s/diana-and-her-nymphs-departing-for-the-hunt-1610-d98a103d.jpg)

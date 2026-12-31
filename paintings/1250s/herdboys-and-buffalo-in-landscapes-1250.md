@@ -158,6 +158,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1200s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![风景中的牧童和水牛，绢本水墨，1200s](https://pre19century.chenhua.net/paintings/1250s/herdboys-and-buffalo-in-landscapes-1250-e17bd7f1.jpg)

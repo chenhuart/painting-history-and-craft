@@ -152,8 +152,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Muhammad Qasim
+  date_original: 17 th century date QS:P571,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: Public domain
+  object_name: “A Sufi Dervish” signed by Muhammad Qasim, Safavid mashhad or isfahan, First half of 17th century
+  description: A SUFI DERVISH SIGNED MUHAMMAD QASIM, SAFAVID MASHHAD OR ISFAHAN, FIRST HALF 17TH CENTURY Ink and wash on paper,
+    signed Muhammad Qasim along the lower edge of the painting, set within gold and polychrome rules and a narrow yellow gold-illum
 ---
 
 ## 中文

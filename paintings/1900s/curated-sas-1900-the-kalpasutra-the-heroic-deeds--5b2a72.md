@@ -146,8 +146,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: '2014-10-12 01:53:27'
+  source_year: 2014
+  license: CC BY 4.0
+  object_name: Mahavira joins school, The Kalpasutra (the heroic deeds of the conquerors)
+  description: 'The Kalpasutra (the heroic deeds of the conquerors) a Prakrit Manuscript dated 1503. Minature Wellcome Images
+    Keywords: Jainism; Religion; India; miniatures; ORIENTAL; Jinas'
 ---
 
 ## 中文

@@ -151,8 +151,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Lawrence, Thomas, Sir (British painter and draughtsman, 1769-1830) (artist) (designer)
+  date_original: Unknown date
+  source_year: null
+  license: Public domain
+  object_name: Louisa Elizabeth Baroness Durham, PA06751
+  description: 'Title Louisa Elizabeth: Baroness Durham Contributor Louisa Elizabeth, Countess of Durham (1797-1841) (depicted)
+    Lawrence, Thomas, Sir (British painter and draughtsman, 1769-1830) (artist) (designer) Thompson, James (British stipple
+    engraver'
 ---
 
 ## 中文

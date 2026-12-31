@@ -155,8 +155,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous Unknown author
+  date_original: '2012-12-31 01:52:20'
+  source_year: 2012
+  license: Public domain
+  object_name: Detail, Kshitigarbha with the Ten Kings of Hell. From Dunhuang. Late 9th - early 10th century AD, British Museum
+    (cropped)
+  description: Kshitigarbha with the Ten Kings of Hell. From Dunhuang. Late 9th - early 10th century AD, British Museum
 ---
 
 ## 中文

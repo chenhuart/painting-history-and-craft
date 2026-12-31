@@ -155,6 +155,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![鹦鹉记（Tuti-nama）：第八夜——狡诈的妻子将媒婆的脸涂黑后将她赶走，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-deceitful-wife-ejects-the-procuress-after-blackening-her-f-1555-59b4257c.jpg)

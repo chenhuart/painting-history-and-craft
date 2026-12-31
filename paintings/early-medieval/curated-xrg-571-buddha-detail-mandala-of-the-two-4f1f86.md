@@ -148,8 +148,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: 9 th century date QS:P571,+850-00-00T00:00:00Z/7
+  source_year: null
+  license: Public domain
+  object_name: Womb Realm mandala
+  description: Womb Realm ( garbhakosa-dhatu or taizōkai ) mandala. Shingon tantric buddhist school, Heian period (794-1185),
+    Tō-ji, Kyōto, Japan. National Treasure.
 ---
 
 ## 中文

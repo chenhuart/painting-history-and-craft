@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jindřich Nosek (NoJin)
+  date_original: '2018-02-06 18:18:47'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Zhang Xiaogang (2018)
+  description: Zhang Xiaogang (2018)
 ---
 
 ## 中文

@@ -8,9 +8,9 @@ title: 《Beuverie à l'ombre des pins par Tang Di》
 title_en: Beuverie à l'ombre des pins par Tang Di
 title_original: Beuverie à l'ombre des pins par Tang Di
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1600
-date_label: '1600'
-date_label_en: '1600'
+year: 1334
+date_label: '1334'
+date_label_en: '1334'
 era: 19世纪前
 period: 1600s
 kind: 尘世
@@ -55,25 +55,25 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: 5b3464b5ba31895ce7f13949e234804b1136b5852cafd333802faeae3bb8163e
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Beuverie à l'ombre des pins par Tang Di》（Tang Di，1600）
-image_alt_en: Beuverie à l'ombre des pins par Tang Di (Tang Di, 1600)
+image_alt_zh: 《Beuverie à l'ombre des pins par Tang Di》（Tang Di，1334）
+image_alt_en: Beuverie à l'ombre des pins par Tang Di (Tang Di, 1334)
 image_credit: 维基共享资源，Public domain；原作：Tang Di；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Tang Di; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Beuverie à l'ombre des pins par Tang Di.jpg；Public domain；数字复制件。
-description_zh: 在中国的中国传统绘画脉络里，《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1600年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Created around 1600 by Tang Di, Beuverie à l''ombre des pins par Tang Di belongs to the visual tradition
+description_zh: 在中国的中国传统绘画脉络里，《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1334年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: 'Created around 1334 by Tang Di, Beuverie à l''ombre des pins par Tang Di belongs to the visual tradition
   of China and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of China: begin
   with composition, light and surface, then check the source page for cataloguing and rights.'
-note: 在中国的中国传统绘画脉络里，《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1600年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为中国序列补充一件油画样本，扩展该地区在1600年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the China sequence, broadening the region's visual record around 1600 and supporting
+note: 在中国的中国传统绘画脉络里，《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1334年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为中国序列补充一件油画样本，扩展该地区在1334年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the China sequence, broadening the region's visual record around 1334 and supporting
   comparison with related works.
-why_here_zh: 《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1600年）纳入中国图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中国传统绘画在不同年代与媒介条件下的延续与变化。
-why_here_en: In the China sequence, Beuverie à l'ombre des pins par Tang Di (Tang Di, 1600) serves as a Oil painting example
+why_here_zh: 《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1334年）纳入中国图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中国传统绘画在不同年代与媒介条件下的延续与变化。
+why_here_en: In the China sequence, Beuverie à l'ombre des pins par Tang Di (Tang Di, 1334) serves as a Oil painting example
   of landscape imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - mountains-landscape
@@ -85,12 +85,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Tang Di（中国）
-- 年代：1600；媒材：油画
+- 年代：1334；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Tang Di (中国)'
-- 'Date: 1600; medium: Oil painting'
+- 'Date: 1334; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -120,11 +120,11 @@ license_snapshot:
     Shaojun, Wu Hung. éditeur:Éditions Philippe Picquier. trad: Nadine Perront. langue: français. année: 1997. p'
   description: 'Beuverie à l''ombre des pins par le peintre chinois Tang Di (1296-1364). Rouleau mural, encre et couleurs
     sur soie daté 1334. Ses dimensions en centimètres sont: 141,1x97,1. Cette œuvre est conservée au Musée de Shanghai .'
-  date_original: '1600'
+  date_original: '1334'
   source_ref: File:Beuverie à l'ombre des pins par Tang Di.jpg
   file_or_record: File:Beuverie à l'ombre des pins par Tang Di.jpg
 evidence:
-  claim: 'Beuverie à l''ombre des pins par Tang Di (1600), Tang Di; Source collection (see Wikimedia Commons file page); source:
+  claim: 'Beuverie à l''ombre des pins par Tang Di (1334), Tang Di; Source collection (see Wikimedia Commons file page); source:
     Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Beuverie à l'ombre des pins par Tang Di.jpg
@@ -151,25 +151,31 @@ commons_verification:
   object_name: Beuverie à l'ombre des pins par Tang Di
   description: 'Beuverie à l''ombre des pins par le peintre chinois Tang Di (1296-1364). Rouleau mural, encre et couleurs
     sur soie daté 1334. Ses dimensions en centimètres sont: 141,1x97,1. Cette œuvre est conservée au Musée de Shanghai .'
+year_previous: 1600
+year_revision:
+  date: '2026-12-31'
+  from: 1600
+  to: 1334
+  basis: 'Round 44 manual review: Tang Di, dated 1334'
 ---
 
 ## 中文
 
 ![《Beuverie à l'ombre des pins par Tang Di》](https://pre19century.chenhua.net/paintings/1600s/curated-chn-1600-beuverie-l-ombre-des-pins-par-ta-597479-1115c3c0.jpg)
 
-在中国的中国传统绘画脉络里，《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1600年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+在中国的中国传统绘画脉络里，《Beuverie à l'ombre des pins par Tang Di》（Tang Di，约1334年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 中国的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中国绘画史从岩画、帛画、墓室壁画、佛教石窟到宋元山水、明清文人画与近现代中西融合，形成卷轴、册页、壁画、版画等多样形制。作品常与诗文、书法、收藏题跋和文人网络紧密相连；同时宫廷画院、地方画派、宗教赞助与20世纪美术学院制度也塑造了不同风格。阅读时需兼顾笔墨语言、观看形制与历史语境。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中国的油画样本，用于扩展该地区在1600年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中国的油画样本，用于扩展该地区在1334年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Beuverie à l'ombre des pins par Tang Di](https://pre19century.chenhua.net/paintings/1600s/curated-chn-1600-beuverie-l-ombre-des-pins-par-ta-597479-1115c3c0.jpg)
 
-Created around 1600 by Tang Di, Beuverie à l'ombre des pins par Tang Di belongs to the visual tradition of China and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of China: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Created around 1334 by Tang Di, Beuverie à l'ombre des pins par Tang Di belongs to the visual tradition of China and is rendered in Oil painting. It can be read as a landscape image within Traditional painting of China: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of China spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

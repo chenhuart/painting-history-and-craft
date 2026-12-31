@@ -130,6 +130,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1025，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![《溪山行旅图》](https://pre19century.chenhua.net/paintings/1020s/fan-kuan-travelers-1025-3ff62dc3.jpg)
@@ -143,5 +146,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A giant scroll in color and color on silk, "Traveling in Streams and Mountains", made around the 1120s, with a center of 206.3 x 103.3 cm - a two-meter-high giant monument-like landscape with a majestic main peak, a line of waterfalls, and a caravan of donkeys marching on the plank road at the foot of the mountain. The record is signed by Fan Kuan - together with Guan Tong and Li Cheng, they are known as the three masters of the Northern Song Dynasty. They painted Huashan and Zhongnan Danger, ranking first among the "Masters of the Northern Song Dynasty". Currently in the National Palace Museum, Taipei, public domain.
-This axis is the most famous "monument-style" composition in the history of Chinese landscape painting: the upper half is almost entirely dedicated to the main peak, and the mountain is hardened by raindrops, with waterfalls hanging down like boundary stones from the top of the mountain. When you reach the bottom of the painting, you can almost hear a group of travelers and their pack bells - the mountains and rivers are so big, the people are so small, but the road keeps going. The painting theory of the Song Dynasty said that landscapes can be "travelled and lived in", and this picture is the best footnote: the viewer is invited to enter the plank road. Public domain makes the full image freely available for high-resolution downloading and citation.
-Looking at this painting, first look for the group of travelers in the lower right corner - the two-meter-high mountain, leaving only a square inch for people, but walking firmly; then look at the denseness of the raindrops on the main peak and the whiteness of the waterfall. The "majestic" and "quiet" of the Northern Song Dynasty landscapes each account for half of these two details.
+This axis is the most famous "monument-style" composition in the history of Chinese landscape painting: the upper half is almost entirely dedicated to the main peak, and the mountain is hardened by raindrop texture strokes, with waterfalls hanging down like boundary stones from the top of the mountain. When you reach the bottom of the painting, you can almost hear a group of travelers and their pack bells - the mountains and rivers are so big, the people are so small, but the road keeps going. The painting theory of the Song Dynasty said that landscapes can be "travelled and lived in", and this picture is the best footnote: the viewer is invited to enter the plank road. Public domain makes the full image freely available for high-resolution downloading and citation.
+Looking at this painting, first look for the group of travelers in the lower right corner - the two-meter-high mountain, leaving only a square inch for people, but walking firmly; then look at the denseness of the raindrop texture strokes on the main peak and the whiteness of the waterfall. The "majestic" and "quiet" of the Northern Song Dynasty landscapes each account for half of these two details.

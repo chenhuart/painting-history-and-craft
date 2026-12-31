@@ -153,6 +153,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1278，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面），蛋彩，1278](https://pre19century.chenhua.net/paintings/1270s/folio-167-from-a-kalpa-sutra-and-story-of-kalakacharya-two-nun-1278-127ae4c2.jpg)

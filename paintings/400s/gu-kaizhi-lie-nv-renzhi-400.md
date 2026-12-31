@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 中国早期人物画核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/4/41/%E5%88%97%E5%A5%B3%E4%BB%81%E6%99%BA%E5%9C%96.jpg
+image: https://pre19century.chenhua.net/paintings/400s/gu-kaizhi-lie-nv-renzhi-400-bc51aa45.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/%E5%88%97%E5%A5%B3%E4%BB%81%E6%99%BA%E5%9C%96.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Ink and light colour on silk sample to the 中国 sequence, d
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 676
+image_height: 422
+image_bytes: 64686
+image_original_sha256: bce7229a6eafab4b95993cf6410d4850c78d374422f1c57a719e8f9c84ddeb2c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约400（南宋摹本），便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 人物一个接一个站在绢上，名字和颂文写在旁边。画不靠表情讲故事，而靠谁面向谁、谁的手抬到一半、谁的衣摆向后退；礼制被拆成可以看见的姿态。

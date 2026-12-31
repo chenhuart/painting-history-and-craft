@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous Unknown author Original uploader was Евгений Ардаев at ru.wikipedia
+  date_original: 10cent. (22 January 2009 (original upload date))
+  source_year: 2009
+  license: Public domain
+  object_name: Dunhuang Mara Budda 2
+  description: Мара испытывает Будду. 10в. деталь. Гиме
 ---
 
 ## 中文

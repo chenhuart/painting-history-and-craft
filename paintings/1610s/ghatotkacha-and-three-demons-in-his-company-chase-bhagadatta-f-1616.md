@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1616–17，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![迦陀特迦遮和随行的三个恶魔追赶巴嘎达塔，选自拉兹姆·纳玛（战争之书）的毗湿摩篇（第六卷），改编自梵文摩诃婆罗多，蛋彩，1616–17](https://pre19century.chenhua.net/paintings/1610s/ghatotkacha-and-three-demons-in-his-company-chase-bhagadatta-f-1616-fc2e4931.jpg)

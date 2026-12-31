@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1533–34，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![男子肖像，可能是吉罗拉莫·罗萨蒂，油画，1533–34](https://pre19century.chenhua.net/paintings/1530s/portrait-of-a-man-possibly-girolamo-rosati-1533-8965384b.jpg)

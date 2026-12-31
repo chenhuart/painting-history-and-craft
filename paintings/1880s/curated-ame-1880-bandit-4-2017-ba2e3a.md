@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Craig Drennen
+  date_original: '2017-10-22 12:28:27'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: BANDIT 4, 2017
+  description: Craig Drennen, BANDIT 4, oil & alkyd on canvas, 72" X 72" , 2017
 ---
 
 ## 中文

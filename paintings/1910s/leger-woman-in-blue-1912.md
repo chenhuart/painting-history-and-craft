@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Fernand_L%C3%A9ger%2C_Woman_in_Blue%2C_Femme_en_Bleu%2C_1912%2C_oil_on_canvas%2C_193_x_129.9_cm.jpg/1280px-Fernand_L%C3%A9ger%2C_Woman_in_Blue%2C_Femme_en_Bleu%2C_1912%2C_oil_on_canvas%2C_193_x_129.9_cm.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/leger-woman-in-blue-1912-501f0d0f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/98/Fernand_L%C3%A9ger%2C_Woman_in_Blue%2C_Femme_en_Bleu%2C_1912%2C_oil_on_canvas%2C_193_x_129.9_cm.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -125,6 +125,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1912, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1071
+image_height: 1600
+image_bytes: 443123
+image_original_sha256: c6b371345a6578effba0bf9150a7fa3a59e2fa54b3a63739a408363dbe5cf86a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 莱热把身体当成机器来画，但不是把人变成机器。蓝色的大块是衣服，也是空间；白色的圆柱是手臂，也是管道。你看得越久，越难决定自己是在看一个人，还是一组零件。

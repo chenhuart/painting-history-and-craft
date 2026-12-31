@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件纸本水墨样本，年代著录为late 1500s to early 1600s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![苏东坡骑驴，纸本水墨，late 1500s to early 1600s](https://pre19century.chenhua.net/paintings/1570s/su-dongpo-riding-a-donkey-1575-3974a928.jpg)
@@ -169,6 +172,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A hanging scroll of ink on paper from the late 16th to early 17th century: "Su Dongpo Riding a Donkey", 72 x 37.2 cm. Recorded and signed by 蘘月 (original site in English signed by Reietsu); now in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open under CC0.
+A hanging scroll of ink on paper from the late 16th to early 17th century: "Su Dongpo Riding a Donkey", 72 x 37.2 cm. Recorded as signed by Reietsu; now in the collection of the Cleveland Museum of Art, donated to the collection of George Gund III, open under CC0.
 Source Note: Su Dongpo (1037–1101) was an outstanding poet and artist in the Song Dynasty. Riding a donkey to visit friends or walking in the snow in search of poetry are classic images of Dongpo's stories - the relationship between the donkey and the literati in the painting is a combination of "poetry" and "travel". Painters of the Momoyama period in Japan often used stories about people from the Song Dynasty in China as their themes. Such themes were quite popular in the painting world at that time: the story of Dongpo spread through the Zen forest and the painting world, becoming a common image resource in East Asia - the subject matter travels further than the person.
 When reading, first look for the relationship between the donkey and people: the donkey's posture determines the rhythm of the journey, and the scholar's sitting posture and gaze determine the direction of the story. Let’s look at the brush and ink: The clothing patterns and white space in ink figure paintings are where the brushwork is most concentrated. The “poetic” of Dongpo’s story is hidden in these two places.

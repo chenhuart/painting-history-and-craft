@@ -163,6 +163,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1605–07，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页，蛋彩，1605–07](https://pre19century.chenhua.net/paintings/1600s/akbar-mounting-his-horse-page-from-the-chester-beatty-akbar-na-1605-3ef6b8b4.jpg)

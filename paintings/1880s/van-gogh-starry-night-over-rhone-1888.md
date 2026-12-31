@@ -124,6 +124,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（布面）样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 1888 年 9 月，梵高在阿尔勒的罗讷河岸画下这张夜景。天空是深蓝与青绿，北斗七星在左上方；岸边的煤气灯排成一线，灯光在水面拉成金色的竖线；右下角有一对散步的人，远处是桥和城市的灯火。整幅画几乎只用蓝、绿、黄三种颜色，笔触短、厚，方向一致。

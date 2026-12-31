@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 巴洛克核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg
+image: https://pre19century.chenhua.net/paintings/1660s/rembrandt-jewish-bride-1665-753a0640.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/46/Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated c. 1665, f
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 930
+image_bytes: 272056
+image_original_sha256: b69b3dc075366c2ea9ddc7cae87bf321b7c1612c24a104540f6fccdf7adbf2a4
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1665，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 两个人在同一束光里，却各自沉默。伦勃朗用厚涂把袖子上的金线堆成浮雕，让触觉比表情更响。

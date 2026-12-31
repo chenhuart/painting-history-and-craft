@@ -146,8 +146,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: SpeakingArch
+  date_original: '2026-10-28'
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Portrait of Khan Jahan, 1610-15 CE, Mughal School of Art, Victoria and Albert Museum, London
+  description: Portrait of Khan Jahan, 1610-15 CE, Mughal School of Art, Victoria and Albert Museum, London.
 ---
 
 ## 中文

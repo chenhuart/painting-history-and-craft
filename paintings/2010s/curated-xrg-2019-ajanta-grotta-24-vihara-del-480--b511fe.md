@@ -146,8 +146,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Sailko
+  date_original: '2019-11-03 08:51:42'
+  source_year: 2019
+  license: CC BY 3.0
+  object_name: Ajanta, grotta 24, vihara del 480-500 dc. ca. , esterno, loggiato 01
+  description: Cave 24, Ajanta
 ---
 
 ## 中文

@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 北方文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamgods_open.jpg/1280px-Lamgods_open.jpg
+image: https://pre19century.chenhua.net/paintings/1430s/van-eyck-ghent-altarpiece-1432-5ca8389b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8c/Lamgods_open.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -116,6 +116,18 @@ purpose_en: Adds a Oil on panel sample to the 欧洲 sequence, dated 1432, for c
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 936
+image_bytes: 399793
+image_original_sha256: b34feb6c71f2b7e331a06e85c7912fbb7da972beccf6f20890b6f8e5be64274e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板）样本，年代著录为1432，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一块木板装下整个世界：天在上，地在下，人跪在两边，羔羊在中间流血。凡·艾克把每一个细节都画到极限，让“神圣”落在可以数清的花瓣上。

@@ -146,8 +146,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous painter of the Heian period
+  date_original: Heian period (C12)
+  source_year: null
+  license: Public domain
+  object_name: Senju Kannon inside statue (Nara National Museum)
+  description: Senju Kannon, Nara National Museum
 ---
 
 ## 中文

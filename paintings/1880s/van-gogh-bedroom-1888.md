@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 后印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg
+image: https://paint19c.chenhua.net/paintings/1880s/van-gogh-bedroom-1888-71c96167.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -117,6 +117,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1888 年 1
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 1016
+image_bytes: 443661
+image_original_sha256: 4c5b73ea3258b9d27dfbc2cc8191eca9735649655a569d2927d22b21b57c9bd8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1888 年 10 月，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 房间是斜的，床是稳的。梵高用平涂和粗线把一间小屋画成一张安静的地图：哪里睡觉，哪里洗脸，哪里坐着发呆。

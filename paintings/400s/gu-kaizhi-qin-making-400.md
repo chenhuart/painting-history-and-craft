@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 中国早期人物画核心作品（共享资源公版图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E5%AE%8B%E4%BA%BA%E6%91%B9%E9%A1%BE%E6%81%BA%E4%B9%8B%E6%96%AB%E7%90%B4%E5%9B%BE%E5%8D%B7.png/1280px-%E5%AE%8B%E4%BA%BA%E6%91%B9%E9%A1%BE%E6%81%BA%E4%B9%8B%E6%96%AB%E7%90%B4%E5%9B%BE%E5%8D%B7.png
+image: https://pre19century.chenhua.net/paintings/400s/gu-kaizhi-qin-making-400-404acdd5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/%E5%AE%8B%E4%BA%BA%E6%91%B9%E9%A1%BE%E6%81%BA%E4%B9%8B%E6%96%AB%E7%90%B4%E5%9B%BE%E5%8D%B7.png
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated �
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 163
+image_bytes: 31915
+image_original_sha256: 33336b388a8f8019b5c10599e30400c2547f62b2e69b69b6612574d196c43684
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约400（宋摹本），便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 这不是故事画，是一道工序：木料被剖开，弦一根根绷上，最后有人俯身听音。人物各自忙着一件事，长卷把制琴的时间摊平在同一个空间里。
@@ -134,6 +146,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 This is not a story painting, but a process: the wood is cut open, the strings are stretched one by one, and finally someone bends down to listen to the music. The characters are each busy with one thing, and the long scroll spreads the time of making the piano into the same space.
-A hand scroll with color on silk, dating from the early fifth century (Song copy): It depicts the complete process of literati making the guqin - breaking the board, making strings, tuning the instrument, and trying out the sound. The characters are sitting or standing, and the waiter is holding a fan. At the beginning, there are three words "竫图图" in seal script. The record is attributed to Gu Kaizhi and is now in the Palace Museum, Beijing. It is 29.4 cm high and 130 cm long. It is in the public domain.
+A hand scroll with color on silk, dating from the early fifth century (Song copy): It depicts the complete process of literati making the guqin - breaking the board, making strings, tuning the instrument, and trying out the sound. The characters are sitting or standing, and the waiter is holding a fan. At the beginning, there are three seal-script characters at the beginning. The record is attributed to Gu Kaizhi and is now in the Palace Museum, Beijing. It is 29.4 cm high and 130 cm long. It is in the public domain.
 Guqin is the first of the four arts of literati "playing, chess, calligraphy and painting". Guqin playing has been regarded as an elegant matter before the Song Dynasty. This volume depicts the production process as a process diagram, which is the earliest extant image record of qin learning. The characters' clothing patterns inherit the tradition of detailed drawings from the Six Dynasties, and the layout of the equipment can be read according to the process: plates, strings, piano bodies, and tuning are arranged in order. Viewing the painting is like reading an ancient craft manual. The public domain makes this small volume freely downloadable for use in luthology or craft history research.
 When unrolling the scroll, you might as well go through the process: first look at the breaking of boards to make strings, and then look at the tuning and sound testing of the piano - the birth of a piano is drawn into four movements. Although the figures are small, they are in order.

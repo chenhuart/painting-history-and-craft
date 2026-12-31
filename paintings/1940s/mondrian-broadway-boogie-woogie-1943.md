@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg/1280px-Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg
+image: https://paint20c.chenhua.net/paintings/1940s/mondrian-broadway-boogie-woogie-1943-a5fd539d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -120,6 +120,18 @@ purpose_en: Adds a Oil on canvas sample to the 美洲 sequence, dated 1942–194
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 1282
+image_bytes: 304588
+image_original_sha256: 033ba0d3a47a09ad2cec9e3eaab89807ad5daedabcb35d313cf0339f4820b1b1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为美洲图像序列补充一件油画样本，年代著录为1942–1943，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 格子松开了。蒙德里安在纽约听见爵士乐和车流，把黑线拆成会跳的色块；他一生追求“静止的平衡”，最后画出了“动的平衡”。

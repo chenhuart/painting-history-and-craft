@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ALFGRN
+  date_original: '2006-01-04'
+  source_year: 2006
+  license: CC BY-SA 2.0
+  object_name: Varakhsha mural (fighting tigers)
+  description: Varakhsha mural (fighting tigers)
 ---
 
 ## 中文

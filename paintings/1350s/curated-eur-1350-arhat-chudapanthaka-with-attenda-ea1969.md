@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: anonymous
+  date_original: Circa 14th century
+  source_year: null
+  license: Public domain
+  object_name: Arhat Chudapanthaka (?) with Attendants
+  description: Central Tibet, circa 14th century Paintings Mineral pigments and gold on cotton cloth From the Nasli and Alice
+    Heeramaneck Collection, Museum Associates Purchase (M.77.19.9) South and Southeast Asian Art
 ---
 
 ## 中文

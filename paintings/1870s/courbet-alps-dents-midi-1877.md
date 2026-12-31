@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: cleveland
 classification: 现实主义核心作品（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1964.420/1964.420_web.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/courbet-alps-dents-midi-1877-8af419a4.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1964.420/1964.420_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1877, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1244
+image_height: 893
+image_bytes: 184876
+image_original_sha256: f3b3c8a4df4a3c9b750098c6ab4e0a55b6c6efbd880876490404c77e580b9dc8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 山是黑的，天是灰的，湖面把两者接在一起。库尔贝晚年的风景不再讲故事，只留下重量和距离。

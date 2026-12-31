@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-monkey-slain-his-blood-to-be-used-as-medicine-for-the-aili-1555-11172aa8.jpg)

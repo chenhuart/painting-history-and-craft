@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1450，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![金刚手、那洛巴和两位大成就者毗卢巴和康巴，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/vajradhara-nairatmya-and-mahasiddhas-virupa-and-kanha-1445-a19cf25c.jpg)

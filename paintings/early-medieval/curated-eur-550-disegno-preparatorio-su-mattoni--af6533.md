@@ -153,8 +153,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Sailko
+  date_original: '2016-04-30 15:14:36'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Disegno preparatorio su mattoni, dal catino absidale di sant'apollinare in classe, pavoni e cesti, 500-550
+    ca. 01
+  description: ''
 ---
 
 ## 中文

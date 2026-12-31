@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jacob Lawrence
+  date_original: '2011-10-22 14:38:32'
+  source_year: 2011
+  license: Public domain
+  object_name: The migration gained in momentum [to the north]
+  description: 'General notes: Painting.'
 ---
 
 ## 中文

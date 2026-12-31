@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1540–45，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![马赫泰尔特·苏伊斯肖像，木板油画，c. 1540–45](https://pre19century.chenhua.net/paintings/1540s/portrait-of-machtelt-suijs-1540-a5133085.jpg)

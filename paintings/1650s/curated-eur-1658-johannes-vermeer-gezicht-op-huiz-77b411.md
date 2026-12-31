@@ -149,8 +149,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Johannes Vermeer
+  date_original: circa 1658 date QS:P571,+1658-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1658
+  license: Public domain
+  object_name: 'Dutch: Gezicht op huizen in Delft, bekend als ''Het straatje'' View of Houses in Delft, known as ''The little
+    Street'' title QS:P1476,nl:"Gezicht op huizen in Delft'
+  description: ''
 ---
 
 ## 中文

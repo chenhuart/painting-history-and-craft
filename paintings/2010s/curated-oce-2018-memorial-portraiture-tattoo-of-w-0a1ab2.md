@@ -146,8 +146,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Nicholas Russell
+  date_original: '2018-01-30 15:24:59'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Memorial portraiture tattoo of woman with Aboriginal Tasmanian hair style
+  description: Memorial portraiture tattoo of woman with hairstyle unique to Aboriginal Tasmanians over the heart of a pirate
+    crew member of the Colonial Brig Cyprus recorded by Awa Domain samurai spies reporting to Hayami Zenzaemon, the Shogunate’s
+    Feuda
 ---
 
 ## 中文

@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Albert_Gleizes%2C_1912%2C_Les_Baigneuses%2C_oil_on_canvas%2C_105_x_171_cm%2C_Paris%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg/1280px-Albert_Gleizes%2C_1912%2C_Les_Baigneuses%2C_oil_on_canvas%2C_105_x_171_cm%2C_Paris%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/gleizes-bathers-1912-56bbd62d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/69/Albert_Gleizes%2C_1912%2C_Les_Baigneuses%2C_oil_on_canvas%2C_105_x_171_cm%2C_Paris%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -124,6 +124,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1912, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 795
+image_bytes: 190235
+image_original_sha256: 3df71928dc87d0ee0dcc8864597aa05e9ae833427b92c74586a784d22a834ba8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 浴者不是从水里走出来，而是从风景里长出来。身体、树干、屋顶和云用同一种切面搭成，人的边界和山的边界互相借用；这是一幅把“群体”画成地形的画。

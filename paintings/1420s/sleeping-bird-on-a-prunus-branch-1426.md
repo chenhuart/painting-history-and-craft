@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为1400s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![栖息在梅枝上的睡鸟，绢本水墨，1400s](https://pre19century.chenhua.net/paintings/1420s/sleeping-bird-on-a-prunus-branch-1426-31937649.jpg)

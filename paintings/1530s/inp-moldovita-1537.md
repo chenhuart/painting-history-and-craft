@@ -164,6 +164,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件湿壁画样本，年代著录为1537，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 ![摩尔多维察修道院南墙：君士坦丁堡之围，湿壁画（外墙），1537年](https://pre19century.chenhua.net/paintings/1530s/inp-moldovita-1537-0c6195cb.jpg)
 

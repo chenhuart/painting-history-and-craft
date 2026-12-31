@@ -158,6 +158,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1545，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![玛丽亚·基彻肖像，弗赖贝格夫人，木板油画，1545](https://pre19century.chenhua.net/paintings/1540s/portrait-of-maria-kitscher-frau-von-freyberg-1545-ae9145dc.jpg)

@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author Unknown author
+  date_original: Late 17th century
+  source_year: null
+  license: Public domain
+  object_name: Portrait of Sultan Parviz, Mughal prince and son of Jahangir
+  description: This portrait derives from the same source as a painting in the British Library's Dara-Shukoh Album of a youth
+    holding a bottle and a cup (f. 38) c.1635, although here the figure is labelled as Prince Parviz (1589-1626), son of Jahangir.
+    He
 ---
 
 ## 中文

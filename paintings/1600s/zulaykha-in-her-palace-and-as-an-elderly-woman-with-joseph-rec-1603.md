@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1603–7，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），蛋彩，1603–7](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-elderly-woman-with-joseph-rec-1603-f907abe6.jpg)

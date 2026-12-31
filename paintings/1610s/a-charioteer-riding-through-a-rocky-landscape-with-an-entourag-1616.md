@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1616–17，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多，蛋彩，1616–17](https://pre19century.chenhua.net/paintings/1610s/a-charioteer-riding-through-a-rocky-landscape-with-an-entourag-1616-f4a6683a.jpg)

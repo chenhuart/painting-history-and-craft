@@ -131,6 +131,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件绘画样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 1912年的绢本挂轴，狼站在雪谷里抬头长啸；日本画把动物的动势压进留白和雾。

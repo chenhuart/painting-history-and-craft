@@ -153,8 +153,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: 'Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image?
+    ) Original publication 📤: -- Donald Trung 『徵'
+  date_original: '2023-05-13 12:11:59'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Minhwa Painting QR Code, Rotterdam-Centrum, Rotterdam (2023) 01
+  description: A Quick Response (QR) Code for a traditional Korean painting course, that is located in the Rotterdammer neighbourhood
+    of the Centrum, Rotterdam Rechter Maasoever.
 ---
 
 ## 中文

@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（博物馆开放图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg/1280px-Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/gris-still-life-checked-tablecloth-1915-bbf19cec.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg
 image_credit: 大都会艺术博物馆 · CC0
 image_credit_en: The Metropolitan Museum of Art · CC0
@@ -124,6 +124,18 @@ purpose_en: Adds a Oil and graphite on canvas sample to the 欧洲 sequence, dat
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1239
+image_height: 1600
+image_bytes: 568887
+image_original_sha256: a65919e253b3d7aee546540aa4fe4403eae13a4baba46797b60fb51697808a73
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 桌布不是背景，是骨架。绿色格纹先定下整个画面的网格，杯子、瓶子、葡萄和报纸再被塞进格子里；物体的影子被画成实实在在的色块，和物体一样重。

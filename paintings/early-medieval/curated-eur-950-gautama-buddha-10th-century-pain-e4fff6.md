@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: anonymous
+  date_original: 10c. (22 January 2009 (original upload date))
+  source_year: 2009
+  license: Public domain
+  object_name: Mara experiences the Buddha label QS:Lfr,"La Soumission de Mâra" label QS:Len,"Mara experiences the Buddha"
+    label QS:Luk,"Мара випробовує Будду" label QS:Lru,"М
+  description: Мара испытывает Будду. 10 в. Дуньхуан Муз Гимэ
 ---
 
 ## 中文

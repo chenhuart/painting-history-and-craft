@@ -161,6 +161,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230–40，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![带受难场景的十字架，蛋彩，c. 1230–40](https://pre19century.chenhua.net/paintings/1220s/crucifix-with-scenes-of-the-passion-1225-9f22cfda.jpg)

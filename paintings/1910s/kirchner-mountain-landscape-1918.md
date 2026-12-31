@@ -128,6 +128,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件素描（石墨、毛笔、墨）样本，年代著录为1918/19，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 1918/19，瑞士 达沃斯。恩斯特·路德维希·基尔希纳的素描，今藏克利夫兰艺术博物馆。这是一件纸本素描，笔触和留白比完成度更直接。

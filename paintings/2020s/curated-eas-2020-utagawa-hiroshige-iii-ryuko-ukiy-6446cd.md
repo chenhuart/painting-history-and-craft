@@ -145,8 +145,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Utagawa Hiroshige III
+  date_original: '2020-06-09 20:17:39'
+  source_year: 2020
+  license: Public domain
+  object_name: Utagawa Hiroshige III - Ryuko ukiyo no utsushi-e
+  description: Ukiyo-e print "Fashionable Magic Lantern Pictures of the Floating World" (Ryûkô ukiyo no utsushi-e, 流行浮世の写絵)
+    by Utagawa Hiroshige III, 1867.
 ---
 
 ## 中文

@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件蛋彩样本，年代著录为c. 1300s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![龙树（约公元150–250年）与一位佛教大师，蛋彩，c. 1300s](https://pre19century.chenhua.net/paintings/1300s/nagarjuna-c-150-250-ce-with-a-buddhist-master-1300-6bf85694.jpg)

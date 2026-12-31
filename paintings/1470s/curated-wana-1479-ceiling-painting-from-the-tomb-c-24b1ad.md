@@ -146,8 +146,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: ca. 1479–1458 B.C.
+  source_year: 1479
+  license: CC0
+  object_name: Ceiling Painting from the Tomb Chapel of Senenmut
+  description: ''
 ---
 
 ## 中文

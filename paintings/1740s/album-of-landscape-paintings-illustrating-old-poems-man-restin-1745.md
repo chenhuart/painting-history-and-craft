@@ -161,6 +161,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件纸本设色样本，年代著录为1745，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![仿古诗意图册：竹下幽栖图，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-man-restin-1745-3af23206.jpg)
@@ -174,7 +177,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-An album of Chinese paper coloring from 1745: "Album of Antique Poetry: Seclusion Under the Bamboo", each opening is 11.2 × 13.1 cm, and the album leaves are 15.4 × 18.5 cm when closed. Source site records: Hua Yan (Chinese, 1682-ca. 1765), "Ancient Poetic Landscape Painting Album: Under the Bamboo Bamboo"; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
+An album of Chinese paper coloring from 1745: "Album of Antique Poetry: Seclusion Under the Bamboo", each opening is 11.2 × 13.1 cm, and the album leaves are 15.4 × 18.5 cm when closed. Source site records: Hua Yan (Chinese, 1682-ca. 1765), "Ancient Poetic Landscape Painting Album: Under the Bamboo"; acquired by the Cleveland Museum of Art through the Perkins Memorial Fund, open to CC0.
 The secluded place under the bamboo is a standard picture of the literati's seclusion theme: sitting alone in a bamboo forest, hiding from the world, and the origin can be traced back to the allusion of bamboo and the "Seven Sages of the Bamboo Grove" in the Book of Songs. This painting of Hua Yan uses bamboo as the skeleton - bamboo is a lesson in painting that "no bamboo can be made without leaves". The order of poles, branches and leaves cannot be wrong; the characters sit under the shade of bamboo, and the painting has a narrative. The pages of the album are based on ancient poetry, and this opening is a specific scene of a quiet place under the bamboo. Picture details are subject to description.
 Let’s read about bamboo first: several groups of poles, several clusters of leaves, and where is the blank space - the density of bamboo is the breath of the picture; then find the place where the characters sit, the small space under the bamboo is the entire setting for seclusion.
 Supplement: The picture shows a scholar and a bamboo stone residing under a bamboo, with elegant colors. When viewing, first look for the density of the bamboo, and then look at the posture of the scholar and the texture of the stone.

@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Fuzheado
+  date_original: '2023-03-31'
+  source_year: 2023
+  license: CC0
+  object_name: Nmacc-2023-0331-kusama
+  description: Clouds, Yayoi Kusama, 2019. Nita Mukesh Ambani Cultural Centre, Mumbai, India
 ---
 
 ## 中文

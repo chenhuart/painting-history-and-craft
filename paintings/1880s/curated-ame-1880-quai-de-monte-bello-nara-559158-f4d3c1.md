@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author Unknown author or not provided
+  date_original: '2011-10-23 03:30:07'
+  source_year: 2011
+  license: Public domain
+  object_name: '"Quai de Monte Bello"'
+  description: 'General notes: Painting.'
 ---
 
 ## 中文

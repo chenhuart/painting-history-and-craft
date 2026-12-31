@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 盛期文艺复兴核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg/1280px-Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg
+image: https://pre19century.chenhua.net/paintings/1480s/leonardo-virgin-rocks-1486-cb483b93.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e4/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -118,6 +118,18 @@ purpose_en: Adds a Oil on panel, transferred to canvas sample to the 欧洲 sequ
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1009
+image_height: 1600
+image_bytes: 406838
+image_original_sha256: bcf358ac74c7aa31f4d1dc868ee552e36cb7351fdcc7518fca1cefcb581386ef
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画（木板，后转布）样本，年代著录为约1483–1486，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 岩洞是暗的，人物是亮的。达·芬奇把四个人排成一个三角形，让手势互相指向；背景的山水比人更大，也更安静。

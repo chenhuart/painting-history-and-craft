@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/delaunay-red-tower-1911-462eaca9.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -125,6 +125,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1911, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1000
+image_height: 1256
+image_bytes: 269256
+image_original_sha256: f0f180fe737595fb530660a1d479e123221756c6b50766b0297f29b8a69251bd
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 铁塔没有倒，是观看它的方式在旋转。德劳内把塔身、屋顶和天空压进同一个平面，让红色从灰色的城市里烧起来；立体主义在这里不只是拆解，也是给现代生活一种新的光。

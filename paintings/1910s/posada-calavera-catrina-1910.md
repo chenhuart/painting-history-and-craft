@@ -132,6 +132,9 @@ collection_tier: core
 purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为c. 1910，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 卡特里娜戴着一顶夸张的帽子，骷髅的脸被画成盛装女子的脸；死亡在这里被化装成社会身份。

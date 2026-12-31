@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: cleveland
 classification: 现实主义核心作品（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1980.233/1980.233_web.jpg
+image: https://paint19c.chenhua.net/paintings/1860s/courbet-attributes-music-1863-32e4c15f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1980.233/1980.233_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -119,6 +119,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1863, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1263
+image_height: 682
+image_bytes: 93527
+image_original_sha256: 1c8a18abf96f7730a76bff543bf1834296a1d43e3e9b63bbf13593bc13de46be
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 乐器没有声音，但它们的位置在说话：琴弓压着乐谱，笛子横在旁边。库尔贝把“演奏结束”画成一个静止的瞬间。

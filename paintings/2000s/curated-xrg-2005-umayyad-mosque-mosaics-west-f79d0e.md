@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Heretiq
+  date_original: 7 August 2005 (according to Exif data)
+  source_year: 2005
+  license: CC BY-SA 3.0
+  object_name: Umayyad Mosque-Mosaics west
+  description: 'Damascus , Syria - Umayyad Mosque : a detail of mosaics at the western side of the courtyard.'
 ---
 
 ## 中文

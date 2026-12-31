@@ -158,6 +158,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1623–25，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![一位热那亚女士和她的孩子，油画，c. 1623–25](https://pre19century.chenhua.net/paintings/1620s/a-genoese-lady-with-her-child-1623-dcee0454.jpg)

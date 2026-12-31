@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author Unknown author
+  date_original: '2007-09-22 19:46:08'
+  source_year: 2007
+  license: Public domain
+  object_name: An3 woman
+  description: Mural Art in Anak Tomb No. 3. Painting in Anak Tomb No. 3, the 67th national treasure of Korea.
 ---
 
 ## 中文

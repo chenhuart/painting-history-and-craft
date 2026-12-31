@@ -147,8 +147,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Faqscl
+  date_original: '2019-08-09 16:52:44'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Double leaf from an album - Iran, Ispahan (?) - early 17th century - Louvre - OA 7098 and 7099
+  description: Double page d'un album - Iran, Ispahan (?) - début du 17ème siècle - Louvre - OA 7098 et 7099 - Encre, couleurs
+    et or sur papier - Legs Georges Marteau
 ---
 
 ## 中文

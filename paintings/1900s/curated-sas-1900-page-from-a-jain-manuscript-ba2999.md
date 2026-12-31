@@ -145,8 +145,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown artist Unknown artist
+  date_original: Mid 15th century
+  source_year: null
+  license: Public domain
+  object_name: Page from a Jain manuscript
+  description: Page from a Jain manuscript. Jaunpur, Gujarat, Mid 15th century. Opaque watercolor and gold on paper. 11.8
+    x 29.4 cm. Museum of Fine Arts, Boston 66.151
 ---
 
 ## 中文

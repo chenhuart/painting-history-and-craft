@@ -153,6 +153,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-handmaiden-again-pleads-for-the-death-of-the-prince-from-a-1555-82d18645.jpg)

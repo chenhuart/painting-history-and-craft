@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: viewer.cbl.ie
+  date_original: between 1650 and 1700 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1650-00-00T00:00:00Z/9,P1326,+1700-00-00T00:00:00Z/9
+  source_year: 1650
+  license: Public domain
+  object_name: Portrait of a Safavid official. Unknown artist, Isfahan, 1650-1700
+  description: 'Manuscript Object no: Per 265.5 Title: Portrait of a Safavid official Artist and production place: Unknown,
+    Isfahan Production date: 1650-1700 Dimensions: 231 mm x 177 mm (height x width) Material: Paper (material) Pigment (material)
+    Gold C'
 ---
 
 ## 中文

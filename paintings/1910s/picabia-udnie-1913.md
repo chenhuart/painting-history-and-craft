@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 立体主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Francis_Picabia%2C_1913%2C_Udnie_%28Young_American_Girl%2C_The_Dance%29%2C_oil_on_canvas%2C_290_x_300_cm%2C_Mus%C3%A9e_National_d%E2%80%99Art_Moderne%2C_Centre_Georges_Pompidou%2C_Paris..jpg/1280px-Francis_Picabia%2C_1913%2C_Udnie_%28Young_American_Girl%2C_The_Dance%29%2C_oil_on_canvas%2C_290_x_300_cm%2C_Mus%C3%A9e_National_d%E2%80%99Art_Moderne%2C_Centre_Georges_Pompidou%2C_Paris..jpg
+image: https://paint20c.chenhua.net/paintings/1910s/picabia-udnie-1913-38f2c592.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/82/Francis_Picabia%2C_1913%2C_Udnie_%28Young_American_Girl%2C_The_Dance%29%2C_oil_on_canvas%2C_290_x_300_cm%2C_Mus%C3%A9e_National_d%E2%80%99Art_Moderne%2C_Centre_Georges_Pompidou%2C_Paris..jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -126,6 +126,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1913, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 1281
+image_bytes: 368162
+image_original_sha256: 4738018ff1ced92a20f8aa2a1493fb99f94b4cedf710873c3ae9dbf082f36c1f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 这不是一张可以“认出来”的肖像。中央的白与黑像身体的残影，绿色和橙色像节拍；字母把画拉回海报的世界。皮卡比亚把舞蹈画成一种速度，而不是一个舞者。
@@ -142,6 +154,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 This is not a "recognizable" portrait. The white and black in the center are like the afterimage of the body, and the green and orange are like the beat; the letters bring the painting back to the world of posters. Picabia painted dance as a speed rather than a dancer.
 Picabia, "Oudne (American Girl, Dance)", 1913, oil on canvas, 290 × 300 cm, Center Pompidou, Paris. The picture is almost square, with gray, black, and white sections surrounding a white and black shape in the center; green, blue, and orange intersperse like the beat of a dance, with "UDNIE" written on the top.
-This painting was drafted in 1912 and completed in 1913. The title UDNIE is a word coined by Picabia, which has both "dance" and "America" ​​implications. The picture is almost square. The white and black figure in the center is like the afterimage of the body. The green, blue and orange sections around it are like the beat. The letters at the top bring the picture back to the world of posters.
+This painting was drafted in 1912 and completed in 1913. The title UDNIE is a word coined by Picabia, which has both "dance" and "America" implications. The picture is almost square. The white and black figure in the center is like the afterimage of the body. The green, blue and orange sections around it are like the beat. The letters at the top bring the picture back to the world of posters.
 When looking at this painting, first look for the center: the white and black form is the only "person", and the rest are all the sections surrounding it; then look at the colors: green and orange are like drums in the gray and black surface, leading the line of sight to the center.
 This is not a "recognizable" portrait. Picabia painted dance as a speed rather than a dancer. Along the lines of Cubism, this painting is an abstract statement of the machine-age body.

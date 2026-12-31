@@ -148,8 +148,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jacob Lawrence
+  date_original: '2011-10-22 14:39:54'
+  source_year: 2011
+  license: Public domain
+  object_name: Douglass argued against John Brown's plan to attack the arsenal at Harpers Ferry
+  description: 'General notes: Painting'
 ---
 
 ## 中文

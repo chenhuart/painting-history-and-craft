@@ -146,6 +146,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1500s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![博士来朝，油画，1500s](https://pre19century.chenhua.net/paintings/1500s/adoration-of-the-magi-1500-25fc3c56.jpg)

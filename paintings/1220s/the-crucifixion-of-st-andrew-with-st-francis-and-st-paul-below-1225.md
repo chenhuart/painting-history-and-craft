@@ -150,6 +150,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件蛋彩样本，年代著录为c. 1230s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![圣安德烈受难图，下方有圣方济各和圣保罗，蛋彩，c. 1230s](https://pre19century.chenhua.net/paintings/1220s/the-crucifixion-of-st-andrew-with-st-francis-and-st-paul-below-1225-9f69182b.jpg)

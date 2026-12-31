@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件油画（亚麻布）样本，年代著录为c. 1838，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 c. 1838，法国 巴黎。让-奥古斯特-多米尼克·安格尔的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

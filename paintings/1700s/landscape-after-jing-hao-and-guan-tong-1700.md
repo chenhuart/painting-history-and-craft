@@ -157,6 +157,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为1700s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![仿荆浩、关仝山水图，纸本水墨，1700s](https://pre19century.chenhua.net/paintings/1700s/landscape-after-jing-hao-and-guan-tong-1700-12ff376b.jpg)

@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Gr8shpr
+  date_original: '2006-07-04'
+  source_year: 2006
+  license: CC BY-SA 4.0
+  object_name: Constable Painting in gallery DuPont Circle
+  description: Famous works of art to photograph
 ---
 
 ## 中文

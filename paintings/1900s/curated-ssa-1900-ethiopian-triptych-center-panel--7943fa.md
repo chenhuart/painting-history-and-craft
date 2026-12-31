@@ -156,8 +156,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous ( Ethiopia ) Unknown author
+  date_original: late 17th century-early 18th century
+  source_year: null
+  license: Public domain
+  object_name: Triptych Center Panel with Mary and Her Son and Christ Teaching the Apostles
+  description: The imposing figures of Mary with Her Son dominate the center scene. The large, watchful eyes, always powerful
+    in Ethiopian icons, are especially impressive here, as are the fine details of the speckled and jeweled robes. The resurrected
+    Ch
 ---
 
 ## 中文

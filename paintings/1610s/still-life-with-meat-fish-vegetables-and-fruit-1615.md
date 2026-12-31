@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为c. 1615–20，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![静物：肉类、鱼类、蔬菜和水果，木板油画，c. 1615–20](https://pre19century.chenhua.net/paintings/1610s/still-life-with-meat-fish-vegetables-and-fruit-1615-f7960f95.jpg)

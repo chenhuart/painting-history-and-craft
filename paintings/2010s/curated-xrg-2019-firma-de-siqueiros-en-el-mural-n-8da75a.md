@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Luis Alvaz
+  date_original: '2019-11-01 16:38:04'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Firma de Siqueiros en el mural Nueva democracia 01
+  description: Firma de Siqueiros en el mural Nueva democracia
 ---
 
 ## 中文

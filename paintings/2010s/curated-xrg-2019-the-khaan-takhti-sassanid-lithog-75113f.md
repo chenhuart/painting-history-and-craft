@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Valen1988
+  date_original: '2019-06-10 09:59:04'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: The khaan-takhti Sassanid lithograph 03
+  description: This is a photo of a monument in Iran identified by the ID
 ---
 
 ## 中文

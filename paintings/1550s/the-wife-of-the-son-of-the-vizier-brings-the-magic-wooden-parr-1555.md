@@ -167,6 +167,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-wife-of-the-son-of-the-vizier-brings-the-magic-wooden-parr-1555-aa4e88fa.jpg)

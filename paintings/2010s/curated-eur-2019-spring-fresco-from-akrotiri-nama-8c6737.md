@@ -144,8 +144,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Zde
+  date_original: '2019-06-11 16:22:57'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Spring fresco from Akrotiri, NAMA BE 1974.29, 191205
+  description: Spring fresco (wall painting) from Akrotiri. Part of the Room D1 from Akrotiri. 16th century BC by desctription
+    in the Museum, rather 17th century BC (before the Thera explosion ca 1628 BC). National Archaeological Museum of Athens
+    BE 1974.
 ---
 
 ## 中文

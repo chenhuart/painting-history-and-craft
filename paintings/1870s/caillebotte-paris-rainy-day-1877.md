@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 印象主义核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Gustave_Caillebotte_-_Paris_Street%2C_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg/1280px-Gustave_Caillebotte_-_Paris_Street%2C_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg
+image: https://paint19c.chenhua.net/paintings/1870s/caillebotte-paris-rainy-day-1877-2c66b8c7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bf/Gustave_Caillebotte_-_Paris_Street%2C_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -117,6 +117,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1877, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1280
+image_height: 994
+image_bytes: 328244
+image_original_sha256: 8c4a03247198231f018147f655f57ea59d7e80b3b54f0f4786d504150289aeb0
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 雨刚停，或者正要下。路面像一块刚擦过的玻璃，人走在自己倒影的上方；画面最清楚的是石头，最不清楚的是人的脸。

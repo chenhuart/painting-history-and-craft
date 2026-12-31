@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Johannes Vermeer
+  date_original: '1665'
+  source_year: 1665
+  license: Public domain
+  object_name: 'Dutch: Meisje met de parel Girl with a Pearl Earring title QS:P1476,nl:"Meisje met de parel " label QS:Lnl,"Meisje
+    met de parel " label QS:Les,"La joven de la p'
+  description: ''
 ---
 
 ## 中文

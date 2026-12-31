@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jan van Eyck
+  date_original: 1434 date QS:P571,+1434-00-00T00:00:00Z/9
+  source_year: 1434
+  license: Public domain
+  object_name: The Arnolfini Portrait label QS:Les," Retrato de Giovanni Arnolfini y su esposa " label QS:Ltr,"Jan van Eyck'in
+    Arnolfini'nin Evlenmesi adlı tablosu" label QS:L
+  description: ''
 ---
 
 ## 中文

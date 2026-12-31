@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: artist unknown
+  date_original: circa 730 AD
+  source_year: null
+  license: Public domain
+  object_name: Herod's Temple
+  description: Painting of Herod's temple in the Dura-Europos synagogue
 ---
 
 ## 中文

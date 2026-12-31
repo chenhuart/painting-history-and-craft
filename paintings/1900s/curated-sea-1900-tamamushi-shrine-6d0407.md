@@ -146,8 +146,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Tokyo Fine Arts School and Tokyo Music School]]
+  date_original: '2016-08-12 10:50:47'
+  source_year: 2016
+  license: Public domain
+  object_name: Tamamushi Shrine
+  description: ''
 ---
 
 ## 中文

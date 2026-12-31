@@ -149,8 +149,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ArchaiOptix
+  date_original: '2015-09-13 12:23:10'
+  source_year: 2015
+  license: CC BY-SA 4.0
+  object_name: Wall painting - garden (viridarium) - Rome (villa of Livia at Via Flaminia) - Roma MNR PMaT - 01
+  description: '- object type: wall painting (fresco) - description: garden (viridarium) - period / date: early augustean,
+    second style of pompeian wall painting, 30-20 BC - findspot: Rome, Via Flaminia, villa of Livia Drusilla (wife of Augustus)
+    "ad galli'
 ---
 
 ## 中文

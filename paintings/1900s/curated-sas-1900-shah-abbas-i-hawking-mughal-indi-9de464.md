@@ -146,8 +146,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: British Museum
+  date_original: late 17th century
+  source_year: null
+  license: Public domain
+  object_name: Shah ʿAbbas I hawking, Mughal India, late 17th century
+  description: Shah ʿAbbas I hawking. Single-page painting mounted on detached album folio. Full-length portrait of Shah holding
+    a hawk. Gold halo around Shah's head. Upper half of image features a green ground and lower half, a brown ground. Several
+    colo
 ---
 
 ## 中文

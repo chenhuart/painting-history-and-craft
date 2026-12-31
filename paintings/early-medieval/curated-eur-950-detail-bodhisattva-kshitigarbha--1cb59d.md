@@ -151,8 +151,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Anonymous Unknown author
+  date_original: '2009-04-21 11:51:00'
+  source_year: 2009
+  license: Public domain
+  object_name: Detail, Bodhisattva Kshitigarbha and The Ten Kings of Hell. X century, Dunhuang, Musee Guimet, Paris (cropped)
+  description: Bodhisattva Kshitigarbha and The Ten Kings of Hell. X century, Dunhuang, Musée Guimet, Paris.
 ---
 
 ## 中文

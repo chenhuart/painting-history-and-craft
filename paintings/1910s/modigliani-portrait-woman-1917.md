@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 现代主义补画（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1951.358/1951.358_web.jpg
+image: https://paint20c.chenhua.net/paintings/1910s/modigliani-portrait-woman-1917-cc8efa18.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1951.358/1951.358_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -122,6 +122,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated c. 1917–
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 663
+image_height: 893
+image_bytes: 91967
+image_original_sha256: 312ee0f8f267fc8e123d0b5515207c4d352ee446ca10b8a6c42f4f819e2ca9e2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为c. 1917–18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 长颈、杏仁眼、没有瞳孔。莫迪利亚尼把脸拉成一条竖线，像在雕刻一块木头；眼睛空着，反而更像在看你。

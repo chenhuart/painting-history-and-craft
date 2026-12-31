@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: commons
 classification: 现代主义补画（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/f/f2/Luxe%2C_calme_et_volupt%C3%A9%2C_par_Henri_Matisse.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/matisse-luxe-calme-volupte-1904-a6b22c15.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f2/Luxe%2C_calme_et_volupt%C3%A9%2C_par_Henri_Matisse.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -122,6 +122,18 @@ purpose_en: Adds a Oil on canvas sample to the 欧洲 sequence, dated 1904, for 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 800
+image_height: 667
+image_bytes: 174637
+image_original_sha256: 59bca9b7b34a6efa5794c571010c3032e82252fc739c7678c573358189078a35
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件油画样本，年代著录为1904，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 马蒂斯把海滨画成一个不存在的天堂：裸女、小船、松树，颜色比现实更亮，笔触比印象派更粗。题目来自波德莱尔的诗，画却把诗变成了可以躺下来的地方。

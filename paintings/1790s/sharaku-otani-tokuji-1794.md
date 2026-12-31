@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 浮世绘核心作品（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1930.206/1930.206_web.jpg
+image: https://pre19century.chenhua.net/paintings/1790s/sharaku-otani-tokuji-1794-8ad19ac4.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1930.206/1930.206_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -118,6 +118,18 @@ purpose_en: Adds a Color woodblock print sample to the 亚洲 sequence, dated 17
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 636
+image_height: 900
+image_bytes: 128348
+image_original_sha256: 160e76fbac905f5c89f28dc9ef658fa89d4a2147a0029af5c052ded5a485c455
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件版画（彩色木刻）样本，年代著录为1794，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一张脸就是一台戏。写乐不画身体，只画表情里的那点不对劲：眉毛、嘴角、斜过去的眼珠，全都在说这个人不可信。

@@ -167,6 +167,9 @@ collection_tier: core
 purpose_zh: 为中南美图像序列补充一件壁画样本，年代著录为500–550，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![描绘贵族男子和龙舌兰叶的壁画残片，壁画，500–550](https://pre19century.chenhua.net/paintings/500s/mural-fragment-with-elite-male-and-maguey-cactus-leaves-500-d7f10ab5.jpg)

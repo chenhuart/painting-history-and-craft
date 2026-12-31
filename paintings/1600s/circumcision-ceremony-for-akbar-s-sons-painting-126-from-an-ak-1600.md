@@ -165,6 +165,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1602–3，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![阿布·法兹尔（印度，1551–1602年）的阿克巴传（Akbar-nama）第126幅画作：阿克巴的儿子们行割礼仪式，蛋彩，c. 1602–3](https://pre19century.chenhua.net/paintings/1600s/circumcision-ceremony-for-akbar-s-sons-painting-126-from-an-ak-1600-8350c2ff.jpg)

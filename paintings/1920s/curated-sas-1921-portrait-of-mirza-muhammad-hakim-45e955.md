@@ -159,8 +159,15 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Aqa Riza
+  date_original: Late 16th or early 17th century
+  source_year: null
+  license: Public domain
+  object_name: Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
+    Ink, colors, and gold on paper, British Museum, Londo
+  description: 'Portrait of Mirza Muhammad Hakim With a Notebook of Verses. Aqa Riza (?). Late 16th or early 17th century.
+    Ink, colors, and gold on paper, British Museum, London (1921-10-11-03) "Fig. 11. Aqa Riza (?), Portrait of Mirza Muhammad
+    Hakim with '
 ---
 
 ## 中文

@@ -110,6 +110,9 @@ collection_tier: core
 purpose_zh: 为西亚·北非图像序列补充一件灰泥壁画样本，年代著录为约前 1350，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ## 中文
@@ -125,5 +128,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 This fragment comes from the tomb of Nebamun in Thebes and was painted around 1350 BC. The owner of the tomb, Nebamun, stood on a small boat, holding a curved wooden staff, hunting water birds in the papyrus bushes; there were cats, fish and lotus flowers beside the boat, and the surroundings were filled with images.
-The murals in ancient Egyptian tombs do not pursue instant reality, but present an idealized swamp hunt to the viewer: the bodies of the characters are spliced ​​according to the symbols on the front and side, the sizes are arranged according to their identities, and the animals and plants are depicted with particular precision. Here the swamp is both a fertile estate and a sacred site of rebirth.
+The murals in ancient Egyptian tombs do not pursue instant reality, but present an idealized swamp hunt to the viewer: the bodies of the characters are spliced according to the symbols on the front and side, the sizes are arranged according to their identities, and the animals and plants are depicted with particular precision. Here the swamp is both a fertile estate and a sacred site of rebirth.
 When looking at this painting, you might as well look at the outstretched hands and flying birds first, and then look at the dense papyrus and patterns: the image presses action, identity and afterlife wishes on the same wall, becoming one of the most mature examples of ancient Egyptian painting.

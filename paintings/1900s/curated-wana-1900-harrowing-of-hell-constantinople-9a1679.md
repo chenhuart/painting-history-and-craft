@@ -148,8 +148,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Constantinople school
+  date_original: late 14th century
+  source_year: null
+  license: Public domain
+  object_name: Harrowing of hell (Constantinople, 14th c.)
+  description: Η Εις Άδου Κάθοδος τέλη 14ου αιώνα, 47,2x62εκ. άγνωστος ζωγράφος από την Κωνσταντινούπολη Η εικόνα παρουσιάζει
+    την Ανάσταση του Χριστού, η οποία στη βυζαντινή τέχνη αποδίδεται με την Κάθοδο του Χριστού στον Άδη, σύμφωνα και με το
+    απόκρυφο ε
 ---
 
 ## 中文

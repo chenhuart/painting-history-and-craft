@@ -166,6 +166,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1560，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![占星师预言，新生的王子将在十三岁时遭遇一场灾难，但他将能够克服这场灾难，出自图提·纳玛（鹦鹉记），蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-astrologer-predicts-a-calamity-for-the-newly-born-prince-i-1555-ff34ed10.jpg)

@@ -145,8 +145,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Ymblanter
+  date_original: 11 August 2019, 22:18:07 −09:00
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: MUNAE Stela 6
+  description: Stela 6, from Naranjo, Guatemala. Late Classic period (600 to 900 CE). The stela commemorates the inauguration
+    of K'ahk' Ukalaw Chan Chaahk (Aj Took' Ti') which occurred on 20 November 755. MUNAE, photo taken at the Maya exhibition
+    at the R
 ---
 
 ## 中文

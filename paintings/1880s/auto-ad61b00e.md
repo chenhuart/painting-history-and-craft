@@ -134,6 +134,9 @@ collection_tier: core
 purpose_zh: 为中南美图像序列补充一件油画样本，年代著录为1885，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885](https://paint19c.chenhua.net/paintings/1880s/auto-ad61b00e-6db830e6.jpg)

@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 现代主义补画（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1963.1/1963.1_web.jpg
+image: https://paint20c.chenhua.net/paintings/1920s/schwitters-little-dance-1920-040c2bf3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1963.1/1963.1_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -122,6 +122,18 @@ purpose_en: Adds a Collage sample to the 欧洲 sequence, dated 1920, for compar
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 671
+image_height: 900
+image_bytes: 95458
+image_original_sha256: 05a99f92ff04ad06b9e4c3ce9e53459db14abecde6dbb1d76f9c9e0bf2c81b71
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件拼贴样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 车票、报纸、色纸拼在一起，边缘参差。施维特斯不画“垃圾”，他把垃圾重新排成节奏；《小舞蹈》的名字说的就是这种节奏。

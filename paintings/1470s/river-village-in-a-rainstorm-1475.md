@@ -159,6 +159,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为c. 1480–1507，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![暴雨中的河畔村庄，绢本设色，c. 1480–1507](https://pre19century.chenhua.net/paintings/1470s/river-village-in-a-rainstorm-1475-875cbfc1.jpg)

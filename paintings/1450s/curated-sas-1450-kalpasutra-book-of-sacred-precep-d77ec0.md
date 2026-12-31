@@ -148,8 +148,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: circa 1450 date QS:P571,+1450-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1450
+  license: Public domain
+  object_name: Kalpasutra (Book of Sacred Precepts) Manuscript (image 1 of 2)
+  description: 'India, Gujarat or Rajasthan, circa 1450 Manuscripts Ink, opaque watercolor, and gold on paper; Cover is silk
+    brocade Image: 4 1/2 x 2 3/4 in. (11.43 x 6.99 cm) each; Sheet: 4 1/2 x 10 7/16 in. (11.43 x 26.51 cm); Cover: 4 7/8 x
+    10 7/16 in. '
 ---
 
 ## 中文

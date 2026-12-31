@@ -149,8 +149,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Indian School of the 17th century (AD) (Mughal)
+  date_original: 17 th century date QS:P,+1650-00-00T00:00:00Z/7
+  source_year: 1650
+  license: Public domain
+  object_name: Shahriyar, Indian School of the 17th century AD
+  description: Shahriyar ink and pigments on paper 5.3 x 4.2 cm. This Mughal drawing, Walters manuscript leaf W.697 is of
+    a young man, identified by the inscription as Shahriyar, who was the youngest son of the 4th Mughal Emperor Jahangir (died
+    1037 AH/AD
 ---
 
 ## 中文

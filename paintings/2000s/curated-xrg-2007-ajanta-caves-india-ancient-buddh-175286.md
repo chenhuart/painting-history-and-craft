@@ -146,8 +146,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Vyacheslav Argenberg
+  date_original: '2007-10-16 11:35:14'
+  source_year: 2007
+  license: CC BY 4.0
+  object_name: Ajanta Caves, India, Ancient Buddhist temple (monastery)
+  description: Visitors walk the grounds of ancient megalithic temple, to appear like ghosts in slow motion. These caves are
+    carved out of basalt rock of a cliff. The central square space of the interior of the monasteries (viharas) is defined
+    by square c
 ---
 
 ## 中文

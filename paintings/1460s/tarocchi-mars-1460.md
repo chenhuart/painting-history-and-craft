@@ -153,6 +153,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件铜版画样本，年代著录为before 1467，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
 

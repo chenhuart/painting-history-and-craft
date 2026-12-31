@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 现代主义补画（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1961.154/1961.154_web.jpg
+image: https://paint20c.chenhua.net/paintings/1920s/klee-tightrope-walker-1923-a5d2e09d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1961.154/1961.154_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -121,6 +121,18 @@ purpose_en: Adds a Color lithograph sample to the 欧洲 sequence, dated 1923, f
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 557
+image_height: 893
+image_bytes: 144283
+image_original_sha256: 62339d92ff73f4495a38ce196bef709bc782ef6f577747347787219730bedd65
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色石版画样本，年代著录为1923，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一根细线横过画面，线上一个简笔人。克利把“平衡”画成一条线：没有重力，没有舞台，只有线和人互相试探。

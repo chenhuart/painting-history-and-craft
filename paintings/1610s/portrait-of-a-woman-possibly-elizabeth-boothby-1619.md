@@ -147,6 +147,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件木板油画样本，年代著录为1619，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![一位女士的肖像，可能是伊丽莎白·布思比，木板油画，1619](https://pre19century.chenhua.net/paintings/1610s/portrait-of-a-woman-possibly-elizabeth-boothby-1619-43fab19f.jpg)

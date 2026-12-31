@@ -171,6 +171,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，蛋彩，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-old-woman-with-joseph-from-a--1603-9d7b4d52.jpg)

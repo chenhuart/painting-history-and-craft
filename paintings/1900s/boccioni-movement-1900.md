@@ -49,7 +49,7 @@ usage_code: U1
 fetched_at: '2026-11-28'
 upstream: cleveland
 classification: 现代主义补画（馆藏开放数据）
-image: https://openaccess-cdn.clevelandart.org/1971.38/1971.38_web.jpg
+image: https://paint20c.chenhua.net/paintings/1900s/boccioni-movement-1900-80e037ff.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1971.38/1971.38_web.jpg
 image_credit: 克利夫兰艺术博物馆，CC0
 image_credit_en: Cleveland Museum of Art, CC0
@@ -122,6 +122,18 @@ purpose_en: Adds a Lithograph sample to the 欧洲 sequence, dated early 1900s, 
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 900
+image_height: 693
+image_bytes: 122992
+image_original_sha256: af8d1984c6c5526f12d055f58abb3754b6a445886d47e2e6da45008a5122270b
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件石版画样本，年代著录为early 1900s，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 一个骑手俯身在车把上，身体和车轮被拉成速度的斜线。波丘尼画的不是自行车，是“经过”这件事：人和机器一起变成方向。

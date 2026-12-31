@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: ''
+  date_original: between 200 and 299 date QS:P,+250-00-00T00:00:00Z/7,P1319,+0200-00-00T00:00:00Z/9,P1326,+0299-00-00T00:00:00Z/9
+  source_year: 1319
+  license: Public domain
+  object_name: 'French: Linceul d''enfant label QS:Lfr,"Linceul d''enfant"'
+  description: ''
 ---
 
 ## 中文

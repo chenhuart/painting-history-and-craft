@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 北宋山水核心作品（共享资源公版图像，AI 辅助核对）
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Xuejinghanlintu.jpg/1280px-Xuejinghanlintu.jpg
+image: https://pre19century.chenhua.net/paintings/1000s/fan-kuan-snow-forest-1025-1cf5260b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fc/Xuejinghanlintu.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Ink and colour on silk sample to the 中国 sequence, dated �
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1280
+image_height: 1540
+image_bytes: 789236
+image_original_sha256: 9fdaad1eb3dccdcf5777ba1abc02a0fa9bce0cef1905125cf443f76e4480a2ba
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1000–1030，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 雪把山分成几层：近处的寒林是黑的，中景的寺院是灰的，远处的峰是淡的。范宽不画雪本身，他画雪压过之后留下的空白。

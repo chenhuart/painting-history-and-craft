@@ -164,6 +164,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1605–10，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑，蛋彩，c. 1605–10](https://pre19century.chenhua.net/paintings/1600s/a-courtier-possibly-khan-alam-holding-a-spinel-and-a-deccan-sw-1600-eb16b0dc.jpg)

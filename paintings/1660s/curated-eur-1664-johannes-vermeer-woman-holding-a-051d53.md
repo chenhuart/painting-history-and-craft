@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Johannes Vermeer
+  date_original: c. 1664
+  source_year: 1664
+  license: Public domain
+  object_name: Woman Holding a Balance title QS:P1476,en:"Woman Holding a Balance" label QS:Len,"Woman Holding a Balance"
+  description: ''
 ---
 
 ## 中文

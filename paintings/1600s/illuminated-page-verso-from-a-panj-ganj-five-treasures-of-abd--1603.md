@@ -169,6 +169,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1603–7，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部波斯长篇叙事诗：优素福与祖莱哈（约瑟夫与，蛋彩，1603–7](https://pre19century.chenhua.net/paintings/1600s/illuminated-page-verso-from-a-panj-ganj-five-treasures-of-abd--1603-e3ec280d.jpg)

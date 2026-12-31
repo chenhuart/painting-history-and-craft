@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Frank Vincentz
+  date_original: '2015-06-07 13:10:55'
+  source_year: 2015
+  license: CC BY-SA 3.0
+  object_name: Düsseldorf - Ehrenhof + Tonhalle + NRW-Forum 01 ies
+  description: Ehrenhof mit Tonhalle und NRW-Forum in Düsseldorf
 ---
 
 ## 中文

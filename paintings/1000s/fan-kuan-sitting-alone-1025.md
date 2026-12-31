@@ -47,7 +47,7 @@ usage_code: U1
 fetched_at: '2026-11-29'
 upstream: commons
 classification: 北宋山水核心作品（共享资源公版图像，AI 辅助核对）
-image: https://upload.wikimedia.org/wikipedia/commons/9/90/Fan_Kuan-Sitting_Alone_by_a_Stream.jpg
+image: https://pre19century.chenhua.net/paintings/1000s/fan-kuan-sitting-alone-1025-62d3e522.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/Fan_Kuan-Sitting_Alone_by_a_Stream.jpg
 image_credit: 维基共享资源，Public domain
 image_credit_en: Wikimedia Commons, Public domain
@@ -121,6 +121,18 @@ purpose_en: Adds a Ink and light colour on silk sample to the 中国 sequence, d
 record_class: painting
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 968
+image_height: 1417
+image_bytes: 411513
+image_original_sha256: 7e580db1c340761dd6b123d5b1f61db4d1a648c2701d1a26b0efb1cd51c0b5e2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件绢本设色样本，年代著录为约1000–1030，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 山很大，人很小，但人没有被山吞掉。他坐在水边，背后是六棵树，前面是一条河；画面把“看山”变成一件可以坐下来的事。

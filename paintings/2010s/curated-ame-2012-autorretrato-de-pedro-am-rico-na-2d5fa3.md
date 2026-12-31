@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Halley Pacheco de Oliveira
+  date_original: '2012-10-06 12:53:37'
+  source_year: 2012
+  license: CC BY-SA 3.0
+  object_name: Autorretrato de Pedro Américo na Batalha do Avaí
+  description: Museu Nacional de Belas Artes - Rio de Janeiro - Pedro Américo - Autorretrato de Pedro Américo na pintura Batalha
+    do Avaí (soldado com número 33 no quepe) - 1877 - Florença - Itália
 ---
 
 ## 中文

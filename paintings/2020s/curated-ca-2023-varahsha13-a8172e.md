@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Umid1108
+  date_original: '2023-05-30 15:13:47'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Varahsha13
+  description: 'Varaxsha: Buxoro viloyati, Buxoro'
 ---
 
 ## 中文

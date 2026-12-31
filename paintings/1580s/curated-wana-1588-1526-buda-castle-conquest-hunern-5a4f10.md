@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Lokman
+  date_original: '1588'
+  source_year: 1588
+  license: Public domain
+  object_name: 1526-Buda Castle Conquest-Hunername-detail
+  description: Illustrations of Ottoman soldiers from the Hünernâme of 1588 by Lokman
 ---
 
 ## 中文

@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Commonists
+  date_original: '2021-05-02 09:56:42'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Ancient Roman frescos in Casa del Criptoportico (Pompeii)
+  description: Ancient Roman frescos in Casa del Criptoportico (Pompeii)
 ---
 
 ## 中文

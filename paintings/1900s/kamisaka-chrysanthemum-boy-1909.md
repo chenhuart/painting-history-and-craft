@@ -131,6 +131,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件素描样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 神坂雪佳为《百世界之花》画的菊童，线条和图案几乎同等重要；这是1909年的设计性绘画。

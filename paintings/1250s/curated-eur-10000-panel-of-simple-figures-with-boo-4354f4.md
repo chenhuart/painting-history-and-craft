@@ -8,9 +8,9 @@ title: 《Panel of simple figures with boomerangs - Google Art Project》
 title_en: Panel of simple figures with boomerangs - Google Art Project
 title_original: Panel of simple figures with boomerangs - Google Art Project
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1250
-date_label: '1250'
-date_label_en: '1250'
+year: -4000
+date_label: 约公元前4000–前2000年
+date_label_en: c. 4000–2000 BCE
 era: 19世纪前
 period: 400-1300
 kind: 尘世
@@ -55,29 +55,30 @@ image_century: pre19century
 image_repo: pre19century
 image_original_sha256: d1f6ece191003ee111972267749f5374889d455e24aac63baa2881bdd8fe5b32
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist (Australian)，1250）
-image_alt_en: Panel of simple figures with boomerangs - Google Art Project (Unknown artist Unknown artist (Australian), 1250)
+image_alt_zh: 《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist (Australian)，公元前4000–前2000年）
+image_alt_en: Panel of simple figures with boomerangs - Google Art Project (Unknown artist Unknown artist (Australian), 4000–2000
+  BCE)
 image_credit: 维基共享资源，Public domain；原作：Unknown artist Unknown artist (Australian)；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Unknown artist Unknown artist (Australian); file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Panel of simple figures with boomerangs - Google Art Project.jpg；Public domain；数字复制件。
 description_zh: 在欧洲的欧洲传统绘画脉络里，《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist
-  (Australian)，约1250年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+  (Australian)，约公元前4000–前2000年年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 description_en: 'Panel of simple figures with boomerangs - Google Art Project by Unknown artist Unknown artist (Australian)
-  (c. 1250) is a Oil painting work in the Traditional painting of Europe tradition of Europe. The image opens a landscape
+  (c. 4000–2000 BCE) is a Oil painting work in the Traditional painting of Europe tradition of Europe. The image opens a landscape
   theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
   the object.'
-note: 在欧洲的欧洲传统绘画脉络里，《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist (Australian)，约1250年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在1250年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 1250 and supporting
-  comparison with related works.
-why_here_zh: 《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist ，约1250年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
+note: 在欧洲的欧洲传统绘画脉络里，《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist (Australian)，约公元前4000–前2000年年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为欧洲序列补充一件油画样本，扩展该地区在公元前4000–前2000年年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Oil painting sample to the Europe sequence, broadening the region's visual record around 4000–2000 BCE
+  and supporting comparison with related works.
+why_here_zh: 《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist ，约公元前4000–前2000年年）纳入欧洲图像序列，作为油画与风景题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察欧洲传统绘画在不同年代与媒介条件下的延续与变化。
 why_here_en: In the Europe sequence, Panel of simple figures with boomerangs - Google Art Project (Unknown artist Unknown
-  artist (Australia, 1250) serves as a Oil painting example of landscape imagery and a point of comparison with related works
-  from the same region and across regions.
+  artist (Australia, 4000–2000 BCE) serves as a Oil painting example of landscape imagery and a point of comparison with related
+  works from the same region and across regions.
 story_routes:
 - mountains-landscape
 - sky-sea-mountain-sublime
@@ -88,12 +89,12 @@ collection_tier: core
 record_class: painting
 key_facts_zh:
 - 作者/地域：Unknown artist Unknown artist (Australian)（欧洲）
-- 年代：1250；媒材：油画
+- 年代：公元前4000–前2000年；媒材：油画
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Unknown artist Unknown artist (Australian) (欧洲)'
-- 'Date: 1250; medium: Oil painting'
+- 'Date: 4000–2000 BCE; medium: Oil painting'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -122,11 +123,11 @@ license_snapshot:
   credit: iwGEeeIUhgnzSQ at Google Cultural Institute  maximum zoom level
   description: Panel of simple figures with boomerangs - Google Art Project is a oil painting from Europe, dated around 10000;
     see the Wikimedia Commons file page for cataloguing.
-  date_original: '1250'
+  date_original: 4000–2000 BCE
   source_ref: File:Panel of simple figures with boomerangs - Google Art Project.jpg
   file_or_record: File:Panel of simple figures with boomerangs - Google Art Project.jpg
 evidence:
-  claim: 'Panel of simple figures with boomerangs - Google Art Project (1250), Unknown artist Unknown artist (Australian);
+  claim: 'Panel of simple figures with boomerangs - Google Art Project (4000–2000 BCE), Unknown artist Unknown artist (Australian);
     Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Panel of simple figures with boomerangs - Google Art Project.jpg
@@ -153,13 +154,19 @@ commons_verification:
   object_name: Panel of simple figures with boomerangs title QS:P1476,en:"Panel of simple figures with boomerangs" label QS:Len,"Panel
     of simple figures with boomerangs"
   description: ''
+year_previous: 1250
+year_revision:
+  date: '2026-12-31'
+  from: 1250
+  to: -4000
+  basis: 'Round 44 manual review: Commons date (-4000 - -2000), Australian Aboriginal rock painting'
 ---
 
 ## 中文
 
 ![《Panel of simple figures with boomerangs - Google Art Project》](https://pre19century.chenhua.net/paintings/1250s/curated-eur-10000-panel-of-simple-figures-with-boo-4354f4-93e5b604.jpg)
 
-在欧洲的欧洲传统绘画脉络里，《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist (Australian)，约1250年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+在欧洲的欧洲传统绘画脉络里，《Panel of simple figures with boomerangs - Google Art Project》（Unknown artist Unknown artist (Australian)，约公元前4000–前2000年年）是一件以油画完成的风景题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，油画的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 欧洲的图像历史跨越多种媒介、语言与政治共同体。油画作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -169,9 +176,9 @@ commons_verification:
 
 ## English
 
-![Panel of simple figures with boomerangs - Google Art Project](https://pre19century.chenhua.net/paintings/1250s/curated-eur-10000-panel-of-simple-figures-with-boo-4354f4-93e5b604.jpg)
+![Panel of simple figures with boomerangs - Google Art Project](https://pre19century.chenhua.net/paintings/4000–2000 BCEs/curated-eur-10000-panel-of-simple-figures-with-boo-4354f4-93e5b604.jpg)
 
-Panel of simple figures with boomerangs - Google Art Project by Unknown artist Unknown artist (Australian) (c. 1250) is a Oil painting work in the Traditional painting of Europe tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Panel of simple figures with boomerangs - Google Art Project by Unknown artist Unknown artist (Australian) (c. 4000–2000 BCE) is a Oil painting work in the Traditional painting of Europe tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Europe spans many media, languages and political communities. Oil painting works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

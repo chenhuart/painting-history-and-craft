@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件绢本水墨样本，年代著录为c. 1256，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![终南山王维，绢本水墨，c. 1256](https://pre19century.chenhua.net/paintings/1250s/scholar-reclining-and-watching-rising-clouds-poem-by-wang-wei-1251-9a4b4548.jpg)

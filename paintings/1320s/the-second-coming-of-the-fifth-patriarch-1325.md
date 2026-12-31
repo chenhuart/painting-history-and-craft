@@ -160,6 +160,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件纸本水墨样本，年代著录为c. mid-1300s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![第五代祖师的第二次降临，纸本水墨，c. mid-1300s](https://pre19century.chenhua.net/paintings/1320s/the-second-coming-of-the-fifth-patriarch-1325-ec3dfc64.jpg)

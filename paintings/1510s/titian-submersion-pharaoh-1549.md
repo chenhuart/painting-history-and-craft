@@ -135,6 +135,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1514–15, printed 1549，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 ![《红海中的法老军队覆灭》](https://pre19century.chenhua.net/paintings/1510s/titian-submersion-pharaoh-1549-6d037765.jpg)
 

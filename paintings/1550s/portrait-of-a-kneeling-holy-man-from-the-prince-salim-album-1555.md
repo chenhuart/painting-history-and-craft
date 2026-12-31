@@ -164,6 +164,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为c. 1556–60; border c. 1602，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![跪着的圣人肖像，选自萨利姆王子画册，蛋彩，c. 1556–60; border c. 1602](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-kneeling-holy-man-from-the-prince-salim-album-1555-eeace280.jpg)

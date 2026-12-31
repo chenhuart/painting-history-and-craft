@@ -145,8 +145,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Alieh Saadatpour
+  date_original: '2006'
+  source_year: 2006
+  license: CC BY 2.0
+  object_name: Elephants relief Taq-e Bustan V
+  description: Detail of the left part of the boar hunting scene rock relief at Taq-e Bustan said "Taq-e Bustan V", carved
+    by Sasanian king Khosrow II showing domestic elephants. Province of Kermanshah, Iran.
 ---
 
 ## 中文

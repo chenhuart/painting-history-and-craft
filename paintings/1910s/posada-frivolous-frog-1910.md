@@ -132,6 +132,9 @@ collection_tier: core
 purpose_zh: 为中南美图像序列补充一件版画样本，年代著录为before 1913，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 波萨达的木刻把青蛙画成穿礼服的角色；动物、衣冠和人的姿态被压进同一条黑白轮廓。

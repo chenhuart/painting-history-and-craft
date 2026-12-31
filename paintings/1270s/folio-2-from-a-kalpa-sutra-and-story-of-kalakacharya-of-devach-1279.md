@@ -153,6 +153,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件蛋彩样本，年代著录为1279，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devach-1279-2aac20c7.jpg)

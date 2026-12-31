@@ -151,8 +151,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: 'Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example:
+    © Ad Meskens / Wikimedia Commons If you use '
+  date_original: '2019-09-22 10:40:30'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: London National gallery Van Eyck Arnolfini Marriage 01
+  description: Jan van Eycks Arnolfinihuwelijk in de National Gallery, Londen.
 ---
 
 ## 中文

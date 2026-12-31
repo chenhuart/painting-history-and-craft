@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: katiebordner
+  date_original: 2011-07-21 14:48
+  source_year: 2011
+  license: CC BY 2.0
+  object_name: El Museo de Frida Khalo (6087120786)
+  description: el Museo de Frida Khalo
 ---
 
 ## 中文

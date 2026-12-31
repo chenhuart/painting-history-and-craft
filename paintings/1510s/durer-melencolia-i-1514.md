@@ -134,6 +134,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件版画样本，年代著录为1514，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 ![《忧郁 I》](https://pre19century.chenhua.net/paintings/1510s/durer-melencolia-i-1514-1e585170.jpg)
 

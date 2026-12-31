@@ -143,8 +143,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Unknown author Unknown author
+  date_original: circa 371
+  source_year: null
+  license: Public domain
+  object_name: Man - Anak Tomb No. 3
+  description: A drawing in one of the chambers of the Goguryeo tombs. Painting in Anak Tomb No. 3, the 67th national treasure
+    of Korea.
 ---
 
 ## 中文

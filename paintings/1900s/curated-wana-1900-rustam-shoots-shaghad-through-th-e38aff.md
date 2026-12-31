@@ -148,8 +148,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Christies.com
+  date_original: first quarter 17th century
+  source_year: null
+  license: Public domain
+  object_name: Rustam shoots Shaghad through the tree, Safavid Isfahan, Iran, first quarter 17th century
+  description: RUSTAM SHOOTS SHAGHAD THROUGH THE TREE SAFAVID ISFAHAN, IRAN, FIRST QUARTER 17TH CENTURY An illustration from
+    the Shahnama of Firdawsi, opaque pigments heightened with gold on paper, Rustam mounted on Raskh shoots at Shaghad from
+    within the
 ---
 
 ## 中文

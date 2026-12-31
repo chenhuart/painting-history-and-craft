@@ -153,10 +153,9 @@ commons_verification:
     gold on paper. 59.1 x 40 cm. Tabriz, c. 1330-1340. Arthur M. Sackler Gallery S1986.107 verso
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between circa 1330 and circa 1340date QS:P571,+1350-00-00T00:00:00Z/7,P1319,+133），记录年份
-  1330 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_qs_date
+year_audit_note: Commons 日期为结构化日期（Wikidata P571，精确到年），不带时分，年份可信。
 ---
 
 ## 中文

@@ -151,9 +151,9 @@ commons_verification:
   description: I am not allowed to describe what it is as it may be original research.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2015-06-23 13:23:48（年 2015），与记录年份 1250 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

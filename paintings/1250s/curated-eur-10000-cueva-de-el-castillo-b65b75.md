@@ -149,9 +149,9 @@ commons_verification:
   description: Cueva de El Castillo, entrada a la cueva
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2015-09-07 13:46:44（年 2015），与记录年份 1250 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

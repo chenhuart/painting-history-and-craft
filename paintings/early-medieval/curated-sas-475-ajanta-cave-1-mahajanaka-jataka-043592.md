@@ -148,9 +148,9 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2017-10-25（年 2017），与记录年份 475 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

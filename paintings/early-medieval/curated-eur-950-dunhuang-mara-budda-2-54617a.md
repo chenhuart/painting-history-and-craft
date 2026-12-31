@@ -151,9 +151,9 @@ commons_verification:
   description: Мара испытывает Будду. 10в. деталь. Гиме
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 10cent.  (22 January 2009 (original upload date))（年 2009），与记录年份 950 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

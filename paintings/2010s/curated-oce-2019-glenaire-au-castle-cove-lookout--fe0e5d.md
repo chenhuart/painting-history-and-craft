@@ -150,9 +150,9 @@ commons_verification:
   description: View from Castle Cove Lookout, Glenaire, Victoria , Australia
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（Taken on 12 October 2019, 12:55），记录年份 2019 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: pending_photo_timestamp
+year_audit_note: 年份取自 Commons 拍摄时间戳（非作品创作年代）；第46轮未找到可靠创作年代证据，仍待考。
 ---
 
 ## 中文

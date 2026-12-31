@@ -8,7 +8,7 @@ title: 比奇特拉《贾汉吉尔偏爱苏菲长老胜过君王》
 title_en: Jahangir Preferring a Sufi Shaikh to Kings by Bichitr
 title_original: Jahangir Preferring a Sufi Shaikh to Kings by Bichitr
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 1617
+year: 1615
 date_label: 约1615—1618年
 date_label_en: c. 1615–1618
 era: 19世纪前
@@ -59,7 +59,7 @@ image_alt_zh: 比奇特拉《贾汉吉尔偏爱苏菲长老胜过君王》（比
 image_alt_en: Jahangir Preferring a Sufi Shaikh to Kings by Bichitr (Bichitr, c. 1615–1618)
 image_credit: 维基共享资源，Public domain；原作：比奇特拉；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Bichitr; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
@@ -78,9 +78,9 @@ note: '莫卧儿皇帝贾汉吉尔坐在沙漏形状的金色宝座上，将一�
   南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
 
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1617年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1617年前后图像脉络中的覆盖。
-purpose_en: Adds a painting sample from South Asia to complete the regional quota and broaden coverage around 1617.
+  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1615年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
+purpose_zh: 补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1615年前后图像脉络中的覆盖。
+purpose_en: Adds a painting sample from South Asia to complete the regional quota and broaden coverage around 1615.
 why_here_zh: 此作是理解莫卧儿全球宫廷文化、细密画空间与画家自我意识的重要作品，补入后可与萨法维、奥斯曼细密画及欧洲巴洛克宫廷肖像比较。 本条同时可与同地区及跨时代的绘画条目并读，观察图像、媒介与权力关系的变化。
 why_here_en: It illuminates Mughal global court culture, miniature space and painters' self-consciousness, linking South Asian
   painting to Safavid, Ottoman and European court portraiture.
@@ -151,10 +151,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 from 1615 until 1618date QS:P571,+1615-00-00T00:00:00Z/8,P580,+1615-00-00T00:00:（年
-  1615），与记录年份 1617 不一致，待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 wikidata P571（precision=9） 修订：1617 → 1615（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 1617
+year_revision:
+  date: '2026-12-31'
+  from: 1617
+  to: 1615
+  basis: Round 46：wikidata P571（precision=9）（wikidata_p571）
 ---
 
 ## 中文
@@ -167,7 +172,7 @@ year_audit_note: Commons DateTimeOriginal 为 from 1615 until 1618date QS:P571,+
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1617年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的纸本细密画样本，用于完成区域配额并扩展该地区在1615年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 

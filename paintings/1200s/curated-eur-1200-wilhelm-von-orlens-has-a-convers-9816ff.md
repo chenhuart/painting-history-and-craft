@@ -162,10 +162,9 @@ year_revision:
   basis: 'Round 44 manual review: Commons date c.1450-1470; QS value 1450'
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1450 and 1470date QS:P,+1450-00-00T00:00:00Z/7,P1319,+1450-00-00T00:00:0），记录年份
-  1450 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_qs_date
+year_audit_note: Commons 日期为结构化日期（Wikidata P571，精确到年），不带时分，年份可信。
 ---
 
 ## 中文

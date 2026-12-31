@@ -151,9 +151,9 @@ commons_verification:
   description: Dark Moment (Connecticut Academy of Fine Arts, 1951) (50 x 36 inches)
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2023-02-09（年 2023），与记录年份 1880 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

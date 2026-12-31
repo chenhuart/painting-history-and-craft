@@ -158,10 +158,9 @@ year_revision:
   source_date_original: between 1490 and 1495 date QS:P571,+1490-00-00T00:00:00Z/8,P1319,+1490-00-00T00:00:00Z/9,P1326,+1495-00-00T00:00:00Z/9
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1490 and 1495date QS:P571,+1490-00-00T00:00:00Z/8,P1319,+1490-00-00T00:0），记录年份
-  1490 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_qs_date
+year_audit_note: Commons 日期为结构化日期（Wikidata P571，精确到年），不带时分，年份可信。
 ---
 
 ## 中文

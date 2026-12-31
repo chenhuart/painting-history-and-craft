@@ -150,9 +150,9 @@ commons_verification:
   description: Tribute Bearers by Yan Liben and Yan Lide. National Palace Museum, Taipei. Song copy of the Tang scroll.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 Song Dynasty (960–1279) copy of original by Yan Liben（年 1279），与记录年份 650 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

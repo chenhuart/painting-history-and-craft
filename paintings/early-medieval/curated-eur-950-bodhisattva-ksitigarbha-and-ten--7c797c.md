@@ -153,9 +153,9 @@ commons_verification:
   description: Bodhisattva Ksitigarbha and Ten Kings of Hell. 10 century. British Museum, London
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2012-12-30 23:10:16（年 2012），与记录年份 950 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

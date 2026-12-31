@@ -155,9 +155,9 @@ commons_verification:
     7/8 x 8 1/2 in. (32.7 x 21.59 cm) Gift of Hong Seok Kim (M.82.215.11) Korean Art
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 Dated 1794 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

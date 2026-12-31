@@ -160,10 +160,9 @@ year_revision:
   basis: 'Round 44 manual review: Mei Qing (1623-1697); Commons QS midpoint 1650'
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 between 1623 and 1697date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1623-00-00T00:00:0（年
-  1623），与记录年份 1650 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

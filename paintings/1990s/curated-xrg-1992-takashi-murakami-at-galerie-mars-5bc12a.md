@@ -153,9 +153,9 @@ commons_verification:
     Mars in Shibuya-Ku,Tokyo 1992. Photographed (with some of his early works) by Ithaka Darin Pappas
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 1992-02-01 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

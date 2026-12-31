@@ -163,9 +163,9 @@ commons_verification:
   description: SZ 深圳 Shenzhen 福田 Futian 鹏程四路 Pengcheng 4th Road MOCAUP art exhibition 潘玉良 Pan Yuliang in November 2026
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2026-11-12 15:06:00（年 2026），与记录年份 1900 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

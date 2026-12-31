@@ -163,9 +163,9 @@ commons_verification:
   description: Vestiges de peintures au sud de l'arc diaphragme de l'ancienne église Saint-André de Saint-André-des-Eaux (France).
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: mismatch
-year_audit_note: Commons DateTimeOriginal 为 2013-05-25 17:04:34（年 2013），与记录年份 1100 不一致，待核。
+year_audit_round: 46
+year_audit_class: pending_placeholder
+year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
 ---
 
 ## 中文

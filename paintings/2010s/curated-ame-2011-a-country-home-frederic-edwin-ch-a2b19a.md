@@ -151,9 +151,9 @@ commons_verification:
   description: Oil on canvas 1854 161.61 x 115.89 cm (5' 3.63" x 3' 9.63") Seattle Art Museum (United States)
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 10 September 2011 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

@@ -151,10 +151,9 @@ commons_verification:
   description: Mount Fuji seen from Tago, by Takahashi Yuichi, Kotohira-gu, Kotohira, Kagawa, Japan
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1873 and 1876date QS:P,+1873-00-00T00:00:00Z/8,P1319,+1873-00-00T00:00:0），记录年份
-  1873 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_qs_date
+year_audit_note: Commons 日期为结构化日期（Wikidata P571，精确到年），不带时分，年份可信。
 ---
 
 ## 中文

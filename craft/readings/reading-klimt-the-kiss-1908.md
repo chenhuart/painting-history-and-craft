@@ -50,16 +50,6 @@ image_status: link_only_no_embedded_image
 
 克里姆特的金色来自他早年访问拉文纳时看到的拜占庭镶嵌画，他把这种教堂工艺移植进肖像与寓言。这幅画在1908年前后完成，正是维也纳分离派与世纪末情绪的高峰期，它后来成为被复制、模仿与商用最多的艺术品之一。男人的直线条与硬角包住女人的圆与花，装饰本身就在说性别与保护。
 
-### 延伸讲解
-
-「reading-klimt-the-kiss-1908」（reading-klimt-the-kiss-1908）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-klimt-the-kiss-1908」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-klimt-the-kiss-1908」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
-把「reading-klimt-the-kiss-1908」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
-
 ## English
 
 
@@ -90,5 +80,3 @@ Byzantine mosaics seen in Ravenna became his source for gold leaf, ported into p
 **Significance and viewing**
 
 Distinguish the patterns: his straight lines and hard angles, her circles and flowers: the decoration itself speaks of gender and protection. The Kiss is the best-known image of the Vienna Secession, much copied and imitated at the time and entering decoration and everyday objects. Gold leaf wraps the two into one block; face and hands are the only exposed skin: look first at the hands, then at her closed eyes.
-
-<!-- auto-expanded-20261217 -->

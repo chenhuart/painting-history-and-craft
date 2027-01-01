@@ -266,7 +266,6 @@ image_status: link_only_no_embedded_image
 - 假。远处还保留清晰边缘和细节，像贴纸；或者雾只抹在山腰，山像被刀切开。
 
 练习可以很简单：拿一张有远山的照片，把它归纳成四个明度层，用单色重画一遍。不要画细节，只画层次。画完再看原照片，你会发现自己以前漏掉了多少“空气”。
-
 ## English
 ### Three distances at once
 

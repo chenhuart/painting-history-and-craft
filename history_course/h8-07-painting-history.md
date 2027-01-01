@@ -38,7 +38,10 @@ checklist_en:
   and Material".'
 - Can separate fact, interpretation and debate, citing at least two verifiable sources.
 - Can use a specific work or case to support the argument.
-entries: []
+entries:
+- region-006
+- chapter-017
+- fracture-global-modern
 prereq:
 - h8-06-painting-history
 date: '2026-12-30'

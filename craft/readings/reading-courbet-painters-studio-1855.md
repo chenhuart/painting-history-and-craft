@@ -43,14 +43,6 @@ image_status: link_only_no_embedded_image
 
 库尔贝1855年拒绝参加万国博览会，自办现实主义展馆，这幅画是展览的核心。画面左边的模特与人物是库尔贝的盟友与被遗忘者，右边的朋友、赞助人与知识分子代表他的社会网络，中间的画家本人正在画风景。库尔贝用这幅画宣告自己的艺术立场：现实主义不是画穷人，而是画整个社会关系。
 
-### 延伸讲解
-
-「reading-courbet-painters-studio-1855」（reading-courbet-painters-studio-1855）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-courbet-painters-studio-1855」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-courbet-painters-studio-1855」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
 ## English
 
 
@@ -81,5 +73,3 @@ Note the arrangement: workers, peasants and the discarded on the left, friends, 
 **Significance and viewing**
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
-
-<!-- auto-expanded-20261217 -->

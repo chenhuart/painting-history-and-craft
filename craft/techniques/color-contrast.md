@@ -144,10 +144,6 @@ image_status: link_only_no_embedded_image
 - 新印象派点彩技法的相关研究文献。
 - 色彩科学教材中关于同时对比的章节。
 
-### 延伸讲解
-
-「色彩对比」（color-contrast）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
 ## English
 
 
@@ -204,5 +200,3 @@ Mix one neutral grey, place it on a red ground and on a blue ground, record the 
 {{figure:auto-9afb2e56}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-<!-- auto-expanded-20261217 -->

@@ -79,12 +79,6 @@ image_status: link_only_no_embedded_image
 
 看一幅画时，先问画家为什么这样处理「湿壁画」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
-### 延伸讲解
-
-「湿壁画」（fresco）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「湿壁画」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
 ## English
 
 
@@ -151,5 +145,3 @@ When practising fresco, decide first which plane and which light this pass serve
 ### What to look for
 
 When you look at a fresco, first ask why the painter treated it this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
-
-<!-- auto-expanded-20261217 -->

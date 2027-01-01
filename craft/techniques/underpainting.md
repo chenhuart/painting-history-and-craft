@@ -157,10 +157,6 @@ image_status: link_only_no_embedded_image
 
 把「底色层」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
-### 延伸讲解
-
-「底色层」（underpainting）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
 ## English
 
 
@@ -229,5 +225,3 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 {{figure:cle-2001-76-1420}}
 
 All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
-
-<!-- auto-expanded-20261217 -->

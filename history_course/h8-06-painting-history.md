@@ -38,7 +38,11 @@ checklist_en:
   to Kusama".'
 - Can separate fact, interpretation and debate, citing at least two verifiable sources.
 - Can use a specific work or case to support the argument.
-entries: []
+entries:
+- artist-067
+- artist-070
+- artist-075
+- room-of-women-painters
 prereq:
 - h8-05-painting-history
 date: '2026-12-30'

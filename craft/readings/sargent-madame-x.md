@@ -46,16 +46,6 @@ image_status: link_only_no_embedded_image
 
 这幅画的丑闻史本身就是上流社会性别政治的一份档案。萨金特用黑与灰把所有重量压给她，皮肤是唯一的大面积亮色，下巴抬得很高；姿态既傲慢又脆弱，肩带从肩上滑下，让观看变成一种冒犯。黑裙与滑落的肩带在后世摄影与电影里被反复引用，它如今是十九世纪最著名的肖像之一。
 
-### 延伸讲解
-
-「reading-sargent-madame-x-1884」（reading-sargent-madame-x-1884）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-sargent-madame-x-1884」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-sargent-madame-x-1884」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
-把「reading-sargent-madame-x-1884」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
-
 ## English
 
 
@@ -94,5 +84,3 @@ Step back for the whole, then closer for the touch: the argument lives in the di
 **Significance and viewing**
 
 Read the title against the picture: what the name promises, the touch delivers in a different key.
-
-<!-- auto-expanded-20261217 -->

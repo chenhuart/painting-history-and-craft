@@ -43,16 +43,6 @@ image_status: link_only_no_embedded_image
 
 黄公望晚年隐居富春江，这幅画是他晚年的代表作，也是元代文人画的典范。披麻皴让土坡有体积和温度，画面不追求奇峰，而追求平远——山不高，水不急，人在其中可以呼吸。长卷不能一次看完，随卷展开，墨色从浓到淡，距离是时间；先看起首的坡岸，再慢慢往后退，山水因此成为可以生活的地方。
 
-### 延伸讲解
-
-「reading-huang-gongwang-fuchun-1350」（reading-huang-gongwang-fuchun-1350）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-huang-gongwang-fuchun-1350」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-huang-gongwang-fuchun-1350」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
-把「reading-huang-gongwang-fuchun-1350」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
-
 ## English
 
 
@@ -79,5 +69,3 @@ It turns landscape from a view into a place where one can live.
 **Significance and viewing**
 
 The houses, fishing boats and travellers are painted at a scale one can live at, so landscape is not a view but a place where one can live. Colophons and seals accumulate along the scroll, making the work a history of collection. First look at the bank at the opening, then retreat slowly: distance is time, and the scroll is an axis of time in space.
-
-<!-- auto-expanded-20261217 -->

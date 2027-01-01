@@ -36,7 +36,10 @@ checklist_en:
 - Can state the time, region and material conditions of "Latin American Muralism and Public Space".
 - Can separate fact, interpretation and debate, citing at least two verifiable sources.
 - Can use a specific work or case to support the argument.
-entries: []
+entries:
+- artist-060
+- artist-061
+- artist-062
 prereq:
 - h8-07-painting-history
 date: '2026-12-30'

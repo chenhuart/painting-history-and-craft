@@ -85,12 +85,6 @@ image_status: link_only_no_embedded_image
 
 练「石版画」别贪多：一次只盯一个变量——方向、厚薄或速度，把它练稳了再加下一个。退远看整体，比凑近修边更重要。
 
-### 延伸讲解
-
-「石版画」（lithography）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「石版画」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
 ## English
 
 
@@ -165,5 +159,3 @@ Break lithography into three small drills and do each once: one for direction on
 ### Method reminder
 
 Do not try to master lithography all at once: watch one variable at a time — direction, weight or speed — and only add the next once that one is steady. Looking at the whole from a distance matters more than moving in to touch up an edge.
-
-<!-- auto-expanded-20261217 -->

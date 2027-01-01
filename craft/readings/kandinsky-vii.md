@@ -48,14 +48,6 @@ image_status: link_only_no_embedded_image
 
 这幅画被视为早期抽象绘画的里程碑之一。没有可辨认的对象，节奏、重量和方向就代替叙事；抽象不是无序，而是另一种组织。标题要求我们听画；构图是谱子，不是描述——把画面当作一份总谱来读：哪种颜色先进入，哪条线打断节奏。
 
-### 延伸讲解
-
-「reading-kandinsky-composition-vii-1913」（reading-kandinsky-composition-vii-1913）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-kandinsky-composition-vii-1913」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-kandinsky-composition-vii-1913」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
 ## English
 
 
@@ -90,5 +82,3 @@ Read it as a score: which colour enters, which line interrupts, where black quie
 **Significance and viewing**
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
-
-<!-- auto-expanded-20261217 -->

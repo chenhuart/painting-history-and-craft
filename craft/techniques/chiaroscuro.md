@@ -79,12 +79,6 @@ image_status: link_only_no_embedded_image
 
 练习「明暗对照」时，先想清楚这一步要服务哪个面、哪束光，再决定工具与速度；每一步做完退远两步检查，别让局部细节吃掉整体关系。
 
-### 延伸讲解
-
-「明暗对照」（chiaroscuro）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「明暗对照」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
 ## English
 
 
@@ -147,5 +141,3 @@ Desk lamp on a white ball: paint only light, middle tone, shadow and reflection;
 ### Working detail
 
 When practising chiaroscuro, decide first which plane and which beam this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
-
-<!-- auto-expanded-20261217 -->

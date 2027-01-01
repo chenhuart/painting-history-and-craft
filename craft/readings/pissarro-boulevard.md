@@ -44,18 +44,6 @@ image_status: link_only_no_embedded_image
 
 这一系列展示了印象派从风景转向现代城市的轨迹，后来者多次向它致意。观看时不要寻找可辨认的对象：车灯、行人与煤气灯都是同一股流里的笔触，固定的是窗口，移动的是城市。
 
-### 延伸讲解
-
-「reading-pissarro-boulevard-montmartre-night-1897」（reading-pissarro-boulevard-montmartre-night-1897）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-pissarro-boulevard-montmartre-night-1897」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-pissarro-boulevard-montmartre-night-1897」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
-把「reading-pissarro-boulevard-montmartre-night-1897」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
-
-准备「reading-pissarro-boulevard-montmartre-night-1897」之前要检查工作台与工具：纸张或画布是否平整、画笔是否干净、水或溶剂是否更换、颜料是否结块、光线是否稳定。材料与工具的状态会直接改变笔触、透明度和干燥速度，先排除这些干扰再开始练习。
-
 ## English
 
 
@@ -90,5 +78,3 @@ No object is recognisable; the window is fixed, the city moves. The series shows
 **Significance and viewing**
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
-
-<!-- auto-expanded-20261217 -->

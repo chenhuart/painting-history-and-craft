@@ -50,10 +50,6 @@ image_status: link_only_no_embedded_image
 
 这幅画如今被看作现代绘画的代表作之一。丑闻不在身体，而在拒绝假装观看是无利害的；她的目光不躲避，把观看者拉进交换的人——黑猫、花束和黑人女仆把画面变成一场交易：身体被展示，也被标价。提香的《乌尔比诺的维纳斯》被改写为当代巴黎。
 
-### 延伸讲解
-
-「reading-manet-olympia-1863」（reading-manet-olympia-1863）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
 ## English
 
 
@@ -84,5 +80,3 @@ The Titian composition is moved into a modern Paris bedroom; the maid, the Black
 **Significance and viewing**
 
 The maid is the only one who receives the gift; her presence pulls the body from myth back to price. Regarded today as one of the representative works of modern painting: the scandal lies not in the body but in the refusal to pretend that looking is disinterested.
-
-<!-- auto-expanded-20261217 -->

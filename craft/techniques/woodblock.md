@@ -87,12 +87,6 @@ image_status: link_only_no_embedded_image
 
 关于「木版画」还有一点：工具的状态比技巧更重要——笔要顺、颜料要匀、底子要干；状态对了，事半功倍。
 
-### 延伸讲解
-
-「木版画」（woodblock）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「木版画」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
 ## English
 
 
@@ -167,5 +161,3 @@ Do not try to master it all at once: watch one variable at a time, and only add 
 ### Further reminder
 
 One more point: the condition of the tools matters more than skill — brush true, pigment even, ground dry.
-
-<!-- auto-expanded-20261217 -->

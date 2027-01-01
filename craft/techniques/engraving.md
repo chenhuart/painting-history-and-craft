@@ -80,12 +80,6 @@ image_status: link_only_no_embedded_image
 
 把「雕版/铜版」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
-### 延伸讲解
-
-「雕版/铜版」（engraving）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「雕版/铜版」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
 ## English
 
 
@@ -156,5 +150,3 @@ When you look at a print, first ask why the painter treated engraving this way: 
 ### Exercise reminder
 
 Break engraving into three drills: one for direction only, one for tonal weight only, one for speed only; then make a complete print and check which is weakest.
-
-<!-- auto-expanded-20261217 -->

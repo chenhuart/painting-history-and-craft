@@ -153,10 +153,6 @@ image_status: link_only_no_embedded_image
 
 看一幅画时，先问画家为什么这样处理「干笔」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
-### 延伸讲解
-
-「干笔」（drybrush）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
 ## English
 
 
@@ -221,5 +217,3 @@ When you look at a picture, first ask why the painter treated drybrush this way:
 {{figure:cle-2001-76-1420}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-<!-- auto-expanded-20261217 -->

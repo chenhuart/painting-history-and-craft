@@ -48,12 +48,6 @@ image_status: link_only_no_embedded_image
 
 誓言不是一句话，而是一个被冻结的动作：肌肉、剑柄和父亲的红袍共同承担国家理性。三座拱门与三组人物的对应关系，让背景的几何成为构图的骨架。大卫是新古典主义的核心，借古罗马故事为法国大革命前的公共德性造像——剑与手把一个家庭变成公共誓言，画面的几何本身已经是政治论证。
 
-### 延伸讲解
-
-「reading-david-oath-of-horatii-1784」（reading-david-oath-of-horatii-1784）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-david-oath-of-horatii-1784」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
 ## English
 
 
@@ -84,5 +78,3 @@ The subject comes from the brothers' oath in Roman history; David finished the p
 **Significance and viewing**
 
 This painting is a representative work of Neoclassicism, and its rigorous linear composition long served as an academic teaching model. The three arches and three groups of figures map onto one another: the geometry of the background is the skeleton of the composition, and reason here is not a style but a mode of argument.
-
-<!-- auto-expanded-20261217 -->

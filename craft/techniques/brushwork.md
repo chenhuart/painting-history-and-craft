@@ -143,7 +143,6 @@ image_status: link_only_no_embedded_image
 - 谢赫《古画品录》，六法中的「骨法用笔」。
 - 肯尼斯·克拉克《观看之道》关于笔迹与观看的讨论。
 - 各美术馆对印象派画作的笔触高清晰图版比对。
-
 ## English
 The same paint can be smoothed, piled up or dragged into a dry streak. Brushwork builds form and exposes speed and pressure, so it reaches the eye before subject does.
 

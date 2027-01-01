@@ -46,16 +46,6 @@ image_status: link_only_no_embedded_image
 
 修拉用科学色彩理论与多次写生稿完成这幅大画；《大碗岛的星期下午》耗时约两年。他把色彩理论发展成一套系统方法：对比色不调和，而是以色点并置，靠观者的眼睛自行完成混合。人物被简化为侧影和正面，动作停在一半，休闲场景没有笑声，只有排列——色点把颜色原子化，真正的主題却是人与人的社会距离。
 
-### 延伸讲解
-
-「reading-seurat-grande-jatte-1886」（reading-seurat-grande-jatte-1886）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-在实际操作中，围绕「reading-seurat-grande-jatte-1886」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
-
-常见错误包括使用「reading-seurat-grande-jatte-1886」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
-
-把「reading-seurat-grande-jatte-1886」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
-
 ## English
 
 
@@ -90,5 +80,3 @@ Step back for the mix, close for the dots; the method itself says separation. Fr
 **Significance and viewing**
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
-
-<!-- auto-expanded-20261217 -->

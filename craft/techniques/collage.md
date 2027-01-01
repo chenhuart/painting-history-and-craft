@@ -72,10 +72,6 @@ image_status: link_only_no_embedded_image
 
 练习「拼贴/照相蒙太奇」时，先想清楚这一步要服务哪个面、哪束光，再决定工具与速度；每一步做完退远两步检查，别让局部细节吃掉整体关系。
 
-### 延伸讲解
-
-「拼贴/照相蒙太奇」（collage）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
 ## English
 
 
@@ -132,5 +128,3 @@ With one sheet of newspaper and one sheet of coloured paper only, build three fi
 ### Working detail
 
 When practising collage and photographic montage, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
-
-<!-- auto-expanded-20261217 -->

@@ -131,6 +131,7 @@ related:
 fetched_at: '2026-12-28T23:55:00'
 upstream: artic
 stage: AIC curated 2026-12-28
+sensitive: true
 ---
 
 ## 中文

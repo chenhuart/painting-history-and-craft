@@ -151,6 +151,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 

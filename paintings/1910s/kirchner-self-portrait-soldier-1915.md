@@ -131,6 +131,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 军装是新的，手是断的。断手是画出来的象征，不是真实的截肢；基尔希纳把自己画成一个还能站着、但已经不能画画的人，墙上那张裸女是他回不去的生活。

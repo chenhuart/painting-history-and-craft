@@ -129,6 +129,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 树、人、水用的是同一种笔触。分不清哪里是身体、哪里是树枝的时候，这张画才真正开始：自然和人被画成同一种材料。

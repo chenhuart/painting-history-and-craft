@@ -130,6 +130,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 马蒂斯把海滨画成一个不存在的天堂：裸女、小船、松树，颜色比现实更亮，笔触比印象派更粗。题目来自波德莱尔的诗，画却把诗变成了可以躺下来的地方。

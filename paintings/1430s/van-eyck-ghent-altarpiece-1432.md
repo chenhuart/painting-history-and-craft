@@ -126,6 +126,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 一块木板装下整个世界：天在上，地在下，人跪在两边，羔羊在中间流血。凡·艾克把每一个细节都画到极限，让“神圣”落在可以数清的花瓣上。

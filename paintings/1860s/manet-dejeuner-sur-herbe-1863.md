@@ -122,6 +122,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 ![《草地上的午餐》](https://paint19c.chenhua.net/paintings/1860s/manet-dejeuner-sur-herbe-1863-4e606a09.jpg)

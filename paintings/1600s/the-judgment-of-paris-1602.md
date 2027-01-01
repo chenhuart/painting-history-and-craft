@@ -159,6 +159,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 ![帕里斯的评判，绘画，1602](https://pre19century.chenhua.net/paintings/1600s/the-judgment-of-paris-1602-ea3b80cd.jpg)

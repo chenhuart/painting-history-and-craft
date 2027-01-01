@@ -153,6 +153,8 @@ detemplate_date: '2026-12-31'
 year_audit_round: 46
 year_audit_class: closed_photo_record
 year_audit_note: 记录为 Commons 摄影文件（creator 为摄影师、年份为拍摄年），按摄影记录结案；不另认作品创作年。
+sensitive: true
+sensitive_level: explicit
 ---
 
 ## 中文

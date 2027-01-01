@@ -160,6 +160,7 @@ year_revision:
   from: 2009
   to: 1600
   basis: Round 46：手工复核 desc:phrase（desc:phrase）
+sensitive: true
 ---
 
 ## 中文

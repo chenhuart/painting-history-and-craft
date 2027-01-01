@@ -158,6 +158,7 @@ year_revision:
   from: 2015
   to: 1952
   basis: Round 46：手工复核 title:bare（文件标题唯一纪年）（title:bare）
+sensitive: true
 ---
 
 ## 中文

@@ -160,6 +160,7 @@ year_revision:
   from: 2019
   to: 1907
   basis: Round 46：手工复核 title:bare（文件标题唯一纪年）（title:bare）
+sensitive: true
 ---
 
 ## 中文

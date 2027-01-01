@@ -134,6 +134,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 ![《逐出伊甸园》](https://pre19century.chenhua.net/paintings/1420s/masaccio-expulsion-1427-52f9e37c.jpg)

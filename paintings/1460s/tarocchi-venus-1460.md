@@ -154,6 +154,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
 

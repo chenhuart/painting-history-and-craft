@@ -123,6 +123,7 @@ translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
 detemplate_round: 45
 detemplate_date: '2026-12-31'
+sensitive: true
 ---
 
 ![《大宫女》](https://paint19c.chenhua.net/paintings/1810s/ingres-grande-odalisque-1814-8e8ea1cf.jpg)

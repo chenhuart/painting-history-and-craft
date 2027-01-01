@@ -38,9 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
 ---
-
-
 
 ## 中文
 
@@ -66,18 +65,26 @@ sources:
 
 最后，学习东南亚时可以把“比较”落实为具体问题：当地画家使用什么基底与颜料？赞助来自寺庙、宫廷还是市场？图像如何在仪式与日常生活中被使用？这些问题的答案比笼统的风格描述更能显示地区绘画的独特性与创造力。
 
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
 ## English
 
-Regional study should not essentialise place. A region is negotiated by dynasties, cities, religious communities, languages and migrants; court taste may later be challenged by local workshops, religious movements or markets. Labels are entry points, not destinations.
+Southeast Asia is located in Southeast Asia. The painting tradition mainly developed from the 5th to the 21st century. The representative features are Angkor and Bagan murals, Thai scroll paintings, and Javanese and Balinese traditions. The regional page is not simply divided by modern national boundaries, but focuses on the cultural circles formed by language, religion, dynasty, trade and immigration; there may also be huge differences in cities, palaces and folk traditions within the same region.
 
-Materials are both local and mobile. Pigments, paper, silk, timber, metal and glue come from local resources and trade networks; imported materials combine with local craft to produce new colour and texture. Connecting material sources, trade routes and works shows how regional style forms through exchange.
+Geographic and material conditions shaped Southeast Asian painting. The availability of wood, paper, silk, mineral pigments, metals and building walls determined the form of the painting: scroll, mural, manuscript, screen, altarpiece or easel painting. Climate and architectural light also affect color preservation, viewing distance and the ritual function of the image.
 
-Museum display changes context. Works once used in temples, courts, tombs or homes now sit in climate-controlled cases labelled by nation and date. Acknowledge this decontextualisation, then use documents, maps and comparison to reconstruct original settings.
+Major traditions include religious iconography, court and patron portraits, landscapes or landscapes, human figures, customs, and decorative arts. Painters in Southeast Asia often served temples, courts, guilds, and markets simultaneously, switching subject matter and style between different patronage networks. Angkor and Bagan murals, Thai scroll paintings, Javanese and Balinese traditions show that the painting in this region is not a single style, but a variety of systems and traditions coexist.
+
+The key nodes must be understood in the context of cross-regional exchanges: trade, missionary work, conquests, tribute, and colonization brought paint, paper, printmaking, painting techniques, and image motifs to Southeast Asia; local craftsmen did not passively accept them, but selected, transformed, and re-given meaning. The resulting mixed styles are often ignored or renamed in later national art histories.
+
+Southeast Asian paintings in collections and exhibitions often face issues of attribution, chronology, and display context. After the work leaves the temple, palace, or residence and enters the museum, the original rituals, architectural scale, and viewing order are changed; researchers need to combine local documents, inscriptions, material analysis, and oral traditions to avoid explanations solely using Western art historical categories.
+
+When studying Southeast Asia today, we should pay attention to both local traditions and global connections: how it defines its own brush, color, space and sacredness, and how it changes in contact with foreign images. The regional pages ultimately invite readers to compare the problematics of different painting systems, rather than arranging world art into a Eurocentric ladder of progress.
+
+Regional research should avoid essentializing “place”. Southeast Asia is not a unified style that has remained unchanged since ancient times, but has been formed by constant negotiations between different dynasties, cities, religious communities, language groups and foreign immigrants. The dominant court taste in one period may be challenged by local painting workshops, religious movements, or market forces in the next period. The regional label is the entrance, not the end.
+
+Materials and techniques are both local and fluid. The pigments, paper, silk, wood, metal and glue used by Southeast Asian painters come from both local resources and trade networks; foreign materials are often combined with local craftsmanship to produce new colors and textures. Combining the origin of materials, trade routes with the analysis of works, we can see how regional styles are formed in material exchange.
+
+When looking at Southeast Asian paintings in museums at home and abroad today, one needs to be aware that the display environment has changed. Works originally used in temples, palaces, tombs or homes were placed in climate-controlled exhibition halls and glass cabinets, with labels arranged according to modern countries and eras. Understanding this "decontextualization" and then reconstructing the original scene through documents, maps and comparative reading is an important method for studying regional painting.
+
+The history of Southeast Asian painting should therefore not be reduced to a footnote of exotic decoration or European influence. It has its own material tradition, religious imagination, urban network and theoretical language; when comparing it with other regions, we must see not only differences, but also exchanges and inequalities. Only by putting local experience back into global connections can regional pages truly expand the horizons of the history of painting.
+
+Finally, when studying Southeast Asia, you can turn “comparison” into concrete questions: What bases and pigments do local painters use? Does patronage come from temples, courts or markets? How are images used in ritual and everyday life? The answers to these questions reveal the uniqueness and creativity of regional paintings better than general stylistic descriptions.

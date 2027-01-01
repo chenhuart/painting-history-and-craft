@@ -23,8 +23,6 @@ sources:
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
 
-
-
 ## 中文
 
 ## 中文
@@ -71,10 +69,6 @@ sources:
 
 今天回看矫饰主义，更重要的是理解它留下的策略：如何组织色彩与空间，如何面对大众图像、政治权力或媒介变化。后来艺术家可能反对它、引用它或把它商品化；这些再利用说明流派并非过去式，而是持续参与当代创作与批评的资源。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
 **summary**
@@ -109,9 +103,3 @@ Mannerism is the 'over-consciousness' of the High Renaissance. Once proportion, 
 **Legacy and influence**
 
 Mannerism's influence passed through the Baroque: Rubens's motion and Greco'stransformation meet in Spain; it also prepared the modernist logic of "style as manifesto"—painting performed its own technique publicly for the first time, rather than only representing the world.
-
-A movement label is not a fixed essence. Painters under one label may share exhibitions or dealers while differing in subjects and techniques; define the group by family resemblance and context.
-
-Movements spread through cities, markets and migration, and are adapted elsewhere. Their rise and decline belong to institutions and generations as much as taste.
-
-Its legacy is a repertoire of strategies later artists oppose, quote or commodify. The label is a resource, not a conclusion.

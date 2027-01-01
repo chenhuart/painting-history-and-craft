@@ -38,8 +38,6 @@ sources:
 today_ref: poppy-oil
 ---
 
-
-
 ## 中文
 
 ## 一、来源与性状
@@ -96,14 +94,10 @@ Despite its pale colour, poppy film oxidises to yellow, soften and dull; damp an
 
 The three classic oils may be summarised: linseed dries fast, forms the toughest film and yellows most; walnut is medium-drying, softer and paler; poppy is slowest, palest and softest. Stand oil or a little linseed remedies excessive slowness, and beeswax makes a soft paste medium. Acrylic differs in forming a film by coalescing emulsion particles as water evaporates rather than by oxidation. See Linseed Oil, Walnut Oil, Heat-bodied Oil, Beeswax and Direct Oil Painting.
 
-## Terms and Misunderstandings
-
 Poppy oil does not come from opium and is not narcotic: it is pressed from ripe seed free of morphine alkaloids, although immature seed or capsule debris can contaminate it, so artist-grade refining matters. Slow drying is not automatically better; it suits wet-in-wet and pale glazes but not heavy underlayers or rapid layering, and excess leaves paint sticky, dusty and cracked. Culinary poppyseed oil, possibly hydrogenated, bleached or preserved, is not the same as refined artist oil. And pale oil is not immune to yellowing: ageing, light and pollution still alter colour and transparency. In English poppy oil and poppyseed oil are synonymous, but buyers must confirm refined artist grade rather than food grade.
 
 ## Studio Experience and Storage
 
 Quality can be judged by colour, smell and flow: fine oil is almost water-clear, mild and spreads evenly on glass without skinning at once. A test film kept in diffuse light for weeks reveals uneven drying, wrinkling or yellowing. Because it dries slowly, keep the studio dust-free and never stack or wrap wet paintings. Store unopened oil cool and dark, limit air exposure after opening and discard if rancid or cloudy. Clean brushes with turpentine or mineral spirit, then mild soap, so residue does not oxidise into gum at the ferrule. These habits resemble linseed practice but demand longer intervals, which should be built into the painting schedule.
-
-## Role in Conservation and Analysis
 
 Poppy oil often appears in pale, finely blended passages, and its very slow drying and soft film give indirect clues: whites and blues that stay tacky, hold dust or wrinkle may reflect excess poppy oil. Treatment avoids heat and strong solvents because its film is less solvent-resistant, and cleaning needs prior tests. Storage matches linseed pictures, but the softer film makes pressure marks and blocking greater risks during handling and framing; long display should use low-ultraviolet light and stable climate control.

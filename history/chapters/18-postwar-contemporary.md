@@ -179,8 +179,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1946 年，英国威茅斯湾。战争刚结束，缪尔黑德·博恩在海滩上画下人群、船只、旗帜和一条长长的海岸线。
@@ -396,8 +394,6 @@ A timeline:
 - 1984–2004: Heijnsbroek moves from landscape to "frame" and "crosslings."
 - 1989–2000: postcolonial art and the global biennale (missing here).
 - 2026: this chapter is written here.
-
-Three common mistakes are worth clearing up.
 
 One: postwar art is not "abstraction." Bone paints crowds, Beckmann paints myth, Heijnsbroek still paints recognisable shapes late in his career; abstraction is only one line.
 

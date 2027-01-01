@@ -185,8 +185,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1886 年 5 月，巴黎的第八届印象派展览开幕。这是最后一次集体展览。展厅里挂着一张近三米宽的画：修拉的《大碗岛的星期天下午》。画的是塞纳河边的一个星期天：草地上坐着、站着、钓鱼、遛狗的人，右边一个高个子女人牵着一只猴子。走近看，人物不见了，只剩下一层互补色的点；退后几步，人才回来。
@@ -229,8 +227,6 @@ updated: 2026-11-28
 
 ### 平面：把意义压进颜色
 
-{{figure:gauguin-where-do-we-come-from-1898}}
-
 高更的《我们从何处来？我们是谁？我们向何处去？》有 139.1 × 374.6 厘米，是他最大的一张画。画面像一条横带：右边一个睡着的婴儿，旁边坐着几个年轻女人；中间一个看不出性别的人站着，伸手去摘果子；左边一个老妇人抱着头，像在等死；她脚边有一只白鸟，身后是一个蓝色的神像，双臂张开。左上角写着法文标题，右上角是签名和年份。
 
 这张画 1897 年冬天开始，1898 年完成。高更 1891 年离开法国，1895 年又回到塔希提；到 1897 年，他已经在岛上断断续续住了几年。他想要一个没有被欧洲污染的“原始天堂”，实际遇到的却是一个已经殖民化的社会：官员、商人、疾病、租金。他和大溪地当局吵架，钱不够，身体坏下去，精神也到了崩溃的边缘。这张画就是在这个冬天画的：它问的是人的一生，也是在问他自己。
@@ -241,11 +237,7 @@ updated: 2026-11-28
 
 ### 结构：把观看变成建筑
 
-{{figure:cezanne-mont-sainte-victoire-1904}}
-
 塞尚的《圣维克多山》画的是他家乡艾克斯附近的那座山。他画了几十年，越画越简，也越画越紧：早年的山是实的，晚年的山是一堆色块。这一张画于 1902–1904 年，山在远处，田野和房屋在近处；轮廓是断的，色块彼此咬合，白色画布从笔触之间露出来。
-
-{{figure:cezanne-the-brook-1898}}
 
 《溪流》画的是阿尔克河谷，约 1895–1900 年。溪水从画面中间流出来，两岸是岩石、草和树；他不用轮廓画水，也不用倒影画水，他用一组斜笔触画水，再用另一组斜笔触画岸。水、石头、树叶、空气，都是同一套笔触搭起来的。克利夫兰的馆方说，塞尚很少为油画做预备素描；形不是线描出来的，是色差和色彩感觉给的。
 
@@ -256,8 +248,6 @@ updated: 2026-11-28
 示意图把这种“过渡”拆开：传统透视有一个消失点，轮廓连续，近处和远处被一条线分开；塞尚让轮廓断开，让相邻的色块互相咬合，近处和远处由同一套笔触连接。你看他的画，眼睛要来回走：这块颜色是山，还是云？这块是水面，还是岸？空间不是现成的，是你一边看一边搭起来的。
 
 ### 另一条路：梦与花
-
-{{figure:moreau-jupiter-semele-1895}}
 
 莫罗的《朱庇特与塞墨勒》画的是神话里最危险的一次显形。塞墨勒是底比斯的公主，朱庇特爱上了她；她要求看见神的真身，朱庇特答应了，结果他的光把她烧成了灰。莫罗画的就是这一刻：朱庇特坐在宝座上，一条巨蛇盘在胸前；塞墨勒倒在前景，身体被神光穿透，几乎溶解；金色、蓝色和红色堆成一座没有出口的宫殿。
 
@@ -270,8 +260,6 @@ updated: 2026-11-28
 莫罗把神话堆成一座宫殿，雷东把梦放进一只花瓶；两个人都关掉了印象派的街灯。象征主义是另一条路：不是把光变成系统，也不是把颜色压成平面，而是把画面变成内心的图像。下一章会走进这座内心的剧场；这里只记住一个分岔：高更把神话带回地面，莫罗把神话关进宫殿，雷东把神话放进一瓶花里。
 
 ### 四个答案
-
-{{figure:pissarro-boulevard-montmartre-night-1897}}
 
 上一章的结尾是毕沙罗的窗口：同一扇窗，十四张画，晴天、雨天、雾天、雪天，早晨、下午、日落、夜晚。印象派把“瞬间”画到了尽头：一个对象可以被分成十四张画，每一张都只抓住一个小时。后印象派要回答的问题是：然后呢？
 
@@ -353,8 +341,6 @@ Put the two nights together and you see the change: the Rhône is still the rive
 
 ### Flatness: pressing meaning into colour
 
-{{figure:gauguin-where-do-we-come-from-1898}}
-
 Gauguin's Where Do We Come From? What Are We? Where Are We Going? is 139.1 × 374.6 cm, the largest painting he attempted. It is a long band: at the right a sleeping infant, with young women seated nearby; at the centre an androgynous figure stands and reaches for fruit; at the left an old woman holds her head as if waiting for death; a white bird at her feet, a blue idol behind her with its arms open. The French title is inscribed at the upper left, the signature and date at the upper right.
 
 He began it in the winter of 1897 and finished it in 1898. He had left France in 1891 and returned to Tahiti in 1895; by 1897 he had been on the island for several years, on and off. He had wanted an unspoiled tropical paradise and found a colonised society: officials, traders, disease, rent. He quarrelled with the authorities, ran out of money, grew ill, and came close to a breakdown. The painting was made in that winter: it asks about a life, and it asks about his own.
@@ -365,11 +351,7 @@ The title asks three questions; the painting does not answer them. Gauguin said 
 
 ### Structure: turning seeing into architecture
 
-{{figure:cezanne-mont-sainte-victoire-1904}}
-
 Cézanne's Mont Sainte-Victoire shows the mountain near his home in Aix. He painted it for decades, simpler and tighter at once: the early mountain is solid, the late mountain is a heap of colour patches. This canvas was painted in 1902–04; the mountain is in the distance, fields and houses in front; the contours are broken, the patches interlock, and white canvas shows between the strokes.
-
-{{figure:cezanne-the-brook-1898}}
 
 The Brook shows the valley of the Arc, c. 1895–1900. The stream comes out of the middle of the picture, rocks, grass and trees on both banks; he does not draw the water with contour or reflection but builds it from one set of diagonal strokes, and the bank from another. Water, stone, leaves and air are all built from the same kind of stroke. The Cleveland catalogue notes that Cézanne rarely made preparatory drawings for his oils; form is given not by line but by tonal contrast and colour sensation.
 
@@ -380,8 +362,6 @@ In a letter to Émile Bernard, Cézanne wrote: 'Treat nature by the cylinder, th
 The diagram separates this 'passage': traditional perspective has one vanishing point, continuous contours, and a line between near and far; Cézanne breaks the contour and lets neighbouring patches interlock, so near and far are joined by the same strokes. Looking at his paintings, the eye has to travel: is this patch mountain or cloud? Is this water or bank? The space is not given; you build it as you look.
 
 ### The other road: dream and flowers
-
-{{figure:moreau-jupiter-semele-1895}}
 
 Moreau's Jupiter and Semele shows the most dangerous revelation in myth. Semele, a princess of Thebes, is loved by Jupiter; she asks to see him in his true form, he agrees, and his light burns her to ash. Moreau paints the moment: Jupiter sits enthroned with a great serpent across his chest; Semele lies in the foreground, her body pierced by divine light and almost dissolving; gold, blue and red pile into a palace with no exit.
 
@@ -395,8 +375,6 @@ Moreau piles myth into a palace, Redon puts a dream into a vase; both turn off t
 
 ### Four answers
 
-{{figure:pissarro-boulevard-montmartre-night-1897}}
-
 The previous chapter ended at Pissarro's window: one window, fourteen paintings, sun, rain, fog, snow, morning, afternoon, sunset, night. Impressionism had taken the instant as far as it could go: one subject could be divided into fourteen pictures, each holding one hour. Post-impressionism had to answer the question: and then?
 
 {{figure:four-answers}}
@@ -409,8 +387,6 @@ The diagram sets out four answers: Seurat builds a system from dots, Van Gogh a 
 - Gauguin: light flattened; colour areas; symbol; far.
 - Cézanne: light structured; patches; volume; multiple viewpoints.
 - Symbolism (next chapter): light switched off; dream; myth; inward.
-
-Three common mistakes are worth clearing up.
 
 One: post-impressionism is not 'a movement'. The four had almost no common style; they did not share a studio, a manifesto, or always a liking for one another's work. The label was invented by Roger Fry for the exhibition Manet and the Post-Impressionists in London in 1910; none of the four used it in his lifetime.
 

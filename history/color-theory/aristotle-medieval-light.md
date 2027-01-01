@@ -51,8 +51,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 ## 一、亚里士多德的颜色观

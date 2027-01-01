@@ -216,8 +216,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 一间有镜子的房间
@@ -305,8 +303,6 @@ updated: 2026-11-28
 中间那一块，整个花园挤满了裸体。人骑着马、鹿、骆驼，围着一个圆池转圈；巨大的草莓、樱桃和黑莓比人还高；鸟站在果子上，鱼在草地上，情侣在贝壳里、在帐篷里、在透明球里。所有人的身体都光滑、年轻、没有名字；动作很多，故事没有。你找不到一个主角，也找不到一个因果。
 
 右翼是地狱。天是黑的，远处有一座烧着的城；一把巨大的刀立在中间，刀柄上挂着什么；一个树形的人坐在船上，头上顶着一只盘子；乐器变成了刑具，一把鲁特琴压着一个人，一只鼓上坐着怪物。这里的身体不再光滑，它们被吃、被吐、被拆开。
-
-{{figure:bosch-garden-earthly-delights-1500}}
 
 合上时，外翼是灰色的：一块平地，被一个透明的球体包住，天和地都没有颜色。打开是欲望，合上是世界；博斯把两者画在同一件东西上。
 
@@ -500,8 +496,6 @@ The left wing is Eden. God presents Eve to Adam; Adam sits on the grass with ani
 The central panel is a garden packed with nudes. People ride horses, deer and camels in a circle around a pool; giant strawberries, cherries and blackberries stand taller than the riders; birds perch on fruit, fish lie on the grass, couples embrace inside shells, tents and a transparent sphere. Every body is smooth, young and nameless; there is plenty of action and no story. You cannot find a protagonist or a cause.
 
 The right wing is hell. The sky is black, a city burns in the distance; a giant knife stands at the centre, something hanging from its handle; a tree-man sits in a boat with a dish on his head; musical instruments have become instruments of torture, a lute pressing down on a body, a monster seated on a drum. The bodies are no longer smooth. They are eaten, excreted, taken apart.
-
-{{figure:bosch-garden-earthly-delights-1500}}
 
 Closed, the exterior is grey: a flat world inside a transparent sphere, sky and earth without colour. Open, it is desire; closed, it is the world. Bosch painted both on the same object.
 

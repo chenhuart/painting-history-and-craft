@@ -49,8 +49,6 @@ sources:
 today_ref: panel
 ---
 
-
-
 ## 中文
 
 15 至 17 世纪的欧洲木板画多画在橡木板上。橡木生长缓慢，每年形成一圈清晰年轮，年轮的宽窄与当年的气候、降水、温度有关。同一地区不同树木的年轮序列可以互相重叠、拼接成一条跨越数百年的“主序列”。只要从画板边缘取一小块样品，或用高分辨率成像读出年轮宽度，就能把这块木板对到主序列上，找出最晚的年轮，从而判断树木被砍伐的年份。
@@ -67,15 +65,7 @@ today_ref: panel
 
 在伦理与制度层面，树轮定年与木板断代：从年轮到画板年代把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 更广泛地看，树轮定年与木板断代：从年轮到画板年代涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
 
 ## English
 
@@ -88,5 +78,3 @@ The data are highly useful for attribution. A picture dated stylistically to the
 The method is not universal. Fast-growing lime and poplar have weak ring signals; tropical woods are harder still; cropped, planed or heavily painted edges may yield no sequence. Dendrochronology is therefore read with style, pigments, X-rays and documents. It ties a panel to a forest and a climate and gives stylistic dating a measurable anchor.
 
 The history of conservation and technical study keeps redefining what counts as the original work. Dendrochronology and Panel Dating: From Tree Rings to a Board's Age shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
-
-Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

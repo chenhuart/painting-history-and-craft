@@ -18,8 +18,6 @@ sources:
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
 
-
-
 ## 中文
 
 ## 中文
@@ -70,11 +68,7 @@ sources:
 
 今天回看北宋青绿山水，更重要的是理解它留下的策略：如何组织色彩与空间，如何面对大众图像、政治权力或媒介变化。后来艺术家可能反对它、引用它或把它商品化；这些再利用说明流派并非过去式，而是持续参与当代创作与批评的资源。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 进一步看，北宋青绿山水的兴衰还与世代更替和媒介环境有关：新一代画家在展览、画商、摄影、电影与数字图像中成长，会重新评价前辈的风格。流派因此不是封闭的过去，而是不断被回忆、模仿、反对与改写的传统。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
 ## English
 
@@ -114,9 +108,3 @@ Blue-green landscape uses azurite and malachite to make mountains glow like mine
 **Legacy and influence**
 
 Blue-green landscape continued through Song academy and Ming Qiu Ying tradition, remaining an important resource ofmeticulous style heavy-colour painting; its concept of "the portable realm" reminds us: landscape painting can be geography, and also nation. Today blue-green revives inChina-chic illustration and game art.
-
-A movement label is not a fixed essence. Painters under one label may share exhibitions or dealers while differing in subjects and techniques; define the group by family resemblance and context.
-
-Movements spread through cities, markets and migration, and are adapted elsewhere. Their rise and decline belong to institutions and generations as much as taste.
-
-Its legacy is a repertoire of strategies later artists oppose, quote or commodify. The label is a resource, not a conclusion.

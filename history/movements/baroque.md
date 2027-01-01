@@ -171,8 +171,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 “巴洛克”这个词，一开始是骂人的。十八世纪的评论家嫌它不规则、怪、不听话，用葡萄牙语里形容畸形珍珠的词来叫它。到了十九世纪，艺术史家把这个词收编成一段时期的名称，骂人的意思才慢慢退掉。
@@ -232,8 +230,6 @@ updated: 2026-11-28
 伦勃朗的《夜巡》是一张民兵队的集体肖像。每个人都付了钱，每个人都想被认出来。伦勃朗没有把他们排成一排，而是让队伍从门洞里走出来：上尉和中尉走在最前，有人举枪，有人敲鼓，小女孩腰间挂着一只鸡，光落在她身上。
 
 这张画在 1642 年挂出时，据说有人嫌它“不够清楚”。今天它成了北方巴洛克最出名的画，原因恰恰是那种不清楚：一支队伍在动，光在动，权力也在动。
-
-{{figure:vermeer-view-of-delft-1660}}
 
 维米尔的《代尔夫特风景》几乎相反。城市在雨后放晴，云影压住半边天；近处的船和远处屋顶用同一种细点画成。没有英雄，没有动作，只有光落在砖墙上的方式。
 
@@ -322,8 +318,6 @@ In the Protestant north, altarpieces disappeared. Baroque moved to guild halls, 
 Rembrandt's Night Watch is a group portrait of a militia company. Everyone paid, everyone wanted to be recognised. Rembrandt did not line them up; he made the company step out of a doorway: captain and lieutenant in front, a man raising a musket, a drummer, a girl with a chicken at her belt catching the light.
 
 When it was hung in 1642, some viewers complained that it was not clear enough. Today it is the most famous northern Baroque painting, precisely because of that unclearness: a company in motion, light in motion, power in motion.
-
-{{figure:vermeer-view-of-delft-1660}}
 
 Vermeer's View of Delft is almost the opposite. The city clears after rain, cloud shadow covers half the sky; boats in the foreground and roofs in the distance are built from the same fine dots. No hero, no action, only the way light sits on brick.
 

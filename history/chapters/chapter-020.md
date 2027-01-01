@@ -42,17 +42,15 @@ sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 - title: Ernst Gombrich, The Story of Art, 16th ed., 1995
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
 本章“绘画与装置之间”聚焦1960 年代以后，以空间、材料与观众参与对绘画边界的挑战为主线。章节不是百科条目的拼接，而是围绕一个问题组织图像、材料、人物与制度：这一时期的画家在回应什么，他们的画面又如何改变观看者理解世界的方式。
 
 先看历史语境。1960 年代以后的政治权力、宗教信仰、城市兴衰、贸易网络与技术条件，共同构成绘画的外部框架。空间、材料与观众参与对绘画边界的挑战，意味着画面中的题材、尺幅与装饰体系并非任意选择，而与教堂仪式、宫廷礼仪、市民市场或殖民扩张紧密相关。
-
-再看视觉语言。构图、透视、色彩、笔触、光线与人物比例的变化，是本期的核心证据。把这些形式变化与具体作品对照，可以看出画家如何在继承旧图式中试探新问题：空间是否可信，身体是否有重量，神性能否变得可感，日常物是否值得入画。
 
 材料与技术同样重要。基底、颜料、媒介、工具与版画复制，决定了某类效果是否可能，也影响作品的尺寸、运输与保存。1960 年代以后的画室组织、学徒制度与跨地区材料贸易，使风格传播不只是趣味模仿，更是技术与商品的流动。
 
@@ -64,22 +62,22 @@ sources:
 
 从材料史角度看，绘画与装置之间时期的画家面对的画室条件与今天大不相同。颜料需自行研磨或由颜料商供应，画布与木板要在季节与运输中保存，模特、助手与学徒共同完成订单。理解这些劳动与物质限制，能让画面中的笔触、厚度、尺寸与保存状况获得具体解释，也能看见绘画背后的经济网络。
 
-本章可与年表、流派、艺术家、地域和专题路线页配合阅读。先抓住本时期的几个核心问题，再用具体作品验证，最后比较其他地区的同期发展。不要把章节当成一串必须背诵的结论，而把它当作一组可以讨论的假设：哪些变化是真实的，哪些是后世叙事造成的，还有哪些问题尚待研究。
-
 学习本章的终点不是记牢结论，而是形成可迁移的问题意识：看到一幅画时，能追问它的材料、赞助、观看空间与后世命运，并把它放进更长的历史与更广的地理中。这样，绘画与装置之间就不只属于过去，也成为理解今天图像世界的工具。
-
-最后，建议读者为本章 建立自己的作品清单与问题清单：列出三件最能说明变化的作品，写出一项尚不确定的判断，再寻找材料、展览或研究文献验证。这样的主动阅读比被动记忆更能让人理解绘画史的多线发展。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
 ## English
 
-A chapter must test its main line against noise: local differences, women painters, folk imagery and colonial hybridity. Including these voices is not tokenism but a check on generalisation; if marginal cases cannot be explained, the thesis needs revision.
+This chapter "Between Painting and Installation" focuses on the challenges to the boundaries of painting through space, materials and audience participation since the 1960s. Chapters are not a splicing of encyclopedia entries, but rather organize images, materials, characters, and institutions around one question: what were the painters of this period responding to, and how did their paintings change the way viewers understood the world.
 
-Material history shows how different the studio was. Painters ground pigments or bought them from colourmen, stored panels and canvas through seasons, and worked with assistants. These constraints explain touch, thickness, scale and survival, and reveal the economy behind pictures.
+Let’s look at the historical context first. Political power, religious beliefs, the rise and fall of cities, trade networks and technological conditions after the 1960s all together form the external framework of the painting. Space, materials and audience participation challenge the boundaries of painting, which means that the subject matter, size and decoration system in the picture are not chosen arbitrarily, but are closely related to church rituals, court etiquette, citizen markets or colonial expansion.
 
-Read a chapter with timeline, movements, artists, regions and routes. Grasp its core questions, test them against works and compare other regions. Treat it as a set of arguable hypotheses rather than conclusions to memorise.
+Materials and technology are equally important. Substrates, pigments, media, tools, and print reproduction determine whether certain effects are possible, as well as the size, transportation, and preservation of the work. The studio organization, apprenticeship system and cross-regional material trade after the 1960s made the spread of style not only a tasteful imitation, but also the flow of technology and commodities.
+
+The chapter also looks at margins and dialogues: how female painters, non-European traditions, folk imagery, and colonial hybrid styles transformed art historical narratives centered on European male masters. The relationship between painting and installation does not pretend that these voices are equal, but puts them back into the context of power relations and specific history for examination.
+
+After studying this chapter, it is recommended to put the work back into its original space and way of viewing, compare it with images from other regions of the same period, and distinguish between the evaluation at that time and the construction of later generations. Taking notes and comparisons around key issues between paintings and installations can help readers form their own judgments, rather than just remembering a list of names and years.
+
+Chapter writing also needs to deal with the relationship between "main line" and "noise". The trends outlined between painting and installation often obscure local differences, the practices of female painters, folk imagery and colonial hybrid styles. Putting these voices into chapters is not simply to increase the number of places, but to test whether the main line is true: if the edge cases cannot be explained, it means that the generalization needs to be revised. Good chapters allow readers to see how the center and the periphery shape each other.
+
+From the perspective of material history, painters in the period between painting and installation faced studio conditions that were very different from today. The paint needs to be ground by oneself or supplied by a paint dealer, the canvas and boards need to be preserved during seasons and transportation, and models, assistants and apprentices work together to complete the order. Understanding these labor and material constraints can provide a concrete explanation of the brushstrokes, thickness, size and preservation status of the painting, and also allow us to see the economic network behind the painting.
+
+The end point of studying this chapter is not to memorize the conclusion, but to form a transferable problem awareness: when seeing a painting, you can ask about its materials, sponsorship, viewing space and future fate, and put it into a longer history and wider geography. In this way, the relationship between painting and installation not only belongs to the past, but also becomes a tool for understanding today's image world.

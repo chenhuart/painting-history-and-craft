@@ -51,8 +51,6 @@ sources:
 today_ref: pigment
 ---
 
-
-
 ## 中文
 
 ## 一、和纸的原料与工艺

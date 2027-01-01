@@ -36,9 +36,9 @@ sources:
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-001
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -58,28 +58,28 @@ today_ref: material-001
 
 锌的腐蚀产物为白色粉末或灰色薄层，潮湿环境加速；修复需清除活性白锈、隔离再涂装，并记录蚀刻版痕与旧补钉。版画收藏注意纸面接触腐蚀。
 
-基底对绘画的限制往往被低估。锌板：19 世纪的新金属基底与石版替代的吸水性、纹理、尺寸稳定性、重量与表面处理，决定画家能用什么媒介、做多厚的色层、画多大尺幅以及作品如何保存。历史上许多风格变化，都与基底材料的供应、价格和制作工艺密切相关；当基底改变，画面的光泽、边缘、甚至构图方式都会随之调整。
-
-从经济与贸易看，锌板：19 世纪的新金属基底与石版替代的生产和运输连接着森林、矿山、农业、手工业与商会。材料的产地、加工方式、关税与运输成本，会影响它在不同城市的价格与普及程度；画室常根据订单预算选择基底，赞助人也可能指定材料。研究馆藏作品的基底结构、接缝与背面痕迹，可以重建这些经济与物流关系。
-
-保存方面，锌板：19 世纪的新金属基底与石版替代会随温湿度变化伸缩、变形、开裂或霉变，也会与颜料、胶料和光油发生相互作用。修复师在判断年代、真伪与处理方案时，必须先理解基底的材质与历史加工方式；今天的展陈则通过恒温恒湿、避光与支撑结构减缓老化。观众看到的一幅画，因此是图像与材料共同老去的结果。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-值得强调的是，锌板：19 世纪的新金属基底与石版替代的尺度与形态同样影响观看。木板、绢、纸、画布、墙面、金属或纸板，各自要求不同的装裱、运输、悬挂与保存方式，也改变观者与画面的距离；大型作品与小型私藏作品在构图、笔触和题材选择上往往不同，材料因此参与塑造绘画的公共性。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
 ## English
 
-A support constrains absorbency, texture, weight and stability; Zinc Plate: New Metal Support of the Nineteenth Century therefore affects which mediums, scales and surfaces are possible. Changes in supply and manufacture often accompany stylistic change.
+###Materials and methods
 
-Its production and transport connect forests, mines, agriculture and trade, while ageing brings warping, cracking and interaction with paint. Conservators study support structure before treating a picture.
+Zinc plate is a rolled thin zinc sheet with low density and lower price than copper plate. Before painting, clean the surface with abrasive or chemical methods, apply isolation primer or paint directly with oil paint or acrylic paint. Asphalt or wax is used as an anti-corrosion layer on the print, and after the lines are etched, acid is put in to etch it to form a gravure plate; zinc plates can also be used as the base in lithographic printing.
+
+### History
+
+Industrial smelting in the 19th century made zinc sheets available in large quantities. The demand for painters to paint on metal plates increased. 19th-century painters such as Manet and Cézanne had small drafts on zinc plates or metal plates; 20th-century Pop printmakers and advertising designers also commonly used zinc plates. At the same time, zinc sheets are also used in tinplate cans, signboards and building cladding.
+
+### Limitations and possibilities
+
+Zinc plates are lightweight and can be cut, suitable for small portraits, sketches and large-format color registration for posters; however, its surface is prone to oxidation and “white rust”, and may bubble and peel off when reacting with the acidic components in oil paints. The etched lines of prints are slightly thicker than those of copper plates, and corrosion control requires more experience.
+
+### Aging and Repair
+
+The corrosion product of zinc is white powder or gray thin layer, which is accelerated by humid environment; repair requires removal of active white rust, isolation and repainting, and recording of etching marks and old patches. When collecting prints, pay attention to the corrosion of the paper surface due to contact.
+
+The limitations of a substrate on painting are often underestimated. Zinc Plate: The New Metal Base of the 19th Century and the Alternative to Stone Tablets The absorbency, texture, dimensional stability, weight, and surface treatment determine what medium a painter can use, how thick a layer of color can be made, how large a painting can be made, and how the work is preserved. Many style changes in history are closely related to the supply, price and production process of base materials; when the base changes, the gloss, edges, and even composition of the picture will be adjusted accordingly.
+
+From an economic and trade perspective, the production and transportation of Zinc Plate: A New Metal Substrate and the Alternative to Stone Tablets in the 19th Century connected forests, mines, agriculture, handicrafts and chambers of commerce. The origin, processing method, tariffs and transportation costs of the material will affect its price and popularity in different cities; the studio often chooses the substrate based on the order budget, and the patron may also specify the material. Studying the underlying structures, seams, and backside traces of works in the collection allows the reconstruction of these economic and logistical relationships.
+
+In terms of preservation, zinc plates: a new 19th-century metal substrate and substitute for stone plates, will expand, contract, deform, crack, or become mildewed as temperature and humidity change, and will also interact with pigments, glue, and varnish. When conservators determine the age, authenticity and treatment plan, they must first understand the material and historical processing methods of the substrate; today's exhibitions slow down aging through constant temperature and humidity, light protection and support structures. What the viewer sees as a painting is therefore the result of the image and material aging together.
+
+It is worth emphasizing that the scale and form of zinc plates: the new metal substrate of the 19th century and the replacement of stone tablets also affect viewing. Wood boards, silk, paper, canvas, walls, metal or cardboard each require different mounting, transportation, hanging and preservation methods, which also change the distance between the viewer and the picture; large-scale works and small-scale private collections often differ in composition, brushwork and subject selection, and the materials therefore participate in shaping the public nature of the painting.

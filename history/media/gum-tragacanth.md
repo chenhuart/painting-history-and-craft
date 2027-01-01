@@ -38,8 +38,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 ## 一、来源与化学
@@ -98,15 +96,11 @@ Tragacanth films are tougher than gum arabic yet equally hygroscopic, drying to 
 
 Tragacanth and arabic are both called gums but divide the work: arabic suits transparent watercolour, ink and thin distemper, tragacanth suits suspension, thickening and thixotropy in gouache, poster colour, marbling and gilding. Against animal glue it is cold-soluble, non-gelling and protein-free; against casein it needs no alkali. See Gum Arabic, Animal Glue, Gouache, Gilding and Paper.
 
-## Terms and Misunderstandings
-
 Tragacanth derives from Greek tragos, goat, and akantha, thorn, for the spiny shrub; the Chinese name is sometimes written with the character for medicinal astragalus, though the plants are not the same genus. A common mistake is treating it as a stronger gum arabic and substituting it weight for weight. In fact viscosity, swelling rate, film gloss and resolubility differ sharply: tragacanth can be many times more viscous, and excess makes watercolour sticky, wrinkled and dull. Nor is it completely soluble; insoluble bassorin settles and should be strained or homogenised. These differences matter in both conservation analysis and studio formulation.
 
 ## Practical Recipes and Safety
 
 In gouache, tragacanth usually forms only a small part of the paint weight: a two to five per cent stock gel is made first and worked into ground pigment until the desired body is reached. Too thick a gel leaves drag marks, gloss or cracks; too thin gives poor covering and settling pigment. Marbling baths are thinner still, just enough to hold oil colours on the surface without setting. The fine powder can irritate airways, so mask and dust control are sensible. Although sold at food and pharmacy grade, artist-grade material must not be eaten. Solutions spoil easily and may be preserved with alcohol or benzoate, though preservatives can affect long-term conservation; treatment gums are best mixed fresh.
-
-## Role in Conservation and Analysis
 
 Residues of tragacanth in old paintings and manuscripts are usually very thin because its high viscosity demanded tiny amounts, making visual identification difficult. Where opaque paint lifts, conservators consider whether the original recipe contained tragacanth or arabic before choosing a consolidant; hydrogels or dilute cellulose ethers are used locally. Polysaccharide infrared fingerprints, monosaccharide composition and enzyme products help separate gums, though samples are minute and must be read alongside microscopy and historical recipes. If a solution separates or loses viscosity it has likely been overheated or kept too long; remix rather than use it for glazing or gilding.
 

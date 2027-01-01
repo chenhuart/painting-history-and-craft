@@ -37,9 +37,9 @@ sources:
 - title_zh: 湖南省博物馆《马王堆汉墓帛画》研究资料
   title_en: Hunan Museum, Mawangdui silk banner research
 today_ref: material-001
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -59,28 +59,28 @@ today_ref: material-001
 
 蚕丝蛋白在光、热、酸与湿气下会水解发脆，出现断裂、糟朽与霉斑。传统修复通过揭裱、补绢、全色与重新装裱延续寿命；现代修复强调最小干预、记录原补丁与可识别补笔。
 
-基底对绘画的限制往往被低估。绢：丝线经纬上的中国绘画的吸水性、纹理、尺寸稳定性、重量与表面处理，决定画家能用什么媒介、做多厚的色层、画多大尺幅以及作品如何保存。历史上许多风格变化，都与基底材料的供应、价格和制作工艺密切相关；当基底改变，画面的光泽、边缘、甚至构图方式都会随之调整。
-
-从经济与贸易看，绢：丝线经纬上的中国绘画的生产和运输连接着森林、矿山、农业、手工业与商会。材料的产地、加工方式、关税与运输成本，会影响它在不同城市的价格与普及程度；画室常根据订单预算选择基底，赞助人也可能指定材料。研究馆藏作品的基底结构、接缝与背面痕迹，可以重建这些经济与物流关系。
-
-保存方面，绢：丝线经纬上的中国绘画会随温湿度变化伸缩、变形、开裂或霉变，也会与颜料、胶料和光油发生相互作用。修复师在判断年代、真伪与处理方案时，必须先理解基底的材质与历史加工方式；今天的展陈则通过恒温恒湿、避光与支撑结构减缓老化。观众看到的一幅画，因此是图像与材料共同老去的结果。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-值得强调的是，绢：丝线经纬上的中国绘画的尺度与形态同样影响观看。木板、绢、纸、画布、墙面、金属或纸板，各自要求不同的装裱、运输、悬挂与保存方式，也改变观者与画面的距离；大型作品与小型私藏作品在构图、笔触和题材选择上往往不同，材料因此参与塑造绘画的公共性。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
 ## English
 
-A support constrains absorbency, texture, weight and stability; Silk: Chinese Painting on Woven Warp and Weft therefore affects which mediums, scales and surfaces are possible. Changes in supply and manufacture often accompany stylistic change.
+###Materials and methods
 
-Its production and transport connect forests, mines, agriculture and trade, while ageing brings warping, cracking and interaction with paint. Conservators study support structure before treating a picture.
+Silk is woven from mulberry silk, with common plain and variable weaves. Before painting, the silk is stretched on the wooden frame and brushed with alum water to make it impermeable and non-dazzling; the gongbi painting is dyed layer by layer on the cooked silk, and the color layers are delicate and transparent. Raw silk absorbs water quickly and ink is easy to spread. After beating and vitriol treatment, the bleeding can be controlled.
+
+### History
+
+The Warring States silk paintings in the bullet library in Changsha, Hunan, and the silk paintings in the Han tombs in Mawangdui show that silk has been an important carrier of painting in the pre-Qin and Han Dynasties. Silk painting was at its peak during the Tang and Song Dynasties. In the Song Dynasty, silk was mostly used for round fans, albums and large landscape scrolls. Although paper was popular in the Ming and Qing Dynasties, court and gongbi painters still used silk. Paintings from Japan, Korea and Central Asia have also long used silk substrates.
+
+### Limitations and possibilities
+
+The width of silk is limited by the loom, and large paintings need to be spliced; the density of warp and weft determines the brushstrokes and smudge effect. Silk has a smooth surface and is weaker than paper in absorbing ink. It requires more precise brushing and multiple thin dyeings, and is suitable for delicate figures, flowers and birds, and magnificent landscapes.
+
+### Aging and Repair
+
+Silk protein will hydrolyze and become brittle under light, heat, acid and moisture, causing breakage, decay and mildew spots. Traditional restoration extends life through peeling, silk repair, full coloring and re-mounting; modern restoration emphasizes minimal intervention, recording original patches and identifiable touch-ups.
+
+The limitations of a substrate on painting are often underestimated. Silk: The absorbency, texture, dimensional stability, weight and surface treatment of Chinese paintings in the warp and weft of silk thread determine what medium the artist can use, how thick the layers of color can be, how large the painting can be, and how the work is preserved. Many style changes in history are closely related to the supply, price and production process of base materials; when the base changes, the gloss, edges, and even composition of the picture will be adjusted accordingly.
+
+From an economic and trade perspective, silk: the production and transportation of Chinese paintings on silk threads connect forests, mines, agriculture, handicrafts and chambers of commerce. The origin, processing method, tariffs and transportation costs of the material will affect its price and popularity in different cities; the studio often chooses the substrate based on the order budget, and the patron may also specify the material. Studying the underlying structures, seams, and backside traces of works in the collection allows the reconstruction of these economic and logistical relationships.
+
+In terms of preservation, Chinese paintings on silk: Chinese paintings on silk threads will expand, contract, deform, crack or become mildewed with changes in temperature and humidity, and will also interact with pigments, glue and varnish. When conservators determine the age, authenticity and treatment plan, they must first understand the material and historical processing methods of the substrate; today's exhibitions slow down aging through constant temperature and humidity, light protection and support structures. What the viewer sees as a painting is therefore the result of the image and material aging together.
+
+It is worth emphasizing that the scale and shape of Chinese paintings on silk: the warp and weft of silk threads also affect viewing. Wood boards, silk, paper, canvas, walls, metal or cardboard each require different mounting, transportation, hanging and preservation methods, which also change the distance between the viewer and the picture; large-scale works and small-scale private collections often differ in composition, brushwork and subject selection, and the materials therefore participate in shaping the public nature of the painting.

@@ -38,6 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -47,8 +49,6 @@ sources:
 夏皮罗与风格研究的核心论点需要放回当时的艺术制度理解。20 世纪的美国正经历学院、沙龙、市场与新兴媒介的重新洗牌；批评家往往站在某一方，用文章、书信、讲座或著作回应具体展览与画家的作品。结合马克思主义、符号学与心理学分析艺术风格，因此既有理论野心，也有鲜明的论战对象。
 
 它当时在反对什么？通常是反对把既有规则当作唯一标准：例如学院派的题材等级、沙龙观众的趣味、只重模仿的技法观，或把艺术当作道德教化的工具。夏皮罗与风格研究用新的标准替代旧标准——可能强调色彩、形式、观看方式、社会现实或媒介自身，从而改变画家“为谁画、画什么、怎么被评判”。
-
-对绘画制作与评价的影响体现在三方面。第一，它给画家提供了可自我表述的语言，使新的画法不只是技法实验，也成为可被讨论的主张。第二，它改变了展览与市场的接受方式，评论文章和图录成为作品进入公共领域的中介。第三，它塑造了后来艺术史的叙事，让某些名字和作品被反复引用，另一些则被遗忘。
 
 今天阅读夏皮罗与风格研究，既要取其洞见，也要看其局限。批评家往往站在论战位置上，会夸大对手的保守或新人的革命性；他们对作品的描述也可能受当时复制条件和展览环境限制。因此，应把原著与展览目录、作品原作、同时代反批评及后来的研究文献对照，辨认哪些判断经得起时间检验。
 
@@ -64,14 +64,24 @@ sources:
 
 最后，夏皮罗与风格研究也展示了写作本身的风格力量：比喻、排比、讽刺与宣言式判断，能让批评超出学院讨论进入公共语言。后来的画家与评论家常引用其名句，却未必接受其全部立场。把批评当作文学与制度实践来读，既能看到它的修辞策略，也能理解它为何在艺术史上留下持久回声。
 
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
-Criticism travels through quotations. A phrase, concept or label can outlive the work and circulate in catalogues, textbooks and manifestos until its original target is forgotten. Returning to first editions and contemporary journals recovers the specific exhibitions and enemies the critic addressed.
+Shapiro and style studies were an important critical voice in the United States in the 20th century. His core contributions can be summarized as follows: analyzing artistic style by combining Marxism, semiotics and psychology. Art criticism is not an ancillary description of a work. It puts paintings into public discussion through concepts, judgments and writings, deciding which forms are considered serious and which are considered scandalous or outdated.
 
-Critics and markets are entangled. Reviews can raise or lower prices, while dealers and collectors adopt critical vocabulary; commercial success in turn attracts attention. In the period when art criticism became a profession, newspapers, journals and lectures formed a public network on which painters depended for visibility.
+Shapiro and the core argument of style studies need to be put back into the institutional understanding of art at the time. In the 20th century, the United States was undergoing a reshuffling of academies, salons, markets and emerging media; critics often stood on one side and responded to specific exhibitions and painters' works with articles, letters, lectures or books. It combines Marxism, semiotics and psychology to analyze the artistic style, so it has both theoretical ambitions and a clear object of debate.
 
-Reading a critic today also means asking who is absent. A tradition centred on European male masters often omitted women, non-European and folk artists. Feminist, postcolonial and global art history re-examine these blind spots, neither worshipping nor dismissing the critic but restoring the text to its time and power relations.
+What was it fighting against? It is usually against taking existing rules as the only standard: for example, the academic subject matter hierarchy, the taste of the salon audience, the view of technique that only emphasizes imitation, or the use of art as a tool for moral education. Shapiro and the study of style replace old standards with new ones—perhaps emphasizing color, form, ways of seeing, social reality, or the medium itself, thereby changing who the painter paints for, what he paints, and how he is judged.
+
+Reading Shapiro and the Study of Style today is both about its insights and its limitations. Critics often stand in a polemical position and exaggerate the conservatism of their opponents or the revolutionary nature of newcomers; their descriptions of works may also be limited by the reproduction conditions and exhibition environment at the time. Therefore, the original work should be compared with the exhibition catalogue, the original work, contemporary counter-criticism and later research literature to identify which judgments will stand the test of time.
+
+Shapiro and the Study of Style remains worth reading because it allows one to see that the history of painting was not a natural evolution but was driven by specific articles, debates, and institutional choices. The proposition of combining Marxism, semiotics and psychology to analyze artistic style still has echoes in discussions of exhibitions, biennales and digital images today. Understanding it also helps readers establish their own critical judgment: not only to see whether the painting looks like it, but also to see how a painting organizes viewing, responds to the times and changes the rules.
+
+The power of a critical text comes from its "citability." A judgment, a concept or a naming often spreads faster than the work itself, and is later cited repeatedly in exhibition catalogues, art history textbooks and painters' manifestos. After the terminology left behind by Shapiro and the study of style enters everyday language, people tend to forget the specific exhibition, painting school or critic for which it was originally directed. Returning to the original text and first publication is the first step in discerning its historical meaning.
+
+The relationship between criticism and the market cannot be ignored. Reviews can raise or lower prices, with galleries, auction houses and collectors using critical terms to endorse works; in turn, market success attracts the attention of critics. Shapiro and the Institute of Style lived in an era when art criticism was gradually becoming a profession. Newspapers, journals, albums and lectures formed a network of public opinion. Whether a painter could be seen increasingly relied on this network.
+
+Today I re-read Shapiro and the Study of Style, and also ask “who is not speaking.” The critical tradition centered on European male masters often excludes women, non-European and folk painters from evaluation. The study of feminism, postcolonialism and global art history brings neglected works and institutions back into view by re-examining the blind spots of old criticism. Such a reading neither deifies nor simply denies, but puts criticism back into its era and power structure.
+
+It can be seen from this that Shapiro and the study of style are not abstract speculations far away from the studio. It directly participates in the establishment of the painting order through naming, evaluation and debate; painters read it, oppose it, and use it, and exhibitions and markets also use it to allocate reputations. Reading critical texts together with works and institutions is a key path to understanding the formation of self-awareness in modern painting.
+
+Finally, Shapiro and the study of style also demonstrate the power of style in writing itself: metaphor, parallelism, irony, and declarative judgment can move criticism beyond academic discussion into public language. Later painters and critics often quoted his famous lines, but did not necessarily accept all of his positions. Reading criticism as a literary and institutional practice allows us both to see its rhetorical strategies and to understand why it has left a lasting echo in art history.

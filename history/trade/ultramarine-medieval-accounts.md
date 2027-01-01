@@ -47,8 +47,6 @@ sources:
 today_ref: pigment
 ---
 
-
-
 ## 中文
 
 ## 一、为什么账簿重要

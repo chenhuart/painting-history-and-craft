@@ -185,8 +185,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1815 年，费城。拉斐尔·皮尔把半个橙子放在一本红封面的书上。橙子切开，果肉朝外；橙皮没有扔，顺着书脊垂下来，在桌面上卷成一个圈。背景几乎是黑的，光从左上角进来，影子短而硬地落在右边。整张画只有两件东西：一个水果，一本书。
@@ -222,8 +220,6 @@ updated: 2026-11-28
 ### 两个去欧洲的美国人
 
 美国画家要画“大肖像”，几乎都得去欧洲。惠斯勒去了伦敦，萨金特去了巴黎。两个人都成了当时最有名的肖像画家，但他们对“肖像”这件事的理解正好相反。
-
-{{figure:whistler-arrangement-grey-black-1871}}
 
 惠斯勒的《灰与黑的协奏曲第一号》画的是他的母亲。她侧坐在椅子上，穿黑裙，戴白蕾丝头饰，背后是一面灰墙；左边垂着一块带日本花纹的帘子，墙上挂着几幅小画。整张画只有灰、黑、白三种颜色，边缘全部放软，人物像从墙里浮出来。
 
@@ -332,8 +328,6 @@ The diagram takes the skeleton of both paintings apart: in each, the table is pr
 
 An American painter who wanted a grand portrait career usually had to go to Europe. Whistler went to London, Sargent to Paris. Both became among the most famous portraitists of their day, and they understood the portrait in opposite ways.
 
-{{figure:whistler-arrangement-grey-black-1871}}
-
 Whistler's Arrangement in Grey and Black No. 1 is a portrait of his mother. She sits in profile in a black dress and a white lace cap, against a grey wall; a curtain with a Japanese pattern hangs at the left, and small framed pictures hang on the wall. The painting has only grey, black and white; every edge is softened, and the figure seems to float out of the wall.
 
 Whistler insisted on calling it an 'arrangement', not a 'portrait of my mother'. His point: see colour and shape first, see who it is second. In 1871 that was offensive: a portrait was supposed to identify a person, and he demoted identification. The story goes that a model failed to arrive and his mother sat in her place; she sat very straight, like an axis. Whistler turned his mother into a composition, and the composition into a kind of filial piety. The painting became his most famous work; the French state bought it in 1891, and it later passed to the Musée d'Orsay.
@@ -394,8 +388,6 @@ Put the five places together and several answers to 'what to paint' appear:
 - Posada: paint death, and let death speak for the living.
 - Sheeler: paint the city, and take the people out.
 - Wood: paint the countryside, and turn two people into a house.
-
-Three common mistakes are worth clearing up.
 
 One: American art is not a 'copy of Europe'. It borrowed European tools — oil paint, portrait, perspective, print — but asked local questions: how a republic looks at its own table, how an immigrant city looks at its own machines, how a countryside looks at its own house. The tools were borrowed; the questions were its own.
 

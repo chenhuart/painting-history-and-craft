@@ -38,6 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -54,28 +56,20 @@ sources:
 
 读这条路线的方法，是先描述你看到的材料与形式，再追问它为何在此出现、为谁而作、如何被保存与解释。金最终不是固定主题，而是一组可以不断重访的问题；不同答案之间的差异，正是绘画史最有价值的部分。
 
-路线页的编排原则是“问题优先于年代”。同一主题在不同时期可能呈现完全不同的形态：有时服务于宗教象征，有时成为政治宣传，有时转向个人情感与形式实验。读者可以先顺着时间看变化，再横向比较同一时期不同地区的处理，最后回到具体作品，观察材料、构图与观看方式如何共同回应主题。
-
-路线也提醒我们，绘画史不是只有“杰作”的历史。主题能够延续，靠的是大量普通画师、工匠、赞助人与观众的使用：教堂装饰、家居陈设、书籍插图、舞台布景与商品包装都在重复、改造和传播图像。把高艺术与通俗图像放在同一条路线中，才能理解母题如何进入集体记忆。
-
-使用路线时，可以配合博物馆藏品页、艺术家页与材料页互链阅读。每件作品都标出“为什么在这条线上”，并不是说它只属于这一主题，而是提示一个观察入口。最终目标是让读者看见：同一个母题在不同历史条件下被赋予不同意义，绘画史因此是一系列持续被重新回答的问题。
-
 沿这条路线走到最后，金不再只是一个固定题材，而成为检验绘画如何思考世界的方法。每一次再现都带着材料、制度与观看者的位置；比较这些位置，便能理解为何同一主题既能承载信仰与权力，也能成为现代艺术家自我质疑的起点。
-
-使用这条路线时，不妨也记录自己的疑问：哪件作品让你改变了原有看法？哪种材料或构图反复出现？把问题带回展厅或书页，比较不同解说与标签，再与其它路线交叉阅读。路线不是答案，而是一种训练眼睛与历史想象的方式。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
 
 ## English
 
-A thematic route puts questions before chronology. The same theme may serve sacred symbolism, political power, personal emotion or formal experiment in different periods. Follow change over time, compare regions and return to specific works to see how material, composition and viewing shape meaning.
+“Gold” is a viewing route with the core theme of how gold leaf and gold transform from sacred light backs into power, decoration and Byzantine space. It is not a simple collection of works, but a chain of questions: How can the same material, motif or visual experience be given different meanings in different times and regions? Looking at paintings along this line puts the history of style, material history and intellectual history into the same field of view.
 
-Routes also include ordinary images. Themes survive through church decoration, domestic goods, book illustration, stage design and commercial print as well as masterpieces. Placing high art beside popular imagery shows how motifs enter collective memory.
+Let’s look at the materials and conditions first. The theme of gold appears in the painting, which is inseparable from the specific substrate, pigments, tools and light environment. The material limitations of painting are not just a matter of technique; they determine which effects can be represented and how the work is viewed in a church, palace, market, or museum.
 
-Follow a route with museum records, artist pages and material entries. Each work is tagged with a reason for being on the route, not because it belongs only here but as an entry point. The aim is to see a motif being answered again and again under different conditions.
+Look at the composition and gaze again. When the painter deals with gold, he must arrange the position, direction, scale and occlusion in the picture so that the viewer's line of sight is guided, stayed or rejected. The choices of different eras reflect different understandings of nature, the body, the sacred and social order, and also constitute detailed evidence of the evolution of style.
+
+The third is to look at the system and meaning. Gold is often used for religious, political, identity or emotional expression: it may symbolize power, memory, desire, time or transcendence. The expectations of patrons, audiences, and critics will change the way the same motif is treated, causing a seemingly eternal thread to constantly morph in different contexts.
+
+When comparing the works along this line, we should pay attention to the coexistence of continuation and rupture: the materials may be inherited, but the meaning is reversed; the composition seems to be the same, but the viewing position has changed. Putting Jin back into the specific era, place and school of painting, and comparing the treatment of other regions at the same time, can avoid taking a certain European experience as a universal rule.
+
+The way to read this route is to first describe the materials and forms you see, and then ask why it appears here, for whom it is made, and how it is preserved and interpreted. King is ultimately not a fixed subject, but a set of questions that can be revisited over and over again; the differences between different answers are the most valuable part of the history of painting.
+
+Along this line to the end, King ceases to be just a fixed subject and becomes a way to examine how painting thinks about the world. Each representation carries the position of materials, institutions, and viewers; by comparing these positions, one can understand why the same subject can not only carry faith and power, but also become the starting point for modern artists to question themselves.

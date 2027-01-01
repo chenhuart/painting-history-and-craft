@@ -217,8 +217,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 锡耶纳的宝座

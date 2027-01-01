@@ -132,8 +132,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 塞尚一生被拒绝的次数，比大多数画家一辈子送画的次数还多。从 1864 年到 1882 年，他几乎年年往沙龙送画，几乎年年被拒。1874 年他参加印象派第一次展览，评论家说他的画像“疯子画的”；1877 年第三次展览，他又被嘲笑。
@@ -145,8 +143,6 @@ updated: 2026-11-28
 1839 年，塞尚生在普罗旺斯艾克斯，父亲是银行家，希望他学法律。他读完了法学院，1861 年才去巴黎，进瑞士学院画人体，认识了毕沙罗。1863 年，他的送件被美术学院拒绝。
 
 整个 1860 年代，他画得激烈、粗野，用刮刀堆颜料，题材常常暴力或色情。那是他后来最想忘掉的阶段。1872 年，他带着家人到蓬图瓦兹，和毕沙罗一起写生。毕沙罗教他两件事：把笔触分成短段，不要一次涂满；从自然里找结构，不要从想象里找。
-
-{{figure:cezanne-the-brook-1898}}
 
 1874 年和 1877 年，他参加印象派展览，画卖不出去。1886 年父亲去世，他得到一笔遗产，经济上终于自由；同一年，左拉的小说《作品》出版，书里那个失败的画家被普遍认为影射他，两人从此疏远。
 
@@ -180,8 +176,6 @@ updated: 2026-11-28
 
 **《圣维克多山》，1902–1904。** 65.4 × 81.3 厘米，费城艺术博物馆。这座山在艾克斯城外，塞尚画了六十多次。
 
-{{figure:cezanne-mont-sainte-victoire-1904}}
-
 晚期的这张，山体被切成一块块斜向的色片，天空和山用同样的笔触；近处的树像一层网，把画面兜住。山不再是远处的对象，它和天空、树、空气是同一种材料。你分不清哪里是山，哪里是云，但你知道那是山。
 
 **《大浴女》，1900–1906。** 210.5 × 250.8 厘米，费城艺术博物馆。两排树向中间合拢，十多个裸女站在水边；天空被树枝切成一块三角形的蓝。
@@ -211,8 +205,6 @@ He did not change his manner. He changed the grammar of painting.
 Born in Aix-en-Provence in 1839, Cézanne was the son of a banker who wanted him to study law. He finished law school, reached Paris only in 1861, drew at the Académie Suisse and met Pissarro. In 1863 his submission to the École des Beaux-Arts was rejected.
 
 Through the 1860s he painted violently and coarsely, piling paint with a palette knife, often choosing brutal or erotic subjects. It was the phase he later wanted to forget. In 1872 he took his family to Pontoise and painted beside Pissarro, who taught him two things: break the stroke into short segments instead of covering the canvas at once, and look for structure in nature rather than in imagination.
-
-{{figure:cezanne-the-brook-1898}}
 
 He showed with the Impressionists in 1874 and 1877 and sold nothing. His father died in 1886, leaving him an inheritance and financial freedom; that same year Zola published L'Œuvre, whose failed painter was widely read as a portrait of Cézanne, and the friendship cooled.
 
@@ -245,8 +237,6 @@ Do not start with the faces; start with the arms. Three forearms rest on the tab
 The cards themselves are blank. He paints no suits and no winner. There is no exchange between the players, only structure holding them up.
 
 **Mont Sainte-Victoire, 1902–04.** 65.4 by 81.3 centimetres, Philadelphia Museum of Art. The mountain stands outside Aix, and Cézanne painted it more than sixty times.
-
-{{figure:cezanne-mont-sainte-victoire-1904}}
 
 In the late version the mass is cut into slanting patches of colour; sky and rock share the same stroke; trees in the foreground net the picture together. The mountain is no longer an object in the distance but the same material as sky, trees and air. You cannot tell where rock ends and cloud begins, yet you know it is the mountain.
 

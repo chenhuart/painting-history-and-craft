@@ -181,8 +181,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1874 年 4 月，巴黎卡普辛大道 35 号，纳达尔照相馆的旧工作室里挂出了一百六十五件作品，署名的有三十个人。门口没有评审，也没有奖章。评论家路易·勒鲁瓦十天后写了一篇对话，把这些人叫作“印象派”。这个名字比展览活得久，也把一件复杂的事情压成了一个词。
@@ -196,8 +194,6 @@ updated: 2026-11-28
 把他们放在一起看，差异立刻出来。莫奈画风景，关心同一片水面在不同小时的色温；德加画室内，关心一个人背对你时脊椎的弧度；莫里索画家庭，把摇篮、女佣、窗外的光画成同一间屋子的呼吸；卡耶博特画新巴黎的石板路，透视准得像建筑图。共同点只有一条：他们同意不再等沙龙评审点头，自己租房子、卖股票、印目录。
 
 所以“印象派”更像一份合同，而不是一种风格。合同的内容是展览和销售，风格是各自签完字之后干的事。理解这一点，很多看似矛盾的地方就通了：为什么同一个团体里有人画得粗糙，有人画得极其严谨；为什么他们一边反叛沙龙，一边又有人偷偷往沙龙送画。
-
-{{figure:monet-gare-saint-lazare-1877}}
 
 莫奈 1877 年画圣拉扎尔车站，是一个合适的例子。题材是新的：玻璃顶棚、铁架、蒸汽、时刻表，全是第二帝国的工业产品。画法也是新的：蒸汽没有轮廓，用蓝灰和乳白的湿笔扫出来，机车只剩下几块深色；但构图其实很古典，站台的斜线把画面推进去，人物的位置经过安排。新题材不等于乱画。
 
@@ -215,11 +211,7 @@ updated: 2026-11-28
 
 舍夫勒尔的色彩对比理论在 1839 年出版，后来鲁德的书在 1879 年出版，修拉那一代读得很细。印象派画家未必背得出公式，但他们每天在做同一件事：让冷暖并排，让眼睛去完成混合。示意图里那个灰方块没有变，变的是它旁边的颜色。印象派很少调一个“正确的灰”，他们让橙和蓝挨着，让观众自己看见灰。
 
-{{figure:morisot-the-cradle-1872}}
-
 莫里索的《摇篮》可以说明这套工序的效果。白纱是画面最亮的部分，但不是纯白：靠脸的一侧偏暖，靠窗的一侧偏冷，褶皱用宽的斜笔触一次画出，纱的厚度和颜料的厚度是同一件事。她没有画每一根纱线，她画的是光穿过纱之后剩下的东西。
-
-{{figure:degas-dance-class-1874}}
 
 德加更极端。他画舞者，却不画舞台正面；他画排练、系鞋带、打哈欠、背对观众整理衣服的人。前景那个背对我们的舞者，裙子占了下半张画，脸完全看不见；钢琴被画框切掉一半，画外的房间因此继续存在。这种裁切在 1870 年代的摄影里已经很常见，日本版画也早就在用；但德加不是照搬，他用学院级的素描把每一个斜面算准，再故意把构图切歪。
 
@@ -251,11 +243,7 @@ updated: 2026-11-28
 
 印象派常被说成“画光的画家”，其实他们画的是一套新的城市经验。火车站、林荫大道、咖啡馆、阳台、郊外的河岸，这些地方在 1850–1870 年间被奥斯曼男爵的改造工程重新造了一遍。印象派是最早把这套空间当作母题的一代。
 
-{{figure:renoir-bal-moulin-galette-1876}}
-
 雷诺阿的《煎饼磨坊的舞会》画的是蒙马特的一个露天舞场。树叶把光筛成蓝白的斑，落在脸、肩和裙子上；前景长椅上的人各自坐着，左边一对舞者在阳光里转圈。这张画在 1877 年的第三届展览上挂出，尺寸很大，人物很多，但构图的中心是空的——光落在没有人的桌面上。
-
-{{figure:pissarro-boulevard-montmartre-night-1897}}
 
 毕沙罗 1897 年从旅馆窗口俯看蒙马特大道，画了十四张，只有一张是夜景。电灯的冷白、橱窗的暖黄、湿路面的反光，三种光源同时出现在一张画里。这是印象派最现代的地方：不是画自然，是画人造光下的自然。
 
@@ -311,11 +299,7 @@ Third, finish. Most Impressionist canvases are unvarnished; weave and brushwork 
 
 Chevreul's book on simultaneous contrast appeared in 1839, and Rood's modern colour theory in 1879; Seurat's generation read the latter closely. Impressionists may not have known the formulas, but they performed the same operation daily: place warm and cool side by side and let the eye do the mixing. The grey square in the diagram does not change; its neighbours do. Rather than mix one "correct" grey, they set orange against blue and let you see grey.
 
-{{figure:morisot-the-cradle-1872}}
-
 Morisot's The Cradle shows what this process produces. The white veil is the brightest passage but never pure white: warm near the face, cool near the window, its folds laid in broad diagonal strokes so that the thickness of the cloth and the thickness of the paint are the same fact. She did not draw every thread; she painted what is left after light passes through the gauze.
-
-{{figure:degas-dance-class-1874}}
 
 Degas pushed further. He painted dancers but avoided the front of the stage, choosing rehearsals, tied shoes, a yawn, a back turned while a dress is adjusted. In The Dance Class the dancer in the foreground occupies the lower half of the picture with her back to us, her face invisible; the piano is cut in half by the frame, so the room continues beyond it. Such cropping was already common in 1870s photography and long familiar in Japanese prints, but Degas did not simply borrow it: he calculated every plane with academic drawing, then deliberately tilted the composition.
 
@@ -347,11 +331,7 @@ Three kinds of finish, then. For Monet, a picture was finished when the colour r
 
 Impressionism is often described as painting light. It painted a new urban experience. Stations, boulevards, cafés, balconies and riverbanks outside Paris had been rebuilt under Haussmann between 1850 and 1870. The Impressionists were the first generation to treat this space as a subject rather than a backdrop.
 
-{{figure:renoir-bal-moulin-galette-1876}}
-
 Renoir's Bal du moulin de la Galette shows an open-air dance in Montmartre. Leaves sieve the light into blue-white patches on faces, shoulders and dresses; figures sit apart on the bench in the foreground while a couple turns in the sun at the left. Shown at the third exhibition in 1877, the canvas is large and crowded, yet its centre is empty: the light falls on a table with nobody at it.
-
-{{figure:pissarro-boulevard-montmartre-night-1897}}
 
 In 1897 Pissarro painted the Boulevard Montmartre from a hotel window fourteen times, only once at night. Cold white electric lamps, warm yellow shop windows and reflections on wet stone place three light sources in one picture. This is where Impressionism is most modern: not nature, but nature under artificial light.
 

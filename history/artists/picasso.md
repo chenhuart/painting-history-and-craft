@@ -84,13 +84,9 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 毕加索从蓝色时期、玫瑰时期走到立体主义，又回到古典、超现实与晚年的自由涂抹。他与布拉克一起把对象拆成多视角，让画布不再是窗口，而是一张并置的地图。
-
-页末另附 5 张同期图版（非本页作者作品），只作年代与风格参照。
 
 ### 拆解
 
@@ -111,10 +107,6 @@ updated: '2026-12-01'
 {{figure:auto-580fb4aa}}
 
 {{figure:auto-58575fef}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **代表作品**
 
@@ -142,15 +134,9 @@ updated: '2026-12-01'
 
 对读者而言，接近巴勃罗·毕加索可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
 Picasso moved from the Blue and Rose periods to Cubism, then back to classicism, Surrealism and a late freedom of paint. With Braque he broke objects into multiple viewpoints, turning the canvas from a window into a map of simultaneous views.
-
-The last 5 plates are period references, not works by the subject of this page.
 
 ### Breaking
 
@@ -191,11 +177,3 @@ Read the breaking: Cubism paints a face front and profile at once, letting time 
 {{figure:auto-580fb4aa}}
 
 {{figure:auto-58575fef}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

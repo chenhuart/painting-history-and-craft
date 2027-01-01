@@ -50,8 +50,6 @@ sources:
 today_ref: pigment
 ---
 
-
-
 ## 中文
 
 ## 一、工业化的条件

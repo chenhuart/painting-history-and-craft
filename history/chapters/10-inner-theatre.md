@@ -203,8 +203,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1883 年，柏林的观众在一幅画前停下来：一座岛从灰色的水面上升起来，岛上是黑色的柏树，崖壁上开着墓门；一条小船正靠岸，船头放着一口棺材，一个穿白衣的人站着。没有风暴，没有鬼魂，只有一种过分的安静。勃克林把死亡画成了一个可以走进去的布景。
@@ -219,8 +217,6 @@ updated: 2026-11-28
 
 勃克林不解释死后世界。他没有画审判、天堂或地狱，只画了一个地点：一个既不能抵达也不能离开的岛。你看久了，会发现自己站在岸上，船不向你驶来；你只能看着它靠岸。死亡在这里不是一件事，而是一个空间。
 
-{{figure:moreau-jupiter-semele-1895}}
-
 莫罗的《朱庇特与塞墨勒》把同一座舞台塞满了。朱庇特坐在宝座上，巨蛇盘在胸前，身上堆着金色、蓝色和红色的装饰；塞墨勒倒在前景，身体被神光穿透，几乎溶解。这不是一个可以走进去的房间，是一个没有出口的宫殿。
 
 神话在莫罗这里不是信仰，是心理地图：朱庇特是欲望，也是毁灭；塞墨勒是爱，也是被爱烧毁的人。画面不解释这个故事，它把故事变成一堆闪光的物质：金、宝石、蛇、莲花、王座。你看见的不是神，是神留下的温度。
@@ -232,8 +228,6 @@ updated: 2026-11-28
 勃克林的岛是公共的死亡，莫罗的宫殿是神话的欲望，雷东的花是私人的梦。三个人都不画“现实”，但他们也不是在逃避现实：他们把现实拆成颜色和形状，再搭成一个可以让观众走进去的空间。
 
 ### 尖叫不是声音
-
-{{figure:munch-evening-melancholy-1896}}
 
 蒙克的《傍晚的忧郁 I》先给我们一个安静的画面：一个男人坐在岸边，手托着头，望向深蓝的海；一只黄色小船停在远处，岸线弯成一条弧。这是木刻，手工上色，线条粗、颜色平；男人的姿势比他的脸更响。
 
@@ -275,8 +269,6 @@ updated: 2026-11-28
 
 ### 街道是斜的
 
-{{figure:kirchner-street-berlin-1913}}
-
 基尔希纳的《柏林街景》把城市画成一条陡峭的粉红色带。两个穿皮草、戴羽毛帽的女人迎面走来，脸被削成三角形，眼睛是两条黑缝；男人穿黑大衣、戴高礼帽，像一根根柱子，站在她们身后。街道从画面下方往上冲，房子和橱窗被压成斜的色块：酸粉、绿、橙、蓝。
 
 这不是散步的中产，是柏林街头的性交易：两个女人是性工作者，男人是顾客和看客。基尔希纳不画“城市风景”，他画城市在身体里产生的震动：速度、欲望、危险、羞耻，全部挤在一条街上。
@@ -292,8 +284,6 @@ updated: 2026-11-28
 示意图把四条线放在一起：克里姆特的线是装饰的，包住身体；席勒的线是神经的，暴露身体；基尔希纳的线是斜切的，切开街道；惠斯勒的横竖线是安静的，稳住房间。同一条线，可以做四种工作。
 
 ### 安静的房间
-
-{{figure:whistler-arrangement-grey-black-1871}}
 
 惠斯勒的《灰与黑的协奏曲：画家母亲肖像》是这一章最安静的一张画。母亲侧坐在椅子上，黑裙、白蕾丝帽，双脚放在脚凳上；背景是灰墙、黑帘和几幅装裱的画。画面里几乎没有故事，只有垂直和水平的线，以及黑、灰、白的层次。
 
@@ -354,8 +344,6 @@ The composition of Isle of the Dead is a stage: vertical cliffs on both sides, a
 
 Böcklin does not explain the afterlife. He paints no judgment, no heaven, no hell, only a place: an island you can neither reach nor leave. Look long enough and you find yourself on the shore; the boat does not come for you; you can only watch it land. Death is not an event here but a space.
 
-{{figure:moreau-jupiter-semele-1895}}
-
 Moreau's Jupiter and Semele fills the same stage to the brim. Jupiter sits enthroned, a great serpent across his chest, his body piled with gold, blue and red ornament; Semele lies in the foreground, pierced by divine light, almost dissolving. This is not a room you can walk into but a palace with no exit.
 
 Myth in Moreau is not faith but a psychological map: Jupiter is desire and destruction; Semele is love and the person burned by love. The painting does not explain the story; it turns the story into shining matter: gold, jewels, snake, lotus, throne. What you see is not the god but the heat the god leaves behind.
@@ -367,8 +355,6 @@ Redon's Vase of Flowers shrinks the stage to a tabletop. The vase is pale, almos
 Böcklin's island is public death, Moreau's palace is mythical desire, Redon's flowers are a private dream. None of the three paints 'reality', but none is escaping it either: they take reality apart into colour and shape and rebuild it as a space the viewer can enter.
 
 ### A scream is not a sound
-
-{{figure:munch-evening-melancholy-1896}}
 
 Munch's Evening, Melancholy I gives us a quiet picture first: a man sits on the shore, head on his hand, looking out at a deep blue sea; a small yellow boat floats beyond, the shoreline curved like an arc. It is a woodcut, hand-coloured, the lines rough and the colours flat; the man's posture is louder than his face.
 
@@ -410,8 +396,6 @@ This is a drawing, not an oil: gouache, watercolour and graphite. The blank pape
 
 ### The street is slanted
 
-{{figure:kirchner-street-berlin-1913}}
-
 Kirchner's Street, Berlin turns the city into a steep pink band. Two women in fur coats and feathered hats walk toward us, their faces cut into triangles, their eyes two black slits; men in black coats and top hats stand behind them like columns. The street rushes up from the bottom of the picture, buildings and shop windows pressed into slanted patches: acid pink, green, orange, blue.
 
 This is not a middle-class promenade but the sex trade of Berlin: the two women are sex workers, the men are clients and spectators. Kirchner does not paint 'a city view'; he paints the shock the city produces in a body: speed, desire, danger, shame, all packed into one street.
@@ -427,8 +411,6 @@ Kirchner helped found Die Brücke in Dresden in 1905 and moved to Berlin in 1911
 The diagram puts four lines together: Klimt's line is ornamental and wraps the body; Schiele's line is nervous and exposes it; Kirchner's line is a diagonal that cuts the street; Whistler's horizontals and verticals are quiet and hold the room. The same line can do four jobs.
 
 ### The quiet room
-
-{{figure:whistler-arrangement-grey-black-1871}}
 
 Whistler's Arrangement in Grey and Black No. 1 is the quietest painting in this chapter. His mother sits in profile, black dress, white lace cap, feet on a stool; behind her a grey wall, a black curtain and framed prints. There is almost no story, only vertical and horizontal lines and the layers of black, grey and white.
 
@@ -446,8 +428,6 @@ The diagram puts the chapter's three layers on one stage: at the back the set (t
 - Expressionism: nerve, body, line, acid colours, city.
 - Art Nouveau and Aestheticism: surface, pattern, gold, grey and black, room.
 - Shared ground: colour and line are psychological material; the picture is a stage.
-
-Three common mistakes are worth clearing up.
 
 One: Symbolism is not 'painting myths'. Böcklin's island has no story, Moreau's myth is a psychological map; they paint not the god but the viewer's own fear and desire. The story is the entrance, not the destination.
 

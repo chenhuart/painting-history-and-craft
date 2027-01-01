@@ -38,8 +38,6 @@ sources:
 today_ref: material-089
 ---
 
-
-
 ## 中文
 
 ## 一、来源与成分
@@ -98,11 +96,7 @@ Beeswax is chemically mild, water-repellent and mould-resistant, but collects di
 
 Beeswax differs from dammar and mastic: resins are hard, brittle and solvent-soluble, while wax is soft, tough and low-melting; mixed, each plasticises the other and reduces brittleness. Unlike drying oils, beeswax does not oxidise into a hard film but stays plastic. With animal glue it shares an animal origin, yet wax is hydrophobic and water-insoluble while glue is hydrophilic and hot-soluble. See Dammar, Mastic, Frankincense, Encaustic and Collage.
 
-## Terms and Misunderstandings
-
 Beeswax is not paraffin: paraffin comes from petroleum and differs in melting point, hardness and inertness, whereas beeswax contains esters and free acids, feels slightly tacky and is tougher. White wax is bleached beeswax, not a separate species, though bleaching may change colour and smell. Nor is beeswax immune to ageing: heat and light darken and embrittle it, and mixed with resin its ageing is more complex. In some old sources 'wax' covers paraffin, microcrystalline and synthetic waxes; gas chromatography tells whether a historical layer is beeswax. Chinese terms for yellow wax and beeswax vary, so source and refining should be specified.
-
-## Role in Conservation and Analysis
 
 In conservation beeswax is both a consolidant and a surface addition to treat cautiously. Traditional wax polish gives a soft matte sheen but gathers dust, softens with heat and is hard to remove once mixed with other materials. Modern work prefers reversible synthetic resins and first analyses any original wax. Gas chromatography detects wax esters and hydrocarbons and infrared spectroscopy shows carbonyl bands, but sealing, mineral or synthetic waxes may interfere, so interpretation must combine sampling location with treatment history. White bloom on wax usually reflects surface crystallisation or humidity shifts and should be treated gently by a conservator, never with heat or strong solvents.
 

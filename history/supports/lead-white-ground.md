@@ -36,9 +36,9 @@ sources:
 - title_zh: Jill Dunkerton et al., Giotto to Dürer, 1991
   title_en: Jill Dunkerton et al., Giotto to Dürer, 1991
 today_ref: material-001
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -58,28 +58,28 @@ today_ref: material-001
 
 病害包括龟裂、起甲、底色泛黄与铅皂形成。修复使用小针加固、X 射线与光谱分析底子成分；处理铅白需佩戴防护，避免粉尘。现代重制作品会选用丙烯或锌白底。
 
-基底对绘画的限制往往被低估。铅白底：油性的亮白与耐久准备层的吸水性、纹理、尺寸稳定性、重量与表面处理，决定画家能用什么媒介、做多厚的色层、画多大尺幅以及作品如何保存。历史上许多风格变化，都与基底材料的供应、价格和制作工艺密切相关；当基底改变，画面的光泽、边缘、甚至构图方式都会随之调整。
-
-从经济与贸易看，铅白底：油性的亮白与耐久准备层的生产和运输连接着森林、矿山、农业、手工业与商会。材料的产地、加工方式、关税与运输成本，会影响它在不同城市的价格与普及程度；画室常根据订单预算选择基底，赞助人也可能指定材料。研究馆藏作品的基底结构、接缝与背面痕迹，可以重建这些经济与物流关系。
-
-保存方面，铅白底：油性的亮白与耐久准备层会随温湿度变化伸缩、变形、开裂或霉变，也会与颜料、胶料和光油发生相互作用。修复师在判断年代、真伪与处理方案时，必须先理解基底的材质与历史加工方式；今天的展陈则通过恒温恒湿、避光与支撑结构减缓老化。观众看到的一幅画，因此是图像与材料共同老去的结果。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-值得强调的是，铅白底：油性的亮白与耐久准备层的尺度与形态同样影响观看。木板、绢、纸、画布、墙面、金属或纸板，各自要求不同的装裱、运输、悬挂与保存方式，也改变观者与画面的距离；大型作品与小型私藏作品在构图、笔触和题材选择上往往不同，材料因此参与塑造绘画的公共性。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
 ## English
 
-A support constrains absorbency, texture, weight and stability; Lead-White Ground: Oily Brightness and Durable Preparation therefore affects which mediums, scales and surfaces are possible. Changes in supply and manufacture often accompany stylistic change.
+###Materials and methods
 
-Its production and transport connect forests, mines, agriculture and trade, while ageing brings warping, cracking and interaction with paint. Conservators study support structure before treating a picture.
+Traditional lead white background is made of lead white pigment, linseed oil or walnut oil, and a small amount of lead monoxide and other drier. Apply to glued canvas or wood, allow to dry for weeks to months and then sand finely. It forms a white film that does not absorb oil, allowing painters to smoothly apply color and transparent overprints to smooth substrates. The Venetian School and 17th-century Flemish and Dutch painters often used this base.
+
+### History
+
+Lead white (basic lead carbonate) has been used in paintings and cosmetics since ancient times, and oil-based bases became popular in European oil paintings after the 15th century. The white lead base makes the picture bright and the oil layer stable, suitable for thick coating and glazing. Zinc white appeared in industry in the 19th century and titanium white appeared in the 20th century, and lead white background gradually disappeared from the daily studio.
+
+### Limitations and possibilities
+
+Oil-based bases and oil paints are both oil-based. Thermal expansion, contraction and oxidation will cause stress between the pigment layer and the base, causing fine cracks (craquelure). The airtight base also traps moisture, and the wood board or canvas will easily blister when it becomes damp. White lead turns black when it comes in contact with sulfides.
+
+### Aging and Repair
+
+Diseases include cracking, nail peeling, yellowing and lead soap formation. The repair uses small needles for reinforcement, X-rays and spectroscopy to analyze the underlying components; when handling lead white, you need to wear protective gear to avoid dust. Modern reproductions use acrylic or zinc white backgrounds.
+
+The limitations of a substrate on painting are often underestimated. Lead White Base: The absorbency, texture, dimensional stability, weight and surface treatment of the oil-based bright white and durable preparation layer determine what medium the artist can use, how thick the layers of color can be, how large the painting can be, and how the work is preserved. Many style changes in history are closely related to the supply, price and production process of base materials; when the base changes, the gloss, edges, and even composition of the picture will be adjusted accordingly.
+
+From an economic and trade perspective, the production and transportation of lead white base: an oily bright white and durable preparation layer connects forests, mines, agriculture, handicrafts and chambers of commerce. The origin, processing method, tariffs and transportation costs of the material will affect its price and popularity in different cities; the studio often chooses the substrate based on the order budget, and the patron may also specify the material. Studying the underlying structures, seams, and backside traces of works in the collection allows the reconstruction of these economic and logistical relationships.
+
+In terms of storage, lead white base: The oil-based bright white and durable preparation layer will expand, contract, deform, crack or become mildewed with changes in temperature and humidity, and will also interact with pigments, glue and varnish. When conservators determine the age, authenticity and treatment plan, they must first understand the material and historical processing methods of the substrate; today's exhibitions slow down aging through constant temperature and humidity, light protection and support structures. What the viewer sees as a painting is therefore the result of the image and material aging together.
+
+It is worth emphasizing that the scale and shape of lead white base: oily bright white and durable preparation layer also affect viewing. Wood boards, silk, paper, canvas, walls, metal or cardboard each require different mounting, transportation, hanging and preservation methods, which also change the distance between the viewer and the picture; large-scale works and small-scale private collections often differ in composition, brushwork and subject selection, and the materials therefore participate in shaping the public nature of the painting.

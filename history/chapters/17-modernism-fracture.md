@@ -198,8 +198,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1905 年，巴黎。马蒂斯在独立沙龙挂出一幅大画：海滨、裸女、小船、松树，颜色亮得不像自然。观众叫它“野兽”。
@@ -230,15 +228,11 @@ updated: 2026-11-28
 
 波丘尼的《运动》是一个骑手俯身在车把上。身体、车轮、路面被拉成斜线，像一张用力过猛的速写。未来主义 1909 年的宣言要歌唱速度、机器、战争和“现代生活的美”；波丘尼把这种美画成肌肉和方向。
 
-{{figure:kirchner-street-berlin-1913}}
-
 基尔希纳的《柏林街景》也是速度，但方向相反。两个女人裹在长外套里，像两把竖起来的刀；街道倾斜，橱窗的绿色和粉色刺眼，人物脸上没有表情。基尔希纳属于 1905 年在德累斯顿成立的“桥社”（Die Brücke）；他们要把旧艺术拆掉，用颜色和线条直接表达焦虑。
 
 两张画放在一起，能看到现代主义的两种身体：未来主义的身体是英雄，向前冲，相信机器会把人类带进新世界；表现主义的身体是病人，站在街角，被城市的光和速度割伤。一个歌颂战争，一个诊断孤独；1914 年以后，这两种身体都被战争打碎。
 
 ### 1911：同时性
-
-{{figure:delaunay-eiffel-tower-1911}}
 
 德劳内的《埃菲尔铁塔》把塔画成半透明的骨架：窗格、拱、脚手架和色块在塔身周围交叠。红、蓝、绿在塔身周围同时发光，塔身像被光穿过；它不是从一处看的塔，而是从许多时刻看的塔。
 
@@ -359,15 +353,11 @@ Matisse later wrote in Notes of a Painter that he dreamed of an art of balance, 
 
 Boccioni's Movement is a rider bent over the handlebars. Body, wheels and road are stretched into diagonals, like a sketch drawn with too much force. The Futurist manifesto of 1909 called for speed, machines, war and "the beauty of modern life"; Boccioni paints that beauty as muscle and direction.
 
-{{figure:kirchner-street-berlin-1913}}
-
 Kirchner's Street, Berlin is also speed, but in the opposite direction. Two women in long coats stand like upright knives; the street tilts, the shop windows flash green and pink, and the faces are blank. Kirchner belonged to Die Brücke, founded in Dresden in 1905; they wanted to tear down old art and use colour and line to express anxiety directly.
 
 Put the two together and you see two modernist bodies: the Futurist body is a hero, rushing forward, believing machines will carry humanity into a new world; the Expressionist body is a patient, standing on a corner, cut by the city's light and speed. One celebrates war, the other diagnoses loneliness; after 1914 both bodies are broken by the war.
 
 ### 1911: simultaneity
-
-{{figure:delaunay-eiffel-tower-1911}}
 
 Delaunay's Eiffel Tower breaks the tower into window grids, arches and colour patches. Red, blue and green glow around it at once, as if light were passing through; it is a tower seen from many moments, not from one viewpoint.
 
@@ -447,8 +437,6 @@ Several answers to "fracture":
 - Mask: a face can be a form, not a likeness.
 - Nation: art can be the story of a people.
 - Withdrawal: the mountain can be a refuge or a place of exile.
-
-Three common mistakes are worth clearing up.
 
 One: modernism is not "abstraction." Matisse, Kirchner, Modigliani and Xu Beihong all paint concrete people; the fracture happens in colour, space, brushwork and politics, not in "not looking like."
 

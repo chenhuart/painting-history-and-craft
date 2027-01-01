@@ -42,9 +42,9 @@ sources:
 - title_zh: 王定理《中国画颜料》，中国美术学院出版社
   title_en: Wang Dingli, Zhongguo hua yanliao [Chinese Painting Pigments], China Academy of Art Press
 today_ref: material-001
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -60,28 +60,24 @@ today_ref: material-001
 
 蛤粉让中国工笔重彩发展出“层层积白”的技法，使白色不是平涂的亮块，而有厚度与呼吸感。它也连接了海洋材料与画室：沿海贝壳加工、颜料铺、画坊与宫廷造办处构成一条独特供应链。今天，传统工笔重彩与日本画仍用蛤粉，现代实验室也在研究其胶结与老化。
 
-把蛤粉：中国画的珍珠白放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
-
-从传播与制度看，蛤粉：中国画的珍珠白的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的蛤粉：中国画的珍珠白，常能为断代、归属和跨地域交流提供线索。
-
-在保护与观看层面，蛤粉：中国画的珍珠白的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-进一步说，蛤粉：中国画的珍珠白在画面中的表现还会随技法而变：薄涂与厚堆、透明罩染与不透明覆盖、与铅白或其它颜色混合，都会产生不同光泽与透明度。不同地区对它的称呼、制作与使用习惯，也反映本地资源与贸易条件；研究这些差异，比简单列出“颜色名称”更能理解颜料如何进入绘画史。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
 ## English
 
-In painting history Shell White: The Pearl White of Chinese Painting is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+### What is it
 
-Trade, workshops and account books trace where Shell White: The Pearl White of Chinese Painting came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.
+Clam powder is an animal-based white pigment in traditional Chinese paintings, mostly made from clams, clams and other shells. The shells are cleaned, calcined or directly ground, and then separated into finer shells by water. The finest ones are white, warm and slightly pearlescent. Its chemical composition is calcium carbonate, the same as chalk and calcite, but its particle shape and processing method give it better suspension and covering power.
+
+### History and Usage
+
+Clam powder has become an important white color in the fine brushwork figures, flowers and birds, and murals of the Tang and Song dynasties. In the courtyard paintings of the Song Dynasty, the faces of ladies, white flowers, and bird feathers are often brightened with layers of clam powder. When using, mix it with light glue and dye it thinly several times to avoid cracking caused by one thick application. In Japan, similar shell powder is called gofun and is widely used in Japanese paintings and ukiyo-e from Nara to Edo. It is different from lead powder: lead powder whitens quickly and has strong covering power, but easily turns black when exposed to moisture and sulfur; clam powder is more stable, but requires fine grinding and patient dyeing.
+
+### What does it change?
+
+Clam powder allowed Chinese gongbi to develop the technique of "layers of white", so that the white is not a flat bright block, but has a sense of thickness and breathing. It also connects marine materials and studios: coastal shell processing, paint shops, painting workshops and palace buildings form a unique supply chain. Today, clam powder is still used in traditional gongbi and Japanese paintings, and modern laboratories are also studying its cementation and aging.
+
+Putting clam powder: the pearly white of Chinese painting back into the history of painting, it is not only a material on the palette, but also participates in changes in style, process and market. The chemical properties determine its transparency, covering power and drying speed when combined with oil, egg, glue or water; these seemingly technical differences will eventually turn into brush strokes, layers, picture gloss and preservation state. When painters choose it, they are often restricted by price, origin, availability and the taste of the times.
+
+From a dissemination and institutional perspective, the origin, trade routes and production techniques of clam powder: the pearly white of Chinese paintings will also leave historical traces. The account books of pigment merchants, guilds, monasteries and palaces recorded purchase prices and uses; the rise and fall of trade routes could make a color suddenly popular in one area and permanently expensive in another. Analyze the clam powder used in a painting: The pearly whites of Chinese paintings often provide clues to chronology, attribution and cross-regional communication.
+
+On the level of conservation and viewing, Clam Powder: The way Pearly White of Chinese Painting ages is particularly noteworthy. Light, humidity, air pollutants, chemical reactions with other pigments, and aging of the glue will all change its color and texture; museums need to control the display environment and record the history of restoration. Understanding these changes allows the viewer to see that the picture looks today as opposed to what it looked like when it was first completed, and thus remains sensitive to the layers of time beneath the surface.
+
+Furthermore, clam powder: the performance of pearl white in Chinese paintings will also change with the technique: thin coating and thick pile, transparent cover dyeing and opaque covering, and mixing with lead white or other colors will produce different gloss and transparency. The naming, production and usage habits of different regions also reflect local resources and trade conditions; studying these differences can better understand how pigments entered the history of painting than simply listing "color names".

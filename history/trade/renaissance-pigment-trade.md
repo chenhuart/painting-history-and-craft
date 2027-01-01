@@ -49,8 +49,6 @@ sources:
 today_ref: pigment
 ---
 
-
-
 ## 中文
 
 ## 一、市场结构

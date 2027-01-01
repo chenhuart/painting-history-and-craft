@@ -36,9 +36,9 @@ sources:
 - title_zh: Katherine M. D. Dunbabin, Mosaics of the Greek and Roman World, 1999
   title_en: Katherine M. D. Dunbabin, Mosaics of the Greek and Roman World, 1999
 today_ref: material-001
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -58,28 +58,28 @@ today_ref: material-001
 
 最常见的病害是灰浆空鼓、裂缝、脱落、盐析与金属钉锈蚀。修复先记录并编号 tessera，以小针注射灰浆回贴、边缘加固，必要时做可逆支撑；不可大面积换新基层。
 
-基底对绘画的限制往往被低估。马赛克基层：让镶嵌画固定在墙与地上的吸水性、纹理、尺寸稳定性、重量与表面处理，决定画家能用什么媒介、做多厚的色层、画多大尺幅以及作品如何保存。历史上许多风格变化，都与基底材料的供应、价格和制作工艺密切相关；当基底改变，画面的光泽、边缘、甚至构图方式都会随之调整。
-
-从经济与贸易看，马赛克基层：让镶嵌画固定在墙与地上的生产和运输连接着森林、矿山、农业、手工业与商会。材料的产地、加工方式、关税与运输成本，会影响它在不同城市的价格与普及程度；画室常根据订单预算选择基底，赞助人也可能指定材料。研究馆藏作品的基底结构、接缝与背面痕迹，可以重建这些经济与物流关系。
-
-保存方面，马赛克基层：让镶嵌画固定在墙与地上会随温湿度变化伸缩、变形、开裂或霉变，也会与颜料、胶料和光油发生相互作用。修复师在判断年代、真伪与处理方案时，必须先理解基底的材质与历史加工方式；今天的展陈则通过恒温恒湿、避光与支撑结构减缓老化。观众看到的一幅画，因此是图像与材料共同老去的结果。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-值得强调的是，马赛克基层：让镶嵌画固定在墙与地上的尺度与形态同样影响观看。木板、绢、纸、画布、墙面、金属或纸板，各自要求不同的装裱、运输、悬挂与保存方式，也改变观者与画面的距离；大型作品与小型私藏作品在构图、笔触和题材选择上往往不同，材料因此参与塑造绘画的公共性。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
 ## English
 
-A support constrains absorbency, texture, weight and stability; Mosaic Support: Mortar Beds That Hold Tesserae on Wall and Floor therefore affects which mediums, scales and surfaces are possible. Changes in supply and manufacture often accompany stylistic change.
+###Materials and methods
 
-Its production and transport connect forests, mines, agriculture and trade, while ageing brings warping, cracking and interaction with paint. Conservators study support structure before treating a picture.
+The basis of the mosaic picture is the mortar layer: first lay the base with coarse mortar, then level it with slightly finer lime mortar, and finally use a thin adhesive layer to embed small stones, glass or pottery pieces (tesserae). Wall inlays often draw positioning lines on the plaster layer to inlay the picture into blocks; ground inlays need to withstand trampling, and the base layer is thicker and stronger.
+
+### History
+
+Floor mosaics from the Hellenistic and Roman periods are all over the Mediterranean, with a large number of examples preserved in Pompeii, Antioch and Tunisia; Byzantine churches cover their domes and walls with gold glass mosaics, forming a shining image space. The inlays of medieval Latin Europe, Islamic architecture, and modern Gaudí and Mexican murals also developed cement bases and prefabricated panels.
+
+### Limitations and possibilities
+
+Mosaic uses particle reflection instead of brush strokes, which is suitable for grand buildings and durable public art; however, the base layer must be stable and the picture is difficult to modify. The thickness of the base makes the mosaic heavy and the walls need to be structurally load-bearing; moisture can cause salt to crystallize and lift debris.
+
+### Aging and Protection
+
+The most common diseases are mortar hollowing, cracks, peeling, salt precipitation and metal nail corrosion. For repairs, first record and number the tessera, use a small needle to inject mortar to reattach and reinforce the edges, and provide reversible support if necessary; do not replace the base layer in a large area.
+
+The limitations of a substrate on painting are often underestimated. Mosaic base layer: The absorbency, texture, dimensional stability, weight and surface treatment that allow the mosaic to be fixed to the wall and floor determine what medium the painter can use, how thick the color layer can be, how large the painting is, and how the work is preserved. Many style changes in history are closely related to the supply, price and production process of base materials; when the base changes, the gloss, edges, and even composition of the picture will be adjusted accordingly.
+
+From the perspective of economy and trade, the base layer of mosaic: the production and transportation that fixed the mosaic on the wall and the ground connected forests, mines, agriculture, handicrafts and chambers of commerce. The origin, processing method, tariffs and transportation costs of the material will affect its price and popularity in different cities; the studio often chooses the substrate based on the order budget, and the patron may also specify the material. Studying the underlying structures, seams, and backside traces of works in the collection allows the reconstruction of these economic and logistical relationships.
+
+In terms of preservation, mosaic base layer: If the mosaic is fixed on the wall and floor, it will expand, contract, deform, crack or become mildewed with changes in temperature and humidity, and will also interact with pigments, glue and varnish. When conservators determine the age, authenticity and treatment plan, they must first understand the material and historical processing methods of the substrate; today's exhibitions slow down aging through constant temperature and humidity, light protection and support structures. What the viewer sees as a painting is therefore the result of the image and material aging together.
+
+It is worth emphasizing that the mosaic base: the scale and shape that allow the mosaic to be fixed on the wall and ground also affect viewing. Wood boards, silk, paper, canvas, walls, metal or cardboard each require different mounting, transportation, hanging and preservation methods, which also change the distance between the viewer and the picture; large-scale works and small-scale private collections often differ in composition, brushwork and subject selection, and the materials therefore participate in shaping the public nature of the painting.

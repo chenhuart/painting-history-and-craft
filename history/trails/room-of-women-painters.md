@@ -42,8 +42,6 @@ stage: Stage 7
 7. `bhimbetka-rock-painting-7000bce` — 以《《宾贝特卡岩画》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
 8. `bonampak-mural-790ce` — 以《《博南帕克壁画》》为入口，观察从 16 世纪意大利到 19 世纪欧洲、20在不同材料与制度中的具体形态。
 
-
-
 **为什么是这些作品**
 
 本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。从 16 世纪意大利到 19 世纪欧洲、20 世纪亚洲与非洲，追踪女性画家如何在肖像、静物、家庭与自画像中建立自己的空间。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
@@ -77,11 +75,7 @@ stage: Stage 7
 7. `bhimbetka-rock-painting-7000bce` — Use Rock Paintings at Bhimbetka as an entry point for seeing how this theme takes concrete form across materials and institutions.
 8. `bonampak-mural-790ce` — Use Bonampak Murals as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
-
-
 **Why these works**
-
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -95,10 +89,6 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 'A Room of Women Painters' is not a closed canon but a route that can keep growing. By placing Judith Slaying Holofernes, Judith Beheading Holofernes, Alchi Monastery Mural and Sculpture, Relief at Angkor Wat in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
-**Further reading and sources**
-
 **Further note**
-
-This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (National Gallery Women Artists；Met Heilbrunn: Artemisia；《Women, Art, and Society》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

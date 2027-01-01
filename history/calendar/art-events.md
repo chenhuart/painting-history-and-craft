@@ -10,6 +10,8 @@ title_en: Painting History Art Calendar
 dek_zh: 按日期排列的绘画史事件：艺术家生卒、展览开幕、机构成立与作品完成。
 dek_en: 'A day-by-day calendar of art-historical events: artists'' births and deaths, exhibition openings, institutions and
   completed works.'
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 # 艺术日历
@@ -162,4 +164,103 @@ dek_en: 'A day-by-day calendar of art-historical events: artists'' births and de
 
 ## English
 
-This art calendar lists painting-historical events by date, including artists' births and deaths, exhibition openings and institutional milestones. Each row pairs the Chinese and English event description; use it for daily reference, teaching warm-ups and cross-checking dates against museum and library records. The table is intended for daily reference, classroom warm-ups, exhibition planning and cross-checking key dates against museum, library and scholarly records before publication.
+#artcalendar
+
+| Date | Year | Chinese | English |
+|---|---:|---|---|
+| 01-12 | 1856 | John Singer Sargent is born |
+| 01-14 | 1867 | Ingres died | Ingres dies |
+| 01-19 | 1839 | Cézanne born in Aix-en-Provence |
+| 01-20 | 1875 | Millet dies | Millet dies |
+| 01-23 | 1832 | Manet born in Paris | Manet born in Paris |
+| 01-23 | 1944 | Munch died near Oslo | Munch dies near Oslo |
+| 01-23 | 1989 | Dali died | Dalí dies |
+| 01-27 | 1865 | Huang Binhong is born |
+| 01-28 | 1912 | Pollock is born |
+| 01-31 | 1977 | The Center Pompidou opens |
+| 02-06 | 1918 | Klimt died in Vienna | Klimt dies in Vienna |
+| 02-12 | 1942 | Grant Wood dies in Iowa City | Grant Wood dies in Iowa City |
+| 02-13 | 1891 | Grant Wood born in Anamosa, Iowa | Grant Wood born in Anamosa, Iowa |
+| 02-17 | 1913 | The Armory Show opens in New York |
+| 02-18 | 1564 | Michelangelo dies in Rome | Michelangelo dies in Rome |
+| 02-22 | 1796 | Corot died | Corot dies |
+| 02-22 | 1987 | Andy Warhol dies | Andy Warhol dies |
+| 02-23 | 1878 | Malevich born in Kyiv | Malevich born in Kyiv |
+| 02-24 | 1836 | Winslow Homer is born |
+| 02-25 | 1841 | Renoir is born |
+| 03-06 | 1475 | Michelangelo born in Caprese | Michelangelo born in Caprese |
+| 03-06 | 1887 | Georgia O’Keeffe is born |
+| 03-07 | 1872 | Mondrian born in Amersfoort |
+| 03-23 | 1887 | Juan Gris born in Madrid | Juan Gris born in Madrid |
+| 03-25 | 1955 | Huang Binhong passed away | Huang Binhong dies |
+| 03-28 | 1985 | Chagall dies | Chagall dies |
+| 03-30 | 1746 | Goya born in Fuendetodos |
+| 03-30 | 1853 | Van Gogh born in Zundert |
+| 03-31 | 1837 | Constable dies | Constable dies |
+| 04-02 | 1983 | Zhang Daqian dies | Zhang Daqian dies |
+| 04-06 | 1483 | Raphael born in Urbino |
+| 04-06 | 1520 | Raphael dies in Rome |
+| 04-07 | 1614 | El Greco dies |
+| 04-08 | 1973 | Picasso dies | Picasso dies |
+| 04-15 | 1452 | Leonardo born in Vinci | Leonardo born in Vinci |
+| 04-15 | 1874 | The First Impressionist Exhibition opens in Paris |
+| 04-15 | 1925 | Sargent dies | John Singer Sargent dies |
+| 04-16 | 1828 | Goya died in Bordeaux | Goya dies in Bordeaux |
+| 04-20 | 1893 | Miró is born |
+| 04-23 | 1775 | Turner is born |
+| 04-26 | 1798 | Delacroix is born |
+| 04-30 | 1883 | Manet died in Paris | Manet dies in Paris |
+| 04-30 | 1895 | The first Venice Biennale opens |
+| 05-02 | 1519 | Leonardo dies at Amboise | Leonardo dies at Amboise |
+| 05-06 | 1432 | The Ghent Altarpiece is completed by Jan van Eyck | The Ghent Altarpiece is completed by Jan van Eyck |
+| 05-07 | 1840 | Friedrich dies | Caspar David Friedrich dies |
+| 05-10 | 1849 | Hokusai died in Edo | Hokusai dies in Edo |
+| 05-10 | 1899 | Zhang Daqian is born |
+| 05-11 | 1904 | Dalí is born |
+| 05-11 | 2000 | Tate Modern opens | Tate Modern opens |
+| 05-15 | 1863 | The Salon des Refusés opens in Paris |
+| 05-15 | 1935 | Malevich dies in Leningrad |
+| 05-21 | 1471 | Dürer born in Nuremberg |
+| 05-22 | 1844 | Mary Cassatt is born |
+| 05-30 | 1640 | Rubens dies | Rubens dies |
+| 06-01 | 1594 | Poussin is born |
+| 06-07 | 1848 | Gauguin born in Paris | Gauguin born in Paris |
+| 06-10 | 1819 | Courbet is born |
+| 06-11 | 1776 | Constable is born |
+| 06-12 | 1890 | Egon Schiele is born |
+| 06-14 | 1895 | Pan Yuliang is born |
+| 06-14 | 1926 | Mary Cassatt dies | Mary Cassatt dies |
+| 06-25 | 1916 | Thomas Eakins dies | Thomas Eakins dies |
+| 06-25 | 2010 | Wu Guanzhong dies | Wu Guanzhong dies |
+| 06-29 | 1940 | Paul Klee dies | Paul Klee dies |
+| 07-06 | 1887 | Chagall is born |
+| 07-06 | 1907 | Frida Kahlo is born |
+| 07-08 | 1577 | Rubens is born |
+| 07-10 | 1830 | Pissarro is born |
+| 07-10 | 1834 | Whistler is born |
+| 07-13 | 1954 | Frida Kahlo dies | Frida Kahlo dies |
+| 07-14 | 1862 | Klimt is born |
+| 07-14 | 1934 | Mucha died | Mucha dies |
+| 07-15 | 1606 | Rembrandt born in Leiden | Rembrandt born in Leiden |
+| 07-15 | 1955 | The first Documenta opens in Kassel |
+| 07-16 | 1796 | Corot is born |
+| 07-17 | 1903 | Whistler dies | Whistler dies |
+| 07-18 | 1610 | Caravaggio dies | Caravaggio dies |
+| 07-19 | 1834 | Degas is born |
+| 07-19 | 1895 | Xu Beihong is born |
+| 07-22 | 1977 | Pan Yuliang dies | Pan Yuliang dies |
+| 07-24 | 1860 | Mucha is born |
+| 07-25 | 1844 | Thomas Eakins is born |
+| 07-28 | 1887 | Duchamp is born |
+| 07-29 | 1890 | Van Gogh dies in Auvers-sur-Oise |
+| 08-05 | 1844 | Ilya Repin is born |
+| 08-06 | 1928 | Andy Warhol is born | Andy Warhol is born |
+| 08-09 | 1516 | Bosch dies | Bosch dies |
+| 08-10 | 1793 | The Louvre opens as a museum |
+| 08-11 | 1956 | Pollock died | Pollock dies |
+| 08-12 | 1827 | William Blake dies | William Blake dies |
+| 08-12 | 1991 | Lin Fengmian passed away | Lin Fengmian dies |
+| 08-13 | 1863 | Delacroix dies | Delacroix dies |
+| 08-15 | 1967 | Magritte dies | Magritte dies |
+| 08-27 | 1576 | Titian dies in Venice |
+| 08-29 | 1780 | Ingres is born | Ingres is bo

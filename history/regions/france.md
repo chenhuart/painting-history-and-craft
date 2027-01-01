@@ -18,9 +18,9 @@ title_en: France
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -42,36 +42,26 @@ sources:
 
 今天在博物馆观看法国的绘画，需要意识到展陈环境已经改变。原用于寺庙、宫廷、墓室或家居的作品被放入恒温展厅，标签按现代国家与年代排列。重建原境、比较不同地区的图像体系，并承认殖民与全球化的不平等，是理解地域绘画的重要方法。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 进一步说，法国的绘画传统内部也存在阶层与性别差异：宫廷与寺庙的官方趣味、城市市场与民间信仰、女性画家的室内实践，往往同时存在。把这些声音纳入地域叙事，能避免用单一风格代表整个地区，也让跨文化比较更加具体。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
-最后，阅读绘画史应保持对边缘与沉默的敏感：女性画家、民间画师、非欧洲传统与被殖民地区常被旧叙事忽略。把他们放回材料、制度与全球交流中，不是简单增补名单，而是检验既有概括是否成立。绘画史因此不是固定答案，而是一组持续被证据、方法与社会关切重新提出的问题。
 
 ## English
 
 **Summary**
 
-From Classicism to Impressionism France kept redefining 'who may be painted'. Courbet put workers and the studio into large pictures; Monet and Pissarro broke city, railway and light into brushstrokes; painting moved from salon to street. France's salon, academy and later independent exhibitions were long the centre of the European art system, and repeatedly the target of younger painters' revolt. The history of French painting is almost a history of institution and anti-institution: the official salon decided reputation, independent shows made a new market, and every revolt brought a new way of seeing. Watch how salon, city and brushstroke together shaped the birth of modern art.
+From classicism to impressionism, France continues to redefine "who can be painted." Courbet put workers and studios into large paintings, Monet and Pissarro broke down cities, railways and light into brushstrokes; paintings moved from salons to streets. The French Salon, the Academy of Fine Arts and later independent exhibitions have long been the center of the European art system, and have repeatedly become the object of resistance by young painters. The history of French painting is almost a history of "system and anti-system": the official salon determines reputation, independent exhibitions create new markets, and every rebellion brings new ways of viewing. To look at French painting, we need to see how salons, cities and brushstrokes jointly shaped the birth of modern art, and how Paris has long served as the capital of European art.
 
 **Features**
 
-- Salon and anti-salon: official shows decided reputation, independent shows made a new market.
-- City as subject: street, railway, bridge and café entered the picture.
-- Brushstroke as time: one stroke records one moment's light.
+- Salons and anti-salons: official exhibitions determine reputation, while independent exhibitions create new markets.
+- The city as subject: streets, railways, bridges and cafes enter the picture.
+- Brushstrokes as time: one stroke of pen records a moment of light.
 
-Regions are comparative entries, not essences. Court, religious, urban, folk and migrant traditions coexist and interact, and modern borders rarely match older cultural spheres.
+---
 
-Materials are local and mobile: timber, paper, silk, minerals and metals shape formats, while imports are adapted by local craft. Technical analysis gives concrete evidence of exchange.
+The purpose of the region page is not to essentialize culture, but to provide an entry point for comparison. There are different traditions within France such as the court, religion, city, folk and foreign communities, which compete, absorb and integrate with each other; modern national boundaries and ancient political boundaries do not necessarily coincide. When using this page, geography, language, religion, dynastic changes, and trade networks should be examined together.
 
-Museum display decontextualises works once used in temples, courts, tombs or homes; reconstruct settings and compare traditions critically.
+Materials and techniques are both local and fluid in France. Locally produced wood, paper, silk, mineral pigments and metals shape the paintings and visual effects, while foreign materials enter through trade and migration and are combined with local craftsmanship. Technical examination of a work, its pigment sources, and its underlying structure can provide more concrete evidence of regional exchanges than stylistic descriptions.
+
+When looking at French paintings in a museum today, one needs to realize that the exhibition environment has changed. Works originally used in temples, palaces, tombs or homes are placed in climate-controlled exhibition halls, with labels arranged by modern country and era. Reconstructing original scenes, comparing image systems in different regions, and acknowledging the inequality of colonization and globalization are important ways to understand regional painting.
+
+Furthermore, there are also class and gender differences within the French painting tradition: the official tastes of palaces and temples, urban markets and folk beliefs, and the indoor practices of female painters often coexist. Incorporating these voices into regional narratives avoids the need for a single style to represent an entire region and makes cross-cultural comparisons more concrete.

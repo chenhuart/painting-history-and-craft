@@ -85,13 +85,9 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 德加自称“现实主义”，却与印象派一起展出。他迷恋歌剧院、赛马场和浴缸，用粉彩、版画和不对称构图切进后台；人物常被画框裁掉一半，像被偷看。
-
-页末另附 4 张同期图版（非本页作者作品），只作年代与风格参照。
 
 ### 后台
 
@@ -105,17 +101,7 @@ updated: '2026-12-01'
 
 粉彩让他直接在纸上叠加颜色，不用等油干。线条可以反复修改，也能保留手的速度，适合捕捉身体的一瞬。
 
-{{figure:courbet-attributes-music-1863}}
-
-{{figure:manet-dejeuner-sur-herbe-1863}}
-
 {{figure:manet-olympia-1863}}
-
-{{figure:daumier-third-class-carriage-1864}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -143,15 +129,9 @@ updated: '2026-12-01'
 
 对读者而言，接近埃德加·德加可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
 Degas called himself a realist yet exhibited with the Impressionists. He was drawn to the opera, racetracks and bathtubs, using pastel, print and asymmetric framing to cut into the wings; figures are often cropped in half, as if glimpsed.
-
-The last 4 plates are period references, not works by the subject of this page.
 
 ### Backstage
 
@@ -185,18 +165,4 @@ Read the cropping: the frame cuts casually through dancers, musicians and audien
 - Editions of Degas's correspondence and notebooks
 - General studies of Impressionism and Post-Impressionism
 
-{{figure:courbet-attributes-music-1863}}
-
-{{figure:manet-dejeuner-sur-herbe-1863}}
-
 {{figure:manet-olympia-1863}}
-
-{{figure:daumier-third-class-carriage-1864}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

@@ -203,8 +203,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 誓言与几何
@@ -235,15 +233,11 @@ updated: 2026-11-28
 
 示意图把构图拆开：上半部留空，身体横躺，木箱竖起，视线从脸走到手，再走到信。这个结构让画面同时像一幅肖像、一块墓碑和一张政治海报。马拉的脸是平静的，甚至有点优雅；这不是因为大卫不知道他死得惨，而是因为他要让马拉成为一个符号。革命需要烈士，画家提供烈士。
 
-{{figure:david-cupid-psyche-1817}}
-
 二十四年后，大卫在布鲁塞尔画了《丘比特与普绪克》。丘比特睡着了，普绪克举着灯俯身看他；翅膀、床单和红色帷幔围成一个私密的圈。没有誓言，没有革命，没有断头台；只有一个女人在夜里看一个神。大卫的线条还在，轮廓还很硬，但主题已经换成了爱。
 
 一个画过《马拉之死》的人，晚年画了这样一张画。这不矛盾。新古典主义从来不是只会画英雄；它也画身体、欲望和神话。大卫在流亡中把画笔从公共广场收回卧室，但他仍然相信：身体可以用线来理解。
 
 ### 战争的臉
-
-{{figure:goya-third-of-may-1814}}
 
 戈雅的《1808 年 5 月 3 日》画的是另一场死亡。1808 年，拿破仑的军队占领西班牙；5 月 2 日，马德里人起义；5 月 3 日，法军在普林西比皮奥山枪杀了一批西班牙人。1814 年，法军撤退后，西班牙摄政政府委托戈雅画下这件事。
 
@@ -259,8 +253,6 @@ updated: 2026-11-28
 
 ### 雾、海与背影
 
-{{figure:friedrich-wanderer-1818}}
-
 弗里德里希的《雾海上的漫游者》只有一个背影。一个男人站在岩石上，穿深绿外套，手拄拐杖，左脚踩在更高的石头上；他背对我们，看着前面的雾海和远山。雾把山谷填满，只露出几座山峰；天是灰白的，远处的山是蓝灰色的。
 
 这个背影是浪漫主义最著名的发明：Rückenfigur，背对观众的人物。他不看我们，我们只能跟着他看。他不是肖像，是一个位置；谁站在画前，谁就可以把自己放进去。弗里德里希没有画一张脸，因为这张画要的不是“他是谁”，而是“你看见了什么”。
@@ -268,8 +260,6 @@ updated: 2026-11-28
 {{figure:sublime-scale}}
 
 示意图把尺度拆开：人物很小，雾海很大，远山更大，边界看不清。十八世纪的哲学把这种感受叫作“崇高”：它让我们意识到自己的感官不够用，但理性还想继续看。崇高不是“风景漂亮”，而是“人很小，世界很大，而且看不完”。
-
-{{figure:turner-fighting-temeraire-1839}}
 
 透纳的《被拖去拆解的无畏号》把崇高放进了历史。1838 年，曾经在特拉法加海战中立功的老战舰“无畏号”被海军卖掉，由一艘蒸汽拖船拖着，从希尔内斯驶向罗瑟希特，准备拆解。透纳没有亲眼看见拖船，他根据报道和想象画了这张画：老战舰在左边，桅杆光秃秃的；蒸汽拖船在中间，烟囱冒着烟；夕阳在右边，把水面染成金色；一只新月挂在左上角。
 
@@ -293,13 +283,9 @@ updated: 2026-11-28
 
 这张画把寓言和现实放在一起：自由女神是古典的，街垒上的人是当代的；旗子是象征，血是真的。构图是一个金字塔：尸体在底部，人物在中间，旗子在顶端。颜色很响：红、白、蓝、黄、灰，像一面旗在人群里展开。
 
-{{figure:ingres-grande-odalisque-1814}}
-
 安格尔的《大宫女》是另一种自由。一个戴蓝头巾的女人侧卧在蓝色沙发上，背对观众，手里拿着孔雀扇；她的背被拉得很长，脊柱多了几节，脚也小得不成比例。安格尔知道这些“错误”；他不是不会画解剖，他是故意把身体拉长，让线条更漂亮。
 
 这张画是 1814 年为那不勒斯王后卡罗琳·穆拉特画的。它把“东方”当成一个想象的空间：头巾、孔雀扇、水烟、蓝色沙发，都是欧洲人想象中的后宫。安格尔没有去过东方；他画的是一个室内的、被安排好的东方。
-
-{{figure:ingres-antiochus-stratonice-1838}}
 
 《安条克与斯特拉托妮可》回到历史。安条克是塞琉古国王的儿子，他爱上了继母斯特拉托妮可，病得快要死；医生埃拉西斯特拉图斯发现，他一见继母就心跳加速，于是诊断出病因。画面上，安条克躺在床上，医生站在柱子旁，王后坐在左边，国王站在右边；三个人构成一个三角形，颜色很稳，线条很清楚。
 
@@ -378,15 +364,11 @@ David turns a murder into an icon. He does not paint the struggle, or Corday, or
 
 The diagram takes the composition apart: an empty upper half, a horizontal body, a vertical block, a sight line from face to hand to letter. The structure makes the picture at once a portrait, a tombstone and a political poster. Marat's face is calm, even elegant; not because David did not know how badly he died, but because he needed Marat to become a sign. Revolution needs martyrs; the painter supplies them.
 
-{{figure:david-cupid-psyche-1817}}
-
 Twenty-four years later, in Brussels, David painted Cupid and Psyche. Cupid sleeps as Psyche leans over him with a lamp; wings, sheets and red drapery enclose a private circle. No oath, no revolution, no guillotine; only a woman looking at a god at night. David's line is still there, the contour still hard, but the subject has become love.
 
 A man who painted The Death of Marat painted this in his last years. It is not a contradiction. Neoclassicism was never only about heroes; it also painted bodies, desire and myth. In exile David pulled the brush back from the public square into the bedroom, but he still believed that the body could be understood through line.
 
 ### The face of war
-
-{{figure:goya-third-of-may-1814}}
 
 Goya's The Third of May 1808 paints another death. In 1808 Napoleon's army occupied Spain; on 2 May Madrid rose; on 3 May the French shot a group of Spaniards on the Príncipe Pío hill. In 1814, after the French withdrew, the Spanish regency commissioned Goya to paint the event.
 
@@ -402,8 +384,6 @@ Put the two paintings together and you have the middle ground of "reason and sto
 
 ### Fog, sea and a back
 
-{{figure:friedrich-wanderer-1818}}
-
 Friedrich's Wanderer above the Sea of Fog is only a back. A man stands on a rock in a dark green coat, leaning on a cane, his left foot on a higher stone; he faces away from us, looking at the sea of fog and the distant mountains. Fog fills the valley, leaving only a few peaks; the sky is grey-white, the far mountains blue-grey.
 
 This back is Romanticism's most famous invention: the Rückenfigur, a figure turned away from the viewer. He does not look at us; we can only look with him. He is not a portrait but a position; whoever stands before the painting can put themselves there. Friedrich did not paint a face because the question is not "who is he" but "what do you see."
@@ -411,8 +391,6 @@ This back is Romanticism's most famous invention: the Rückenfigur, a figure tur
 {{figure:sublime-scale}}
 
 The diagram takes the scale apart: the figure is small, the fog is vast, the mountains are vaster, the edges are unclear. Eighteenth-century philosophy called this feeling the sublime: it makes us aware that our senses are not enough, and yet reason wants to keep looking. The sublime is not a pretty view; it is the moment a person realises how small they are and still wants to keep looking.
-
-{{figure:turner-fighting-temeraire-1839}}
 
 Turner's The Fighting Temeraire puts the sublime into history. In 1838 the old warship Temeraire, a veteran of Trafalgar, was sold by the Admiralty and towed by a paddle-wheel steam tug from Sheerness to Rotherhithe to be broken up. Turner did not see the tow; he recreated it from reports and imagination: the old ship at the left, masts bare; the steam tug in the centre, funnel smoking; the sun setting at the right, turning the water gold; a crescent moon at the upper left.
 
@@ -436,13 +414,9 @@ Delacroix's Liberty Leading the People paints the July Revolution of 1830. Paris
 
 The painting puts allegory and reality together: Liberty is classical, the people on the barricade are contemporary; the flag is a symbol, the blood is real. The composition is a pyramid: bodies at the bottom, people in the middle, flag at the top. The colours are loud: red, white, blue, yellow, grey, like a flag opening through a crowd.
 
-{{figure:ingres-grande-odalisque-1814}}
-
 Ingres's Grande Odalisque is another freedom. A woman in a blue turban reclines on a blue sofa, her back to us, a peacock fan in her hand; her back is stretched long, the spine has extra vertebrae, the feet are too small. Ingres knew these "errors"; he was not unable to draw anatomy, he lengthened the body on purpose to make the line more beautiful.
 
 The painting was made in 1814 for Caroline Murat, Queen of Naples. It turns "the Orient" into an imagined space: turban, peacock fan, hookah, blue sofa, all European fantasies of a harem. Ingres never went to the East; he painted an indoor, arranged Orient.
-
-{{figure:ingres-antiochus-stratonice-1838}}
 
 Antiochus and Stratonice returns to history. Antiochus, son of King Seleucus, fell in love with his stepmother Stratonice and fell mortally ill; the doctor Erasistratus noticed that his pulse raced whenever she entered, and diagnosed the cause. In the painting Antiochus lies on the bed, the doctor stands by the column, the queen sits at the left, the king stands at the right; three figures form a triangle, the colours are steady, the contours clear.
 
@@ -465,8 +439,6 @@ Put the works in this chapter together and two nineteenth centuries appear.
 - Neoclassicism: line, contour, closed composition, history, virtue, the body as statue; the viewer is a citizen, and the picture is a school.
 - Romanticism: colour, atmosphere, open edges, nature, individual feeling, the sublime; the viewer is a wanderer, and the picture is a window without a frame.
 - Shared ground: both appear after the Revolution; both look for a new audience; both use scale and light; both believe images can change people. Neoclassicism and Romanticism are not two periods but two voices in the same argument.
-
-Three common mistakes are worth clearing up.
 
 One: Neoclassicism is not cold-blooded. David's Oath of the Horatii has strong feeling, placed inside straight lines and symmetry; The Death of Marat is a painting full of love. Calm is a rhetoric, not an absence of feeling.
 

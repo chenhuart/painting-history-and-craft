@@ -220,8 +220,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1606 年，京都。俵屋宗达在一张小纸卡上画了海滨的松树：金云压在上方，墨线勾出松针，和歌沿着纸边写下来。卡片只有 20 厘米宽，后来被人装成挂轴，挂在茶室的墙上。
@@ -461,8 +459,6 @@ Three scales, three ways of looking:
 - Screen: painting is architecture; viewing distance is set by the room.
 - Page: painting is an object; viewing distance is set by the hand.
 - Print: painting is an edition; viewing distance is set by the market.
-
-Three common mistakes are worth clearing up.
 
 One: "decoration" is not shallow. Gold ground, pattern and border are not icing added at the end; they decide how light reflects, how the eye moves, how the painting stands in a room.
 

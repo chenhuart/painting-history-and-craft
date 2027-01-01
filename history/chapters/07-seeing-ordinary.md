@@ -168,8 +168,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 画室是一张社会地图
@@ -208,8 +206,6 @@ updated: 2026-11-28
 
 示意图把两张画放在一起：传统的维纳斯也回看观众，但她是神话里的维纳斯，身体可以被陈列、被解释、被拥有；奥林匹亚也回看，但她是一个真实的女人，身体后面跟着女仆、花、猫和一笔钱。马奈没有发明“回看”，他改变了回看的人是谁。
 
-{{figure:manet-dejeuner-sur-herbe-1863}}
-
 同一年，马奈画了《草地上的午餐》。两个穿衣男人和一个裸体女人坐在草地上，另一个女人在河里；后面的男人伸手说话，前面的女人看着我们。这张画被 1863 年的官方沙龙拒绝，放进了“落选者沙龙”。
 
 {{figure:salon-refuses}}
@@ -219,8 +215,6 @@ updated: 2026-11-28
 《草地上的午餐》让观众不舒服，不是因为裸体，而是因为位置。两个男人穿着 1860 年代的西装，女人却光着身体；他们坐在巴黎郊外的草地上，像一次普通的野餐。女人看着我们，男人在说话；我们被放在一个不该在的位置上，既像闯入者，又像被邀请的人。
 
 ### 酒吧与镜子
-
-{{figure:manet-bar-folies-bergere-1882}}
 
 马奈晚年的《福利-贝热尔酒吧》只有 96 × 130 厘米，却装下了一个夜晚。
 
@@ -240,8 +234,6 @@ updated: 2026-11-28
 
 这张画不是一张“苦难明信片”。列宾给每个人画了不同的脸、不同的衣服、不同的姿势；他们不是十一个“纤夫”，是十一个人。1873 年，这张画让列宾成名；它后来被看作俄罗斯“巡回展览画派”的标志之一：艺术应该走到人民中间，画人民的生活，而不是只画神话和宫廷。
 
-{{figure:degas-dance-class-1874}}
-
 德加的《舞蹈课》画的是另一种劳动。绿墙的排练室里，芭蕾老师拄着拐杖；前景一个系绿腰带的舞者背对我们，正在整理肩带；别的舞者在把杆旁休息、挠背、看地板。地板上有划痕，角落里有浇水壶，一只小狗站在舞者脚边。
 
 德加不画舞台上的明星，他画排练、等待、重复。芭蕾舞者在十九世纪是工人：她们拿工资，被观众看，被赞助人挑选。德加把她们画成一群在工作的人，而不是一群仙女。这种“看见”和米勒的拾穗者、列宾的纤夫是同一件事：把劳动的姿势放到画面前景。
@@ -251,8 +243,6 @@ updated: 2026-11-28
 莱布尔的《老妇人肖像》更安静。一张侧脸，头发、皱纹和交叠的手都用细密的线描出来，背景是黑的。莱布尔是德国人，受过库尔贝的影响；他不画戏剧性的穷人，只画一个老妇人的脸和手。她的手上有很多纹路，指节很大，像做过很多事。你看不到她的故事，但你看得到她的年纪。
 
 ### 另一种现代性
-
-{{figure:whistler-arrangement-grey-black-1871}}
 
 惠斯勒的《灰与黑的排列一号》画的是他的母亲。她侧坐在椅子上，穿黑裙，戴白蕾丝帽，双手放在膝上；背景是灰墙和一块黑帘。画面很安静，颜色只有黑、灰、白和一点肤色。
 
@@ -329,8 +319,6 @@ In 1865 the painting was shown at the Salon and called obscene. The audience was
 
 The diagram puts the two paintings together: the traditional Venus also looks back, but she is a Venus of myth, a body that can be displayed, explained and owned; Olympia also looks back, but she is a real woman, and behind her body are a maid, flowers, a cat and a price. Manet did not invent the return gaze; he changed who was returning it.
 
-{{figure:manet-dejeuner-sur-herbe-1863}}
-
 In the same year Manet painted Le Déjeuner sur l'herbe. Two clothed men and a nude woman sit on the grass; another woman wades in the river; the man behind gestures as he speaks, the woman in front looks at us. The official Salon of 1863 rejected the painting, and it was shown in the Salon des Refusés.
 
 {{figure:salon-refuses}}
@@ -340,8 +328,6 @@ The diagram draws the two gates of 1863: on the left the official Salon, with my
 Le Déjeuner made viewers uncomfortable, not because of the nude but because of the position. Two men wear 1860s suits, while the woman is naked; they sit in a Paris suburb as if on an ordinary picnic. The woman looks at us, the men talk; we are placed where we should not be, both intruders and guests.
 
 ### The bar and the mirror
-
-{{figure:manet-bar-folies-bergere-1882}}
 
 Manet's late A Bar at the Folies-Bergère is only 96 × 130 cm, but it holds a whole night.
 
@@ -361,8 +347,6 @@ They pull their straps along the Volga bank; the leader's arms hang down, a rag 
 
 This is not a postcard of suffering. Repin gives each man a different face, different clothes, a different posture; they are not eleven "haulers" but eleven people. In 1873 the painting made Repin famous; it later became one of the emblems of the Russian Wanderers: art should go among the people and paint their lives, not only myth and court.
 
-{{figure:degas-dance-class-1874}}
-
 Degas's The Dance Class paints another kind of labour. In a green rehearsal room the ballet master leans on a cane; in the foreground a dancer with a green sash turns her back to us, adjusting a strap; other dancers rest by the barre, scratch their backs, stare at the floor. The floor is scuffed, a watering can sits in the corner, a small dog stands at a dancer's feet.
 
 Degas does not paint stars on stage; he paints rehearsal, waiting, repetition. In the nineteenth century ballet dancers were workers: they were paid, looked at, selected by patrons. Degas paints them as people at work, not as fairies. This "seeing" is the same as Millet's gleaners and Repin's haulers: put the posture of labour in the foreground.
@@ -372,8 +356,6 @@ Degas does not paint stars on stage; he paints rehearsal, waiting, repetition. I
 Leibl's Portrait of an Old Woman is quieter. A profile, with hair, wrinkles and clasped hands drawn in fine lines against a dark ground. Leibl was German and had learned from Courbet; he does not paint dramatic poverty, only an old woman's face and hands. Her hands are lined, the knuckles large, as if they had done a great deal of work. You do not see her story, but you see her age.
 
 ### Another modernity
-
-{{figure:whistler-arrangement-grey-black-1871}}
 
 Whistler's Arrangement in Grey and Black No. 1 is a portrait of his mother. She sits in profile, in a black dress and a white lace cap, hands in her lap; behind her are a grey wall and a black curtain. The picture is very quiet, its colours only black, grey, white and a little skin.
 
@@ -389,8 +371,6 @@ Put the works in this chapter together and Realism is not a style but an argumen
 - Realism: workers, peasants, a courtesan, barge haulers, dancers, an old woman; the picture is for the public, and for the people in it.
 - Impressionism (next chapter): light and colour become the subject; the "social problem" moves aside, but modern life remains the theme.
 - Shared ground: all compete in the same city, the same Salon, the same market; all believe painting can change seeing.
-
-Three common mistakes are worth clearing up.
 
 One: Realism is not "painting dirty." Millet's gleaners have the dignity of a monument, Whistler's grey and black have exact tone, Leibl's old woman has quiet dignity. Realism can be dirty or clean; its core is choice, not dirt.
 

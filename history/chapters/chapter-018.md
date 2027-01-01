@@ -42,17 +42,15 @@ sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 - title: Ernst Gombrich, The Story of Art, 16th ed., 1995
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
 本章“东南亚宗教绘画”聚焦5—19 世纪，以佛寺壁画、经卷与宫廷细密画为主线。章节不是百科条目的拼接，而是围绕一个问题组织图像、材料、人物与制度：这一时期的画家在回应什么，他们的画面又如何改变观看者理解世界的方式。
 
 先看历史语境。5—19 世纪的政治权力、宗教信仰、城市兴衰、贸易网络与技术条件，共同构成绘画的外部框架。佛寺壁画、经卷与宫廷细密画，意味着画面中的题材、尺幅与装饰体系并非任意选择，而与教堂仪式、宫廷礼仪、市民市场或殖民扩张紧密相关。
-
-再看视觉语言。构图、透视、色彩、笔触、光线与人物比例的变化，是本期的核心证据。把这些形式变化与具体作品对照，可以看出画家如何在继承旧图式中试探新问题：空间是否可信，身体是否有重量，神性能否变得可感，日常物是否值得入画。
 
 材料与技术同样重要。基底、颜料、媒介、工具与版画复制，决定了某类效果是否可能，也影响作品的尺寸、运输与保存。5—19 世纪的画室组织、学徒制度与跨地区材料贸易，使风格传播不只是趣味模仿，更是技术与商品的流动。
 
@@ -64,15 +62,7 @@ sources:
 
 从材料史角度看，东南亚宗教绘画时期的画家面对的画室条件与今天大不相同。颜料需自行研磨或由颜料商供应，画布与木板要在季节与运输中保存，模特、助手与学徒共同完成订单。理解这些劳动与物质限制，能让画面中的笔触、厚度、尺寸与保存状况获得具体解释，也能看见绘画背后的经济网络。
 
-本章可与年表、流派、艺术家、地域和专题路线页配合阅读。先抓住本时期的几个核心问题，再用具体作品验证，最后比较其他地区的同期发展。不要把章节当成一串必须背诵的结论，而把它当作一组可以讨论的假设：哪些变化是真实的，哪些是后世叙事造成的，还有哪些问题尚待研究。
-
 学习本章的终点不是记牢结论，而是形成可迁移的问题意识：看到一幅画时，能追问它的材料、赞助、观看空间与后世命运，并把它放进更长的历史与更广的地理中。这样，东南亚宗教绘画就不只属于过去，也成为理解今天图像世界的工具。
-
-最后，建议读者为本章 建立自己的作品清单与问题清单：列出三件最能说明变化的作品，写出一项尚不确定的判断，再寻找材料、展览或研究文献验证。这样的主动阅读比被动记忆更能让人理解绘画史的多线发展。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
 
 章节的主线需要与具体作品互相检验。东南亚宗教绘画概括的趋势，可能遮蔽地方差异、女性画家、民间图像与殖民地混合风格；把这些边缘案例放进视野，不是简单补充名额，而是检验主线是否成立。如果边缘经验无法被解释，就说明概括需要修正。
 
@@ -82,8 +72,24 @@ sources:
 
 ## English
 
-Test the chapter's main line against local difference, women painters, folk imagery and colonial hybridity; marginal cases can force revision.
+This chapter "Southeast Asian Religious Paintings" focuses on the 5th to 19th centuries, focusing on Buddhist temple murals, scriptures and court miniatures. Chapters are not a splicing of encyclopedia entries, but rather organize images, materials, characters, and institutions around one question: what were the painters of this period responding to, and how did their paintings change the way viewers understood the world.
 
-Materials, studio organisation, patronage and display shape scale, touch and finish. Join formal analysis with material and institutional history.
+Let’s look at the historical context first. Political power, religious beliefs, the rise and fall of cities, trade networks and technological conditions from the 5th to the 19th centuries together form the external framework of the painting. Buddhist temple murals, scripture scrolls and palace miniature paintings mean that the subject matter, size and decorative system in the paintings are not arbitrary choices, but are closely related to church rituals, court etiquette, citizen markets or colonial expansion.
 
-Treat the chapter as a set of questions; read with timeline, movements, artists, regions and routes and write your own analysis of three works.
+Materials and technology are equally important. Substrates, pigments, media, tools, and print reproduction determine whether certain effects are possible, as well as the size, transportation, and preservation of the work. The studio organization, apprenticeship system and cross-regional material trade from the 5th to the 19th centuries made the spread of style not only a tasteful imitation, but also the flow of technology and commodities.
+
+The chapter also looks at margins and dialogues: how female painters, non-European traditions, folk imagery, and colonial hybrid styles transformed art historical narratives centered on European male masters. Southeast Asian religious paintings do not pretend that these voices are equal, but put them back into the context of power relations and specific history.
+
+After studying this chapter, it is recommended to put the work back into its original space and way of viewing, compare it with images from other regions of the same period, and distinguish between the evaluation at that time and the construction of later generations. Taking notes and comparisons around key issues of Southeast Asian religious painting can help readers form their own judgments, rather than just remembering a list of names and years.
+
+Chapter writing also needs to deal with the relationship between "main line" and "noise". The trends outlined in Southeast Asian religious painting often obscure local differences, the practices of female painters, folk imagery and colonial hybrid styles. Putting these voices into chapters is not simply to increase the number of places, but to test whether the main line is true: if the edge cases cannot be explained, it means that the generalization needs to be revised. Good chapters allow readers to see how the center and the periphery shape each other.
+
+From the perspective of material history, the studio conditions faced by painters during the religious painting period in Southeast Asia were very different from today. The paint needs to be ground by oneself or supplied by a paint dealer, the canvas and boards need to be preserved during seasons and transportation, and models, assistants and apprentices work together to complete the order. Understanding these labor and material constraints can provide a concrete explanation of the brushstrokes, thickness, size and preservation status of the painting, and also allow us to see the economic network behind the painting.
+
+The end point of studying this chapter is not to memorize the conclusion, but to form a transferable problem awareness: when seeing a painting, you can ask about its materials, sponsorship, viewing space and future fate, and put it into a longer history and wider geography. In this way, Southeast Asian religious paintings not only belong to the past, but also become a tool for understanding today's world of images.
+
+The main line of the chapter needs to be checked against the specific work. The generalization trend of Southeast Asian religious paintings may obscure local differences, female painters, folk images and colonial mixed styles; bringing these edge cases into view is not simply to supplement the quota, but to test whether the main line is true. If marginal experiences cannot be explained, this indicates that generalizations need revision.
+
+Materials and institutions are important dimensions for understanding this chapter. The studio conditions, paint supply, base production, apprenticeship division and sponsorship contracts faced by the painter all shape the size, brushwork and completion of the painting; exhibitions, academies, markets and religious ceremonies determine how the work is viewed. Only by combining formal analysis with material history and institutional history can we explain why style appears here.
+
+Study this chapter as a set of questions rather than a conclusion: Which changes are real, which are later constructions, and which regions and groups have been ignored? Reading in conjunction with the chronology, genre, artist, region and thematic route, and selecting three works to write your own analysis, is the best way to transform chapter knowledge into historical understanding.

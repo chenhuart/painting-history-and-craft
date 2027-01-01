@@ -37,8 +37,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 ## 一、来源与性质
@@ -97,15 +95,11 @@ The film stays softer than linseed and is reasonably light-stable, but oxidation
 
 The three classic oils differ clearly: linseed dries fastest and gives the toughest film but yellows most; walnut is paler, medium-drying and softer; poppy is palest and slowest. Blending walnut with stand oil balances drying and yellowing, and with resin varnish it yields fine glazes. Artist walnut oil is not supermarket walnut oil, which has additives and may not dry. See Linseed Oil, Poppy Oil, Heat-bodied Oil, Direct Oil Painting and Palette.
 
-## Terms and Misunderstandings
-
 Fresh walnut oil is not automatically best: newly pressed oil contains water, mucilage and free fatty acids, becomes tacky or mouldy, and needs refining, washing and filtering. Nor is walnut totally non-yellowing; it yellows less than linseed but thick or sunlit films still change. Because it dries slowly, beginners should not flood it with driers, which skin the surface while leaving the interior wet. Chinese 'walnut oil' often means culinary oil with antioxidants and flavouring, not artist-grade refined oil. Technically, walnut oil names the kernel oil of Juglans and has nothing to do with tree resins; in painting sources 'nut oil' usually means this oil.
 
 ## Studio Experience and Quality
 
 Good refined walnut oil is pale honey coloured with a mild smell and no rancid taste; cloudy, sedimented or sharp-smelling oil retains water and free fatty acids and will turn sticky or wrinkle. Painters can spread a test film on glass or board in a ventilated place for two weeks to check even drying, wrinkling or mould. Because it dries slowly, walnut is often blended with a little stand oil or cobalt drier, but trials are needed to avoid a skin over a wet interior. Leftover oil in brush roots oxidises into a soft gum, so brushes need thorough washing with mild soap and drying. Store sealed, cool and dark, and use promptly after opening to prevent rancidity that may harm long-term stability.
-
-## Role in Conservation and Analysis
 
 Walnut oil cannot always be separated definitively from food-grade or other semi-drying oils in old pictures, yet fatty-acid profiles and oxidation products give clues. Pale areas with little yellowing but a soft overall film may suggest walnut or blended oil, though climate, pigments and resins also shape ageing, so visual judgement alone is insufficient. Because colour was its attraction, it was often mixed with linseed and intermediate ratios must be considered. Stable humidity and filtered light remain primary, and any varnishing or consolidation should follow reversibility. Because walnut is costly, some products blend linseed or sunflower oil; buy from reputable colourmen and check the declared composition.
 

@@ -176,8 +176,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1886 年，印象派办了第八次展览，也是最后一次。修拉的《大碗岛的星期天下午》挂在里面，像一块从另一个世纪搬来的板子：人物不动，边缘清楚，颜色由小点组成。团体当场吵翻，印象派结束，“后印象派”开始。
@@ -230,8 +228,6 @@ updated: 2026-11-28
 
 红色没有深度，白色也没有阴影。高更把幻象和现实压在同一块平面上：农妇看见的，和她们站着的，是同一张画。一棵树干斜着切开画面，把“看见的人”和“被看见的事”分开。
 
-{{figure:gauguin-where-do-we-come-from-1898}}
-
 《我们从何处来？我们是谁？我们向何处去？》139.1 × 374.6 厘米，1897–1898 年画于塔希提。长卷上人物从右到左排列：婴儿、女人、老人、神像；蓝绿色的背景连成一片，标题写在左上角。
 
 这张画常被读成哲学寓言。高更自己说，他画的是一个“没有答案的问题”。画面确实没有叙事中心，只有一排人和一片颜色；你只能从左看到右，再从右看到左。
@@ -244,11 +240,7 @@ updated: 2026-11-28
 
 他不美化，也不同情。画面里的人都在场，每个人都在走神。这种冷静的观察，后来影响了广告海报和现代插画。
 
-{{figure:cezanne-the-brook-1898}}
-
 塞尚走的是结构路线。《溪流》里，水、石头、树用同一套短笔触画出；水的方向由笔触的方向决定，不由透视决定。
-
-{{figure:cezanne-mont-sainte-victoire-1904}}
 
 《圣维克多山》把山体切成斜向的色片，天空和山用同样的笔触。他画的不是一座山，是“看山”的过程：眼睛移动，画面跟着调整。
 
@@ -322,8 +314,6 @@ In the summer of 1888 Gauguin was in Pont-Aven, Brittany, where women wore white
 
 The red has no depth and the white no shadow. Gauguin presses vision and reality into one flat surface: what the women see and where they stand are the same painting. A tree trunk cuts diagonally across, separating the seers from the seen.
 
-{{figure:gauguin-where-do-we-come-from-1898}}
-
 Where Do We Come From? What Are We? Where Are We Going? measures 139.1 by 374.6 centimetres and was painted in Tahiti in 1897–98. Figures run from right to left — infant, women, old woman, idol — in one blue-green field, the title at the upper left.
 
 The picture is often read as a philosophical fable. Gauguin said he painted a question without an answer. There is no narrative centre, only a row of people and a field of colour; you read it left to right, then right to left.
@@ -336,11 +326,7 @@ Toulouse-Lautrec took the urban route. At the Moulin Rouge, 123 by 141 centimetr
 
 He neither beautifies nor pities. Everyone is present and everyone is distracted. That cool observation later fed advertising posters and modern illustration.
 
-{{figure:cezanne-the-brook-1898}}
-
 Cézanne took the structural route. In The Brook, water, stones and trees are built from the same short strokes; the direction of the water is given by the strokes, not by perspective.
-
-{{figure:cezanne-mont-sainte-victoire-1904}}
 
 Mont Sainte-Victoire cuts the mountain into slanting patches of colour, sky and rock sharing the same stroke. He is not painting a mountain but the process of seeing it: the eye moves, and the picture adjusts.
 

@@ -86,13 +86,9 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 萨金特生于佛罗伦萨的美国侨民家庭，在巴黎学画，后定居伦敦。他以肖像成名，也用同一套本事画威尼斯、北非和一战前线；晚年接下波士顿图书馆壁画，想摆脱“社交肖像画家”的标签。
-
-页末另附 4 张同期图版（非本页作者作品），只作年代与风格参照。
 
 ### 笔触
 
@@ -106,17 +102,9 @@ updated: '2026-12-01'
 
 他旅行时画大量水彩，速度快、留白多，反而比正式肖像更放松。这些画后来影响了他在壁画中对光和空气的处理。
 
-{{figure:renoir-bal-moulin-galette-1876}}
-
 {{figure:caillebotte-paris-rainy-day-1877}}
 
 {{figure:courbet-alps-dents-midi-1877}}
-
-{{figure:monet-gare-saint-lazare-1877}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -144,13 +132,9 @@ updated: '2026-12-01'
 
 对读者而言，接近约翰·辛格·萨金特可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
 
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
 Born in Florence to American parents, Sargent studied in Paris and settled in London. Famous for portraits, he used the same facility for Venice, North Africa and the WWI front; late in life he took on Boston library murals to escape the label of society portraitist.
-
-The last 4 plates are period references, not works by the subject of this page.
 
 ### Brushwork
 
@@ -184,18 +168,6 @@ Read the brushwork: dresses and hands done in a few strokes — silk at a distan
 - Sargent correspondence and research literature
 - General studies of American painting
 
-{{figure:renoir-bal-moulin-galette-1876}}
-
 {{figure:caillebotte-paris-rainy-day-1877}}
 
 {{figure:courbet-alps-dents-midi-1877}}
-
-{{figure:monet-gare-saint-lazare-1877}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

@@ -38,9 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
 ---
-
-
 
 ## 中文
 
@@ -66,10 +65,6 @@ sources:
 
 最后，学习北美时可以把“比较”落实为具体问题：当地画家使用什么基底与颜料？赞助来自寺庙、宫廷还是市场？图像如何在仪式与日常生活中被使用？这些问题的答案比笼统的风格描述更能显示地区绘画的独特性与创造力。
 
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
 地域页的目的不是把文化本质化，而是提供比较入口。北美内部存在宫廷、宗教、城市、民间与外来社群等不同传统，它们彼此竞争、吸收与融合；现代国界与古代政权边界也未必重合。使用本页时，应把地理条件、语言宗教、王朝更替与贸易网络放在一起考察。
 
 材料与技法在北美具有地方性，也具有流动性。本地出产的木材、纸张、绢、矿物颜料与金属塑造了画种与视觉效果，外来材料则通过贸易与迁徙进入，并与本地工艺结合。作品的技术检测、颜料来源与基底结构，可以为地域交流提供比风格描述更具体的证据。
@@ -78,8 +73,30 @@ sources:
 
 ## English
 
-Regions are comparative entries, not essences. Court, religious, urban, folk and migrant traditions coexist and interact, and modern borders rarely match older cultural spheres.
+North America is located in North America. The painting tradition mainly developed from the 16th to the 21st century. The representative features are colonial portraits, Hudson River School, Aboriginal and contemporary art. The regional page is not simply divided by modern national boundaries, but focuses on the cultural circles formed by language, religion, dynasty, trade and immigration; there may also be huge differences in cities, palaces and folk traditions within the same region.
 
-Materials are local and mobile: timber, paper, silk, minerals and metals shape formats, while imports are adapted by local craft. Technical analysis gives concrete evidence of exchange.
+Geographic and material conditions shaped North American painting. The availability of wood, paper, silk, mineral pigments, metals and building walls determined the form of the painting: scroll, mural, manuscript, screen, altarpiece or easel painting. Climate and architectural light also affect color preservation, viewing distance and the ritual function of the image.
 
-Museum display decontextualises works once used in temples, courts, tombs or homes; reconstruct settings and compare traditions critically.
+Major traditions include religious iconography, court and patron portraits, landscapes or landscapes, human figures, customs, and decorative arts. Painters in North America often served temples, courts, guilds, and markets simultaneously, switching subject matter and style between different patronage networks. Colonial portraits, the Hudson River School, Aboriginal and contemporary art illustrate that painting in this region is not a single style, but a variety of institutions and traditions coexist.
+
+The key nodes must be understood in the context of cross-regional exchanges: trade, missionary work, conquests, tribute, and colonization brought paint, paper, printmaking, painting techniques, and image motifs to North America; local craftsmen did not passively accept them, but selected, transformed, and re-given meaning. The resulting mixed styles are often ignored or renamed in later national art histories.
+
+North American paintings in collections and exhibitions often face issues of attribution, chronology, and display context. After the work leaves the temple, palace, or residence and enters the museum, the original rituals, architectural scale, and viewing order are changed; researchers need to combine local documents, inscriptions, material analysis, and oral traditions to avoid explanations solely using Western art historical categories.
+
+When studying North America today, we should pay attention to both local traditions and global connections: how it defines its own ink, color, space and sacredness, and how it changes in contact with foreign images. The regional pages ultimately invite readers to compare the problematics of different painting systems, rather than arranging world art into a Eurocentric ladder of progress.
+
+Regional research should avoid essentializing “place”. North America is not a unified style that has remained unchanged since ancient times, but was formed by constant negotiations between different dynasties, cities, religious communities, language groups and foreign immigrants. The dominant court taste in one period may be challenged by local painting workshops, religious movements, or market forces in the next period. The regional label is the entrance, not the end.
+
+Materials and techniques are both local and fluid. The paint, paper, silk, wood, metal and glue used by North American painters come from both local resources and trade networks; foreign materials are often combined with local craftsmanship to produce new colors and textures. Combining the origin of materials, trade routes with the analysis of works, we can see how regional styles are formed in material exchange.
+
+When looking at North American paintings in museums at home and abroad today, one needs to be aware that the display environment has changed. Works originally used in temples, palaces, tombs or homes were placed in climate-controlled exhibition halls and glass cabinets, with labels arranged according to modern countries and eras. Understanding this "decontextualization" and then reconstructing the original scene through documents, maps and comparative reading is an important method for studying regional painting.
+
+The history of North American painting should therefore not be reduced to a footnote of exotic decoration or European influence. It has its own material tradition, religious imagination, urban network and theoretical language; when comparing it with other regions, we must see not only differences, but also exchanges and inequalities. Only by putting local experience back into global connections can regional pages truly expand the horizons of the history of painting.
+
+Finally, when studying North America, you can translate “comparison” into concrete questions: What bases and pigments did local painters use? Does patronage come from temples, courts or markets? How are images used in ritual and everyday life? The answers to these questions reveal the uniqueness and creativity of regional paintings better than general stylistic descriptions.
+
+The purpose of the region page is not to essentialize culture, but to provide an entry point for comparison. Within North America, there are different traditions such as palaces, religions, cities, folk and foreign communities, which compete, absorb and integrate with each other; modern national boundaries and ancient political boundaries do not necessarily coincide. When using this page, geography, language, religion, dynastic changes, and trade networks should be examined together.
+
+Materials and techniques are both local and fluid in North America. Locally produced wood, paper, silk, mineral pigments and metals shape the paintings and visual effects, while foreign materials enter through trade and migration and are combined with local craftsmanship. Technical examination of a work, its pigment sources, and its underlying structure can provide more concrete evidence of regional exchanges than stylistic descriptions.
+
+When looking at North American paintings in a museum today, one needs to be aware that the exhibition environment has changed. Works originally used in temples, palaces, tombs or homes are placed in climate-controlled exhibition halls, with labels arranged by modern country and era. Reconstructing original scenes, comparing image systems in different regions, and acknowledging the inequality of colonization and globalization are important ways to understand regional painting.

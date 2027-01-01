@@ -192,8 +192,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1350 年前后，黄公望在富春江边画完一卷长画。画不高，只有 33 厘米；很长，展开有六米多。山从右向左慢慢出现：坡岸、树林、渔村、云雾，一段一段，像一个人沿江走了很久。画完以后，他没有把画收起来；他在卷尾题字，把画送给朋友无用师。
@@ -267,8 +265,6 @@ updated: 2026-11-28
 石涛在《画语录》里说“一画”：世界由一笔开始，也由一笔维系；他还说“我用我法”。这不是不要传统，而是不让传统替自己说话。王原祁和石涛，一个把传统变成结构，一个把传统变成自己的笔；两个人都在和传统谈判。
 
 ### 宫廷的另一条路
-
-{{figure:castiglione-hundred-horses-1728}}
 
 郎世宁是意大利耶稣会士，1715 年到中国，后来成为清宫画家。《百骏图》有 94.5 × 776.2 厘米，是一幅手卷：松树、草坡、溪流和湖面；马群或立或卧，身体有明暗体积，远山用中国式的淡墨。马是立体的，空间却还是平面的；写实和装饰在同一卷里并存。
 
@@ -378,8 +374,6 @@ In his Huayulu Shitao speaks of 'one stroke': the world begins with one stroke a
 
 ### Another road: the court
 
-{{figure:castiglione-hundred-horses-1728}}
-
 Giuseppe Castiglione was an Italian Jesuit who arrived in China in 1715 and became a court painter. One Hundred Horses is 94.5 × 776.2 cm, a handscroll: pines, grassy slopes, a stream and a lake; horses stand or lie, their bodies modelled in light and shade, distant mountains in Chinese pale ink. The horses have volume, the space remains flat; realism and decoration coexist in one scroll.
 
 This is not simply 'Western painting entering the East'. Castiglione had to obey court order: however free the herd, it is arranged inside the emperor's park; however scientific the perspective, it must give way to the unfolding of the handscroll. Qing court painting is another road: it brings Western method in without letting it break the Chinese way of seeing.
@@ -393,8 +387,6 @@ Put the chapter together and Yuan, Ming and Qing painting is not a straight line
 - Album: one view per page; a portable book of pictures.
 - Literati painting: brushwork as personality; blank silk as attitude.
 - Court painting: order before freedom; mixture before purity.
-
-Three common mistakes are worth clearing up.
 
 One: literati painting is not 'not knowing how to paint'. Ni Zan's blank, Wang Meng's dense strokes and Xu Wei's splashed ink are highly controlled; they look casual, but every mark is in place.
 

@@ -83,13 +83,9 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 修拉是点彩派和新印象派的代表，作品数量不多，却在三十一岁去世前改变了色彩理论在绘画中的用法。《大碗岛的星期天下午》用科学化的色点、严格的透视和凝固的人物，把现代 leisure 画成一张仪式化的图。
-
-页末另附 4 张同期图版（非本页作者作品），只作年代与风格参照。
 
 ### 色点
 
@@ -103,17 +99,11 @@ updated: '2026-12-01'
 
 他读色彩理论，也研究对比和视知觉，但画面并不因此变冷。真正的张力在于：方法极其系统，人物却像在发呆。
 
-{{figure:manet-bar-folies-bergere-1882}}
-
 {{figure:boecklin-isle-of-the-dead-1883}}
 
 {{figure:wenban-railroad-station-1883}}
 
 {{figure:auto-0d3092e4}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -141,13 +131,9 @@ updated: '2026-12-01'
 
 对读者而言，接近乔治·修拉可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 ## English
 
 Seurat led Pointillism and Neo-Impressionism. His output was small, but before his death at thirty-one he changed how colour theory worked in painting. A Sunday on La Grande Jatte uses scientific dots, strict perspective and frozen figures to turn modern leisure into a ritual diagram.
-
-The last 4 plates are period references, not works by the subject of this page.
 
 ### Dots
 
@@ -181,18 +167,8 @@ Read the dots: pure dots side by side, blended by the eye at a distance — clos
 - Seurat correspondence and colour-theory research documents
 - General studies of Neo-Impressionism
 
-{{figure:manet-bar-folies-bergere-1882}}
-
 {{figure:boecklin-isle-of-the-dead-1883}}
 
 {{figure:wenban-railroad-station-1883}}
 
 {{figure:auto-0d3092e4}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

@@ -40,8 +40,6 @@ sources:
 today_ref: egg-tempera
 ---
 
-
-
 ## 中文
 
 ## 一、蛋液的组成与乳化

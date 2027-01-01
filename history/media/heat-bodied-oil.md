@@ -39,8 +39,6 @@ sources:
 today_ref: oil
 ---
 
-
-
 ## 中文
 
 ## 一、什么是熟化油
@@ -99,11 +97,7 @@ The film is flexible and water-resistant, yet light and oxygen still yellow, emb
 
 Heat-bodied oil is pre-polymerised linseed: thicker, softer and tougher than raw oil, slightly slower and darker. Unlike alkyd resin it remains a natural oil system that dries by oxidation rather than solvent evaporation alone. Blended with poppy or walnut it adjusts gloss and levelling, and with beeswax it makes a soft paste medium. See Linseed Oil, Poppy Oil, Alkyd, Palette Knife and Indirect Oil Painting.
 
-## Terms and Misunderstandings
-
 Heat-bodied oil is not recycled cooking oil; artist grade is a refined oil polymerised under controlled heat and limited oxygen. Thicker is not automatically better: extreme viscosity drags the brush, sags in glazes and dries very slowly, so turpentine is usually added. Nor can it replace fast-drying underlayers, since its slow set lets upper paint slip or wrinkle. In English stand oil and heat-bodied oil are often used loosely, though stand oil classically denotes long slow or sun-thickened oil and heat-bodied oil heated polymerised oil; labels vary, so viscosity and method should be checked. Chinese 'cooked oil', 'boiled tung oil' and 'polymerised oil' likewise require attention to source oil.
-
-## Role in Conservation and Analysis
 
 Heat-bodied oil's polymerised structure makes it harder to dissolve completely than raw oil, so a brittle aged layer must first be judged as original medium or later glaze. Oligomer analysis, size-exclusion chromatography and pyrolysis–gas chromatography–mass spectrometry give clues to polymerisation; historically lead-boiled oil may leave metal soaps that alter ageing and catalyse yellowing. Treatment therefore considers how the oil was made and how it has aged, rather than applying a generic 'oil painting' routine. Even lead-free modern stand oils darken with polymerisation; recording viscosity and batch helps reproduce traditional glazing recipes.
 

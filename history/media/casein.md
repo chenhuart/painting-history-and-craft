@@ -38,8 +38,6 @@ sources:
 today_ref: pigment
 ---
 
-
-
 ## 中文
 
 ## 一、定义与化学

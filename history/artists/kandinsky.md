@@ -121,8 +121,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 康定斯基三十岁才正式学画。在此之前，他在莫斯科大学读法律和经济学，做过田野调查，写过论文。1895 年，他在莫斯科看了一场法国印象派展览，莫奈的《干草堆》让他停住：画的是一堆草，但草堆本身几乎看不清，颜色和光占满了画面。
@@ -168,8 +166,6 @@ updated: 2026-11-28
 这张画是古根海姆收藏的第一件康定斯基。所罗门·古根海姆 1929 年在他的工作室看到它，决定开始收藏非具象艺术。
 
 **《黄·红·蓝》，1925。** 128 × 201.5 厘米，蓬皮杜中心。
-
-{{figure:kandinsky-yellow-red-blue-1925}}
 
 黄色斜向上升，蓝色大圆压住右角，红色停在中间偏下；一条细线从黄色出发，穿过整个画面。三种颜色各有方向：黄往上冲，蓝往下沉，红停在中间。
 
@@ -240,8 +236,6 @@ At the Bauhaus the picture changes. Circles, triangles, lines and colour patches
 It was the first Kandinsky Solomon Guggenheim bought, after seeing it in the artist's studio in 1929; it began his collection of non-objective art.
 
 **Yellow-Red-Blue, 1925.** 128 by 201.5 centimetres, Centre Pompidou.
-
-{{figure:kandinsky-yellow-red-blue-1925}}
 
 Yellow rises diagonally, a large blue circle weights the right corner, red sits low at the centre; a thin line starts from the yellow and crosses the canvas. Each colour has a direction: yellow upward, blue downward, red holding the middle.
 

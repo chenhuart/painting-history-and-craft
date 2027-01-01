@@ -45,9 +45,9 @@ sources:
 - title_zh: 王定理《中国画颜料》，中国美术学院出版社
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -63,28 +63,24 @@ today_ref: material-001
 
 石青在酸性、含硫或高温环境中易变色，部分壁画中的蓝色因此转为绿色或黯淡。欧洲中世纪也用石青画手抄本，但价格低于群青。现代合成蓝出现后，石青更多用于传统工笔与文物修复。对研究者而言，区分石青与合成群青、钴蓝，是判断画作年代与修复史的重要线索。
 
-把石青：中国青绿山水的矿蓝放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
-
-从传播与制度看，石青：中国青绿山水的矿蓝的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的石青：中国青绿山水的矿蓝，常能为断代、归属和跨地域交流提供线索。
-
-在保护与观看层面，石青：中国青绿山水的矿蓝的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-进一步说，石青：中国青绿山水的矿蓝在画面中的表现还会随技法而变：薄涂与厚堆、透明罩染与不透明覆盖、与铅白或其它颜色混合，都会产生不同光泽与透明度。不同地区对它的称呼、制作与使用习惯，也反映本地资源与贸易条件；研究这些差异，比简单列出“颜色名称”更能理解颜料如何进入绘画史。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
-对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
-
-保存与展示也是绘画生命的一部分。光线、湿度、空气污染物、旧修补与运输会改变颜色和质地；博物馆的展墙、标签与灯光又塑造今天的观看。理解保护伦理、展览史与艺术市场，并不是离开画面，而是解释画面为何以现在的样子出现，以及我们为何以现在的眼光把它视为经典。
-
 ## English
 
-In painting history Azurite: The Mineral Blue of Chinese Blue-Green Landscape is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+### What is it
 
-Trade, workshops and account books trace where Azurite: The Mineral Blue of Chinese Blue-Green Landscape came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.
+Azurite is the mineral pigment of azurite, and its chemical composition is basic copper carbonate. It is often produced in the oxidation zone of copper mines together with malachite. The color of azurite ranges from dark blue to light blue. It has low hardness and is easy to grind. However, when the particles are coarse, it is difficult to cement and requires careful water classification.
+
+### Chinese Painting and Asian Painting
+
+Ancient Chinese paintings have long used azurite. The green landscape is paved with azurite and stone green to dye the rocks, combined with ocher and gold thread, forming a rich and solemn color system; the blue of the Dunhuang and Kizil murals, the screens of the Tang Dynasty and the rocks of the courtyards of the Song Dynasty are also widely used. Japanese paintings and Tibetan thangkas also use azurite and azurite. Traditional craftsmen divide the first green, second green, and third green green into grades according to the particle thickness. The coarse particles are laid first and the fine ones are covered later.
+
+### Limitation and modernity
+
+Azurite is prone to discoloration in acidic, sulfur-containing or high-temperature environments, so the blue in some murals turns green or dull. Azurite was also used to paint manuscripts in the Middle Ages in Europe, but the price was lower than ultramarine. After the emergence of modern synthetic blue, azurite is more used in traditional gongbi and cultural relic restoration. For researchers, distinguishing azurite from synthetic ultramarine and cobalt blue is an important clue to determine the age and restoration history of the painting.
+
+Putting azurite, the mineral blue of China's green landscapes, back into the history of painting, it is not only a material on the palette, but also participates in changes in style, process and market. The chemical properties determine its transparency, covering power and drying speed when combined with oil, egg, glue or water; these seemingly technical differences will eventually turn into brush strokes, layers, picture gloss and preservation state. Painters' choice of it is often limited by price, origin, availability and the taste of the times.
+
+From the perspective of dissemination and system, the origin, trade routes and production techniques of azurite, the mineral blue of China’s green landscapes, will also leave historical traces. The account books of pigment merchants, guilds, monasteries and palaces recorded purchase prices and uses; the rise and fall of trade routes could make a color suddenly popular in one area and permanently expensive in another. Analyzing the azurite used in a painting: the mineral blue of China's green landscapes, often provides clues to dating, attribution and cross-regional communication.
+
+On the level of conservation and viewing, the way Azurite: The Mineral Blue of China’s Green Landscape ages is particularly noteworthy. Light, humidity, air pollutants, chemical reactions with other pigments, and aging of the glue will all change its color and texture; museums need to control the display environment and record the history of restoration. Understanding these changes allows the viewer to see that the painting today is not what it was when it was first completed, and thus remain sensitive to the layers of time beneath the surface.
+
+Furthermore, the expression of azurite, the mineral blue of Chinese green landscapes, in the painting will also change according to the technique: thin coating and thick pile, transparent cover dyeing and opaque covering, and mixing with lead white or other colors will produce different gloss and transparency. The naming, production and usage habits of different regions also reflect local resources and trade conditions; studying these differences can better understand how pigments entered the history of painting than simply listing "color names".

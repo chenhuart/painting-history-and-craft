@@ -80,13 +80,9 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 达利是超现实主义的公众面孔，用“偏执狂临界状态”制造双重图像：远看是风景，近看是一张脸。他也做电影、设计橱窗、上电视，把艺术家本人变成作品的一部分。
-
-页末另附 5 张同期图版（非本页作者作品），只作年代与风格参照。
 
 ### 双重
 
@@ -99,17 +95,6 @@ updated: '2026-12-01'
 ### 自我
 
 他精心经营胡子、眼神和口音，让公众先认识“达利”这个人，再认识画。晚年过度表演也让作品被名声遮住。
-
-{{figure:kandinsky-yellow-red-blue-1925}}
-
-{{figure:mondrian-composition-red-yellow-blue-1927}}
-
-
-{{figure:mondrian-composition-red-blue-yellow-1930}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **代表作品**
 
@@ -137,13 +122,9 @@ updated: '2026-12-01'
 
 对读者而言，接近萨尔瓦多·达利可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 ## English
 
 Dalí was the public face of Surrealism, using the paranoid-critical method to make double images: a landscape at a distance, a face up close. He also made films, designed windows and appeared on television, turning the artist into part of the work.
-
-The last 5 plates are period references, not works by the subject of this page.
 
 ### Double
 
@@ -176,18 +157,3 @@ Read the double: the cloud outline is also a face, and the image will not settle
 - Museum of Modern Art New York and Dalí Museum catalogue records
 - Dalí's memoirs and research literature
 - General studies of Surrealism
-
-{{figure:kandinsky-yellow-red-blue-1925}}
-
-{{figure:mondrian-composition-red-yellow-blue-1927}}
-
-
-{{figure:mondrian-composition-red-blue-yellow-1930}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

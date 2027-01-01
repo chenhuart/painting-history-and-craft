@@ -154,8 +154,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1905 年，四个学建筑的学生在德累斯顿成立了一个小组，叫“桥”（Die Brücke）。他们没有宣言，只有一份木刻传单，上面写着：我们要把一切正在腐烂的旧东西甩在身后。
@@ -180,13 +178,9 @@ updated: 2026-11-28
 
 蒙克在日记里写过那个傍晚：他走在桥上，太阳落山，天空突然变红，他感到一声“无尽的尖叫”穿过自然。画不是记录那座桥，是记录那声尖叫。
 
-{{figure:munch-evening-melancholy-1896}}
-
 《傍晚的忧郁 I》是同一套方法用在安静上。一个人坐在海边，手托下巴，脸被画成一片阴影；岸线弯向他，天空压得很低。没有尖叫，只有一种慢慢的沉下去。
 
 ### 桥社：城市与身体
-
-{{figure:kirchner-street-berlin-1913}}
 
 基尔希纳 1913 年的《柏林街景》121.3 × 91.1 厘米。两个女人裹在长外套里，像两把竖起来的刀；街道倾斜，橱窗的绿色和粉色刺眼。
 
@@ -258,13 +252,9 @@ Its greatest move is to make sound visible. Waves radiate from the head, and the
 
 Munch described the evening in his diary: walking on the bridge, the sun setting, the sky suddenly red, and an "infinite scream" passing through nature. The painting records not the bridge but the scream.
 
-{{figure:munch-evening-melancholy-1896}}
-
 Evening Melancholy I applies the same method to silence. A man sits by the shore, chin in hand, his face a patch of shadow; the shoreline curves toward him and the sky presses low. No scream, only a slow sinking.
 
 ### Die Brücke: city and body
-
-{{figure:kirchner-street-berlin-1913}}
 
 Kirchner's Street, Berlin, 1913, measures 121.3 by 91.1 centimetres. Two women in long coats stand like upright knives; the street tilts and the shop windows flash green and pink.
 

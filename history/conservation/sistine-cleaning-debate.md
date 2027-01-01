@@ -50,8 +50,6 @@ sources:
 today_ref: cleaning
 ---
 
-
-
 ## 中文
 
 西斯廷礼拜堂天顶画在 16 世纪完成后，表面经历了烟尘、烛蜡、潮气、旧修补和多次上光。到了 20 世纪，人们对米开朗琪罗的整体印象是一幅色调沉郁、肌肉在暗影中浮动的画。1980 年，梵蒂冈博物馆开始对天顶进行系统清洗，由修复师詹路易吉·科拉卢奇主持，先做局部测试，再逐块推进，直到 1994 年完成。使用的核心思路是分层去除：先清理表面烟尘，再处理动物胶和树脂光油，判断依据是颜料的耐受性与溶解测试，而不是一刀切。清洗过程中最戏剧性的是颜色的变化。随着深色光油被去除，天顶出现了明亮的粉红、湖蓝、淡绿和肉色，原本被当作米开朗琪罗标志性的暗部与强烈明暗对比，被证明多半是污垢和光油的产物。支持者认为这是恢复原貌的重大突破。反对者则组成国际评审与批评阵营，其中包括一些艺术史家，他们质疑溶剂会带走颜料层，担心“像刚画完一样”的鲜艳并非原本效果，也批评梵蒂冈在项目初期的信息不够透明。
@@ -66,15 +64,7 @@ today_ref: cleaning
 
 在伦理与制度层面，西斯廷天顶画清洗论战：一次修复如何成为公共事件把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 更广泛地看，西斯廷天顶画清洗论战：一次修复如何成为公共事件涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
 
 ## English
 
@@ -87,5 +77,3 @@ The controversy lasted for years and was less about technique than about authori
 Seen historically, the Sistine cleaning is not a simple morality play. It made the public aware that restoration involves taste, institutional power and historical narrative, not only technique. Its lasting lesson is that expectations of darkness or brightness can themselves be historical accidents, and that a complete treatment archive matters as much as the final surface.
 
 The history of conservation and technical study keeps redefining what counts as the original work. The Sistine Ceiling Cleaning Controversy: A Restoration That Became a Public Debate shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
-
-Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

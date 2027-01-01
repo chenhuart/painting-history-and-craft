@@ -50,8 +50,6 @@ sources:
 today_ref: pigment
 ---
 
-
-
 ## 中文
 
 ## 一、商业共和国与全球货流

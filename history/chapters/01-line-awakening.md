@@ -143,8 +143,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 先看一根线
@@ -179,8 +177,6 @@ updated: 2026-11-28
 
 张择端画《清明上河图》，把线从山上搬到街上。
 
-{{figure:zhang-zeduan-qingming-scroll-1100}}
-
 这幅长卷没有单一视点，也没有一条消失点。张择端靠“遮挡”和“密度”制造深度：桥、船、店铺、驴队、看客，所有东西都在同一条水平线上移动。越靠近虹桥，线越密，人物越挤，城市的心跳也越快。你如果从虹桥往左看，会发现线慢慢变疏，房子变小，路变空——城市从中心向边缘散开。
 
 这里的线不是审美问题，是管理问题。谁在路上，谁在桥上，谁在店里，谁在船里，线把每个人的位置都安排好了。你看得越久，越会觉得这不是一幅“风景”，而是一份社会关系的清单。
@@ -188,8 +184,6 @@ updated: 2026-11-28
 ### 颜色接住线
 
 王希孟的《千里江山图》是另一种答案：让颜色接住线。
-
-{{figure:wang-ximeng-thousand-li-1113}}
 
 石青、石绿一层层罩染，山脊像宝石一样发光。十八岁的画家没有走遍千里，他画的是一个被想象出来的国土。线的骨架还在，但颜色让它变成了可携带的天下。你如果只看颜色，会觉得它华丽；你如果看线，会发现山势、水口、道路、村落仍然被安排得清清楚楚。颜色不是装饰，它是另一种结构。
 
@@ -265,8 +259,6 @@ This is not a postcard of "harmony with nature". It is a description of order an
 
 Zhang Zeduan moves the line from the mountain to the street.
 
-{{figure:zhang-zeduan-qingming-scroll-1100}}
-
 Along the River During the Qingming Festival has no single viewpoint and no vanishing point. Depth comes from occlusion and density: bridges, boats, shops, donkey trains and spectators all move along the same horizontal band. The closer you get to the Rainbow Bridge, the denser the line, the tighter the crowd, the faster the city's pulse. Move left from the bridge and the line thins, the houses shrink, the road empties. The city disperses from its centre.
 
 This line is not only an aesthetic device. It is a way of managing a crowd: who is on the road, who is on the bridge, who is inside a shop, who is on a boat. The longer you look, the more it reads as a list of social relations.
@@ -274,8 +266,6 @@ This line is not only an aesthetic device. It is a way of managing a crowd: who 
 ### Colour catches the line
 
 Wang Ximeng offers another answer: let colour catch the line.
-
-{{figure:wang-ximeng-thousand-li-1113}}
 
 Azurite and malachite are layered until the ridges glow like jewels. The eighteen-year-old painter had not walked a thousand li; he painted an imagined territory. The linear armature remains, but colour turns it into a portable realm. Look only at the colour and it seems sumptuous; look at the line and the mountains, water gaps, roads and villages are still carefully placed. Colour is not decoration. It is another structure.
 

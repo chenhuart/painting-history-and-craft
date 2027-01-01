@@ -83,8 +83,6 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 安格尔是新古典主义的守护者，崇拜拉斐尔，反对德拉克洛瓦的浪漫主义。他画肖像、浴女和历史画，形体常被拉长、扭动以适应画面；线条精确到近乎冷酷，颜色却温暖。
@@ -103,17 +101,7 @@ updated: '2026-12-01'
 
 他与德拉克洛瓦的争论代表法国绘画的两条路：线条与色彩、理性与激情。两人的作品在同一时代互相刺激。
 
-{{figure:ingres-antiochus-stratonice-1838}}
-
-{{figure:goya-third-of-may-1814}}
-
 {{figure:auto-d49e9fd0}}
-
-{{figure:david-cupid-psyche-1817}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -140,10 +128,6 @@ updated: '2026-12-01'
 作品流传与归属问题也不可忽略。早期绘画常经工坊合作、后代修补、重裱、裁切与重新命名；存世作品与文献记载之间可能存在差距。研究让-奥古斯特-多米尼克·安格尔应参考博物馆目录、技术检测、题跋印章与同时代文献，对“传”“归属存疑”等表述保持敏感，不把单一线索当作最终结论。
 
 对读者而言，接近让-奥古斯特-多米尼克·安格尔可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
 ## English
 
@@ -183,18 +167,4 @@ Read the line: he held drawing to be art's honesty and colour its ornament; cont
 - Ingres correspondence and notebooks (e.g. Ingres on art)
 - General studies of Neoclassicism
 
-{{figure:ingres-antiochus-stratonice-1838}}
-
-{{figure:goya-third-of-may-1814}}
-
 {{figure:auto-d49e9fd0}}
-
-{{figure:david-cupid-psyche-1817}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

@@ -54,8 +54,6 @@ sources:
 today_ref: acrylic
 ---
 
-
-
 ## 中文
 
 ## 一、20 世纪画材的化学基础

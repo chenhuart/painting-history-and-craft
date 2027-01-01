@@ -119,8 +119,6 @@ review_status: ai_pre_review
 updated: 2026-11-29
 ---
 
-
-
 ## 中文
 
 库尔贝不适合当“大师”来供着。他喝酒、吹牛、跟人吵架，画卖得好也花得快；他参加革命，坐过牢，最后死在瑞士。但他的画里有一种很少见的东西：不替观众整理现实。
@@ -149,8 +147,6 @@ updated: 2026-11-29
 
 **《奥尔南的葬礼》，1849–1850。** 315 × 668 厘米，奥赛博物馆。
 
-{{figure:courbet-burial-ornans-1850}}
-
 四十多个真人大小的人物排成一条横带，神父、抬棺人、妇女、狗、远处的崖壁，全在同一水平线上。天空只占上部一小条；没有人是主角，也没有人哭给观众看。
 
 这张画把一场真实的葬礼搬进了历史画的尺寸，却拒绝给它一个英雄。当时的评论家说它“丑陋”“庸俗”，也有人说它埋葬的是浪漫主义。
@@ -163,11 +159,7 @@ updated: 2026-11-29
 
 **《埃特勒塔的悬崖》，1872 年之后。** 54.5 × 65.5 厘米，克利夫兰艺术博物馆。
 
-{{figure:courbet-cliff-etretat-1872}}
-
 白色悬崖从右侧伸进海面，海水是深绿与灰蓝；崖顶的草只几笔横线，天空占了大半。库尔贝用刮刀把白垩岩堆起来，让石头有重量；海水只几笔，却一直在动。
-
-{{figure:courbet-attributes-music-1863}}
 
 **《音乐的属性》，1863。** 62.6 × 116 厘米，克利夫兰艺术博物馆。小提琴、乐谱、笛子和琴弓堆在深色台面上；背景是一块暗红布。乐器没有声音，但它们的位置在说话。
 
@@ -215,8 +207,6 @@ The third is **statement**. He liked inscriptions, signatures and manifestos, an
 
 **A Burial at Ornans, 1849–50.** 315 by 668 centimetres, Musée d'Orsay.
 
-{{figure:courbet-burial-ornans-1850}}
-
 More than forty life-size figures form a horizontal band: priest, pallbearers, women, a dog, the cliff behind. Sky is reduced to a narrow strip; no one is the protagonist and no one performs grief.
 
 The painting moved a real funeral into history-painting scale and refused to give it a hero. Critics called it ugly and vulgar; others said it buried Romanticism.
@@ -229,11 +219,7 @@ It is a self-explanation: the painter is not outside society but between two gro
 
 **The Cliff at Étretat, after 1872.** 54.5 by 65.5 centimetres, Cleveland Museum of Art.
 
-{{figure:courbet-cliff-etretat-1872}}
-
 A white cliff reaches into the sea from the right, water deep green and grey-blue; a few horizontal strokes mark the grass on top, and sky fills most of the picture. Courbet piles the chalk with a knife so the stone has weight; the sea is only a few strokes and keeps moving.
-
-{{figure:courbet-attributes-music-1863}}
 
 **Attributes of Music, 1863.** 62.6 by 116 centimetres, Cleveland Museum of Art. A violin, sheet music, a flute and a bow lie piled on a dark surface; behind them a dark red cloth. The instruments make no sound, but their positions speak.
 

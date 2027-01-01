@@ -38,8 +38,6 @@ sources:
 today_ref: gilding
 ---
 
-
-
 ## 中文
 
 ## 一、来源与性状
@@ -100,11 +98,7 @@ Though clear and glossy at first, mastic yellows, dulls and cracks under ultravi
 
 Mastic and dammar are both soft resins, but mastic comes from the Mediterranean, is slightly darker with a sweet scent and traditionally served varnish and gilding, while dammar comes from Southeast Asia, is paler and more abundant and dominates oil glazing and varnishing. Frankincense belongs more to gilding size and incense. Beeswax plasticises mastic and stand oil adjusts gloss. See Dammar, Frankincense, Beeswax, Gilding and Indirect Oil Painting.
 
-## Terms and Misunderstandings
-
 Mastic is not frankincense: frankincense comes from Boswellia, mastic from Pistacia, with different chemistry and smell; Chinese names that both include 'frankincense' should be checked against Latin name and origin. Mastic resin is not the same as chewing gum or food mastic, although food-grade mastic flavours gum; artist grade may contain impurities and solvent residues and must not be eaten. Thicker varnish is not brighter: heavy coats become tacky, wrinkle and yellow faster, so thin layers are traditional. Nor is mastic permanently insoluble; ageing lowers solubility comparatively, and excessive light and heat deepen colour and brittleness. English mastic names both resin and tree and must be read in context.
-
-## Role in Conservation and Analysis
 
 Mastic yellows like dammar, but its smell and marker compounds differ. Museums look for triterpene and monoterpene signatures by gas chromatography and map varnish with ultraviolet fluorescence. If old mastic has mingled with a painter's original glaze, removal demands caution; conservators often retain it, clean only surface dirt and later assess local thinning. For living painters mastic remains a choice for classic varnishes and gilding, provided pale refined tears, subdued light and good ventilation are used.
 

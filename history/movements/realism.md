@@ -170,8 +170,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1855 年，巴黎世界博览会开幕。库尔贝送去的画被评审拒了，他在博览会旁边租了一块地，搭起一间木棚，门口挂上牌子：现实主义馆。里面挂着他自己的四十多张画，其中一张叫《画室》，副题很长——“一个概括我七年艺术与道德生活的真实寓言”。
@@ -185,8 +183,6 @@ updated: 2026-11-28
 第一种是“画得像”。这不叫现实主义，叫写实能力；学院派的素描比谁都写实。第二种是“画日常生活”。也不够，十七世纪的荷兰画早就在画厨房和酒馆。第三种是库尔贝用的意思：把当下的人与事，按历史画的尺寸和严肃程度画出来，并且拒绝用神话、宗教或道德故事给它加一层外衣。
 
 第三种才是运动。它要求两件事同时成立：题材是当代的、普通的；处理是认真的、大幅的。把农民画成小画，是风俗画；把农民画成三米高，是挑衅。
-
-{{figure:courbet-burial-ornans-1850}}
 
 《奥尔南的葬礼》就是这种挑衅。315 × 668 厘米，是一张历史画的尺寸。四十多个真人大小的人物排成一条横带，神父、抬棺人、妇女、狗、远处的崖壁，全在同一水平线上。天空只占上部一小条，像被谁压扁了。
 
@@ -208,15 +204,11 @@ updated: 2026-11-28
 
 第二件是《三等车厢》。65.4 × 90.2 厘米，不大。前景左边一个年轻母亲在哺乳，中间一个提着篮子的老妇人，右边一个打盹的男孩；后排挤着戴高帽的男人和其他乘客。杜米埃是漫画家，一辈子画报纸插图，油画大多不展出。这张画的力量来自姿势：哺乳的手臂、提篮的手、垂下的头。他把穷人画成一片安静的山。
 
-{{figure:daumier-third-class-carriage-1864}}
-
 第三件是《奥林匹亚》。130 × 190 厘米，1863 年画成，1865 年进沙龙。女人躺在床上直视观众，黑人女仆捧着花，黑猫立在床尾。提香《乌尔比诺的维纳斯》里的女神被换成一个巴黎女人，她不回避目光，也不提供神话。
 
 {{figure:manet-olympia-1863}}
 
 当时的人骂它“下流”“不成体统”。真正冒犯的地方不是裸体，是目光：她看观众，像在看一个走进房间的人。学院的裸体可以看，但不能回看。
-
-{{figure:manet-dejeuner-sur-herbe-1863}}
 
 《草地上的午餐》把同样的问题放在户外。两个穿衣男人和一个裸女坐在林间，另一名女子在水里弯腰。裸体的处理是平光的，没有阴影，也没有羞耻；人物像剪纸一样贴在风景上。1863 年它在落选者沙龙展出，成为那次展览最出名的丑闻。
 
@@ -227,8 +219,6 @@ updated: 2026-11-28
 理解现实主义，必须理解沙龙。每年一次，评审决定谁能挂上墙、挂在高处还是低处；入选、获奖、国家收购，一环扣一环。画家不只是和画布搏斗，还要和评审团、收藏家、报纸评论搏斗。
 
 1863 年是转折点。那年沙龙拒了太多作品，画家抗议，皇帝拿破仑三世下令办一个“落选者沙龙”，把被拒的画集中展出。本来是想平息不满，结果落选者沙龙成了新闻，马奈的《草地上的午餐》就在那里出了名。拒绝本身变成了事件。
-
-{{figure:manet-bar-folies-bergere-1882}}
 
 马奈晚年的《女神游乐厅的吧台》把这种制度经验画进了画面。女招待站在吧台后，面前摆满酒瓶；她身后的镜子里，人群和她的背影对不上，空间被故意弄错。她站在热闹的中心，却像一个人也不认识。现实主义到这里，已经从“画什么”转向“怎么看”。
 
@@ -264,8 +254,6 @@ The first is "painted convincingly". That is not Realism but representational sk
 
 The third meaning is the movement. It demands two things at once: a contemporary, ordinary subject, and a serious, large treatment. Peasants in a small panel are genre painting; peasants three metres wide are provocation.
 
-{{figure:courbet-burial-ornans-1850}}
-
 A Burial at Ornans is that provocation. At 315 by 668 centimetres it is nearly as long as a coronation canvas. More than forty life-size figures form a horizontal band: priest, pallbearers, women, a dog, the cliff behind. Sky is reduced to a narrow strip at the top, as if pressed down.
 
 No one is the protagonist. The deceased never appears; the coffin shows only at the left edge. No one performs grief for us, and several figures look away. Courbet moved a real provincial funeral into history-painting scale and refused to give it a hero. Critics called it ugly and vulgar; others said it buried Romanticism.
@@ -286,15 +274,11 @@ The first is A Burial at Ornans. Do not look for a story; count the people. Pall
 
 The second is The Third-Class Carriage, 65.4 by 90.2 centimetres. In the foreground a young mother nurses her baby at the left, an old woman with a basket sits at the centre, a boy dozes at the right; behind them a crowd of passengers, including a man in a top hat. Daumier was a caricaturist who spent his life drawing for newspapers and rarely exhibited his paintings. The force comes from posture: the nursing arm, the hand on the basket, the lowered head. He paints the poor as a quiet hillside.
 
-{{figure:daumier-third-class-carriage-1864}}
-
 The third is Olympia, 130 by 190 centimetres, painted in 1863 and shown at the Salon in 1865. A woman lies on a bed and looks straight at us; a Black servant holds flowers; a black cat stands at the foot. Titian's Venus has become a Parisian woman who neither looks away nor offers a myth.
 
 {{figure:manet-olympia-1863}}
 
 Contemporaries called it indecent and outrageous. What offended was not the nude but the gaze: she looks at us as if we had just walked into the room. An academic nude may be looked at, but it must not look back.
-
-{{figure:manet-dejeuner-sur-herbe-1863}}
 
 Le Déjeuner sur l'herbe puts the same question outdoors. Two clothed men and a nude woman sit in a wood while another woman bends in the water. The nude is lit flatly, without shadow or shame; the figures sit on the landscape like cut-outs. Shown at the Salon des Refusés in 1863, it became the exhibition's most famous scandal.
 
@@ -305,8 +289,6 @@ Le Déjeuner sur l'herbe puts the same question outdoors. Two clothed men and a 
 You cannot understand Realism without the Salon. Once a year a jury decided who hung, and how high; acceptance, awards and state purchase formed a chain. Painters fought the canvas, but also the jury, the collectors and the press.
 
 1863 was the turning point. The jury rejected so many works that the painters protested and Napoleon III ordered a Salon des Refusés to show the rejected entries. The gesture was meant to calm things down; instead the exhibition became news, and Manet's Déjeuner made its reputation there. Refusal itself became an event.
-
-{{figure:manet-bar-folies-bergere-1882}}
 
 Manet's late Bar at the Folies-Bergère paints that institutional experience into the picture. A barmaid stands behind a counter crowded with bottles; in the mirror behind her the crowd and her own back fail to line up, and the space is deliberately wrong. She stands at the centre of the crowd and knows no one. Realism has shifted from what is painted to how seeing works.
 

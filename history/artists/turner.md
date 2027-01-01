@@ -119,8 +119,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 透纳画过一场大火、一场暴风雪、一艘被拖去拆解的军舰、一列从雨里冲出来的火车。他关心的不是这些东西本身，而是它们周围的空气：烟、雾、蒸汽、光。
@@ -158,8 +156,6 @@ updated: 2026-11-28
 **《被拖去解体的无畏号》，1839。** 91 × 122 厘米，伦敦国家美术馆。
 
 老战舰“无畏号”在特拉法加海战中立过功，现在被一艘小汽船拖向拆船厂。帆收着，桅杆空着，像一棵枯树；汽船的烟像一条黑线。右边水面被落日烧成橙黄，左边是冷蓝的暮色。
-
-{{figure:turner-fighting-temeraire-1839}}
 
 这张画常被读成“旧时代被新时代拖走”。但透纳没有画成讽刺：老船的桅杆、缆绳、船身都画得很轻，像雾里的记忆；汽船很小，却很实在。两个时代在同一片水上擦肩而过，谁也不比谁高贵。
 
@@ -234,8 +230,6 @@ His other tool was **scale**. He liked large canvases and low or high viewpoints
 **The Fighting Temeraire, 1839.** 91 by 122 centimetres, The National Gallery, London.
 
 The old warship, a veteran of Trafalgar, is towed to the breaker's yard by a small steamboat. Sails furled, masts bare like dead trees; the steamboat's smoke a black line. Sunset burns the water orange at the right, cold blue dusk at the left.
-
-{{figure:turner-fighting-temeraire-1839}}
 
 The painting is often read as the old era dragged away by the new. Turner does not make it a satire: the old ship is painted lightly, rigging and hull fading like a memory, while the steamboat is small but solid. Two eras pass on the same water, and neither is nobler.
 

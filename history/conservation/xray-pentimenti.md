@@ -48,8 +48,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 X 射线成像的原理并不复杂：不同原子序数的元素对 X 射线的吸收不同，铅、汞、铜等重金属所在区域会留下更明显的影像。画家使用的铅白、朱红、孔雀石、铜绿以及含钴、铬的颜料，恰恰含有这些重元素，因此一幅画在 X 射线底片上会显示出与可见光完全不同的结构。20 世纪 20 年代起，欧美博物馆开始把工业探伤设备借到画作检测上，30 年代已经出现成规模的博物馆实践。
@@ -66,15 +64,7 @@ X 射线成像的原理并不复杂：不同原子序数的元素对 X 射线的
 
 在伦理与制度层面，X 射线与“画中画”：看见底层与改稿把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 更广泛地看，X 射线与“画中画”：看见底层与改稿涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
 
 ## English
 
@@ -87,5 +77,3 @@ The technique has limits. A radiograph maps density and thickness, not colour; a
 X-radiography also raises ethical questions: does the public have a right to the hidden version? How should museums display a painting beneath a painting? Modern archives increasingly publish radiographs as research material while warning that the final visible state is only one moment in a work's life. For painting history, X-rays turned brushwork, revisions and material structure into legible documents.
 
 The history of conservation and technical study keeps redefining what counts as the original work. X-Rays and Pictures Beneath Pictures: Seeing Underdrawing and Pentimenti shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
-
-Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

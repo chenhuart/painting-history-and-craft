@@ -49,8 +49,6 @@ sources:
 today_ref: simultaneous-contrast
 ---
 
-
-
 ## 中文
 
 ## 一、谁是谢弗勒尔

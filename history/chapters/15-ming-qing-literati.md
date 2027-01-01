@@ -226,8 +226,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1467 年，苏州。沈周画了一张很大的画，送给老师陈宽，祝他七十岁。画的是庐山：主峰几乎顶到纸的上缘，瀑布从左边落下，山脚的小路上站着两个极小的人；右上方写着“庐山高”三个大字，后面是一首长诗。沈周未必去过庐山。他要送的不是一张写生，而是一句把老师和山放在一起的话。
@@ -323,8 +321,6 @@ updated: 2026-11-28
 1759 年，郑燮贴出一张润格：大幅六两，中幅四两，小幅二两，扇子斗方五钱；他还在后面加了一句，大意是“送礼物不如送银子”。这张价目表说明，到了 18 世纪，画已经可以按尺寸标价。文人画的“雅”和市场的“价”不是敌人；它们常常住在同一张纸上。
 
 ### 宫廷的西法
-
-{{figure:castiglione-hundred-horses-1728}}
 
 郎世宁是意大利耶稣会士，1715 年到中国，后来在清宫画院供职。《百骏图》是 1728 年的绢本长卷，全卷 776.2 厘米；这一局部里，草场上散着马群，左侧一株老松，远处湖水与山峦。马的皮毛有明暗，地面有透视，但树石仍用中国画的笔法。
 
@@ -462,8 +458,6 @@ In 1759 Zheng Xie posted a price list: large scrolls six taels, medium four, sma
 
 ### The court and the Western method
 
-{{figure:castiglione-hundred-horses-1728}}
-
 Giuseppe Castiglione was an Italian Jesuit who arrived in China in 1715 and later served in the Qing court painting academy. One Hundred Horses is a 1728 handscroll on silk, 776.2 cm long; in this detail, horses scatter across a meadow, an old pine at the left, a lake and mountains beyond. The horses' coats are modelled in light and shade, the ground recedes in perspective, but trees and rocks still use Chinese brushwork.
 
 The court is the other extreme: a patron, a scale, foreign technique. Literati painters said "amateur"; court painters said "service." Literati wrote poems on paper; court painters painted horses on silk. The two systems ran in parallel, looked down on each other, and borrowed from each other. Castiglione's horses are the product of that borrowing.
@@ -493,8 +487,6 @@ Several answers to "what is a painting":
 - Manual: a painting is something that can be taught.
 - Market: a painting has a price.
 - Court: a painting is a display of power and technique.
-
-Three common mistakes are worth clearing up.
 
 One: literati painting is not "careless of technique." It demands another technique: calligraphic brushwork, control of wet and dry, familiarity with earlier formulas. "Amateur" means not working for pay, not untrained.
 

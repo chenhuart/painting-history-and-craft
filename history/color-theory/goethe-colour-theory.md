@@ -49,8 +49,6 @@ sources:
 today_ref: color
 ---
 
-
-
 ## 中文
 
 ## 一、歌德的色彩计划

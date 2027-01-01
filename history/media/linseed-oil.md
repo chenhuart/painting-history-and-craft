@@ -38,8 +38,6 @@ sources:
 today_ref: linseed-oil
 ---
 
-
-
 ## 中文
 
 ## 一、来源与炼制
@@ -98,15 +96,11 @@ Under light, oxygen and moisture, linseed films hydrolyse, oxidise and crosslink
 
 Compared with walnut oil, linseed dries faster and forms a tougher film but yellows more; compared with poppy oil it suits grounds and body painting, whereas poppy is paler and slower for light glazes. With stand oil and alkyd it belongs to oil systems; acrylic follows emulsion film formation rather than oxidation. See Heat-bodied Oil, Walnut Oil, Poppy Oil, Palette Knife and Indirect Oil Painting.
 
-## Terms and Misunderstandings
-
 A common error is judging oil by yellowness alone: refined oil starts pale, and some yellowing comes from natural impurities and oxidation, though severe yellowing harms pale passages, which is why makers bleach, wash and deacidify. Oil paint does not dry by evaporation; film hardening is oxidative crosslinking, while solvent only adjusts viscosity and, once gone, oxidation must proceed. More drier is not better, since excess metal drier skins the surface while leaving the interior soft and brittle. Nor is artist linseed oil the same as supermarket flaxseed oil, which has additives and a low smoke point. Raw, refined, stand and polymerised oils differ in pre-polymerisation, viscosity, drying and yellowing.
 
 ## Studio Experience and Quality
 
 Painters judge linseed oil by colour, smell, viscosity and drying: refined cold-pressed oil is pale and mild and skins in days, while poor oil is dark, rancid, uneven and wrinkly. A simple light test spreads oil on glass by a window for weeks to see yellowing. Too much raw oil in a lean underlayer stays tacky, allowing upper paint to slip, which is why traditional media use stand oil with a little spirit. Safety matters too: rags or paper soaked with oil can self-heat and ignite through oxidation, so waste must be wetted, sealed and discarded. These small disciplines embody centuries of oil-painting practice and remind us to read old treatises alongside climate and workshop routine.
-
-## Role in Conservation and Analysis
 
 In painting conservation linseed oil is both original binder and evidence for ageing and cleaning choices. Fatty-acid analysis separates linseed, walnut and poppy oils and reveals oxidation and hydrolysis; abundant dicarboxylic acids and degraded glycerides indicate advanced ageing. Conservators avoid re-saturating pictures with vegetable oil, preferring stable reversible synthetic resins, and test solvents before surface cleaning. Old varnishes containing linseed oil also yellow and must be distinguished from original paint before removal is considered. Labels should state source oil and whether metal driers are present, so painters can judge yellowing, drying and conservation risk.
 

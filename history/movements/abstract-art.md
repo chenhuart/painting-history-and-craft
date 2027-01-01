@@ -139,8 +139,6 @@ review_status: ai_pre_review
 updated: 2026-11-29
 ---
 
-
-
 ## 中文
 
 1910 年前后，几个画家几乎同时做了一个决定：不再画任何可以认出来的东西。
@@ -158,8 +156,6 @@ updated: 2026-11-29
 示意图把四条路并排：德劳内的颜色、康定斯基的声音、马列维奇的零、蒙德里安的网格。它们都离开了“画所见”，但方向完全不同。
 
 ### 从颜色开始：德劳内与康定斯基
-
-{{figure:delaunay-eiffel-tower-1911}}
 
 德劳内《埃菲尔铁塔》1911 年，202.6 × 138.4 厘米。铁塔被画成半透明的骨架，窗格、拱与色块在塔身周围交叠；红、蓝、绿同时发光。
 
@@ -182,7 +178,6 @@ updated: 2026-11-29
 马列维奇把它挂在“0.10”展览的墙角，像挂一张圣像。他把这叫作“非具象”：把世界减到零，再从零开始。黑方块之后，他画红方块、白方块、白底上的白方块，一路减到几乎看不见。
 
 ### 从网格开始：蒙德里安
-
 
 《红、蓝、黄构成 II》1930 年，46 × 46 厘米。一大块红占住右上，白、蓝、黄的小矩形排在左侧和下方；黑线把色块隔开，线宽略有变化。
 
@@ -232,8 +227,6 @@ The diagram sets four routes side by side: Delaunay's colour, Kandinsky's sound,
 
 ### Starting from colour: Delaunay and Kandinsky
 
-{{figure:delaunay-eiffel-tower-1911}}
-
 Delaunay's Eiffel Tower, 1911, 202.6 by 138.4 centimetres. The tower becomes a semi-transparent skeleton, window grids, arches and colour patches overlapping; red, blue and green glow at once.
 
 The object is still there, but dissolving. Delaunay is interested in simultaneity: can light from different times and angles appear in one picture at the same time?
@@ -255,7 +248,6 @@ Black Square, 1915, 79.5 by 79.5 centimetres. A black square on white, edges not
 Malevich hung it in the corner of the 0.10 exhibition in 1915, the place of an icon. He called it non-objective: reduce the world to zero and start again. After the black square came red squares, white squares, white on white, until almost nothing remained.
 
 ### Starting from the grid: Mondrian
-
 
 Composition II in Red, Blue, and Yellow, 1930, 46 by 46 centimetres. A large red rectangle holds the upper right; white, blue and yellow rectangles sit left and below, separated by black lines of varying weight.
 

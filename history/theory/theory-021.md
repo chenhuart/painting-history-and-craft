@@ -38,6 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -70,8 +72,28 @@ sources:
 
 ## English
 
-The circulation of treatises often matters more than their original text. Manuscripts, woodblock editions, commentaries and translations gave the same passages new uses: workshop maxims, marks of literati status, academy curricula. Concepts change meaning as they are copied and misread, so editions and annotations are essential.
+Kandinsky's "On the Spirit of Art" is an important Russian-German painting theory document in 1911. The main content is: the spirituality of abstract art and the theory of color and sound. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
 
-There is always a gap between theory and practice. Painters face pigments, supports, light, patrons and audiences far more complex than principles; major works often depart from rules. Set treatises against works to see how theory is selected, ignored or reinterpreted rather than treating it as a manual.
+To understand Kandinsky's "On the Spirit of Art", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The spirituality of abstract art and the theory of color and sound, this proposition not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
 
-Cross-cultural comparison clarifies what is distinctive. Chinese texts emphasise brush, spirit and lineage; European texts discuss perspective, proportion, virtue and subject hierarchy; Indian and Islamic traditions define colour, imagination and calligraphy differently. Comparison is not ranking but understanding how traditions define painting and its evaluators.
+What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+
+Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+
+Kandinsky's "On the Spirit of Art" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+
+For today's readers, Kandinsky's "On the Spirit of Art" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and inherited. Putting Kandinsky's "On the Spirit of Art" together with specific works, studio materials and systems, we can see how concepts are embodied in brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+
+The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Kandinsky's "On the Spirit of Art" have been transcribed and misread many times before they became familiar terms today. Therefore, you must pay attention to the edition and annotations when reading.
+
+There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Kandinsky's "On the Spirit of Art" with contemporary works shows how theories were selected, bypassed or reinterpreted, which is closer to historical reality than treating painting theory as an instruction manual.
+
+Cross-cultural comparisons can make the uniqueness of Kandinsky's "On the Spirit in Art" clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
+
+Kandinsky's On the Spirit of Art is thus both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
+
+It should also be noted that Kandinsky's "On the Spirit of Art" was often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
+
+This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
+
+In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.

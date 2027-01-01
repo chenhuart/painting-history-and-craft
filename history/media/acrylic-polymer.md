@@ -39,8 +39,6 @@ sources:
 today_ref: acrylic
 ---
 
-
-
 ## 中文
 
 ## 一、化学与种类
@@ -92,8 +90,6 @@ Acrylic films are generally light-stable and yellow little, yet ultraviolet, hea
 ## Comparison and Links
 
 Against oil, acrylic thins with water, dries fast, has no turpentine smell and is irreversible; oil uses drying oil, dries slowly, reworks and yellowing over time. Against egg tempera both dry fast, but acrylic stays flexible and its modern film is more water-resistant. Against alkyd, alkyd is oil-based, solvent-thinned and slower. With casein it shares water binding, but casein has limited water resistance while coalesced acrylic does not redissolve. See Alkyd, Casein, Acrylic Ground, Acrylic Painting and Synthetic Resins in Conservation.
-
-## Terms and Misunderstandings
 
 Acrylic is not simply 'plastic paint': it is an emulsion system with pigment and additives, and brands and grades differ greatly in pigment load, lightfastness and modifiers. Dry acrylic is not absolutely waterproof; soaking, high humidity and freezing still damage it, so it should not sit on damp walls or unprotected outdoors. Nor is acrylic automatically non-toxic: artist grades may contain cadmium, cobalt or chromium pigments, and the emulsion can irritate skin. Fast-drying does not mean instant: thick paint, cold and humidity slow it, and a skin may form over a soft interior that should not be varnished or wrapped too soon. Finally, conservation acrylic resins are not the same as artist emulsion colours.
 

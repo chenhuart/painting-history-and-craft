@@ -194,8 +194,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1874 年 4 月 15 日，巴黎卡普辛大道 35 号，纳达尔照相馆的旧工作室。门口没有评审，墙上挂着一百六十五件作品，署名的有三十个人。他们注册了一家公司，名字很长：匿名艺术家、画家、雕塑家、版画家合作社。“匿名”在这里不是“无名”，是“股份”——Société anonyme，一家股份公司。每人入股，凑出场地、目录和广告的钱。
@@ -224,8 +222,6 @@ updated: 2026-11-28
 
 什么叫完成？学院的答案是：看不见笔触，表面光滑，素描准确，故事完整。莫奈的答案是：光的关系成立，画面就可以结束。两种答案背后是两种合同：一种是给评审和国家的，一种是给市场和观众的。
 
-{{figure:monet-red-kerchief-1870}}
-
 《红围巾》画的是另一扇门。1871 年后，莫奈住在巴黎郊外的阿让特伊；画中人是他的妻子卡米耶，一个下雪天，她站在落地玻璃门外。室内是暗的，门框、地板、窗帘都是灰褐和蓝灰；她身上那件红斗篷是整张画里唯一饱和的颜色。
 
 她的脸只有几笔：额头、鼻梁、脸颊，色块没有完全接上。你认得出她，但看不清她。红颜色把视线拉到玻璃外面，玻璃又把视线挡回来；中间的竖框正好切过她的身体。她站在门里还是门外？画面不回答。
@@ -240,8 +236,6 @@ updated: 2026-11-28
 
 ### 纱帐是一层颜料
 
-{{figure:morisot-the-cradle-1872}}
-
 莫里索的《摇篮》只有 56 × 46 厘米。画的是她的姐姐埃德玛，坐在摇篮边，看着睡着的女儿布兰奇。
 
 埃德玛穿深蓝黑色的衣服，白领子，脖子上一条黑丝带；左手肘撑在摇篮边上，手托着下巴；她的脸是侧影，眼睛向下。摇篮上罩着一层白纱，纱顶系着一条粉红丝带；纱下面是婴儿的脸，闭着眼，戴着一顶带蓝丝带的小帽子。背景左边是浅蓝灰的墙，右边是深褐色的暗部；白纱正好压在明暗交界上。
@@ -253,8 +247,6 @@ updated: 2026-11-28
 莫里索的观看是克制的：母亲不看我们，孩子也不看我们；我们站在纱帐外面，像一个不该说话的人。印象派常被说成“光的绘画”，这张画提醒我们，光也可以是一层布，把人和人隔开。
 
 ### 画框切掉的那一半
-
-{{figure:degas-dance-class-1874}}
 
 德加的《舞蹈课》在上一章已经出现过。这一章再看它，看的不是舞者，是画框。
 
@@ -272,8 +264,6 @@ updated: 2026-11-28
 
 ### 树影是筛子
 
-{{figure:renoir-bal-moulin-galette-1876}}
-
 雷诺阿的《煎饼磨坊的舞会》有 131 × 175 厘米，比许多历史画还大。画的是蒙马特高地上一家露天舞厅的星期天下午。
 
 前景是一张长椅：一个穿蓝白条纹裙的年轻女人坐着，手托着脸，看向我们；她旁边一个穿深色西装的男人背对我们，身体向她倾；长椅后面还有一个穿深色衣服的女人，胸前别着一朵红花。右边一张桌子，两个男人坐着，一个戴草帽，一个戴高礼帽，桌上有酒瓶和玻璃杯。左边一对舞者在阳光里转圈：女人穿浅粉白的裙子，系蓝丝带，男人戴高礼帽。再往后，是一大片人头、帽子、树荫和灯。
@@ -285,8 +275,6 @@ updated: 2026-11-28
 画看起来快乐，但不简单。人群很密，脸却常常看不清；有人在跳舞，有人在发呆，有人独自坐着。雷诺阿把现代城市画成一场持续的光的雨，每个人都在雨里，但每个人都在自己的动作里。
 
 ### 同一扇窗，十四次
-
-{{figure:pissarro-boulevard-montmartre-night-1897}}
 
 1897 年 2 月，毕沙罗快七十岁了。他住进巴黎德鲁奥街的俄罗斯大饭店，房间在转角，窗户正对蒙马特大道。他在同一个窗口画了十四张画：晴天、雨天、雾天、雪天，早晨、下午、日落、夜晚。
 
@@ -400,8 +388,6 @@ The painting was not the most radical thing in the 1874 exhibition. Leroy picked
 
 What does finished mean? The Academy's answer: no visible brushwork, a smooth surface, correct drawing, a complete story. Monet's answer: when the relations of light hold, the picture can stop. Behind the two answers are two contracts: one with the jury and the state, one with the market and the viewer.
 
-{{figure:monet-red-kerchief-1870}}
-
 The Red Kerchief is another door. After 1871 Monet lived at Argenteuil, outside Paris; the woman is his wife Camille, standing outside the French doors on a snowy day. The interior is dark — door frame, floor and curtains in grey-brown and blue-grey; her red cape is the only saturated colour in the picture.
 
 Her face is a few strokes: forehead, nose, cheek, the patches not quite joined. You recognise her but cannot see her clearly. The red pulls the eye through the glass; the glass pushes it back; the central mullion cuts across her body. Is she inside or outside? The painting does not answer.
@@ -416,8 +402,6 @@ The diagram separates the effect: the same grey square looks cooler on orange an
 
 ### The veil is a layer of paint
 
-{{figure:morisot-the-cradle-1872}}
-
 Morisot's The Cradle is only 56 × 46 cm. It shows her sister Edma sitting by the cradle, watching her sleeping daughter Blanche.
 
 Edma wears a dark blue-black dress with a white collar and a black ribbon at the neck; her left elbow rests on the cradle and her hand supports her chin; her face is a profile, eyes down. A white net veil covers the cradle, tied with a pink ribbon at the top; under the net is the baby's face, eyes closed, a small cap with a blue ribbon. The background is pale blue-grey at the left and dark brown at the right; the white veil sits exactly on the boundary.
@@ -429,8 +413,6 @@ The picture was in the 1874 exhibition. Morisot was the only woman among the thi
 Morisot's looking is restrained: the mother does not look at us, the child does not look at us; we stand outside the veil like someone who should not speak. Impressionism is often called the painting of light; this picture reminds us that light can also be a piece of cloth separating people.
 
 ### What the frame cuts
-
-{{figure:degas-dance-class-1874}}
 
 Degas's The Dance Class appeared in the previous chapter. Here we look at it again, not for the dancers but for the frame.
 
@@ -448,8 +430,6 @@ The diagram sets the two compositions side by side: the Academy centres a comple
 
 ### The leaves are a sieve
 
-{{figure:renoir-bal-moulin-galette-1876}}
-
 Renoir's Bal du moulin de la Galette is 131 × 175 cm, larger than many history paintings. It shows a Sunday afternoon at an open-air dance hall on the hill of Montmartre.
 
 In the foreground is a bench: a young woman in a blue-and-white striped dress sits with her cheek on her hand, looking at us; beside her a man in a dark suit turns his back to us and leans toward her; behind the bench another woman in dark clothes wears a red flower at her breast. At the right a table with two men, one in a straw hat, one in a top hat, bottles and glasses between them. At the left a couple dance in the sunlight: a woman in a pale pink-white dress with blue ribbons, a man in a top hat. Behind them, a sea of heads, hats, leaves and lamps.
@@ -461,8 +441,6 @@ The painting was shown at the third impressionist exhibition in 1877. Gustave Ca
 The picture looks happy, but it is not simple. The crowd is dense and the faces are often unreadable; some people dance, some stare, some sit alone. Renoir paints the modern city as a continuous rain of light: everyone is in it, and everyone is inside their own movement.
 
 ### One window, fourteen times
-
-{{figure:pissarro-boulevard-montmartre-night-1897}}
 
 In February 1897 Pissarro was nearly seventy. He took a room at the Grand Hôtel de Russie on rue Drouot, on the corner, with windows facing the Boulevard Montmartre. He painted fourteen views from the same window: sun, rain, fog and snow; morning, afternoon, sunset and night.
 
@@ -520,8 +498,6 @@ Put the works in this chapter together and impressionism is not a brushstroke bu
 - Impressionist: finish = the relations of light hold; visible touch; cooperative, dealer, print.
 - Post-impressionist (next chapter): finish = the picture's own structure; touch becomes grammar; the object can leave.
 - Shared ground: all compete in the same market; all ask where a picture ends.
-
-Three common mistakes are worth clearing up.
 
 One: impressionism is not 'painting by feeling'. They looked hard: they painted the same motif again and again, studied warm-cool contrast and read books on optics; Monet's haystacks and cathedral, Pissarro's fourteen boulevards, were long labour. Feeling was the starting point, not an excuse.
 

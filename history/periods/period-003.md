@@ -119,44 +119,36 @@ works:
 - ajanta-caves-view
 hero_caption_zh: 阿旃陀第一窟莲花手菩萨壁画，约 5 世纪。
 hero_caption_en: Bodhisattva Padmapani, Ajanta Cave 1, c. 5th century CE.
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
-
-
 ## 中文
-
-“早期中世纪与拜占庭”是400—1000的历史时期页，概括这一阶段的绘画变化：手抄本、圣像与金底镶嵌。时期页的作用是把章节、流派、艺术家、年表与作品放在同一条时间轴线上，让读者快速把握材料的更新、制度的转型与图像的长期趋势。
 
 这一时期首先可以看到基底与媒介的变化。从岩壁、木板、绢纸到画布与合成材料，从矿物色、植物色到合成颜料，技术条件不断扩展。材料不会自动产生风格，但它为新的尺寸、光泽、透明度和笔触提供可能，也带来新的老化与保存问题。
 
 社会层面，宗教机构、宫廷、城市行会、学院、画商与博物馆先后成为绘画的主要赞助或展示空间。画家的身份也随之改变：从服务礼拜与宫廷的工匠，到以签名、展览和市场为生的自由职业者，再到全球化的当代艺术家。
 
-图像语言上，早期中世纪与拜占庭呈现出空间、人体、色彩与叙事方式的反复调整。象征平面、透视深度、明暗戏剧、色彩自律与平面抽象并非简单替代，而是彼此叠加、冲突与再利用。手抄本、圣像与金底镶嵌，正是这些调整在这一时期留下的概括性线索。
-
-跨地域看，早期中世纪与拜占庭并不是孤立发展。贸易、战争、传教与人口流动把颜料、版画、画法与图像母题传播到不同大陆，地方传统在吸收外来因素时发生创造性变形。把这一时期与同时期其他地区并置，可以避免把某一条欧洲线索当作世界绘画的全部。
-
-时期划分本身也是历史解释。不同学者对起止年代、关键转折与代表性地区的选择，会改变我们看到的图景。使用本页时，应把早期中世纪与拜占庭当作可比较的时间窗口，结合具体作品、艺术家与地方制度检验概括，并留意被主线叙事忽略的群体与地区。
-
-在时间划分之外，早期中世纪与拜占庭还需要与地理比较结合。同一时期，欧洲、亚洲、非洲与美洲的绘画可能处在完全不同的政治与宗教条件下；贸易、传教、殖民与战争又把它们连接起来。把早期中世纪与拜占庭放回全球地图，能看见风格传播的不对称，也能理解为什么某些地区被写入“主线”，另一些却被当成异域风格。
-
-时期页的核心是帮助读者建立坐标，而不是穷尽史实。早期中世纪与拜占庭所标示的年代中，材料、制度、图像与观众都在变化；有的变化缓慢延续数百年，有的在战争或革命中突然加速。阅读时应把时期当成一组可比较的问题：画家为谁作画，在什么空间中被观看，使用什么材料，又如何被后世评价。
-
-不同国家的艺术史教材对早期中世纪与拜占庭的起止与命名并不一致。有人以风格转折划分，有人以政治事件划分，也有人以材料或技术划分。认识到分期的主观性，并不是否定历史变化，而是提醒我们：任何时期都是解释工具，应该与具体作品、艺术家和制度证据互相检验。
-
-因此，早期中世纪与拜占庭是一个便于比较的窗口，而非僵硬的历史实体。把它与具体作品、人物、材料和制度对照，读者既能把握长期趋势，也能注意被宏大叙事遮蔽的地方经验；这种在概括与细节之间往返的能力，正是学习绘画史最重要的训练。
-
-最后，阅读早期中世纪与拜占庭时可配合具体作品与人物传记，把宏观概括落到画面、材料与制度细节上；同时留意女性、原住民、殖民地与民间画师的经验，避免把复杂时代压缩成少数大师的线性进步史。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
-Periods must also be mapped globally. In the same era, Europe, Asia, Africa and the Americas faced different political and religious conditions, while trade, missions, colonialism and war connected them. Global mapping reveals unequal circulation and explains why some regions entered the main narrative and others were called exotic.
+"Early Middle Ages and Byzantium" is a page covering the historical period from 400 to 1000, summarizing the changes in painting during this period: manuscripts, icons and gold inlays. The function of the period page is to put chapters, genres, artists, chronology, and works on the same timeline, allowing readers to quickly grasp the updates of materials, institutional transformations, and long-term trends in images.
 
-A period page builds coordinates rather than exhaustive facts. Materials, institutions, images and audiences change at different speeds; some shifts are slow, others accelerate in war or revolution. Treat the period as comparable questions: for whom, where, with what materials and how evaluated later.
+During this period, we can first see changes in substrate and media. From rock walls, wooden boards, and silk paper to canvas and synthetic materials, from mineral colors, plant colors to synthetic pigments, technical conditions are constantly expanding. Materials do not automatically create styles, but they provide possibilities for new dimensions, gloss, transparency, and brushstrokes, as well as new issues of aging and preservation.
 
-Textbooks disagree on dates and names, dividing by style, politics, materials or technology. Recognising the constructed nature of periodisation does not deny change; it reminds readers to test any period against works, artists and institutions.
+At the social level, religious institutions, courts, urban guilds, academies, art dealers and museums have successively become the main sponsors or exhibition spaces for paintings. The identity of the painter also changed: from a craftsman who served the church and the court, to a freelancer who made a living from signatures, exhibitions and the market, to a global contemporary artist.
+
+In terms of image language, the early Middle Ages and Byzantium showed repeated adjustments of space, human bodies, colors and narrative methods. Symbolic planes, perspective depth, light and dark drama, color autonomy and flat abstraction are not simple replacements, but superpositions, conflicts and reuses of each other. Manuscripts, icons and gold inlays are the general clues left by these adjustments during this period.
+
+Looking across regions, the early Middle Ages and Byzantium did not develop in isolation. Trade, war, missionary work, and population movements spread paints, prints, painting techniques, and graphic motifs to different continents, and local traditions underwent creative transformations as they absorbed foreign factors. Juxtaposing this period with other regions of the same period avoids taking one European thread as the be-all and end-all of world painting.
+
+Periodization itself is also a historical explanation. Different scholars' choices of starting and ending years, key turning points, and representative regions will change the picture we see. When using this page, one should consider the early Middle Ages and Byzantium as comparable time windows, test generalizations against specific works, artists, and local institutions, and pay attention to groups and regions ignored by the main narrative.
+
+In addition to chronological division, the early Middle Ages and Byzantium also need to be combined with geographical comparison. During the same period, paintings in Europe, Asia, Africa and the Americas may have been under completely different political and religious conditions; trade, missionary work, colonization and war connected them. Putting the early Middle Ages and Byzantium back on the global map, we can see the asymmetry in the spread of styles, and we can also understand why some areas are written into the "main line" while others are regarded as exotic styles.
+
+The core of the period page is to help readers establish coordinates, not to exhaust historical facts. In the years marked by the early Middle Ages and Byzantium, materials, institutions, images, and audiences all changed; some changes occurred slowly over hundreds of years, and others accelerated suddenly during wars or revolutions. Periods should be read as a set of comparable issues: for whom the artist painted, in what space it was viewed, with what materials, and how it was evaluated by later generations.
+
+Art history textbooks in different countries have inconsistent names for the beginning, end, and naming of the Early Middle Ages and Byzantium. Some people divide them by stylistic changes, some by political events, and still others by materials or techniques. Recognizing the subjectivity of periodization is not to deny historical change, but to remind us that any period is an interpretive tool that should be tested against specific works, artists, and institutional evidence.
+
+The Early Middle Ages and Byzantium are therefore a convenient window for comparison rather than rigid historical entities. By comparing it with specific works, characters, materials and institutions, readers can not only grasp long-term trends, but also pay attention to local experiences obscured by grand narratives; this ability to go back and forth between generalizations and details is the most important training for learning the history of painting.
+
+Finally, when reading the early Middle Ages and Byzantium, you can use specific works and biographies to make macro-generalizations down to pictures, materials, and institutional details. At the same time, pay attention to the experiences of women, indigenous people, colonial and folk painters, and avoid compressing a complex era into a linear progress history of a few masters.

@@ -38,8 +38,6 @@ sources:
 today_ref: gilding
 ---
 
-
-
 ## 中文
 
 ## 一、来源与性状
@@ -100,11 +98,7 @@ Frankincense films are clear but brittle; light and oxygen darken them, dull the
 
 Frankincense and mastic both belong to Mediterranean and Near Eastern resins, but frankincense carries more volatile oil and gum, smells stronger and softens faster, whereas mastic dries harder and clearer and serves varnish more often. Against dammar, frankincense is yellower, costlier and supply-limited but richer in cultural meaning. Wax plasticises it, and unlike gum arabic it is not a water-soluble polysaccharide. See Mastic, Dammar, Beeswax, Gilding and Manuscript Illumination.
 
-## Terms and Misunderstandings
-
 Frankincense is not mastic, although Chinese names may both include the word for frankincense: Boswellia is Burseraceae, Pistacia is Anacardiaceae. It is not a single resin but a natural complex of volatile oil, resin acids and gum whose solubility varies by origin and grade. Frankincense and myrrh are paired but myrrh comes from Commiphora, is darker, bitter and chemically distinct. Nor is paler always better; Somali and Omani incense is judged by large pale tears and clear scent, while incense, medicinal and art grades have different standards. Historical Chinese names vary, so origin and use should be specified.
-
-## Role in Conservation and Analysis
 
 On gilded objects and manuscripts frankincense is often detected as part of the original gilding layer. Conservators assess whether the size still holds and whether it is frankincense or mastic before choosing consolidants. Gas chromatography looks for boswellic acids and triterpenes, and infrared spectroscopy for resin bands; old samples may mix frankincense with wax, oil or animal glue, so layer analysis and documentary evidence are needed. Because frankincense is also an incense, museums consider its volatile emissions and keep storage ventilated and microclimates stable.
 

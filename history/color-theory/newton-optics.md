@@ -50,8 +50,6 @@ sources:
 today_ref: color
 ---
 
-
-
 ## 中文
 
 ## 一、棱镜实验与光谱

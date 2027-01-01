@@ -38,9 +38,9 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -66,16 +66,26 @@ sources:
 
 最后，评价哈德逊河画派不能只看它是否“像”某种风格，还要看它如何在具体历史情境中运作：它服务谁、反对谁、通过什么渠道传播、又如何被市场与博物馆收编。把这些关系讲清楚，流派才会从抽象标签变成可检验的历史解释。
 
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
-Movement boundaries are blurrier than textbooks suggest. Painters labelled together may share an exhibition, dealer or anti-academic stance while differing in subjects and techniques; neighbours may use similar colour or touch. Define a movement by family resemblance and shared context rather than a hard line.
+The Hudson River School is a painting school or style that emerged in the United States in the 19th century. Its core characteristics are: landscape paintings of American wilderness and sublime landscapes. To understand a genre, one cannot just memorize its name and year, but also look at how it was named, by whom, in what exhibitions and debates it gained its boundaries, and its relationship with the genres before and after it.
 
-Movements belong to cities and networks. Their rise may depend on markets, revolution, empire or exile; artists, prints and touring exhibitions carry the style elsewhere, where it is adapted. Situating a movement in urban and transnational geography avoids writing it as placeless intellectual history.
+Naming and context are the first steps. The Hudson River School of Painting was often not first proposed by the painter himself, but was a label put on it by critics, exhibitions, art dealers or later art history to facilitate discussion. The urban, patronage, and market conditions of the United States in the 19th century gave this group of painters an identifiable consistency: a common training background, subject matter preferences, color or brushwork choices, and attitudes toward external rules.
 
-What remains is a repertoire of strategies: how to organise colour, face mass imagery, answer politics or redefine painting. Later artists may oppose or borrow from it. Its legacy lies in how it is quoted, mocked, commodified and reinvented, not only in a founding date.
+The stylistic characteristics should be reflected in the picture: how the composition organizes the space, whether the brushstrokes are hidden or revealed, whether the colors are symbolic, realistic or autonomous, and how the characters and scenery are arranged. Not every work of the Hudson River School's representative practices was identical, but they differed from contemporaneous academic, commercial painting, or neighboring schools in several key choices; these differences serve to identify the school rather than the individual painter.
+
+Genres are closely linked to institutions and markets. Exhibitions, art dealers, school manifestos, fan publications and collecting interests determine which works are seen and purchased. Painters in the Hudson River School may share studios, models, patrons, or exhibition spaces, and may adjust scale and subject matter due to market pressures. Its rise and fall are therefore not just aesthetic fatigue, but also the result of changes in systems, prices, politics and generations.
+
+Later evaluations of the Hudson River School were often reversed. Styles once derided as crude, eccentric or politically provocative may be renamed as turning points by museums and art history; conversely, the prevailing orthodoxy may be reduced to conservatism. When reading, you should distinguish between contemporary comments, later constructions, and the work itself, and avoid using labels to replace the analysis of specific scenes.
+
+When studying the Hudson River School today, we can start from three sets of questions: what did it oppose, what did it inherit, and what formal language did it leave behind that can be reused. Comparing it with adjacent schools and cross-regional traditions, we can see how modern art history creates pedigrees through naming, and can also help readers restore style labels to specific works, characters and historical choices in museums.
+
+Genre boundaries are often blurrier than textbooks suggest. The painters of the Hudson River School did not all work in the same style. They may share exhibitions, art dealers, or anti-academic stances, but they differed greatly in subject matter and technique. At the same time, neighboring schools also used similar colors or brushstrokes. Therefore, when defining a genre one should look at a set of "family resemblance" characteristics and common context rather than looking for an absolute dividing line.
+
+The relationship between genres, geography and politics requires specific analysis. The Hudson River School was born in a specific local urban environment. Its rise may have benefited from market expansion, political revolution, imperial expansion, or exile networks; as artists migrated, their works were copied, and exhibitions traveled, the style would spread to other regions and be transformed locally. Putting genres back into cities and transnational networks avoids writing art movements into placeless intellectual histories.
+
+For contemporary readers, what the Hudson River School left behind is not only a style, but also a strategy that can be re-used: how to organize colors, how to face popular images, how to respond to politics, or how to redefine the boundaries of painting. Later artists may have objected to it or may have taken fragments from it. The legacy of a genre should be understood in terms of how it has been referenced, caricatured, commodified and recreated, rather than just remembering a starting point.
+
+Overall, the value of the Hudson River School lies both in the works it produced at the time and in the debates and strategies it left behind. It may be simplified into a label by later generations, but behind the label is the specific painter's choice in facing the market, politics and tradition. Only by returning to works and documents can the genre be restored from a textbook term to a living historical process.
+
+Finally, the evaluation of the Hudson River School should not only be based on whether it "resembles" a certain style, but also how it operates in a specific historical situation: who it serves, who it opposes, what channels it spreads through, and how it is incorporated into the market and museums. Only by making these relationships clear can genres move from abstract labels to testable historical explanations.

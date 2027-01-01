@@ -38,6 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -72,8 +74,30 @@ sources:
 
 ## English
 
-The time scale of a controversy matters. A technical dispute can become ethical, then political over decades. Distinguishing what was argued at the time from how it is remembered today prevents projecting later values onto the past.
+The name "Fauvism" stems from a controversy in the history of painting that lasted in 1905. The focus was: critic Vosseler called the painters with violent colors in the Autumn Salon "brutes". The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
 
-Disputes reshape institutions and law. Conservation standards, museum ethics, restitution conventions, auction disclosure and artists' rights often follow concrete cases. The consequences of a controversy reach beyond opinion into archives, review committees and transnational legal frameworks, redistributing authority among experts, owners and publics.
+The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
 
-Teaching such disputes should avoid moral fable. Better to list checkable facts, the values at stake and unresolved questions, showing what different answers imply. This respects uncertainty and explains why painting history keeps changing through argument.
+Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. Critic Vosseler called the painters with violent colors in the Autumn Salon "wild beasts", which means that no party can draw conclusions based on intuition alone, but must explain the source of evidence, scope of application and uncertainty.
+
+Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+
+In teaching, the name "Fauvism" is suitable as a method example: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Relevant documents, restoration reports, legal texts and comments surrounding 1905 can be used to train material analysis, source criticism and ethical judgment.
+
+There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand how Fauvism got its name is to understand how painting was constantly redefined in the midst of social conflict, and why a work's meaning never lies solely within the canvas.
+
+The time scale of the dispute is important. The name "Fauvism" may have been seen as a technical issue at the time, turned into an ethical issue decades later, and was restated as an issue of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
+
+Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of the name "Fauvism" are not limited to public opinion. It may give rise to new archive disclosure requirements, independent review committees or transnational legal frameworks, thereby redistributing power between experts, collectors and the public.
+
+In writing and teaching, discussions of the “Fauvist” moniker should avoid reducing complex evidence into a moral allegory. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
+
+Ultimately, the reason why the name "Fauvism" is mentioned again and again is because it touches the very foundation of artistic value: who owns the work, who interprets the work, and who bears the consequences of restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
+
+Finally, the name "Brutalism" also reminds us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
+
+This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
+
+This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
+
+In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.

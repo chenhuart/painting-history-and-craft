@@ -191,8 +191,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1912 年，格里斯画了一张毕加索的肖像。脸不是一张脸，是几张脸叠在一起：正面的眼睛、侧面的鼻子、俯视的额头；手像一把折扇，握着调色板。背景和人物由同一套灰蓝、灰褐的切面组成，分不清哪里是墙，哪里是肩膀。
@@ -207,11 +205,7 @@ updated: 2026-11-28
 
 这张画 1912 年 3 月在独立艺术家沙龙展出，右下角写着“Hommage à Picasso”。格里斯不是毕加索的模仿者；他用毕加索的方法画毕加索：把一个人拆成几个视点，再用同一套灰蓝、灰褐的切面把他拼回去。人物和背景没有前后之分，只有面的关系。
 
-{{figure:cezanne-mont-sainte-victoire-1904}}
-
 塞尚是这条路的起点。1906 年他去世；1907 年，秋季沙龙为他办了一个大型回顾展。毕加索和布拉克在展览里看到的不是“完成的作品”，而是一种方法：轮廓可以断开，色块可以咬合，近处和远处可以由同一套笔触连接。
-
-{{figure:cezanne-the-brook-1898}}
 
 《溪流》把这种方法说得更清楚：水、石头、树叶、空气，都是同一套斜笔触；水没有倒影，只有另一组色块。塞尚不描摹对象，他建造对象。立体主义从这句话开始：画不是窗，画是建造。
 
@@ -226,8 +220,6 @@ updated: 2026-11-28
 “立体主义”这个名字来自评论家沃塞勒。1908 年，他用“立方体”来嘲笑布拉克的风景；画家们把这个词接了过来。名字是骂人的，方法却是严肃的：把对象拆开，把视点摊平，把画布当成一个可以建造的平面。
 
 ### 颜色自己走路
-
-{{figure:delaunay-eiffel-tower-1911}}
 
 德劳内的《埃菲尔铁塔》把这座铁塔变成了一根颜色的轴。塔身是红褐色的斜面，铁架被拆成一块块；周围的房子、云和天空是白、灰、蓝的切面，向塔身围拢。塔在中间，城市在转；画面没有一条安静的垂直线。
 
@@ -251,11 +243,7 @@ updated: 2026-11-28
 
 ### 网格
 
-{{figure:mondrian-composition-red-yellow-blue-1927}}
-
 蒙德里安的画看起来最安静，其实最严格。1927 年的《红、黄、蓝构成》用黑线把画面分成大小不一的矩形：左上两块红，下方一条蓝，右缘一条淡黄，最大的一块是白。线不是均匀的网格，粗细不同，位置也不对称。
-
-{{figure:mondrian-composition-red-blue-yellow-1930}}
 
 1930 年的《红、蓝、黄构成》更极端：一块大的红占据右上，蓝在左下，黄只剩右下角一小块；黑线把白块挤到边缘。两张画放在一起，能看出蒙德里安在调整什么：不是“画什么”，而是“块与块之间怎么分”。
 
@@ -319,11 +307,7 @@ Gris's Portrait of Picasso is only 93.5 × 74.3 cm, yet it shows a dismantled pe
 
 The painting was shown at the Salon des Indépendants in March 1912, and the lower right carries the words 'Hommage à Picasso'. Gris is not imitating Picasso; he uses Picasso's method to paint Picasso: break a person into several viewpoints, then put him back together with the same grey-blue and grey-brown facets. Figure and ground have no front or back, only relations between planes.
 
-{{figure:cezanne-mont-sainte-victoire-1904}}
-
 Cézanne is where this road begins. He died in 1906; in 1907 the Salon d'Automne gave him a large retrospective. What Picasso and Braque saw there was not a set of 'finished works' but a method: the contour can break, colour patches can interlock, near and far can be joined by the same stroke.
-
-{{figure:cezanne-the-brook-1898}}
 
 The Brook states the method more clearly: water, stone, leaves and air are all built from the same diagonal strokes; the water has no reflection, only another set of colour patches. Cézanne does not copy the object; he constructs it. Cubism starts from this sentence: a painting is not a window, it is a construction.
 
@@ -338,8 +322,6 @@ Between 1909 and 1912 Picasso and Braque pushed this work to its limit: colour w
 The name 'Cubism' came from the critic Louis Vauxcelles. In 1908 he used the word 'cubes' to mock Braque's landscapes; the painters took the word and kept it. The name was an insult, the method was serious: take the object apart, flatten the viewpoints, treat the canvas as a surface to build on.
 
 ### Colour walks by itself
-
-{{figure:delaunay-eiffel-tower-1911}}
 
 Delaunay's Eiffel Tower turns the iron tower into an axis of colour. The tower is red-brown planes, its ironwork broken into patches; houses, clouds and sky around it are white, grey and blue facets pressing inward. The tower is at the centre, the city turns around it; there is hardly a quiet vertical line in the picture.
 
@@ -363,11 +345,7 @@ After Black Square he painted red squares, white squares, circles and crosses. T
 
 ### Grid
 
-{{figure:mondrian-composition-red-yellow-blue-1927}}
-
 Mondrian's paintings look the quietest and are the strictest. Composition with Red, Yellow, and Blue (1927) divides the canvas with black lines into rectangles of unequal size: two red blocks at the upper left, a blue block below, a pale yellow strip at the right edge, the largest field white. The lines are not an even grid; they vary in weight and position.
-
-{{figure:mondrian-composition-red-blue-yellow-1930}}
 
 The 1930 Composition with Red, Blue, and Yellow is more extreme: a large red field occupies the upper right, blue sits at the lower left, yellow is reduced to a small block at the lower right; black lines push the white fields to the edges. Put the two paintings together and you see what Mondrian is adjusting: not 'what to paint' but 'how the blocks divide'.
 
@@ -392,8 +370,6 @@ The diagram lines up four roads: Delaunay lets colour glow by itself, Kandinsky 
 - Suprematism: zero; black square, white ground, non-objective.
 - De Stijl: grid; red, yellow, blue, black, white, grey, proportion.
 - Precisionism: machine, city, America; geometry polished.
-
-Three common mistakes are worth clearing up.
 
 One: Cubism is not 'abstraction'. It still paints bottles, guitars and faces; it takes the object apart and puts it back on one plane. Abstraction comes later: Kandinsky, Malevich and Mondrian are the ones who actually remove the object.
 

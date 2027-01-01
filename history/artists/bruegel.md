@@ -110,8 +110,6 @@ review_status: ai_pre_review
 updated: 2026-11-29
 ---
 
-
-
 ## 中文
 
 勃鲁盖尔不是农民。他在安特卫普和布鲁塞尔的城市里生活，和印刷商、学者、商人来往；他穿城里人的衣服，画乡下人的事。
@@ -239,9 +237,3 @@ The painting turns a verse into a diagonal: disaster travels from the left. The 
 **"He is a follower of Bosch."** He was influenced by Bosch early on, but his later work grows quieter and more natural; there are no monsters in The Hunters in the Snow, only weather.
 
 **"His paintings record reality."** He paints an assembled world, not the archive of one village; the details are true, the whole is constructed.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

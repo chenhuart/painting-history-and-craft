@@ -188,8 +188,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 1793 年，江户的出版商茑屋重三郎把一张画交给画师喜多川歌麿：三个当时最有名的女人，并排站在深色背景前。画师起稿，雕版师把线刻进木头，印刷师一层一层套色，最后一张纸从版上揭下来，卖给城里的市民。
@@ -367,8 +365,6 @@ Hokusai was around seventy when he made it. He moved house, changed names and st
 Ukiyo-e flooded into Europe in the late nineteenth century. After the 1867 Paris World's Fair, Japanese fans, ceramics and prints entered Paris studios; Monet painted a woman in kimono, Van Gogh copied Hiroshige and Eisen, and Impressionists and Post-Impressionists learned from ukiyo-e that daily life could be painted, cropping could be abrupt, colour could be flat, and line could stand on its own.
 
 But the influence was not 'exoticism'. It proved something more basic: art could be reproducible, commercial and urban, and still powerful. It turned the 'original' into a 'version', 'looking' into 'buying', and 'beauty' into 'fashion'.
-
-Three common mistakes are worth clearing up.
 
 One: a ukiyo-e print is not 'one picture'. It is one block printed many times; colour, paper and cropping can differ between impressions. Collectors look not for uniqueness but for the block and the impression.
 

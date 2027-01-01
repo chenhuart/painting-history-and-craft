@@ -51,8 +51,6 @@ sources:
 today_ref: impressionism
 ---
 
-
-
 ## 中文
 
 ## 一、修拉与点彩的诞生

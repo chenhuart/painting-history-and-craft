@@ -38,8 +38,6 @@ sources:
 today_ref: watercolour
 ---
 
-
-
 ## 中文
 
 ## 一、来源与性状
@@ -96,14 +94,10 @@ Gum films are reasonably light-stable but brittle and hygroscopic; in damp they 
 
 Gum arabic is often paired with gum tragacanth, but the former has lower viscosity, dries clear and suits transparent watercolour and ink, while tragacanth thickens and suspends strongly, serving gouache, food and pharmacy. Compared with animal glue, gum arabic is a plant polysaccharide: cold-soluble, hygroscopic, never gelling and not protein-crosslinked. In medieval manuscripts the two worked side by side, glue for gold and grounds, gum for pigments and ink. See Gum Tragacanth, Animal Glue, Paper, Ultramarine and Watercolour.
 
-## Terms and Misunderstandings
-
 The name does not mean the gum originates in Arabia; it was a trade term for gums shipped by Arab merchants from North and West Africa, and today Sudan, Senegal and Niger are leading sources. Nor is gum arabic water-resistant: it is highly hydrophilic and redissolves, which allows watercolour to be reworked but makes it vulnerable in damp storage. Technically, gums are water-soluble polysaccharide exudates while resins are insoluble terpenoid or phenolic secretions; Chinese usage sometimes confuses the two, although their chemistry is entirely different.
 
 ## Physical Identification and Storage
 
 Commercial gum arabic appears as tears, powder or spray-dried flakes. Tears range from pale yellow to dark amber according to tree age, origin, season and sorting, not simply purity, while powder dissolves quickly but cakes in moisture. A few tests help: dissolve a little and check clarity, moderate viscosity and precipitation on adding alcohol; adulterants such as dextrin, glucose or tragacanth often give abnormal thickness, dark films or sediment. Store cool and dry away from sun and heat, and refrigerate made-up solutions for use within days. In old paintings, recipes may have mixed honey, sugar or gelatin with the gum, so identification should not rest on a single colour test.
-
-## Role in Conservation and Analysis
 
 In paper and manuscript conservation gum arabic is both original material and variable to control. Its water solubility means aqueous treatment may swell the original gum and loosen pigment, so dry methods and minimal solvent are preferred. Old adhesive or repairs can be removed mechanically under magnification or softened locally with a gel, avoiding broad wetting. Ultraviolet fluorescence, staining and instrumental analysis indicate its presence and distribution, but gums were often mixed with honey, gelatin or starch, so interpretation must be integrated. Pale, high-grade tears suit watercolour and fine illumination, darker gum serving grounds or industry; solubility and ash data help buyers.

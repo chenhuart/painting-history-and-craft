@@ -131,8 +131,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 莫奈不是那种什么都画的画家。他一辈子反复画几样东西：水、天、石头、草堆、睡莲。换别人，这叫题材窄；在他这里，这是方法——把变量减到最少，剩下的就是光。
@@ -147,13 +145,9 @@ updated: 2026-11-28
 
 1871 年回法国后，他搬到巴黎郊外的阿让特伊，住了七年。这是印象派最顺的几年：塞纳河、帆船、花园、铁路桥，都在步行范围内。雷诺阿常来，两个人并排画同一片水。
 
-{{figure:monet-red-kerchief-1870}}
-
 《红围巾》画的是这段日子的另一面。下雪天，卡米耶站在落地玻璃门外，红斗篷是画面里唯一饱和的颜色。室内是灰褐和蓝灰，门框切过她的身体。她站在门里还是门外，画不回答。克利夫兰的馆方说，莫奈很喜欢这张画，一辈子留在身边。
 
 1877 年，他画圣拉扎尔车站。他在车站附近租了房子，几个月里画了十几张，第三届印象派展览上一次挂出七张。蒸汽、玻璃顶棚、铁架、时刻表，都是新东西；但他关心的不是机器，是烟里的光。
-
-{{figure:monet-gare-saint-lazare-1877}}
 
 1878 年卡米耶病重，1879 年去世。此后几年莫奈搬了几次家，画卖得不好，靠朋友接济。1883 年他搬到吉维尼，租下一栋带果园的房子，七年后买下。他在这里挖池塘、种睡莲、搭日本桥，把花园本身做成了一个画室。
 
@@ -176,8 +170,6 @@ updated: 2026-11-28
 **《印象·日出》，1872。** 画面不大，48 × 63 厘米。上半是天空，靠近海面是青灰和淡紫，往上是橙灰的云；太阳在偏右上方，边缘发毛。水面占了大半，横向短笔触，蓝绿、灰紫、少量橙色。太阳的倒影是一串断开的橙色短线。
 
 太阳并不比天空亮。它的明度和周围的灰差不多，甚至更低；它跳出来靠的是色相和饱和度，不是亮度。莫奈没有画一个发光的太阳，他画的是被雾包住的太阳。退后一步，太阳就亮了；走近，它只是一块橙色。
-
-{{figure:monet-impression-sunrise-1872}}
 
 这张画在 1874 年的展览上并不算最激进，评论家勒鲁瓦挑中它，是因为标题。“印象”本来是一个安全的词，被他变成了指控：你们只画印象，不画完成的作品。画家们后来把这个指控接了过来。
 
@@ -221,13 +213,9 @@ He first entered the Salon in 1865 with two seascapes. In 1867 Camille Doncieux 
 
 Back in France in 1871, he settled at Argenteuil, just outside Paris, and stayed seven years. These were the group's best years: the Seine, sailing boats, gardens and a railway bridge all within walking distance. Renoir often came, and the two men painted the same stretch of water side by side.
 
-{{figure:monet-red-kerchief-1870}}
-
 The Red Kerchief shows another side of that period. On a snowy day Camille stands outside the French doors; the red cape is the only saturated colour in a room of grey-brown and blue-grey. The door frame cuts across her body. Whether she is inside or outside is left unanswered. Cleveland's curators note that Monet kept the painting for himself.
 
 In 1877 he painted the Saint-Lazare station. He took a room nearby, worked through a dozen canvases over the winter, and showed seven of them at the third Impressionist exhibition. Steam, glass roof, ironwork and timetables were all new; the subject that interested him, though, was not the machine but the light inside the smoke.
-
-{{figure:monet-gare-saint-lazare-1877}}
 
 Camille fell ill in 1878 and died in 1879. The following years brought several moves, poor sales and help from friends. In 1883 he rented a house with an orchard at Giverny and bought it seven years later. There he dug a pond, planted lilies and built a Japanese bridge, turning the garden itself into a studio.
 
@@ -250,8 +238,6 @@ The method peaked in the 1890s: haystacks in 1890–91, poplars in 1891, Rouen C
 **Impression, Sunrise, 1872.** A small canvas, 48 by 63 centimetres. Sky above, grey-blue and pale violet near the water, orange-grey cloud higher; the sun at the upper right with a frayed edge. Water occupies most of the lower half in short horizontal strokes of blue-green, grey-violet and a little orange. The reflection is a broken string of orange dashes.
 
 The sun is not brighter than the sky. Its value is close to the surrounding grey, sometimes lower; it jumps out through hue and saturation. Monet did not paint a glowing sun but one wrapped in mist. Step back and it lights up; step close and it is a patch of orange.
-
-{{figure:monet-impression-sunrise-1872}}
 
 The painting was not the most radical work in the 1874 exhibition. The critic Louis Leroy chose it because of its title. "Impression" had been a safe word; he turned it into an accusation — you paint impressions, not finished pictures. The painters accepted the accusation and kept the word.
 

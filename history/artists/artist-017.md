@@ -38,9 +38,9 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -66,18 +66,26 @@ sources:
 
 最后，面对任伯年的作品，不妨放慢速度：先看整体构图与色彩关系，再靠近观察笔触、材料与修复痕迹，然后阅读标签与档案，最后查证不同研究者的解释。这样的观看既尊重作品，也理解艺术史知识如何被不断修正。
 
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
-
 ## English
 
-Over a longer span, influence is not linear. Later painters may learn a composition or palette and also rebel against it; collectors, restorers and museums shape the surviving corpus through purchase, treatment, exhibition and publication. Masterpieces result from works, copies, attribution and market choices together.
+Ren Bonian was an important Chinese painter in the 19th century and is often discussed in the context of Shanghai-style figures, flowers, birds and market paintings. To understand his position, we need to look at his works, his mentorship, his sponsorship relationships, the evaluations of his contemporaries, and how later generations shaped his reputation through exhibitions, catalogs, and art historical narratives.
 
-Sources are uneven. Records of many early or non-European painters come from patrons' accounts, guild lists, inscriptions or later biographies rather than self-narration, and carry biases of gender, class and culture. Technical study, comparison and local archives fill gaps while acknowledging uncertainty.
+From the historical background, China's painting ecology in the 19th century consisted of the palace, religious institutions, guilds, markets and academies. The training in materials, painting methods and themes that Ren Bonian received determined the basic appearance of his works; while the trade, faith and political conflicts in the region also provided problems and restrictions for the paintings.
 
-For viewers, begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare others. Avoid fixing the artist under a label; only by joining works, materials and history can we understand a place in painting history.
+Style analysis should start from the specific picture: how the composition arranges the viewpoint and space, how the brushstrokes and colors shape the form, and how the characters, flowers, plants, landscapes or abstract forms are organized. Discussions surrounding Ren Bonian often focus on Shanghai-style paintings of figures, flowers, birds, and markets, which means that his contribution is not just "painting likeness", but also a visual scheme that can be recognized by his contemporaries and learned by those who come after him.
+
+Circulation of works is equally important as attribution. The works of ancient and early modern painters often undergo workshops, repairs, collections, re-frames, and renames by later generations. There may be gaps between existing works and documentary records. When studying Ren Bonian, one should refer to museum catalogs, technical inspections, inscriptions, seals, and contemporary documents, and be sensitive to expressions such as "biography" and "questionable attribution."
+
+The rise and fall of reviews shows the power of art history. Ren Bonian may have enjoyed fame during his lifetime, or he may have been ignored for a long time until exhibitions, markets, or new research methods brought him back into view. Women, non-European or non-academic painters are particularly vulnerable to being marginalized by old narratives, and today museums and scholars are re-examining their contributions through monographic exhibitions, catalogs and research.
+
+For readers, there is no need to rush to memorize the list of Ren Bonian's works, but should start with two or three specific questions: What does his brushwork or color solve, in what viewing space is it established, and how can it be reused by later generations? Only by comparing his works with traditions from the same region, contemporaneity and across regions can a person's name be transformed into an understandable experience in the history of painting.
+
+Putting Ren Bonian back over a longer period of time, we can see that his influence is not linear. Later generations of painters may learn from its composition and use of color, or may deliberately rebel against its norms; collectors, restorers and museums have shaped the group of works visible today through purchase, restoration, exhibition and publication. The so-called "masterpieces" are often the result of the combined effects of original works, copies, attribution adjustments and market selection.
+
+Research on Ren Bonian should also pay attention to the imbalance of historical data. Accounts of many early or non-European painters come from patron account books, guild lists, inscriptions, or later biographies rather than from personal accounts; these materials are often biased by gender, class, and culture. Contemporary research attempts to fill in the gaps through technical examination, comparison of works and local archives, while acknowledging that there are still unidentified questions.
+
+For ordinary viewers, getting close to Ren Bonian can start with a specific work: first describe the colors, lines, space and characters you see, then ask about the context in which it was made and viewed, and finally compare it with other works. There is no need to rush to put a fixed label on the painter; only by putting the works, materials and historical relationships together can we understand why Ren Bonian occupies a place in the history of painting.
+
+In short, the significance of Ren Bonian does not lie in the myth of an isolated "genius", but in his/her complex relationship with the times, materials, patronage, audiences and later institutions. By putting the work back into these relationships, we can understand why its creation was established and why it is constantly reinterpreted; this also makes the artist's name the entrance to the history of painting, not the end.
+
+Finally, when facing Ren Bonian's works, you might as well slow down: first look at the overall composition and color relationships, then closely observe the brushstrokes, materials and repair marks, then read the labels and archives, and finally check the explanations of different researchers. This kind of viewing not only respects the work, but also understands how art historical knowledge is constantly revised.

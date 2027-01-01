@@ -85,13 +85,9 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 ---
 
-
-
 ## 中文
 
 莫罗是法国象征主义画家，长期画莎乐美、俄狄浦斯、宙斯与塞墨勒等神话题材。他不追求写实现场，而把颜色、纹样和细节堆到近乎窒息；晚年任教巴黎美术学院，马蒂斯和鲁奥都出自他的画室。
-
-页末另附 4 张同期图版（非本页作者作品），只作年代与风格参照。
 
 ### 神话
 
@@ -105,17 +101,7 @@ updated: '2026-12-01'
 
 他在美术学院的工作室鼓励学生看博物馆、画想象，而不是只画模特。马蒂斯后来走向色块，但那种把绘画当内部世界的态度来自莫罗。
 
-{{figure:courbet-attributes-music-1863}}
-
-{{figure:manet-dejeuner-sur-herbe-1863}}
-
 {{figure:manet-olympia-1863}}
-
-{{figure:daumier-third-class-carriage-1864}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **代表作品**
 
@@ -143,13 +129,9 @@ updated: '2026-12-01'
 
 对读者而言，接近居斯塔夫·莫罗可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 ## English
 
 Moreau was a French Symbolist who returned to Salome, Oedipus, Zeus and Semele. He did not seek a realistic scene but piled colour, pattern and detail to the edge of suffocation; late in life he taught at the École des Beaux-Arts, where Matisse and Rouault studied.
-
-The last 4 plates are period references, not works by the subject of this page.
 
 ### Myth
 
@@ -183,18 +165,4 @@ Read the myth: his Salome is not a historical person but an image wrapped in jew
 - Moreau research literature (e.g. the research of Jean-Louis Cohen)
 - General studies of Symbolism
 
-{{figure:courbet-attributes-music-1863}}
-
-{{figure:manet-dejeuner-sur-herbe-1863}}
-
 {{figure:manet-olympia-1863}}
-
-{{figure:daumier-third-class-carriage-1864}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
-
-Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
-
-Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

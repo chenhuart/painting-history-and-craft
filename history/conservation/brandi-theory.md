@@ -50,8 +50,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 切萨雷·布兰迪是艺术史家、批评家，也是意大利中央修复研究所的负责人。他既懂绘画与诗歌，又长期参与战后文物抢救，这使《修复理论》不同于单纯的工艺手册。全书的出发点是一个哲学问题：一幅画究竟是什么？布兰迪认为，作品同时具有两重性。一方面它是物质的，由画布、颜料、光油组成，会老化、损坏、被修改；另一方面它又是艺术形象，只在被观看时作为形象存在。两者缺一不可，但价值并不相同。
@@ -68,15 +66,7 @@ today_ref: material-001
 
 在伦理与制度层面，布兰迪《修复理论》：把修复建立在作品的双重性上把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 更广泛地看，布兰迪《修复理论》：把修复建立在作品的双重性上涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
 
 ## English
 
@@ -89,5 +79,3 @@ He also described a double historicity: a work belongs to the age that made it a
 The theory travelled well beyond Italy. Italy's 1972 restoration charter wrote reversibility, documentation and minimal intervention into its articles, and ICCROM and museum training programmes adopted Brandi's framework. Conservators facing a picture today still ask whether a step sustains the image or erases history. That question is essentially Brandi's legacy. He offered criteria, not instructions: actual cleaning or consolidation still depends on technical examination and specialist teams.
 
 The history of conservation and technical study keeps redefining what counts as the original work. Cesare Brandi's Teoria del restauro: Restoration and the Duality of the Work shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
-
-Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

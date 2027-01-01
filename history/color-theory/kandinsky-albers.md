@@ -50,8 +50,6 @@ sources:
 today_ref: color
 ---
 
-
-
 ## 中文
 
 ## 一、康定斯基：色彩的音乐与精神

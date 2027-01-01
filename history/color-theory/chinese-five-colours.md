@@ -50,8 +50,6 @@ sources:
 today_ref: color
 ---
 
-
-
 ## 中文
 
 ## 一、五色的观念结构

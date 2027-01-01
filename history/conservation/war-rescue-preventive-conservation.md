@@ -50,8 +50,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 绘画史不只由画室与展览构成，也由它在战争、洪水、火灾和搬迁中的遭遇构成。1937 年西班牙内战期间，普拉多博物馆把大量名画转移到巴伦西亚和巴黎，创造了大规模的包装、运输与应急保护经验；第二次世界大战中，欧洲各博物馆又把藏品疏散到乡间庄园、矿井、盐矿和修道院。盟军成立了“古迹、美术与档案小组”（Monuments, Fine Arts, and Archives Section），成员常被称作“古迹卫士”，负责在战区内尽量保护建筑与艺术品，追查被掠夺的文化财产。这段历史后来被写成书籍与电影，但比戏剧化故事更重要的是它留下的一套操作原则：登记、双层包装、防潮、控制震动、分段运输、24 小时守卫和详尽的交接清单。
@@ -66,15 +64,7 @@ today_ref: material-001
 
 在伦理与制度层面，战争抢救与预防性保护：从海牙公约到风险管理把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
 
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
 更广泛地看，战争抢救与预防性保护：从海牙公约到风险管理涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
-在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
 
 ## English
 
@@ -85,5 +75,3 @@ Beyond war, disasters such as the 1966 Florence flood, earthquakes and museum fi
 In international law, the 1954 Hague Convention for the Protection of Cultural Property in the Event of Armed Conflict and its 1999 Second Protocol require parties to spare cultural property, create special protection areas and pursue violations. They cannot stop every war, but they provide grounds for restitution and accountability. Large museums today build preventive conservation into architecture and routine, creating condition records and emergency plans at accession. The fate of a painting is therefore shaped by global politics, logistics and environmental management as much as by artists and collectors.
 
 The history of conservation and technical study keeps redefining what counts as the original work. War Rescue and Preventive Conservation: From The Hague Convention to Risk Management shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
-
-Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

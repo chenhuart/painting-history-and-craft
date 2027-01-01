@@ -49,8 +49,6 @@ sources:
 today_ref: impressionism
 ---
 
-
-
 ## 中文
 
 ## 一、从画室到户外

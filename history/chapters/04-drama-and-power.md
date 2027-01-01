@@ -226,8 +226,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 一束光从右边进来
@@ -331,8 +329,6 @@ updated: 2026-11-28
 {{figure:camera-obscura}}
 
 关于维米尔是否使用暗箱，争论了很久。暗箱是一个暗室或暗盒，光线通过一个小孔或镜头，在对面墙上投下倒像。它能解释维米尔画里的柔边、亮点和轻微的透视变形；但它不能解释构图、取舍和沉默。工具可以投影，不能替画家决定哪里该亮、哪里该空。示意图画的是暗箱的原理，不是维米尔的工作照。
-
-{{figure:vermeer-view-of-delft-1660}}
 
 《代尔夫特风景》把镜头转向城市。画面分成三条横带：下面的水，中间的城市，上面的天空。天空占了将近一半，云层厚，光从云缝里漏下来；水面把城市翻过来，塔、屋顶、船，都在水里晃。新教堂的尖塔被维米尔挪到了更中间的位置，塔身晒着太阳；真实的尖塔偏右。他还把一些建筑画得更整齐，像在整理一个模型。
 
@@ -496,8 +492,6 @@ This is not a portrait. The Mauritshuis calls it a tronie — a study of a head 
 
 Whether Vermeer used a camera obscura has been debated for a long time. A camera obscura is a dark room or box; light passes through a small opening or lens and throws an inverted image on the opposite wall. It can explain the soft edges, the points of light and the slight distortions in Vermeer's perspective; it cannot explain the composition, the omissions or the silence. A tool can project an image; it cannot decide what should be bright and what should be empty. The diagram shows the principle, not Vermeer's working photograph.
 
-{{figure:vermeer-view-of-delft-1660}}
-
 View of Delft turns the lens on a city. The picture divides into three horizontal bands: water below, city in the middle, sky above. The sky takes nearly half the canvas; the clouds are thick, light leaks through the gaps, and the water turns the city upside down — towers, roofs, boats all tremble in the reflection. Vermeer moved the spire of the Nieuwe Kerk toward the centre and bathed it in sun; in reality it stood further right. He also neatened some buildings, as if tidying a model.
 
 Two women stand on the sandy bank in the foreground, one in black, one in blue, their backs to us, talking. They are small, but they give the picture a human scale. The city is not a postcard; it is a place where someone stands on the bank and looks. Proust later made a little yellow wall in this painting famous; in the picture it is only a patch of sunlit roof, as quiet as the others.
@@ -529,8 +523,6 @@ Put the works in this chapter together and two kinds of Baroque appear.
 - Catholic and courtly Baroque: Italy, Spain, Flanders. Altarpieces, full-length portraits, huge scale, diagonals, twisting bodies; light comes from outside like revelation; power is displayed and watched.
 - Dutch and civic Baroque: group portraits, genre, landscape, still life; small scale, quiet rooms, light from a window; no king, only paying citizens, working women, travellers looking at a city.
 - Shared ground: both arrange the viewer's position, both use light as a choice, both believe a picture can stop someone. The Baroque is a method, not an ornament.
-
-Three common mistakes are worth clearing up.
 
 One: the Baroque is not the same as gold and excess. Caravaggio's paintings are mostly black, Vermeer's room has one window, Poussin's Holy Family sits on stone steps in restrained colours. The Baroque can be sumptuous or quiet; its core is how the viewer is brought into the picture, not how much gold is added.
 

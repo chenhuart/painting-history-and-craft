@@ -37,8 +37,6 @@ sources:
 today_ref: a06
 ---
 
-
-
 ## 中文
 
 ## 一、来源与成分
@@ -95,11 +93,7 @@ Oxidised dammar darkens from pale to deep yellow-brown, becomes brittle, cracks 
 
 Dammar and mastic are both soft resins, but dammar is a Southeast Asian triterpene resin and mastic comes from Mediterranean pistachio. Dammar is cheaper, more abundant and paler, but visibly brittler with age. Frankincense belongs to gilding size rather than varnish. Blended with beeswax dammar becomes less brittle, and with stand oil its gloss can be adjusted. See Mastic, Frankincense, Beeswax, Heat-bodied Oil and Indirect Oil Painting.
 
-## Terms and Misunderstandings
-
 Dammar is not automatically safe because natural: it is a changeable layer, and many twentieth-century museums stripped old dammar varnish. Stronger varnish is not better; over-concentration yields tack, uneven surface and bloom, so thin multiple coats were traditional. Not every commercial 'damar' is true Dipterocarp resin, since other resins or processed material may be mixed and source or analysis should be checked. The name relates to dammarane chemistry, but the art material is a mixture, not one formula. Chinese variants such as dama resin and dama gum do not mean a water-soluble gum.
-
-## Role in Conservation and Analysis
 
 Ageing dammar varnish is a major theme of twentieth-century conservation history. Museums removed yellowed dammar in large campaigns in the 1960s–1980s, sometimes raising debate over original painter's varnish versus paint layers. Today ultraviolet fluorescence maps varnish, gas chromatography–mass spectrometry identifies triterpenoid markers, and solvent tests assess solubility; heavily crosslinked old dammar is difficult to remove, requiring a balance between appearance and reversibility. For living painters, knowing dammar's yellowing curve and brittleness helps in choosing more stable varnishes. In contemporary media dammar is often softened with wax or stand oil, yet its long-term yellowing remains; use it cautiously on important works.
 

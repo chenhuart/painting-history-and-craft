@@ -224,8 +224,6 @@ review_status: ai_pre_review
 updated: 2026-11-28
 ---
 
-
-
 ## 中文
 
 ### 出发前的迟疑
@@ -301,8 +299,6 @@ updated: 2026-11-28
 示意图把两种看画方式放在一起。沙龙展把画从地板挂到天花板，观众在画与画之间移动，手里拿着目录；一幅画要和几十幅画竞争，尺寸、位置、邻作都会影响它是否被看见。私人房间只给一幅画一面墙，观众坐下来，慢慢看。十八世纪的绘画同时属于这两种空间：它既要在公共墙上被比较，也要在私人房间里被喜欢。
 
 ### 花园与帝国
-
-{{figure:castiglione-hundred-horses-1728}}
 
 郎世宁的《百骏图》是一条长卷，94.5 厘米高，776.2 厘米长。马群散在松树、坡地和远水之间；一匹马低头吃草，另一匹被骑手牵着；远处的山用淡墨染开，近处的草用细笔点出。郎世宁是意大利耶稣会士朱塞佩·卡斯蒂利奥内，1715 年到中国，后来在康熙、雍正、乾隆三朝的宫廷里画画。
 
@@ -444,8 +440,6 @@ The diagram puts two ways of looking side by side. The Salon hangs pictures from
 
 ### Gardens and empires
 
-{{figure:castiglione-hundred-horses-1728}}
-
 Giuseppe Castiglione's One Hundred Horses is a handscroll 94.5 cm high and 776.2 cm long. Horses spread across pines, slopes and distant water; one grazes, another is led by a rider; the far mountains are washed in pale ink, the near grass dotted with a fine brush. Castiglione was an Italian Jesuit who arrived in China in 1715 and later painted at the courts of Kangxi, Yongzheng and Qianlong.
 
 The scroll has two kinds of eyes. The horses' volume, light and perspective come from Europe; the trees, slopes, water and empty silk come from the Chinese handscroll tradition. Horses are imperial signs: they stand for military power, tribute and the emperor's wealth. But they are also animals: some roll on the ground, some bite each other, some simply stand. Castiglione does not turn them into specimens; he lets them wander across a very long sheet of paper. The eighteenth-century world was not only Parisian salons; it was also the Beijing court, maritime trade and the travels of Jesuits.
@@ -481,8 +475,6 @@ Put the works in this chapter together and two eighteenth centuries appear.
 - Rococo: interiors, pleasure, sociability, pastel, asymmetry, decorative panels; the viewer is a guest, and the picture hangs in a drawing room, a bedroom or above a door.
 - Enlightenment: public exhibitions, criticism, classification, history painting, Neoclassicism; the viewer is a citizen, and the picture hangs in a Salon, a museum or a square.
 - Shared ground: both depend on the split between public and private; both use objects and interiors to define the self; both believe images can shape behaviour. Rococo and Enlightenment are not two periods but two rooms of the same period.
-
-Three common mistakes are worth clearing up.
 
 One: Rococo is not the same as frivolous decoration. Chardin's ray has weight, Coypel's saint has faith, David's oath has hardness. Rococo can be light or heavy; its core is whom the picture is for and where it hangs, not how many garlands it contains.
 

@@ -43,9 +43,9 @@ sources:
 - title_zh: 于非闇《中国画颜色的研究》，1955
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: pigment
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -67,22 +67,30 @@ today_ref: pigment
 
 画种差异不只是技术细节，它塑造观看方式。湿壁画的哑光与建筑墙面是一体的；油画的罩染光泽让人退后几步观看；水彩的纸纹和偶然水痕需要近看；当代装置的喷绘则常与空间和灯光共谋。认识媒介，能把“风格”从抽象趣味拉回到身体、工坊和材料条件。
 
-把颜料与画种：同一块颜色，不同的身体放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
-
-从传播与制度看，颜料与画种：同一块颜色，不同的身体的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的颜料与画种：同一块颜色，不同的身体，常能为断代、归属和跨地域交流提供线索。
-
-在保护与观看层面，颜料与画种：同一块颜色，不同的身体的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
-
-本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
-
-进一步说，颜料与画种：同一块颜色，不同的身体在画面中的表现还会随技法而变：薄涂与厚堆、透明罩染与不透明覆盖、与铅白或其它颜色混合，都会产生不同光泽与透明度。不同地区对它的称呼、制作与使用习惯，也反映本地资源与贸易条件；研究这些差异，比简单列出“颜色名称”更能理解颜料如何进入绘画史。
-
-本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
-In painting history Pigments and Painting Media: One Colour, Many Bodies is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+### What is it
 
-Trade, workshops and account books trace where Pigments and Painting Media: One Colour, Many Bodies came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.
+The paint leaves the painting as just a pinch of toner. What makes it a picture is the medium: glue, egg white, egg yolk, drying oil, resin, wax, gum arabic, acrylic emulsion or modern polymers. The medium determines the drying mechanism, gloss, transparency and aging path, as well as what brushwork the painter can employ.
+
+### Material logic of main painting types
+
+**Wet and dry murals. ** In fresco painting, paint is painted directly on the wet lime plaster, and the calcium hydroxide seals the particles when it absorbs carbon dioxide and becomes calcium carbonate. The colors are therefore simple and durable, but they are subject to the limited "day's workload" every day and have to be planned in chunks. Dry murals use glue mixed with paint on dry plaster, giving the color more freedom but peeling off easily.
+
+**Tempera and oil painting. ** The egg liquid of tempera paint forms a water-insoluble film after drying, which is suitable for fine lines, lines and layer-by-layer covering dyeing, but it is not convenient for soft transitions on large areas. Oil painting is blended with drying oils such as linseed oil and walnut oil. It dries slowly and can be dyed through transparent cover dyeing to deepen the color and modify the old layers. It is especially suitable for easel paintings that pursue depth of light and dark. The techniques of Rubens, Rembrandt and Velázquez were all based on the slow drying and luster of oil mediums.
+
+**Water-based and glue-based. ** Watercolor, gouache, Chinese painting and Japanese painting all use water as a dispersant, but their transparency, powderiness and substrate are different. Watercolor relies on the white paper to transmit light, and light colors are difficult to cover, so it pays attention to white space and layers; gouache contains more white body pigments and has strong hiding power; mineral colors such as azurite and stone green in Chinese paintings are used together with water colors such as cyanine and gamboge, and are often fixed with gum water.
+
+**Modern media. ** Acrylic paint became popular in the mid-20th century. It is diluted with water, waterproof and dries quickly. It can be applied thinly like watercolor or thickly like oil painting. It has become the mainstay of contemporary paintings, murals and commercial images. Alkyd, vinyl and digital inkjet further expand the boundaries of painting.
+
+### What does it change?
+
+The difference between paintings is not just a technical detail, it shapes the way of seeing. The matte finish of the frescoes is integrated with the building walls; the over-dyed gloss of the oil paintings makes people step back and look at it; the paper texture and occasional water marks of the watercolors require a closer look; the spray painting of contemporary installations often conspires with space and light. Understanding the medium can bring "style" from abstract interest back to the body, workshop and material conditions.
+
+Putting paint and painting type: same color, different bodies back into the history of painting. It is not only a material on the palette, but also participates in changes in style, process and market. The chemical properties determine its transparency, covering power and drying speed when combined with oil, egg, glue or water; these seemingly technical differences will eventually turn into brush strokes, layers, picture gloss and preservation state. When painters choose it, they are often restricted by price, origin, availability and the taste of the times.
+
+From the perspective of dissemination and system, pigments and painting types: the same color but different bodies will also leave historical traces in terms of origin, trade routes and production techniques. The account books of pigment merchants, guilds, monasteries and palaces recorded purchase prices and uses; the rise and fall of trade routes could make a color suddenly popular in one area and permanently expensive in another. Analyzing the pigments and types of paint used in a painting: the same color but different bodies can often provide clues to chronology, attribution and cross-regional communication.
+
+At the level of protection and viewing, pigments and painting types: the same color, but the different aging methods of the body are particularly noteworthy. Light, humidity, air pollutants, chemical reactions with other pigments, and aging of the glue will all change its color and texture; museums need to control the display environment and record the history of restoration. Understanding these changes allows the viewer to see that the picture looks today as opposed to what it looked like when it was first completed, and thus remains sensitive to the layers of time beneath the surface.
+
+Furthermore, pigments and painting types: the same color, the performance of different bodies in the painting will also change with the technique: thin coating and thick pile, transparent cover dyeing and opaque cover, mixing with lead white or other colors will produce different gloss and transparency. The naming, production and usage habits of different regions also reflect local resources and trade conditions; studying these differences can better understand how pigments entered the history of painting than simply listing "color names".

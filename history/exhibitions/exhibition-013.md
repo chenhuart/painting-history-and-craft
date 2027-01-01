@@ -38,6 +38,8 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -64,14 +66,26 @@ sources:
 
 此外，光州双年展提醒我们展览具有“时间政治”。展期长短、开幕顺序、是否巡回、与节庆或危机的关系，都会改变作品被讨论的方式。今天的双年展、艺博会与美术馆大展，仍沿用相似的注意力经济：制造事件、聚集媒体、把观看转化为收藏与旅游。理解其历史，有助于辨认当代艺术世界的运作逻辑。
 
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
-
 ## English
 
-Exhibition history reads spaces and documents together: installation plans, catalogues, labels, press clippings and sales records reveal how works were encountered. Later collecting, conservation and resale change their appearance, so reconstructing an exhibition requires comparing its traces with surviving objects.
+The Gwangju Biennale has been held in Gwangju since 1995. The core fact is: to respond to the Gwangju incident and Asian contemporary art, and to promote curation in the Global South. An exhibition is not a passive container of works, but a public event with an organizer, a judging mechanism, exhibition walls, a catalog, and an audience; it determines which paintings are seen, in what order, and how critics talk about them.
 
-Later exhibitions turn events into canons. Critics name a show, dealers commercialise it, museums collect its works and textbooks turn it into an origin. Readers should separate the facts of the exhibition from later myth, noting absences and excluded audiences.
+From the perspective of exhibition history, the first thing to consider at the Gwangju Biennale is “who is qualified to exhibit.” The review system, invitation system or self-selected space determines the scope of the exhibitors; the height of the exhibition wall, the spacing of the works, labels and catalogs shape the viewing rhythm. The exhibitions at the Gwangju Biennale are not equivalent to today's white box art museums. They often mix salon-style dense hangings, commercial promotion, national image and artistic debate.
 
-Exhibitions also shape the material form of painting: large halls encourage large pictures, commercial fairs favour sellable subjects, and lighting and circulation alter distance between viewer and surface. The history of painting is therefore also a history of display, architecture and the art economy.
+The response at the time is key to understanding the Gwangju Biennale. Press reviews, audience ridicule, sales records and subsequent imitation can show whether it was understood by contemporaries. The public, collectors, and painters in Gwangju had different reactions to this display method that began in 1995: some saw it as a scandal or political provocation, some saw it as a new market opportunity, and some were exposed to an unfamiliar visual language for the first time from the exhibition catalogue.
+
+For the history of painting, the Gwangju Biennale changed at least three things. First, it made the “exhibition” the primary site for painting evaluation, with a painter’s success increasingly dependent on being seen by audiences and critics in a specific space. Second, it drives changes in the format, subject matter, and finishing methods: paintings created for exhibitions need to be effective from a distance, have subject matter that can be discussed, and be more easily reproduced by the media. Third, it establishes the narrative power of an art movement, a national pavilion, or a curator.
+
+The Gwangju Biennale also connects markets and institutions. Post-exhibition sales, gallery representation, museum collections and auction prices can transform an event into a long-lasting classic. Gwangju’s art ecosystem before and after 1995, including patrons, media, transportation and insurance, all participated in determining which works were preserved. The history of exhibitions is therefore not just a history of taste, but also a history of art economics and public cultural policy.
+
+When revisiting the Gwangju Biennale today, one should compare the official catalog, on-site photos, and reviews with the exhibited works, and avoid writing it down as the “starting point” of a movement based solely on hindsight. It may be full of accidents, misunderstandings and commercial calculations, but it is these mechanisms that shape the public life of modern painting. To understand the Gwangju Biennale is to understand how a painting leaves the studio and enters controversy and history.
+
+Research on exhibition history should regard both “site” and “documentary” as evidence. Exhibition wall plans, floor plans, catalog numbers, exhibition labels, rent and insurance policies, comment clippings and audience messages can restore the relative positions and viewing order of the works; however, the appearance and context of the works will change again after they are collected, restored, reinstalled or sold. Only by juxtaposing these materials can we understand what kind of visual experience the Gwangju Biennale provided at that time.
+
+The influence of the Gwangju Biennale often spreads through “follow-up exhibitions”. An exhibition may be named by critics, commercialized by art dealers, collected by art museums, and then written into the genealogy of art history textbooks. Later biennales, retrospectives and thematic exhibitions constantly revisited it, fixing accidental events as the starting point of the movement. Readers should distinguish between the facts of the exhibition at the time and the mythical construction of later generations, paying attention to which works were absent from the exhibition and which viewers were excluded.
+
+The exhibition also shaped the material form of the painting. Paintings created for large exhibition halls require larger scale and distant viewing effects, while paintings created for commercial sales emphasize the salability of the subject matter; installations, lighting and the movement of the audience change the distance between the body and the picture. The Gwangju Biennale is therefore not only an aesthetic event, but also a node in the co-evolution of painting and display technology, architectural space and art economy.
+
+In short, the Gwangju Biennale is not only a gathering place for works, but also a stage where discourse, capital and the public meet. The catalogs, reviews, and exhibition traces it left behind are still important materials for studying how painting entered public life. Revisiting this exhibition is tantamount to asking again: who has the right to define art, and how the audience can participate in the definition while watching.
+
+Furthermore, the Gwangju Biennale reminds us that exhibitions have a “temporal politics.” The length of the exhibition, the order in which it opens, whether it tours, its relationship to festivals or crises, all change how the work is discussed. Today's biennales, art fairs, and museum exhibitions still follow a similar attention economy: creating events, gathering media, and transforming viewing into collections and tourism. Understanding its history helps to identify the operating logic of the contemporary art world.

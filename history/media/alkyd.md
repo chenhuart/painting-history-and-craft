@@ -38,8 +38,6 @@ sources:
 today_ref: material-001
 ---
 
-
-
 ## 中文
 
 ## 一、定义与化学
@@ -97,8 +95,6 @@ Alkyd films resist water and have moderate light stability, but ultraviolet dull
 ## Comparison and Links
 
 Against oil painting, alkyd uses a synthetic binder, dries faster and forms a more uniform film, though traditional oils carry richer pigment load and handling. Against acrylic it still relies on solvent and oxidation, smells stronger and cannot be thinned with water. Against stand oil it is an industrial polyester system with more controlled properties. With linseed oil it shares oil chemistry and can be mixed within limits. See Linseed Oil, Heat-bodied Oil, Acrylic Polymer, Acrylic Ground and Direct Oil Painting.
-
-## Terms and Misunderstandings
 
 Alkyd is not the same as oil paint: both are solvent-thinned oils, but alkyd is synthetic resin and some tubes marked oil colour contain it. It is not absolutely fast-drying either; temperature, humidity, film thickness and driers still matter, and thick coats may stay soft. It cannot be diluted with water, needing turpentine or mineral spirits, unlike acrylic. Industrial alkyds come in short-, medium-, long-oil and modified types for different uses and should not replace artist products. The word alkyd is a historical blend of alcohol and acid, not a typographical error.
 

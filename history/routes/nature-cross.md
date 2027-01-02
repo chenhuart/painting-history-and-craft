@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: guo-xi-early-spring-1072ce
+hero: distant-view-of-tiger-hill-from-the-canal-mooring-from-twelve--1491
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 沈周《姑苏台十二景·虎丘远眺》，after 1490，纸本设色，克利夫兰艺术博物馆。
+hero_caption_en: Shen Zhou, Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou, after 1490, Album leaf; ink on paper or ink and slight color on paper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

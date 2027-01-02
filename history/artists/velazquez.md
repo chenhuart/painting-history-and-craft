@@ -15,6 +15,10 @@ title_en: Diego Velázquez
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 迭戈·委拉斯开兹《宫娥》，1656，油画，318 × 276 cm，马德里·普拉多博物馆。
+hero_caption_en: Diego Velázquez, Las Meninas, 1656, oil painting, 318 × 276 cm, Museo del Prado, Madrid.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

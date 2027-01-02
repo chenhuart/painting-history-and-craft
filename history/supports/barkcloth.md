@@ -12,8 +12,7 @@ aliases:
 object_type: 天然纤维基底
 period: 史前至今，大洋洲与东南亚
 dek_zh: 构树、桑科植物或面包树的内皮经浸泡、捶打成柔软薄片，拼接成大幅布面，再以炭黑、赭石与植物染料绘制纹样。
-dek_en: Inner bark from mulberry family or breadfruit trees is soaked and beaten into supple sheets, joined into large cloth
-  and painted with charcoal, ochre and plant dyes.
+dek_en: Inner bark from mulberry family or breadfruit trees is soaked and beaten into supple sheets, joined into large cloth and painted with charcoal, ochre and plant dyes.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -39,7 +38,11 @@ sources:
   title_en: Metropolitan Museum of Art, barkcloth traditions in Oceania
 today_ref: canvas
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-oce-1900-bark-painting-lacma-m-2009-127-8-4aa9ce
+hero_caption_zh: Paddy Compass Namatbara《Bark Painting LACMA M.2009.127.8》，1900，树皮画。
+hero_caption_en: Paddy Compass Namatbara, Bark Painting LACMA M.2009.127.8, 1900, Bark painting.
+hero_credit: 维基共享资源，Public domain；原作：Paddy Compass Namatbara；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Paddy Compass Namatbara; file page checked 2026-12-29'
 ---
 
 ## 中文

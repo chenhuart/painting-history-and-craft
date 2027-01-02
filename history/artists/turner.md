@@ -13,10 +13,8 @@ years_zh: 1775–1851
 years_en: 1775–1851
 difficulty: 入门
 hero: turner-fighting-temeraire-1839
-hero_caption_zh: 透纳《被拖去解体的无畏号》，1839，布面油画，91 × 122 厘米，伦敦·国家美术馆。老战舰被一艘小汽船拖向拆船厂，帆收着，桅杆空着；右边水面被落日烧成橙黄，左边是冷蓝的暮色。
-hero_caption_en: Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, The National Gallery, London. An old warship
-  is towed to the breaker's yard by a small steamboat, sails furled, masts bare; sunset burns the water orange at the right,
-  cold blue dusk at the left.
+hero_caption_zh: 约瑟夫·马洛德·威廉·特纳《被拖去解体的无畏号》，1839，油画（布面），91 × 122 cm，伦敦·国家美术馆。
+hero_caption_en: J. M. W. Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, National Gallery, London.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/turner.json

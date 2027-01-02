@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: mural-fragment-with-elite-male-and-maguey-cactus-leaves-500
+hero_caption_zh: '佚名《描绘贵族男子和龙舌兰叶的壁画残片》，500–550，壁画，Overall: 83.2 × 116.2 cm (32 3/4 × 45 3/4 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Mural Fragment with Elite Male and Maguey Cactus Leaves, 500–550, fresco on wall fragment, Overall: 83.2 × 116.2 cm (32 3/4 × 45 3/4 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

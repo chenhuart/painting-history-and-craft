@@ -14,6 +14,10 @@ title_en: Xu Beihong
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 徐悲鸿《田横五百士》，1930，油画，未著录，维基共享资源（原件藏地未著录）。
+hero_caption_en: Xu Beihong, Tianheng and His Five Hundred Followers, 1930, oil painting, Wikimedia Commons (location not recorded).
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

@@ -11,9 +11,10 @@ years_zh: 1841–1919
 years_en: 1841–1919
 difficulty: 入门
 hero: renoir-bal-moulin-galette-1876
-hero_caption_zh: 皮埃尔-奥古斯特·雷诺阿，《煎饼磨坊的舞会》，1876，巴黎·奥赛博物馆。
-hero_caption_en: 皮埃尔-奥古斯特·雷诺阿, 1876, Musée d'Orsay, Paris.
-hero_credit: 巴黎·奥赛博物馆 · Public domain
+hero_caption_zh: 皮埃尔-奥古斯特·雷诺阿《煎饼磨坊的舞会》，1876，油画（布面），131 × 175 cm，巴黎·奥赛博物馆。
+hero_caption_en: Pierre-Auguste Renoir, Bal du moulin de la Galette, 1876, oil on canvas, 131 × 175 cm, Musée d'Orsay, Paris.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/renoir.json
 figures:
 - id: renoir-bal-moulin-galette-1876

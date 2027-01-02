@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 17 世纪以后；19 世纪成为主流
 dek_zh: 直接法在未干的油色上继续作画，追求一次完成、保留笔触与即兴判断，使油画从层层罩染转向更自由、更个人化的表现。
-dek_en: Direct painting works into wet oil paint, aiming for completion in one session with visible brushwork and improvisation,
-  shifting oil from layered glazing toward freer personal expression.
+dek_en: Direct painting works into wet oil paint, aiming for completion in one session with visible brushwork and improvisation, shifting oil from layered glazing toward freer personal expression.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -23,8 +22,7 @@ key_facts:
 - zh: 弗兰斯·哈尔斯、伦勃朗晚期、戈雅、库尔贝与印象派把可见笔触、厚涂和户外光色推向高峰。
   en: Frans Hals, late Rembrandt, Goya, Courbet and the impressionists pushed visible brushwork, impasto and outdoor light.
 - zh: 直接法依赖慢干或快干调色油、快干厚涂与一次性判断，对画面保存而言，厚层与未干罩染更易开裂与起皱。
-  en: It relies on slow-drying media, thick paint and single-session judgement, and thick or incompletely dried layers are
-    prone to cracking and wrinkling.
+  en: It relies on slow-drying media, thick paint and single-session judgement, and thick or incompletely dried layers are prone to cracking and wrinkling.
 related:
 - type: media
   id: poppy-oil
@@ -46,6 +44,11 @@ sources:
 - title_zh: 'Anthea Callen, The Art of Impressionism: Painting Technique and the Making of Modernity, 2000'
   title_en: 'Anthea Callen, The Art of Impressionism: Painting Technique and the Making of Modernity, 2000'
 today_ref: a05
+hero: cma-water-lilies-agapanthus-1915
+hero_caption_zh: Claude Monet《Water Lilies (Agapanthus)》，c. 1915–26，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Claude Monet (French, 1840–1926), Water Lilies (Agapanthus), c. 1915–26, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Claude Monet；馆藏号 1960.81
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Claude Monet (French, 1840–1926); accession 1960.81'
 ---
 
 ## 中文

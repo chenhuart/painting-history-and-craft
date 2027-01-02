@@ -8,6 +8,10 @@ title_en: Portrait
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 伦勃朗《双圆自画像》，约1665–1669，油画，114.3 × 94 cm，伦敦·肯伍德府。
+hero_caption_en: Rembrandt, Self-Portrait with Two Circles, c. 1665–1669, oil painting, 114.3 × 94 cm, Kenwood House, London.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -15,6 +15,10 @@ title_en: Caravaggio
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，油画，322 × 340 cm，罗马·圣路易吉·德·弗朗切西教堂。
+hero_caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil painting, 322 × 340 cm, San Luigi dei Francesi, Rome.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

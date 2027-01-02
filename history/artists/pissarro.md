@@ -16,6 +16,9 @@ title_en: Camille Pissarro
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 卡米耶·毕沙罗《蒙马特大道·夜色》，1897，油画（布面），53.3 × 64.8 cm，伦敦·国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

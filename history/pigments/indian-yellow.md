@@ -13,8 +13,7 @@ first_attested: 15 世纪印度与波斯文献记载；18 世纪末经东印度�
 peak: 19 世纪英国水彩黄金时代，透纳等画家以少量印度黄调出明亮透明的阳光与秋叶。
 decline_or_change: 19 世纪后期因牛只饲养争议、贸易中断与稳定性问题逐渐停产；现代“印度黄”多为合成色。
 dek_zh: 印度黄曾因“只喂芒果叶的牛尿”传说震动欧洲；无论传说细节如何，它都是一款透明、略带橙调的亮黄。
-dek_en: Indian yellow shocked Europe with tales of mango-fed cattle; whatever the legend's details, it was a transparent,
-  warm yellow prized by watercolourists.
+dek_en: Indian yellow shocked Europe with tales of mango-fed cattle; whatever the legend's details, it was a transparent, warm yellow prized by watercolourists.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: turner-slave-ship-1840
+hero_caption_zh: 约瑟夫·马洛德·威廉·透纳《奴隶船》，1840，油画，90.8 × 122.6 厘米，波士顿美术馆。
+hero_caption_en: J. M. W. Turner, Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On), 1840, Oil on canvas, 90.8 × 122.6 cm, Museum of Fine Arts, Boston.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

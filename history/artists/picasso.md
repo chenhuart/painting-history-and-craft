@@ -11,9 +11,10 @@ years_zh: 1881–1973
 years_en: 1881–1973
 difficulty: 入门
 hero: auto-256d170f
-hero_caption_zh: Edith White，“Edith White - Still Life with Grapes (c. 1900)”，1900，未著录。
-hero_caption_en: Edith White, Still Life with Grapes, 1900, Not recorded.
-hero_credit: 未著录 · Public domain
+hero_caption_zh: 同期图版（非作者作品）：Edith White，“Edith White - Still Life with Grapes (c. 1900)”，1900，未著录。
+hero_caption_en: 'Period reference (not by the subject): Edith White, Still Life with Grapes, 1900, oil painting.'
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/picasso.json
 figures:
 - id: auto-256d170f

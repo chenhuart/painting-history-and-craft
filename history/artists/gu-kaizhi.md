@@ -13,11 +13,8 @@ years_zh: 约345–406
 years_en: c. 345–406
 difficulty: 进阶
 hero: gu-kaizhi-admonitions-scroll-400
-hero_caption_zh: 顾恺之（传）《女史箴图》局部“冯媛挡熊”，唐摹本，绢本设色，24.37 × 343.75 厘米（全卷），伦敦大英博物馆。黑熊从左侧扑向御座，冯婕妤挡在皇帝前面，卫士持戟赶来；衣带向外翻卷，动作都被线抬起来。
-hero_caption_en: 'Attributed to Gu Kaizhi, Admonitions of the Instructress to the Court Ladies (detail: Lady Feng facing the
-  bear), Tang dynasty copy, ink and colour on silk, 24.37 × 343.75 cm (whole scroll), The British Museum, London. A black
-  bear lunges at the imperial seat; Lady Feng shields the emperor, guards rush in with halberds, and every sash lifts into
-  movement.'
+hero_caption_zh: 顾恺之（传）《女史箴图》，约380–400（唐摹本），绢本设色，24.37 × 343.75 厘米，伦敦·大英博物馆。
+hero_caption_en: Gu Kaizhi (attributed), Admonitions of the Instructress to the Court Ladies, c. 380–400 (Tang copy), ink and colour on silk, 24.37 × 343.75 cm, British Museum, London.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/gu-kaizhi.json

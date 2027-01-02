@@ -14,6 +14,10 @@ title_en: Jean-Baptiste-Siméon Chardin
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 让-巴蒂斯特-西梅翁·夏尔丹《鳐鱼》，1728，油画，114.5 × 146 cm，巴黎·卢浮宫。
+hero_caption_en: Jean-Baptiste-Siméon Chardin, The Ray (La Raie), 1728, oil painting, 114.5 × 146 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -14,6 +14,9 @@ title_en: Egon Schiele
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 埃贡·席勒《与中国灯笼花自画像》，1912，油画（木板），32.2 × 39.8 cm，维也纳·利奥波德博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

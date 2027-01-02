@@ -41,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: turner-snow-storm-1842
+hero_caption_zh: 约瑟夫·马洛德·威廉·透纳《暴风雪——港口外的汽船》，1842，油画，91.4 × 121.9 厘米，伦敦·泰特美术馆。
+hero_caption_en: J. M. W. Turner, Snow Storm — Steam-Boat off a Harbour's Mouth, 1842, Oil on canvas, 91.4 × 121.9 cm, Tate Britain, London.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

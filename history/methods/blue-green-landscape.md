@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 魏晋—至今
 dek_zh: 青绿山水以石青、石绿为主色，常配赭石、泥金勾染，色彩浓丽而有装饰性，是中国工笔山水最有辨识度的色彩系统。
-dek_en: Blue-green landscape uses azurite and malachite with ochre and gold outlining to create richly coloured, decorative
-  mountain imagery, the most distinctive colour system of Chinese fine-line landscape.
+dek_en: Blue-green landscape uses azurite and malachite with ochre and gold outlining to create richly coloured, decorative mountain imagery, the most distinctive colour system of Chinese fine-line landscape.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 隋展子虔《游春图》被视为早期青绿山水代表作，唐代李思训、李昭道父子被称“大小李将军”。
-  en: Zhan Ziqian's Spring Outing is treated as an early landmark; the Tang painters Li Sixun and Li Zhaodao were known as
-    the two Li generals.
+  en: Zhan Ziqian's Spring Outing is treated as an early landmark; the Tang painters Li Sixun and Li Zhaodao were known as the two Li generals.
 - zh: 宋代王希孟《千里江山图》以长卷展现层峦青绿，矿物色的分层罩染与绢本青绿体系达到高峰。
-  en: Wang Ximeng's Thousand Li of Rivers and Mountains is a peak of the Song silk-based system, with mineral layers and long
-    panoramic mountains.
+  en: Wang Ximeng's Thousand Li of Rivers and Mountains is a peak of the Song silk-based system, with mineral layers and long panoramic mountains.
 - zh: 元明清文人水墨兴起后青绿相对边缘化，但明代仇英、清代袁江等仍以青绿与界画传统留下精工之作。
-  en: As literati ink rose in Yuan-Ming-Qing, blue-green became marginal, yet Qiu Ying and Yuan Jiang kept the meticulous
-    tradition alive.
+  en: As literati ink rose in Yuan-Ming-Qing, blue-green became marginal, yet Qiu Ying and Yuan Jiang kept the meticulous tradition alive.
 related:
 - type: pigments
   id: azurite
@@ -48,6 +44,11 @@ sources:
 - title_zh: 'Maxwell K. Hearn, Along the Riverbank: Chinese Painting, 1999'
   title_en: 'Maxwell K. Hearn, Along the Riverbank: Chinese Painting, 1999'
 today_ref: material-001
+hero: wang-ximeng-thousand-li-1113
+hero_caption_zh: 王希孟《千里江山图》，1113，绢本设色，51.5 × 1191.5 cm，北京·故宫博物院。
+hero_caption_en: Wang Ximeng, A Thousand Li of Rivers and Mountains, 1113, ink and colour on silk, 51.5 × 1191.5 cm, Palace Museum, Beijing.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

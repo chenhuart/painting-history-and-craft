@@ -15,6 +15,10 @@ title_en: Suzuki Harunobu
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 'Suzuki Harunobu《主妇与女仆》，1760s，绘画，Sheet: 28.3 × 20.9 cm (11 1/8 × 8 1/4 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Suzuki Harunobu, Woman and Maid Servant, 1760s, color woodblock print, Sheet: 28.3 × 20.9 cm (11 1/8 × 8 1/4 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -8,24 +8,20 @@ aliases:
 object_type: 画论
 period: 6 世纪
 dek_zh: “气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写”——谢赫的六法，成了此后一千五百年中国画的总纲。
-dek_en: 'Spirit resonance, bone-method brushwork, response to objects, colour according to kind, composition, and
-  transmission by copying: Xie He''s Six Principles became the framework of Chinese painting for fifteen centuries.'
+dek_en: 'Spirit resonance, bone-method brushwork, response to objects, colour according to kind, composition, and transmission by copying: Xie He''s Six Principles became the framework of Chinese painting for fifteen centuries.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 谢赫（活动于 5 世纪末—6 世纪初）著《古画品录》一卷，品评三国至南齐画家 27 人。
-  en: Xie He (active late 5th–early 6th century) wrote the Gu huapin lu, grading twenty-seven painters from the
-    Three Kingdoms to the Southern Qi.
+  en: Xie He (active late 5th–early 6th century) wrote the Gu huapin lu, grading twenty-seven painters from the Three Kingdoms to the Southern Qi.
 - zh: 六法依次为：气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写。
   en: 'The six are: qiyun shengdong, gufa yongbi, yingwu xiangxing, suilei fucai, jingying weizhi, chuanyi moxie.'
 - zh: 六法原文为“一，气韵生动是也……”；钱钟书曾提出应读作“气韵，生动是也”，断句至今有争议。
-  en: 'How to punctuate the list is disputed: Qian Zhongshu argued for reading ''qiyun: shengdong is...'' — ''spirit
-    resonance: liveliness is...''.'
+  en: 'How to punctuate the list is disputed: Qian Zhongshu argued for reading ''qiyun: shengdong is...'' — ''spirit resonance: liveliness is...''.'
 - zh: 谢赫把顾恺之列入第三品，评语“迹不逮意，声过其实”，后来张彦远替顾恺之抱不平。
-  en: Xie He placed Gu Kaizhi in the third grade, saying his brush fell short of his intention and his fame exceeded
-    his work; Zhang Yanyuan later took Gu's side.
+  en: Xie He placed Gu Kaizhi in the third grade, saying his brush fell short of his intention and his fame exceeded his work; Zhang Yanyuan later took Gu's side.
 related:
 - type: theory
   id: theory-001
@@ -43,6 +39,11 @@ sources:
 - title_zh: 钱钟书《管锥编》（论《古画品录》六法断句）
   title_en: Qian Zhongshu, Guanzhui bian, on the punctuation of the Six Principles
 en_source: editorial_round54_2027-01-02
+hero: palace-landscape-1000
+hero_caption_zh: '佚名《宫殿景观》，1000s，绢本设色，Overall: 33 × 41.6 cm (13 × 16 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Palace Landscape, 1000s, album leaf; ink, color, and gold on silk, Overall: 33 × 41.6 cm (13 × 16 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

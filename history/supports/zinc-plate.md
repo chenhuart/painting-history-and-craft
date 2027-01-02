@@ -10,8 +10,7 @@ aliases:
 object_type: 金属基底
 period: 19 世纪以后
 dek_zh: 锌板轻、廉价、易蚀刻，19 世纪被用于平版印刷、箱上绘画与工业标牌，也为近现代画家提供便宜金属面。
-dek_en: Light, cheap and easily etched, zinc served nineteenth-century lithography, painted tinware and modern painters seeking
-  an inexpensive metal ground.
+dek_en: Light, cheap and easily etched, zinc served nineteenth-century lithography, painted tinware and modern painters seeking an inexpensive metal ground.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: lissitzky-beat-whites-red-wedge-1919
+hero_caption_zh: 埃尔·利西茨基《用红色楔子击溃白军》，1919，石版画海报，未著录，未著录。
+hero_caption_en: El Lissitzky, Beat the Whites with the Red Wedge, 1919, Lithograph poster.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

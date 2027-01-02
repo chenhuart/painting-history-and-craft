@@ -13,10 +13,10 @@ years_zh: 400–1113
 years_en: 400–1113
 difficulty: 入门
 hero: gu-kaizhi-admonitions-scroll-400
-hero_caption_zh: 顾恺之（传）《女史箴图》，约 380–400，唐代摹本，绢本设色，大英博物馆。
-hero_caption_en: Attributed to Gu Kaizhi, Admonitions of the Instructress to the Court Ladies, c. 380–400, Tang dynasty copy,
-  ink and colour on silk, British Museum.
-hero_credit: 大英博物馆 · Public domain
+hero_caption_zh: 顾恺之（传）《女史箴图》，约380–400（唐摹本），绢本设色，24.37 × 343.75 厘米，伦敦·大英博物馆。
+hero_caption_en: Gu Kaizhi (attributed), Admonitions of the Instructress to the Court Ladies, c. 380–400 (Tang copy), ink and colour on silk, 24.37 × 343.75 cm, British Museum, London.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/01-line-awakening.json
 figures:
 - id: gu-kaizhi-admonitions-scroll-400

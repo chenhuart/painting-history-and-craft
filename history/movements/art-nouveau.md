@@ -15,6 +15,9 @@ title_en: Art Nouveau
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 古斯塔夫·克里姆特《吻》，1907–1908，油画（布面，金箔），180 × 180 cm，维也纳·美景宫美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

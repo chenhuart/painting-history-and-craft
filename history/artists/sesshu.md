@@ -14,6 +14,10 @@ title_en: Sesshū Tōyō
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 雪舟等楊《鸟语花香》，mid-1400s-early 1500s，绢本设色，克利夫兰艺术博物馆。
+hero_caption_en: Sesshū Tōyō, Birds and Flowers, mid-1400s-early 1500s, Hanging scroll from a triptych; ink and color on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

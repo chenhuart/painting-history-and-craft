@@ -8,25 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 19—21 世纪
 dek_zh: 战争掠夺之外，还有买来的、分来的、借来的——博物馆藏品的归属争议，往往卡在“当时合法”与“今天正当”之间。
-dek_en: 'Beyond the looted: bought, divided, borrowed. Disputes over museum holdings turn on the gap between what
-  was legal then and what is just now.'
+dek_en: 'Beyond the looted: bought, divided, borrowed. Disputes over museum holdings turn on the gap between what was legal then and what is just now.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 纳粹时期的强制出售：1998 年《华盛顿原则》之后，克里姆特《阿黛尔·布洛赫-鲍尔像》于 2006 年归还家族。
-  en: 'Nazi-era forced sales: after the 1998 Washington Principles, Klimt''s Portrait of Adele Bloch-Bauer returned
-    to the heirs in 2006.'
+  en: 'Nazi-era forced sales: after the 1998 Washington Principles, Klimt''s Portrait of Adele Bloch-Bauer returned to the heirs in 2006.'
 - zh: 2013 年古尔利特（Gurlitt）藏品曝光，约 1,500 件作品中不少出自犹太藏家；德国设立专门机构追查来源。
-  en: The Gurlitt hoard surfaced in 2013, some 1,500 works many of them from Jewish collections; Germany set up
-    a task force to trace provenances.
+  en: The Gurlitt hoard surfaced in 2013, some 1,500 works many of them from Jewish collections; Germany set up a task force to trace provenances.
 - zh: 2007 年盖蒂博物馆同意向意大利归还约 40 件文物，此前其前馆长玛丽昂·特鲁在罗马受审。
-  en: In 2007 the Getty agreed to return some forty objects to Italy; its former curator Marion True had faced trial
-    in Rome.
+  en: In 2007 the Getty agreed to return some forty objects to Italy; its former curator Marion True had faced trial in Rome.
 - zh: 柬埔寨、埃及、土耳其等国近年向欧美博物馆追索吴哥雕像、奈菲尔提提胸像等文物。
-  en: Cambodia, Egypt, Turkey and others have pursued Angkor sculptures, the Nefertiti bust and more from Western
-    museums.
+  en: Cambodia, Egypt, Turkey and others have pursued Angkor sculptures, the Nefertiti bust and more from Western museums.
 related:
 - type: institutions
   id: institution-005
@@ -37,15 +32,18 @@ related:
 - type: chapters
   id: 18-postwar-contemporary
 sources:
-- title_zh: Conference on Jewish Material Claims Against Germany 等, Washington Conference Principles on Nazi-Confiscated
-    Art, 1998
+- title_zh: Conference on Jewish Material Claims Against Germany 等, Washington Conference Principles on Nazi-Confiscated Art, 1998
   title_en: Washington Conference Principles on Nazi-Confiscated Art, 1998
 - title_zh: David Gill & Christopher Chippindale 关于文物来源“毒树”的研究
   title_en: David Gill & Christopher Chippindale on illicit antiquities provenances ('the Medici polaroids')
 - title_zh: Taskforce Schwabinger Kunstfund / Deutsches Zentrum Kulturgutverluste：古尔利特藏品来源报告
-  title_en: Report of the Schwabinger Kunstfund task force / Deutsches Zentrum Kulturgutverluste on the Gurlitt
-    holdings
+  title_en: Report of the Schwabinger Kunstfund task force / Deutsches Zentrum Kulturgutverluste on the Gurlitt holdings
 en_source: editorial_round54_2027-01-02
+hero: cma-seven-jeweled-mountain-1800
+hero_caption_zh: 佚名（馆方未著录作者）《ed Mountain》，late 1800s，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Anonymous (not recorded by the museum), Seven Jeweled Mountain, late 1800s, Ten-panel screen; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：佚名（馆方未著录作者）；馆藏号 1989.6
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Anonymous (not recorded by the museum); accession 1989.6'
 ---
 
 ## 中文

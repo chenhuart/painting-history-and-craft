@@ -17,11 +17,9 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 木炭由柳、椴或葡萄藤等软木在缺氧条件下炭化制成，质地松软、附着弱、易擦改。
-  en: Charcoal comes from soft woods such as willow, lime or vine charred without air; it is soft, lightly fixed and easily
-    erased.
+  en: Charcoal comes from soft woods such as willow, lime or vine charred without air; it is soft, lightly fixed and easily erased.
 - zh: 史前洞穴壁画与古希腊陶绘底稿均见炭质黑色；文艺复兴时期炭笔大量用于起稿。
-  en: Prehistoric cave paintings and Greek vase underdrawings used charcoal blacks; Renaissance artists used charcoal for
-    studies.
+  en: Prehistoric cave paintings and Greek vase underdrawings used charcoal blacks; Renaissance artists used charcoal for studies.
 - zh: 炭条需用固定液或胶矾水定着，否则画面易蹭花；修复时须避免过度擦洗。
   en: Charcoal needs fixative or size to prevent smudging; conservation avoids over-cleaning.
 related:
@@ -38,7 +36,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-002
 en_source: google_translate_gtx_2027-01-01
-
+hero: chauvet-cave-horses-31000bce
+hero_caption_zh: 旧石器时代佚名画师（摄影：Thomas T.）《肖维洞窟的马群壁画》，约前 36000—前 31000，岩壁木炭与赭石，洞窟壁面（原址尺度），法国·肖维洞窟。
+hero_caption_en: 'Anonymous Upper Palaeolithic painters (photo: Thomas T.), Horses in Chauvet Cave, c. 36000–31000 BCE, Charcoal and ochre on cave rock, Cave wall (in situ scale), Chauvet Cave, Ardèche, France.'
+hero_credit: Thomas T. 摄影，CC BY-SA 2.0；原作：旧石器时代佚名画师；维基共享资源
+hero_credit_en: 'Photo: Thomas T., CC BY-SA 2.0; original: anonymous Upper Palaeolithic painters; Wikimedia Commons'
 ---
 
 ## 中文

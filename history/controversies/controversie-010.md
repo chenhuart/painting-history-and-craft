@@ -8,25 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 20 世纪以后
 dek_zh: 1971 年，琳达·诺克林问了一个简单的问题：“为什么没有伟大的女性艺术家？”答案不在天赋，而在制度。
-dek_en: 'In 1971 Linda Nochlin asked a simple question: ''Why have there been no great women artists?'' The answer
-  lay not in talent but in institutions.'
+dek_en: 'In 1971 Linda Nochlin asked a simple question: ''Why have there been no great women artists?'' The answer lay not in talent but in institutions.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 巴黎国立高等美术学院直到 1897 年才正式招收女生，此前女性无法接受系统的人体与历史画训练。
-  en: The École des Beaux-Arts in Paris only admitted women in 1897; until then they had no access to the figure
-    and history-painting training that made a academic career.
+  en: The École des Beaux-Arts in Paris only admitted women in 1897; until then they had no access to the figure and history-painting training that made a academic career.
 - zh: 1971 年琳达·诺克林在《ARTnews》发表《为什么没有伟大的女性艺术家？》，把问题指向体制而非天才。
-  en: Linda Nochlin's 'Why Have There Been No Great Women Artists?' appeared in ARTnews in 1971 and pointed to institutions
-    rather than genius.
+  en: Linda Nochlin's 'Why Have There Been No Great Women Artists?' appeared in ARTnews in 1971 and pointed to institutions rather than genius.
 - zh: 1976 年哈里斯与诺克林在洛杉矶郡立美术馆策划《1550—1950 年的女性艺术家》。
-  en: In 1976 Ann Sutherland Harris and Nochlin curated Women Artists, 1550–1950 at the Los Angeles County Museum
-    of Art.
+  en: In 1976 Ann Sutherland Harris and Nochlin curated Women Artists, 1550–1950 at the Los Angeles County Museum of Art.
 - zh: 阿特米希娅、贝尔特·莫里索、罗莎·博纳尔等作品，曾长期被归入“无名氏”或男性亲属名下。
-  en: Works by Artemisia Gentileschi, Berthe Morisot and Rosa Bonheur were long catalogued as anonymous or reassigned
-    to male relatives.
+  en: Works by Artemisia Gentileschi, Berthe Morisot and Rosa Bonheur were long catalogued as anonymous or reassigned to male relatives.
 related:
 - type: artists
   id: frida-kahlo
@@ -44,6 +39,11 @@ sources:
 - title_zh: Guerrilla Girls, The Guerrilla Girls' Bedside Companion to the History of Western Art, 1998
   title_en: Guerrilla Girls, The Guerrilla Girls' Bedside Companion to the History of Western Art, 1998
 en_source: editorial_round54_2027-01-02
+hero: curated-eur-1620-judith-slaying-holofernes-99cc17
+hero_caption_zh: 阿耳忒弥西亚·真蒂莱斯基《阿耳忒弥西亚·真蒂莱斯基《朱迪斯斩杀赫罗弗尼斯》》，约1620年，布面油画。
+hero_caption_en: Artemisia Gentileschi, Judith Slaying Holofernes, c. 1620, Oil on canvas.
+hero_credit: 维基共享资源，Public domain；原作：阿耳忒弥西亚·真蒂莱斯基；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Artemisia Gentileschi; file page checked 2026-12-29'
 ---
 
 ## 中文

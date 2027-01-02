@@ -39,6 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: aic-landscape-window-overlooking-the-woods-1899
+hero_caption_zh: 'Édouard Jean Vuillard《Landscape: Window Overlooking the Woods》，1899，布面油画，美国·芝加哥艺术博物馆。'
+hero_caption_en: 'Édouard Vuillard (French, 1868-1940), Landscape: Window Overlooking the Woods, 1899, Oil on canvas, Art Institute of Chicago, USA.'
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Édouard Jean Vuillard；馆藏号 1981.77
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Édouard Vuillard (French, 1868-1940); accession 1981.77'
 ---
 
 ## 中文

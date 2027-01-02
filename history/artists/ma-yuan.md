@@ -17,6 +17,10 @@ title_en: Ma Yuan
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 馬遠《松下观鹿》，1127–1279，绢本设色，克利夫兰艺术博物馆。
+hero_caption_en: Ma Yuan, Watching the Deer by a Pine Shaded Stream, 1127–1279, Album leaf; ink and light color on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

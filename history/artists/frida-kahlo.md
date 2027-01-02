@@ -11,9 +11,10 @@ years_zh: 1907–1954
 years_en: 1907–1954
 difficulty: 入门
 hero: auto-c6739d13
-hero_caption_zh: John Hamilton Glass，“Kirkcaldy fishing boat in harbour”，1925，未著录。
-hero_caption_en: John Hamilton Glass, Kirkcaldy Fishing Boat in Harbour, 1925, Not recorded.
-hero_credit: 未著录 · Public domain
+hero_caption_zh: 同期图版（非作者作品）：John Hamilton Glass，“Kirkcaldy fishing boat in harbour”，1925，未著录。
+hero_caption_en: 'Period reference (not by the subject): John Hamilton Glass, Kirkcaldy Fishing Boat in Harbour, 1925, watercolour.'
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/frida-kahlo.json
 figures:
 - id: auto-c6739d13

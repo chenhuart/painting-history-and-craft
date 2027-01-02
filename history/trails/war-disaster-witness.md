@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 盎格鲁-诺曼佚名绣工（摄影：Myrabella）《贝叶挂毯：哈雷彗星与哈罗德加冕》，约 1070 年代，亚麻布羊毛刺绣，挂毯全长约 70 米（此段为局部），法国·贝叶挂毯博物馆。
+hero_caption_en: 'Anonymous Anglo-Norman embroiderers (photo: Myrabella), Bayeux Tapestry: Halley''s Comet and Harold''s Coronation, c. 1070s, Wool embroidery on linen, Full embroidery c. 70 m long (detail), Musée de la Tapisserie de Bayeux, France.'
+hero_credit: Myrabella 摄影，Public domain；原作：盎格鲁-诺曼佚名绣工；维基共享资源
+hero_credit_en: 'Photo: Myrabella, public domain; original: anonymous Anglo-Norman embroiderers; Wikimedia Commons'
 ---
 
 ## 中文

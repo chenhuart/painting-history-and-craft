@@ -40,7 +40,11 @@ sources:
   title_en: Anthea Callen, The Art of Impressionism, 2000
 today_ref: impressionism
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-madame-cezanne-in-a-yellow-chair-1893
+hero_caption_zh: Paul Cezanne《Madame Cezanne in a Yellow Chair》，1888–90，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Paul Cezanne (French, 1839–1906), Madame Cezanne in a Yellow Chair, 1888–90, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Paul Cezanne；馆藏号 1948.54
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Paul Cezanne (French, 1839–1906); accession 1948.54'
 ---
 
 ## 中文

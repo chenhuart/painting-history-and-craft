@@ -8,25 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 宋—清
 dek_zh: 从宋人“士人画”到董其昌的南北宗，再到 20 世纪初“革王画的命”——文人画与院体之争跨越了近千年。
-dek_en: From the Song literati's 'painting of the scholar' to Dong Qichang's schools and the 1918 call to 'revolutionize
-  the painting of Wang', the quarrel between literati and academy ran for nearly a thousand years.
+dek_en: From the Song literati's 'painting of the scholar' to Dong Qichang's schools and the 1918 call to 'revolutionize the painting of Wang', the quarrel between literati and academy ran for nearly a thousand years.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 北宋苏轼、邓椿等人抬高“士人画”，把它与工匠性的“画工”区分开来。
-  en: Su Shi and Deng Chun in the Northern Song elevated the 'painter-scholar' and set him apart from the artisan
-    'picture craftsman'.
+  en: Su Shi and Deng Chun in the Northern Song elevated the 'painter-scholar' and set him apart from the artisan 'picture craftsman'.
 - zh: 宋代画院以“院体”为标准，明代院体与浙派（戴进、吴伟）一度占据画坛主流。
-  en: The Song painting academy made a court manner its standard; in the Ming the court style and the Zhe school
-    (Dai Jin, Wu Wei) dominated for a time.
+  en: The Song painting academy made a court manner its standard; in the Ming the court style and the Zhe school (Dai Jin, Wu Wei) dominated for a time.
 - zh: 清代郎世宁等西洋画师供职内廷，中国画家批评其“笔法全无，虽工亦匠”。
-  en: In the Qing, Giuseppe Castiglione and other European painters served the court; Chinese painters judged their
-    work 'all craft, no brush'.
+  en: In the Qing, Giuseppe Castiglione and other European painters served the court; Chinese painters judged their work 'all craft, no brush'.
 - zh: 1917 年康有为《万木草堂藏画目》斥文人画衰落，1918 年陈独秀提出“美术革命”，要革王画的命。
-  en: In 1917 Kang Youwei blamed literati painting for decline; in 1918 Chen Duxiu called for an 'art revolution'
-    against the school of Wang.
+  en: In 1917 Kang Youwei blamed literati painting for decline; in 1918 Chen Duxiu called for an 'art revolution' against the school of Wang.
 related:
 - type: movements
   id: ming-literati
@@ -42,9 +37,13 @@ sources:
 - title_zh: 邹一桂《小山画谱》（乾隆年间）
   title_en: Zou Yigui, Xiaoshan huapu (Treatise on Painting, Qianlong period)
 - title_zh: 康有为《万木草堂藏画目》序，1917；陈独秀《美术革命——答吕澂》，《新青年》1918
-  title_en: 'Kang Youwei, preface to Wanmu caotang canghua mu, 1917; Chen Duxiu, ''Art Revolution: Answer to Lü
-    Cheng'', New Youth, 1918'
+  title_en: 'Kang Youwei, preface to Wanmu caotang canghua mu, 1917; Chen Duxiu, ''Art Revolution: Answer to Lü Cheng'', New Youth, 1918'
 en_source: editorial_round54_2027-01-02
+hero: palace-landscape-1000
+hero_caption_zh: '佚名《宫殿景观》，1000s，绢本设色，Overall: 33 × 41.6 cm (13 × 16 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Palace Landscape, 1000s, album leaf; ink, color, and gold on silk, Overall: 33 × 41.6 cm (13 × 16 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -15,6 +15,10 @@ title_en: El Greco
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 埃尔·格列柯《托莱多风景》，约1599–1600，油画，121.3 × 108.6 cm，纽约·大都会艺术博物馆。
+hero_caption_en: El Greco, View of Toledo, c. 1599–1600, oil painting, 121.3 × 108.6 cm, The Metropolitan Museum of Art, New York.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

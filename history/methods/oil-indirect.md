@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 15—19 世纪欧洲学院传统
 dek_zh: 间接法先以单色或褐色底层完成素描与明暗，再通过多层透明罩染逐步建立色彩，画面平滑、层次深，是学院派油画的基本方法。
-dek_en: Indirect painting builds a monochrome or brown underpainting for drawing and values, then adds transparent glazes
-  layer by layer, producing smooth, deep colour as the academic method par excellence.
+dek_en: Indirect painting builds a monochrome or brown underpainting for drawing and values, then adds transparent glazes layer by layer, producing smooth, deep colour as the academic method par excellence.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 间接法建立在快干油层或蛋彩底层之上，常包括底色、明暗底层、中间塑造、透明罩染和最终上光。
-  en: It relies on a dried oil or tempera base with priming, monochrome underpainting, modelling, transparent glazes and final
-    varnish.
+  en: It relies on a dried oil or tempera base with priming, monochrome underpainting, modelling, transparent glazes and final varnish.
 - zh: 透明罩染利用薄油层的光学透射，让下层明暗透出，从而得到饱和而透气的暗部与肤色，但每层须充分干燥。
-  en: Glazing uses thin translucent oil layers over dried underpainting so light passes through, giving saturated luminous
-    darks and flesh, but each layer must dry.
+  en: Glazing uses thin translucent oil layers over dried underpainting so light passes through, giving saturated luminous darks and flesh, but each layer must dry.
 - zh: 19 世纪以后直接画法与户外写生兴起，间接法退居学院训练与特定风格，但修复和材料研究仍视其为理解老画结构的核心。
-  en: In the nineteenth century direct painting and plein-air work reduced its dominance, but conservation still treats it
-    as key to understanding old-master structure.
+  en: In the nineteenth century direct painting and plein-air work reduced its dominance, but conservation still treats it as key to understanding old-master structure.
 related:
 - type: media
   id: linseed-oil
@@ -48,6 +44,11 @@ sources:
 - title_zh: 'Ernst van de Wetering, Rembrandt: The Painter at Work, 1997'
   title_en: 'Ernst van de Wetering, Rembrandt: The Painter at Work, 1997'
 today_ref: a06
+hero: cma-the-crucifixion-with-a-carthusian-monk-1455
+hero_caption_zh: Rogier van der Weyden《The Crucifixion with a Carthusian Monk》，1460，油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Rogier van der Weyden (Flemish, c. 1399–1464), The Crucifixion with a Carthusian Monk, 1460, Oil and gold on wood, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Rogier van der Weyden；馆藏号 1931.449
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Rogier van der Weyden (Flemish, c. 1399–1464); accession 1931.449'
 ---
 
 ## 中文

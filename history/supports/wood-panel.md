@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画基底
 period: 古代至今；13–16 世纪欧洲盛期
 dek_zh: 橡木、椴木、杨木与山毛榉被拼成平板，经榫卯或布条加固，成为祭坛画与肖像画最主要的支撑。
-dek_en: Oak, lime, poplar and beech boards, joined and reinforced with battens or fabric, carried altarpieces and portraits
-  from the Middle Ages into the Renaissance.
+dek_en: Oak, lime, poplar and beech boards, joined and reinforced with battens or fabric, carried altarpieces and portraits from the Middle Ages into the Renaissance.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: panel
 en_source: google_translate_gtx_2027-01-01
-
+hero: durer-self-portrait-1500
+hero_caption_zh: 阿尔布雷希特·丢勒《自画像（二十八岁）》，1500，油画，67.1 × 48.9 cm，慕尼黑·老绘画陈列馆。
+hero_caption_en: Albrecht Dürer, Self-Portrait at the Age of 28, 1500, oil painting, 67.1 × 48.9 cm, Alte Pinakothek, Munich.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

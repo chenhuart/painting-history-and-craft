@@ -13,10 +13,8 @@ years_zh: 1839–1906
 years_en: 1839–1906
 difficulty: 进阶
 hero: cezanne-card-players-1892
-hero_caption_zh: 保罗·塞尚《玩牌者》，1890–1892，布面油画，65.4 × 81.9 厘米，纽约·大都会艺术博物馆。三个男人围坐在白木桌旁打牌，另一个男人抱臂站在后面抽烟斗；桌上散着纸牌和一只陶烟斗，墙上挂着四只烟斗。
-hero_caption_en: Paul Cézanne, The Card Players, 1890–92, oil on canvas, 65.4 × 81.9 cm, The Metropolitan Museum of Art, New
-  York. Three men sit at a white wooden table playing cards while a fourth stands behind them, arms crossed, smoking; cards
-  and a clay pipe lie on the table, four pipes hang on the wall.
+hero_caption_zh: 保罗·塞尚《玩牌者》，1890–92，油画，65.4 × 81.9 厘米，纽约·大都会艺术博物馆。
+hero_caption_en: Paul Cézanne, The Card Players, 1890–92, Oil on canvas, 65.4 × 81.9 cm, The Metropolitan Museum of Art, New York.
 hero_credit: 大都会艺术博物馆 · CC0
 hero_credit_en: The Metropolitan Museum of Art · CC0
 image_pack: curation/image-packs/paint/cezanne.json

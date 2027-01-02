@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 后古典玛雅佚名画师《页）》，约 12—13 世纪（后古典玛雅），树皮纸写本彩绘，页面约 19 × 12 cm，墨西哥·国立人类学博物馆（墨西哥城）。
+hero_caption_en: Anonymous Postclassic Maya painters, Grolier Codex, page 4, c. 12th–13th century (Postclassic Maya), Painted bark-paper codex, Page c. 19 × 12 cm, Museo Nacional de Antropología, Mexico City.
+hero_credit: 原作：后古典玛雅佚名画师；维基共享资源（Public domain）
+hero_credit_en: 'Original: anonymous Postclassic Maya painters; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

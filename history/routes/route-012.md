@@ -39,6 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: album-of-landscape-paintings-illustrating-old-poems-a-scholar--1745
+hero_caption_zh: 華喦《古诗为画册：书案旁侍童研墨图》，1745，纸本设色，克利夫兰艺术博物馆。
+hero_caption_en: 'Hua Yan, Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink, 1745, Album leaf; ink and light color on paper, Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

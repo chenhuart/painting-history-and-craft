@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 克什米尔风格佚名画师与塑匠（摄影：Sumita Roy Dutta）《阿尔奇寺杜康殿壁画与彩塑》，约 11—12 世纪，壁画与彩塑，殿堂壁面与塑像（原址尺度），印度·拉达克阿尔奇寺。
+hero_caption_en: 'Anonymous Kashmiri-style painters and sculptors (photo: Sumita Roy Dutta), Alchi Monastery Mural and Sculpture, c. 11th–12th century, Mural painting and painted sculpture, Hall walls and sculpture (in situ), Alchi Monastery, Ladakh, India.'
+hero_credit: Sumita Roy Dutta 摄影，CC BY-SA 4.0；原作：克什米尔风格佚名画师与塑匠；维基共享资源
+hero_credit_en: 'Photo: Sumita Roy Dutta, CC BY-SA 4.0; original: anonymous Kashmiri-style painters and sculptors; Wikimedia Commons'
 ---
 
 ## 中文

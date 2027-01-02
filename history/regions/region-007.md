@@ -39,6 +39,10 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: whistler-arrangement-grey-black-1871
+hero_caption_zh: 詹姆斯·麦克尼尔·惠斯勒《灰与黑的协奏曲：画家母亲肖像》，1871，油画（布面），144.3 × 162.4 cm，巴黎·奥赛博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

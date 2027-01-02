@@ -13,10 +13,8 @@ years_zh: 1907–1930
 years_en: 1907–1930
 difficulty: 入门
 hero: gris-portrait-of-picasso-1912
-hero_caption_zh: 格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。毕加索的头被拆成几个面：正面的眼睛、侧面的鼻子、俯视的额头；手像一把折扇，握着调色板；背景和人物由同一套灰蓝、灰褐的切面组成。
-hero_caption_en: 'Gris, Portrait of Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, The Art Institute of Chicago. Picasso''s
-  head is broken into planes: a frontal eye, a profile nose, a forehead seen from above; the hand opens like a fan, holding
-  a palette; figure and background are built from the same grey-blue and grey-brown facets.'
+hero_caption_zh: 胡安·格里斯《毕加索肖像》，1912，油画（布面），93.5 × 74.3 cm，芝加哥艺术博物馆。
+hero_caption_en: Juan Gris, Portrait of Pablo Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, Art Institute of Chicago.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/11-cubism-and-abstraction.json

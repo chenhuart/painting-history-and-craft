@@ -39,6 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: aic-girl-standing-before-a-mirror-1668
+hero_caption_zh: Caspar Netscher《Girl Standing before a Mirror》，1668，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Caspar Netscher (Dutch, 1639–1684), Girl Standing before a Mirror, 1668, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Caspar Netscher；馆藏号 1925.718
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Caspar Netscher (Dutch, 1639–1684); accession 1925.718'
 ---
 
 ## 中文

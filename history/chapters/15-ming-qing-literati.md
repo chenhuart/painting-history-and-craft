@@ -14,11 +14,8 @@ years_zh: 1467–1800
 years_en: 1467–1800
 difficulty: 入门
 hero: shen-zhou-loft-mount-lu-1467
-hero_caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 厘米，台北国立故宫博物院。主峰几乎顶到画面上缘，瀑布从左侧落下，山脚小路上站着两个极小的人；右上是“庐山高”三字与长题，写明这是给老师陈宽七十寿辰的礼物。
+hero_caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 cm，台北·国立故宫博物院。
 hero_caption_en: Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei.
-  The main peak almost reaches the top edge, a waterfall falls at the left, two tiny figures stand on a path at the foot;
-  at the upper right the three characters 'Lofty Mount Lu' and a long inscription name the painting as a gift for his teacher
-  Chen Kuan's seventieth birthday.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/15-ming-qing-literati.json

@@ -8,25 +8,20 @@ aliases:
 object_type: 画论
 period: 13 世纪
 dek_zh: “作画贵有古意，若无古意，虽工无益。”赵孟頫把“古”当作革新——越过南宋院体，回到唐五代；又说“书画本来同”。
-dek_en: '''In painting, value is in the ancient intent; without it, however skilled, the work is nothing.'' Zhao
-  Mengfu used antiquity as reform — and argued that calligraphy and painting are one.'
+dek_en: '''In painting, value is in the ancient intent; without it, however skilled, the work is nothing.'' Zhao Mengfu used antiquity as reform — and argued that calligraphy and painting are one.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 赵孟頫（1254—1322），字子昂，号松雪道人，湖州人，宋宗室后裔，入元官至翰林学士承旨。
-  en: Zhao Mengfu (1254–1322), style Songxue, of Huzhou, a Song imperial clansman who served the Yuan to the rank
-    of Hanlin academician.
+  en: Zhao Mengfu (1254–1322), style Songxue, of Huzhou, a Song imperial clansman who served the Yuan to the rank of Hanlin academician.
 - zh: “作画贵有古意，若无古意，虽工无益……吾所作画，似乎简率，然识者知其近古，故以为佳。”
-  en: '''Painting values the ancient intent... my own paintings look perhaps simple and careless, but those who
-    know see that they are near the ancient.'''
+  en: '''Painting values the ancient intent... my own paintings look perhaps simple and careless, but those who know see that they are near the ancient.'''
 - zh: 《秀石疏林图》题诗：“石如飞白木如籀，写竹还应八法通。若也有人能会此，须知书画本来同。”
-  en: 'His quatrain on Old Trees and Bamboo: ''Rocks like flying-white, trees like seal script, bamboo through the
-    eight methods — who understands this knows calligraphy and painting were always one.'''
+  en: 'His quatrain on Old Trees and Bamboo: ''Rocks like flying-white, trees like seal script, bamboo through the eight methods — who understands this knows calligraphy and painting were always one.'''
 - zh: 代表作《鹊华秋色图》（1295）、《水村图》（1302）、《秋郊饮马图》，开元代文人画之先。
-  en: Works such as Autumn Colors on the Que and Hua Mountains (1295) and Water Village (1302) opened the way for
-    Yuan literati painting.
+  en: Works such as Autumn Colors on the Que and Hua Mountains (1295) and Water Village (1302) opened the way for Yuan literati painting.
 related:
 - type: movements
   id: yuan-literati
@@ -40,11 +35,15 @@ sources:
 - title_zh: 赵孟頫题跋（“作画贵有古意”条，见《清河书画舫》等录）
   title_en: Zhao Mengfu's colophons (the 'ancient intent' passage, recorded in Qinghe shuhuafang and other compilations)
 - title_zh: 赵孟頫《秀石疏林图》《鹊华秋色图》《水村图》，故宫博物院、台北故宫博物院藏
-  title_en: Zhao Mengfu, Old Trees and Bamboo; Autumn Colors on the Que and Hua Mountains; Water Village (Palace
-    Museum, Beijing / Taipei)
+  title_en: Zhao Mengfu, Old Trees and Bamboo; Autumn Colors on the Que and Hua Mountains; Water Village (Palace Museum, Beijing / Taipei)
 - title_zh: 何惠鉴、方闻等关于元代文人画的研究
   title_en: Wai-kam Ho; Wen C. Fong, studies on Yuan literati painting
 en_source: editorial_round54_2027-01-02
+hero: river-village-fisherman-s-joy-1298
+hero_caption_zh: '趙孟頫《河畔村庄：渔夫的喜悦》，c. 1302–3，绢本设色，Overall: 28.6 × 30 cm (11 1/4 × 11 13/16 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Zhao Mengfu, River Village: Fisherman''s Joy, c. 1302–3, Fan painting mounted as album leaf; ink and color on silk, Overall: 28.6 × 30 cm (11 1/4 × 11 13/16 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

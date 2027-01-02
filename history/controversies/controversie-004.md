@@ -8,16 +8,14 @@ aliases:
 object_type: 艺术争议
 period: '1874'
 dek_zh: “印象派”原本是评论家嘲笑莫奈一幅海景的挖苦话；几个月后，它成了这批画家自己的名字。
-dek_en: “Impressionist” began as a critic's sneer at a Monet seascape; within a few years the painters were using
-  it themselves.
+dek_en: “Impressionist” began as a critic's sneer at a Monet seascape; within a few years the painters were using it themselves.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1874 年 4 月，一批被沙龙拒绝的画家在巴黎纳达尔工作室自办展览，共 30 人、165 件。
-  en: 'In April 1874 a group of artists rejected by the Salon opened their own show in Nadar''s Paris studio: 30
-    exhibitors, 165 works.'
+  en: 'In April 1874 a group of artists rejected by the Salon opened their own show in Nadar''s Paris studio: 30 exhibitors, 165 works.'
 - zh: 莫奈的《印象·日出》（1872）被批评家路易·勒鲁瓦借来作讽刺文章的标题。
   en: Monet's Impression, Sunrise (1872) gave the critic Louis Leroy the title of his satirical review.
 - zh: 勒鲁瓦的文章《印象派展览会》1874 年 4 月 25 日刊于《喧噪报》。
@@ -41,6 +39,10 @@ sources:
 - title_zh: Marianne Mathieu 等, Impression(s) soleil levant, 2014
   title_en: Catalogue of the 1874 exhibition, Musée Marmottan Monet, 2014
 en_source: editorial_round54_2027-01-02
+hero: monet-impression-sunrise-1872
+hero_caption_zh: 克劳德·莫奈《印象·日出》，1872，油画（布面），48 × 63 cm，巴黎·马蒙丹莫奈美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，油画，98.5 × 118.5 厘米，蓬皮杜中心（法国国家现代艺术博物馆）。
+hero_caption_en: Henri Matisse, Luxe, calme et volupté, 1904, Oil on canvas, 98.5 × 118.5 cm, Centre Pompidou, Musée national d'art moderne.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -8,16 +8,14 @@ aliases:
 object_type: 画论
 period: 19 世纪
 dek_zh: 1843 年，年轻的拉斯金为特纳辩护，写出《现代画家》：画的价值在于“对自然的忠实”，在于伟大思想的数量。
-dek_en: 'In 1843 the young Ruskin wrote Modern Painters in defence of Turner: the worth of a picture lies in its
-  truth to nature and in the greatness of its ideas.'
+dek_en: 'In 1843 the young Ruskin wrote Modern Painters in defence of Turner: the worth of a picture lies in its truth to nature and in the greatness of its ideas.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 约翰·拉斯金（1819—1900），英国艺术评论家，1843 年出版《现代画家》第一卷（署名“牛津毕业生”）。
-  en: John Ruskin (1819–1900), English critic, published the first volume of Modern Painters in 1843 under the pseudonym
-    'A Graduate of Oxford'.
+  en: John Ruskin (1819–1900), English critic, published the first volume of Modern Painters in 1843 under the pseudonym 'A Graduate of Oxford'.
 - zh: 《现代画家》共五卷（1843—1860），为特纳辩护，主张“对自然的忠实”。
   en: Modern Painters ran to five volumes (1843–60), defending Turner and demanding 'truth to nature'.
 - zh: 他指出画家的最高目标是把最伟大的思想传达给观者；提出“情感谬误”（pathetic fallacy）等概念。
@@ -41,6 +39,11 @@ sources:
 - title_zh: 'Tim Hilton, John Ruskin: The Early Years, 2000'
   title_en: 'Tim Hilton, John Ruskin: The Early Years, 2000'
 en_source: editorial_round54_2027-01-02
+hero: turner-snow-storm-1842
+hero_caption_zh: 约瑟夫·马洛德·威廉·透纳《暴风雪——港口外的汽船》，1842，油画，91.4 × 121.9 厘米，伦敦·泰特美术馆。
+hero_caption_en: J. M. W. Turner, Snow Storm — Steam-Boat off a Harbour's Mouth, 1842, Oil on canvas, 91.4 × 121.9 cm, Tate Britain, London.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

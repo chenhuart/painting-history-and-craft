@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: giotto-lamentation-1305ce
+hero: aic-final-study-for-bathers-at-asnieres-1883
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: Georges Seurat《Final Study for "Bathers at Asnières"》，1883，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Georges Seurat (French, 1859-1891), Final Study for "Bathers at Asnières", 1883, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Georges Seurat；馆藏号 1962.578
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Georges Seurat (French, 1859-1891); accession 1962.578'
 ---
 
 ## 中文

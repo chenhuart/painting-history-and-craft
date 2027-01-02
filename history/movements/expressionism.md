@@ -13,10 +13,8 @@ years_zh: 1905–1925
 years_en: 1905–1925
 difficulty: 入门
 hero: munch-scream-1893
-hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与粉彩绘于纸板，91 × 73.5 厘米，奥斯陆·挪威国家博物馆。天空被画成橙红的波纹，一个人站在桥上捂住耳朵，脸像骷髅；身后两个人继续往前走，水面是深蓝的漩涡。
-hero_caption_en: Edvard Munch, The Scream, 1893, tempera and pastel on cardboard, 91 × 73.5 cm, National Museum, Oslo. The
-  sky ripples orange-red, a figure stands on the bridge covering his ears, face like a skull; two others walk on behind him,
-  the water a deep blue swirl.
+hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与粉彩，91 × 73.5 厘米，奥斯陆·挪威国家博物馆。
+hero_caption_en: Edvard Munch, The Scream, 1893, Tempera and pastel on cardboard, 91 × 73.5 cm, National Museum of Art, Architecture and Design, Oslo.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/expressionism.json

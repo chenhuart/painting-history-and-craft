@@ -13,8 +13,7 @@ first_attested: 中国传统制色法中的分色产物，明清画论与颜料�
 peak: 工笔重彩、人物面部、花卉与山水暖色；与朱砂、赭石搭配形成层次。
 decline_or_change: 工艺仍存于传统颜料铺，但现代画材多以合成朱砂或混合橙红替代；因含汞，使用受限制。
 dek_zh: 同一块朱砂里浮出的最细颗粒，色偏橙、质偏柔，是工笔画里区别“朱”与“朱磦”的关键。
-dek_en: The finest, lightest fraction floating from washed cinnabar is warmer and softer—the key difference between zhu and
-  zhupiao in Chinese painting.
+dek_en: The finest, lightest fraction floating from washed cinnabar is warmer and softer—the key difference between zhu and zhupiao in Chinese painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: palace-landscape-1000
+hero_caption_zh: '佚名《宫殿景观》，1000s，绢本设色，Overall: 33 × 41.6 cm (13 × 16 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Palace Landscape, 1000s, album leaf; ink, color, and gold on silk, Overall: 33 × 41.6 cm (13 × 16 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

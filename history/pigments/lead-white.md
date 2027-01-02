@@ -13,23 +13,20 @@ first_attested: 古希腊—罗马时期已有制造记载；中国《天工开�
 peak: 15–19 世纪欧洲油画的核心白色与底子；荷兰、佛兰德斯与意大利画家大量使用，并用于调浅肤色、天空与高光。
 decline_or_change: 19 世纪锌白、20 世纪钛白兴起后逐步退出日常油画白；因含铅，现代表演与教学中受严格限制，但修复与历史研究仍重视其独特性能。
 dek_zh: 铅白不只是白色：它决定了欧洲油画的底层、慢干、厚度与光泽，也留下了铅中毒的职业史。
-dek_en: 'Lead white was more than a white: it shaped the ground, drying, body and lustre of European oil painting and left
-  a history of lead poisoning.'
+dek_en: 'Lead white was more than a white: it shaped the ground, drying, body and lustre of European oil painting and left a history of lead poisoning.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 铅白由铅片接触醋酸蒸气与二氧化碳制成，传统分荷兰法与沉淀法；熟化后细白柔润。
-  en: Lead white was made by exposing lead to acetic acid vapour and carbon dioxide; Dutch and stack processes produced a
-    fine white.
+  en: Lead white was made by exposing lead to acetic acid vapour and carbon dioxide; Dutch and stack processes produced a fine white.
 - zh: 与亚麻仁油调合后遮盖力强、干燥快，适合做底、塑形和高光。
   en: In linseed oil it is opaque, dries relatively fast and excels in grounds, modelling and highlights.
 - zh: 铅白长期与含硫颜料或空气污染物接触会变黑，生成硫化铅。
   en: Lead white can darken to black lead sulfide in contact with sulfur-bearing pigments or polluted air.
 - zh: 在东亚，铅白常称“铅粉”，用于仕女面部与工笔提白，但易受潮变黑。
-  en: In East Asia, lead white was known as lead powder and used for faces and fine-line painting, but darkens with moisture
-    and sulfur.
+  en: In East Asia, lead white was known as lead powder and used for faces and fine-line painting, but darkens with moisture and sulfur.
 related:
 - type: pigments
   id: zinc-white
@@ -49,7 +46,11 @@ sources:
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: oil
 en_source: google_translate_gtx_2027-01-01
-
+hero: flowers-in-a-glass-1606
+hero_caption_zh: Ambrosius Bosschaert《玻璃瓶中的鲜花》，1606，绘画，克利夫兰艺术博物馆。
+hero_caption_en: Ambrosius Bosschaert, Flowers in a Glass, 1606, oil on copper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

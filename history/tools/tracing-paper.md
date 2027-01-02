@@ -11,16 +11,14 @@ aliases:
 object_type: 转印材料
 period: 中世纪以来（油纸），19 世纪工业纸普及
 dek_zh: 把薄而半透明的纸覆在原稿上描出轮廓，再用炭粉、压痕或复写纸转到新载体——这是画坊最实用的复制技术之一。
-dek_en: A thin translucent sheet laid over a drawing lets an artist trace contours, then transfer them by carbon dust, incising
-  or carbon paper.
+dek_en: A thin translucent sheet laid over a drawing lets an artist trace contours, then transfer them by carbon dust, incising or carbon paper.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 早期透明纸由浸油纸、羊皮纸或薄绸制成；19 世纪漂白木浆薄纸与硫酸纸普及。
-  en: Early translucent papers were oiled paper, parchment or thin silk; nineteenth-century thin wood-pulp and acid-free tracing
-    papers spread.
+  en: Early translucent papers were oiled paper, parchment or thin silk; nineteenth-century thin wood-pulp and acid-free tracing papers spread.
 - zh: 转印可经背描、炭粉擦印或针孔刺点完成；不同方法留下的痕迹不同。
   en: Transfer works by tracing with soft pencil, rubbing charcoal on the back, or pricking, leaving distinct traces.
 - zh: 透光描摹能解决比例与轮廓问题，但风格、体积与色彩仍依赖画家。
@@ -39,7 +37,11 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: pissarro-rue-saint-lazare-1897
+hero_caption_zh: 卡米耶·毕沙罗《巴黎圣拉扎尔街》，1897，石版画，21 × 14.2 cm（图像），克利夫兰艺术博物馆。
+hero_caption_en: Camille Pissarro, Rue Saint-Lazare, Paris, 1897, lithograph, 21 × 14.2 cm (image), Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 ---
 
 ## 中文

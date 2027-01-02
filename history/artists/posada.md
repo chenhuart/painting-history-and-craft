@@ -16,6 +16,10 @@ title_en: José Guadalupe Posada
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 何塞·瓜达卢佩·波萨达《卡特里娜骷髅头》，c. 1910，版画，34.5 × 23 cm，Google Art Project。
+hero_caption_en: José Guadalupe Posada, Calavera de la Catrina (Skull of the Female Dandy), c. 1910, print, 34.5 × 23 cm, Google Art Project.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

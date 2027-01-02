@@ -15,6 +15,10 @@ title_en: Lucas Cranach the Elder
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: Lucas Cranach the Elder《基督受洗》，1530s，木板油画，克利夫兰艺术博物馆。
+hero_caption_en: Lucas Cranach the Elder, The Baptism of Christ, 1530s, oil on wood, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

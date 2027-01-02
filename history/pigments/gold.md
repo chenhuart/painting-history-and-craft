@@ -14,8 +14,7 @@ first_attested: 古埃及、美索不达米亚、中国商周与先秦已用金�
 peak: 拜占庭圣像与哥特金底、文艺复兴早期祭坛画；中国唐宋宗教画、宫廷建筑、壁画与工笔重彩。
 decline_or_change: 16 世纪以后油画兴起与金底减少，使金在架上画中退回装饰；但宗教、宫廷与当代艺术中持续使用。
 dek_zh: 金不是“金色颜料”，而是真正的金属：它反射光、永不氧化，也把财富、信仰与权力带进画面。
-dek_en: 'Gold is not a yellow pigment but a metal: it reflects light, never tarnishes and brings wealth, faith and power into
-  the image.'
+dek_en: 'Gold is not a yellow pigment but a metal: it reflects light, never tarnishes and brings wealth, faith and power into the image.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -45,7 +44,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: gold-leaf
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-coronation-of-the-virgin-1420
+hero_caption_zh: Fra Angelico《Coronation of the Virgin》，1420s，蛋彩画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Fra Angelico (Italian, 1400–1455), Coronation of the Virgin, 1420s, Tempera and gold on wood panel, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Fra Angelico；馆藏号 1944.79
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Fra Angelico (Italian, 1400–1455); accession 1944.79'
 ---
 
 ## 中文

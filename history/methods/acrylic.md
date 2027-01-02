@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 1950 年代—至今
 dek_zh: 丙烯以丙烯酸聚合物乳液为粘合剂，可水稀释、快干、成膜柔韧，既能透明罩染也能厚涂，成为20世纪后半叶最普及的绘画媒介之一。
-dek_en: Acrylic binds pigment in an acrylic polymer emulsion, thins with water, dries quickly and forms a flexible film; it
-  can be glazed or applied thickly and became a dominant medium after 1950.
+dek_en: Acrylic binds pigment in an acrylic polymer emulsion, thins with water, dries quickly and forms a flexible film; it can be glazed or applied thickly and became a dominant medium after 1950.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -23,8 +22,7 @@ key_facts:
 - zh: 干燥靠水分蒸发与聚合物成膜，几分钟表干；不能像油画那样长时间湿画湿，但可加缓干剂。
   en: Drying is evaporation and coalescence, skinning in minutes; it cannot stay open like oil unless retarder is added.
 - zh: 丙烯膜可溶于部分有机溶剂，怕高温粘连；厚涂若夹未干层易开裂，保存需避免冷冻、高温与重压。
-  en: Acrylic films can soften with solvents and heat; thick paint containing wet layers can crack, so storage avoids freezing,
-    heat and pressure.
+  en: Acrylic films can soften with solvents and heat; thick paint containing wet layers can crack, so storage avoids freezing, heat and pressure.
 related:
 - type: media
   id: acrylic-polymer
@@ -46,6 +44,11 @@ sources:
 - title_zh: Getty Conservation Institute, The Conservation of Acrylic Paintings, 2000s
   title_en: Getty Conservation Institute, The Conservation of Acrylic Paintings, 2000s
 today_ref: acrylic
+hero: heijnsbroek-sun-1990
+hero_caption_zh: 丰斯·海恩斯布鲁克《有太阳的抽象风景》，1990，布面丙烯，尺寸未载，艺术家自发布（非博物馆馆藏）。
+hero_caption_en: Fons Heijnsbroek, Abstract Landscape with Sun, 1990, acrylic on canvas, dimensions not stated, Artist-published (not a museum collection).
+hero_credit: Wikimedia Commons / 艺术家自发布 · CC0 1.0
+hero_credit_en: Wikimedia Commons / artist release · CC0 1.0
 ---
 
 ## 中文

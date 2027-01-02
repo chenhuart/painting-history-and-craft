@@ -8,24 +8,20 @@ aliases:
 object_type: 画论
 period: 11 世纪
 dek_zh: 郭熙说山水要“可行、可望、可游、可居”，提出“三远”，还把四时山色写成“春山淡冶而如笑……”
-dek_en: Guo Xi's landscape must be walkable, visible, visitable and habitable. He gave the 'three distances' and
-  four seasons a face — spring hills 'as if smiling'.
+dek_en: Guo Xi's landscape must be walkable, visible, visitable and habitable. He gave the 'three distances' and four seasons a face — spring hills 'as if smiling'.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 郭熙（约 1020—1090 后），宋神宗时画院待诏，代表作《早春图》（1072，台北故宫博物院）。
-  en: Guo Xi (c. 1020–after 1090), painter of the Song court academy under Shenzong; his Early Spring (1072) is
-    in the National Palace Museum, Taipei.
+  en: Guo Xi (c. 1020–after 1090), painter of the Song court academy under Shenzong; his Early Spring (1072) is in the National Palace Museum, Taipei.
 - zh: 其子郭思把父亲的言论编成《林泉高致》，分《山水训》《画意》《画诀》《画题》等篇。
   en: His son Guo Si compiled his father's remarks as the Linquan gaozhi (Lofty Message of Forests and Streams).
 - zh: “三远”：高远、深远、平远，是中国山水画最早的系统空间观。
-  en: The 'three distances' — high, deep and level — are the earliest systematic account of space in Chinese landscape
-    painting.
+  en: The 'three distances' — high, deep and level — are the earliest systematic account of space in Chinese landscape painting.
 - zh: “君子之所以爱夫山水者，其旨安在？”——他主张山水画要让人在厅堂里就能“游”于山林。
-  en: 'His premise: why do gentlemen love mountains and waters, and how can a painting let them wander there from
-    a hall?'
+  en: 'His premise: why do gentlemen love mountains and waters, and how can a painting let them wander there from a hall?'
 related:
 - type: theory
   id: theory-004
@@ -43,6 +39,11 @@ sources:
 - title_zh: 方闻、高居翰等关于北宋山水画的研究
   title_en: Wen C. Fong; James Cahill, studies on Northern Song landscape painting
 en_source: editorial_round54_2027-01-02
+hero: guo-xi-early-spring-1072ce
+hero_caption_zh: 郭熙《早春图》，北宋神宗熙宁五年（1072），绢本水墨淡设色，158.3 × 108.1 cm，中国·台北国立故宫博物院。
+hero_caption_en: Guo Xi, Early Spring, 1072 (Northern Song, Xining 5), Hanging scroll, ink and light colour on silk, 158.3 × 108.1 cm, National Palace Museum, Taipei.
+hero_credit: 原作：郭熙；维基共享资源（Public domain）
+hero_credit_en: 'Original: Guo Xi; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

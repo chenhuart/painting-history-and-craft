@@ -14,6 +14,10 @@ title_en: Giotto di Bondone
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 乔托《哀悼基督》，约1305，湿壁画，200 × 185 cm，意大利帕多瓦·斯克罗维尼礼拜堂。
+hero_caption_en: Giotto, Lamentation, c. 1305, fresco, 200 × 185 cm, Scrovegni Chapel, Padua.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

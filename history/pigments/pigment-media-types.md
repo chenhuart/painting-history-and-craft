@@ -12,8 +12,7 @@ first_attested: 史前壁画与器物彩绘已使用水或胶类黏结；古埃�
 peak: 文艺复兴至 19 世纪欧洲以油画为核心；20 世纪丙烯与综合材料兴起，传统画种的边界被重新打开。
 decline_or_change: 画种不再按“高低”排列，而是按观看方式、工作条件与保存特性并存；混合媒介成为常态。
 dek_zh: 颜料是色粉，画种是让色粉成为画面的那套身体技术：媒介、底子、工具与观看距离共同起作用。
-dek_en: Pigment is the powder; a painting medium is the bodily technique that turns it into an image, joining binder, support,
-  tool and viewing distance.
+dek_en: Pigment is the powder; a painting medium is the bodily technique that turns it into an image, joining binder, support, tool and viewing distance.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -26,8 +25,7 @@ key_facts:
 - zh: 水彩依赖纸的白色透出，色层透明；水粉与丙烯厚涂则具遮盖力。
   en: Watercolour relies on the white of paper and transparent washes; gouache and acrylic can be opaque.
 - zh: 中国画分石色与水色：石色颗粒重、覆盖力强，水色透明轻薄，常用于染与罩。
-  en: Chinese painting distinguishes mineral colours, heavy and opaque, from transparent water colours used for washes and
-    glazes.
+  en: Chinese painting distinguishes mineral colours, heavy and opaque, from transparent water colours used for washes and glazes.
 related:
 - type: pigments
   id: pigment-style-change
@@ -44,7 +42,11 @@ sources:
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: pigment
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-herbaceous-peony-1685
+hero_caption_zh: Yun Shouping《Herbaceous Peony》，1685，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Yun Shouping (Chinese, 1633–1690), Herbaceous Peony, 1685, Hanging scroll; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Yun Shouping；馆藏号 1967.192
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Yun Shouping (Chinese, 1633–1690); accession 1967.192'
 ---
 
 ## 中文

@@ -13,8 +13,8 @@ years_zh: 1784–1850
 years_en: 1784–1850
 difficulty: 入门
 hero: david-oath-of-horatii-1784
-hero_caption_zh: 大卫《荷拉斯兄弟之誓》，1784，布面油画，330 × 425 厘米，巴黎·卢浮宫。
-hero_caption_en: David, Oath of the Horatii, 1784, oil on canvas, 330 × 425 cm, Musée du Louvre, Paris.
+hero_caption_zh: 雅克-路易·大卫《荷拉斯兄弟之誓》，1784，油画，330 × 425 cm，巴黎·卢浮宫。
+hero_caption_en: Jacques-Louis David, Oath of the Horatii, 1784, oil painting, 330 × 425 cm, Musée du Louvre, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/06-reason-and-storm.json

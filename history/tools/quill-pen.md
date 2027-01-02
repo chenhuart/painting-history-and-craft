@@ -21,8 +21,7 @@ key_facts:
 - zh: 笔尖切口控制出墨与粗细，削笔刀（penknife）是书写者随身工具。
   en: The nib slit controls ink flow and line width; a penknife was a standard tool.
 - zh: 欧洲中世纪至 19 世纪，羽毛笔用于手抄本、素描与官方文书；东亚主要使用竹笔、毛笔。
-  en: Quills served European manuscripts, drawings and documents from the Middle Ages to the nineteenth century; East Asia
-    used bamboo and brushes.
+  en: Quills served European manuscripts, drawings and documents from the Middle Ages to the nineteenth century; East Asia used bamboo and brushes.
 related:
 - type: tools
   id: metalpoint-stylus
@@ -37,7 +36,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-009
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-1411-les-tr-s-riches-heures-du-duc-de-39912f
+hero_caption_zh: Limbourg brothers《Les Très Riches Heures du duc de Berry Janvier-2》，1411，手抄本。
+hero_caption_en: Limbourg brothers, Les Très Riches Heures du duc de Berry Janvier-2, 1411, Illuminated manuscript.
+hero_credit: 维基共享资源，Public domain；原作：Limbourg brothers；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Limbourg brothers; file page checked 2026-12-29'
 ---
 
 ## 中文

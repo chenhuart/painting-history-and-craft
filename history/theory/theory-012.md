@@ -8,24 +8,20 @@ aliases:
 object_type: 画论
 period: 17 世纪
 dek_zh: 1679 年，李渔作序的《芥子园画传》在南京刊行：树石、兰竹、人物都拆成“起手式”与口诀，成了中国画最早的公共教材。
-dek_en: 'In 1679 the Jieziyuan huazhuan, with a preface by Li Yu, was printed at Nanjing: trees, rocks, bamboo and
-  figures broken into first steps and formulas — the first public textbook of Chinese painting.'
+dek_en: 'In 1679 the Jieziyuan huazhuan, with a preface by Li Yu, was printed at Nanjing: trees, rocks, bamboo and figures broken into first steps and formulas — the first public textbook of Chinese painting.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 康熙十八年（1679）初集刊于南京，李渔作序，其婿沈心友主持，王概兄弟编绘。
-  en: The first series appeared at Nanjing in 1679; Li Yu wrote the preface, his son-in-law Shen Xinyou managed
-    it, and the Wang brothers drew and edited.
+  en: The first series appeared at Nanjing in 1679; Li Yu wrote the preface, his son-in-law Shen Xinyou managed it, and the Wang brothers drew and edited.
 - zh: 初集分树、石、人物屋宇等谱，二集、三集续出花鸟草虫；后有《四集》人物。
   en: The first series covers trees, rocks and architecture; later series add flowers, birds, insects — and figures.
 - zh: 全书把画法拆成起手式、程式与口诀，木版套印（饾版）使图文明晰。
-  en: The book breaks method into starting formulas, schemata and rhymes; colour woodblock printing keeps text and
-    picture clear.
+  en: The book breaks method into starting formulas, schemata and rhymes; colour woodblock printing keeps text and picture clear.
 - zh: 近世齐白石、潘天寿、傅抱石等都曾临摹它入门，被视作中国画的“启蒙书”。
-  en: Modern masters from Qi Baishi to Pan Tianshou and Fu Baoshi learned from it; it is called the primer of Chinese
-    painting.
+  en: Modern masters from Qi Baishi to Pan Tianshou and Fu Baoshi learned from it; it is called the primer of Chinese painting.
 related:
 - type: theory
   id: theory-011
@@ -43,6 +39,11 @@ sources:
 - title_zh: 关于《芥子园画传》版本与流传的研究
   title_en: Studies on the editions and transmission of the Jieziyuan huazhuan
 en_source: editorial_round54_2027-01-02
+hero: cle-2025-123-1700
+hero_caption_zh: 佚名《《芥子园画传》版画》，1700s，纸本设色，25.6 × 32.2 cm (10 1/16 × 12 11/16 in.)，克利夫兰艺术博物馆。
+hero_caption_en: Unknown, Mustard Garden Print, 1700s, Polychrome woodblock print; ink and color on paper, 25.6 × 32.2 cm (10 1/16 × 12 11/16 in.), Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

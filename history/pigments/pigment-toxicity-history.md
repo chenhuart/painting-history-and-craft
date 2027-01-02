@@ -12,8 +12,7 @@ first_attested: 古代文献已注意到采矿与冶炼工人的疾病；18–19
 peak: 19 世纪铅白之害在工业化与装饰业中广泛导致慢性中毒；19 世纪后期起多国陆续立法限制含铅涂料与部分砷颜料。
 decline_or_change: 替代品（锌白、钛白、镉取代部分铅铬黄）与安全规范使许多传统有毒颜料退出日用与教学领域；历史绘画仍保留其毒理风险。
 dek_zh: 颜料毒性不仅影响今天的保存与教学，也曾经是画家、作坊学徒与工人真实承受的职业病。
-dek_en: Pigment toxicity shaped the lives of painters, apprentices and workers long before it became a conservation and classroom
-  issue.
+dek_en: Pigment toxicity shaped the lives of painters, apprentices and workers long before it became a conservation and classroom issue.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,11 +21,9 @@ key_facts:
 - zh: 铅白（碱式碳酸铅）在历史上广泛用于白色、底子和铅皂；长期吸入或摄入可导致贫血、腹痛与神经系统损害。
   en: Lead white was used for whites, grounds and driers; prolonged ingestion or inhalation damages blood, nerves and organs.
 - zh: 朱砂的主要成分为硫化汞，完整晶体经口毒性有限，但加热、研磨粉尘和降解产物带来汞暴露风险。
-  en: Cinnabar is mercury sulfide; intact crystals are less acutely toxic by ingestion, but heating, dust and degradation
-    create exposure risks.
+  en: Cinnabar is mercury sulfide; intact crystals are less acutely toxic by ingestion, but heating, dust and degradation create exposure risks.
 - zh: 雌黄（三硫化二砷）与雄黄（四硫化四砷）在东亚与欧洲均有使用，加热或长期接触可产生砷暴露风险。
-  en: Orpiment and realgar are arsenic sulfides used in East and West; heating or prolonged contact brings arsenic exposure
-    risk.
+  en: Orpiment and realgar are arsenic sulfides used in East and West; heating or prolonged contact brings arsenic exposure risk.
 - zh: 19 世纪含砷绿色（如巴黎绿）与含铅颜料导致装饰、壁纸和画室的环境污染。
   en: Arsenical greens such as Paris green and lead pigments polluted nineteenth-century interiors and studios.
 related:
@@ -50,6 +47,11 @@ sources:
 - title_zh: 'Susan Stewart, ''Pigment toxicity'', in Conservation Science: Heritage Materials, 2006'
   title_en: 'Conservation Science: Heritage Materials, Royal Society of Chemistry, 2006'
 today_ref: pigment
+hero: caravaggio-calling-of-matthew-1600
+hero_caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，油画，322 × 340 cm，罗马·圣路易吉·德·弗朗切西教堂。
+hero_caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil painting, 322 × 340 cm, San Luigi dei Francesi, Rome.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

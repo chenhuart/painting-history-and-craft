@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 1912 年—至今
 dek_zh: 拼贴把报纸、墙纸、照片、布料等现成材料粘贴到画面，与绘画、文字并置，打破纯手绘的边界，是20世纪现代艺术与综合材料的重要方法。
-dek_en: Collage pastes newspaper, wallpaper, photographs and cloth into a picture alongside painting and text, breaking the
-  boundary of pure hand-painting and becoming central to modern and mixed-media art.
+dek_en: Collage pastes newspaper, wallpaper, photographs and cloth into a picture alongside painting and text, breaking the boundary of pure hand-painting and becoming central to modern and mixed-media art.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -21,11 +20,9 @@ key_facts:
 - zh: 1912 年毕加索与布拉克在立体主义中创作纸上拼贴（papier collé），把大众印刷品引入艺术：“小提琴与报纸”等作品是早期代表。
   en: Picasso and Braque made papier collé around 1912, bringing mass-printed paper into art in works such as Violin and Newspaper.
 - zh: 达达、超现实主义与波普艺术扩展拼贴到照片蒙太奇、广告与政治批判；库尔特·施维特斯把废纸、车票与布料构成“梅尔茨”拼贴。
-  en: Dada, Surrealism and Pop extended collage to photomontage and critique; Kurt Schwitters built Merz collages from tickets,
-    cloth and waste.
+  en: Dada, Surrealism and Pop extended collage to photomontage and critique; Kurt Schwitters built Merz collages from tickets, cloth and waste.
 - zh: 拼贴不仅是材料叠加，更是图像意义的并置与冲突；保存时须注意胶料老化、酸性纸张与材料脱落。
-  en: Collage is a juxtaposition of meanings as much as materials; conservation watches adhesive ageing, acidic paper and
-    loose components.
+  en: Collage is a juxtaposition of meanings as much as materials; conservation watches adhesive ageing, acidic paper and loose components.
 related:
 - type: supports
   id: cardboard
@@ -47,6 +44,11 @@ sources:
 - title_zh: Griselda Pollock, 'Collage', in The Dictionary of Art, 1996
   title_en: Griselda Pollock, 'Collage', in The Dictionary of Art, 1996
 today_ref: collage
+hero: schwitters-little-dance-1920
+hero_caption_zh: 库尔特·施维特斯《小舞蹈》，1920，拼贴，13.1 × 10.4 厘米（纸），23 × 17 厘米（装裱），克利夫兰艺术博物馆。
+hero_caption_en: Kurt Schwitters, Little Dance, 1920, Collage, 13.1 × 10.4 cm (sheet), 23 × 17 cm (mount), Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 7 世纪以后；16—17 世纪鼎盛
 dek_zh: 唐卡是藏传佛教的卷轴画，以矿物颜料在棉布或绢上绘制佛像、坛城与祖师传记，须按严格量度与仪轨完成，兼具宗教功能与艺术价值。
-dek_en: Thangka are Tibetan Buddhist scroll paintings of deities, mandalas and lineage masters, made with mineral pigments
-  on cotton or silk under strict iconometric and ritual rules.
+dek_en: Thangka are Tibetan Buddhist scroll paintings of deities, mandalas and lineage masters, made with mineral pigments on cotton or silk under strict iconometric and ritual rules.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 唐卡以布面涂胶、刷白粉、打底稿、勾线、敷色、描金、开眼与装裱为基本工序，画师需遵守《造像量度经》类规范。
-  en: A thangka is sized, whitened, drafted, outlined, coloured, gilded, eyes opened and mounted; painters follow iconometric
-    canons.
+  en: A thangka is sized, whitened, drafted, outlined, coloured, gilded, eyes opened and mounted; painters follow iconometric canons.
 - zh: 颜料多为不透明矿物与植物色，石青、石绿、朱砂、金、白粉并用，色彩象征佛部、方位与情绪，不经随意改动。
-  en: Mineral and plant colours—azurite, malachite, cinnabar, gold, white—carry symbolic meanings of family, direction and
-    emotion and are not freely changed.
+  en: Mineral and plant colours—azurite, malachite, cinnabar, gold, white—carry symbolic meanings of family, direction and emotion and are not freely changed.
 - zh: 唐卡用途包括寺院悬挂、修行观想、仪式与医疗占卜，20 世纪后也成为收藏与展览对象，修复需尊重宗教仪轨。
-  en: Used for temple display, visualisation, ritual and medicine, thangka also became collectible and exhibited in the twentieth
-    century; conservation respects ritual.
+  en: Used for temple display, visualisation, ritual and medicine, thangka also became collectible and exhibited in the twentieth century; conservation respects ritual.
 related:
 - type: pigments
   id: azurite
@@ -48,6 +44,11 @@ sources:
 - title_zh: 'David P. Jackson, Tibetan Thangka Painting: Methods and Materials, 1984'
   title_en: 'David P. Jackson, Tibetan Thangka Painting: Methods and Materials, 1984'
 today_ref: material-001
+hero: thangka-with-amitayus-1600
+hero_caption_zh: 佚名《无量寿佛唐卡》，1600s，绘画，克利夫兰艺术博物馆。
+hero_caption_en: Unknown, Thangka with Amitayus, 1600s, painting on fabric, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

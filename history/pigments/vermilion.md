@@ -14,8 +14,7 @@ first_attested: 中国新石器时代与先秦漆器、帛画已用朱砂；古�
 peak: 中国重彩、工笔、漆画、印章与宫廷建筑；欧洲中世纪手抄本、文艺复兴油画与庞贝壁画。
 decline_or_change: 因价格、汞毒性与变色问题，部分用途被镉红、有机红替代；传统中国画仍保留朱砂，印章文化延续至今。
 dek_zh: 朱砂是绘画史上最庄严的红：它来自矿脉，色如鲜血，耐久而含汞，东西方都把它留给最重要的地方。
-dek_en: 'Cinnabar is painting''s most solemn red: mineral in origin, blood-bright, durable and mercury-laden, reserved across
-  cultures for what matters most.'
+dek_en: 'Cinnabar is painting''s most solemn red: mineral in origin, blood-bright, durable and mercury-laden, reserved across cultures for what matters most.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -48,7 +47,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: gu-kaizhi-admonitions-scroll-400
+hero_caption_zh: 顾恺之（传）《女史箴图》，约380–400（唐摹本），绢本设色，24.37 × 343.75 厘米，伦敦·大英博物馆。
+hero_caption_en: Gu Kaizhi (attributed), Admonitions of the Instructress to the Court Ladies, c. 380–400 (Tang copy), ink and colour on silk, 24.37 × 343.75 cm, British Museum, London.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

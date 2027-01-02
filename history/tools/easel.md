@@ -36,7 +36,11 @@ sources:
   title_en: Anthea Callen, The Art of Impressionism, 2000
 today_ref: easel
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-2023-claude-monet-painting-in-his-stu-89d298
+hero_caption_zh: 爱德华·马奈《画室中的克洛德·莫奈》，1874，油画，慕尼黑·新绘画陈列馆。
+hero_caption_en: GoldenArtists, Claude Monet Painting in his Studio - Édouard Manet, 1874, Oil painting.
+hero_credit: 维基共享资源，CC BY 4.0；原作：GoldenArtists；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, CC BY 4.0; maker: GoldenArtists; file page checked 2026-12-29'
 ---
 
 ## 中文

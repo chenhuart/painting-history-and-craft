@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-wana-1350-icon-of-saint-michael-14th-c-byz-58a4ba
+hero_caption_zh: Workshops of Constantinople《Icon of Saint Michael (14th c., Byzantine museum)》，1350，圣像。
+hero_caption_en: Workshops of Constantinople, Icon of Saint Michael (14th c., Byzantine museum), 1350, Icon painting.
+hero_credit: 维基共享资源，Public domain；原作：Workshops of Constantinople；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Workshops of Constantinople; file page checked 2026-12-29'
 ---
 
 ## 中文

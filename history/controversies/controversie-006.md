@@ -8,8 +8,7 @@ aliases:
 object_type: 艺术争议
 period: 1908—1911
 dek_zh: 1908 年，布拉克的埃斯塔克房屋被秋季沙龙拒收；有人说是马蒂斯先叫它“小方块”，评论家把它写成了“立体主义”。
-dek_en: In 1908 Braque's Estaque houses were refused by the Salon d'Automne. Matisse is said to have called them
-  little cubes; a critic turned the joke into 'Cubism'.
+dek_en: In 1908 Braque's Estaque houses were refused by the Salon d'Automne. Matisse is said to have called them little cubes; a critic turned the joke into 'Cubism'.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,8 +21,7 @@ key_facts:
 - zh: 1908—1911 年是所谓“分析立体主义”时期，毕加索与布拉克在蒙马特工作室并行探索。
   en: 1908–11 is the phase called Analytic Cubism, worked out by Picasso and Braque in parallel in Montmartre.
 - zh: 1912 年“黄金分割”画展、1913 年阿波利奈尔《立体派画家》之后，名称成为正式的艺术史范畴。
-  en: After the Section d'Or exhibition of 1912 and Apollinaire's Cubist Painters of 1913 the label became an art-historical
-    category.
+  en: After the Section d'Or exhibition of 1912 and Apollinaire's Cubist Painters of 1913 the label became an art-historical category.
 related:
 - type: movements
   id: cubism
@@ -41,6 +39,11 @@ sources:
 - title_zh: 'John Golding, Cubism: A History and an Analysis, 3rd ed. 1988'
   title_en: 'John Golding, Cubism: A History and an Analysis, 3rd ed. 1988'
 en_source: editorial_round54_2027-01-02
+hero: boccioni-movement-1900
+hero_caption_zh: 翁贝托·波丘尼《运动》，early 1900s，石版画，未著录，克利夫兰艺术博物馆。
+hero_caption_en: Umberto Boccioni, Movement, early 1900s, Lithograph, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

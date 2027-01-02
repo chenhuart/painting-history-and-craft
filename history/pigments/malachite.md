@@ -43,7 +43,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-seven-jeweled-mountain-1800
+hero_caption_zh: 佚名（馆方未著录作者）《ed Mountain》，late 1800s，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Anonymous (not recorded by the museum), Seven Jeweled Mountain, late 1800s, Ten-panel screen; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：佚名（馆方未著录作者）；馆藏号 1989.6
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Anonymous (not recorded by the museum); accession 1989.6'
 ---
 
 ## 中文

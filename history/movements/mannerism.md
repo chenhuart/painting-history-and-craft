@@ -21,6 +21,10 @@ title_en: Mannerism
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 帕米贾尼诺《长颈圣母》，约1534–1540，油画，216 × 132 cm，佛罗伦萨·乌菲齐美术馆。
+hero_caption_en: Parmigianino, Madonna with the Long Neck, c. 1534–1540, oil painting, 216 × 132 cm, Uffizi Gallery, Florence.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

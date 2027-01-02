@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: a-prunus-in-the-moonlight-1300
+hero_caption_zh: 王冕《月光下的梅花》，1300s，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Wang Mian, A Prunus in the Moonlight, 1300s, Hanging scroll; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

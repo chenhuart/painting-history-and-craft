@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 唐—至今
 dek_zh: 写意画不拘形似细节，以概括的笔墨、快速的运笔和留白传达对象的神气与画家性情，是中国画中最重主体表达的一支。
-dek_en: Xieyi painting skips literal detail and uses abbreviated brushwork, speed and blank paper to convey the subject's
-  spirit and the painter's temperament, the most expressive branch of Chinese painting.
+dek_en: Xieyi painting skips literal detail and uses abbreviated brushwork, speed and blank paper to convey the subject's spirit and the painter's temperament, the most expressive branch of Chinese painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 写意从唐代泼墨、宋代减笔发展而来，南宋梁楷《泼墨仙人图》被视为早期写意人物杰作，明代徐渭把水墨大写意推向极致。
-  en: Xieyi grew from Tang splashed ink and Song abbreviated brushwork; Liang Kai's Immortal in Splashed Ink is an early figure
-    masterwork, and Xu Wei pushed grand xieyi in the Ming.
+  en: Xieyi grew from Tang splashed ink and Song abbreviated brushwork; Liang Kai's Immortal in Splashed Ink is an early figure masterwork, and Xu Wei pushed grand xieyi in the Ming.
 - zh: 其核心不是“画得快”，而是以少胜多：一笔兼有浓淡干湿，空白参与构图，题诗与印章补充意境。
-  en: 'Its core is not speed but economy: one stroke carries tone and dryness, blank paper joins composition, and poetry and
-    seals extend meaning.'
+  en: 'Its core is not speed but economy: one stroke carries tone and dryness, blank paper joins composition, and poetry and seals extend meaning.'
 - zh: 明末清初八大山人、石涛与扬州八怪把写意推向个性表达；20 世纪齐白石、潘天寿等继续拓展花鸟、山水与人物。
-  en: Bada Shanren, Shitao and the Eight Eccentrics pushed personal expression; in the twentieth century Qi Baishi and Pan
-    Tianshou extended it.
+  en: Bada Shanren, Shitao and the Eight Eccentrics pushed personal expression; in the twentieth century Qi Baishi and Pan Tianshou extended it.
 related:
 - type: tools
   id: ink-brush
@@ -48,6 +44,11 @@ sources:
 - title_zh: Michael Sullivan, The Arts of China, 5th ed. 2008
   title_en: Michael Sullivan, The Arts of China, 5th ed. 2008
 today_ref: material-001
+hero: shitao-thirty-six-peaks-1705
+hero_caption_zh: 石涛《黄山三十六峰图》，约1705，纸本水墨，205.9 × 78.7 cm，纽约·大都会艺术博物馆。
+hero_caption_en: Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan Museum of Art, New York.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

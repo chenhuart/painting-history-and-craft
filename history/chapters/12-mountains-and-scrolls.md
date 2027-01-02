@@ -13,10 +13,8 @@ years_zh: 1350–1728
 years_en: 1350–1728
 difficulty: 入门
 hero: huang-gongwang-fuchun-1350
-hero_caption_zh: 黄公望《富春山居图》（局部），1347–1350，纸本水墨，33 × 636.9 厘米，台北·国立故宫博物院。山势从右向左展开，坡岸、树林、渔村、云雾依次出现；干笔淡墨，披麻皴。
-hero_caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains (section), 1347–1350, ink on paper, 33 × 636.9 cm, National
-  Palace Museum, Taipei. Mountains unfold from right to left, with banks, woods, fishing villages and mist in sequence; dry
-  brush, pale ink, hemp-fibre strokes.
+hero_caption_zh: 黄公望《富春山居图》，1347–1350，纸本水墨，33 × 636.9 cm，台北·国立故宫博物院。
+hero_caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains, 1347–1350, ink on paper, 33 × 636.9 cm, National Palace Museum, Taipei.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/12-mountains-and-scrolls.json

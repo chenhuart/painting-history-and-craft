@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-the-white-tablecloth-1731
+hero_caption_zh: Jean Siméon Chardin《The White Tablecloth》，c. 1731–32，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Jean Siméon Chardin (French, 1699–1779), The White Tablecloth, c. 1731–32, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Jean Siméon Chardin；馆藏号 1944.699
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Jean Siméon Chardin (French, 1699–1779); accession 1944.699'
 ---
 
 ## 中文

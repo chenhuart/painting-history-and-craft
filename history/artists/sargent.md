@@ -11,9 +11,10 @@ years_zh: 1856–1925
 years_en: 1856–1925
 difficulty: 入门
 hero: sargent-madame-x-1884
-hero_caption_zh: 约翰·辛格·萨金特，《X夫人》，1883–1884，纽约·大都会艺术博物馆。
-hero_caption_en: 约翰·辛格·萨金特, 1883–1884, The Metropolitan Museum of Art, New York.
-hero_credit: 纽约·大都会艺术博物馆 · Public domain
+hero_caption_zh: 约翰·辛格·萨金特，1883–1884，油画（布面），208.6 × 109.9 cm，纽约·大都会艺术博物馆。
+hero_caption_en: John Singer Sargent, Madame X (Madame Pierre Gautreau), 1883–1884, oil on canvas, 208.6 × 109.9 cm, The Metropolitan Museum of Art, New York.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/sargent.json
 figures:
 - id: sargent-madame-x-1884

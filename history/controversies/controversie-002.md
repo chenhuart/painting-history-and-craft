@@ -8,23 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 15 世纪—至今
 dek_zh: 一块祭坛画上的题记说：胡伯特开创，弟弟扬完成。四百年来，兄弟二人各画了什么，始终没有定论。
-dek_en: An inscription on the frame says Hubert began and his brother Jan finished. Four centuries later, what each
-  brother actually painted is still unresolved.
+dek_en: An inscription on the frame says Hubert began and his brother Jan finished. Four centuries later, what each brother actually painted is still unresolved.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《根特祭坛画》（《神秘羔羊的膜拜》）1432 年 5 月 6 日告成，藏于根特圣巴沃大教堂。
-  en: The Ghent Altarpiece (Adoration of the Mystic Lamb) was completed on 6 May 1432 and stands in St Bavo's Cathedral,
-    Ghent.
+  en: The Ghent Altarpiece (Adoration of the Mystic Lamb) was completed on 6 May 1432 and stands in St Bavo's Cathedral, Ghent.
 - zh: 画框题记称胡伯特（Hubert）先起稿，扬（Jan van Eyck）续成，委托人约多库斯·维德。
   en: The frame quatrain names Hubert as originator and Jan van Eyck as finisher, commissioned by Jodocus Vijd.
 - zh: 1934 年《公正的审判者》一板被盗，至今下落不明。
   en: In 1934 the panel of The Just Judges was stolen and has never been recovered.
 - zh: 2012—2020 年大修揭出羔羊原本的面貌：16 世纪有人给它添了“四只耳朵”。
-  en: The 2012–20 restoration revealed the lamb's original face, overpainted with an extra pair of ears in the 16th
-    century.
+  en: The 2012–20 restoration revealed the lamb's original face, overpainted with an extra pair of ears in the 16th century.
 related:
 - type: artists
   id: van-eyck
@@ -38,11 +35,15 @@ sources:
 - title_zh: Ludwig von Baldass, Jan van Eyck, 1952
   title_en: Ludwig von Baldass, Jan van Eyck, 1952
 - title_zh: C. J. Purtle 等关于根特祭坛画题记与修复的研究
-  title_en: Studies on the Ghent Altarpiece inscription and its restoration, incl. the Getty/KIK-IRPA project publications
-    (2012–2020)
+  title_en: Studies on the Ghent Altarpiece inscription and its restoration, incl. the Getty/KIK-IRPA project publications (2012–2020)
 - title_zh: 比利时皇家文化遗产研究所（KIK-IRPA）：根特祭坛画修复报告（2012—2020）
   title_en: 'Royal Institute for Cultural Heritage (KIK-IRPA): Ghent Altarpiece conservation reports (2012–2020)'
 en_source: editorial_round54_2027-01-02
+hero: van-eyck-arnolfini-1434
+hero_caption_zh: 扬·凡·艾克《阿尔诺芬尼夫妇像》，1434，油画，82.2 × 60 cm，伦敦·国家美术馆。
+hero_caption_en: Jan van Eyck, The Arnolfini Portrait, 1434, oil painting, 82.2 × 60 cm, National Gallery, London.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

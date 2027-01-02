@@ -8,25 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 16—20 世纪
 dek_zh: 油画是经澳门、宫廷，还是广州外销画与上海土山湾进入中国的？起点之争，背后是“什么才算中国油画”。
-dek_en: Did oil painting enter China through Macau, the imperial court, the export studios of Canton or the Tushanwan
-  workshop? The quarrel over origins is really a quarrel about what counts as Chinese oil painting.
+dek_en: Did oil painting enter China through Macau, the imperial court, the export studios of Canton or the Tushanwan workshop? The quarrel over origins is really a quarrel about what counts as Chinese oil painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 万历二十九年（1601）利玛窦进京献礼，其中带有宗教画像；清初郎世宁等西洋画师入值内廷。
-  en: Matteo Ricci reached Beijing in 1601 with religious images among his gifts; in the early Qing Giuseppe Castiglione
-    and others served at court.
+  en: Matteo Ricci reached Beijing in 1601 with religious images among his gifts; in the early Qing Giuseppe Castiglione and others served at court.
 - zh: 澳门出生的游文辉约 1610 年所绘《利玛窦像》，常被视为现存最早的中国油画。
-  en: The portrait of Matteo Ricci painted about 1610 by the Macau-born Manuel Pereira Yeou is often called the
-    earliest surviving Chinese oil painting.
+  en: The portrait of Matteo Ricci painted about 1610 by the Macau-born Manuel Pereira Yeou is often called the earliest surviving Chinese oil painting.
 - zh: 18—19 世纪广州十三行的外销画（钱纳利、关乔昌等）成规模生产油画与通草画。
-  en: In the 18th–19th centuries the Canton export studios (Chinnery, Lamqua and others) produced oil paintings
-    and pith paper pictures at scale.
+  en: In the 18th–19th centuries the Canton export studios (Chinnery, Lamqua and others) produced oil paintings and pith paper pictures at scale.
 - zh: 1860 年代上海土山湾画馆教授西画，后来被称作中国西洋画的摇篮。
-  en: From the 1860s the Tushanwan workshop in Shanghai taught Western painting and was later called the cradle
-    of Chinese Western-style art.
+  en: From the 1860s the Tushanwan workshop in Shanghai taught Western painting and was later called the cradle of Chinese Western-style art.
 related:
 - type: methods
   id: oil-indirect
@@ -38,14 +33,17 @@ related:
   id: 17-modernism-fracture
 sources:
 - title_zh: 蘇精等关于明清传教士与西画入华的研究；《利玛窦像》现藏罗马耶稣会教堂
-  title_en: Studies on the Jesuits and Western painting in Ming–Qing China; the Ricci portrait is preserved in the
-    Church of the Gesù, Rome
+  title_en: Studies on the Jesuits and Western painting in Ming–Qing China; the Ricci portrait is preserved in the Church of the Gesù, Rome
 - title_zh: 万青屴等关于广州外销画的研究
-  title_en: Studies on the Canton export painters (e.g. Carl L. Crossman, The Decorative Arts of the China Trade,
-    1991)
+  title_en: Studies on the Canton export painters (e.g. Carl L. Crossman, The Decorative Arts of the China Trade, 1991)
 - title_zh: 关于土山湾画馆的史料与图录（上海徐家汇）
   title_en: Sources and catalogues on the Tushanwan workshop, Xujiahui, Shanghai
 en_source: editorial_round54_2027-01-02
+hero: leonardo-mona-lisa-1503
+hero_caption_zh: 列奥纳多·达·芬奇《蒙娜丽莎》，约1503–1519，油画，77 × 53 cm，巴黎·卢浮宫。
+hero_caption_en: Leonardo da Vinci, Mona Lisa, c. 1503–1519, oil painting, 77 × 53 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

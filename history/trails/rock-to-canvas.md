@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 史前无名画师（摄影：Yann）《宾贝特卡岩画》，约前 7000 年（中石器时代），岩壁矿物颜料，岩荫壁面（原址尺度），印度·宾贝特卡岩画群。
+hero_caption_en: 'Anonymous prehistoric painters (photo: Yann), Rock Paintings at Bhimbetka, c. 7000 BCE (Mesolithic), Mineral pigments on rock shelter wall, Rock shelter wall (in situ), Bhimbetka Rock Shelters, Madhya Pradesh, India.'
+hero_credit: Yann 摄影，CC BY-SA 4.0；原作：史前无名画师；维基共享资源
+hero_credit_en: 'Photo: Yann, CC BY-SA 4.0; original: anonymous prehistoric painters; Wikimedia Commons'
 ---
 
 ## 中文

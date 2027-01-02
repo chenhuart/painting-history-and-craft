@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 5—15 世纪欧洲
 dek_zh: 手抄本细密画以蛋彩、金箔与墨水在羊皮纸上绘制圣像、首字母与边饰，是中世纪修道院与宫廷最重要的图像生产形式。
-dek_en: Illuminated manuscripts used egg tempera, gold leaf and ink on parchment for miniatures, historiated initials and
-  borders, the primary image-making of medieval monasteries and courts.
+dek_en: Illuminated manuscripts used egg tempera, gold leaf and ink on parchment for miniatures, historiated initials and borders, the primary image-making of medieval monasteries and courts.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 修道院缮写室是早期中心，僧侣抄写经文并绘制首字母；加洛林与奥托王朝复兴古典装饰，罗曼式与哥特式达到高峰。
-  en: Monastic scriptoria were early centres; Carolingian and Ottonian revivals, then Romanesque and Gothic manuscripts, reached
-    great heights.
+  en: Monastic scriptoria were early centres; Carolingian and Ottonian revivals, then Romanesque and Gothic manuscripts, reached great heights.
 - zh: 材料包括羊皮纸、蛋彩、阿拉伯胶、金箔与银箔，金底常用红褐土垫底再贴金抛光，随光线闪动。
-  en: Materials include parchment, egg tempera, gum, gold and silver leaf; red bole under gold was burnished so it flashed
-    with light.
+  en: Materials include parchment, egg tempera, gum, gold and silver leaf; red bole under gold was burnished so it flashed with light.
 - zh: 13 世纪巴黎与低地国家出现世俗抄本与书商行会，时祷书成为私人信仰与身份的物件，印刷术兴起后逐渐减少。
-  en: In thirteenth-century Paris and the Low Countries lay workshops produced books of hours for private devotion; printing
-    reduced the trade later.
+  en: In thirteenth-century Paris and the Low Countries lay workshops produced books of hours for private devotion; printing reduced the trade later.
 related:
 - type: supports
   id: parchment
@@ -48,6 +44,11 @@ sources:
 - title_zh: Limbourg brothers, Très Riches Heures du Duc de Berry, c. 1411–1416
   title_en: Limbourg brothers, Très Riches Heures du Duc de Berry, c. 1411–1416
 today_ref: material-001
+hero: curated-eur-1411-les-tr-s-riches-heures-du-duc-de-39912f
+hero_caption_zh: Limbourg brothers《Les Très Riches Heures du duc de Berry Janvier-2》，1411，手抄本。
+hero_caption_en: Limbourg brothers, Les Très Riches Heures du duc de Berry Janvier-2, 1411, Illuminated manuscript.
+hero_credit: 维基共享资源，Public domain；原作：Limbourg brothers；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Limbourg brothers; file page checked 2026-12-29'
 ---
 
 ## 中文

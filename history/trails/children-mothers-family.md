@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 平安时代宫廷佚名画师《源氏物语绘卷·宿木》，12 世纪（平安时代），纸本着色绘卷，绘卷断简（页面），日本（平安时代传世绘卷断简，多馆分藏）。
+hero_caption_en: 'Anonymous Heian court painter, Illustrated Tale of Genji: Yadorigi Chapter, 12th century (Heian period), Colour on paper handscroll, Handscroll fragment (sheet), Japanese collections (surviving fragments of the Heian scroll).'
+hero_credit: 原作：平安时代宫廷佚名画师；维基共享资源（Public domain）
+hero_credit_en: 'Original: anonymous Heian court painter; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

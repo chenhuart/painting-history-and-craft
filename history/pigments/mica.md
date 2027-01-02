@@ -13,8 +13,7 @@ first_attested: 古埃及、印度与中国古代用于装饰与宗教图像；�
 peak: 中国工笔重彩、年画与宫廷屏风；印度细密画与波斯绘画中的银白闪光；日本画中的云母箔。
 decline_or_change: 现代合成珠光颜料（云母钛）广泛应用于化妆品与涂料，天然云母仍用于传统绘画与修复。
 dek_zh: 云母不靠白色颜料发亮，而以薄片反射光线，让画面在转动时出现细碎银光。
-dek_en: Mica does not shine by whiteness but by reflecting light from thin flakes, giving a picture a silver shimmer as the
-  viewer moves.
+dek_en: Mica does not shine by whiteness but by reflecting light from thin flakes, giving a picture a silver shimmer as the viewer moves.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: thangka-with-amitayus-1600
+hero_caption_zh: 佚名《无量寿佛唐卡》，1600s，绘画，克利夫兰艺术博物馆。
+hero_caption_en: Unknown, Thangka with Amitayus, 1600s, painting on fabric, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

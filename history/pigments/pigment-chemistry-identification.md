@@ -12,8 +12,7 @@ first_attested: 19 世纪显微化学开始用于壁画与手抄本研究；20 �
 peak: 20 世纪后期至今，非取样的表面分析技术与数据库（如颜料光谱库）广泛应用于年代判断、真伪研究和保护修复。
 decline_or_change: 鉴定从“辨认单色”转向“重建材料配方与老化过程”；同时，越来越多的研究者警惕单一颗粒证据不足以独立判定真伪。
 dek_zh: 颜料鉴定不是给画“验明正身”的魔法，而是用一套可复核的科学证据回答材料、年代与保存问题。
-dek_en: Pigment identification is not a magic authenticity test but a set of verifiable scientific procedures for questions
-  of material, date and condition.
+dek_en: Pigment identification is not a magic authenticity test but a set of verifiable scientific procedures for questions of material, date and condition.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,13 +21,11 @@ key_facts:
 - zh: 样品必须具有代表性：同一画面不同位置的颜料层老化程度和混合情况可能完全不同。
   en: 'Samples must be representative: paint layers in different areas of one work can differ greatly in ageing and mixture.'
 - zh: 许多历史颜料是混合物，例如铅白常混有微量杂质，群青含有方解石与透辉石等伴生矿物。
-  en: 'Many historical pigments are mixtures: lead white contains trace impurities, ultramarine includes accessory minerals
-    such as calcite and diopside.'
+  en: 'Many historical pigments are mixtures: lead white contains trace impurities, ultramarine includes accessory minerals such as calcite and diopside.'
 - zh: 某些颜料的出现提供年代上限，例如合成群青在 1826 年以后才进入欧洲画室。
   en: 'Some pigments give a terminus post quem: synthetic ultramarine did not enter European studios before the 1820s.'
 - zh: 鉴定必须结合文献、画面风格与来源记录；单一颜料证据不能独立证明作者或真伪。
-  en: Identification must be read with documentary, stylistic and provenance evidence; one pigment cannot prove authorship
-    or authenticity alone.
+  en: Identification must be read with documentary, stylistic and provenance evidence; one pigment cannot prove authorship or authenticity alone.
 related:
 - type: pigments
   id: pigment-history-overview
@@ -44,10 +41,16 @@ sources:
   title_en: 'Rutherford J. Gettens and George L. Stout, Painting Materials: A Short Encyclopaedia, 1942'
 - title_zh: Nicholas Eastaugh et al., The Pigment Compendium, 2004
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
-- title_zh: 'Joyce H. Townsend, Katherine Eremin et al. (eds.), Conservation Science: Heritage Materials, Royal Society of
-    Chemistry, 2006'
+- title_zh: 'Joyce H. Townsend, Katherine Eremin et al. (eds.), Conservation Science: Heritage Materials, Royal Society of Chemistry, 2006'
   title_en: 'Joyce H. Townsend et al. (eds.), Conservation Science: Heritage Materials, Royal Society of Chemistry, 2006'
 today_ref: pigment
+hero: aic-trompe-l-oeil-still-life-with-a-flower-gar-1658
+hero_caption_zh: Adriaen van der Spelt《Trompe-l'Oeil Still Life with a Flower Garland and a Curtain》，1658，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Adriaen van der Spelt (Dutch, 1630–1673) Frans van Mieris (Dutch, 1635–1681), Trompe-l'Oeil Still Life with a Flower Garland and a Curtain, 1658, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Adriaen van der Spelt；馆藏号 1949.585
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Adriaen van der Spelt (Dutch, 1630–1673)
+
+  Frans van Mieris (Dutch, 1635–1681); accession 1949.585'
 ---
 
 ## 中文

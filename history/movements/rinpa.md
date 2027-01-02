@@ -16,6 +16,10 @@ title_en: Rinpa
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 俵屋宗達《新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案》，1606，纸本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Tawaraya Sōtatsu, Poem-card from the Shinkokin wakashu (New Collection of Japanese Poems from Ancient and Modern Times) with Design of Pine on a Beach, 1606, card mounted on a hanging scroll; gold, silver, and ink on paper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

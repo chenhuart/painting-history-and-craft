@@ -41,7 +41,11 @@ sources:
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: lascaux-cave-painting-17000bce
+hero_caption_zh: 旧石器时代无名画师（摄影：JoJan）《拉斯科洞窟壁画》，约前 17000，岩壁矿物颜料，洞窟岩壁（原址尺度），法国·拉斯科洞窟。
+hero_caption_en: 'Anonymous Upper Palaeolithic painters (photo: JoJan), Lascaux Cave Paintings, c. 17000 BCE, Mineral pigments on cave rock, Cave wall (in situ scale), Lascaux Cave, Dordogne, France.'
+hero_credit: JoJan，CC BY 4.0；维基共享资源
+hero_credit_en: JoJan, CC BY 4.0; Wikimedia Commons
 ---
 
 ## 中文

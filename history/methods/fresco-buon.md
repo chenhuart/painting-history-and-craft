@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 古代—至今
 dek_zh: 湿壁画把矿物颜料直接画在未干的石灰灰泥上，干燥过程中颜料被碳化层锁住，因而耐久、不依赖有机粘合剂，但要求快速完成。
-dek_en: Buon fresco applies mineral pigments to wet lime plaster; as the plaster carbonates the colour is locked in, giving
-  exceptional durability without an organic binder but demanding rapid work.
+dek_en: Buon fresco applies mineral pigments to wet lime plaster; as the plaster carbonates the colour is locked in, giving exceptional durability without an organic binder but demanding rapid work.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -23,8 +22,7 @@ key_facts:
 - zh: 石灰熟化后与砂混合，画家须在灰泥未干的一日内完成一块“giornata”，接缝通常留在人物轮廓之外。
   en: Lime is slaked and mixed with sand; a giornata must be finished while wet, joins usually placed away from contours.
 - zh: 现代湿壁画仍用于建筑壁画与修复性复制，但其高碱性与快干性要求预先设计色层与施工分区。
-  en: Modern fresco remains a mural and reconstruction technique, its high alkalinity and rapid drying demanding planning
-    of layers and sections.
+  en: Modern fresco remains a mural and reconstruction technique, its high alkalinity and rapid drying demanding planning of layers and sections.
 related:
 - type: supports
   id: lime-plaster-ground
@@ -46,6 +44,11 @@ sources:
 - title_zh: Paul Philippot, 'Fresco' in Conservation of Wall Paintings, 1984
   title_en: Paul Philippot, 'Fresco' in Conservation of Wall Paintings, 1984
 today_ref: fresco
+hero: tomb-of-diver-470bce
+hero_caption_zh: 古希腊佚名画师（摄影：Richard Mortel）《帕埃斯图姆潜水者之墓壁画》，约前 470 年，湿壁画，约 2.15 × 1 米（石棺盖板），意大利·帕埃斯图姆国家考古博物馆。
+hero_caption_en: 'Anonymous Greek painter (photo: Richard Mortel), Fresco from the Tomb of the Diver, Paestum, c. 470 BCE, Fresco, c. 2.15 × 1 m (cover slab), National Archaeological Museum of Paestum, Italy.'
+hero_credit: Richard Mortel 摄影，CC BY 2.0；原作：古希腊佚名画师；维基共享资源
+hero_credit_en: 'Photo: Richard Mortel, CC BY 2.0; original: anonymous Greek painter; Wikimedia Commons'
 ---
 
 ## 中文

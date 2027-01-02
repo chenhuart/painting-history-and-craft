@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: '1810'
 dek_zh: 1810 年，歌德出版《色彩论》与牛顿论战：他关心的是人怎样看见颜色——红黄蓝绿在心上的作用，而不只是光怎样折射。
-dek_en: Goethe's Colour Theory of 1810 fought Newton's optics. He cared less about how light refracts than about
-  how colour is seen — and what it does to the mind.
+dek_en: Goethe's Colour Theory of 1810 fought Newton's optics. He cared less about how light refracts than about how colour is seen — and what it does to the mind.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,14 +17,11 @@ key_facts:
 - zh: 歌德《色彩论》（Zur Farbenlehre）1810 年出版于图宾根，分“教义”“论战”“历史”三部分。
   en: 'Goethe''s Zur Farbenlehre appeared at Tübingen in 1810 in three parts: didactic, polemical, historical.'
 - zh: 他用“光与暗”的对立解释颜色的生成，提出“色彩环”与“色彩的感情—道德作用”。
-  en: He explained colour through the opposition of light and darkness, with a colour wheel and the 'sensuous-moral
-    effect' of colours.
+  en: He explained colour through the opposition of light and darkness, with a colour wheel and the 'sensuous-moral effect' of colours.
 - zh: 他长期与牛顿的光学论战，科学界未接受其结论，但他对色知觉的现象描述影响深远。
-  en: He fought a long campaign against Newton's optics; scientists rejected his conclusions, but his phenomenology
-    of colour perception proved influential.
+  en: He fought a long campaign against Newton's optics; scientists rejected his conclusions, but his phenomenology of colour perception proved influential.
 - zh: 特纳 1843 年的画作《光与色（歌德的理论）》、康定斯基与包豪斯的色彩课都受其启发。
-  en: Turner's Light and Colour (Goethe's Theory) of 1843, and Kandinsky and the Bauhaus colour courses, drew on
-    him.
+  en: Turner's Light and Colour (Goethe's Theory) of 1843, and Kandinsky and the Bauhaus colour courses, drew on him.
 related:
 - type: color-theory
   id: goethe-colour-theory
@@ -43,6 +39,11 @@ sources:
 - title_zh: 'Nicholas Boyle, Goethe: The Poet and the Age, vol. 2, 2000'
   title_en: 'Nicholas Boyle, Goethe: The Poet and the Age, vol. 2, 2000'
 en_source: editorial_round54_2027-01-02
+hero: turner-slave-ship-1840
+hero_caption_zh: 约瑟夫·马洛德·威廉·透纳《奴隶船》，1840，油画，90.8 × 122.6 厘米，波士顿美术馆。
+hero_caption_en: J. M. W. Turner, Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On), 1840, Oil on canvas, 90.8 × 122.6 cm, Museum of Fine Arts, Boston.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

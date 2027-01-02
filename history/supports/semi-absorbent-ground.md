@@ -10,8 +10,7 @@ aliases:
 object_type: 底子
 period: 18–19 世纪欧洲画布，20 世纪画材商品化
 dek_zh: 底子既不完全封闭也不强烈吸油：既能让油彩附着，又保留适度的哑光与渗透，让颜色自然“咬住”画布。
-dek_en: 'A ground neither fully sealed nor thirsty: oil paint adheres well while keeping a matte, slightly absorbent surface
-  that bites colour into the canvas.'
+dek_en: 'A ground neither fully sealed nor thirsty: oil paint adheres well while keeping a matte, slightly absorbent surface that bites colour into the canvas.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,10 @@ sources:
   title_en: Joyce H. Townsend et al., The Development of Canvas Painting
 today_ref: material-050
 en_source: google_translate_gtx_2027-01-01
-
+hero: constable-hay-wain-1821
+hero_caption_zh: 约翰·康斯太勃尔《干草车》，1821，油画（布面），130.2 × 185.4 cm，伦敦·国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

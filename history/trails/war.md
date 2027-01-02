@@ -8,6 +8,9 @@ title_en: War
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 欧仁·德拉克罗瓦《自由引导人民》，1830，油画（布面），260 × 325 cm，巴黎·卢浮宫。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

@@ -12,22 +12,18 @@ first_attested: 旧石器时代岩画已使用赭石与炭黑；已知最早的�
 peak: 16–19 世纪欧洲油画与东方重彩各自形成复杂的颜料体系；19 世纪工业化后品种与可得性空前扩张。
 decline_or_change: 20 世纪以后，合成有机颜料与高度提纯的无机颜料取代大量天然土料和贵金属色料；颜料史从“产地决定色谱”转向“工业标准决定色谱”。
 dek_zh: 颜料史不是一份色卡清单，而是矿物、贸易、化学与画室规矩共同改写绘画的历史。
-dek_en: The history of pigments is not a colour chart but a story of minerals, trade, chemistry and studio rules reshaping
-  painting.
+dek_en: The history of pigments is not a colour chart but a story of minerals, trade, chemistry and studio rules reshaping painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 史前画家直接从地表取色，红褐色来自铁氧化物，黑色来自木炭与锰氧化物。
-  en: 'Prehistoric painters took colour directly from the ground: reds and browns from iron oxides, blacks from charcoal and
-    manganese.'
+  en: 'Prehistoric painters took colour directly from the ground: reds and browns from iron oxides, blacks from charcoal and manganese.'
 - zh: 文艺复兴的群青与铅白、东方的朱砂与石青，都同时是材料、财富和身份的标志。
-  en: Ultramarine and lead white in Renaissance Europe, cinnabar and azurite in East Asia, were at once materials, wealth
-    and markers of status.
+  en: Ultramarine and lead white in Renaissance Europe, cinnabar and azurite in East Asia, were at once materials, wealth and markers of status.
 - zh: 1856 年苯胺紫的偶然合成开启了有机合成颜料时代，随后偶氮、酞菁与喹吖啶酮相继出现。
-  en: Perkin's accidental synthesis of mauveine in 1856 opened the age of synthetic organic colour, followed by azo, phthalocyanine
-    and quinacridone pigments.
+  en: Perkin's accidental synthesis of mauveine in 1856 opened the age of synthetic organic colour, followed by azo, phthalocyanine and quinacridone pigments.
 - zh: 鉴定一件作品的颜料，能反过来推断年代、产地、交易网络与修复史。
   en: Identifying the pigments in a work can date it, locate its materials and reveal trade networks and restoration history.
 related:
@@ -41,16 +37,18 @@ related:
   id: modern-synthetic-pigments
   title: 现代合成颜料与工业
 sources:
-- title_zh: 'Rutherford J. Gettens, George L. Stout, Painting Materials: A Short Encyclopaedia, Chapman & Hall, 1942（后由 Dover
-    重印）'
+- title_zh: 'Rutherford J. Gettens, George L. Stout, Painting Materials: A Short Encyclopaedia, Chapman & Hall, 1942（后由 Dover 重印）'
   title_en: 'Rutherford J. Gettens and George L. Stout, Painting Materials: A Short Encyclopaedia, Chapman & Hall, 1942'
-- title_zh: 'Nicholas Eastaugh, Valentine Walsh, Tracey Chaplin, Ruth Siddall, The Pigment Compendium: A Dictionary of Historical
-    Pigments, Elsevier, 2004'
-  title_en: 'Nicholas Eastaugh, Valentine Walsh, Tracey Chaplin and Ruth Siddall, The Pigment Compendium: A Dictionary of
-    Historical Pigments, Elsevier, 2004'
+- title_zh: 'Nicholas Eastaugh, Valentine Walsh, Tracey Chaplin, Ruth Siddall, The Pigment Compendium: A Dictionary of Historical Pigments, Elsevier, 2004'
+  title_en: 'Nicholas Eastaugh, Valentine Walsh, Tracey Chaplin and Ruth Siddall, The Pigment Compendium: A Dictionary of Historical Pigments, Elsevier, 2004'
 - title_zh: 于非闇《中国画颜色的研究》，1955；修订本与各家印本
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu [Studies in Chinese Painting Colours], 1955
 today_ref: pigment
+hero: cma-water-lilies-agapanthus-1915
+hero_caption_zh: Claude Monet《Water Lilies (Agapanthus)》，c. 1915–26，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Claude Monet (French, 1840–1926), Water Lilies (Agapanthus), c. 1915–26, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Claude Monet；馆藏号 1960.81
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Claude Monet (French, 1840–1926); accession 1960.81'
 ---
 
 ## 中文

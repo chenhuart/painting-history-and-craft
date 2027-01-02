@@ -10,16 +10,14 @@ aliases:
 object_type: 笔
 period: 新石器时代至今
 dek_zh: 毛笔不是简单的上色工具，它把书法用线的提按、转折与速度直接带进了绘画。
-dek_en: The ink brush is not merely an applicator; it carried the pressures, turns and speeds of calligraphy directly into
-  painting.
+dek_en: The ink brush is not merely an applicator; it carried the pressures, turns and speeds of calligraphy directly into painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 笔由笔杆、笔毫与笔头组成，传统以竹、木、玉、角为杆，以山羊毛、黄鼠狼尾毛、兔毫等制毫。
-  en: A brush joins a shaft and a head of hair, traditionally goat, weasel, rabbit or mixed fibres on bamboo, wood, jade or
-    horn.
+  en: A brush joins a shaft and a head of hair, traditionally goat, weasel, rabbit or mixed fibres on bamboo, wood, jade or horn.
 - zh: 战国楚墓与秦代墓葬已出土早期毛笔实物，说明至少在公元前数世纪毛笔已用于书写与绘画。
   en: Early brush finds from Warring States Chu and Qin tombs show brushes in use by the first millennium BCE.
 - zh: 羊毫柔软蓄墨，狼毫健挺，兼毫折中；笔锋聚散决定线条的粗细与枯润。
@@ -39,6 +37,11 @@ sources:
 - title_zh: 沈尹默等《中国书法理论史》相关工具与笔法章节
   title_en: Chinese calligraphy and brush-methods scholarship
 today_ref: material-010
+hero: buddhist-retreat-by-stream-and-mountains-960
+hero_caption_zh: 巨然《溪山旁的佛教静修地》，960–85，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Juran, Buddhist Retreat by Stream and Mountains, 960–85, Hanging scroll; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

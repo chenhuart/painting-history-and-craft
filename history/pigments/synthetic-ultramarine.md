@@ -13,8 +13,7 @@ first_attested: 1826 年法国人让-巴蒂斯特·格梅兰（Jean-Baptiste Gui
 peak: 19 世纪末至 20 世纪成为全球主力蓝：艺术家油画、水彩、印刷、塑料、洗涤剂与工业涂料均大量使用。
 decline_or_change: 至今仍在广泛生产；环保工艺改进与合成有机蓝（如酞菁蓝）形成竞争，但群青独特紫蓝和低着色力仍不可替代。
 dek_zh: 合成群青把只有王室与教堂才用得起的蓝，变成了全世界画室和日用品都能负担的蓝。
-dek_en: Synthetic ultramarine turned a blue once reserved for princes and churches into an affordable everyday colour for
-  studios and industry.
+dek_en: Synthetic ultramarine turned a blue once reserved for princes and churches into an affordable everyday colour for studios and industry.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,10 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: seurat-grande-jatte-1886
+hero_caption_zh: 乔治·修拉《大碗岛的星期天下午》，1884–1886，油画（布面），207.6 × 308 cm，芝加哥艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

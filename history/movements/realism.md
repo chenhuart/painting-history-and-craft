@@ -13,10 +13,8 @@ years_zh: 1848–1870
 years_en: 1848–1870
 difficulty: 入门
 hero: courbet-painters-studio-1855
-hero_caption_zh: 居斯塔夫·库尔贝《画室：一个概括我七年艺术与道德生活的真实寓言》，1855，布面油画，361 × 598 厘米，巴黎·奥赛博物馆。库尔贝坐在中央画风景，左边是他称作“日常生活、人民、悲惨与贫穷”的人群，右边是朋友、赞助人与文人。
-hero_caption_en: 'Gustave Courbet, The Painter''s Studio: A Real Allegory Summing Up Seven Years of My Artistic and Moral
-  Life, 1855, oil on canvas, 361 × 598 cm, Musée d''Orsay, Paris. Courbet paints a landscape at the centre; to the left are
-  the people he called ''daily life, the people, misery and poverty'', to the right his friends, patrons and writers.'
+hero_caption_zh: 居斯塔夫·库尔贝《画室》，1855，油画（布面），361 × 598 cm，巴黎·奥赛博物馆。
+hero_caption_en: Gustave Courbet, The Painter's Studio, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/realism.json

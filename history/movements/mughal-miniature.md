@@ -20,6 +20,10 @@ title_en: Mughal Miniature
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 'Govardhan《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》，c. 1605–10，蛋彩，Page: 17.8 × 12.5 cm (7 × 4 15/16 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Govardhan, A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword, c. 1605–10, gum tempera, ink, and gold on paper, text on verso, Page: 17.8 × 12.5 cm (7 × 4 15/16 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

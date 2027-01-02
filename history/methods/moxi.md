@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 五代—至今
 dek_zh: 没骨法省略墨线轮廓，直接以彩色或墨块晕染出花叶、禽鸟与人物，色彩与形体融为一体，是工笔与写意之间的独特路径。
-dek_en: Moxi omits ink contours and models flowers, birds or figures directly with colour or ink washes, fusing hue and form
-  in a path between fine-line and expressive painting.
+dek_en: Moxi omits ink contours and models flowers, birds or figures directly with colour or ink washes, fusing hue and form in a path between fine-line and expressive painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 五代黄筌以“双钩填彩”与没骨花卉著称，传为早期没骨代表；宋代徐崇嗣进一步发展，清代恽寿平集其大成。
-  en: Five Dynasties painter Huang Quan is linked to early boneless flowers; Xu Chongsi continued in Song, and Yun Shouping
-    perfected it in the Qing.
+  en: Five Dynasties painter Huang Quan is linked to early boneless flowers; Xu Chongsi continued in Song, and Yun Shouping perfected it in the Qing.
 - zh: 没骨以水、色与笔触直接塑造花瓣、叶片和羽毛的向背，需在湿色中控制水痕与撞色，干后往往一次成型。
-  en: Moxi models petals, leaves and feathers directly in wet colour, controlling blooms and colour bleeding; once dry it
-    is hard to revise.
+  en: Moxi models petals, leaves and feathers directly in wet colour, controlling blooms and colour bleeding; once dry it is hard to revise.
 - zh: 它既不同于工笔的勾勒填色，也不同于写意的概括笔墨，现代花鸟、人物与儿童绘本能见其影响。
-  en: It differs from outlined gongbi and from abbreviated xieyi, and still informs flower-and-bird painting, figure work
-    and illustration.
+  en: It differs from outlined gongbi and from abbreviated xieyi, and still informs flower-and-bird painting, figure work and illustration.
 related:
 - type: tools
   id: ink-brush
@@ -48,6 +44,11 @@ sources:
 - title_zh: 故宫博物院，清代花鸟画研究文集，2010s
   title_en: Palace Museum, Studies in Qing Flower-and-Bird Painting, 2010s
 today_ref: color
+hero: cma-herbaceous-peony-1685
+hero_caption_zh: Yun Shouping《Herbaceous Peony》，1685，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Yun Shouping (Chinese, 1633–1690), Herbaceous Peony, 1685, Hanging scroll; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Yun Shouping；馆藏号 1967.192
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Yun Shouping (Chinese, 1633–1690); accession 1967.192'
 ---
 
 ## 中文

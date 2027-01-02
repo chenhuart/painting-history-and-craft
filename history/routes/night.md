@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: today-05-15-img1
+hero: van-gogh-starry-night-1889
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,9 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 文森特·梵高《星月夜》，1889，油画（布面），73.7 × 92.1 cm，纽约·现代艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

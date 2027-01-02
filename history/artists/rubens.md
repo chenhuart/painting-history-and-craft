@@ -17,6 +17,10 @@ title_en: Peter Paul Rubens
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 彼得·保罗·鲁本斯《下十字架》，1612–1614，油画，421 × 311 cm，安特卫普圣母大教堂。
+hero_caption_en: Peter Paul Rubens, The Descent from the Cross, 1612–1614, oil painting, 421 × 311 cm, Cathedral of Our Lady, Antwerp.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

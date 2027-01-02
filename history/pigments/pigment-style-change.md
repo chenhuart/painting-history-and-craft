@@ -20,14 +20,11 @@ key_facts:
 - zh: 蛋彩以蛋液调和矿物颜料，干燥快、固化后水不可溶，适合细密排线与多层罩染。
   en: Tempera binds pigments with egg; it dries quickly and becomes water-insoluble, favouring fine hatching and layered modelling.
 - zh: 油画借助干性油与透明罩染获得深色与明暗连续变化，脂质媒介也容忍反复修改。
-  en: Oil painting exploits drying oils and glazes for depth and continuous tonal transitions, and its slow drying allows
-    revision.
+  en: Oil painting exploits drying oils and glazes for depth and continuous tonal transitions, and its slow drying allows revision.
 - zh: 19 世纪管装颜料与合成色使户外写生与高纯度对比更可行。
-  en: Metal paint tubes and synthetic pigments made plein-air painting and high-chroma contrasts more practical in the nineteenth
-    century.
+  en: Metal paint tubes and synthetic pigments made plein-air painting and high-chroma contrasts more practical in the nineteenth century.
 - zh: 丙烯在 20 世纪中期兴起，快干、可水稀释、可厚堆，适应现代工作室与商业艺术节奏。
-  en: Acrylic paint, established in the mid-twentieth century, dries fast, thins with water and holds impasto, fitting modern
-    studio and commercial rhythms.
+  en: Acrylic paint, established in the mid-twentieth century, dries fast, thins with water and holds impasto, fitting modern studio and commercial rhythms.
 related:
 - type: pigments
   id: pigment-media-types
@@ -41,13 +38,15 @@ related:
 sources:
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
-- title_zh: 'Anthea Callen, The Art of Impressionism: Painting Technique and the Making of Modernity, Yale University Press,
-    2000'
-  title_en: 'Anthea Callen, The Art of Impressionism: Painting Technique and the Making of Modernity, Yale University Press,
-    2000'
+- title_zh: 'Anthea Callen, The Art of Impressionism: Painting Technique and the Making of Modernity, Yale University Press, 2000'
+  title_en: 'Anthea Callen, The Art of Impressionism: Painting Technique and the Making of Modernity, Yale University Press, 2000'
 - title_zh: 于非闇《中国画颜色的研究》，1955
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: pigment
+hero: monet-impression-sunrise-1872
+hero_caption_zh: 克劳德·莫奈《印象·日出》，1872，油画（布面），48 × 63 cm，巴黎·马蒙丹莫奈美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

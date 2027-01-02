@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 古典玛雅佚名画师（摄影：Jacob Rus）《博南帕克壁画》，约公元 790 年（古典玛雅晚期），灰泥壁画，神庙室内墙面（原址尺度），墨西哥·博南帕克考古遗址。
+hero_caption_en: 'Anonymous Late Classic Maya painters (photo: Jacob Rus), Bonampak Murals, c. 790 CE (Late Classic Maya), Maya mural on plaster, Temple room walls (in situ), Bonampak, Chiapas, Mexico.'
+hero_credit: Jacob Rus 摄影，CC BY-SA 2.0；原作：古典玛雅佚名画师；维基共享资源
+hero_credit_en: 'Photo: Jacob Rus, CC BY-SA 2.0; original: anonymous Late Classic Maya painters; Wikimedia Commons'
 ---
 
 ## 中文

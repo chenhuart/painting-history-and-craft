@@ -13,8 +13,7 @@ first_attested: 古埃及与美索不达米亚纺织品已有使用；希腊—�
 peak: 中世纪至 19 世纪欧洲油画的红衣与底色；佛兰德斯与威尼斯画家常用茜草色淀作透明红。
 decline_or_change: 1868 年合成茜素问世，1869 年实现工业生产，天然茜草种植急剧衰落；合成茜素耐光性因制法而异。
 dek_zh: 茜草红是透明而温暖的红，它支撑了欧洲红袍与东方染织，也在 1869 年被实验室的茜素取代。
-dek_en: Madder is a transparent warm red that coloured European robes and Asian textiles until synthetic alizarin took over
-  in 1869.
+dek_en: Madder is a transparent warm red that coloured European robes and Asian textiles until synthetic alizarin took over in 1869.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Anthony S. Travis, The Rainbow Makers, 1993
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-1434-arnolfini-portrait-c9c74b
+hero_caption_zh: Jan van Eyck《Arnolfini Portrait》，1434，油画。
+hero_caption_en: Jan van Eyck, Arnolfini Portrait, 1434, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Jan van Eyck；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Jan van Eyck; file page checked 2026-12-29'
 ---
 
 ## 中文

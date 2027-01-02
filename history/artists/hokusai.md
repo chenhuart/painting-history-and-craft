@@ -15,6 +15,9 @@ title_en: Katsushika Hokusai
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约1831，木版画，25.7 × 37.9 cm，多馆藏（版画多版）。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

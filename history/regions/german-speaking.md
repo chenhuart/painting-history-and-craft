@@ -15,12 +15,16 @@ artists:
 - 恩斯特·路德维希·基尔希纳
 - 马克斯·贝克曼
 - 埃贡·席勒
-hero: durer-self-portrait-1500
+hero: aic-the-crucifixion-1538
 title_zh: 德语区
 title_en: German-speaking lands
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+hero_caption_zh: Lucas Cranach the Elder《The Crucifixion》，1538，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Lucas Cranach the Elder (German, 1472–1553), The Crucifixion, 1538, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Lucas Cranach the Elder；馆藏号 1947.62
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Lucas Cranach the Elder (German, 1472–1553); accession 1947.62'
 ---
 
 ## 中文

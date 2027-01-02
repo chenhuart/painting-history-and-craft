@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-the-dreamer-la-reveuse-1712
+hero_caption_zh: Jean Antoine Watteau《The Dreamer (La Rêveuse)》，1712–14，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Jean Antoine Watteau (French, 1684–1721), The Dreamer (La Rêveuse), 1712–14, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Jean Antoine Watteau；馆藏号 1960.305
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Jean Antoine Watteau (French, 1684–1721); accession 1960.305'
 ---
 
 ## 中文

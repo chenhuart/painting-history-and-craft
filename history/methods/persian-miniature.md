@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 13—17 世纪
 dek_zh: 波斯细密画是书籍插图与手抄本绘画，以平涂鲜明矿物色、精细线条与装饰性构图描绘史诗、爱情诗与宫廷场景，不追求西方透视。
-dek_en: Persian miniature is book illustration painted with flat mineral colour, fine line and decorative composition for
-  epics, romances and court life, without Western perspective.
+dek_en: Persian miniature is book illustration painted with flat mineral colour, fine line and decorative composition for epics, romances and court life, without Western perspective.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 蒙古伊利汗时期拉希德丁《史集》与《列王纪》插图把中国山水与伊斯兰装饰结合； Timurid 时期赫拉特画派达到精细高峰。
-  en: Ilkhanid illustrations of Rashid al-Din's histories and the Shahnameh joined Chinese landscape with Islamic ornament;
-    the Timurid Herat school reached refinement.
+  en: Ilkhanid illustrations of Rashid al-Din's histories and the Shahnameh joined Chinese landscape with Islamic ornament; the Timurid Herat school reached refinement.
 - zh: 画面多采用“高视点、平铺空间”，人物、建筑、花园与文字框共同构成书页，颜色以石青、石绿、朱砂、金与白为主。
-  en: Compositions flatten space from a high viewpoint, joining figures, buildings, gardens and text frames; colours include
-    azurite, malachite, vermilion, gold and white.
+  en: Compositions flatten space from a high viewpoint, joining figures, buildings, gardens and text frames; colours include azurite, malachite, vermilion, gold and white.
 - zh: 细密画由画坊团队分工：书法家抄文、画师勾线设色、装帧师布局金框与边饰，15 世纪萨法维宫廷继续繁荣。
-  en: Workshops divided labour among calligraphers, painters and binders; the Safavid court continued the tradition into the
-    sixteenth century.
+  en: Workshops divided labour among calligraphers, painters and binders; the Safavid court continued the tradition into the sixteenth century.
 related:
 - type: pigments
   id: azurite
@@ -48,6 +44,11 @@ sources:
 - title_zh: David J. Roxburgh, The Persian Album, 1400–1600, 2005
   title_en: David J. Roxburgh, The Persian Album, 1400–1600, 2005
 today_ref: material-001
+hero: zulaykha-in-her-palace-and-as-an-elderly-woman-with-joseph-rec-1603
+hero_caption_zh: Mushfiq《祖莱卡在她的宫殿里，以及年老的她与约瑟夫在一起（正面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝）》，1603–7，蛋彩，克利夫兰艺术博物馆。
+hero_caption_en: Mushfiq, Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492), 1603–7, Gum tempera, ink, and gold on paper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

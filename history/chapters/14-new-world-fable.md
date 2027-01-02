@@ -13,10 +13,8 @@ years_zh: 1815–1930
 years_en: 1815–1930
 difficulty: 入门
 hero: wood-american-gothic-1930
-hero_caption_zh: 格兰特·伍德《美国哥特式》，1930，纤维板油画，78 × 65.3 厘米，芝加哥艺术博物馆。男人握着干草叉，女人站在他侧后，两人都不笑；身后的木屋有一扇尖拱窗，叉齿、窗棂和围裙上的竖线在同一个画面里互相应答。
-hero_caption_en: Grant Wood, American Gothic, 1930, oil on fibreboard, 78 × 65.3 cm, Art Institute of Chicago. The man holds
-  a pitchfork, the woman stands just behind him, neither smiles; the wooden house behind them has a pointed Gothic window,
-  and fork tines, window mullions and the vertical seams of the apron answer one another across the picture.
+hero_caption_zh: 格兰特·伍德《美国哥特式》，1930，油画（纤维板），78 × 65.3 cm，芝加哥艺术博物馆。
+hero_caption_en: Grant Wood, American Gothic, 1930, oil on fibreboard, 78 × 65.3 cm, Art Institute of Chicago.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/14-new-world-fable.json

@@ -8,8 +8,7 @@ aliases:
 object_type: 艺术争议
 period: 1980—1994
 dek_zh: 1980—1994 年梵蒂冈对米开朗基罗天顶画的清洗，洗去了数百年的烛烟与旧胶层，也洗出了修复伦理最大的一场争论。
-dek_en: When the Vatican cleaned Michelangelo's ceiling between 1980 and 1994, centuries of soot came away — and
-  so did any easy consensus about what restoration is allowed to do.
+dek_en: When the Vatican cleaned Michelangelo's ceiling between 1980 and 1994, centuries of soot came away — and so did any easy consensus about what restoration is allowed to do.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,13 +17,11 @@ key_facts:
 - zh: 清洗分两段进行：天顶 1980—1989，《最后的审判》1987—1994。
   en: 'The campaign ran in two stages: the ceiling 1980–89, the Last Judgment 1987–94.'
 - zh: 被洗去的是烛烟、灰尘和 16—17 世纪涂上的动物胶保护层，不是米开朗基罗的颜料。
-  en: What came off was candle soot, dust and the animal-glue coatings laid over the fresco in the 16th–17th centuries,
-    not Michelangelo's paint.
+  en: What came off was candle soot, dust and the animal-glue coatings laid over the fresco in the 16th–17th centuries, not Michelangelo's paint.
 - zh: 主修复师是柯拉卢奇（Gianluigi Colalucci）；经费来自日本电视台（NTV）的捐赠。
   en: Chief restorer Gianluigi Colalucci; the campaign was paid for by a gift from Nippon Television.
 - zh: 反对者以贝克（James Beck）为代表，认为清洗抹掉了天顶画最后的干后补笔与暗部。
-  en: James Beck led the opposition, arguing that the cleaning erased the fresco's final a secco touches and its
-    shadows.
+  en: James Beck led the opposition, arguing that the cleaning erased the fresco's final a secco touches and its shadows.
 related:
 - type: artists
   id: michelangelo
@@ -42,6 +39,11 @@ sources:
 - title_zh: 'Carlo Pietrangeli 等编, The Sistine Chapel: A Glorious Restoration, 1994'
   title_en: 'Carlo Pietrangeli et al., The Sistine Chapel: A Glorious Restoration, 1994'
 en_source: editorial_round54_2027-01-02
+hero: rembrandt-night-watch-1642
+hero_caption_zh: 伦勃朗《夜巡》，1642，油画，379.5 × 453.5 cm，阿姆斯特丹·国立博物馆。
+hero_caption_en: Rembrandt, The Night Watch, 1642, oil painting, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

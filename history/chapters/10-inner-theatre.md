@@ -13,9 +13,8 @@ years_zh: 1883–1916
 years_en: 1883–1916
 difficulty: 入门
 hero: boecklin-isle-of-the-dead-1883
-hero_caption_zh: 勃克林《死之岛》，1883，油画，80 × 150 厘米，柏林·老国家美术馆。一座被柏树覆盖的岩岛，崖壁上开着墓门；小船靠近码头，船头放着一口棺材，一个穿白衣的人站在船上。
-hero_caption_en: Böcklin, Isle of the Dead, 1883, oil, 80 × 150 cm, Alte Nationalgalerie, Berlin. A rocky island covered with
-  cypresses, tomb openings cut into the cliffs; a boat approaches the landing, a coffin at its bow, a white-robed figure standing.
+hero_caption_zh: 阿诺德·勃克林《死之岛》，1883，油画（布面），80 × 150 cm，柏林·老国家美术馆。
+hero_caption_en: Arnold Böcklin, Isle of the Dead, 1883, oil on canvas, 80 × 150 cm, Alte Nationalgalerie, Berlin.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/10-inner-theatre.json

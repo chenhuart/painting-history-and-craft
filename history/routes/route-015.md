@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-wana-1650-four-men-worshipping-at-a-fire-a-43adab
+hero_caption_zh: 佚名《Four men worshipping at a fire altar and idol shrine, Safavid Iran, dated 1650–1700》，1650，细密画。
+hero_caption_en: Unknown author Unknown author, Four men worshipping at a fire altar and idol shrine, Safavid Iran, dated 1650–1700, 1650, Miniature painting.
+hero_credit: 维基共享资源，Public domain；原作：Unknown author Unknown author；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Unknown author Unknown author; file page checked 2026-12-29'
 ---
 
 ## 中文

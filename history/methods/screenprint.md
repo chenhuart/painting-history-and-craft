@@ -12,8 +12,7 @@ aliases:
 object_type: 绘画技法
 period: 20 世纪初—至今
 dek_zh: 丝网版画用绷在框上的丝网或合成纤维网，以感光膜或手绘阻挡层留出图形，刮板将油墨从网孔压过，色彩平涂、套色自由，适合大幅与商业图像。
-dek_en: Screenprinting stretches silk or synthetic mesh over a frame, blocks areas with stencil or photo emulsion and squeegees
-  ink through open mesh, giving flat colour, easy registration and large formats.
+dek_en: Screenprinting stretches silk or synthetic mesh over a frame, blocks areas with stencil or photo emulsion and squeegees ink through open mesh, giving flat colour, easy registration and large formats.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,11 +21,9 @@ key_facts:
 - zh: 模板印花自古有之，1907 年英国塞缪尔·西蒙获得丝网印刷专利，20 世纪初用于墙纸、招牌与纺织业。
   en: Stencil printing is ancient; Samuel Simon patented screen printing in 1907, and it served wallpaper, signage and textiles.
 - zh: 1930 年代美国联邦艺术计划支持艺术家实验丝网，1960 年代安迪·沃霍尔、罗伯特·劳申伯格把它变成波普艺术与当代艺术的主要媒介。
-  en: In the 1930s the US Federal Art Project supported artists' screenprints; in the 1960s Warhol and Rauschenberg made it
-    central to Pop and contemporary art.
+  en: In the 1930s the US Federal Art Project supported artists' screenprints; in the 1960s Warhol and Rauschenberg made it central to Pop and contemporary art.
 - zh: 感光乳剂法把照片、手绘与数字图像转移到网版，每色一版，通过套印产生密集图像与鲜艳色块，但手工刮印保留网纹与套色误差。
-  en: Photo emulsion transfers photos and drawings to the mesh; one screen per colour yields dense imagery and flat colour,
-    with hand squeegee marks and registration shifts.
+  en: Photo emulsion transfers photos and drawings to the mesh; one screen per colour yields dense imagery and flat colour, with hand squeegee marks and registration shifts.
 related:
 - type: supports
   id: silk
@@ -48,6 +45,11 @@ sources:
 - title_zh: 'Pat Gilmour, Ken Tyler: Master Printer and the American Print Renaissance, 1986'
   title_en: 'Pat Gilmour, Ken Tyler: Master Printer and the American Print Renaissance, 1986'
 today_ref: pop-art
+hero: klee-tightrope-walker-1923
+hero_caption_zh: 保罗·克利《走钢丝的人》，1923，彩色石版画，未著录，克利夫兰艺术博物馆。
+hero_caption_en: Paul Klee, Tightrope Walker, 1923, Color lithograph, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

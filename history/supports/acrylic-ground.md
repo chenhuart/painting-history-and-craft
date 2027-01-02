@@ -11,8 +11,7 @@ aliases:
 object_type: 底子
 period: 20 世纪中叶至今
 dek_zh: 以丙烯酸聚合物、白颜料与填料制成的水性底料，干燥快、柔韧、低气味，成为画布、木板与实验材料的通用打底。
-dek_en: Water-based acrylic polymer with white pigment and fillers dries fast, stays flexible and provides a low-odour universal
-  ground.
+dek_en: Water-based acrylic polymer with white pigment and fillers dries fast, stays flexible and provides a low-odour universal ground.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: 'Tate, modern materials: acrylic grounds and primings'
 today_ref: acrylic
 en_source: google_translate_gtx_2027-01-01
-
+hero: heijnsbroek-sunday-1987
+hero_caption_zh: 丰斯·海恩斯布鲁克《一个星期日下午》，1987，布面丙烯，约 66 × 50 cm，艺术家自发布（非博物馆馆藏）。
+hero_caption_en: Fons Heijnsbroek, A Sunday Afternoon, 1987, acrylic on canvas, c. 66 × 50 cm, Artist-published (not a museum collection).
+hero_credit: Wikimedia Commons / 艺术家自发布 · CC0 1.0
+hero_credit_en: Wikimedia Commons / artist release · CC0 1.0
 ---
 
 ## 中文

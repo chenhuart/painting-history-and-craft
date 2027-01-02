@@ -10,8 +10,7 @@ aliases:
 object_type: 转印工具
 period: 15–18 世纪欧洲；东亚亦有粉本传统
 dek_zh: 画师沿草稿轮廓扎出细孔，再用装着炭粉的小包扑打，让点线落在墙面或画布上。
-dek_en: Artists prick the contours of a cartoon and tap a bag of charcoal dust through the holes, leaving dotted outlines
-  on wall or canvas.
+dek_en: Artists prick the contours of a cartoon and tap a bag of charcoal dust through the holes, leaving dotted outlines on wall or canvas.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Carmen Bambach, Drawing and Painting in the Italian Renaissance Workshop, Cambridge University Press, 1999
 today_ref: canvas
 en_source: google_translate_gtx_2027-01-01
-
+hero: dunhuang-cave272-devas-430ce
+hero_caption_zh: 北凉佚名画工《2窟诸天壁画》，约 5 世纪（北凉，421—439），壁画，洞窟侧壁（原址尺度），中国·敦煌莫高窟。
+hero_caption_en: Anonymous Northern Liang painters, Devas, Mogao Cave 272, c. 5th century (Northern Liang, 421–439), Mural, Cave side wall (in situ), Mogao Caves, Dunhuang, Gansu, China.
+hero_credit: 原作：北凉佚名画工；维基共享资源（Public domain）
+hero_credit_en: 'Original: anonymous Northern Liang painters; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

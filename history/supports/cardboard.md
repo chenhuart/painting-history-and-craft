@@ -11,8 +11,7 @@ aliases:
 object_type: 复合纤维基底
 period: 19 世纪工业纸板普及
 dek_zh: 多层纸浆压成的纸板便宜、轻便、可裁切，19–20 世纪画家用它画习作、制作拼贴与大型底稿，也暴露了酸脆易老的麻烦。
-dek_en: Pressed layers of paper pulp are cheap, light and cuttable; nineteenth- and twentieth-century artists used them for
-  studies, collages and cartoons despite acidity and fragility.
+dek_en: Pressed layers of paper pulp are cheap, light and cuttable; nineteenth- and twentieth-century artists used them for studies, collages and cartoons despite acidity and fragility.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,10 @@ sources:
   title_en: Tate, paper and cardboard in modern art conservation
 today_ref: cartoon
 en_source: google_translate_gtx_2027-01-01
-
+hero: munch-the-scream-1893
+hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与油彩（纸板），91 × 73.5 cm，奥斯陆·挪威国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

@@ -13,8 +13,7 @@ first_attested: 中国唐宋文献已记藤黄；宋元以后广泛用于绘画�
 peak: 明清中国画、日本狩野派与琳派、印度细密画以及欧洲水彩；以少量即可得清透亮黄。
 decline_or_change: 因其水溶性、光敏性与毒性，油画中少用；水彩与工笔中仍见使用，但也逐渐被合成黄替代。
 dek_zh: 藤黄是一小块树脂，用水一泡便化出明亮黄液；方便、透明，却怕光、怕误食。
-dek_en: 'Gamboge is a resin that dissolves in water into a luminous yellow: convenient and transparent, but light-sensitive
-  and toxic.'
+dek_en: 'Gamboge is a resin that dissolves in water into a luminous yellow: convenient and transparent, but light-sensitive and toxic.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: a-hundred-birds-and-the-three-friends-1400
+hero_caption_zh: 邊文進《百鸟与三友》，1400–1425，绢本设色，克利夫兰艺术博物馆。
+hero_caption_en: Bian Wenjin, A Hundred Birds and the Three Friends, 1400–1425, hanging scroll; ink and color on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

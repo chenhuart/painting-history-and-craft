@@ -11,9 +11,10 @@ years_zh: 1776–1837
 years_en: 1776–1837
 difficulty: 入门
 hero: constable-hay-wain-1821
-hero_caption_zh: 约翰·康斯太勃尔，《干草车》，1821，伦敦·国家美术馆。
-hero_caption_en: 约翰·康斯太勃尔, 1821, National Gallery, London.
-hero_credit: 伦敦·国家美术馆 · Public domain
+hero_caption_zh: 约翰·康斯太勃尔《干草车》，1821，油画（布面），130.2 × 185.4 cm，伦敦·国家美术馆。
+hero_caption_en: John Constable, The Hay Wain, 1821, oil on canvas, 130.2 × 185.4 cm, National Gallery, London.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/constable.json
 figures:
 - id: constable-hay-wain-1821

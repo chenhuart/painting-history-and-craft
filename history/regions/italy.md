@@ -16,12 +16,16 @@ artists:
 - 拉斐尔
 - 卡拉瓦乔
 - 提香
-hero: botticelli-birth-of-venus-1485
+hero: leonardo-virgin-rocks-1486
 title_zh: 意大利
 title_en: Italy
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+hero_caption_zh: 列奥纳多·达·芬奇《《岩间圣母》（卢浮宫本）》，约1483–1486，油画（木板，后转布），199 × 122 厘米，巴黎·卢浮宫。
+hero_caption_en: Leonardo da Vinci, The Virgin of the Rocks (Louvre), c. 1483–1486, Oil on panel, transferred to canvas, 199 × 122 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -8,19 +8,16 @@ aliases:
 object_type: 画论
 period: 1550/1568
 dek_zh: 瓦萨里 1550 年写下《名人传》，把乔托到米开朗基罗排成一条“艺术再生”的进步线；“文艺复兴”这个概念，多半要算他的账。
-dek_en: Vasari's Lives (1550) lined up Giotto to Michelangelo as a story of art reborn in stages — our very idea
-  of the 'Renaissance' owes much to his account.
+dek_en: Vasari's Lives (1550) lined up Giotto to Michelangelo as a story of art reborn in stages — our very idea of the 'Renaissance' owes much to his account.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 乔尔乔·瓦萨里（1511—1574），阿雷佐人，画家、建筑师（乌菲齐的设计者），美第奇宫廷艺术家。
-  en: Giorgio Vasari (1511–1574) of Arezzo, painter and architect (designer of the Uffizi), court artist to the
-    Medici.
+  en: Giorgio Vasari (1511–1574) of Arezzo, painter and architect (designer of the Uffizi), court artist to the Medici.
 - zh: 《最卓越的画家、雕塑家与建筑家列传》1550 年初版，1568 年增订。
-  en: The Lives of the Most Excellent Painters, Sculptors and Architects appeared in 1550 and in an enlarged edition
-    in 1568.
+  en: The Lives of the Most Excellent Painters, Sculptors and Architects appeared in 1550 and in an enlarged edition in 1568.
 - zh: 全书分三部分（三个时代），把艺术从契马布埃、乔托经马萨乔推向米开朗基罗的“完美”。
   en: Its three parts trace art from Cimabue and Giotto through Masaccio to the 'perfection' of Michelangelo.
 - zh: 他以“disegno”（设计）为三门艺术的共同基础，也留下了大量画家的轶事与作品信息。
@@ -36,13 +33,17 @@ related:
   id: raphael
 sources:
 - title_zh: Giorgio Vasari, Le Vite de' più eccellenti pittori, scultori e architettori, 1550; 增订本 1568
-  title_en: Giorgio Vasari, Le Vite de' più eccellenti pittori, scultori e architettori, 1550; enlarged edition
-    1568
+  title_en: Giorgio Vasari, Le Vite de' più eccellenti pittori, scultori e architettori, 1550; enlarged edition 1568
 - title_zh: George Bull 英译, Lives of the Artists, Penguin, 1965
   title_en: George Bull (trans.), Lives of the Artists, Penguin, 1965
 - title_zh: 'Patricia Lee Rubin, Giorgio Vasari: Art and History, 1995'
   title_en: 'Patricia Lee Rubin, Giorgio Vasari: Art and History, 1995'
 en_source: editorial_round54_2027-01-02
+hero: michelangelo-creation-of-adam-1511
+hero_caption_zh: 米开朗基罗《创造亚当》，1511–1512，湿壁画，280 × 570 cm，梵蒂冈·西斯廷礼拜堂。
+hero_caption_en: Michelangelo, The Creation of Adam, 1511–1512, fresco, 280 × 570 cm, Sistine Chapel, Vatican.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 唐—至今
 dek_zh: 工笔画以细致工整的墨线勾勒形象，再以矿物色、植物色和墨分层渲染，色彩富丽而不掩线条，是中国人物、花鸟与佛教绘画的重要传统。
-dek_en: Gongbi draws forms with meticulous ink outlines and builds colour in layers of mineral, vegetable and ink washes,
-  keeping line visible beneath rich colour; it is central to Chinese figure, flower-bird and Buddhist painting.
+dek_en: Gongbi draws forms with meticulous ink outlines and builds colour in layers of mineral, vegetable and ink washes, keeping line visible beneath rich colour; it is central to Chinese figure, flower-bird and Buddhist painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 唐代张萱、周昉的仕女图与宋代院体花鸟把工笔重彩推向精细，宋徽宗时期画院尤重写生与勾勒填色。
-  en: Tang figure painters Zhang Xuan and Zhou Fang and Song academy flower-and-bird painting brought gongbi to refinement,
-    especially under Emperor Huizong.
+  en: Tang figure painters Zhang Xuan and Zhou Fang and Song academy flower-and-bird painting brought gongbi to refinement, especially under Emperor Huizong.
 - zh: 工序通常包括起稿、勾线、染墨、罩色、分染、提染与复勾，绢或熟宣经过施胶矾后才能承受多次渲染。
-  en: The sequence runs from draft and outline through ink modelling, washes, division and re-outlining; silk or sized paper
-    must be glued and alum-sized for repeated washes.
+  en: The sequence runs from draft and outline through ink modelling, washes, division and re-outlining; silk or sized paper must be glued and alum-sized for repeated washes.
 - zh: 20 世纪以来工笔在题材与材料上扩展，结合现代人物、都市与矿物色，成为传统绘画中最具当代活力的一支。
-  en: Since the twentieth century gongbi has expanded into modern figures, urban themes and mineral colour, becoming one of
-    the most vital traditional branches.
+  en: Since the twentieth century gongbi has expanded into modern figures, urban themes and mineral colour, becoming one of the most vital traditional branches.
 related:
 - type: tools
   id: ink-brush
@@ -48,6 +44,11 @@ sources:
 - title_zh: 故宫博物院，宋代花鸟画研究文集，2010s
   title_en: Palace Museum, Studies in Song Flower-and-Bird Painting, 2010s
 today_ref: material-001
+hero: palace-landscape-1000
+hero_caption_zh: '佚名《宫殿景观》，1000s，绢本设色，Overall: 33 × 41.6 cm (13 × 16 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Palace Landscape, 1000s, album leaf; ink, color, and gold on silk, Overall: 33 × 41.6 cm (13 × 16 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

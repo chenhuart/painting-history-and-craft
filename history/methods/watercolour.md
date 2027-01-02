@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 16 世纪—19 世纪英国；至今
 dek_zh: 水彩以亚麻籽胶或阿拉伯胶调和的透明颜料加水稀释，在白纸上薄涂罩染，靠纸的白与透明叠色产生光感，难以覆盖修改。
-dek_en: Watercolour is transparent pigment bound in gum, diluted with water and glazed on white paper; light comes from the
-  paper through layered washes, and errors are hard to cover.
+dek_en: Watercolour is transparent pigment bound in gum, diluted with water and glazed on white paper; light comes from the paper through layered washes, and errors are hard to cover.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 水彩源于欧洲手抄本与地形图绘制，18—19 世纪英国画家保罗·桑德比、透纳、康斯太勃尔把它发展为独立国族画种。
-  en: Watercolour grew from manuscript and topographical drawing; in Britain Sandby, Turner and Constable made it a national
-    art.
+  en: Watercolour grew from manuscript and topographical drawing; in Britain Sandby, Turner and Constable made it a national art.
 - zh: 颜料以阿拉伯胶或黄蓍胶调和，透明色叠色遵循减色混合；纸的克重、纹理与酸度影响水痕、洇开与长期黄变。
-  en: Gums bind transparent pigments; glazes follow subtractive mixing, while paper weight, texture and acidity govern blooms
-    and yellowing.
+  en: Gums bind transparent pigments; glazes follow subtractive mixing, while paper weight, texture and acidity govern blooms and yellowing.
 - zh: 水彩不可轻易用白覆盖，亮部靠留白或纸白；水多产生水痕与沉积，干画法适合细部，湿画法适合天空与雾。
-  en: Highlights are reserved from paper rather than painted white; wet washes make blooms and backruns, dry technique suits
-    detail.
+  en: Highlights are reserved from paper rather than painted white; wet washes make blooms and backruns, dry technique suits detail.
 related:
 - type: media
   id: gum-arabic
@@ -48,6 +44,11 @@ sources:
 - title_zh: William H. Pyne, The Art of Watercolor Painting, 19th century
   title_en: William H. Pyne, The Art of Watercolor Painting, 19th century
 today_ref: watercolour
+hero: cma-branch-hill-pond-hampstead-1828
+hero_caption_zh: John Constable《Branch Hill Pond, Hampstead》，1828，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: John Constable (British, 1776–1837), Branch Hill Pond, Hampstead, 1828, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：John Constable；馆藏号 1972.48
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: John Constable (British, 1776–1837); accession 1972.48'
 ---
 
 ## 中文

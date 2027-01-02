@@ -13,8 +13,7 @@ first_attested: 1791 年发现钛元素；1916 年前后工业制法（硫酸法
 peak: 20 世纪中叶至今成为全球最主要的白色颜料，广泛用于涂料、塑料、纸张、印刷与艺术家颜料。
 decline_or_change: 现代艺术颜料中的钛白多与少量锌白或其他填料复合，以降低高着色力、改善流变；锐钛型因光催化活性强，在户外涂料与高级画材中多改用金红石型。
 dek_zh: 钛白以空前的白度和遮盖力重塑二十世纪以后的画面；它也带来高着色力与光催化老化的新问题。
-dek_en: Titanium white reshaped modern painting with unparalleled whiteness and opacity, while bringing its own challenges
-  of tinting power and photocatalytic ageing.
+dek_en: Titanium white reshaped modern painting with unparalleled whiteness and opacity, while bringing its own challenges of tinting power and photocatalytic ageing.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -23,8 +22,7 @@ key_facts:
 - zh: 钛白折射率高，遮盖力约为铅白的数倍，极少量即可调出浅色。
   en: Titanium white has a very high refractive index and several times the opacity of lead white.
 - zh: 锐钛型钛白在紫外光下具光催化活性，可能加速油膜与邻近有机颜料降解；金红石型较稳定。
-  en: Anatase titanium white can photocatalytically accelerate degradation of oil and organic colours under ultraviolet light;
-    rutile is more stable.
+  en: Anatase titanium white can photocatalytically accelerate degradation of oil and organic colours under ultraviolet light; rutile is more stable.
 - zh: 20 世纪 20 年代后钛白迅速普及，战后成为管装颜料标配，也进入工业涂料。
   en: After the 1920s titanium white spread rapidly and became standard in tube paints and industrial coatings.
 - zh: 因其着色力极强，直接与深色调浅容易“发粉”，现代绘画常见用锌白或透明媒介缓冲。
@@ -46,7 +44,10 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: wood-american-gothic-1930
+hero_caption_zh: 格兰特·伍德《美国哥特式》，1930，油画（纤维板），78 × 65.3 cm，芝加哥艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

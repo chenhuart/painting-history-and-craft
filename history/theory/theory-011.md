@@ -8,25 +8,20 @@ aliases:
 object_type: 画论
 period: 17 世纪
 dek_zh: 恽寿平以“没骨”画花，不用墨线而立形；“作画在摄情，不可使鉴画者不生情”——他把画说成一种情感的传递。
-dek_en: Yun Shouping painted flowers without outlines ('boneless') and described painting as 'capturing feeling'
-  so that the viewer cannot help but respond.
+dek_en: Yun Shouping painted flowers without outlines ('boneless') and described painting as 'capturing feeling' so that the viewer cannot help but respond.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 恽寿平（1633—1690），名格，号南田，常州人；与四王、吴历并称“清初六家”。
-  en: Yun Shouping (1633–1690), style Nantian, of Changzhou, is counted with the Four Wangs and Wu Li among the
-    Six Masters of the early Qing.
+  en: Yun Shouping (1633–1690), style Nantian, of Changzhou, is counted with the Four Wangs and Wu Li among the Six Masters of the early Qing.
 - zh: 他复兴“没骨”花卉：不用墨线勾勒，直接以色彩点染成形，追法北宋徐崇嗣。
-  en: He revived 'boneless' flower painting — colour modelling forms directly, without ink outline — after Xu Chongsi
-    of the Northern Song.
+  en: He revived 'boneless' flower painting — colour modelling forms directly, without ink outline — after Xu Chongsi of the Northern Song.
 - zh: “笔墨本无情，不可使运笔墨者无情。作画在摄情，不可使鉴画者不生情。”
-  en: '''Brush and ink have no feeling; let not him who wields them be without feeling. To paint is to capture feeling,
-    so that the viewer cannot but feel.'''
+  en: '''Brush and ink have no feeling; let not him who wields them be without feeling. To paint is to capture feeling, so that the viewer cannot but feel.'''
 - zh: “俗人论画，皆以设色为易，岂知渲染极难。画至着色，如入炉镕，重加锻炼，火候稍差，前功尽弃。”
-  en: '''The vulgar think colouring easy; they do not know how hard the washes are. To come to colour is like entering
-    the furnace — one wrong turn of the fire and all is lost.'''
+  en: '''The vulgar think colouring easy; they do not know how hard the washes are. To come to colour is like entering the furnace — one wrong turn of the fire and all is lost.'''
 related:
 - type: movements
   id: qing-court
@@ -44,6 +39,11 @@ sources:
 - title_zh: 故宫博物院、上海博物馆藏恽寿平作品及研究
   title_en: Yun Shouping holdings and research, Palace Museum and Shanghai Museum
 en_source: editorial_round54_2027-01-02
+hero: cma-herbaceous-peony-1685
+hero_caption_zh: Yun Shouping《Herbaceous Peony》，1685，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Yun Shouping (Chinese, 1633–1690), Herbaceous Peony, 1685, Hanging scroll; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Yun Shouping；馆藏号 1967.192
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Yun Shouping (Chinese, 1633–1690); accession 1967.192'
 ---
 
 ## 中文

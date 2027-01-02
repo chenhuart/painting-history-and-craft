@@ -12,8 +12,7 @@ first_attested: 1826–1828 年合成群青开创工业无机颜料；1856 年�
 peak: 20 世纪中叶至今，颜料工业以色卡、标准号（Colour Index）和商业配方进入全球画材、涂料、印刷与塑料体系。
 decline_or_change: 从单一天然材料转向高度工程化产品；近年因环境与健康法规，铅、铬、镉在民用涂料中受限，生物基与低毒合成路线受到重视。
 dek_zh: 18 世纪以前，画家等矿物和植物给出颜色；19 世纪以后，化学工业开始为画家制造整个色谱。
-dek_en: Before the nineteenth century painters waited for minerals and plants to supply colour; afterwards chemical industry
-  manufactured the entire spectrum.
+dek_en: Before the nineteenth century painters waited for minerals and plants to supply colour; afterwards chemical industry manufactured the entire spectrum.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,14 +21,11 @@ key_facts:
 - zh: 1826 年法国人格梅兰与 1828 年德国人克里斯蒂安·格梅林等推动合成群青工业化，1828 年 Jean-Baptiste Guimet 获法国工业奖。
   en: Industrial synthetic ultramarine was developed in the 1820s, with Jean-Baptiste Guimet receiving a French prize in 1828.
 - zh: 1856 年威廉·亨利·珀金合成苯胺紫（mauveine），随后偶氮染料与合成茜素改变了纺织与绘画色淀。
-  en: William Henry Perkin synthesised mauveine in 1856; azo dyes and synthetic alizarin transformed textiles and painters'
-    lakes.
+  en: William Henry Perkin synthesised mauveine in 1856; azo dyes and synthetic alizarin transformed textiles and painters' lakes.
 - zh: 1930 年代酞菁蓝（铜酞菁）问世，着色力与耐光性远胜传统蓝色，成为现代蓝、绿的主力。
-  en: Phthalocyanine blue, introduced in the 1930s, offered exceptional tinting strength and lightfastness, becoming a modern
-    staple.
+  en: Phthalocyanine blue, introduced in the 1930s, offered exceptional tinting strength and lightfastness, becoming a modern staple.
 - zh: 1950 年代喹吖啶酮颜料商业化，带来高耐光的洋红、紫与红，广泛用于高端汽车漆与艺术家颜料。
-  en: Quinacridone pigments were commercialised in the 1950s, providing lightfast magenta, violet and red for coatings and
-    artists' colours.
+  en: Quinacridone pigments were commercialised in the 1950s, providing lightfast magenta, violet and red for coatings and artists' colours.
 related:
 - type: pigments
   id: synthetic-ultramarine
@@ -43,12 +39,15 @@ related:
 sources:
 - title_zh: Nicholas Eastaugh et al., The Pigment Compendium, 2004
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
-- title_zh: 'Anthony S. Travis, The Rainbow Makers: The Origins of the Synthetic Dyestuffs Industry in Western Europe, Lehigh
-    University Press, 1993'
+- title_zh: 'Anthony S. Travis, The Rainbow Makers: The Origins of the Synthetic Dyestuffs Industry in Western Europe, Lehigh University Press, 1993'
   title_en: Anthony S. Travis, The Rainbow Makers, Lehigh University Press, 1993
 - title_zh: Willy Herbst, Klaus Hunger, Industrial Organic Pigments, Wiley-VCH, 3rd ed., 2004
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, Wiley-VCH, 2004
 today_ref: palette
+hero: mondrian-composition-red-blue-yellow-1930
+hero_caption_zh: 皮特·蒙德里安《红、蓝、黄构图》，1930，油画（布面），45 × 45 cm，苏黎世·艺术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

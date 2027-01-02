@@ -13,8 +13,7 @@ first_attested: 南非布隆伯斯洞穴等旧石器时代遗址出土约七万�
 peak: 贯穿史前、埃及、罗马、中国、 medieval 欧洲，一直到现代；是最普遍的红色颜料。
 decline_or_change: 19 世纪合成朱红、镉红出现后，土红仍作为稳定土色与底色；现代合成氧化铁红实现标准化。
 dek_zh: 土红来自大地，耐光到近乎永恒，是史前画家与几乎所有文明共享的红色底色。
-dek_en: Red ochre comes from the earth and is nearly eternal in light, a shared red foundation from prehistoric painters to
-  modern studios.
+dek_en: Red ochre comes from the earth and is nearly eternal in light, a shared red foundation from prehistoric painters to modern studios.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -45,7 +44,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: chauvet-cave-horses-31000bce
+hero_caption_zh: 旧石器时代佚名画师（摄影：Thomas T.）《肖维洞窟的马群壁画》，约前 36000—前 31000，岩壁木炭与赭石，洞窟壁面（原址尺度），法国·肖维洞窟。
+hero_caption_en: 'Anonymous Upper Palaeolithic painters (photo: Thomas T.), Horses in Chauvet Cave, c. 36000–31000 BCE, Charcoal and ochre on cave rock, Cave wall (in situ scale), Chauvet Cave, Ardèche, France.'
+hero_credit: Thomas T. 摄影，CC BY-SA 2.0；原作：旧石器时代佚名画师；维基共享资源
+hero_credit_en: 'Photo: Thomas T., CC BY-SA 2.0; original: anonymous Upper Palaeolithic painters; Wikimedia Commons'
 ---
 
 ## 中文

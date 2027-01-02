@@ -13,10 +13,8 @@ years_zh: 1600–1750
 years_en: 1600–1750
 difficulty: 入门
 hero: velazquez-las-meninas-1656
-hero_caption_zh: 迭戈·委拉斯开兹《宫娥》，1656，布面油画，318 × 276 厘米，马德里·普拉多博物馆。画面中央的小公主被宫女围着，左边是正在画画的委拉斯开兹，背后的镜子里映出国王与王后；观众站的位置，正是他们站的位置。
-hero_caption_en: Diego Velázquez, Las Meninas, 1656, oil on canvas, 318 × 276 cm, Museo del Prado, Madrid. The young infanta
-  stands at the centre surrounded by her maids, Velázquez paints at the left, and the mirror behind reflects the king and
-  queen; the viewer stands where they stand.
+hero_caption_zh: 迭戈·委拉斯开兹《宫娥》，1656，油画，318 × 276 cm，马德里·普拉多博物馆。
+hero_caption_en: Diego Velázquez, Las Meninas, 1656, oil painting, 318 × 276 cm, Museo del Prado, Madrid.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/baroque.json

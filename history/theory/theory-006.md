@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: 11 世纪
 dek_zh: “论画以形似，见与儿童邻”“诗中有画，画中有诗”“胸有成竹”——苏轼的几句话，为文人画立了纲。
-dek_en: '''To judge a painting by its likeness is the view of a child''; ''poetry in painting, painting in poetry'';
-  ''bamboo in the mind before the brush'' — a few lines by Su Shi set the programme of literati painting.'
+dek_en: '''To judge a painting by its likeness is the view of a child''; ''poetry in painting, painting in poetry''; ''bamboo in the mind before the brush'' — a few lines by Su Shi set the programme of literati painting.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,14 +17,11 @@ key_facts:
 - zh: 苏轼（1037—1101）北宋文学家、书画家，传世画迹有《枯木怪石图》等。
   en: Su Shi (1037–1101), statesman, poet and calligrapher, painted such works as Old Tree, Bamboo and Rock.
 - zh: “论画以形似，见与儿童邻；赋诗必此诗，定非知诗人”——《书鄢陵王主簿所画折枝二首》。
-  en: '''If you judge painting by likeness, your understanding is a child''s'' — from ''Two Poems on the Flowering
-    Branch in Wang''s Album''.'
+  en: '''If you judge painting by likeness, your understanding is a child''s'' — from ''Two Poems on the Flowering Branch in Wang''s Album''.'
 - zh: “味摩诘之诗，诗中有画；观摩诘之画，画中有诗”——《书摩诘蓝田烟雨图》。
-  en: '''Taste Mojie''s poetry: poetry in painting; look at Mojie''s painting: painting in poetry'' — on Wang Wei''s
-    Wangchuan picture.'
+  en: '''Taste Mojie''s poetry: poetry in painting; look at Mojie''s painting: painting in poetry'' — on Wang Wei''s Wangchuan picture.'
 - zh: “画竹必先得成竹于胸中”——《文与可画筼筜谷偃竹记》；又论“常形”与“常理”之别（《净因院画记》）。
-  en: '''Before painting bamboo, you must have the whole bamboo in your mind'' — on Wen Tong''s bamboo; and the
-    distinction between ''constant form'' and ''constant principle''.'
+  en: '''Before painting bamboo, you must have the whole bamboo in your mind'' — on Wen Tong''s bamboo; and the distinction between ''constant form'' and ''constant principle''.'
 related:
 - type: chapters
   id: 03-northern-mirror
@@ -37,13 +33,17 @@ related:
   id: theory-007
 sources:
 - title_zh: 苏轼《书鄢陵王主簿所画折枝二首》《书摩诘蓝田烟雨图》《文与可画筼筜谷偃竹记》《净因院画记》
-  title_en: Su Shi, Two Poems on Wang's Flowering Branch; On Wang Wei's Wangchuan Picture; Wen Tong's Bamboo; Record
-    of Jingyin Courtyard
+  title_en: Su Shi, Two Poems on Wang's Flowering Branch; On Wang Wei's Wangchuan Picture; Wen Tong's Bamboo; Record of Jingyin Courtyard
 - title_zh: 《苏轼文集》（中华书局点校本）
   title_en: The Collected Works of Su Shi (Zhonghua shuju edition)
 - title_zh: Susan Bush & Hsio-yen Shih, Early Chinese Texts on Painting, 1985
   title_en: Susan Bush & Hsio-yen Shih, Early Chinese Texts on Painting, 1985
 en_source: editorial_round54_2027-01-02
+hero: su-shi-so-shoku-and-pan-lang-han-r-1600
+hero_caption_zh: '雲谷等顔《苏轼（苏涉）和潘阆（潘郎）》，early 1600s，纸本设色，Overall: 172 × 374 cm (67 11/16 × 147 1/4 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unkoku Tōgan, Su Shi (So Shoku) and Pan Lang (Han Rō), early 1600s, pair of six-panel folding screens; ink, light color, and gold on paper, Overall: 172 × 374 cm (67 11/16 × 147 1/4 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

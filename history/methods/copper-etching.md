@@ -11,21 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 15 世纪末—至今
 dek_zh: 铜版蚀刻先在铜板上涂防腐蜡，用针刻穿蜡层露出铜面，再浸酸腐蚀成凹线，线条自由流畅，是版画中最接近素描的技法。
-dek_en: Etching coats a copper plate with an acid-resistant ground, draws through it with a needle and bites the exposed copper
-  in acid, producing fluid lines close to drawing.
+dek_en: Etching coats a copper plate with an acid-resistant ground, draws through it with a needle and bites the exposed copper in acid, producing fluid lines close to drawing.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 蚀刻源于 15 世纪末兵器装饰的酸蚀工艺，16 世纪丢勒、帕米贾尼诺等把它变为独立版画；17 世纪伦勃朗把蚀刻推向艺术高峰。
-  en: Etching grew from acid decoration of armour in the late fifteenth century; Dürer and Parmigianino made it an art, and
-    Rembrandt mastered it in the seventeenth.
+  en: Etching grew from acid decoration of armour in the late fifteenth century; Dürer and Parmigianino made it an art, and Rembrandt mastered it in the seventeenth.
 - zh: 针刻只划开蜡层而不刻伤铜板，因此线条轻盈、可反复修改；酸液浓度与时间决定线条深浅。
   en: The needle opens the wax without cutting metal, so lines stay light and revisable; acid strength and time control depth.
 - zh: 铜版画凹版印刷需将墨填入线槽、擦净版面再高压压印，现代化学蚀刻与飞尘、软蜡等结合扩展调子。
-  en: Intaglio printing fills lines with ink, wipes the surface and uses high pressure; modern etching combines aquatint and
-    soft ground.
+  en: Intaglio printing fills lines with ink, wipes the surface and uses high pressure; modern etching combines aquatint and soft ground.
 related:
 - type: supports
   id: copper-plate
@@ -47,6 +44,11 @@ sources:
 - title_zh: Bamber Gascoigne, How to Identify Prints, 1986
   title_en: Bamber Gascoigne, How to Identify Prints, 1986
 today_ref: material-001
+hero: pissarro-rue-saint-lazare-1897
+hero_caption_zh: 卡米耶·毕沙罗《巴黎圣拉扎尔街》，1897，石版画，21 × 14.2 cm（图像），克利夫兰艺术博物馆。
+hero_caption_en: Camille Pissarro, Rue Saint-Lazare, Paris, 1897, lithograph, 21 × 14.2 cm (image), Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 ---
 
 ## 中文

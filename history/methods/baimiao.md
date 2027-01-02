@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 唐—至今
 dek_zh: 白描是不施色彩与明暗渲染、仅凭墨线轻重、粗细、疏密与转折表现形象的画法，被视为中国人物画与工笔画的基本功。
-dek_en: Baimiao uses ink line alone, without colour or tonal wash, to describe form through weight, thickness, spacing and
-  turns; it is the foundation of Chinese figure painting and gongbi.
+dek_en: Baimiao uses ink line alone, without colour or tonal wash, to describe form through weight, thickness, spacing and turns; it is the foundation of Chinese figure painting and gongbi.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 唐代吴道子被尊为“画圣”，其“吴带当风”的飘举线条成为白描典范；宋代李公麟把白描发展为独立画种。
-  en: Tang master Wu Daozi was honoured as sage of painting, his flowing lines the model; in the Song Li Gonglin made baimiao
-    an independent genre.
+  en: Tang master Wu Daozi was honoured as sage of painting, his flowing lines the model; in the Song Li Gonglin made baimiao an independent genre.
 - zh: 白描用笔讲究起笔、行笔、收笔与转折，线条要交代衣纹、骨肉与前后关系，不能靠颜色或明暗补救。
-  en: Baimiao demands entry, travel, exit and turning of the brush; line must convey drapery, anatomy and overlap without
-    colour or shading.
+  en: Baimiao demands entry, travel, exit and turning of the brush; line must convey drapery, anatomy and overlap without colour or shading.
 - zh: 白描常用于人物故事、佛道造像、插图与壁画起稿，也是学习工笔、壁画与连环画的基础训练。
-  en: It serves figure narratives, Buddhist and Daoist imagery, illustration and mural drafts, and remains basic training
-    for gongbi and comics.
+  en: It serves figure narratives, Buddhist and Daoist imagery, illustration and mural drafts, and remains basic training for gongbi and comics.
 related:
 - type: tools
   id: ink-brush
@@ -45,6 +41,11 @@ sources:
 - title_zh: Kiyohiko Munakata, Chinese Clay Figures and Line Drawing, 1990s
   title_en: Kiyohiko Munakata, Chinese Clay Figures and Line Drawing, 1990s
 today_ref: material-001
+hero: dwelling-in-the-longmian-sleeping-dragon-mountains-1100
+hero_caption_zh: '李公麟《栖居于龙眠山》，1100s-1200s，绢本设色，Overall: 26.5 × 42 cm (10 7/16 × 16 9/16 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Li Gonglin, Dwelling in the Longmian ("Sleeping Dragon") Mountains, 1100s-1200s, Handscroll mounted as three album leaves; ink and color on silk, Overall: 26.5 × 42 cm (10 7/16 × 16 9/16 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

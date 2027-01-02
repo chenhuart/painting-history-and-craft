@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: 18 世纪
 dek_zh: 石涛以一介明宗室遗民自号“苦瓜和尚”，写出十八章《画语录》：“一画者，众有之本”；“搜尽奇峰打草稿”；“笔墨当随时代”。
-dek_en: 'Shitao, a Ming prince turned monk, wrote eighteen chapters: ''the One Stroke is the root of all things'';
-  ''search all strange peaks for my draft''; ''brush and ink should keep pace with the age''.'
+dek_en: 'Shitao, a Ming prince turned monk, wrote eighteen chapters: ''the One Stroke is the root of all things''; ''search all strange peaks for my draft''; ''brush and ink should keep pace with the age''.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,14 +17,11 @@ key_facts:
 - zh: 石涛（1642—1707），原明靖江王后裔，名若极，号苦瓜和尚、大涤子，晚年居扬州卖画。
   en: Shitao (1642–1707), of Ming princely descent, became a monk and spent his last years in Yangzhou selling paintings.
 - zh: 《苦瓜和尚画语录》十八章：一画、了法、变化、尊受、笔墨、运腕、絪缊、山川、皴法、境界、蹊径等。
-  en: The 18 chapters of the Huayulu run from 'The One Stroke' and 'Understanding Method' to 'Change', 'Brush and
-    Ink', 'Mountains and Streams' and 'Texture'.
+  en: The 18 chapters of the Huayulu run from 'The One Stroke' and 'Understanding Method' to 'Change', 'Brush and Ink', 'Mountains and Streams' and 'Texture'.
 - zh: “搜尽奇峰打草稿”（《山川章》）；“笔墨当随时代”（题画跋）；“借古以开今”（《变化章》）。
-  en: '''Search all strange peaks to make my drafts''; ''brush and ink should follow the age''; ''borrow from antiquity
-    to open the present''.'
+  en: '''Search all strange peaks to make my drafts''; ''brush and ink should follow the age''; ''borrow from antiquity to open the present''.'
 - zh: 与弘仁、髡残、八大山人并称“清初四僧”；近代黄宾虹、傅抱石、张大千都推崇其“我用我法”。
-  en: With Hongren, Kuncan and Bada Shanren he is one of the Four Monks; modern masters from Huang Binhong to Zhang
-    Daqian revered his 'my own method'.
+  en: With Hongren, Kuncan and Bada Shanren he is one of the Four Monks; modern masters from Huang Binhong to Zhang Daqian revered his 'my own method'.
 related:
 - type: movements
   id: qing-individualists
@@ -43,6 +39,11 @@ sources:
 - title_zh: 'Jonathan Hay, Shitao: Painting and Modernity in Early Qing China, 2001'
   title_en: 'Jonathan Hay, Shitao: Painting and Modernity in Early Qing China, 2001'
 en_source: editorial_round54_2027-01-02
+hero: shitao-thirty-six-peaks-1705
+hero_caption_zh: 石涛《黄山三十六峰图》，约1705，纸本水墨，205.9 × 78.7 cm，纽约·大都会艺术博物馆。
+hero_caption_en: Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan Museum of Art, New York.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

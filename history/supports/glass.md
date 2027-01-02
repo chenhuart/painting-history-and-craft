@@ -10,8 +10,7 @@ aliases:
 object_type: 硅酸盐基底
 period: 中世纪彩窗与明清外销玻璃画
 dek_zh: 玻璃既可作彩绘窗的透光载体，也可作“背画”表面：画家在背面反向着色，从正面观看。
-dek_en: Glass carries light through painted windows or serves reverse painting, where an image is built from behind and viewed
-  through the pane.
+dek_en: Glass carries light through painted windows or serves reverse painting, where an image is built from behind and viewed through the pane.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Guangzhou Museum, research on Canton reverse-glass painting
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: flowers-in-a-glass-1606
+hero_caption_zh: Ambrosius Bosschaert《玻璃瓶中的鲜花》，1606，绘画，克利夫兰艺术博物馆。
+hero_caption_en: Ambrosius Bosschaert, Flowers in a Glass, 1606, oil on copper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

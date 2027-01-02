@@ -39,7 +39,11 @@ sources:
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-herbaceous-peony-1685
+hero_caption_zh: Yun Shouping《Herbaceous Peony》，1685，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Yun Shouping (Chinese, 1633–1690), Herbaceous Peony, 1685, Hanging scroll; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Yun Shouping；馆藏号 1967.192
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Yun Shouping (Chinese, 1633–1690); accession 1967.192'
 ---
 
 ## 中文

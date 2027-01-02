@@ -15,6 +15,10 @@ title_en: Sandro Botticelli
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 桑德罗·波提切利《维纳斯的诞生》，约1485，蛋彩，172.5 × 278.9 cm，佛罗伦萨·乌菲齐美术馆。
+hero_caption_en: Sandro Botticelli, The Birth of Venus, c. 1485, tempera, 172.5 × 278.9 cm, Uffizi Gallery, Florence.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

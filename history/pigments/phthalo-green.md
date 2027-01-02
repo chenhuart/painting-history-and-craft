@@ -12,8 +12,7 @@ first_attested: 1930 年代由酞菁蓝氯化改性而得，20 世纪中叶商�
 peak: 20 世纪中叶至今，广泛用于塑料、印刷油墨、汽车漆与艺术家颜料。
 decline_or_change: 至今仍是全球重要有机绿；由于着色力过强，艺术家颜料常需用高填料或混合色缓和。
 dek_zh: 酞菁绿是酞菁蓝的氯化表亲，蓝味重、力量强，是当代绘画与工业最常用的鲜绿。
-dek_en: Phthalocyanine green, a chlorinated relative of phthalo blue, is a powerful blue-leaning green central to modern painting
-  and industry.
+dek_en: Phthalocyanine green, a chlorinated relative of phthalo blue, is a powerful blue-leaning green central to modern painting and industry.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -41,7 +40,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: klee-tightrope-walker-1923
+hero_caption_zh: 保罗·克利《走钢丝的人》，1923，彩色石版画，未著录，克利夫兰艺术博物馆。
+hero_caption_en: Paul Klee, Tightrope Walker, 1923, Color lithograph, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

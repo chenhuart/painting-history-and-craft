@@ -11,9 +11,10 @@ years_zh: 1834–1917
 years_en: 1834–1917
 difficulty: 入门
 hero: degas-dance-class-1874
-hero_caption_zh: 埃德加·德加，《舞蹈课》，1873–1876，巴黎·奥赛博物馆。
-hero_caption_en: 埃德加·德加, 1873–1876, Musée d'Orsay, Paris.
-hero_credit: 巴黎·奥赛博物馆 · Public domain
+hero_caption_zh: 埃德加·德加《舞蹈课》，1873–1876，油画（布面），85 × 75 cm，巴黎·奥赛博物馆。
+hero_caption_en: Edgar Degas, The Dance Class, 1873–1876, oil on canvas, 85 × 75 cm, Musée d'Orsay, Paris.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/degas.json
 figures:
 - id: degas-dance-class-1874

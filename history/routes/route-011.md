@@ -39,7 +39,13 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: aic-young-woman-at-an-open-half-door-1645
+hero_caption_zh: Workshop of Rembrandt van Rijn《Young Woman at an Open Half-Door》，1645，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Rembrandt van Rijn (Dutch, 1606–1669) Workshop of Rembrandt van Rijn (Dutch, 1606–1669), Young Woman at an Open Half-Door, 1645, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Workshop of Rembrandt van Rijn；馆藏号 1894.1022
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Rembrandt van Rijn (Dutch, 1606–1669)
 
+  Workshop of Rembrandt van Rijn (Dutch, 1606–1669); accession 1894.1022'
 ---
 
 ## 中文

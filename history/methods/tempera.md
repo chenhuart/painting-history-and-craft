@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 古代—15 世纪欧洲；20 世纪复兴
 dek_zh: 蛋彩以蛋黄或全蛋乳化颜料，干燥快、膜层坚韧，适合细密笔触与线性造型，是文艺复兴以前木板画和壁画的主流媒介。
-dek_en: Tempera binds pigment in egg yolk or whole egg, dries quickly into a tough film and favours fine brushwork and linear
-  form; it dominated panel painting before the Renaissance.
+dek_en: Tempera binds pigment in egg yolk or whole egg, dries quickly into a tough film and favours fine brushwork and linear form; it dominated panel painting before the Renaissance.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 蛋彩在古埃及、拜占庭、俄罗斯圣像与意大利 13—15 世纪祭坛画中广泛使用，常与木板底、金底结合。
-  en: Tempera was used in Egyptian, Byzantine, Russian icon and Italian thirteenth- to fifteenth-century altarpieces, often
-    on gilded panels.
+  en: Tempera was used in Egyptian, Byzantine, Russian icon and Italian thirteenth- to fifteenth-century altarpieces, often on gilded panels.
 - zh: 蛋黄中的脂蛋白与卵磷脂帮助颜料乳化，干后形成不溶于水的膜，但反复叠厚会开裂，须薄涂多层。
-  en: Lipoproteins and lecithin in yolk emulsify pigment and form a water-insoluble film, but thick layers crack, so thin
-    repeated strokes are needed.
+  en: Lipoproteins and lecithin in yolk emulsify pigment and form a water-insoluble film, but thick layers crack, so thin repeated strokes are needed.
 - zh: 15 世纪末油画兴起后蛋彩退居次要，19—20 世纪因坦培拉复兴与圣像修复重新受到重视。
-  en: After oil rose in the late fifteenth century tempera receded, returning in nineteenth- and twentieth-century revivals
-    and icon conservation.
+  en: After oil rose in the late fifteenth century tempera receded, returning in nineteenth- and twentieth-century revivals and icon conservation.
 related:
 - type: media
   id: egg
@@ -48,6 +44,11 @@ sources:
 - title_zh: 'National Gallery, The Art of the Icon: Russian Icons, 2010s'
   title_en: 'National Gallery, The Art of the Icon: Russian Icons, 2010s'
 today_ref: egg-tempera
+hero: christ-in-a-mandorla-with-the-instruments-of-the-passion-with--1225
+hero_caption_zh: 'Berlinghiero《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》，c. 1230s，蛋彩，Unframed: 42.4 × 12 cm (16 11/16 × 4 3/4 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Berlinghiero, Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence below, c. 1230s, tempera and gold on wood, Unframed: 42.4 × 12 cm (16 11/16 × 4 3/4 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

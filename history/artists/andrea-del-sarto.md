@@ -15,6 +15,10 @@ title_en: Andrea del Sarto
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: Andrea del Sarto《以撒的献祭》，c. 1527，木板油画，克利夫兰艺术博物馆。
+hero_caption_en: Andrea del Sarto, The Sacrifice of Isaac, c. 1527, oil on wood, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

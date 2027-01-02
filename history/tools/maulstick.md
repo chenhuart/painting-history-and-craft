@@ -37,7 +37,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: maulstick
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-1658-johannes-vermeer-gezicht-op-huiz-77b411
+hero_caption_zh: Johannes Vermeer《Gezicht op huizen in Delft, bekend als 'Het straatje'》，1658，油画。
+hero_caption_en: Johannes Vermeer, Johannes Vermeer - Gezicht op huizen in Delft, bekend als 'Het straatje' - Google Art Project, 1658, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Johannes Vermeer；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Johannes Vermeer; file page checked 2026-12-29'
 ---
 
 ## 中文

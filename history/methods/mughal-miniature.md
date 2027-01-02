@@ -10,19 +10,16 @@ aliases:
 object_type: 绘画技法
 period: 16—19 世纪
 dek_zh: 莫卧儿细密画在波斯传统上吸收印度本土与欧洲写实因素，以精细线条、柔和设色和肖像、动物、宫廷场景著称，形成独特的宫廷画派。
-dek_en: Mughal miniature fused Persian tradition with Indian and European naturalism, producing refined court portraits, animals
-  and historical scenes with delicate line and subtle colour.
+dek_en: Mughal miniature fused Persian tradition with Indian and European naturalism, producing refined court portraits, animals and historical scenes with delicate line and subtle colour.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 阿克巴时期（1556—1605）建立皇家画坊，组织大型《阿克巴本纪》插图，强调事件叙事与多元合作。
-  en: Akbar's royal workshop produced large illustrated histories such as the Akbarnama, stressing narrative and collaborative
-    work.
+  en: Akbar's royal workshop produced large illustrated histories such as the Akbarnama, stressing narrative and collaborative work.
 - zh: 贾汉吉尔时期（1605—1627）更重自然观察与肖像，乌斯塔德·曼苏尔等画家记录花鸟、动物与宫廷人物，受欧洲版画透视与明暗影响。
-  en: Jahangir's reign favoured nature study and portraiture; Ustad Mansur painted birds and animals, influenced by European
-    prints.
+  en: Jahangir's reign favoured nature study and portraiture; Ustad Mansur painted birds and animals, influenced by European prints.
 - zh: 莫卧儿细密画多为纸本单页或册页，常配镶边与书法，颜料细致，石青、朱砂、金与植物色并用。
   en: Works are paper album pages with illuminated borders and calligraphy, using azurite, vermilion, gold and plant colours.
 related:
@@ -46,6 +43,11 @@ sources:
 - title_zh: The Akbarnama manuscripts, Victoria and Albert Museum
   title_en: The Akbarnama manuscripts, Victoria and Albert Museum
 today_ref: material-001
+hero: cma-portrait-of-the-aged-akbar-1635
+hero_caption_zh: Govardhan《Portrait of the Aged Akbar》，c. 1640–50，蛋彩画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Govardhan (Indian, active c.1596–1645), Portrait of the Aged Akbar, c. 1640–50, Gum tempera and gold on paper, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Govardhan；馆藏号 1971.78
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Govardhan (Indian, active c.1596–1645); accession 1971.78'
 ---
 
 ## 中文

@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 18 世纪—至今
 dek_zh: 色粉把颜料与少量胶、白垩或石膏混合压成色棒，直接画在有色或砂面纸上，色彩纯度高、过渡柔和，可擦抹叠色，但怕震动与摩擦。
-dek_en: Pastel presses pigment with little binder, chalk or plaster into sticks and draws directly on toned or sanded paper,
-  giving pure colour and soft blending but fragile to friction.
+dek_en: Pastel presses pigment with little binder, chalk or plaster into sticks and draws directly on toned or sanded paper, giving pure colour and soft blending but fragile to friction.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 18 世纪法国画家拉图尔、夏尔丹与 19 世纪德加以色粉肖像与舞女著称，色粉成为独立绘画媒介。
-  en: In eighteenth-century France La Tour and Chardin, and in the nineteenth Degas, brought pastel to portraiture and dancers
-    as an independent medium.
+  en: In eighteenth-century France La Tour and Chardin, and in the nineteenth Degas, brought pastel to portraiture and dancers as an independent medium.
 - zh: 色粉几乎不含液态粘合剂，靠压力附着在纸纹中；不透明与覆盖力使其可先深后浅，但轻轻碰触就会脱落。
-  en: Pastel contains almost no liquid binder and clings by pressure to paper tooth; opaque marks allow dark-to-light work
-    but rub off easily.
+  en: Pastel contains almost no liquid binder and clings by pressure to paper tooth; opaque marks allow dark-to-light work but rub off easily.
 - zh: 保护需喷定画液、吸酸性卡纸与玻璃装框，避免直射阳光；现代画家采用粗纹砂纸与软硬色粉创造厚涂与画面刮擦。
-  en: Fixing, acid-free mounts and glazing protect it from light and abrasion; modern painters use sanded paper and hard-soft
-    pastels for impasto.
+  en: Fixing, acid-free mounts and glazing protect it from light and abrasion; modern painters use sanded paper and hard-soft pastels for impasto.
 related:
 - type: pigments
   id: red-ochre
@@ -48,6 +44,11 @@ sources:
 - title_zh: Ray Smith, The Artist's Handbook, 1987
   title_en: Ray Smith, The Artist's Handbook, 1987
 today_ref: pastel
+hero: munch-scream-1893
+hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与粉彩，91 × 73.5 厘米，奥斯陆·挪威国家博物馆。
+hero_caption_en: Edvard Munch, The Scream, 1893, Tempera and pastel on cardboard, 91 × 73.5 cm, National Museum of Art, Architecture and Design, Oslo.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -8,25 +8,20 @@ aliases:
 object_type: 画论
 period: 4—5 世纪
 dek_zh: 顾恺之留下一篇画论、一篇画跋与一篇山水构图记；他把“传神”放到了绘画的中心。
-dek_en: Gu Kaizhi left one essay on painting, one on copying the masters and one on designing a mountain landscape.
-  In them the transmission of spirit became the centre of painting.
+dek_en: Gu Kaizhi left one essay on painting, one on copying the masters and one on designing a mountain landscape. In them the transmission of spirit became the centre of painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 顾恺之（约 344—406），东晋画家、画论家，传世画作皆为宋以后摹本，如《女史箴图》《洛神赋图》。
-  en: Gu Kaizhi (c. 344–406), Eastern Jin painter and theorist; his surviving pictures are later copies such as
-    the Admonitions Scroll and the Nymph of the Luo River.
+  en: Gu Kaizhi (c. 344–406), Eastern Jin painter and theorist; his surviving pictures are later copies such as the Admonitions Scroll and the Nymph of the Luo River.
 - zh: 《论画》《魏晋胜流画赞》《画云台山记》三篇，靠张彦远《历代名画记》抄录才得以流传。
-  en: Three texts — Lun hua, Zan of the Wei–Jin masters, and Hua Yuntai shan ji — survive only because Zhang Yanyuan
-    copied them into his Lidai minghua ji.
+  en: Three texts — Lun hua, Zan of the Wei–Jin masters, and Hua Yuntai shan ji — survive only because Zhang Yanyuan copied them into his Lidai minghua ji.
 - zh: 名言“传神写照，正在阿堵中”，见《世说新语·巧艺》；又提出“迁想妙得”“以形写神”。
-  en: '''The transmission of spirit lies in just this'' (the eyes), recorded in Shishuo xinyu; and the phrases ''shift
-    the imagination, win the wonder'' and ''use form to convey spirit''.'
+  en: '''The transmission of spirit lies in just this'' (the eyes), recorded in Shishuo xinyu; and the phrases ''shift the imagination, win the wonder'' and ''use form to convey spirit''.'
 - zh: 《画云台山记》是一篇山水画的设计说明，逐一交代山峰、水、树、人物与颜色的布置。
-  en: The Hua Yuntai shan ji is a design brief for a landscape, setting out mountains, water, trees, figures and
-    colours.
+  en: The Hua Yuntai shan ji is a design brief for a landscape, setting out mountains, water, trees, figures and colours.
 related:
 - type: artists
   id: gu-kaizhi
@@ -38,13 +33,17 @@ related:
   id: 01-line-awakening
 sources:
 - title_zh: 张彦远《历代名画记》卷一、卷二所录顾恺之《论画》《魏晋胜流画赞》《画云台山记》
-  title_en: Gu Kaizhi, Lun hua, Zan of the Wei–Jin Masters and Hua Yuntai shan ji, preserved in Zhang Yanyuan, Lidai
-    minghua ji, juan 1–2
+  title_en: Gu Kaizhi, Lun hua, Zan of the Wei–Jin Masters and Hua Yuntai shan ji, preserved in Zhang Yanyuan, Lidai minghua ji, juan 1–2
 - title_zh: 刘义庆《世说新语·巧艺》
   title_en: Liu Yiqing, Shishuo xinyu (A New Account of the Tales of the World), chapter on skill
 - title_zh: Susan Bush & Hsio-yen Shih, Early Chinese Texts on Painting (1985)
   title_en: Susan Bush & Hsio-yen Shih, Early Chinese Texts on Painting (1985)
 en_source: editorial_round54_2027-01-02
+hero: gu-kaizhi-admonitions-scroll-400
+hero_caption_zh: 顾恺之（传）《女史箴图》，约380–400（唐摹本），绢本设色，24.37 × 343.75 厘米，伦敦·大英博物馆。
+hero_caption_en: Gu Kaizhi (attributed), Admonitions of the Instructress to the Court Ladies, c. 380–400 (Tang copy), ink and colour on silk, 24.37 × 343.75 cm, British Museum, London.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

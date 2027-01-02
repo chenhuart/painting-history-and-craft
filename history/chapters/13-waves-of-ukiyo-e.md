@@ -13,10 +13,8 @@ years_zh: 1740–1857
 years_en: 1740–1857
 difficulty: 入门
 hero: hokusai-great-wave-1831
-hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米，多馆藏。巨浪像一只伸爪的兽，三艘船在浪谷里，富士山小小地停在远处；浪的弧线、船的斜线和山的三角形互相咬合。
-hero_caption_en: Hokusai, The Great Wave off Kanagawa, c. 1831, colour woodblock print, 25.7 × 37.9 cm, various collections.
-  The wave rises like a clawed beast, three boats in the trough, Mount Fuji small in the distance; the wave's arc, the boats'
-  diagonals and the mountain's triangle interlock.
+hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约1831，木版画，25.7 × 37.9 cm，多馆藏（版画多版）。
+hero_caption_en: Katsushika Hokusai, The Great Wave off Kanagawa, woodblock print, 25.7 × 37.9 cm, Various collections (multiple impressions).
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/13-waves-of-ukiyo-e.json

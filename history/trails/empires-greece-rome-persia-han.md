@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 罗马不列颠佚名画师（摄影：Michel wal）《罗马伦敦壁画残片：山羊》，约 1 世纪（罗马不列颠），湿壁画残片，残片（馆藏），英国·大英博物馆。
+hero_caption_en: 'Anonymous Roman-British painter (photo: Michel wal), Roman Fresco Fragment from London: Goat, c. 1st century (Roman Britain), Fresco fragment, Fragment (museum collection), British Museum, London.'
+hero_credit: Michel wal 摄影，CC BY-SA 3.0；原作：罗马不列颠佚名画师；维基共享资源
+hero_credit_en: 'Photo: Michel wal, CC BY-SA 3.0; original: anonymous Roman-British painter; Wikimedia Commons'
 ---
 
 ## 中文

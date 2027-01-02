@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 高棉帝国无名工匠（摄影：CEphoto, Uwe Aranas）《吴哥窟回廊浮雕》，约 12 世纪（高棉帝国），石雕浮雕，回廊壁面（原址尺度），柬埔寨·吴哥窟。
+hero_caption_en: 'Anonymous Khmer craftsmen (photo: CEphoto, Uwe Aranas), Relief at Angkor Wat, c. 12th century (Khmer Empire), Stone bas-relief, Gallery wall (in situ), Angkor Wat, Siem Reap, Cambodia.'
+hero_credit: CEphoto, Uwe Aranas 摄影，CC BY-SA 3.0；原作：高棉帝国无名工匠；维基共享资源
+hero_credit_en: 'Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0; original: anonymous Khmer craftsmen; Wikimedia Commons'
 ---
 
 ## 中文

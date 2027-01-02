@@ -8,21 +8,18 @@ aliases:
 object_type: 画论
 period: 10 世纪
 dek_zh: 荆浩隐居太行洪谷，借“与石鼓岩叟问答”讲出“六要”；他说画要“图真”——不只形似，还要气质俱盛。
-dek_en: Retired to the Honggu valley of the Taihang mountains, Jing Hao framed his 'Six Essentials' as a dialogue
-  with a stone-drum hermit. Painting, he said, should grasp the 'true' — not mere likeness but form and breath together.
+dek_en: Retired to the Honggu valley of the Taihang mountains, Jing Hao framed his 'Six Essentials' as a dialogue with a stone-drum hermit. Painting, he said, should grasp the 'true' — not mere likeness but form and breath together.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 荆浩，唐末五代画家，隐于太行山洪谷，自号洪谷子，传世《匡庐图》藏台北故宫博物院。
-  en: Jing Hao, painter of the late Tang and Five Dynasties, retired to Honggu and called himself Honggu zi; his
-    Mount Lu survives in the National Palace Museum, Taipei.
+  en: Jing Hao, painter of the late Tang and Five Dynasties, retired to Honggu and called himself Honggu zi; his Mount Lu survives in the National Palace Museum, Taipei.
 - zh: 《笔法记》提出“六要”：气、韵、思、景、笔、墨。
   en: 'The Bifa ji sets out six essentials: qi, yun, si (thought), jing (scene), bi (brush) and mo (ink).'
 - zh: “画者，画也。度物象而取其真”；“似者，得其形，遗其气；真者，气质俱盛”。
-  en: '''Painting is to measure things and take their truth''; the ''like'' captures form and loses breath, the
-    ''true'' has both.'
+  en: '''Painting is to measure things and take their truth''; the ''like'' captures form and loses breath, the ''true'' has both.'
 - zh: 他评“吴道子画山水有笔而无墨，项容有墨而无笔，吾当采二子之所长，成一家之体”。
   en: '''Wu Daozi had brush but no ink; Xiang Rong had ink but no brush; I take the strengths of both.'''
 related:
@@ -42,6 +39,11 @@ sources:
 - title_zh: 方闻等关于五代北宋山水画的研究
   title_en: Wen C. Fong, studies on Five Dynasties and Northern Song landscape painting
 en_source: editorial_round54_2027-01-02
+hero: buddhist-retreat-by-stream-and-mountains-960
+hero_caption_zh: 巨然《溪山旁的佛教静修地》，960–85，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Juran, Buddhist Retreat by Stream and Mountains, 960–85, Hanging scroll; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

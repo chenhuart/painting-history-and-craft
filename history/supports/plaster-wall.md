@@ -37,7 +37,11 @@ sources:
   title_en: Stefano Papetti, Fresco painting materials and techniques
 today_ref: fresco
 en_source: google_translate_gtx_2027-01-01
-
+hero: minoan-bull-leaping-fresco-1450bce
+hero_caption_zh: 米诺斯无名画师（摄影：Jebulon）《克诺索斯跳牛壁画》，约前 1600—前 1450，湿壁画，复原壁画（原址残片拼合），伊拉克利翁考古博物馆。
+hero_caption_en: 'Anonymous Minoan painter (photo: Jebulon), Bull-leaping Fresco, Knossos, c. 1600–1450 BCE, Fresco, Reconstructed fresco (from surviving fragments), Heraklion Archaeological Museum, Crete.'
+hero_credit: Jebulon，CC0 1.0；维基共享资源
+hero_credit_en: Jebulon, CC0 1.0; Wikimedia Commons
 ---
 
 ## 中文

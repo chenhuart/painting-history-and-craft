@@ -38,7 +38,7 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
-hero: lascaux-cave-painting-17000bce
+hero: nebamun-fowling-in-the-marshes-1350bce
 works:
 - lascaux-cave-painting-17000bce
 - nebamun-fowling-in-the-marshes-1350bce
@@ -80,10 +80,11 @@ works:
 - akrotiri-spring-fresco
 - ancient-assyria-bas-relief-of-armed-soldiers-palace-of-kin-3
 - cape-bridgewater-au-petrified-forest-2019-0775
-hero_caption_zh: 拉斯科洞窟壁画，约前 17000 年。
-hero_caption_en: Lascaux Cave paintings, c. 17000 BCE.
+hero_caption_zh: 古埃及新王国无名画师（摄影：SpeakingArch）《内巴蒙沼泽捕禽图》，约前 1350，灰泥壁画，残片（原墓室墙面），伦敦·大英博物馆。
+hero_caption_en: 'Anonymous New Kingdom Egyptian painter (photo: SpeakingArch), Fowling in the Marshes, c. 1350 BCE, Wall painting on plaster, Fragment (from a tomb-chapel wall), British Museum, London.'
+hero_credit: 维基共享资源 · CC BY-SA 4.0
+hero_credit_en: Wikimedia Commons · CC BY-SA 4.0
 en_source: google_translate_gtx_2027-01-01
-
 ---
 
 ## 中文

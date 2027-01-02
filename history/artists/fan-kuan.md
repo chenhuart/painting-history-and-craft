@@ -14,10 +14,8 @@ years_zh: 约960–1030
 years_en: c. 960–1030
 difficulty: 进阶
 hero: fan-kuan-travelers-1025
-hero_caption_zh: 范宽《溪山行旅图》，约 1025，绢本浅设色，206.3 × 103.3 厘米，台北故宫博物院。主峰几乎占满画面中央，右侧一缝瀑布垂下；山脚小路上，两个旅人和驮驴队小到几乎看不见。
-hero_caption_en: Fan Kuan, Travelers among Mountains and Streams, c. 1025, ink and light colour on silk, 206.3 × 103.3 cm,
-  National Palace Museum, Taipei. The central peak fills almost the whole upper half; a thread of waterfall drops at the right,
-  while two travellers and a donkey train on the road below are almost invisible.
+hero_caption_zh: 范宽《溪山行旅图》，约1025，绢本设色，206.3 × 103.3 cm，台北·国立故宫博物院。
+hero_caption_en: Fan Kuan, Travelers Among Mountains and Streams, c. 1025, ink and colour on silk, 206.3 × 103.3 cm, National Palace Museum, Taipei.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/fan-kuan.json

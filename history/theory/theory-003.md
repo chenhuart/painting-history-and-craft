@@ -8,19 +8,16 @@ aliases:
 object_type: 画论
 period: 9 世纪
 dek_zh: 第一部中国绘画通史：从轩辕到唐会昌，370 余位画家、10 卷；它既是画史，也是画论，更是一座史料宝库。
-dek_en: 'The first comprehensive history of Chinese painting: ten juan, more than 370 painters from the Yellow Emperor
-  to 841 CE — at once history, theory and a storehouse of lost texts.'
+dek_en: 'The first comprehensive history of Chinese painting: ten juan, more than 370 painters from the Yellow Emperor to 841 CE — at once history, theory and a storehouse of lost texts.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 张彦远（约 815—877）出身官宦世家，成书于 847—859 年间，共十卷。
-  en: Zhang Yanyuan (c. 815–877) came of an official family; his work, in ten juan, was completed between 847 and
-    859.
+  en: Zhang Yanyuan (c. 815–877) came of an official family; his work, in ten juan, was completed between 847 and 859.
 - zh: 卷一论画之源流、六法、山水树石与师资传授；卷三记两京寺观壁画；卷四至十为画家列传。
-  en: Juan 1–2 cover the origins of painting, the Six Principles, landscape and teaching lineages; juan 3 records
-    temple murals in the two capitals; juan 4–10 are painter biographies.
+  en: Juan 1–2 cover the origins of painting, the Six Principles, landscape and teaching lineages; juan 3 records temple murals in the two capitals; juan 4–10 are painter biographies.
 - zh: 他把画品分为五等：自然、神、妙、精、谨细，以“自然”为最高。
   en: He graded painting into five classes — natural, spirit, marvel, refined, careful — with the 'natural' highest.
 - zh: 书中抄录了顾恺之、宗炳、王微等人的画论，使许多失传的文献得以保全。
@@ -42,6 +39,11 @@ sources:
 - title_zh: 王伯敏《中国绘画通史》相关章
   title_en: Wang Bomin, A General History of Chinese Painting
 en_source: editorial_round54_2027-01-02
+hero: huang-gongwang-fuchun-1350
+hero_caption_zh: 黄公望《富春山居图》，1347–1350，纸本水墨，33 × 636.9 cm，台北·国立故宫博物院。
+hero_caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains, 1347–1350, ink on paper, 33 × 636.9 cm, National Palace Museum, Taipei.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

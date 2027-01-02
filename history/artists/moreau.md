@@ -11,9 +11,10 @@ years_zh: 1826–1898
 years_en: 1826–1898
 difficulty: 入门
 hero: moreau-jupiter-semele-1895
-hero_caption_zh: 居斯塔夫·莫罗，《朱庇特与塞墨勒》，1895，巴黎·居斯塔夫·莫罗美术馆。
-hero_caption_en: 居斯塔夫·莫罗, 1895, Musée Gustave Moreau, Paris.
-hero_credit: 巴黎·居斯塔夫·莫罗美术馆 · Public domain
+hero_caption_zh: 居斯塔夫·莫罗《朱庇特与塞墨勒》，1895，油画（布面），213 × 233 cm，巴黎·居斯塔夫·莫罗美术馆。
+hero_caption_en: Gustave Moreau, Jupiter and Semele, 1895, oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/moreau.json
 figures:
 - id: moreau-jupiter-semele-1895

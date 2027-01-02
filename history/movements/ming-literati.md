@@ -17,6 +17,10 @@ title_en: Wu School Literati Painting
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 cm，台北·国立故宫博物院。
+hero_caption_en: Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

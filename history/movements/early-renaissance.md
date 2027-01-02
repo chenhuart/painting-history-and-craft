@@ -13,9 +13,8 @@ years_zh: 1300–1500
 years_en: 1300–1500
 difficulty: 入门
 hero: botticelli-birth-of-venus-1485
-hero_caption_zh: 桑德罗·波提切利《维纳斯的诞生》，约 1485，布面蛋彩，172.5 × 278.5 厘米，佛罗伦萨·乌菲齐美术馆。维纳斯站在贝壳上，风神把她吹向岸边；海浪被画成一排 V 字，天空落着花。
-hero_caption_en: Sandro Botticelli, The Birth of Venus, c. 1485, tempera on canvas, 172.5 × 278.5 cm, Uffizi, Florence. Venus
-  stands on a shell as the wind god blows her to shore; waves are drawn as rows of V shapes and flowers fall through the sky.
+hero_caption_zh: 桑德罗·波提切利《维纳斯的诞生》，约1485，蛋彩，172.5 × 278.9 cm，佛罗伦萨·乌菲齐美术馆。
+hero_caption_en: Sandro Botticelli, The Birth of Venus, c. 1485, tempera, 172.5 × 278.9 cm, Uffizi Gallery, Florence.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/early-renaissance.json

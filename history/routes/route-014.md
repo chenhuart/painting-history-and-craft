@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: scholar-reclining-and-watching-rising-clouds-poem-by-wang-wei-1251
+hero_caption_zh: 馬麟《终南山王维》，c. 1256，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Ma Lin, Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei, c. 1256, Album leaf; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

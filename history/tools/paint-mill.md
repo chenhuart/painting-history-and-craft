@@ -11,8 +11,7 @@ aliases:
 object_type: 研磨设备
 period: 18 世纪以来机械化，古代已有磨盘
 dek_zh: 手推石磨把颜料研磨规模化，19 世纪的三辊机与工厂又把色粉、油与蜡打成均一管装颜料。
-dek_en: Hand mills scaled grinding beyond the mortar; nineteenth-century roller mills and factories turned pigment, oil and
-  wax into uniform tube paint.
+dek_en: Hand mills scaled grinding beyond the mortar; nineteenth-century roller mills and factories turned pigment, oil and wax into uniform tube paint.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, 2004
 today_ref: pigment
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-water-lilies-agapanthus-1915
+hero_caption_zh: Claude Monet《Water Lilies (Agapanthus)》，c. 1915–26，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Claude Monet (French, 1840–1926), Water Lilies (Agapanthus), c. 1915–26, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Claude Monet；馆藏号 1960.81
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Claude Monet (French, 1840–1926); accession 1960.81'
 ---
 
 ## 中文

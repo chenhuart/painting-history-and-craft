@@ -10,8 +10,7 @@ aliases:
 object_type: 底子
 period: 16 世纪以后油画主要底子
 dek_zh: 以熟油加白颜料或少量土色涂在画布上，干燥后形成柔韧、半光泽的封闭层，使油彩附着均匀。
-dek_en: Heat-bodied oil with white pigment or earths, brushed over canvas, dries into a flexible, slightly glossy barrier
-  for oil painting.
+dek_en: Heat-bodied oil with white pigment or earths, brushed over canvas, dries into a flexible, slightly glossy barrier for oil painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,10 @@ sources:
   title_en: Joyce H. Townsend et al., The Development of Canvas Painting
 today_ref: oil
 en_source: google_translate_gtx_2027-01-01
-
+hero: van-gogh-starry-night-1889
+hero_caption_zh: 文森特·梵高《星月夜》，1889，油画（布面），73.7 × 92.1 cm，纽约·现代艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

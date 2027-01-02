@@ -14,6 +14,10 @@ title_en: Rogier van der Weyden
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 罗希尔·凡·德·魏登《下十字架》，约1435，油画，220 × 262 cm，马德里·普拉多博物馆。
+hero_caption_en: Rogier van der Weyden, The Descent from the Cross, c. 1435, oil painting, 220 × 262 cm, Museo del Prado, Madrid.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

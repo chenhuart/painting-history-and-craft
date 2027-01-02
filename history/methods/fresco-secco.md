@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 古代—至今
 dek_zh: 干壁画在已碳化或干燥的灰泥上用胶、蛋或蜡调颜料，操作更从容、颜色更自由，但色层依附于表面，耐久性弱于湿壁画。
-dek_en: Secco paints pigments mixed with glue, egg or wax onto dry plaster; it allows slower work and a wider palette but
-  the paint rests on the surface and lasts less well than true fresco.
+dek_en: Secco paints pigments mixed with glue, egg or wax onto dry plaster; it allows slower work and a wider palette but the paint rests on the surface and lasts less well than true fresco.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -45,6 +44,11 @@ sources:
 - title_zh: Getty Conservation Institute, Wall Paintings Conservation, 2000s
   title_en: Getty Conservation Institute, Wall Paintings Conservation, 2000s
 today_ref: secco
+hero: villa-of-livia-garden-fresco-20bce
+hero_caption_zh: 古罗马无名画师（摄影：Gleb Simonov）《利维娅别墅花园壁画》，约前 30—前 20，湿壁画，环墙花园壁画（原址地下厅），罗马·马西莫宫（罗马国家博物馆）。
+hero_caption_en: 'Anonymous Roman painter (photo: Gleb Simonov), Garden Fresco from the Villa of Livia, c. 30–20 BCE, Fresco, Continuous garden fresco (in situ hall), Palazzo Massimo, Museo Nazionale Romano, Rome.'
+hero_credit: Gleb Simonov，Public domain；维基共享资源
+hero_credit_en: Gleb Simonov, Public domain; Wikimedia Commons
 ---
 
 ## 中文

@@ -11,8 +11,7 @@ aliases:
 object_type: 丝织基底
 period: 战国秦汉至宋元盛期，明清仍用
 dek_zh: 蚕丝织成的平纹绢轻薄柔韧，施胶矾后可反复设色；从帛画、经幡到宋代团扇与山水卷轴，绢承载了中国绘画的早期主流。
-dek_en: Plain-weave silk from silkworms, sized with glue and alum, supported early Chinese painting from tomb banners to Song
-  scrolls and fans.
+dek_en: Plain-weave silk from silkworms, sized with glue and alum, supported early Chinese painting from tomb banners to Song scrolls and fans.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Hunan Museum, Mawangdui silk banner research
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: one-hundred-children-at-play-1100
+hero_caption_zh: 蘇漢臣、Wang Juzhen《百子嬉戏图》，1100s–1200s，绢本设色，克利夫兰艺术博物馆。
+hero_caption_en: Su Hanchen, Wang Juzhen, One Hundred Children at Play, 1100s–1200s, Album leaf; ink and color on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

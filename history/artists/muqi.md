@@ -16,6 +16,10 @@ title_en: Fachang Muqi
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 法常 牧谿《柳树与喜鹊》，mid-1200s，纸本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Fachang Muqi, Willow and Magpie, mid-1200s, hanging scroll; ink on paper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

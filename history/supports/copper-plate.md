@@ -18,8 +18,7 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 铜板作画基底表面平滑、不吸水，油彩可薄涂并显出金属光泽，17 世纪尼德兰画家大量使用。
-  en: Copper's smooth, non-absorbent surface allows thin oil layers and luminous effects, favoured by seventeenth-century
-    Netherlandish painters.
+  en: Copper's smooth, non-absorbent surface allows thin oil layers and luminous effects, favoured by seventeenth-century Netherlandish painters.
 - zh: 铜板画作前需磨光、脱脂并涂薄底或直接绘制，铜与颜料反应可能产生绿色铜绿。
   en: Copper plates are polished, degreased and primed or painted directly; copper-pigment reactions can form green corrosion.
 - zh: 铜版画用雕刀、蚀刻或飞尘在铜板上制版，再以油墨压印成纸本。
@@ -38,7 +37,11 @@ sources:
   title_en: Antony Griffiths, Prints and Printmaking, 1996
 today_ref: copper
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-the-vision-of-saint-francis-1597
+hero_caption_zh: Lodovico Carracci《The Vision of Saint Francis》，c. 1602，铜板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Ludovico Carracci (Italian, 1555–1619), The Vision of Saint Francis, c. 1602, Oil on copper, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Lodovico Carracci；馆藏号 2010.274
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Ludovico Carracci (Italian, 1555–1619); accession 2010.274'
 ---
 
 ## 中文

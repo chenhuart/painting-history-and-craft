@@ -37,7 +37,11 @@ sources:
   title_en: David P. Jackson and Janice A. Jackson, Tibetan Thangka Painting, 1984
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: ingres-antiochus-stratonice-1838
+hero_caption_zh: 让-奥古斯特-多米尼克·安格尔《安条克与斯特拉托妮可》，c. 1838，油画（亚麻布），克利夫兰艺术博物馆。
+hero_caption_en: 'Jean-Auguste-Dominique Ingres, Antiochus and Stratonice, c. 1838, oil on linen, Framed: 74.5 × 91.5 × 11 cm (29 5/16 × 36 × 4 5/16 in.), The Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 ---
 
 ## 中文

@@ -13,8 +13,7 @@ first_attested: 1706 年前后在柏林由约翰·雅各布·迪斯巴赫和炼�
 peak: 18 世纪起成为 cheap blue，广泛用于风景画、版画、蓝晒与纺织；浮世绘与日本画也大量使用传入的“普鲁士蓝”。
 decline_or_change: 19 世纪钴蓝、合成群青与 20 世纪酞菁蓝减轻其地位，但因独特深蓝与透明性仍在艺术颜料中使用。
 dek_zh: 普鲁士蓝是第一次由化学家在实验室里造出的稳定蓝，它让 18 世纪以后的世界多了廉价而深沉的蓝。
-dek_en: Prussian blue was the first stable blue created in a laboratory, giving the eighteenth-century world a cheap, deep
-  blue.
+dek_en: Prussian blue was the first stable blue created in a laboratory, giving the eighteenth-century world a cheap, deep blue.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: hokusai-great-wave-1831
+hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约1831，木版画，25.7 × 37.9 cm，多馆藏（版画多版）。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

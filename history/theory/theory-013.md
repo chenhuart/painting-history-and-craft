@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: '1435'
 dek_zh: 1435 年，阿尔伯蒂用拉丁文写下《论绘画》：把画面当作一扇开向世界的窗，第一次系统讲述了线性透视与“historia”。
-dek_en: 'In 1435 Alberti wrote On Painting in Latin: the picture as an open window, the first systematic account
-  of linear perspective, and the ''historia'' as the painter''s highest task.'
+dek_en: 'In 1435 Alberti wrote On Painting in Latin: the picture as an open window, the first systematic account of linear perspective, and the ''historia'' as the painter''s highest task.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,8 +21,7 @@ key_facts:
 - zh: 全书三卷：第一卷讲点线面与透视；第二卷讲“historia”（叙事画）与构图；第三卷讲画家的修养。
   en: 'Three books: points, lines and perspective; the ''historia'' and composition; the painter''s education.'
 - zh: “开窗”比喻：他说画面应像一扇开着的窗，透过它看见所画的世界。
-  en: 'The window: the picture surface should be thought of as an open window through which the painted world is
-    seen.'
+  en: 'The window: the picture surface should be thought of as an open window through which the painted world is seen.'
 related:
 - type: chapters
   id: 02-from-divine-to-human
@@ -41,6 +39,11 @@ sources:
 - title_zh: Martin Kemp, The Science of Art, 1990
   title_en: Martin Kemp, The Science of Art, 1990
 en_source: editorial_round54_2027-01-02
+hero: fra-angelico-annunciation-1440
+hero_caption_zh: 弗拉·安杰利科《天使报喜》，约1438–1445，湿壁画，230 × 321 厘米，佛罗伦萨·圣马可博物馆。
+hero_caption_en: Fra Angelico, The Annunciation, c. 1438–1445, Fresco, 230 × 321 cm, Museo di San Marco, Florence.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

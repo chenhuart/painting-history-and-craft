@@ -10,8 +10,7 @@ aliases:
 object_type: 复合建筑基底
 period: 希腊罗马时期至今
 dek_zh: 镶嵌画不靠画布，而靠多层灰浆：底层找平、中层粘接、表面嵌石；基层的厚度与柔韧决定作品能否经历千年。
-dek_en: Mosaics rely on layered lime mortars—setting bed, adhesive bed and glass or stone tesserae—whose depth and flexibility
-  determine survival.
+dek_en: Mosaics rely on layered lime mortars—setting bed, adhesive bed and glass or stone tesserae—whose depth and flexibility determine survival.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Katherine M. D. Dunbabin, Mosaics of the Greek and Roman World, 1999
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: justinian-mosaic-san-vitale-547ce
+hero_caption_zh: 拉文纳镶嵌工匠（摄影：Mercury543210）《拉文纳圣维塔莱教堂：查士丁尼与随从》，约 547 年，镶嵌画，教堂壁面（原址尺度），意大利·拉文纳圣维塔莱教堂。
+hero_caption_en: 'Ravenna mosaicists (photo: Mercury543210), Emperor Justinian and His Entourage, San Vitale, c. 547, Mosaic, Church wall (in situ), Basilica of San Vitale, Ravenna, Italy.'
+hero_credit: Mercury543210 摄影，CC BY-SA 3.0；原作：拉文纳镶嵌工匠；维基共享资源
+hero_credit_en: 'Photo: Mercury543210, CC BY-SA 3.0; original: Ravenna mosaicists; Wikimedia Commons'
 ---
 
 ## 中文

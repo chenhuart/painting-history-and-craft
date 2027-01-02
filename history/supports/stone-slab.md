@@ -11,8 +11,7 @@ aliases:
 object_type: 矿物基底
 period: 古代至今
 dek_zh: 石灰岩、砂岩或板岩可直接作画，也可刻线、打磨后作为石版画的版材；其吸水性、纹理与耐久性各异。
-dek_en: Limestone, sandstone or slate can be painted directly, carved or polished as a lithographic stone; each stone behaves
-  differently.
+dek_en: Limestone, sandstone or slate can be painted directly, carved or polished as a lithographic stone; each stone behaves differently.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Antony Griffiths, Prints and Printmaking, 1996
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: boccioni-movement-1900
+hero_caption_zh: 翁贝托·波丘尼《运动》，early 1900s，石版画，未著录，克利夫兰艺术博物馆。
+hero_caption_en: Umberto Boccioni, Movement, early 1900s, Lithograph, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: '1911'
 dek_zh: 1911 年，康定斯基在慕尼黑写下《论艺术的精神》：艺术要表达“内在的必然”，颜色与形式像音乐一样直接作用于心灵。
-dek_en: 'In 1911 Kandinsky wrote Concerning the Spiritual in Art in Munich: art answers an ''inner necessity'',
-  and colour and form work on the soul like music.'
+dek_en: 'In 1911 Kandinsky wrote Concerning the Spiritual in Art in Munich: art answers an ''inner necessity'', and colour and form work on the soul like music.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -20,11 +19,9 @@ key_facts:
 - zh: “内在的必然”（innere Notwendigkeit）是全书的核心：形式与色彩的选择应出自这种必然，而非模仿自然。
   en: '''Inner necessity'' is the core: form and colour should answer an inner need, not copy nature.'
 - zh: 他把色彩当成可以直接“听”的东西：黄、蓝、红各有不同的心理与精神效果。
-  en: 'He treated colours as something one can ''hear'': yellow, blue and red each have a distinct psychic and spiritual
-    effect.'
+  en: 'He treated colours as something one can ''hear'': yellow, blue and red each have a distinct psychic and spiritual effect.'
 - zh: 他与马克等创办《青骑士》年鉴（1912），走向抽象绘画；包豪斯时期又写成《点、线、面》（1926）。
-  en: With Marc he edited the Blaue Reiter almanac (1912) and moved to abstraction; at the Bauhaus he wrote Point
-    and Line to Plane (1926).
+  en: With Marc he edited the Blaue Reiter almanac (1912) and moved to abstraction; at the Bauhaus he wrote Point and Line to Plane (1926).
 related:
 - type: artists
   id: kandinsky
@@ -42,6 +39,13 @@ sources:
 - title_zh: Blaue Reiter Almanach, 1912
   title_en: Der Blaue Reiter Almanach, 1912
 en_source: editorial_round54_2027-01-02
+hero: aic-landscape-with-two-poplars-1912
+hero_caption_zh: Vasily Kandinsky《Landscape with Two Poplars》，1912，布面油画，78.8 × 100.4 cm (31 × 39 1/2 in.)，美国·芝加哥艺术博物馆。
+hero_caption_en: Vasily Kandinsky Born Moscow (formerly Russian Empire, now Russia), 1866; died Neuilly-sur-Seine, France, 1944, Landscape with Two Poplars, 1912, Oil on canvas, 78.8 × 100.4 cm (31 × 39 1/2 in.), Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Vasily Kandinsky；馆藏号 1931.508
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Vasily Kandinsky
+
+  Born Moscow (formerly Russian Empire, now Russia), 1866; died Neuilly-sur-Seine, France, 1944; accession 1931.508'
 ---
 
 ## 中文

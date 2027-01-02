@@ -85,8 +85,10 @@ works:
 - crude-sketch-of-man-with-hadrian-style-hair-found-on-the-r
 - dahuting-eastern-han-tombs-mural-15
 - fachada-de-placeres-en-el-museo-nacional-de-antropologia
-hero_caption_zh: 利维娅别墅花园壁画，约前 30—前 20 年。
-hero_caption_en: Garden fresco from the Villa of Livia, c. 30–20 BCE.
+hero_caption_zh: 古罗马无名画师（摄影：Gleb Simonov）《利维娅别墅花园壁画》，约前 30—前 20，湿壁画，环墙花园壁画（原址地下厅），罗马·马西莫宫（罗马国家博物馆）。
+hero_caption_en: 'Anonymous Roman painter (photo: Gleb Simonov), Garden Fresco from the Villa of Livia, c. 30–20 BCE, Fresco, Continuous garden fresco (in situ hall), Palazzo Massimo, Museo Nazionale Romano, Rome.'
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 en_source: google_translate_gtx_2027-01-01
 
 ---

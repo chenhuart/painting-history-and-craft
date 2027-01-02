@@ -8,6 +8,9 @@ title_en: Night
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 文森特·梵高《星月夜》，1889，油画（布面），73.7 × 92.1 cm，纽约·现代艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

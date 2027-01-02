@@ -12,8 +12,7 @@ aliases:
 object_type: 植物纤维基底
 period: 先秦纸材萌芽，汉唐成熟
 dek_zh: 中国手工纸以楮皮、桑皮、麻、竹、稻草为料，经蒸煮、打浆、抄纸与晾晒成张；生纸渗墨，熟纸上矾后可反复渲染。
-dek_en: Chinese handmade paper from mulberry bark, hemp, bamboo or straw is cooked, beaten, formed on a screen and dried;
-  raw sheets absorb ink, sized sheets support layered washes.
+dek_en: Chinese handmade paper from mulberry bark, hemp, bamboo or straw is cooked, beaten, formed on a screen and dried; raw sheets absorb ink, sized sheets support layered washes.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -24,8 +23,7 @@ key_facts:
 - zh: 生纸吸水渗化，适合写意；经胶矾水处理的熟纸更耐水，适合工笔与多次渲染。
   en: Raw paper bleeds freely for expressive ink; sized paper resists water for fine-line and layered painting.
 - zh: 宣纸之名源于产地宣州；明清以后泾县一带的宣纸体系逐渐成熟，但各地均产书画用纸。
-  en: Xuan paper is named after Xuanzhou; the Jing County system matured after the Ming–Qing era, alongside many regional
-    papers.
+  en: Xuan paper is named after Xuanzhou; the Jing County system matured after the Ming–Qing era, alongside many regional papers.
 related:
 - type: supports
   id: silk
@@ -40,7 +38,11 @@ sources:
   title_en: Gao Lian, Zunsheng bajian, on paper
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: willow-and-magpie-1225
+hero_caption_zh: 法常 牧谿《柳树与喜鹊》，mid-1200s，纸本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Fachang Muqi, Willow and Magpie, mid-1200s, hanging scroll; ink on paper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

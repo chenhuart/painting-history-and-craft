@@ -39,7 +39,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 today_ref: brushes
 en_source: google_translate_gtx_2027-01-01
-
+hero: van-gogh-starry-night-1889
+hero_caption_zh: 文森特·梵高《星月夜》，1889，油画（布面），73.7 × 92.1 cm，纽约·现代艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

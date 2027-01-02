@@ -41,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: watteau-pilgrimage-cythera-1717
+hero_caption_zh: 让-安托万·华托《舟发西苔岛》，1717，油画，129.5 × 194 cm，巴黎·卢浮宫。
+hero_caption_en: Jean-Antoine Watteau, Pilgrimage to Cythera, 1717, oil painting, 129.5 × 194 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

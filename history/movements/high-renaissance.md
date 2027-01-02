@@ -13,10 +13,8 @@ years_zh: 1490–1520
 years_en: 1490–1520
 difficulty: 入门
 hero: raphael-school-of-athens-1511
-hero_caption_zh: 拉斐尔《雅典学院》，1509–1511，湿壁画，500 × 770 厘米，梵蒂冈·签字厅。柏拉图与亚里士多德走在中央，一个指天，一个指地；四周是数学家、天文学家、画家和诗人，各自围成小组。
-hero_caption_en: Raphael, The School of Athens, 1509–11, fresco, 500 × 770 cm, Stanza della Segnatura, Vatican. Plato and
-  Aristotle walk at the centre, one pointing up, one down; around them mathematicians, astronomers, painters and poets form
-  separate groups.
+hero_caption_zh: 拉斐尔《雅典学院》，1509–1511，湿壁画，500 × 770 cm，梵蒂冈·签字厅。
+hero_caption_en: Raphael, The School of Athens, 1509–1511, fresco, 500 × 770 cm, Stanza della Segnatura, Vatican.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/high-renaissance.json

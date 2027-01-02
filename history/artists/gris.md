@@ -14,6 +14,9 @@ title_en: Juan Gris
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 胡安·格里斯《毕加索肖像》，1912，油画（布面），93.5 × 74.3 cm，芝加哥艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

@@ -16,6 +16,10 @@ title_en: Northern Song blue-green landscape
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 王希孟《千里江山图》，1113，绢本设色，51.5 × 1191.5 cm，北京·故宫博物院。
+hero_caption_en: Wang Ximeng, A Thousand Li of Rivers and Mountains, 1113, ink and colour on silk, 51.5 × 1191.5 cm, Palace Museum, Beijing.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

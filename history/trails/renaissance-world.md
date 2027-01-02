@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 杜乔·迪·博宁塞尼亚《杜乔〈宝座上的圣母〉背面：拉撒路复活》，约 1308—1311 年，蛋彩木板，叙事板（原祭坛画背面），意大利·锡耶纳大教堂博物馆。
+hero_caption_en: Duccio di Buoninsegna, Duccio, Raising of Lazarus (back of the Maestà), c. 1308–1311, Tempera on panel, Narrative panel (from the back of the altarpiece), Museo dell'Opera del Duomo, Siena.
+hero_credit: 原作：杜乔·迪·博宁塞尼亚；维基共享资源（Public domain）
+hero_credit_en: 'Original: Duccio di Buoninsegna; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

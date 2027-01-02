@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: 1920 年代
 dek_zh: 包豪斯的“预备课程”把色彩从模仿中解放出来：伊顿的色球、克利的讲课、康定斯基的《点线面》、阿尔伯斯的色彩实验，都在问“颜色自己会做什么”。
-dek_en: 'The Bauhaus preliminary course freed colour from imitation: Itten''s colour sphere, Klee''s lectures, Kandinsky''s
-  Point and Line to Plane, Albers''s experiments — all asking what colour does by itself.'
+dek_en: 'The Bauhaus preliminary course freed colour from imitation: Itten''s colour sphere, Klee''s lectures, Kandinsky''s Point and Line to Plane, Albers''s experiments — all asking what colour does by itself.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,13 +17,11 @@ key_facts:
 - zh: 包豪斯 1919 年建于魏玛，1925 年迁德绍，1932—33 年迁柏林后关闭。
   en: The Bauhaus opened at Weimar in 1919, moved to Dessau in 1925 and to Berlin in 1932, closing in 1933.
 - zh: 伊顿（Johannes Itten）1919—1923 年主持“预备课程”（Vorkurs），1921 年提出色球模型，后总结“七种色彩对比”。
-  en: Johannes Itten ran the Vorkurs (preliminary course) from 1919 to 1923, devised the colour sphere in 1921 and
-    later named seven colour contrasts.
+  en: Johannes Itten ran the Vorkurs (preliminary course) from 1919 to 1923, devised the colour sphere in 1921 and later named seven colour contrasts.
 - zh: 1923 年后阿尔伯斯（Josef Albers）接手预备课程，其《色彩交互作用》1963 年出版。
   en: Josef Albers took over the Vorkurs from 1923; his Interaction of Color appeared in 1963.
 - zh: 克利与康定斯基在包豪斯讲授形式与色彩理论（《点、线、面》1926），强调“在做中学”。
-  en: Klee and Kandinsky taught form and colour theory (Point and Line to Plane, 1926), with 'learning by doing'
-    as the rule.
+  en: Klee and Kandinsky taught form and colour theory (Point and Line to Plane, 1926), with 'learning by doing' as the rule.
 related:
 - type: color-theory
   id: itten-bauhaus-colour
@@ -44,6 +41,11 @@ sources:
 - title_zh: Wassily Kandinsky, Punkt und Linie zu Fläche, 1926
   title_en: Wassily Kandinsky, Punkt und Linie zu Fläche, 1926
 en_source: editorial_round54_2027-01-02
+hero: klee-twittering-machine-1922
+hero_caption_zh: 保罗·克利《叽叽喳喳的机器》，1922，水彩与墨（纸），63.8 × 48.1 厘米，纽约·现代艺术博物馆。
+hero_caption_en: Paul Klee, Twittering Machine, 1922, Watercolour and ink on paper, 63.8 × 48.1 cm, The Museum of Modern Art, New York.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

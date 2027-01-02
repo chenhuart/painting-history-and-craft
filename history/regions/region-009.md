@@ -39,6 +39,10 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: gauguin-where-do-we-come-from-1898
+hero_caption_zh: 保罗·高更《我们从何处来？我们是谁？我们向何处去？》，1897–1898，油画（布面），139.1 × 374.6 cm，波士顿美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

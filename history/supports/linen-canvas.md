@@ -37,7 +37,11 @@ sources:
   title_en: Joyce H. Townsend et al., The Development of Canvas Painting
 today_ref: linen
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-italian-landscape-1625
+hero_caption_zh: Claude Lorrain《Italian Landscape》，c. 1630，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Claude Lorrain (French, 1604–1682), Italian Landscape, c. 1630, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Claude Lorrain；馆藏号 1946.73
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Claude Lorrain (French, 1604–1682); accession 1946.73'
 ---
 
 ## 中文

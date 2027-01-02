@@ -8,24 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 20 世纪
 dek_zh: 把画修回它“原本的样子”，还是保留它老去、被改、被修复的层层痕迹？一百多年来，修复的理论就在这两个极端之间摆动。
-dek_en: Restore a painting to what it supposedly was, or preserve the layers of its ageing, alteration and repair?
-  For a century and a half conservation theory has swung between the two.
+dek_en: Restore a painting to what it supposedly was, or preserve the layers of its ageing, alteration and repair? For a century and a half conservation theory has swung between the two.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 19 世纪维奥莱-勒-杜克主张把建筑恢复到一种“可能从未存在的完整状态”，代表了“复原派”。
-  en: Viollet-le-Duc's 'to reinstate a building in a state of completeness that may never have existed' stands for
-    restoration in its strong sense.
+  en: Viollet-le-Duc's 'to reinstate a building in a state of completeness that may never have existed' stands for restoration in its strong sense.
 - zh: 拉斯金反驳“修复”本身就是谎言，认为建筑的岁月痕迹才是价值所在。
   en: Ruskin called restoration 'a lie from beginning to end' and valued the marks of age.
 - zh: 1963 年布兰迪《修复理论》提出：修复应恢复作品潜在的统一性，但须尊重其历史层与审美层。
-  en: 'Brandi''s Theory of Restoration (1963): restoration recovers the work''s potential unity while respecting
-    its historical and aesthetic dimensions.'
+  en: 'Brandi''s Theory of Restoration (1963): restoration recovers the work''s potential unity while respecting its historical and aesthetic dimensions.'
 - zh: 1964 年《威尼斯宪章》第九条：修复应止于推断开始之处；添补部分须与原文可区分。
-  en: 'The Venice Charter (1964), article 9: restoration stops where conjecture begins; added parts must be distinguishable
-    from the original.'
+  en: 'The Venice Charter (1964), article 9: restoration stops where conjecture begins; added parts must be distinguishable from the original.'
 related:
 - type: conservation
   id: brandi-theory
@@ -43,6 +39,11 @@ sources:
 - title_zh: Cesare Brandi, Teoria del restauro, 1963；ICOMOS, The Venice Charter, 1964
   title_en: Cesare Brandi, Teoria del restauro, 1963; ICOMOS, The Venice Charter, 1964
 en_source: editorial_round54_2027-01-02
+hero: rembrandt-night-watch-1642
+hero_caption_zh: 伦勃朗《夜巡》，1642，油画，379.5 × 453.5 cm，阿姆斯特丹·国立博物馆。
+hero_caption_en: Rembrandt, The Night Watch, 1642, oil painting, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

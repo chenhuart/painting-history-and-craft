@@ -16,6 +16,10 @@ title_en: Chōbunsai Eishi
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 'Chōbunsai Eishi《浅草绘马堂休憩女子图》，1790s，纸本设色，Sheet: 39.4 × 25.4 cm (15 1/2 × 10 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Chōbunsai Eishi, Print from Women Resting in the Votive Picture Hall at Asakusa, 1790s, woodblock print from a triptych; ink and color on paper, Sheet: 39.4 × 25.4 cm (15 1/2 × 10 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

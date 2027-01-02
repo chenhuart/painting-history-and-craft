@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 郭熙《早春图》，北宋神宗熙宁五年（1072），绢本水墨淡设色，158.3 × 108.1 cm，中国·台北国立故宫博物院。
+hero_caption_en: Guo Xi, Early Spring, 1072 (Northern Song, Xining 5), Hanging scroll, ink and light colour on silk, 158.3 × 108.1 cm, National Palace Museum, Taipei.
+hero_credit: 原作：郭熙；维基共享资源（Public domain）
+hero_credit_en: 'Original: Guo Xi; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

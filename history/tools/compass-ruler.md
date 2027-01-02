@@ -10,8 +10,7 @@ aliases:
 object_type: 测量与制图工具
 period: 古代至今
 dek_zh: 圆规与直尺把点、圆、直线和模数变成可重复的构造，是建筑、透视与界画的共同基础。
-dek_en: Compass and ruler turn points, circles, lines and modules into repeatable constructions—common ground for architecture,
-  perspective and ruled painting.
+dek_en: Compass and ruler turn points, circles, lines and modules into repeatable constructions—common ground for architecture, perspective and ruled painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Zhang Yanyuan, Lidai minghua ji [Record of Famous Painters of Successive Dynasties]
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: palace-landscape-1000
+hero_caption_zh: '佚名《宫殿景观》，1000s，绢本设色，Overall: 33 × 41.6 cm (13 × 16 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Palace Landscape, 1000s, album leaf; ink, color, and gold on silk, Overall: 33 × 41.6 cm (13 × 16 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

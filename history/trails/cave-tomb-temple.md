@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 旧石器时代佚名画师（摄影：Thomas T.）《肖维洞窟的马群壁画》，约前 36000—前 31000，岩壁木炭与赭石，洞窟壁面（原址尺度），法国·肖维洞窟。
+hero_caption_en: 'Anonymous Upper Palaeolithic painters (photo: Thomas T.), Horses in Chauvet Cave, c. 36000–31000 BCE, Charcoal and ochre on cave rock, Cave wall (in situ scale), Chauvet Cave, Ardèche, France.'
+hero_credit: Thomas T. 摄影，CC BY-SA 2.0；原作：旧石器时代佚名画师；维基共享资源
+hero_credit_en: 'Photo: Thomas T., CC BY-SA 2.0; original: anonymous Upper Palaeolithic painters; Wikimedia Commons'
 ---
 
 ## 中文

@@ -8,6 +8,10 @@ title_en: Rain
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 居斯塔夫·卡耶博特《巴黎街道；雨天》，1877，油画，212.2 × 276.2 厘米，芝加哥艺术博物馆。
+hero_caption_en: Gustave Caillebotte, Paris Street; Rainy Day, 1877, Oil on canvas, 212.2 × 276.2 cm, Art Institute of Chicago.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

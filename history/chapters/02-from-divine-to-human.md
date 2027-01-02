@@ -13,9 +13,8 @@ years_zh: 1305–1511
 years_en: 1305–1511
 difficulty: 入门
 hero: duccio-maesta-1308
-hero_caption_zh: 杜乔《圣母登宝座》（《马埃斯塔》）正面板，1308–1311，蛋彩与金箔，214 × 412 厘米，锡耶纳大教堂歌剧博物馆。
-hero_caption_en: Duccio, Maestà (Madonna Enthroned with Saints and Angels), 1308–1311, tempera and gold on panel, 214 × 412
-  cm, Museo dell'Opera Metropolitana del Duomo, Siena.
+hero_caption_zh: 杜乔·迪·博宁塞尼亚《《圣母登宝座》（《马埃斯塔》）》，1308–1311，蛋彩，214 × 412 cm，锡耶纳·大教堂歌剧博物馆。
+hero_caption_en: Duccio di Buoninsegna, Maestà (Madonna Enthroned with Saints and Angels), 1308–1311, tempera, 214 × 412 cm, Museo dell'Opera Metropolitana del Duomo, Siena.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/02-from-divine-to-human.json

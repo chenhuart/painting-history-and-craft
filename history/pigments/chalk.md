@@ -40,7 +40,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: cle-1947-70-1455
+hero_caption_zh: Fra Filippo Lippi《圣司提反葬礼》，1450s，手抄本，克利夫兰艺术博物馆。
+hero_caption_en: Fra Filippo Lippi, The Funeral of Saint Stephen, 1450s, pen and brown ink with brush and brown wash with traces of stylus over traces of black chalk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

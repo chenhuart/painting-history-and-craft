@@ -10,8 +10,7 @@ aliases:
 object_type: 光学辅助器
 period: 19 世纪
 dek_zh: 投影描画器不投影像，而是让画家同时看见纸面与眼前实景，再用笔描出重叠的轮廓。
-dek_en: A camera lucida does not project an image; it lets the eye see paper and scene together so the hand can trace the
-  optical overlay.
+dek_en: A camera lucida does not project an image; it lets the eye see paper and scene together so the hand can trace the optical overlay.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: William H. Wollaston, 'Description of the Camera Lucida', 1807
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-1657-johannes-vermeer-de-soldaat-en-h-f02335
+hero_caption_zh: Johannes Vermeer《De Soldaat en het Lachende Meisje》，1657，油画。
+hero_caption_en: Johannes Vermeer, Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project, 1657, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Johannes Vermeer；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Johannes Vermeer; file page checked 2026-12-29'
 ---
 
 ## 中文

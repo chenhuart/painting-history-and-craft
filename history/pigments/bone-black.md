@@ -41,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: willow-and-magpie-1225
+hero_caption_zh: 法常 牧谿《柳树与喜鹊》，mid-1200s，纸本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Fachang Muqi, Willow and Magpie, mid-1200s, hanging scroll; ink on paper, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

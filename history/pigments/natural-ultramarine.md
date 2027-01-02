@@ -13,8 +13,7 @@ first_attested: 阿富汗巴达赫尚矿区自古开采；中国敦煌北魏壁�
 peak: 12–15 世纪欧洲宗教绘画：圣母袍与天空；文艺复兴威尼斯与佛罗伦萨合同常规定群青用量。
 decline_or_change: 1826–1828 年合成群青工业出现，价格骤降；天然群青仍用于高端修复与艺术品，但画室主流让位合成品。
 dek_zh: 天然群青从阿富汗的矿石中走来，是欧洲绘画中最昂贵的蓝；它的使用本身即是一种赞助与信仰宣言。
-dek_en: Natural ultramarine travelled from Afghan lapis mines to become Europe's costliest blue—its use a statement of patronage
-  and faith.
+dek_en: Natural ultramarine travelled from Afghan lapis mines to become Europe's costliest blue—its use a statement of patronage and faith.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -45,7 +44,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: fra-angelico-annunciation-1440
+hero_caption_zh: 弗拉·安杰利科《天使报喜》，约1438–1445，湿壁画，230 × 321 厘米，佛罗伦萨·圣马可博物馆。
+hero_caption_en: Fra Angelico, The Annunciation, c. 1438–1445, Fresco, 230 × 321 cm, Museo di San Marco, Florence.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

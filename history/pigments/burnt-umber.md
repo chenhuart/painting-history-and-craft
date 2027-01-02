@@ -41,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-1657-johannes-vermeer-de-soldaat-en-h-f02335
+hero_caption_zh: Johannes Vermeer《De Soldaat en het Lachende Meisje》，1657，油画。
+hero_caption_en: Johannes Vermeer, Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project, 1657, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Johannes Vermeer；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Johannes Vermeer; file page checked 2026-12-29'
 ---
 
 ## 中文

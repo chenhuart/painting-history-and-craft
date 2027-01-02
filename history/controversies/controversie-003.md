@@ -8,8 +8,7 @@ aliases:
 object_type: 艺术争议
 period: 1930—1940 年代
 dek_zh: 一位失意的荷兰画家用自配的颜料“画”出了维米尔，骗过了当时最权威的鉴定家；他最后在法庭上承认，那是自己做的赝品。
-dek_en: A failed Dutch painter manufactured Vermeers with a paint recipe of his own and fooled the leading connoisseur
-  of the day — until he confessed in court to save himself from a worse charge.
+dek_en: A failed Dutch painter manufactured Vermeers with a paint recipe of his own and fooled the leading connoisseur of the day — until he confessed in court to save himself from a worse charge.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,13 +17,11 @@ key_facts:
 - zh: 范梅赫伦（Han van Meegeren，1889—1947）在 1930—1940 年代伪造了多幅“维米尔”。
   en: Han van Meegeren (1889–1947) forged a series of 'Vermeers' in the 1930s and 1940s.
 - zh: 《以马忤斯的晚餐》1937 年被鹿特丹博伊曼斯博物馆以 52 万荷盾购藏，鉴定家布雷迪乌斯认定是真迹。
-  en: Christ at Emmaus was bought by Museum Boijmans, Rotterdam, in 1937 for 520,000 guilders, authenticated by
-    Abraham Bredius.
+  en: Christ at Emmaus was bought by Museum Boijmans, Rotterdam, in 1937 for 520,000 guilders, authenticated by Abraham Bredius.
 - zh: 他使用酚醛树脂（电木）调和颜料并烘烤画布，伪造出硬化与龟裂的效果。
   en: He mixed phenol-formaldehyde (Bakelite) into his paint and baked the canvases to fake hardness and craquelure.
 - zh: 战后他为洗脱“通敌”罪名承认伪造，1947 年因诈骗罪被判刑，同年去世。
-  en: After the war he confessed to forgery to answer a collaboration charge; convicted of fraud in 1947, he died
-    that December.
+  en: After the war he confessed to forgery to answer a collaboration charge; convicted of fraud in 1947, he died that December.
 related:
 - type: artists
   id: vermeer
@@ -38,11 +35,15 @@ sources:
 - title_zh: Joop Boon 等（编）, Van Meegeren's Faked Vermeers and De Hooghs, 1949
   title_en: Joop Boon et al., Van Meegeren's Faked Vermeers and De Hooghs, 1949
 - title_zh: Friso Lugt 等关于范梅赫伦案与鉴定史的研究
-  title_en: Studies on the Van Meegeren case and the history of connoisseurship (e.g. the Museum Boijmans publication
-    on the Emmaus forgery)
+  title_en: Studies on the Van Meegeren case and the history of connoisseurship (e.g. the Museum Boijmans publication on the Emmaus forgery)
 - title_zh: Arthur K. Wheelock Jr., Vermeer and the Art of Painting, 1995（论鉴定的方法与局限）
   title_en: Arthur K. Wheelock Jr., Vermeer and the Art of Painting, 1995 (on method and its limits)
 en_source: editorial_round54_2027-01-02
+hero: curated-eur-1660-view-of-delft-by-johannes-vermee-da9462
+hero_caption_zh: Johannes Vermeer《View of Delft》，1660，油画。
+hero_caption_en: Johannes Vermeer, View of Delft, 1660, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Johannes Vermeer；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Johannes Vermeer; file page checked 2026-12-29'
 ---
 
 ## 中文

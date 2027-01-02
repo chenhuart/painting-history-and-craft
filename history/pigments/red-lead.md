@@ -41,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: one-hundred-children-at-play-1100
+hero_caption_zh: 蘇漢臣、Wang Juzhen《百子嬉戏图》，1100s–1200s，绢本设色，克利夫兰艺术博物馆。
+hero_caption_en: Su Hanchen, Wang Juzhen, One Hundred Children at Play, 1100s–1200s, Album leaf; ink and color on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -38,7 +38,7 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
-hero: ajanta-padmapani-cave1-450ce
+hero: dunhuang-cave272-devas-430ce
 works:
 - ajanta-padmapani-cave1-450ce
 - sinai-christ-pantocrator-550ce
@@ -117,10 +117,11 @@ works:
 - genji-emaki-yomogiu
 - kinnaras-with-cymbals-and-stick-zither-vina-from-kitlv-103
 - ajanta-caves-view
-hero_caption_zh: 阿旃陀第一窟莲花手菩萨壁画，约 5 世纪。
-hero_caption_en: Bodhisattva Padmapani, Ajanta Cave 1, c. 5th century CE.
+hero_caption_zh: 北凉佚名画工《2窟诸天壁画》，约 5 世纪（北凉，421—439），壁画，洞窟侧壁（原址尺度），中国·敦煌莫高窟。
+hero_caption_en: Anonymous Northern Liang painters, Devas, Mogao Cave 272, c. 5th century (Northern Liang, 421–439), Mural, Cave side wall (in situ), Mogao Caves, Dunhuang, Gansu, China.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 en_source: google_translate_gtx_2027-01-01
-
 ---
 
 ## 中文

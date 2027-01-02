@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 古代—至今
 dek_zh: 镶嵌以小块石、玻璃、陶片或金箔玻璃嵌成图像，色彩持久、反光闪烁，是拜占庭教堂、罗马建筑与近代壁画的重要视觉形式。
-dek_en: Mosaic sets small stone, glass, ceramic or gold-glass pieces into mortar to form images; durable and glittering, it
-  served Roman interiors, Byzantine churches and modern architectural murals.
+dek_en: Mosaic sets small stone, glass, ceramic or gold-glass pieces into mortar to form images; durable and glittering, it served Roman interiors, Byzantine churches and modern architectural murals.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 罗马与拜占庭时期达到高峰，拉文纳圣维塔勒与加拉·普拉西迪亚陵墓的镶嵌以金箔玻璃表现神圣空间。
-  en: Roman and Byzantine mosaics peaked in Ravenna, where San Vitale and the Mausoleum of Galla Placidia used gold-glass
-    tesserae for sacred space.
+  en: Roman and Byzantine mosaics peaked in Ravenna, where San Vitale and the Mausoleum of Galla Placidia used gold-glass tesserae for sacred space.
 - zh: 镶嵌不是绘画的简单复制，它按块面而非笔触造型，观看距离、反光角度与镶片排列决定形象的可读性。
-  en: 'Mosaic is not a copy of painting: it models by facets rather than brushstrokes, and viewing distance and reflection
-    govern legibility.'
+  en: 'Mosaic is not a copy of painting: it models by facets rather than brushstrokes, and viewing distance and reflection govern legibility.'
 - zh: 现代镶嵌用于公共艺术、建筑装饰与修复，材料扩展至陶瓷、镜片与工业玻璃，工艺仍需按墙面弧度与光照设计。
-  en: Modern mosaic serves public art, architecture and restoration with ceramic, mirror and industrial glass, still designed
-    around curvature and light.
+  en: Modern mosaic serves public art, architecture and restoration with ceramic, mirror and industrial glass, still designed around curvature and light.
 related:
 - type: supports
   id: mosaic-support
@@ -48,6 +44,11 @@ sources:
 - title_zh: Ravenna mosaics conservation reports, ICCROM, 1980s
   title_en: Ravenna mosaics conservation reports, ICCROM, 1980s
 today_ref: material-001
+hero: justinian-mosaic-san-vitale-547ce
+hero_caption_zh: 拉文纳镶嵌工匠（摄影：Mercury543210）《拉文纳圣维塔莱教堂：查士丁尼与随从》，约 547 年，镶嵌画，教堂壁面（原址尺度），意大利·拉文纳圣维塔莱教堂。
+hero_caption_en: 'Ravenna mosaicists (photo: Mercury543210), Emperor Justinian and His Entourage, San Vitale, c. 547, Mosaic, Church wall (in situ), Basilica of San Vitale, Ravenna, Italy.'
+hero_credit: Mercury543210 摄影，CC BY-SA 3.0；原作：拉文纳镶嵌工匠；维基共享资源
+hero_credit_en: 'Photo: Mercury543210, CC BY-SA 3.0; original: Ravenna mosaicists; Wikimedia Commons'
 ---
 
 ## 中文

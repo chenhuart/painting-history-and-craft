@@ -8,16 +8,14 @@ aliases:
 object_type: 画论
 period: 15—16 世纪
 dek_zh: 达·芬奇没有留下成书，只有七千页手稿：他说绘画是一门“科学”，要懂空气透视、要会看，也把画与诗放在天平上称。
-dek_en: 'Leonardo left no treatise, only some seven thousand manuscript pages: painting is a ''science'', he wrote;
-  learn aerial perspective; learn how to see — and weigh painting against poetry.'
+dek_en: 'Leonardo left no treatise, only some seven thousand manuscript pages: painting is a ''science'', he wrote; learn aerial perspective; learn how to see — and weigh painting against poetry.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 达·芬奇（1452—1519）留下约 7,000 页手稿，分藏于大西洋古抄本、莱斯特手稿、温莎与马德里等。
-  en: Leonardo (1452–1519) left some 7,000 pages, now in the Codex Atlanticus, Codex Leicester, Windsor and the
-    Madrid codices.
+  en: Leonardo (1452–1519) left some 7,000 pages, now in the Codex Atlanticus, Codex Leicester, Windsor and the Madrid codices.
 - zh: 他提出“绘画是一门科学”，强调观察、实验与“saper vedere”——懂得看。
   en: He called painting a science built on observation and experiment — 'knowing how to see'.
 - zh: 他写空气透视（prospettiva aerea）与晕涂（sfumato）：远物偏蓝、边缘渐隐；他也有著名的“看墙上的斑渍”的想象练习。
@@ -41,6 +39,11 @@ sources:
 - title_zh: 'Martin Kemp, Leonardo da Vinci: The Marvellous Works of Nature and Man, 2006'
   title_en: 'Martin Kemp, Leonardo da Vinci: The Marvellous Works of Nature and Man, 2006'
 en_source: editorial_round54_2027-01-02
+hero: leonardo-mona-lisa-1503
+hero_caption_zh: 列奥纳多·达·芬奇《蒙娜丽莎》，约1503–1519，油画，77 × 53 cm，巴黎·卢浮宫。
+hero_caption_en: Leonardo da Vinci, Mona Lisa, c. 1503–1519, oil painting, 77 × 53 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

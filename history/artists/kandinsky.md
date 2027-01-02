@@ -13,10 +13,8 @@ years_zh: 1866–1944
 years_en: 1866–1944
 difficulty: 进阶
 hero: kandinsky-composition-vii-1913
-hero_caption_zh: 瓦西里·康定斯基《构成第七号》，1913，布面油画，200.5 × 302 厘米，莫斯科·特列季亚科夫画廊。画面像一场同时发生的风暴：黑色线条、彩色块面和透明的水渍互相挤压，中心偏左有一块暗红。
-hero_caption_en: 'Vasily Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery, Moscow.
-  The canvas is a storm happening all at once: black lines, colour masses and translucent washes press against each other,
-  a dark red patch left of centre.'
+hero_caption_zh: 瓦西里·康定斯基《构成第七号》，1913，油画（布面），200.5 × 302 cm，莫斯科·特列季亚科夫画廊。
+hero_caption_en: Wassily Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, Tretyakov Gallery, Moscow.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/kandinsky.json

@@ -8,6 +8,10 @@ title_en: Faith
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 杜乔·迪·博宁塞尼亚《《圣母登宝座》（《马埃斯塔》）》，1308–1311，蛋彩，214 × 412 cm，锡耶纳·大教堂歌剧博物馆。
+hero_caption_en: Duccio di Buoninsegna, Maestà (Madonna Enthroned with Saints and Angels), 1308–1311, tempera, 214 × 412 cm, Museo dell'Opera Metropolitana del Duomo, Siena.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

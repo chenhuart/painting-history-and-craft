@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-morning-glory-with-black-1926
+hero_caption_zh: Georgia O'Keeffe《Morning Glory with Black》，1926，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Georgia O'Keeffe (American, 1887–1986), Morning Glory with Black, 1926, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Georgia O'Keeffe；馆藏号 1958.42
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Georgia O''Keeffe (American, 1887–1986); accession 1958.42'
 ---
 
 ## 中文

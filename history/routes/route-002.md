@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: leger-woman-in-blue-1912
+hero_caption_zh: 费尔南·莱热《蓝衣女子》，1912，油画，193 × 129.9 厘米，巴塞尔·巴塞尔艺术博物馆。
+hero_caption_en: Fernand Léger, Woman in Blue, 1912, Oil on canvas, 193 × 129.9 cm, Kunstmuseum Basel.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

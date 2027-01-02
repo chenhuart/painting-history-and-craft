@@ -10,16 +10,14 @@ aliases:
 object_type: 光学辅助器
 period: 11 世纪记载，16–18 世纪用于绘图辅助
 dek_zh: 暗箱利用小孔或透镜把景象倒映在暗室墙上；它是否、如何进入画家工作，至今仍是争论中的艺术史问题。
-dek_en: The camera obscura projects an inverted view into a dark space; how and whether painters used it remains a debated
-  art-historical question.
+dek_en: The camera obscura projects an inverted view into a dark space; how and whether painters used it remains a debated art-historical question.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 11 世纪阿拉伯学者伊本·海赛姆系统讨论小孔成像与视觉光学；文艺复兴后达·芬奇等人记录类似观察。
-  en: Ibn al-Haytham discussed pinhole projection in the eleventh century; Renaissance figures including Leonardo recorded
-    related observations.
+  en: Ibn al-Haytham discussed pinhole projection in the eleventh century; Renaissance figures including Leonardo recorded related observations.
 - zh: 16–17 世纪出现带透镜与反光镜的便携暗箱，18 世纪发展出画家用桌面与帐篷暗箱。
   en: Lens-and-mirror portable cameras appeared in the sixteenth and seventeenth centuries, followed by table and tent versions.
 - zh: 维米尔等画家是否使用暗箱存在长期争议；目前没有直接文献证明其具体用法，需谨慎表述。
@@ -34,12 +32,15 @@ related:
 sources:
 - title_zh: 'David Hockney, Secret Knowledge: Rediscovering the Lost Techniques of the Old Masters, 2001'
   title_en: 'David Hockney, Secret Knowledge: Rediscovering the Lost Techniques of the Old Masters, 2001'
-- title_zh: 'Martin Kemp, The Science of Art: Optical Themes in Western Art from Brunelleschi to Seurat, Yale University Press,
-    1990'
+- title_zh: 'Martin Kemp, The Science of Art: Optical Themes in Western Art from Brunelleschi to Seurat, Yale University Press, 1990'
   title_en: Martin Kemp, The Science of Art, Yale University Press, 1990
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-eur-1660-view-of-delft-by-johannes-vermee-da9462
+hero_caption_zh: Johannes Vermeer《View of Delft》，1660，油画。
+hero_caption_en: Johannes Vermeer, View of Delft, 1660, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Johannes Vermeer；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Johannes Vermeer; file page checked 2026-12-29'
 ---
 
 ## 中文

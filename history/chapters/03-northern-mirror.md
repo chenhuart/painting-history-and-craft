@@ -13,8 +13,8 @@ years_zh: 1434–1565
 years_en: 1434–1565
 difficulty: 入门
 hero: van-eyck-arnolfini-1434
-hero_caption_zh: 扬·凡·艾克《阿尔诺芬尼夫妇像》，1434，木板油画，82.2 × 60 厘米，伦敦国家美术馆。
-hero_caption_en: Jan van Eyck, The Arnolfini Portrait, 1434, oil on panel, 82.2 × 60 cm, The National Gallery, London.
+hero_caption_zh: 扬·凡·艾克《阿尔诺芬尼夫妇像》，1434，油画，82.2 × 60 cm，伦敦·国家美术馆。
+hero_caption_en: Jan van Eyck, The Arnolfini Portrait, 1434, oil painting, 82.2 × 60 cm, National Gallery, London.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/03-northern-mirror.json

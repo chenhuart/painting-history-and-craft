@@ -11,8 +11,7 @@ aliases:
 object_type: 底子
 period: 中国唐宋以来
 dek_zh: 以明胶或骨胶与明矾调水刷在生纸、生绢上，封闭纤维孔隙，使水墨不洇、矿物色可反复罩染。
-dek_en: Animal glue with alum brushed onto raw paper or silk closes fibre pores so ink does not bleed and mineral colours
-  can be layered.
+dek_en: Animal glue with alum brushed onto raw paper or silk closes fibre pores so ink does not bleed and mineral colours can be layered.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Pan Jixing, Zhongguo zaozhi shi, Shanghai People's Publishing House
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: a-prunus-in-the-moonlight-1300
+hero_caption_zh: 王冕《月光下的梅花》，1300s，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Wang Mian, A Prunus in the Moonlight, 1300s, Hanging scroll; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

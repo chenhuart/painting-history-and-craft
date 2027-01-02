@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 17 世纪—至今
 dek_zh: 独幅版画在光滑的金属、玻璃或塑料版上直接作画，再压印到纸上；因为没有刻版或固定图像，每张都是独一无二的“独幅”。
-dek_en: Monotype paints directly on a smooth metal, glass or plastic plate and transfers it to paper; without a carved matrix,
-  each impression is unique.
+dek_en: Monotype paints directly on a smooth metal, glass or plastic plate and transfers it to paper; without a carved matrix, each impression is unique.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -21,11 +20,9 @@ key_facts:
 - zh: 独幅版画起源可追溯到 17 世纪意大利博洛尼亚画家，20 世纪德加、毕加索、康定斯基与抽象表现主义画家广泛使用。
   en: Its origins go back to seventeenth-century Bologna; Degas, Picasso, Kandinsky and abstract expressionists used it widely.
 - zh: 作品介于绘画与版画之间：画家在光面版上直接用画笔、布、刮刀涂色，加压后颜料转移，常再补画或叠印。
-  en: 'It sits between painting and printmaking: paint is worked on the plate with brush, rag or knife, transferred by pressure,
-    then often retouched or overprinted.'
+  en: 'It sits between painting and printmaking: paint is worked on the plate with brush, rag or knife, transferred by pressure, then often retouched or overprinted.'
 - zh: 版面无固定线条，每张只能印一次；第二次印出的“残影”较淡，称为 ghost，可作为单独版次或再创作底版。
-  en: There is no permanent matrix; the first pulls most pigment and a faint ghost remains, which may be treated as a second
-    impression or worked over.
+  en: There is no permanent matrix; the first pulls most pigment and a faint ghost remains, which may be treated as a second impression or worked over.
 related:
 - type: methods
   id: oil-direct
@@ -47,6 +44,11 @@ sources:
 - title_zh: 'Susan Lambert, Prints: Art and Techniques, 2001'
   title_en: 'Susan Lambert, Prints: Art and Techniques, 2001'
 today_ref: material-001
+hero: klee-twittering-machine-1922
+hero_caption_zh: 保罗·克利《叽叽喳喳的机器》，1922，水彩与墨（纸），63.8 × 48.1 厘米，纽约·现代艺术博物馆。
+hero_caption_en: Paul Klee, Twittering Machine, 1922, Watercolour and ink on paper, 63.8 × 48.1 cm, The Museum of Modern Art, New York.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

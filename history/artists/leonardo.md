@@ -15,6 +15,10 @@ title_en: Leonardo da Vinci
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 列奥纳多·达·芬奇《蒙娜丽莎》，约1503–1519，油画，77 × 53 cm，巴黎·卢浮宫。
+hero_caption_en: Leonardo da Vinci, Mona Lisa, c. 1503–1519, oil painting, 77 × 53 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

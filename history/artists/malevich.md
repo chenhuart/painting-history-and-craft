@@ -14,6 +14,10 @@ title_en: Kazimir Malevich
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 卡济米尔·马列维奇《黑方块》，1915，油画，79.5 × 79.5 厘米，莫斯科·特列季亚科夫画廊。
+hero_caption_en: Kazimir Malevich, Black Square, 1915, Oil on linen canvas, 79.5 × 79.5 cm, State Tretyakov Gallery, Moscow.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

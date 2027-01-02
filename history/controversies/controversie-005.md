@@ -8,8 +8,7 @@ aliases:
 object_type: 艺术争议
 period: '1905'
 dek_zh: 1905 年秋季沙龙上，一件文艺复兴式的小雕塑被“野兽”围住——评论家沃塞勒的一句话给这一展厅命了名。
-dek_en: At the 1905 Salon d'Automne a Renaissance-style bust stood among canvases of violent colour. One sentence
-  by the critic Vauxcelles named the room — 'Donatello among the wild beasts'.
+dek_en: At the 1905 Salon d'Automne a Renaissance-style bust stood among canvases of violent colour. One sentence by the critic Vauxcelles named the room — 'Donatello among the wild beasts'.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -40,6 +39,13 @@ sources:
 - title_zh: 'Hilary Spurling, Matisse: The Life, 2005'
   title_en: 'Hilary Spurling, Matisse: The Life, 2005'
 en_source: editorial_round54_2027-01-02
+hero: aic-still-life-with-geranium-1906
+hero_caption_zh: Henri Matisse《Still Life with Geranium》，1906，布面油画，100.3 × 81.5 cm (39 1/2 × 32 1/8 in.)，美国·芝加哥艺术博物馆。
+hero_caption_en: Henri Matisse French, 1869–1954, Still Life with Geranium, 1906, Oil on canvas, 100.3 × 81.5 cm (39 1/2 × 32 1/8 in.), Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Henri Matisse；馆藏号 1932.1342
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Henri Matisse
+
+  French, 1869–1954; accession 1932.1342'
 ---
 
 ## 中文

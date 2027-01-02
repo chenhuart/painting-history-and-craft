@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: '1960'
 dek_zh: 贡布里希问：一幅画为什么“像”世界？他给出的答案是“制作先于匹配”“图式与修正”——与心理学和波普尔有关。
-dek_en: Gombrich asked why a picture 'looks like' the world. His answer — making comes before matching, schema and
-  correction — borrowed from psychology and from Karl Popper.
+dek_en: Gombrich asked why a picture 'looks like' the world. His answer — making comes before matching, schema and correction — borrowed from psychology and from Karl Popper.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -40,6 +39,13 @@ sources:
 - title_zh: Karl Popper, The Logic of Scientific Discovery
   title_en: Karl R. Popper, The Logic of Scientific Discovery
 en_source: editorial_round54_2027-01-02
+hero: aic-trompe-l-oeil-still-life-with-a-flower-gar-1658
+hero_caption_zh: Adriaen van der Spelt《Trompe-l'Oeil Still Life with a Flower Garland and a Curtain》，1658，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Adriaen van der Spelt (Dutch, 1630–1673) Frans van Mieris (Dutch, 1635–1681), Trompe-l'Oeil Still Life with a Flower Garland and a Curtain, 1658, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Adriaen van der Spelt；馆藏号 1949.585
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Adriaen van der Spelt (Dutch, 1630–1673)
+
+  Frans van Mieris (Dutch, 1635–1681); accession 1949.585'
 ---
 
 ## 中文

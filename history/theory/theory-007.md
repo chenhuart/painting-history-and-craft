@@ -8,24 +8,20 @@ aliases:
 object_type: 画论
 period: 11—12 世纪
 dek_zh: 米芾的《画史》是一册鉴藏笔记：品评晋唐名迹，教人看纸绢印章；也是他第一次把董源抬到“平淡天真”的神品。
-dek_en: 'Mi Fu''s Huashi is a connoisseur''s notebook: it grades old masters, tells you how to read silk, seals
-  and inscriptions — and first raised Dong Yuan to the rank of ''plain and heavenly''.'
+dek_en: 'Mi Fu''s Huashi is a connoisseur''s notebook: it grades old masters, tells you how to read silk, seals and inscriptions — and first raised Dong Yuan to the rank of ''plain and heavenly''.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 米芾（1051—1107），北宋书法家、鉴藏家，著《画史》一卷及《书史》《宝章待访录》等。
-  en: Mi Fu (1051–1107), calligrapher and connoisseur, wrote the Huashi (History of Painting) and the Shushi (History
-    of Calligraphy).
+  en: Mi Fu (1051–1107), calligrapher and connoisseur, wrote the Huashi (History of Painting) and the Shushi (History of Calligraphy).
 - zh: 他评董源“平淡天真多，唐无此品，在毕宏上。近世神品，格高无与比也”。
-  en: 'On Dong Yuan: ''plain and heavenly in great measure — no such rank in the Tang; above Bi Hong. Among recent
-    works, a spirit-grade, matchless in stature.'''
+  en: 'On Dong Yuan: ''plain and heavenly in great measure — no such rank in the Tang; above Bi Hong. Among recent works, a spirit-grade, matchless in stature.'''
 - zh: 《画史》记录了他所见的名迹、纸绢鉴别、印章题跋与市场价格。
   en: The book records the works he saw, how to judge silk and paper, seals and colophons — and prices.
 - zh: 他创“米点”云山：以横点积墨写江南烟雨，与其子米友仁并称“米氏云山”。
-  en: His 'Mi dots' — horizontal ink dabs for misty southern hills — gave the 'Mi landscape', carried on by his
-    son Mi Youren.
+  en: His 'Mi dots' — horizontal ink dabs for misty southern hills — gave the 'Mi landscape', carried on by his son Mi Youren.
 related:
 - type: theory
   id: theory-006
@@ -43,6 +39,11 @@ sources:
 - title_zh: 高居翰《江岸送别》等关于宋代绘画史与鉴藏的讨论
   title_en: James Cahill and others on Song painting and connoisseurship
 en_source: editorial_round54_2027-01-02
+hero: scholar-reclining-and-watching-rising-clouds-poem-by-wang-wei-1251
+hero_caption_zh: 馬麟《终南山王维》，c. 1256，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Ma Lin, Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei, c. 1256, Album leaf; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

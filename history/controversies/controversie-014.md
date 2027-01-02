@@ -8,23 +8,20 @@ aliases:
 object_type: 艺术争议
 period: 19—21 世纪
 dek_zh: 1987 年《向日葵》3,990 万美元、2017 年《救世主》4.5 亿美元——拍卖槌声一响，一幅画就进了“最重要作品”的行列。
-dek_en: 'Sunflowers at $39.9 million in 1987, Salvator Mundi at $450.3 million in 2017: a hammer falls and a picture
-  joins the list of ''most important works''.'
+dek_en: 'Sunflowers at $39.9 million in 1987, Salvator Mundi at $450.3 million in 2017: a hammer falls and a picture joins the list of ''most important works''.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1990 年凡高《加歇医生像》以 8,250 万美元成交，创下当时纪录；同月《红磨坊街的舞会》以 7,810 万美元易手。
-  en: Van Gogh's Portrait of Dr Gachet sold for $82.5 million in 1990, then a record; the same month Au Moulin de
-    la Galette brought $78.1 million.
+  en: Van Gogh's Portrait of Dr Gachet sold for $82.5 million in 1990, then a record; the same month Au Moulin de la Galette brought $78.1 million.
 - zh: 2004 年毕加索《拿烟斗的男孩》以 1.041 亿美元成交，首次突破一亿美元。
   en: In 2004 Picasso's Boy with a Pipe fetched $104.2 million, the first sale above $100 million.
 - zh: 2017 年《救世主》以 4.503 亿美元成交，创纪录；其归属为达·芬奇至今仍有争议。
   en: Salvator Mundi sold for $450.3 million in 2017, a record; its attribution to Leonardo is still disputed.
 - zh: 中国：2011 年齐白石《松柏高立图·篆书四言联》4.255 亿元人民币；2017 年黄宾虹《黄山汤口》3.45 亿元。
-  en: 'China: Qi Baishi''s Pine and Cypress with a four-character couplet made RMB 425.5 million in 2011; Huang
-    Binhong''s Huangshan Tangkou RMB 345 million in 2017.'
+  en: 'China: Qi Baishi''s Pine and Cypress with a four-character couplet made RMB 425.5 million in 2011; Huang Binhong''s Huangshan Tangkou RMB 345 million in 2017.'
 related:
 - type: institutions
   id: institution-030
@@ -42,6 +39,10 @@ sources:
 - title_zh: 中国嘉德、北京保利历年公开拍卖数据（2011、2017）
   title_en: China Guardian and Poly Auction public results (2011, 2017)
 en_source: editorial_round54_2027-01-02
+hero: van-gogh-starry-night-1889
+hero_caption_zh: 文森特·梵高《星月夜》，1889，油画（布面），73.7 × 92.1 cm，纽约·现代艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

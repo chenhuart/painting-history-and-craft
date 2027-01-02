@@ -11,9 +11,10 @@ years_zh: 1848–1894
 years_en: 1848–1894
 difficulty: 入门
 hero: caillebotte-paris-rainy-day-1877
-hero_caption_zh: 居斯塔夫·卡耶博特，《巴黎街道；雨天》，1877，芝加哥艺术博物馆。
-hero_caption_en: Gustave Caillebotte, Paris Street; Rainy Day, 1877, Art Institute of Chicago.
-hero_credit: 芝加哥艺术博物馆 · Public domain
+hero_caption_zh: 居斯塔夫·卡耶博特《巴黎街道；雨天》，1877，油画，212.2 × 276.2 厘米，芝加哥艺术博物馆。
+hero_caption_en: Gustave Caillebotte, Paris Street; Rainy Day, 1877, Oil on canvas, 212.2 × 276.2 cm, Art Institute of Chicago.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/caillebotte.json
 figures:
 - id: caillebotte-paris-rainy-day-1877

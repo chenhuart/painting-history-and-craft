@@ -13,9 +13,8 @@ years_zh: 1599–1669
 years_en: 1599–1669
 difficulty: 入门
 hero: caravaggio-calling-of-matthew-1600
-hero_caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，布面油画，322 × 340 厘米，罗马·圣路易吉·德·弗朗切西教堂·康塔雷利礼拜堂。
-hero_caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil on canvas, 322 × 340 cm, Contarelli Chapel, San
-  Luigi dei Francesi, Rome.
+hero_caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，油画，322 × 340 cm，罗马·圣路易吉·德·弗朗切西教堂。
+hero_caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil painting, 322 × 340 cm, San Luigi dei Francesi, Rome.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/04-drama-and-power.json

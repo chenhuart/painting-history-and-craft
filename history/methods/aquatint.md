@@ -10,16 +10,14 @@ aliases:
 object_type: 绘画技法
 period: 18 世纪—至今
 dek_zh: 飞尘在铜板上撒松香粉加热固定，酸液只腐蚀颗粒间隙，形成均匀细密的凹点调子，是铜版画中表现水彩般色块与明暗的关键技法。
-dek_en: Aquatint dusts rosin onto a copper plate and fuses it; acid bites only between grains, producing fine tonal areas
-  that bring watercolour-like washes to intaglio.
+dek_en: Aquatint dusts rosin onto a copper plate and fuses it; acid bites only between grains, producing fine tonal areas that bring watercolour-like washes to intaglio.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 18 世纪法国、英国画家发展飞尘，戈雅《战争的灾难》与《斗牛术》用飞尘制造强烈明暗与戏剧场景。
-  en: Eighteenth-century French and English printmakers developed aquatint; Goya's Disasters of War and Tauromaquia used it
-    for dramatic tone.
+  en: Eighteenth-century French and English printmakers developed aquatint; Goya's Disasters of War and Tauromaquia used it for dramatic tone.
 - zh: 松香颗粒大小、酸蚀时间与多次遮挡决定调子；常与蚀刻线条配合，线条清晰、色块柔和。
   en: Grain size, bite time and repeated stopping-out control tone; it is usually combined with etched line.
 - zh: 现代飞尘用于彩色版画与照相凹版，艺术家也以糖水飞尘、感光膜等新法获得更自由的笔触。
@@ -45,6 +43,11 @@ sources:
 - title_zh: 'Susan Lambert, Prints: Art and Techniques, 2001'
   title_en: 'Susan Lambert, Prints: Art and Techniques, 2001'
 today_ref: material-001
+hero: whistler-charing-cross-bridge-1896
+hero_caption_zh: 詹姆斯·麦克尼尔·惠斯勒《查令十字铁路桥》，1896，石版画，尺寸依馆藏著录，克利夫兰艺术博物馆。
+hero_caption_en: James McNeill Whistler, Charing Cross Railway Bridge, 1896, lithograph, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 ---
 
 ## 中文

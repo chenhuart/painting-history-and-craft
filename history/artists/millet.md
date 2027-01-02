@@ -11,9 +11,10 @@ years_zh: 1814–1875
 years_en: 1814–1875
 difficulty: 入门
 hero: millet-the-gleaners-1857
-hero_caption_zh: 让-弗朗索瓦·米勒，《拾穗者》，1857，巴黎·奥赛博物馆。
-hero_caption_en: 让-弗朗索瓦·米勒, 1857, Musée d'Orsay, Paris.
-hero_credit: 巴黎·奥赛博物馆 · Public domain
+hero_caption_zh: 让-弗朗索瓦·米勒《拾穗者》，1857，油画（布面），83.5 × 110 cm，巴黎·奥赛博物馆。
+hero_caption_en: Jean-François Millet, The Gleaners, 1857, oil on canvas, 83.5 × 110 cm, Musée d'Orsay, Paris.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/millet.json
 figures:
 - id: millet-the-gleaners-1857

@@ -11,9 +11,10 @@ years_zh: 1859–1891
 years_en: 1859–1891
 difficulty: 入门
 hero: seurat-grande-jatte-1886
-hero_caption_zh: 乔治·修拉，《大碗岛的星期天下午》，1884–1886，芝加哥艺术博物馆。
-hero_caption_en: 乔治·修拉, 1884–1886, Art Institute of Chicago.
-hero_credit: 芝加哥艺术博物馆 · Public domain
+hero_caption_zh: 乔治·修拉《大碗岛的星期天下午》，1884–1886，油画（布面），207.6 × 308 cm，芝加哥艺术博物馆。
+hero_caption_en: Georges Seurat, A Sunday on La Grande Jatte, 1884–1886, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/seurat.json
 figures:
 - id: seurat-grande-jatte-1886

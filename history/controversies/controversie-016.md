@@ -8,8 +8,7 @@ aliases:
 object_type: 艺术争议
 period: 15—21 世纪
 dek_zh: 拉斐尔本人不刻版，却有大量“拉斐尔版画”；版画是复数的原作，复制品是另一回事——界线由制度画出来。
-dek_en: Raphael made no prints, yet 'Raphael engravings' fill the catalogues. A print is a multiple original; a
-  copy is another thing — and the line between them is drawn by institutions.
+dek_en: Raphael made no prints, yet 'Raphael engravings' fill the catalogues. A print is a multiple original; a copy is another thing — and the line between them is drawn by institutions.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,14 +17,11 @@ key_facts:
 - zh: 本雅明 1935—1936 年的《机械复制时代的艺术作品》提出：复制使原作的“光晕”消逝。
   en: Benjamin's 1935–36 essay argued that technical reproduction strips the work of its 'aura'.
 - zh: 版画被称为“复数的原作”：1961 年美国版画协会给出定义，要求作者亲自参与制版与印制。
-  en: 'Prints count as ''multiple originals'': the Print Council of America''s 1961 definition required the artist''s
-    own involvement in the plate and printing.'
+  en: 'Prints count as ''multiple originals'': the Print Council of America''s 1961 definition required the artist''s own involvement in the plate and printing.'
 - zh: 16 世纪拉斐尔的设计由雷蒙迪等刻成铜版，大量印制流传；1797 年法国设立卢浮宫铜版画馆继续印售。
-  en: In the 16th century Raimondi and others engraved Raphael's designs in large numbers; the Chalcographie du
-    Louvre was founded in 1797 to keep printing.
+  en: In the 16th century Raimondi and others engraved Raphael's designs in large numbers; the Chalcographie du Louvre was founded in 1797 to keep printing.
 - zh: 中国古代的摹本与刻帖、《十竹斋书画谱》（1619—1633）的木版套印，也在讨论“原迹”与“复制”的关系。
-  en: In China, traced copies, engraved model calligraphies and the Ten Bamboo Studio Manual (1619–33) raised the
-    same questions of original and reproduction.
+  en: In China, traced copies, engraved model calligraphies and the Ten Bamboo Studio Manual (1619–33) raised the same questions of original and reproduction.
 related:
 - type: methods
   id: woodcut
@@ -43,6 +39,11 @@ sources:
 - title_zh: 王伯敏《中国版画史》；《十竹斋书画谱》（1619—1633）
   title_en: Wang Bomin, History of Chinese Printmaking; Ten Bamboo Studio Manual of Calligraphy and Painting (1619–33)
 en_source: editorial_round54_2027-01-02
+hero: cle-2020-228-1504
+hero_caption_zh: Hans Burgkmair the Elder《圣维罗妮卡木刻匣》，1500s，木刻，克利夫兰艺术博物馆。
+hero_caption_en: Hans Burgkmair the Elder, Coffret with Woodcut of Saint Veronica's Vernicle, 1500s, Wood, leather, iron, textile, woodcut with stenciled coloring, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

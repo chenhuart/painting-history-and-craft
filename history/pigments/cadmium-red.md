@@ -12,8 +12,7 @@ first_attested: 20 世纪初（约 1910 年代）工业化；1919 年前后进�
 peak: 20 世纪现代油画与设计，马蒂斯、毕加索、罗斯科、霍克尼等画家常用。
 decline_or_change: 含镉限制其教学与民用用途；高端艺术家颜料仍生产，部分替代品为偶氮红、吡咯红等。
 dek_zh: 镉红是 20 世纪最可靠的鲜红之一，从朱红到深红都能稳定覆盖，代价仍是镉。
-dek_en: Cadmium red became the twentieth century's dependable bright red, ranging from scarlet to deep red—at the continuing
-  cost of cadmium.
+dek_en: Cadmium red became the twentieth century's dependable bright red, ranging from scarlet to deep red—at the continuing cost of cadmium.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -41,7 +40,11 @@ sources:
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: munch-scream-1893
+hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与粉彩，91 × 73.5 厘米，奥斯陆·挪威国家博物馆。
+hero_caption_en: Edvard Munch, The Scream, 1893, Tempera and pastel on cardboard, 91 × 73.5 cm, National Museum of Art, Architecture and Design, Oslo.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

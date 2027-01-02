@@ -11,9 +11,10 @@ years_zh: 1864–1901
 years_en: 1864–1901
 difficulty: 入门
 hero: toulouse-lautrec-moulin-rouge-1895
-hero_caption_zh: 亨利·德·图卢兹-洛特雷克，《在红磨坊》，1892–95，芝加哥艺术博物馆。
-hero_caption_en: Henri de Toulouse-Lautrec, At the Moulin Rouge, 1892–95, Art Institute of Chicago.
-hero_credit: 芝加哥艺术博物馆 · Public domain
+hero_caption_zh: 亨利·德·图卢兹-洛特雷克《在红磨坊》，1892–95，油画，123 × 141 厘米，芝加哥艺术博物馆。
+hero_caption_en: Henri de Toulouse-Lautrec, At the Moulin Rouge, 1892–95, Oil on canvas, 123 × 141 cm, Art Institute of Chicago.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/toulouse-lautrec.json
 figures:
 - id: toulouse-lautrec-moulin-rouge-1895

@@ -15,6 +15,10 @@ title_en: Ni Zan
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 倪瓒《渔庄秋霁图》，1355，纸本水墨，96.1 × 46.9 cm，上海博物馆。
+hero_caption_en: Ni Zan, Woods and Valleys of Mount Yu, 1355, ink on paper, 96.1 × 46.9 cm, Shanghai Museum.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

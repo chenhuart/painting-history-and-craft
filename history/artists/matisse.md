@@ -11,9 +11,10 @@ years_zh: 1869–1954
 years_en: 1869–1954
 difficulty: 入门
 hero: matisse-luxe-calme-volupte-1904
-hero_caption_zh: 亨利·马蒂斯，《奢华、宁静与愉悦》，1904，蓬皮杜中心（法国国家现代艺术博物馆）。
-hero_caption_en: Henri Matisse, Luxe, calme et volupté, 1904, Centre Pompidou, Musée national d'art moderne.
-hero_credit: 蓬皮杜中心（法国国家现代艺术博物馆） · Public domain
+hero_caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，油画，98.5 × 118.5 厘米，蓬皮杜中心（法国国家现代艺术博物馆）。
+hero_caption_en: Henri Matisse, Luxe, calme et volupté, 1904, Oil on canvas, 98.5 × 118.5 cm, Centre Pompidou, Musée national d'art moderne.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/matisse.json
 figures:
 - id: matisse-luxe-calme-volupte-1904

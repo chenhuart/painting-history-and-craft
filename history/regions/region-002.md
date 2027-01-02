@@ -39,6 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: cma-portrait-of-raja-jagat-singh-of-nurpur-rei-1618
+hero_caption_zh: Bichitr《Portrait of Raja Jagat Singh of Nurpur (reigned 1618–46)》，probably 1619，蛋彩画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Bichitr (Indian, active c. 1615–50), Portrait of Raja Jagat Singh of Nurpur (reigned 1618–46), probably 1619, Gum tempera and gold on paper, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Bichitr；馆藏号 2013.324
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Bichitr (Indian, active c. 1615–50); accession 2013.324'
 ---
 
 ## 中文

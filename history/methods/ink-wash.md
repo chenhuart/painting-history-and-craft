@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 唐—至今
 dek_zh: 水墨以松烟或油烟墨在纸上或绢上运笔，通过水的浓淡、笔的干湿与纸的渗化表现形体与空间，是中国及东亚绘画的核心传统。
-dek_en: Ink wash uses soot ink on paper or silk, exploiting dilution, brush dryness and paper absorption to suggest form and
-  space; it is the core tradition of Chinese and East Asian painting.
+dek_en: Ink wash uses soot ink on paper or silk, exploiting dilution, brush dryness and paper absorption to suggest form and space; it is the core tradition of Chinese and East Asian painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 唐代王维被后世追认为水墨山水的重要源头，五代两宋荆浩、范宽、李成、米芾等发展出多样笔墨语言。
-  en: Wang Wei is later credited as an early master; from the Five Dynasties to Song, Jing Hao, Fan Kuan and Mi Fu developed
-    varied ink idioms.
+  en: Wang Wei is later credited as an early master; from the Five Dynasties to Song, Jing Hao, Fan Kuan and Mi Fu developed varied ink idioms.
 - zh: 生纸渗墨、熟纸阻墨，油烟墨与松烟墨的颗粒和光泽不同，材料选择直接决定枯笔、泼墨与晕染的可能。
-  en: Unsized paper bleeds, sized paper resists; oil-soot and pine-soot inks differ in grain and sheen, shaping dry brush,
-    splashed ink and wash.
+  en: Unsized paper bleeds, sized paper resists; oil-soot and pine-soot inks differ in grain and sheen, shaping dry brush, splashed ink and wash.
 - zh: 元明清文人画把书法用笔、诗文题跋与印章整合进画面，使水墨成为最贴近士人修养的绘画形式。
-  en: Yuan, Ming and Qing literati painting joined calligraphic brushwork, poetry and seals, making ink the art closest to
-    scholar cultivation.
+  en: Yuan, Ming and Qing literati painting joined calligraphic brushwork, poetry and seals, making ink the art closest to scholar cultivation.
 related:
 - type: tools
   id: ink-brush
@@ -48,6 +44,11 @@ sources:
 - title_zh: Craig Clunas, Art in China, 2nd ed. 2009
   title_en: Craig Clunas, Art in China, 2nd ed. 2009
 today_ref: ink
+hero: buddhist-retreat-by-stream-and-mountains-960
+hero_caption_zh: 巨然《溪山旁的佛教静修地》，960–85，绢本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Juran, Buddhist Retreat by Stream and Mountains, 960–85, Hanging scroll; ink on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

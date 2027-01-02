@@ -13,10 +13,8 @@ years_zh: 约1390–1441
 years_en: c. 1390–1441
 difficulty: 进阶
 hero: van-eyck-ghent-altarpiece-1432
-hero_caption_zh: 扬·凡·艾克（胡伯特·凡·艾克可能参与）《根特祭坛画（打开状态）》，1432，木板油画，350 × 461 厘米，根特·圣巴沃大教堂。上层是天使、亚当夏娃与圣母，下层中央是羔羊祭坛，四组人群跪在两侧。
-hero_caption_en: Jan van Eyck (possibly with Hubert van Eyck), The Ghent Altarpiece (open), 1432, oil on panel, 350 × 461
-  cm, St Bavo's Cathedral, Ghent. Angels, Adam and Eve and the Virgin above; the Lamb on an altar at the centre below, four
-  groups kneeling on either side.
+hero_caption_zh: 扬·凡·艾克《根特祭坛画（打开状态）》，1432，油画（木板），350 × 461 厘米（打开），根特·圣巴沃大教堂。
+hero_caption_en: Jan van Eyck, The Ghent Altarpiece (open), 1432, Oil on panel, 350 × 461 cm (open), St Bavo's Cathedral, Ghent.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/van-eyck.json

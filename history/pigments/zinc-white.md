@@ -12,8 +12,7 @@ first_attested: 1780 年代法国等欧洲工厂开始生产；19 世纪上半�
 peak: 19 世纪法国管装颜料中常见“锌白”；画家如马奈、毕加索、蒙德里安等曾大量使用。
 decline_or_change: 钛白在 20 世纪成为主流白，锌白多作辅助调色；同时因其与油膜收缩差异，在厚涂中易产生脆裂，被保护界称为“油画的癌症”。
 dek_zh: 锌白比铅白更安全、更冷，却因干燥慢和脆性大引发二十世纪油画的大面积开裂问题。
-dek_en: Zinc white was safer and cooler than lead white, but its slow drying and brittleness left twentieth-century oil paintings
-  prone to cracking.
+dek_en: Zinc white was safer and cooler than lead white, but its slow drying and brittleness left twentieth-century oil paintings prone to cracking.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -44,7 +43,10 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: oil
 en_source: google_translate_gtx_2027-01-01
-
+hero: van-gogh-sunflowers-1888
+hero_caption_zh: 文森特·梵高《向日葵》，1888，油画（布面），92.1 × 73 cm，伦敦·国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

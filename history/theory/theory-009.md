@@ -8,25 +8,20 @@ aliases:
 object_type: 画论
 period: 17 世纪
 dek_zh: 董其昌以禅宗分南北喻画：南宗为正脉，北宗“非吾曹当学”；“读万卷书，行万里路”也出自他论气韵的那段话。
-dek_en: Dong Qichang mapped painting onto the Northern and Southern schools of Chan. 'Read ten thousand books, walk
-  ten thousand miles' comes from his passage on qiyun.
+dek_en: Dong Qichang mapped painting onto the Northern and Southern schools of Chan. 'Read ten thousand books, walk ten thousand miles' comes from his passage on qiyun.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 董其昌（1555—1636），松江华亭人，万历十七年进士，官至南京礼部尚书，谥文敏。
-  en: Dong Qichang (1555–1636) of Huating was a jinshi of 1589 and rose to Minister of Rites at Nanjing; posthumous
-    name Wenmin.
+  en: Dong Qichang (1555–1636) of Huating was a jinshi of 1589 and rose to Minister of Rites at Nanjing; posthumous name Wenmin.
 - zh: 《画禅室随笔》四卷，为后人辑其论画题跋与杂记，另有《容台集》行世。
-  en: The Huachanshi suibi in four juan was compiled from his colophons and notes; his collected prose survives
-    in Rongtai ji.
+  en: The Huachanshi suibi in four juan was compiled from his colophons and notes; his collected prose survives in Rongtai ji.
 - zh: “气韵不可学，此生而知之，自然天授。然亦有学得处：读万卷书，行万里路。”
-  en: '''Qiyun cannot be learned; it is innate... yet something can be learned: read ten thousand books, walk ten
-    thousand miles.'''
+  en: '''Qiyun cannot be learned; it is innate... yet something can be learned: read ten thousand books, walk ten thousand miles.'''
 - zh: 他以“禅家有南北二宗，唐时始分”起论，崇南宗（王维以下）而抑北宗（李思训、马夏一路）。
-  en: Opening with 'Chan split into North and South under the Tang', he favoured the Southern line from Wang Wei
-    and demoted the Northern.
+  en: Opening with 'Chan split into North and South under the Tang', he favoured the Southern line from Wang Wei and demoted the Northern.
 related:
 - type: theory
   id: theory-008
@@ -44,6 +39,11 @@ sources:
 - title_zh: James Cahill, The Painter's Practice, 1994
   title_en: James Cahill, The Painter's Practice, 1994
 en_source: editorial_round54_2027-01-02
+hero: cma-mt-qingbian-1617
+hero_caption_zh: Dong Qichang《Mt. Qingbian》，1617，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Dong Qichang (Chinese, 1555–1636), Mt. Qingbian, 1617, Hanging scroll; ink on paper, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Dong Qichang；馆藏号 1980.10
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Dong Qichang (Chinese, 1555–1636); accession 1980.10'
 ---
 
 ## 中文

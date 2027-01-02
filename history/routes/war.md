@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: rubens-descent-from-cross-1614
+hero: uccello-san-romano-1438
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 保罗·乌切洛《圣罗马诺之战》，约1438，蛋彩（木板），182 × 323 厘米，佛罗伦萨·乌菲齐美术馆。
+hero_caption_en: Paolo Uccello, The Battle of San Romano, c. 1438, Tempera on panel, 182 × 323 cm, Uffizi Gallery, Florence.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 拉布拉福音书佚名抄写与绘饰修士《拉布拉福音书受难图页》，公元 586 年，泥金手抄本（羊皮纸），手抄本页面（馆藏），意大利·佛罗伦萨梅迪奇·劳伦佐图书馆。
+hero_caption_en: 'Anonymous monk-scribe and illuminator of the Rabula Gospels, Rabula Gospels: Crucifixion Page, 586 CE, Illuminated manuscript on parchment, Manuscript folio (museum collection), Biblioteca Medicea Laurenziana, Florence.'
+hero_credit: 原作：拉布拉福音书绘饰修士；维基共享资源（Public domain）
+hero_credit_en: 'Original: illuminators of the Rabula Gospels; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

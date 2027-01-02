@@ -37,7 +37,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 today_ref: canvas
 en_source: google_translate_gtx_2027-01-01
-
+hero: wood-american-gothic-1930
+hero_caption_zh: 格兰特·伍德《美国哥特式》，1930，油画（纤维板），78 × 65.3 cm，芝加哥艺术博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

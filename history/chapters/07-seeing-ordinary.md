@@ -13,9 +13,8 @@ years_zh: 1855–1882
 years_en: 1855–1882
 difficulty: 入门
 hero: courbet-painters-studio-1855
-hero_caption_zh: 库尔贝《画室：我七年艺术生活的真实寓言》，1855，布面油画，361 × 598 厘米，巴黎·奥赛博物馆。
-hero_caption_en: 'Courbet, The Painter''s Studio: A Real Allegory Summing Up Seven Years of My Artistic Life, 1855, oil on
-  canvas, 361 × 598 cm, Musée d''Orsay, Paris.'
+hero_caption_zh: 居斯塔夫·库尔贝《画室》，1855，油画（布面），361 × 598 cm，巴黎·奥赛博物馆。
+hero_caption_en: Gustave Courbet, The Painter's Studio, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/07-seeing-ordinary.json

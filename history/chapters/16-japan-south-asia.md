@@ -13,10 +13,8 @@ years_zh: 1600–1900
 years_en: 1600–1900
 difficulty: 入门
 hero: poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606
-hero_caption_zh: 俵屋宗达《新敕撰和歌集》和歌卡，1606，纸本水墨，画心 20 × 17.4 厘米，装裱 132.1 × 43.2 厘米，克利夫兰艺术博物馆。金云压在海滨松树上，松针用墨线勾出，和歌写在金与墨之间；卡片后来被装成挂轴。
-hero_caption_en: Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu with Design of Pine on a Beach, 1606, ink on paper,
-  painting 20 × 17.4 cm, mounting 132.1 × 43.2 cm, Cleveland Museum of Art. Gold clouds press on pines by the sea, needles
-  drawn in ink, the poem written between gold and ink; the card was later mounted as a hanging scroll.
+hero_caption_zh: 俵屋宗達《新敕撰和歌集（古代和现代日本和歌新集）中的和歌卡，绘有海滨松树图案》，1606，纸本水墨，克利夫兰艺术博物馆。
+hero_caption_en: Tawaraya Sōtatsu, Poem-card from the Shinkokin wakashu (New Collection of Japanese Poems from Ancient and Modern Times) with Design of Pine on a Beach, 1606, card mounted on a hanging scroll; gold, silver, and ink on paper, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0
 hero_credit_en: Cleveland Museum of Art · CC0
 image_pack: curation/image-packs/paint/16-japan-south-asia.json

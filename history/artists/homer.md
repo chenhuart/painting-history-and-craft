@@ -11,9 +11,10 @@ years_zh: 1836–1910
 years_en: 1836–1910
 difficulty: 入门
 hero: courbet-attributes-music-1863
-hero_caption_zh: 居斯塔夫·库尔贝，《音乐的属性》，1863，克利夫兰艺术博物馆。
-hero_caption_en: Gustave Courbet, Attributes of Music, 1863, The Cleveland Museum of Art.
+hero_caption_zh: 同期图版（非作者作品）：居斯塔夫·库尔贝，《音乐的属性》，1863，克利夫兰艺术博物馆。
+hero_caption_en: 'Period reference (not by the subject): Gustave Courbet, Attributes of Music, 1863, Oil on canvas, 62.6 × 116 cm, The Cleveland Museum of Art.'
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 image_pack: curation/image-packs/paint/homer.json
 figures:
 - id: courbet-attributes-music-1863

@@ -8,8 +8,7 @@ aliases:
 object_type: 艺术争议
 period: 19—21 世纪
 dek_zh: 帕特农的大理石、圆明园的兽首、贝宁的青铜器、敦煌的经卷——它们怎样离开原乡，又该怎样回去？
-dek_en: 'The Parthenon marbles, the zodiac heads of Yuanmingyuan, the bronzes of Benin, the Dunhuang scrolls: how
-  did they leave, and how might they return?'
+dek_en: 'The Parthenon marbles, the zodiac heads of Yuanmingyuan, the bronzes of Benin, the Dunhuang scrolls: how did they leave, and how might they return?'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -18,13 +17,11 @@ key_facts:
 - zh: 1801—1812 年埃尔金伯爵运走帕特农神庙大理石，1816 年入藏大英博物馆。
   en: Lord Elgin removed the Parthenon marbles in 1801–12; the British Museum acquired them in 1816.
 - zh: 1860 年圆明园被劫掠焚毁；1897 年英国远征贝宁，掠走数千件青铜器与象牙雕。
-  en: Yuanmingyuan was looted and burned in 1860; the 1897 Benin expedition carried off thousands of bronzes and
-    ivories.
+  en: Yuanmingyuan was looted and burned in 1860; the 1897 Benin expedition carried off thousands of bronzes and ivories.
 - zh: 1970 年联合国教科文组织公约与 1995 年国际统一私法协会公约，构成追索文物的国际法基础。
   en: The 1970 UNESCO Convention and the 1995 UNIDROIT Convention form the legal basis for restitution claims.
 - zh: 2020—2022 年间，法国、德国、荷兰陆续向贝宁、塞内加尔、尼日利亚、印度尼西亚等国归还文物。
-  en: Between 2020 and 2022 France, Germany and the Netherlands returned objects to Benin, Senegal, Nigeria, Indonesia
-    and elsewhere.
+  en: Between 2020 and 2022 France, Germany and the Netherlands returned objects to Benin, Senegal, Nigeria, Indonesia and elsewhere.
 related:
 - type: institutions
   id: institution-001
@@ -35,16 +32,18 @@ related:
 - type: chapters
   id: 18-postwar-contemporary
 sources:
-- title_zh: UNESCO, Convention on the Means of Prohibiting the Illicit Import, Export and Transfer of Ownership
-    of Cultural Property, 1970
-  title_en: UNESCO, Convention on the Means of Prohibiting the Illicit Import, Export and Transfer of Ownership
-    of Cultural Property, 1970
+- title_zh: UNESCO, Convention on the Means of Prohibiting the Illicit Import, Export and Transfer of Ownership of Cultural Property, 1970
+  title_en: UNESCO, Convention on the Means of Prohibiting the Illicit Import, Export and Transfer of Ownership of Cultural Property, 1970
 - title_zh: UNIDROIT Convention on Stolen or Illegally Exported Cultural Objects, 1995
   title_en: UNIDROIT Convention on Stolen or Illegally Exported Cultural Objects, 1995
 - title_zh: Bénédicte Savoy 等关于殖民时期文物入藏欧洲的研究
-  title_en: Studies on colonial-era collections in Europe, e.g. Bénédicte Savoy & Felwine Sarr, Rapport sur la restitution
-    du patrimoine culturel africain, 2018
+  title_en: Studies on colonial-era collections in Europe, e.g. Bénédicte Savoy & Felwine Sarr, Rapport sur la restitution du patrimoine culturel africain, 2018
 en_source: editorial_round54_2027-01-02
+hero: curated-wana-1350-icon-of-saint-michael-14th-c-byz-58a4ba
+hero_caption_zh: Workshops of Constantinople《Icon of Saint Michael (14th c., Byzantine museum)》，1350，圣像。
+hero_caption_en: Workshops of Constantinople, Icon of Saint Michael (14th c., Byzantine museum), 1350, Icon painting.
+hero_credit: 维基共享资源，Public domain；原作：Workshops of Constantinople；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Workshops of Constantinople; file page checked 2026-12-29'
 ---
 
 ## 中文

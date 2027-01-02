@@ -14,6 +14,10 @@ title_en: Zhang Zeduan
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 张择端《清明上河图》，约1085–1145，绢本设色，24.8 × 528.7 cm，北京·故宫博物院。
+hero_caption_en: Zhang Zeduan, Along the River During the Qingming Festival, c. 1085–1145, ink and colour on silk, 24.8 × 528.7 cm, Palace Museum, Beijing.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -12,21 +12,18 @@ first_attested: 古代文物中已可见颜料褪色、变黑与起翘；相关�
 peak: 20 世纪保护科学建立系统的老化实验与稳定化处理；博物馆采光标准（如照度与紫外限制）以颜料敏感度为基础。
 decline_or_change: 从“把画面恢复到新画”转向“减缓不可逆老化、保留时间痕迹”；稳定而非单纯貌美成为核心伦理。
 dek_zh: 色彩的变化不是画面出了差错，而是材料与时间发生化学反应的结果；理解老化才能理解今天看到的画面。
-dek_en: 'Changing colours are not simply errors in a picture: they are chemical consequences of time. Understanding ageing
-  changes how we read what survives.'
+dek_en: 'Changing colours are not simply errors in a picture: they are chemical consequences of time. Understanding ageing changes how we read what survives.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 朱砂在含氯环境与光照下可逐渐变黑，转化为氯硫化汞；其变化受颗粒大小与涂层影响。
-  en: Cinnabar can darken under light and chloride exposure, forming black mercury chloride sulfides; the process depends
-    on particle size and coating.
+  en: Cinnabar can darken under light and chloride exposure, forming black mercury chloride sulfides; the process depends on particle size and coating.
 - zh: 铅白色层与含硫污染物或某些颜料接触会生成黑色硫化铅，使原本明亮的白色或浅色变暗。
   en: Lead white can form black lead sulfide when exposed to sulfur-bearing pollutants or pigments.
 - zh: 靛蓝是有色染料中以耐光性较弱者之一，长期日照下会明显褪色；不同产地与配方差异较大。
-  en: Indigo is among the more fugitive dyes and fades markedly under prolonged light, though behaviour varies with source
-    and recipe.
+  en: Indigo is among the more fugitive dyes and fades markedly under prolonged light, though behaviour varies with source and recipe.
 - zh: 铜绿、石绿可能随年头变暗或转褐，与油脂和杂质反应；铜绿还具有一定腐蚀性。
   en: Verdigris and malachite can darken or brown with age through reactions with oil and impurities; verdigris is also corrosive.
 related:
@@ -47,6 +44,10 @@ sources:
 - title_zh: Thomas J. S. Learner, Analysis of Modern Paints, Getty Conservation Institute, 2004
   title_en: Thomas J. S. Learner, Analysis of Modern Paints, Getty Conservation Institute, 2004
 today_ref: pigment
+hero: van-gogh-sunflowers-1888
+hero_caption_zh: 文森特·梵高《向日葵》，1888，油画（布面），92.1 × 73 cm，伦敦·国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

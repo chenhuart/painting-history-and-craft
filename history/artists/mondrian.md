@@ -15,6 +15,9 @@ title_en: Piet Mondrian
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 皮特·蒙德里安《红、蓝、黄构图》，1930，油画（布面），45 × 45 cm，苏黎世·艺术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

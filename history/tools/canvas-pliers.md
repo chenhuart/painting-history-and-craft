@@ -36,7 +36,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: canvas-pliers
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-water-lilies-agapanthus-1915
+hero_caption_zh: Claude Monet《Water Lilies (Agapanthus)》，c. 1915–26，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Claude Monet (French, 1840–1926), Water Lilies (Agapanthus), c. 1915–26, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Claude Monet；馆藏号 1960.81
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Claude Monet (French, 1840–1926); accession 1960.81'
 ---
 
 ## 中文

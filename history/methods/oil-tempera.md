@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 14—16 世纪欧洲
 dek_zh: 油性蛋彩先在蛋彩底层上塑造形体，再以油性透明层罩染，兼具蛋彩的清晰线条与油画的深度光泽，是文艺复兴前夜的关键过渡。
-dek_en: Oil-tempera builds form in egg tempera and then glazes with oil, combining tempera's linear clarity with oil's depth
-  and gloss; it was a crucial transitional method before the Renaissance.
+dek_en: Oil-tempera builds form in egg tempera and then glazes with oil, combining tempera's linear clarity with oil's depth and gloss; it was a crucial transitional method before the Renaissance.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 意大利与尼德兰 14—15 世纪祭坛画常用蛋彩打底、油画罩染，早期尼德兰画家进一步把油与树脂结合。
-  en: Fourteenth- and fifteenth-century Italian and Netherlandish panels often used tempera underpainting with oil glazes;
-    early Netherlandish painters developed oil-resin layers further.
+  en: Fourteenth- and fifteenth-century Italian and Netherlandish panels often used tempera underpainting with oil glazes; early Netherlandish painters developed oil-resin layers further.
 - zh: 蛋彩层快干、适合细部和排线；油层透明而慢干，适合罩染阴影与增加饱和，二者互补。
-  en: Tempera dries quickly for detail and hatching; oil is slow-drying and transparent for glazing shadows and deepening
-    colour.
+  en: Tempera dries quickly for detail and hatching; oil is slow-drying and transparent for glazing shadows and deepening colour.
 - zh: 由于材料和老化不同，这种画作在检测时常见层间分离、油层黄变与局部起翘，修复需分层判断。
-  en: Because the materials age differently, such works often show interlayer separation, yellowed glazes and local lifting,
-    demanding layer-aware treatment.
+  en: Because the materials age differently, such works often show interlayer separation, yellowed glazes and local lifting, demanding layer-aware treatment.
 related:
 - type: media
   id: egg
@@ -48,6 +44,11 @@ sources:
 - title_zh: Cennino Cennini, Il libro dell'arte, c. 1390
   title_en: Cennino Cennini, Il libro dell'arte, c. 1390
 today_ref: egg-tempera
+hero: cma-the-nativity-1485
+hero_caption_zh: Gerard David《The Nativity》，c. 1485–90，木板油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Gerard David (Netherlandish, 1450/60–1523), The Nativity, c. 1485–90, Oil on wood panel, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Gerard David；馆藏号 1958.320
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Gerard David (Netherlandish, 1450/60–1523); accession 1958.320'
 ---
 
 ## 中文

@@ -11,8 +11,7 @@ aliases:
 object_type: 支撑与装裱
 period: 中世纪至今
 dek_zh: 内框让画布紧绷，外框界定画面；它们既是工程结构，也是观看装置与身份符号。
-dek_en: The stretcher holds canvas taut; the frame bounds the picture—both engineering structure and apparatus of viewing
-  and status.
+dek_en: The stretcher holds canvas taut; the frame bounds the picture—both engineering structure and apparatus of viewing and status.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 today_ref: frame
 en_source: google_translate_gtx_2027-01-01
-
+hero: heijnsbroek-frame-2003
+hero_caption_zh: 丰斯·海恩斯布鲁克，2003，纸本水粉，36.4 × 29.5 cm，艺术家自发布（非博物馆馆藏）。
+hero_caption_en: Fons Heijnsbroek, Frame, 2003, gouache on paper, 36.4 × 29.5 cm, Artist-published (not a museum collection).
+hero_credit: Wikimedia Commons / 艺术家自发布 · CC0 1.0
+hero_credit_en: Wikimedia Commons / artist release · CC0 1.0
 ---
 
 ## 中文

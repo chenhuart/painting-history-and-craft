@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: bayeux-tapestry-halley-1070ce
+hero: aic-nocturne-blue-and-goldsouthampton-water-1872
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 'James McNeill Whistler《Nocturne: Blue and Gold—Southampton Water》，1872，布面油画，51 × 76.7 cm (20 1/16 × 30 3/16 in.)，美国·芝加哥艺术博物馆。'
+hero_caption_en: 'James McNeill Whistler (American, 1834–1903), Nocturne: Blue and Gold—Southampton Water, 1872, Oil on canvas, 51 × 76.7 cm (20 1/16 × 30 3/16 in.), Art Institute of Chicago, USA.'
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：James McNeill Whistler；馆藏号 1900.52
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: James McNeill Whistler (American, 1834–1903); accession 1900.52'
 ---
 
 ## 中文

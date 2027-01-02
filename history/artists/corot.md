@@ -11,9 +11,10 @@ years_zh: 1796–1875
 years_en: 1796–1875
 difficulty: 入门
 hero: auto-78b2a883
-hero_caption_zh: 作者不详，“The School Room”，1820，未著录。
-hero_caption_en: Unknown, The School Room, 1820, Not recorded.
-hero_credit: 未著录 · Public domain
+hero_caption_zh: 同期图版（非作者作品）：作者不详，“The School Room”，1820，未著录。
+hero_caption_en: 'Period reference (not by the subject): Unknown, The School Room, 1820, drawing.'
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/corot.json
 figures:
 - id: auto-78b2a883

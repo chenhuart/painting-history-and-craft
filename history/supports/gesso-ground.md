@@ -11,8 +11,7 @@ aliases:
 object_type: 底子
 period: 12–16 世纪意大利壁画与木板画
 dek_zh: 煅烧石膏混动物胶分粗、细两层刮在木板上；细致如象牙的滑石磨光，是金箔与蛋彩的经典衬底。
-dek_en: Calcined gypsum bound in animal glue, laid in coarse and fine layers and polished, formed a smooth ivory-like base
-  for gold leaf and tempera.
+dek_en: Calcined gypsum bound in animal glue, laid in coarse and fine layers and polished, formed a smooth ivory-like base for gold leaf and tempera.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 today_ref: panel
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-coronation-of-the-virgin-1420
+hero_caption_zh: Fra Angelico《Coronation of the Virgin》，1420s，蛋彩画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Fra Angelico (Italian, 1400–1455), Coronation of the Virgin, 1420s, Tempera and gold on wood panel, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Fra Angelico；馆藏号 1944.79
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Fra Angelico (Italian, 1400–1455); accession 1944.79'
 ---
 
 ## 中文

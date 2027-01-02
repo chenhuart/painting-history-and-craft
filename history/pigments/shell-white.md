@@ -13,16 +13,14 @@ first_attested: 中国唐宋以来的工笔重彩与壁画已使用蛤粉；宋�
 peak: 宋元明清工笔重彩与院体画；日本画（岩绘具中的胡粉/贝壳粉）亦长期使用类似材料。
 decline_or_change: 近现代铅白、锌白与钛白进入中国画，但传统工笔与日本画仍保留蛤粉，因其不发黑、质地温润、适合层层罩染。
 dek_zh: 蛤粉不追求钛白式的刺眼亮，而以温润的贝壳光泽成为中国工笔重彩的“活白”。
-dek_en: Shell white does not aim for titanium brightness; its warm, pearly materiality made it the living white of Chinese
-  fine-line painting.
+dek_en: Shell white does not aim for titanium brightness; its warm, pearly materiality made it the living white of Chinese fine-line painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 蛤粉多由文蛤或蛤蜊壳经清洗、煅烧、研磨、水飞制成，细度越高越透明温润。
-  en: Shell white is made from clam shells by cleaning, calcining, grinding and levigating; finer grades are more translucent
-    and warm.
+  en: Shell white is made from clam shells by cleaning, calcining, grinding and levigating; finer grades are more translucent and warm.
 - zh: 传统用法需以淡胶水调和，分多次薄染，避免厚涂开裂或发灰。
   en: Traditionally it is bound with dilute glue and applied in thin repeated layers to avoid cracking and greying.
 - zh: 与铅白相比，蛤粉不易因硫化物变黑，适合人物面部与白色花卉的持久提亮。
@@ -43,7 +41,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao [Chinese Painting Pigments], China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: dwelling-in-the-longmian-sleeping-dragon-mountains-1100
+hero_caption_zh: '李公麟《栖居于龙眠山》，1100s-1200s，绢本设色，Overall: 26.5 × 42 cm (10 7/16 × 16 9/16 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Li Gonglin, Dwelling in the Longmian ("Sleeping Dragon") Mountains, 1100s-1200s, Handscroll mounted as three album leaves; ink and color on silk, Overall: 26.5 × 42 cm (10 7/16 × 16 9/16 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -11,9 +11,10 @@ years_zh: 1844–1916
 years_en: 1844–1916
 difficulty: 入门
 hero: monet-red-kerchief-1870
-hero_caption_zh: 克劳德·莫奈，《红围巾》，c. 1868–73，克利夫兰艺术博物馆。
-hero_caption_en: 克劳德·莫奈, The Red Kerchief, c. 1868–73, The Cleveland Museum of Art.
+hero_caption_zh: 同期图版（非作者作品）：克劳德·莫奈，《红围巾》，c. 1868–73，克利夫兰艺术博物馆。
+hero_caption_en: 'Period reference (not by the subject): Claude Monet, The Red Kerchief, c. 1868–73, oil on canvas, The Cleveland Museum of Art.'
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 image_pack: curation/image-packs/paint/eakins.json
 figures:
 - id: monet-red-kerchief-1870

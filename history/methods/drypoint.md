@@ -10,19 +10,16 @@ aliases:
 object_type: 绘画技法
 period: 15 世纪—至今
 dek_zh: 干刻用钢针或钻石刀直接在铜板上刻画，刻线边缘翻起毛边（burr），上墨后产生浓黑而柔和的线条，印数有限。
-dek_en: Drypoint scratches directly into a copper plate with a steel or diamond point; the raised burr holds ink for rich,
-  soft dark lines and limits the edition.
+dek_en: Drypoint scratches directly into a copper plate with a steel or diamond point; the raised burr holds ink for rich, soft dark lines and limits the edition.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 干刻起源于 15 世纪，丢勒、伦勃朗与 17 世纪荷兰画家常用它补充蚀刻暗部；伦勃朗的干刻作品以天鹅绒般黑线著称。
-  en: Drypoint appeared in the fifteenth century; Dürer, Rembrandt and Dutch painters used it to deepen etching shadows, Rembrandt
-    for velvety darks.
+  en: Drypoint appeared in the fifteenth century; Dürer, Rembrandt and Dutch painters used it to deepen etching shadows, Rembrandt for velvety darks.
 - zh: 与蚀刻不同，干刻不用酸，线条靠针直接划伤铜面；毛边很快被压平，因此版数少、每印变化明显。
-  en: Unlike etching, drypoint uses no acid; the needle scars metal directly and the burr soon wears flat, so editions are
-    small and impressions vary.
+  en: Unlike etching, drypoint uses no acid; the needle scars metal directly and the burr soon wears flat, so editions are small and impressions vary.
 - zh: 现代画家如惠斯勒、杜菲、卡拉等利用干刻的粗糙与偶发性；常见做法是蚀刻打底、干刻提神。
   en: Modern artists such as Whistler and Dufy exploited its roughness, often combining etched foundations with drypoint accents.
 related:
@@ -46,6 +43,11 @@ sources:
 - title_zh: 'Susan Lambert, Prints: Art and Techniques, 2001'
   title_en: 'Susan Lambert, Prints: Art and Techniques, 2001'
 today_ref: copper
+hero: rembrandt-night-watch-1642
+hero_caption_zh: 伦勃朗《夜巡》，1642，油画，379.5 × 453.5 cm，阿姆斯特丹·国立博物馆。
+hero_caption_en: Rembrandt, The Night Watch, 1642, oil painting, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -10,21 +10,18 @@ aliases:
 object_type: 绘画技法
 period: 17 世纪—至今
 dek_zh: 美柔汀先用摇刀把整块铜板打成粗糙麻面，再以刮刀和压光刀把亮部压平，靠凹点深浅形成连续调子，是唯一以“减法”从黑到白工作的版画。
-dek_en: Mezzotint roughens the whole copper plate with a rocker, then scrapes and burnishes lights; tone comes from the depth
-  of pits, making it the only print method worked from black to white.
+dek_en: Mezzotint roughens the whole copper plate with a rocker, then scrapes and burnishes lights; tone comes from the depth of pits, making it the only print method worked from black to white.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1660 年代荷兰人路德维希·冯·西根发明美柔汀，很快在英国流行，18 世纪用于肖像复制，效果极似油画。
-  en: Ludwig von Siegen invented mezzotint in the 1660s; it spread to England and became a portrait reproduction medium resembling
-    oil painting.
+  en: Ludwig von Siegen invented mezzotint in the 1660s; it spread to England and became a portrait reproduction medium resembling oil painting.
 - zh: 摇刀在铜面压出密集锯齿小坑，未刮处着墨呈深黑；刮刀压低毛点则吸墨少、显白，压光则成亮点。
   en: The rocker presses dense pits; unworked areas hold ink as black, scraping reduces pits for grey, burnishing gives highlights.
 - zh: 美柔汀版版数有限且摇板费时，现代画家如纳尔逊·道森、古图索等重新以它表现细腻光影与当代题材。
-  en: Plates wear and rocking is labour-intensive; modern artists such as Nelson Dawson and Guttuso revived it for subtle
-    light and contemporary themes.
+  en: Plates wear and rocking is labour-intensive; modern artists such as Nelson Dawson and Guttuso revived it for subtle light and contemporary themes.
 related:
 - type: supports
   id: copper-plate
@@ -46,6 +43,11 @@ sources:
 - title_zh: 'Carol Wax, The Mezzotint: History and Technique, 1990'
   title_en: 'Carol Wax, The Mezzotint: History and Technique, 1990'
 today_ref: material-001
+hero: turner-slave-ship-1840
+hero_caption_zh: 约瑟夫·马洛德·威廉·透纳《奴隶船》，1840，油画，90.8 × 122.6 厘米，波士顿美术馆。
+hero_caption_en: J. M. W. Turner, Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On), 1840, Oil on canvas, 90.8 × 122.6 cm, Museum of Fine Arts, Boston.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

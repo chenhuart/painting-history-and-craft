@@ -14,6 +14,10 @@ title_en: Raphael
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 拉斐尔《雅典学院》，1509–1511，湿壁画，500 × 770 cm，梵蒂冈·签字厅。
+hero_caption_en: Raphael, The School of Athens, 1509–1511, fresco, 500 × 770 cm, Stanza della Segnatura, Vatican.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

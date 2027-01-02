@@ -13,8 +13,7 @@ first_attested: 1907 年合成副产物被发现，1927–1928 年英国 ICI 与
 peak: 20 世纪中叶至今，广泛用于汽车漆、塑料、印刷油墨与艺术家颜料。
 decline_or_change: 仍在全球大量使用；其超强着色力也促使颜料商推出“低着色力”版本或与其他蓝混合，以方便调色。
 dek_zh: 酞菁蓝一点就能染透整块调色板；它是现代工业与当代绘画的蓝之主力。
-dek_en: A trace of phthalocyanine blue tints an entire palette; it became the workhorse blue of modern industry and contemporary
-  painting.
+dek_en: A trace of phthalocyanine blue tints an entire palette; it became the workhorse blue of modern industry and contemporary painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: klee-twittering-machine-1922
+hero_caption_zh: 保罗·克利《叽叽喳喳的机器》，1922，水彩与墨（纸），63.8 × 48.1 厘米，纽约·现代艺术博物馆。
+hero_caption_en: Paul Klee, Twittering Machine, 1922, Watercolour and ink on paper, 63.8 × 48.1 cm, The Museum of Modern Art, New York.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

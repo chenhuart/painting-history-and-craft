@@ -15,6 +15,10 @@ title_en: Fra Filippo Lippi
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: Fra Filippo Lippi《三联板：天使长米迦勒与圣安东尼》，1450s，蛋彩，克利夫兰艺术博物馆。
+hero_caption_en: 'Fra Filippo Lippi, Pair of Panels from a Triptych: The Archangel Michael and St. Anthony Abbot, 1450s, tempera on wood panel, Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

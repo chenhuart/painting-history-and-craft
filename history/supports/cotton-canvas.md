@@ -10,8 +10,7 @@ aliases:
 object_type: 植物纤维基底
 period: 19 世纪以后普及
 dek_zh: 棉纤维短而均匀，布面比粗厚亚麻更规整、价格更低，成为学院练习、商业画布与当代绘画的常见选择。
-dek_en: Shorter, even cotton fibres give a regular, inexpensive cloth widely used in student work, commercial canvases and
-  contemporary painting.
+dek_en: Shorter, even cotton fibres give a regular, inexpensive cloth widely used in student work, commercial canvases and contemporary painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,10 @@ sources:
   title_en: National Portrait Gallery, canvas materials conservation notes
 today_ref: canvas
 en_source: google_translate_gtx_2027-01-01
-
+hero: manet-bar-folies-bergere-1882
+hero_caption_zh: 爱德华·马奈《女神游乐厅的吧台》，1882，油画（布面），96 × 130 cm，伦敦·考陶尔德美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

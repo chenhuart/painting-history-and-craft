@@ -14,10 +14,8 @@ years_zh: 1900–1945
 years_en: 1900–1945
 difficulty: 入门
 hero: matisse-luxe-calme-volupte-1904
-hero_caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，布面油画，98.5 × 118.5 厘米，蓬皮杜中心。海滨、裸女、小船与松树被点彩笔触和粉紫、橙黄、蓝绿压成一块装饰性的画面；标题来自波德莱尔的诗。
-hero_caption_en: Henri Matisse, Luxe, calme et volupté, 1904, oil on canvas, 98.5 × 118.5 cm, Centre Pompidou. Bathers, a
-  boat and a pine on the shore are pressed by pointillist touches and pink, orange and blue-green into a decorative surface;
-  the title comes from Baudelaire.
+hero_caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，油画，98.5 × 118.5 厘米，蓬皮杜中心（法国国家现代艺术博物馆）。
+hero_caption_en: Henri Matisse, Luxe, calme et volupté, 1904, Oil on canvas, 98.5 × 118.5 cm, Centre Pompidou, Musée national d'art moderne.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/17-modernism-fracture.json

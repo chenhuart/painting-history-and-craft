@@ -8,6 +8,9 @@ title_en: Nature
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 卡斯帕·大卫·弗里德里希《雾海上的漫游者》，约1818，油画（布面），94.8 × 74.8 cm，汉堡·汉堡美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

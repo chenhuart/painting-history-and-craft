@@ -11,12 +11,16 @@ artists:
 - 迭戈·委拉斯开兹
 - 弗朗西斯科·戈雅
 - 埃尔·格列柯
-hero: velazquez-las-meninas-1656
+hero: aic-kitchen-scene-1618
 title_zh: 伊比利亚
 title_en: Iberia
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+hero_caption_zh: Diego Velázquez《Kitchen Scene》，1618–20，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Diego Velázquez (Spanish, 1599–1660), Kitchen Scene, 1618–20, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Diego Velázquez；馆藏号 1935.380
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Diego Velázquez (Spanish, 1599–1660); accession 1935.380'
 ---
 
 ## 中文

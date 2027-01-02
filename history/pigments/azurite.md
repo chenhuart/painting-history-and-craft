@@ -46,7 +46,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: wang-ximeng-thousand-li-1113
+hero_caption_zh: 王希孟《千里江山图》，1113，绢本设色，51.5 × 1191.5 cm，北京·故宫博物院。
+hero_caption_en: Wang Ximeng, A Thousand Li of Rivers and Mountains, 1113, ink and colour on silk, 51.5 × 1191.5 cm, Palace Museum, Beijing.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

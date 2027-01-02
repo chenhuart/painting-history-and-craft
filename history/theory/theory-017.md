@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: '1584'
 dek_zh: 米兰画家洛马佐失明后写出《绘画论》：把比例、运动、光、色、透视分成条目逐一讨论，又用“七根柱子”把大师排进神殿。
-dek_en: Blind in his thirties, the Milanese painter Lomazzo wrote a treatise that itemised proportion, motion, light,
-  colour and perspective — and set the masters as seven columns of a temple.
+dek_en: Blind in his thirties, the Milanese painter Lomazzo wrote a treatise that itemised proportion, motion, light, colour and perspective — and set the masters as seven columns of a temple.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -40,6 +39,11 @@ sources:
 - title_zh: Anthony Blunt, Artistic Theory in Italy 1450–1600, 1940
   title_en: Anthony Blunt, Artistic Theory in Italy 1450–1600, 1940
 en_source: editorial_round54_2027-01-02
+hero: portrait-of-a-woman-1550
+hero_caption_zh: Agnolo Bronzino《妇女肖像》，c. 1550，木板油画，克利夫兰艺术博物馆。
+hero_caption_en: Agnolo Bronzino, Portrait of a Woman, c. 1550, oil on wood, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

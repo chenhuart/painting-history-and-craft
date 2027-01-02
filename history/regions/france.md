@@ -12,14 +12,17 @@ artists:
 - 克洛德·莫奈
 - 卡米耶·毕沙罗
 - 詹姆斯·麦克尼尔·惠斯勒
-hero: monet-impression-sunrise-1872
+hero: aic-the-basket-of-apples-1887
 title_zh: 法国
 title_en: France
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 en_source: google_translate_gtx_2027-01-01
-
+hero_caption_zh: Paul Cezanne《The Basket of Apples》，c. 1893，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Paul Cezanne (French, 1839–1906), The Basket of Apples, c. 1893, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Paul Cezanne；馆藏号 1926.252
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Paul Cezanne (French, 1839–1906); accession 1926.252'
 ---
 
 ## 中文

@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 古代—16 世纪；19 世纪后复兴
 dek_zh: 金底与贴金用水溶胶或红褐封泥把金箔贴在木板、墙面或书页上，再抛光或压花，使圣像背景与装饰在烛光中发出金光。
-dek_en: Gold grounds use glue or red bole to attach gold leaf to panel, wall or page, then burnish or punch it so sacred backgrounds
-  and ornament glow in candlelight.
+dek_en: Gold grounds use glue or red bole to attach gold leaf to panel, wall or page, then burnish or punch it so sacred backgrounds and ornament glow in candlelight.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -21,11 +20,9 @@ key_facts:
 - zh: 拜占庭与中世纪欧洲圣像画广泛使用金底，以金箔贴于木板石膏底，象征神圣之光与天国空间。
   en: Byzantine and medieval icons used gold grounds on gessoed panels, symbolising divine light and heavenly space.
 - zh: 贴金工序包括打底、涂胶或 bole、贴箔、压平、抛光与压花；金箔极薄，呼吸或微风即可吹皱。
-  en: The sequence is sizing, bole or glue, laying leaf, pressing, burnishing and punching; gold leaf is so thin that breath
-    can wrinkle it.
+  en: The sequence is sizing, bole or glue, laying leaf, pressing, burnishing and punching; gold leaf is so thin that breath can wrinkle it.
 - zh: 金层怕潮气、摩擦与含硫空气，修复时不宜用水擦拭；现代装饰与宗教画仍用金箔，但工艺有合成替代。
-  en: Gold suffers from moisture, abrasion and sulfur, so cleaning avoids water; modern sacred and decorative work still gilds
-    with leaf and imitations.
+  en: Gold suffers from moisture, abrasion and sulfur, so cleaning avoids water; modern sacred and decorative work still gilds with leaf and imitations.
 related:
 - type: pigments
   id: gold
@@ -47,6 +44,11 @@ sources:
 - title_zh: National Gallery, Gilding and Painting Techniques of Italian Altarpieces, 2000s
   title_en: National Gallery, Gilding and Painting Techniques of Italian Altarpieces, 2000s
 today_ref: gilding
+hero: curated-wana-1350-double-side-icon-with-crucifixio-68c4be
+hero_caption_zh: Anonymous icon painter《Double-side icon with Crucifixion and Hodegetria (14th century, Byzantine museum)》，1350，圣像。
+hero_caption_en: Anonymous icon painter, Double-side icon with Crucifixion and Hodegetria (14th century, Byzantine museum) back, 1350, Icon painting.
+hero_credit: 维基共享资源，Public domain；原作：Anonymous icon painter；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Anonymous icon painter; file page checked 2026-12-29'
 ---
 
 ## 中文

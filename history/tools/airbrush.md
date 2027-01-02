@@ -10,8 +10,7 @@ aliases:
 object_type: 喷绘工具
 period: 19 世纪末至今
 dek_zh: 喷枪把颜料雾化成细滴，能画出没有笔触的柔和渐变，也把绘画带进广告、修复与街头。
-dek_en: The airbrush atomises paint into fine droplets, producing smooth gradients without brush marks and carrying painting
-  into advertising, restoration and street art.
+dek_en: The airbrush atomises paint into fine droplets, producing smooth gradients without brush marks and carrying painting into advertising, restoration and street art.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -22,8 +21,7 @@ key_facts:
 - zh: 1880–1890 年代美国出现商业喷笔专利（如 Walkup 等），20 世纪用于插画、海报与商业修图。
   en: American patents in the 1880s–1890s, including Walkup's, led to commercial airbrushes used in illustration and retouching.
 - zh: 喷绘无触感渐变与机械精度影响波普、超写实、汽车彩绘与街头涂鸦，也用于文物修复补色。
-  en: Its smooth gradients and mechanical precision shaped Pop, photorealism, custom painting and graffiti, and serve conservation
-    retouching.
+  en: Its smooth gradients and mechanical precision shaped Pop, photorealism, custom painting and graffiti, and serve conservation retouching.
 related:
 - type: tools
   id: oil-brush
@@ -38,7 +36,11 @@ sources:
   title_en: Smithsonian Institution collections on airbrush history
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: klee-twittering-machine-1922
+hero_caption_zh: 保罗·克利《叽叽喳喳的机器》，1922，水彩与墨（纸），63.8 × 48.1 厘米，纽约·现代艺术博物馆。
+hero_caption_en: Paul Klee, Twittering Machine, 1922, Watercolour and ink on paper, 63.8 × 48.1 cm, The Museum of Modern Art, New York.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -14,6 +14,10 @@ title_en: Shitao
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 石涛《黄山三十六峰图》，约1705，纸本水墨，205.9 × 78.7 cm，纽约·大都会艺术博物馆。
+hero_caption_en: Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan Museum of Art, New York.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

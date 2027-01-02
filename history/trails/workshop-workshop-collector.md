@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 加洛林佚名修士《第173叶）》，约 816—835 年，手抄本墨水线描，约 33 × 23 cm（页面），荷兰·乌得勒支大学图书馆。
+hero_caption_en: Anonymous Carolingian monks, Utrecht Psalter, folio 173, c. 816–835, Pen drawing in manuscript, c. 33 × 23 cm (folio), Utrecht University Library, Netherlands.
+hero_credit: 原作：加洛林佚名修士；维基共享资源（Public domain）
+hero_credit_en: 'Original: anonymous Carolingian monks; Wikimedia Commons (public domain)'
 ---
 
 ## 中文

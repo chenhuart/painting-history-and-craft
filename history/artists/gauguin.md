@@ -11,10 +11,10 @@ years_zh: 1848–1903
 years_en: 1848–1903
 difficulty: 入门
 hero: gauguin-vision-sermon-1888
-hero_caption_zh: 保罗·高更，《布道后的幻象（雅各与天使搏斗）》，1888，爱丁堡·苏格兰国家美术馆。
-hero_caption_en: Paul Gauguin, Vision after the Sermon (Jacob Wrestling with the Angel), 1888, Scottish National Gallery,
-  Edinburgh.
-hero_credit: 爱丁堡·苏格兰国家美术馆 · Public domain
+hero_caption_zh: 保罗·高更《布道后的幻象（雅各与天使搏斗）》，1888，油画，72.2 × 91 厘米，爱丁堡·苏格兰国家美术馆。
+hero_caption_en: Paul Gauguin, Vision after the Sermon (Jacob Wrestling with the Angel), 1888, Oil on canvas, 72.2 × 91 cm, Scottish National Gallery, Edinburgh.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/gauguin.json
 figures:
 - id: gauguin-vision-sermon-1888

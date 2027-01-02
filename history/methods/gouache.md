@@ -11,8 +11,7 @@ aliases:
 object_type: 绘画技法
 period: 18 世纪—至今
 dek_zh: 水粉与水彩同以胶调颜料，但加入白粉或提高颜料浓度使其不透明，可覆盖修改、色彩明快平实，广泛用于插画、舞台设计、广告与绘画习作。
-dek_en: Gouache uses gum-bound pigment made opaque with white or higher pigment load, allowing overpainting, bright flat colour
-  and broad use in illustration, theatre design and studio studies.
+dek_en: Gouache uses gum-bound pigment made opaque with white or higher pigment load, allowing overpainting, bright flat colour and broad use in illustration, theatre design and studio studies.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -21,11 +20,9 @@ key_facts:
 - zh: 水粉在 18 世纪欧洲用于细密画、舞台布景与地形图，因不透明、覆盖力强而适合修改与平面色块。
   en: Gouache served eighteenth-century miniature, stage design and topography, valued for opacity and revision.
 - zh: 颜料浓度高、白粉多，干后颜色会略变浅、膜层偏厚且易粉化；厚涂不当会开裂，保存需防潮防摩擦。
-  en: High pigment and white content makes colour dry slightly lighter and the film chalky; thick application cracks and needs
-    protection from moisture.
+  en: High pigment and white content makes colour dry slightly lighter and the film chalky; thick application cracks and needs protection from moisture.
 - zh: 19—20 世纪商业印刷与广告业推动水粉普及，现代插画、动画背景、招贴与纯艺术中仍有重要位置。
-  en: Commercial art and advertising spread gouache in the nineteenth and twentieth centuries; it still serves illustration,
-    animation backgrounds, posters and fine art.
+  en: Commercial art and advertising spread gouache in the nineteenth and twentieth centuries; it still serves illustration, animation backgrounds, posters and fine art.
 related:
 - type: media
   id: gum-arabic
@@ -47,6 +44,11 @@ sources:
 - title_zh: Getty Conservation Institute, The Conservation of Modern Paintings, 2000s
   title_en: Getty Conservation Institute, The Conservation of Modern Paintings, 2000s
 today_ref: gouache
+hero: cle-1989-246-1713
+hero_caption_zh: 'Isaac de Moucheron《奇幻港口建筑与人物》，1710s，手抄本，Sheet: 18.4 × 27.2 cm (7 1/4 × 10 11/16 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Isaac de Moucheron, Fantastic Harbor Scene with Architecture and Figures, 1710s, pen and black ink and brush and gray wash with traces of blue gouache, heightened with white gouache, Sheet: 18.4 × 27.2 cm (7 1/4 × 10 11/16 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

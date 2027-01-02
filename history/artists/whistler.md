@@ -15,6 +15,9 @@ title_en: James McNeill Whistler
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 詹姆斯·麦克尼尔·惠斯勒《灰与黑的协奏曲：画家母亲肖像》，1871，油画（布面），144.3 × 162.4 cm，巴黎·奥赛博物馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

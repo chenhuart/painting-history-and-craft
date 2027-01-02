@@ -10,8 +10,7 @@ aliases:
 object_type: 底子
 period: 中世纪—16 世纪木板画
 dek_zh: 白垩粉混动物胶刮在木板上，打磨成半吸收的白色薄层；它吸油、提亮，是蛋彩与早期油画的经典底子。
-dek_en: Chalk powder bound with animal glue, spread on wood and sanded, gives an absorbent white ground that brightened egg
-  tempera and early oil painting.
+dek_en: Chalk powder bound with animal glue, spread on wood and sanded, gives an absorbent white ground that brightened egg tempera and early oil painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Jill Dunkerton et al., Giotto to Dürer, 1991
 today_ref: panel
 en_source: google_translate_gtx_2027-01-01
-
+hero: cle-1947-70-1455
+hero_caption_zh: Fra Filippo Lippi《圣司提反葬礼》，1450s，手抄本，克利夫兰艺术博物馆。
+hero_caption_en: Fra Filippo Lippi, The Funeral of Saint Stephen, 1450s, pen and brown ink with brush and brown wash with traces of stylus over traces of black chalk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

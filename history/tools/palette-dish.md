@@ -11,8 +11,7 @@ aliases:
 object_type: 调色器皿
 period: 中国唐宋以来；欧洲亦用瓷质调色碟
 dek_zh: 白瓷碟不吸色、易清洗，适合调水墨、花青、藤黄与矿物色粉，是中国画案头的日常器具。
-dek_en: White porcelain dishes resist staining and clean easily, making them daily vessels for ink, plant colours and mineral
-  powders in East Asian painting.
+dek_en: White porcelain dishes resist staining and clean easily, making them daily vessels for ink, plant colours and mineral powders in East Asian painting.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-026
 en_source: google_translate_gtx_2027-01-01
-
+hero: one-hundred-children-at-play-1100
+hero_caption_zh: 蘇漢臣、Wang Juzhen《百子嬉戏图》，1100s–1200s，绢本设色，克利夫兰艺术博物馆。
+hero_caption_en: Su Hanchen, Wang Juzhen, One Hundred Children at Play, 1100s–1200s, Album leaf; ink and color on silk, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

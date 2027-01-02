@@ -13,8 +13,7 @@ first_attested: 古埃及王室绘画与美索不达米亚已有使用；中国�
 peak: 中世纪欧洲手抄本与意大利金底画、中国重彩与敦煌壁画、日本正仓院宝物中的黄色；其金色先于廉价金箔替代品。
 decline_or_change: 砷毒性与不稳定使其在 19 世纪后被铬黄、镉黄取代；传统绘画中多用于局部点染，且避免与铜器、含铅白颜色直接混合。
 dek_zh: 雌黄有近似黄金的颜色，也有砷的毒性；它曾替代金箔，却也令画师与修护者付出代价。
-dek_en: Orpiment gleams like gold but carries arsenic; it once substituted for gold leaf and demanded a price from painters
-  and conservators.
+dek_en: Orpiment gleams like gold but carries arsenic; it once substituted for gold leaf and demanded a price from painters and conservators.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -45,7 +44,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-yellow-dancers-in-the-wings-1874
+hero_caption_zh: Hilaire Germain Edgar Degas《Yellow Dancers (In the Wings)》，1874–76，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Edgar Degas (French, 1834–1917), Yellow Dancers (In the Wings), 1874–76, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Hilaire Germain Edgar Degas；馆藏号 1963.923
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Edgar Degas (French, 1834–1917); accession 1963.923'
 ---
 
 ## 中文

@@ -10,12 +10,16 @@ artists:
 - 宗达
 - 春信
 - 北斋
-hero: hokusai-great-wave-1831
+hero: cma-returning-sails-off-a-distant-shore-from-e-1467
 title_zh: 日本
 title_en: Japan
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+hero_caption_zh: Sesshū Tōyō《Returning Sails off a Distant Shore, from Eight Views of Xiao-Xiang》，1460s–1550s，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Sesshū Tōyō (Japanese, 1420–1506), Returning Sails off a Distant Shore, from Eight Views of Xiao-Xiang, 1460s–1550s, Hanging scroll from a set of eight; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Sesshū Tōyō；馆藏号 2015.589
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Sesshū Tōyō (Japanese, 1420–1506); accession 2015.589'
 ---
 
 ## 中文

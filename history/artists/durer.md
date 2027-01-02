@@ -15,6 +15,10 @@ title_en: Albrecht Dürer
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 阿尔布雷希特·丢勒《自画像（二十八岁）》，1500，油画，67.1 × 48.9 cm，慕尼黑·老绘画陈列馆。
+hero_caption_en: Albrecht Dürer, Self-Portrait at the Age of 28, 1500, oil painting, 67.1 × 48.9 cm, Alte Pinakothek, Munich.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

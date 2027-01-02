@@ -10,8 +10,7 @@ aliases:
 object_type: 底子
 period: 15 世纪以后油画
 dek_zh: 以铅白混熟油涂在木板或画布上，形成光滑、不吸油的白色层；它提亮画面，也带来干裂与毒性问题。
-dek_en: Lead white in drying oil spreads over panel or canvas to form a smooth, non-absorbent white that brightens painting
-  while bringing cracking and toxicity.
+dek_en: Lead white in drying oil spreads over panel or canvas to form a smooth, non-absorbent white that brightens painting while bringing cracking and toxicity.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Jill Dunkerton et al., Giotto to Dürer, 1991
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-old-man-with-a-gold-chain-1631
+hero_caption_zh: Rembrandt van Rijn《Old Man with a Gold Chain》，1631，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Rembrandt van Rijn (Dutch, 1606–1669), Old Man with a Gold Chain, 1631, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Rembrandt van Rijn；馆藏号 1922.4467
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Rembrandt van Rijn (Dutch, 1606–1669); accession 1922.4467'
 ---
 
 ## 中文

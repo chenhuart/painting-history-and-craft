@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 阿尔泰米西娅·真蒂莱斯基《朱迪斯斩首荷罗孚尼》，约1620，油画，146.5 × 108 cm，佛罗伦萨·乌菲齐美术馆。
+hero_caption_en: Artemisia Gentileschi, Judith Slaying Holofernes, c. 1620, oil painting, 146.5 × 108 cm, Uffizi Gallery, Florence.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

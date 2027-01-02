@@ -37,7 +37,11 @@ sources:
   title_en: Stefano Papetti, fresco painting materials and techniques
 today_ref: fresco
 en_source: google_translate_gtx_2027-01-01
-
+hero: tomb-of-diver-470bce
+hero_caption_zh: 古希腊佚名画师（摄影：Richard Mortel）《帕埃斯图姆潜水者之墓壁画》，约前 470 年，湿壁画，约 2.15 × 1 米（石棺盖板），意大利·帕埃斯图姆国家考古博物馆。
+hero_caption_en: 'Anonymous Greek painter (photo: Richard Mortel), Fresco from the Tomb of the Diver, Paestum, c. 470 BCE, Fresco, c. 2.15 × 1 m (cover slab), National Archaeological Museum of Paestum, Italy.'
+hero_credit: Richard Mortel 摄影，CC BY 2.0；原作：古希腊佚名画师；维基共享资源
+hero_credit_en: 'Photo: Richard Mortel, CC BY 2.0; original: anonymous Greek painter; Wikimedia Commons'
 ---
 
 ## 中文

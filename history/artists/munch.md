@@ -14,6 +14,9 @@ title_en: Edvard Munch
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与油彩（纸板），91 × 73.5 cm，奥斯陆·挪威国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

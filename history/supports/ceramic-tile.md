@@ -38,7 +38,11 @@ sources:
   title_en: 'Museu Nacional do Azulejo, Azulejo: tile painting in Portugal'
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: ishtar-gate-babylon-575bce
+hero_caption_zh: 新巴比伦宫廷工匠（摄影：Radomir Vrbovsky）《巴比伦伊什塔尔门》，约前 575 年（新巴比伦时期），釉面砖与浮雕，门体高约 14 米、宽约 10 米（重建），德国·柏林佩加蒙博物馆（重建门体）。
+hero_caption_en: 'Neo-Babylonian court craftsmen (photo: Radomir Vrbovsky), The Ishtar Gate of Babylon, c. 575 BCE (Neo-Babylonian period), Glazed brick relief, c. 14 m high, 10 m wide (reconstruction), Pergamon Museum, Berlin (reconstruction).'
+hero_credit: Radomir Vrbovsky 摄影，CC BY-SA 4.0；原作：新巴比伦宫廷工匠；维基共享资源
+hero_credit_en: 'Photo: Radomir Vrbovsky, CC BY-SA 4.0; original: Neo-Babylonian court craftsmen; Wikimedia Commons'
 ---
 
 ## 中文

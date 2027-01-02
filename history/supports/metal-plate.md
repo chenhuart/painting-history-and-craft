@@ -12,8 +12,7 @@ aliases:
 object_type: 金属基底
 period: 16 世纪以后，20 世纪铝板与工业面板普及
 dek_zh: 铜、锌、铁、铝等金属薄板平整、轻巧、可裁切，既能作细密油画底，也能承载汽车漆、喷绘与当代概念作品。
-dek_en: Sheet copper, zinc, iron and aluminium are flat, light and easily cut, supporting small oil paintings as well as car
-  paint, spray work and contemporary art.
+dek_en: Sheet copper, zinc, iron and aluminium are flat, light and easily cut, supporting small oil paintings as well as car paint, spray work and contemporary art.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -39,7 +38,11 @@ sources:
   title_en: 'Tate, metal supports in modern painting: conservation'
 today_ref: material-045
 en_source: google_translate_gtx_2027-01-01
-
+hero: aic-virgin-and-child-adored-by-saint-francis-1600
+hero_caption_zh: Francesco Albani《Virgin and Child Adored》，c. 1606，铜板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Francesco Albani (Italian, 1578-1660), Virgin and Child Adored by Saint Francis, c. 1606, Oil on copper, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Francesco Albani；馆藏号 1962.823
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Francesco Albani (Italian, 1578-1660); accession 1962.823'
 ---
 
 ## 中文

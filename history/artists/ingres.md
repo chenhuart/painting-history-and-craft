@@ -11,9 +11,10 @@ years_zh: 1780–1867
 years_en: 1780–1867
 difficulty: 入门
 hero: ingres-grande-odalisque-1814
-hero_caption_zh: 让-奥古斯特-多米尼克·安格尔，《大宫女》，1814，巴黎·卢浮宫。
-hero_caption_en: 让-奥古斯特-多米尼克·安格尔, 1814, Musée du Louvre, Paris.
-hero_credit: 巴黎·卢浮宫 · Public domain
+hero_caption_zh: 让-奥古斯特-多米尼克·安格尔《大宫女》，1814，油画（布面），88.9 × 162.5 cm，巴黎·卢浮宫。
+hero_caption_en: Jean-Auguste-Dominique Ingres, La Grande Odalisque, 1814, oil on canvas, 88.9 × 162.5 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/ingres.json
 figures:
 - id: ingres-grande-odalisque-1814

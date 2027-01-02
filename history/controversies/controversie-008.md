@@ -8,22 +8,18 @@ aliases:
 object_type: 艺术争议
 period: 17 世纪
 dek_zh: 董其昌借禅宗南北二宗给绘画排了谱系：南宗以王维为首，北宗则“非吾曹所当学”。这套 17 世纪的建构，左右了此后三百年的画坛。
-dek_en: Dong Qichang borrowed the Chan Buddhist split of North and South to map painting into two lineages. His
-  17th-century construction shaped three centuries of taste.
+dek_en: Dong Qichang borrowed the Chan Buddhist split of North and South to map painting into two lineages. His 17th-century construction shaped three centuries of taste.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 南北宗论见于董其昌《画禅室随笔》及《容台别集》，同时代莫是龙《画说》亦有相近文字。
-  en: The theory appears in Dong Qichang's Huachanshi suibi; Mo Shilong's Huashuo has closely related text, which
-    complicates authorship.
+  en: The theory appears in Dong Qichang's Huachanshi suibi; Mo Shilong's Huashuo has closely related text, which complicates authorship.
 - zh: 南宗谱系：王维—张璪、荆关董巨—米氏父子—元四家；北宗：李思训父子—马远、夏圭—戴进、吴伟。
-  en: 'Southern line: Wang Wei, Jing Hao, Guan Tong, Dong Yuan, Juran, the Mi father and son, the Yuan masters;
-    Northern line: Li Sixun, Ma Yuan, Xia Gui, Dai Jin, Wu Wei.'
+  en: 'Southern line: Wang Wei, Jing Hao, Guan Tong, Dong Yuan, Juran, the Mi father and son, the Yuan masters; Northern line: Li Sixun, Ma Yuan, Xia Gui, Dai Jin, Wu Wei.'
 - zh: 董其昌以“禅家南北二宗，唐时始分”作比，崇南贬北，说北宗“非吾曹当学”。
-  en: Dong opened with 'Chan Buddhism split into North and South in the Tang; painting did too', and ranked the
-    Northern line below the Southern.
+  en: Dong opened with 'Chan Buddhism split into North and South in the Tang; painting did too', and ranked the Northern line below the Southern.
 - zh: 20 世纪以来，学者多认为这是一份“建构的谱系”，不能当作客观史实。
   en: Since the 20th century most scholars have treated it as a constructed genealogy rather than history.
 related:
@@ -43,6 +39,11 @@ sources:
 - title_zh: 'James Cahill, The Painter''s Practice: How Artists Lived and Worked in Traditional China, 1994'
   title_en: 'James Cahill, The Painter''s Practice: How Artists Lived and Worked in Traditional China, 1994'
 en_source: editorial_round54_2027-01-02
+hero: cma-mt-qingbian-1617
+hero_caption_zh: Dong Qichang《Mt. Qingbian》，1617，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Dong Qichang (Chinese, 1555–1636), Mt. Qingbian, 1617, Hanging scroll; ink on paper, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Dong Qichang；馆藏号 1980.10
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Dong Qichang (Chinese, 1555–1636); accession 1980.10'
 ---
 
 ## 中文

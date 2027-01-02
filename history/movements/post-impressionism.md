@@ -14,10 +14,8 @@ years_zh: 1886–1905
 years_en: 1886–1905
 difficulty: 入门
 hero: seurat-grande-jatte-1886
-hero_caption_zh: 乔治·修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。河岸上的人像被剪影一样排开，草地和阴影由无数小点组成；右边一对男女撑着伞，猴子拴在女人手上。
-hero_caption_en: Georges Seurat, A Sunday on La Grande Jatte, 1884–86, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago.
-  Figures line the riverbank like cut-outs, grass and shadow built from countless small dots; at the right a couple stands
-  under a parasol, a monkey on a leash.
+hero_caption_zh: 乔治·修拉《大碗岛的星期天下午》，1884–1886，油画（布面），207.6 × 308 cm，芝加哥艺术博物馆。
+hero_caption_en: Georges Seurat, A Sunday on La Grande Jatte, 1884–1886, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/post-impressionism.json

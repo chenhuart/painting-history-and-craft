@@ -8,16 +8,14 @@ aliases:
 object_type: 画论
 period: '1525'
 dek_zh: 1525 年，丢勒用德语写了一本《测量指南》：用木刻图教画家画透视、画圆、量比例——北方文艺复兴的一本“数学画法书”。
-dek_en: 'In 1525 Dürer published a book of measurement in German: woodcuts teaching artists perspective, circles
-  and proportion — a mathematics of painting for the northern Renaissance.'
+dek_en: 'In 1525 Dürer published a book of measurement in German: woodcuts teaching artists perspective, circles and proportion — a mathematics of painting for the northern Renaissance.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 阿尔布雷希特·丢勒（1471—1528），纽伦堡画家、版画家与理论家，曾两度赴意大利（1494—95、1505—07）。
-  en: Albrecht Dürer (1471–1528), painter, printmaker and theorist of Nuremberg, travelled twice to Italy (1494–95,
-    1505–07).
+  en: Albrecht Dürer (1471–1528), painter, printmaker and theorist of Nuremberg, travelled twice to Italy (1494–95, 1505–07).
 - zh: 《测量指南》（Underweysung der Messung）1525 年于纽伦堡出版，是第一部用德文写的几何学著作。
   en: Underweysung der Messung appeared at Nuremberg in 1525, the first geometry book in German.
 - zh: 书中的木刻插图教人用网格把立体物画到纸上，被称为“丢勒的网格”。
@@ -41,6 +39,11 @@ sources:
 - title_zh: Erwin Panofsky, The Life and Art of Albrecht Dürer, 1943
   title_en: Erwin Panofsky, The Life and Art of Albrecht Dürer, 1943
 en_source: editorial_round54_2027-01-02
+hero: durer-self-portrait-1500
+hero_caption_zh: 阿尔布雷希特·丢勒《自画像（二十八岁）》，1500，油画，67.1 × 48.9 cm，慕尼黑·老绘画陈列馆。
+hero_caption_en: Albrecht Dürer, Self-Portrait at the Age of 28, 1500, oil painting, 67.1 × 48.9 cm, Alte Pinakothek, Munich.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

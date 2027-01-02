@@ -12,8 +12,7 @@ first_attested: 19 世纪后期随镉系颜料工业化出现，20 世纪成为�
 peak: 20 世纪现代油画、水彩与汽车、塑料着色；弗洛伊德等现代画家常用。
 decline_or_change: 由于含镉，部分民用领域被有机橙、钒铋黄等取代；高耐候户外涂料仍用镉橙。
 dek_zh: 镉橙以硒替代部分硫，把镉黄推向温暖的橙红，是工业色谱细分的典型产物。
-dek_en: By replacing some sulfur with selenium, cadmium orange pushes cadmium yellow toward warm orange-red—an emblem of industrial
-  palette refinement.
+dek_en: By replacing some sulfur with selenium, cadmium orange pushes cadmium yellow toward warm orange-red—an emblem of industrial palette refinement.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -41,7 +40,11 @@ sources:
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, 2004
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-xrg-2023-wassily-kandinsky-1935-orange-vi-0caebe
+hero_caption_zh: Wassily Kandinsky《Orange Violet》，1935，油画。
+hero_caption_en: Wassily Kandinsky, Wassily Kandinsky, 1935 - Orange Violet - 2, 1935, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Wassily Kandinsky；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Wassily Kandinsky; file page checked 2026-12-29'
 ---
 
 ## 中文

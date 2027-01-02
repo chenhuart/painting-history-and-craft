@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: bagh-caves-rang-mahal-550ce
+hero: aic-still-life-with-dead-game-fruits-and-veget-1614
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: Frans Snyders《Still Life with Dead Game, Fruits, and Vegetables in a Market》，1614，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Frans Snyders (Flemish, 1579-1657), Still Life with Dead Game, Fruits, and Vegetables in a Market, 1614, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Frans Snyders；馆藏号 1981.182
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Frans Snyders (Flemish, 1579-1657); accession 1981.182'
 ---
 
 ## 中文

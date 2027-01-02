@@ -39,6 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: curated-sea-1839-raden-saleh-wounded-lion-c-1839-364932
+hero_caption_zh: Raden Saleh《Wounded Lion (c.1839)》，1839，油画。
+hero_caption_en: Raden Saleh, Raden Saleh - Wounded Lion (c.1839), 1839, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Raden Saleh；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Raden Saleh; file page checked 2026-12-29'
 ---
 
 ## 中文

@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: thangka-with-amitayus-1600
+hero_caption_zh: 佚名《无量寿佛唐卡》，1600s，绘画，克利夫兰艺术博物馆。
+hero_caption_en: Unknown, Thangka with Amitayus, 1600s, painting on fabric, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

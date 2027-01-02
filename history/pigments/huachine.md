@@ -13,8 +13,7 @@ first_attested: 中国先秦染织已用蓝草制靛；唐宋以后水墨与工�
 peak: 宋元明清文人画、工笔重彩与民间年画；常与藤黄调绿、与墨调青灰。
 decline_or_change: 近代合成靛蓝与合成青蓝普及，但传统颜料店仍以植物花青供国画使用；因染制工艺与耐光差异，品级不一。
 dek_zh: 花青不是矿物石色，而是从蓝草里来的透明水色；它让水墨画有了青绿山水的轻与文人画的冷。
-dek_en: Huachine is not a mineral colour but a transparent plant blue from indigo-bearing leaves, giving ink painting its
-  cool greens and remote mountains.
+dek_en: Huachine is not a mineral colour but a transparent plant blue from indigo-bearing leaves, giving ink painting its cool greens and remote mountains.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,11 @@ sources:
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: palace-landscape-1000
+hero_caption_zh: '佚名《宫殿景观》，1000s，绢本设色，Overall: 33 × 41.6 cm (13 × 16 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Unknown, Palace Landscape, 1000s, album leaf; ink, color, and gold on silk, Overall: 33 × 41.6 cm (13 × 16 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

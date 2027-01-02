@@ -8,8 +8,7 @@ aliases:
 object_type: 画论
 period: 18 世纪
 dek_zh: 雷诺兹作为皇家美术学院首任院长，连讲十五年“大风格”：艺术要表现普遍的自然，而不是偶然的细节。
-dek_en: 'As first President of the Royal Academy, Reynolds lectured for fifteen years on the ''grand style'': art
-  should show general nature, not accidental detail.'
+dek_en: 'As first President of the Royal Academy, Reynolds lectured for fifteen years on the ''grand style'': art should show general nature, not accidental detail.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -20,8 +19,7 @@ key_facts:
 - zh: 1769—1790 年间在学院年度颁奖礼上作了十五篇演讲，合称《讲演录》（Discourses on Art）。
   en: His fifteen Discourses were delivered at the Academy's annual prize-giving between 1769 and 1790.
 - zh: 他主张“大风格”（grand style）：画家应表现“普遍的自然”，而非个别细节；历史画为最高画种。
-  en: He urged the 'grand style' — general nature rather than particular detail — with history painting as the highest
-    kind.
+  en: He urged the 'grand style' — general nature rather than particular detail — with history painting as the highest kind.
 - zh: 布莱克等后来的艺术家在书页上写下激烈的反驳，把他当作学院正统的靶子。
   en: Blake and later artists wrote furious annotations in their copies, making him the target of academic orthodoxy.
 related:
@@ -41,6 +39,11 @@ sources:
 - title_zh: William Blake, Annotations to Reynolds' Discourses, c. 1808
   title_en: William Blake, Annotations to Reynolds' Discourses, c. 1808
 en_source: editorial_round54_2027-01-02
+hero: cma-portrait-of-mrs-george-collier-1700
+hero_caption_zh: Joshua Reynolds《Portrait of Mrs. George Collier》，18th century，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Joshua Reynolds (British, 1723–1792), Portrait of Mrs. George Collier, 18th century, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Joshua Reynolds；馆藏号 1920.514
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Joshua Reynolds (British, 1723–1792); accession 1920.514'
 ---
 
 ## 中文

@@ -11,16 +11,14 @@ aliases:
 object_type: 绘画技法
 period: 1796 年—至今
 dek_zh: 石版画利用石灰岩表面油水相斥的原理，用油性笔或药墨作画，经化学处理使图像区亲油、空白区亲水，可印出接近素描与绘画的丰富调子。
-dek_en: 'Lithography exploits the repulsion of oil and water on limestone: greasy drawing marks accept ink while damp blank
-  areas reject it, printing tones close to drawing or painting.'
+dek_en: 'Lithography exploits the repulsion of oil and water on limestone: greasy drawing marks accept ink while damp blank areas reject it, printing tones close to drawing or painting.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1796 年阿洛伊斯·塞内费尔德发明石版印刷，最初用于乐谱与文字印刷，很快成为艺术版画；19 世纪彩色石版招贴兴起。
-  en: Alois Senefelder invented lithography in 1796 for music and text, soon used for art; nineteenth-century colour posters
-    made it famous.
+  en: Alois Senefelder invented lithography in 1796 for music and text, soon used for art; nineteenth-century colour posters made it famous.
 - zh: 作画方式包括油性石版墨、石版铅笔与药墨，艺术家可直接在石面绘画，不必刻版，因此保留笔触与素描感。
   en: Artists draw directly with greasy litho crayon, pencil or tusche, preserving hand and sketch quality without carving.
 - zh: 彩色石版通过多块石头分色套印；20 世纪德加、图卢兹-洛特雷克、穆夏与当代版画工坊延续并革新石版语言。
@@ -46,6 +44,11 @@ sources:
 - title_zh: 'Pat Gilmour, Ken Tyler: Master Printer and the American Print Renaissance, 1986'
   title_en: 'Pat Gilmour, Ken Tyler: Master Printer and the American Print Renaissance, 1986'
 today_ref: lithography
+hero: lissitzky-beat-whites-red-wedge-1919
+hero_caption_zh: 埃尔·利西茨基《用红色楔子击溃白军》，1919，石版画海报，未著录，未著录。
+hero_caption_en: El Lissitzky, Beat the Whites with the Red Wedge, 1919, Lithograph poster.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

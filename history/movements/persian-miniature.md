@@ -21,6 +21,10 @@ title_en: Persian Miniature
 sources:
 - title: The Grove Encyclopedia of Western Art, Oxford University Press
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: Ja`far al-Baysunghuri《夜宴果园：诗人与友人》，1427，细密画，散页；馆藏未著录尺寸，切斯特·比蒂图书馆。
+hero_caption_en: Ja`far al-Baysunghuri, The poet with his friends in the orchard at night, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di, 1427, ink, pigments and gold on paper, Chester Beatty Library.
+hero_credit: 切斯特·比蒂图书馆，CC BY 4.0
+hero_credit_en: Chester Beatty Library, CC BY 4.0
 ---
 
 ## 中文

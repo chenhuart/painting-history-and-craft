@@ -17,8 +17,7 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 刮刀由弹性钢片与木柄组成，末端可呈菱形、铲形或圆头；调色刀较直，画刀多有偏折颈。
-  en: Palette knives join a spring steel blade to a handle; trowel, diamond or rounded blades, some with an offset neck, serve
-    mixing or painting.
+  en: Palette knives join a spring steel blade to a handle; trowel, diamond or rounded blades, some with an offset neck, serve mixing or painting.
 - zh: 在画布上以刮刀铺色可留下平滑刀痕，干后表面平整而可反光。
   en: Knife-applied paint leaves flat, glossy traces with hard edges.
 - zh: 19 世纪以后库尔贝、印象派与现代画家把刮刀纳入正式技法，常与厚涂结合。
@@ -37,7 +36,11 @@ sources:
   title_en: Anthea Callen, The Art of Impressionism, 2000
 today_ref: brushes
 en_source: google_translate_gtx_2027-01-01
-
+hero: cezanne-still-life-apples-1894
+hero_caption_zh: 保罗·塞尚《静物：苹果》，1893–94，油画，65.4 × 81.6 厘米，洛杉矶·盖蒂博物馆。
+hero_caption_en: Paul Cézanne, Still Life with Apples, 1893–94, Oil on canvas, 65.4 × 81.6 cm, J. Paul Getty Museum, Los Angeles.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

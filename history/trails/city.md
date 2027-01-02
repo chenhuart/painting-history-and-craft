@@ -8,6 +8,9 @@ title_en: The city
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 爱德华·马奈《女神游乐厅的吧台》，1882，油画（布面），96 × 130 cm，伦敦·考陶尔德美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

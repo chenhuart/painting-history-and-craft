@@ -14,10 +14,8 @@ years_zh: 1945–2026
 years_en: 1945–2026
 difficulty: 入门
 hero: bone-weymouth-victory-day-1946
-hero_caption_zh: 缪尔黑德·博恩《威茅斯湾，胜利日庆典》，1946，水彩、石墨、钢笔与墨水，尺寸依馆藏著录，克利夫兰艺术博物馆。海滩上挤满了人，海面上散着船，旗杆上挂着旗帜；远处是码头与白色海岸。
-hero_caption_en: Muirhead Bone, Weymouth Bay, Victory Day, 1946, watercolour, graphite, pen and ink, dimensions per museum
-  record, Cleveland Museum of Art. The beach is packed with people, boats scatter across the water, flags hang from poles;
-  a pier and white cliffs lie beyond.
+hero_caption_zh: 缪尔黑德·博恩《威茅斯湾，胜利日庆典》，1946，水彩、石墨、钢笔与墨水，尺寸依馆藏著录，克利夫兰艺术博物馆。
+hero_caption_en: Muirhead Bone, Weymouth Bay, Victory Day Celebrations, 1946, watercolor, graphite, pen and ink, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0
 hero_credit_en: Cleveland Museum of Art · CC0
 image_pack: curation/image-packs/paint/18-postwar-contemporary.json

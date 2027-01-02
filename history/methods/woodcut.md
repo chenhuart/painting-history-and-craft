@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 7—8 世纪中国；15 世纪欧洲
 dek_zh: 木版画在木板上刻出凸起的图像，滚墨后压印到纸上，是最古老的版画类型，线条粗犷、刀味明显，常用于书籍插图、宗教图像与艺术版画。
-dek_en: Woodcut cuts a relief image into a wooden block, inks the raised surface and prints it on paper; the oldest printmaking
-  method, it carries bold lines and knife marks into books, devotional images and fine art.
+dek_en: Woodcut cuts a relief image into a wooden block, inks the raised surface and prints it on paper; the oldest printmaking method, it carries bold lines and knife marks into books, devotional images and fine art.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 中国唐代已用木版印佛经与佛像，868 年《金刚经》扉页是现存最早纪年木刻版画之一；欧洲 15 世纪初中期木刻广泛用于书籍与单页圣像。
-  en: Tang China printed Buddhist texts and images; the 868 Diamond Sutra frontispiece is among the earliest dated woodcuts.
-    Europe used woodcut for books and single-leaf saints from the early fifteenth century.
+  en: Tang China printed Buddhist texts and images; the 868 Diamond Sutra frontispiece is among the earliest dated woodcuts. Europe used woodcut for books and single-leaf saints from the early fifteenth century.
 - zh: 凸版原理决定刻掉的部分不印，留下的凸起吃墨；木纹、刀口与套色决定画面风格，丢勒、 Holbein 等把木刻推向精细。
-  en: In relief printing carved-away areas stay white while raised wood takes ink; grain and knife marks shape style, and
-    Dürer and Holbein brought it to refinement.
+  en: In relief printing carved-away areas stay white while raised wood takes ink; grain and knife marks shape style, and Dürer and Holbein brought it to refinement.
 - zh: 19 世纪木口木刻（end-grain）使线条更细，现代艺术家用表现主义刀法；当代木刻结合亚麻油毡与套色，仍是重要创作手段。
-  en: Nineteenth-century end-grain engraving allowed finer detail, expressionists exploited rough cuts, and modern woodcut
-    and linocut remain vital.
+  en: Nineteenth-century end-grain engraving allowed finer detail, expressionists exploited rough cuts, and modern woodcut and linocut remain vital.
 related:
 - type: tools
   id: burin
@@ -48,6 +44,11 @@ sources:
 - title_zh: Bamber Gascoigne, How to Identify Prints, 1986
   title_en: Bamber Gascoigne, How to Identify Prints, 1986
 today_ref: woodblock
+hero: cle-2020-228-1504
+hero_caption_zh: Hans Burgkmair the Elder《圣维罗妮卡木刻匣》，1500s，木刻，克利夫兰艺术博物馆。
+hero_caption_en: Hans Burgkmair the Elder, Coffret with Woodcut of Saint Veronica's Vernicle, 1500s, Wood, leather, iron, textile, woodcut with stenciled coloring, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

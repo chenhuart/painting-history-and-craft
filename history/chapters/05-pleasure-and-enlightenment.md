@@ -13,8 +13,8 @@ years_zh: 1717–1784
 years_en: 1717–1784
 difficulty: 入门
 hero: watteau-pilgrimage-cythera-1717
-hero_caption_zh: 华托《舟发西苔岛》，1717，布面油画，129.5 × 194 厘米，巴黎·卢浮宫。
-hero_caption_en: Watteau, Pilgrimage to Cythera, 1717, oil on canvas, 129.5 × 194 cm, Musée du Louvre, Paris.
+hero_caption_zh: 让-安托万·华托《舟发西苔岛》，1717，油画，129.5 × 194 cm，巴黎·卢浮宫。
+hero_caption_en: Jean-Antoine Watteau, Pilgrimage to Cythera, 1717, oil painting, 129.5 × 194 cm, Musée du Louvre, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/05-pleasure-and-enlightenment.json

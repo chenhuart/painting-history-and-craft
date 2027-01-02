@@ -12,24 +12,20 @@ first_attested: 青金石、朱砂、靛蓝、象牙与贝壳等材料的长距�
 peak: 14–17 世纪威尼斯—黎凡特—埃及线路与跨撒哈拉商路并盛；16 世纪以后跨大西洋贸易把美洲胭脂虫红带入欧亚市场。
 decline_or_change: 工业合成、苏伊士运河与全球航运降低了长距离专线贸易的垄断性；但特种矿料与天然色淀仍有区域性流通。
 dek_zh: 一种颜色的价格与意义，常常由它走过的商路决定；颜料史因此也是早期全球化的剖面。
-dek_en: A colour's price and meaning were often set by the road it travelled; pigment history is therefore a cross-section
-  of early globalisation.
+dek_en: A colour's price and meaning were often set by the road it travelled; pigment history is therefore a cross-section of early globalisation.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 青金石的主要历史产地为阿富汗巴达赫尚，经波斯、中亚或海路进入欧洲与南亚。
-  en: Lapis lazuli came chiefly from Badakhshan in present-day Afghanistan and reached Europe and South Asia through Persia,
-    Central Asia and sea routes.
+  en: Lapis lazuli came chiefly from Badakhshan in present-day Afghanistan and reached Europe and South Asia through Persia, Central Asia and sea routes.
 - zh: 朱砂在东西方均有重要矿源，中国南方与伊比利亚阿尔马登是长期流通中心。
   en: Cinnabar had major sources in both East and West; southern China and Almadén in Iberia were long-distance centres.
 - zh: 新西班牙出产的胭脂虫红在 16 世纪成为跨大西洋的大宗染料，支撑了欧洲红色服饰与绘画。
-  en: Cochineal from New Spain became a transatlantic staple in the sixteenth century, sustaining red textiles and painting
-    in Europe.
+  en: Cochineal from New Spain became a transatlantic staple in the sixteenth century, sustaining red textiles and painting in Europe.
 - zh: 颜料商行与药剂师、布料商、矿产商长期交叉，合同和账簿是研究商路的重要文献。
-  en: Colourmen overlapped with apothecaries, cloth merchants and mine operators; contracts and account books are key evidence
-    for these routes.
+  en: Colourmen overlapped with apothecaries, cloth merchants and mine operators; contracts and account books are key evidence for these routes.
 related:
 - type: pigments
   id: pigment-history-overview
@@ -45,10 +41,14 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 - title_zh: Jenny Balfour-Paul, Indigo, British Museum Press, 1998
   title_en: Jenny Balfour-Paul, Indigo, British Museum Press, 1998
-- title_zh: 'R. A. Donkin, Spanish Red: An Ethnogeographical Study of Cochineal and the Opuntia Cactus, Transactions of the
-    American Philosophical Society, 1977'
+- title_zh: 'R. A. Donkin, Spanish Red: An Ethnogeographical Study of Cochineal and the Opuntia Cactus, Transactions of the American Philosophical Society, 1977'
   title_en: 'R. A. Donkin, Spanish Red: An Ethnogeographical Study of Cochineal and the Opuntia Cactus, 1977'
 today_ref: pigment
+hero: aic-the-white-tablecloth-1731
+hero_caption_zh: Jean Siméon Chardin《The White Tablecloth》，c. 1731–32，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Jean Siméon Chardin (French, 1699–1779), The White Tablecloth, c. 1731–32, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Jean Siméon Chardin；馆藏号 1944.699
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Jean Siméon Chardin (French, 1699–1779); accession 1944.699'
 ---
 
 ## 中文

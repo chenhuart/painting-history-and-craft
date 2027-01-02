@@ -11,16 +11,14 @@ aliases:
 object_type: 天然基底
 period: 旧石器时代晚期至今
 dek_zh: 不规则的石灰岩、砂岩或花岗岩壁，被赭石、炭黑与手印占据数万年——绘画一开始就长在地貌上。
-dek_en: 'Irregular limestone, sandstone or granite walls bearing ochre, charcoal and hand stencils for tens of millennia:
-  painting began as part of landscape.'
+dek_en: 'Irregular limestone, sandstone or granite walls bearing ochre, charcoal and hand stencils for tens of millennia: painting began as part of landscape.'
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 旧石器晚期岩画多在石灰岩洞穴内的干燥壁面；矿物颜料层与岩面碳酸盐结壳可形成长期保存。
-  en: Upper Palaeolithic cave paintings survive on dry limestone walls where mineral layers and calcite crusts stabilised
-    them.
+  en: Upper Palaeolithic cave paintings survive on dry limestone walls where mineral layers and calcite crusts stabilised them.
 - zh: 岩面起伏、渗水与光照决定构图，许多形象随石壁轮廓“借形”。
   en: Ridges, seepage and light shaped compositions; images often follow natural rock contours.
 - zh: 开放岩壁风化快，洞内稳定微气候与石灰华覆盖是图像得以留存的关键。
@@ -39,7 +37,11 @@ sources:
   title_en: Paul G. Bahn, The Cambridge Illustrated History of Prehistoric Art, 1998
 today_ref: canvas
 en_source: google_translate_gtx_2027-01-01
-
+hero: lascaux-cave-painting-17000bce
+hero_caption_zh: 旧石器时代无名画师（摄影：JoJan）《拉斯科洞窟壁画》，约前 17000，岩壁矿物颜料，洞窟岩壁（原址尺度），法国·拉斯科洞窟。
+hero_caption_en: 'Anonymous Upper Palaeolithic painters (photo: JoJan), Lascaux Cave Paintings, c. 17000 BCE, Mineral pigments on cave rock, Cave wall (in situ scale), Lascaux Cave, Dordogne, France.'
+hero_credit: JoJan，CC BY 4.0；维基共享资源
+hero_credit_en: JoJan, CC BY 4.0; Wikimedia Commons
 ---
 
 ## 中文

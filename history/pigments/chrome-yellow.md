@@ -13,8 +13,7 @@ first_attested: 1797 年法国化学家沃克兰发现铬；1809 年前后铬黄
 peak: 19 世纪管装颜料与工业涂料；印象派、后印象派与商业招牌、校车黄等广泛使用。
 decline_or_change: 因六价铬毒性，20 世纪后期欧美限制其在消费品与教学中使用；镉黄、偶氮黄与有机黄逐步替代，但道路标线等领域有专门规定。
 dek_zh: 铬黄让 19 世纪第一次拥有廉价、刺眼、可批量供应的亮黄，也带来六价铬的长期毒害。
-dek_en: Chrome yellow gave the nineteenth century its first cheap, brilliant, mass-produced yellow—and brought the long toxic
-  legacy of hexavalent chromium.
+dek_en: Chrome yellow gave the nineteenth century its first cheap, brilliant, mass-produced yellow—and brought the long toxic legacy of hexavalent chromium.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -42,7 +41,10 @@ sources:
   title_en: Anthea Callen, The Art of Impressionism, 2000
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: van-gogh-sunflowers-1888
+hero_caption_zh: 文森特·梵高《向日葵》，1888，油画（布面），92.1 × 73 cm，伦敦·国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

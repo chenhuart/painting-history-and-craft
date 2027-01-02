@@ -8,6 +8,9 @@ title_en: Body
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: The National Gallery, London, subject and technique guides
+hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与油彩（纸板），91 × 73.5 cm，奥斯陆·挪威国家美术馆。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

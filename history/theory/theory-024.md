@@ -8,16 +8,14 @@ aliases:
 object_type: 画论
 period: '1972'
 dek_zh: “看先于语言”；“男人行动，女人被看”——1972 年，伯格用四集电视与一本小书，把“怎样看”还给了观众。
-dek_en: '''Seeing comes before words''; ''men act and women appear''. In 1972 Berger''s four television programmes
-  and a small book handed ''how to look'' back to the viewer.'
+dek_en: '''Seeing comes before words''; ''men act and women appear''. In 1972 Berger''s four television programmes and a small book handed ''how to look'' back to the viewer.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 约翰·伯格（1926—2017），英国艺术批评家、作家；1972 年 BBC 电视系列与企鹅版《观看之道》先后问世。
-  en: John Berger (1926–2017), British critic and writer; the BBC series and the Penguin book Ways of Seeing both
-    appeared in 1972.
+  en: John Berger (1926–2017), British critic and writer; the BBC series and the Penguin book Ways of Seeing both appeared in 1972.
 - zh: 全书五篇文字加三篇图片随笔，开篇即“看先于语言”。
   en: Five written chapters and three picture essays, opening 'Seeing comes before words'.
 - zh: “男人行动，女人呈现”（Men act and women appear）出自论裸像一章；区分了“被看”与“看”。
@@ -41,6 +39,11 @@ sources:
 - title_zh: John Berger, Permanent Red, 1960
   title_en: John Berger, Permanent Red, 1960
 en_source: editorial_round54_2027-01-02
+hero: curated-eur-1863-edouard-manet-olympia-google-art-dfb297
+hero_caption_zh: Édouard Manet《Olympia》，1863，油画。
+hero_caption_en: Édouard Manet, Edouard Manet - Olympia - Google Art Project, 1863, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Édouard Manet；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Édouard Manet; file page checked 2026-12-29'
 ---
 
 ## 中文

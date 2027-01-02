@@ -11,22 +11,18 @@ aliases:
 object_type: 绘画技法
 period: 古代—至今
 dek_zh: 蜡画把颜料混入加热的蜂蜡，趁热涂抹并用加热工具把色层熔合封住，表面坚韧、防水、带蜡质光泽，是古代肖像与当代综合媒介的技法。
-dek_en: Encaustic mixes pigment into heated beeswax, applies it hot and fuses the layers with heat, yielding a tough, water-resistant
-  and softly lustrous surface used from ancient portraits to contemporary media.
+dek_en: Encaustic mixes pigment into heated beeswax, applies it hot and fuses the layers with heat, yielding a tough, water-resistant and softly lustrous surface used from ancient portraits to contemporary media.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 最著名的遗存是埃及法尤姆木乃伊肖像，1—3 世纪以热蜡与蛋彩在木板上绘制，至今色彩鲜明。
-  en: The best-known survivors are the Fayum mummy portraits of the first to third centuries, painted in hot wax and tempera
-    on wood and still vivid.
+  en: The best-known survivors are the Fayum mummy portraits of the first to third centuries, painted in hot wax and tempera on wood and still vivid.
 - zh: 材料主要是蜂蜡、达玛树脂或松香与颜料，凭热熔合，不依赖溶剂干燥，因此冷却即定型、可反复加热修改。
-  en: The mix is beeswax with dammar or pitch and pigment, fused by heat rather than drying solvents, setting on cooling and
-    reworkable by reheating.
+  en: The mix is beeswax with dammar or pitch and pigment, fused by heat rather than drying solvents, setting on cooling and reworkable by reheating.
 - zh: 蜡膜怕高温、强光与机械刮擦，保存时要避免暴晒，现代修复用加热或溶剂谨慎处理表面。
-  en: Wax films dislike high heat, strong light and abrasion; storage avoids direct sun and treatment works cautiously with
-    heat or solvents.
+  en: Wax films dislike high heat, strong light and abrasion; storage avoids direct sun and treatment works cautiously with heat or solvents.
 related:
 - type: media
   id: beeswax
@@ -48,6 +44,11 @@ sources:
 - title_zh: 'J. Paul Getty Museum, Ancient Faces: Mummy Portraits from Roman Egypt, 1997'
   title_en: 'J. Paul Getty Museum, Ancient Faces: Mummy Portraits from Roman Egypt, 1997'
 today_ref: pigment
+hero: fayum-mummy-portrait-young-woman-170ce
+hero_caption_zh: 罗马埃及时期无名画师《法尤姆木乃伊肖像：年轻女子》，约 170—200，木板蜡彩，木板肖像，洛杉矶·盖蒂博物馆。
+hero_caption_en: Anonymous Roman-Egyptian painter, Mummy Portrait of a Young Woman (Fayum), c. 170–200, Encaustic on wood, Portrait panel, J. Paul Getty Museum, Los Angeles.
+hero_credit: J. Paul Getty Museum，Public domain；维基共享资源
+hero_credit_en: J. Paul Getty Museum, Public domain; Wikimedia Commons
 ---
 
 ## 中文

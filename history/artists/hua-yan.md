@@ -17,6 +17,10 @@ title_en: Hua Yan
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 華喦《仿古诗意册页·三株大树，溪边坐一老者》，1745，纸本设色，克利夫兰艺术博物馆。
+hero_caption_en: 'Hua Yan, Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on the Bank, 1745, album leaf, ink and light color on paper, Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -13,9 +13,8 @@ years_zh: 约1525–1569
 years_en: c. 1525–1569
 difficulty: 进阶
 hero: bruegel-tower-of-babel-1563
-hero_caption_zh: 老彼得·勃鲁盖尔《巴别塔》，1563，木板油画，114 × 155 厘米，维也纳·艺术史博物馆。塔从岩石上长出来，一圈一圈往上，顶还没封；港口里停着船，工地上到处是人。
-hero_caption_en: Pieter Bruegel the Elder, The Tower of Babel, 1563, oil on panel, 114 × 155 cm, Kunsthistorisches Museum,
-  Vienna. The tower rises from a rock in rings, its top still open; ships fill the harbour and workers cover the site.
+hero_caption_zh: 老彼得·勃鲁盖尔《巴别塔》，1563，油画，114 × 155 cm，维也纳·艺术史博物馆。
+hero_caption_en: Pieter Bruegel the Elder, The Tower of Babel, 1563, oil painting, 114 × 155 cm, Kunsthistorisches Museum, Vienna.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/bruegel.json

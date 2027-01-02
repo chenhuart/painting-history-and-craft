@@ -14,6 +14,10 @@ title_en: Max Beckmann
 sources:
 - title: The Dictionary of Art, ed. Jane Turner, 1996
 - title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+hero_caption_zh: 马克斯·贝克曼《珀耳修斯的最后一役》，1949，布面油画，89.4 × 142 cm，克利夫兰艺术博物馆。
+hero_caption_en: Max Beckmann, Perseus's Last Duty, 1949, oil on canvas, 89.4 × 142 cm, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 ---
 
 ## 中文

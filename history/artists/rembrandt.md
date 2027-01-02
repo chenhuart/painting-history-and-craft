@@ -13,10 +13,8 @@ years_zh: 1606–1669
 years_en: 1606–1669
 difficulty: 进阶
 hero: rembrandt-night-watch-1642
-hero_caption_zh: 伦勃朗《夜巡》，1642，布面油画，379.5 × 453.5 厘米，阿姆斯特丹·国立博物馆。民兵队从门洞里走出来，上尉和中尉走在最前；有人举枪，有人敲鼓，小女孩腰间挂着一只鸡，光落在她身上。
-hero_caption_en: Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam. The militia steps
-  out of a doorway, captain and lieutenant in front; a musket is raised, a drum is struck, and a girl with a chicken at her
-  belt catches the light.
+hero_caption_zh: 伦勃朗《夜巡》，1642，油画，379.5 × 453.5 cm，阿姆斯特丹·国立博物馆。
+hero_caption_en: Rembrandt, The Night Watch, 1642, oil painting, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/rembrandt.json

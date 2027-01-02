@@ -13,10 +13,8 @@ years_zh: 1872–1897
 years_en: 1872–1897
 difficulty: 入门
 hero: monet-impression-sunrise-1872
-hero_caption_zh: 莫奈《印象·日出》，1872，布面油画，巴黎·马蒙丹莫奈美术馆。勒阿弗尔港的早晨：橙红的太阳偏在右上方，青灰的水面，雾里的吊车、桅杆和一条冒烟的船；前景一条小船，两个人。
-hero_caption_en: 'Monet, Impression, Sunrise, 1872, oil on canvas, Musée Marmottan Monet, Paris. Morning at Le Havre: an orange-red
-  sun at the upper right, blue-grey water, cranes, masts and a smoking steamer in the mist; a small boat with two figures
-  in the foreground.'
+hero_caption_zh: 克劳德·莫奈《印象·日出》，1872，油画（布面），48 × 63 cm，巴黎·马蒙丹莫奈美术馆。
+hero_caption_en: Claude Monet, Impression, Sunrise, 1872, oil on canvas, 48 × 63 cm, Musée Marmottan Monet, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/08-light-and-instant.json

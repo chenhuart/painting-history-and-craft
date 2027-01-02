@@ -41,7 +41,11 @@ sources:
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: cma-green-peaks-under-clear-sky-after-huang-go-1704
+hero_caption_zh: 'Wang Yuanqi《Green Peaks under Clear Sky: After Huang Gongwang》，1703–8，水墨设色，Overall: 37.5 × 267 cm (14 3/4 × 105 1/8 in.)，美国·克利夫兰艺术博物馆。'
+hero_caption_en: 'Wang Yuanqi (Chinese, 1642–1715), Green Peaks under Clear Sky: After Huang Gongwang, 1703–8, Handscroll; ink and light color on paper, Overall: 37.5 × 267 cm (14 3/4 × 105 1/8 in.), Cleveland Museum of Art, USA.'
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Wang Yuanqi；馆藏号 1972.153
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Wang Yuanqi (Chinese, 1642–1715); accession 1972.153'
 ---
 
 ## 中文

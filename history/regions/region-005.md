@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-wana-1498-frontispiece-folio-1v-2r-ottoman-572d2c
+hero_caption_zh: 佚名奥斯曼宫廷画师《〈霍斯劳与希琳〉卷首插画（folio 1v–2r）：奥斯曼宫廷场景》，1498–99，纽约·大都会艺术博物馆。
+hero_caption_en: 1498–99 CE artist, Frontispiece (folio 1v-2r). Ottoman court scene. Khusrau and Shirin, 1498–99 CE (MET 69.27), 1498, Miniature painting.
+hero_credit: 维基共享资源，Public domain；原作：1498–99 CE artist；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: 1498–99 CE artist; file page checked 2026-12-29'
 ---
 
 ## 中文

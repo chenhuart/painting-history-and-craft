@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: today-05-15-img1
+hero: aic-peasants-bringing-home-a-calf-born-in-the-1864
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: Jean François Millet《Peasants Bringing Home a Calf Born in the Fields》，1864，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Jean-François Millet (French, 1814–1875), Peasants Bringing Home a Calf Born in the Fields, 1864, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Jean François Millet；馆藏号 1894.1063
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Jean-François Millet (French, 1814–1875); accession 1894.1063'
 ---
 
 ## 中文

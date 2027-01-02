@@ -39,7 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
-
+hero: turner-slave-ship-1840
+hero_caption_zh: 约瑟夫·马洛德·威廉·透纳《奴隶船》，1840，油画，90.8 × 122.6 厘米，波士顿美术馆。
+hero_caption_en: J. M. W. Turner, Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On), 1840, Oil on canvas, 90.8 × 122.6 cm, Museum of Fine Arts, Boston.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

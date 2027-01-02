@@ -27,6 +27,10 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 stage: Stage 7
+hero_caption_zh: 汉代无名工匠（摄影：Gary Todd）《汉画像砖（河南博物院藏）》，汉代（约 1—2 世纪），陶砖模印/彩绘，陶砖（馆藏），中国·河南博物院。
+hero_caption_en: 'Anonymous Han dynasty craftsmen (photo: Gary Todd), Han Tomb Brick in the Henan Museum, Han dynasty, c. 1st–2nd century, Moulded and painted pottery brick, Pottery brick (museum collection), Henan Museum, Zhengzhou, China.'
+hero_credit: Gary Todd 摄影，CC0；原作：汉代无名工匠；维基共享资源
+hero_credit_en: 'Photo: Gary Todd, CC0; original: anonymous Han craftsmen; Wikimedia Commons'
 ---
 
 ## 中文

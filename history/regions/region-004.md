@@ -39,6 +39,11 @@ sources:
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
+hero: cle-1944-490-1475
+hero_caption_zh: Bihzad《皇家营地外景与波斯书法（双页左幅）》，1470s，纸本设色，克利夫兰艺术博物馆。
+hero_caption_en: 'Bihzad, Left side of a double-page album folio: Outside a Royal Encampment (recto) and Calligraphy, Persian Verses (verso), 1470s, opaque watercolor, ink, and gold on paper, Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

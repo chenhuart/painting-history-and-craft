@@ -11,8 +11,7 @@ aliases:
 object_type: 笔
 period: 中世纪晚期—16 世纪盛期，近现代复兴
 dek_zh: 金属尖笔不蘸墨，而靠金属尖在涂有骨粉或白垩的底面上磨出细线；银线会随氧化慢慢变暗。
-dek_en: A metalpoint stylus carries no ink; it leaves a fine line by touching a ground of bone ash or chalk, and silver lines
-  darken as they oxidise.
+dek_en: A metalpoint stylus carries no ink; it leaves a fine line by touching a ground of bone ash or chalk, and silver lines darken as they oxidise.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -38,7 +37,11 @@ sources:
   title_en: National Gallery of Art, metalpoint drawing technique
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: cle-1996-210-1742
+hero_caption_zh: Pietro Longhi《服饰、衣袖与手部习作》，1740s，绘画，克利夫兰艺术博物馆。
+hero_caption_en: Pietro Longhi, Studies of a Costume, Sleeve, and Hand, 1740s, black chalk (costume) and red chalk (sleeve and hand), Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

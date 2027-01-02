@@ -10,8 +10,7 @@ aliases:
 object_type: 动物材质基底
 period: 古代—19 世纪微型肖像盛期
 dek_zh: 象牙的细密牙质经锯切、打磨后洁白细腻、微透光，17–19 世纪欧洲微型肖像画家以薄涂与点彩在象牙片上建出皮肤光彩。
-dek_en: Sawn and polished ivory is fine, pale and slightly translucent; seventeenth- to nineteenth-century miniaturists built
-  luminous flesh with stipple and thin washes on ivory.
+dek_en: Sawn and polished ivory is fine, pale and slightly translucent; seventeenth- to nineteenth-century miniaturists built luminous flesh with stipple and thin washes on ivory.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -37,7 +36,11 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: surface
 en_source: google_translate_gtx_2027-01-01
-
+hero: curated-sas-1900-portrait-of-mumtaz-mahal-on-ivor-1ea36c
+hero_caption_zh: 佚名《Portrait of Mumtaz Mahal on Ivory》，1900，细密画。
+hero_caption_en: Unknown author Unknown author, Portrait of Mumtaz Mahal on Ivory, 1900, Miniature painting.
+hero_credit: 维基共享资源，Public domain；原作：Unknown author Unknown author；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Unknown author Unknown author; file page checked 2026-12-29'
 ---
 
 ## 中文

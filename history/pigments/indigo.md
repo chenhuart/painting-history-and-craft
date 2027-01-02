@@ -13,19 +13,16 @@ first_attested: 印度、中国、埃及与美索不达米亚均有古老使用�
 peak: 17–18 世纪欧洲对印度靛蓝的需求激增；加勒比、美洲与西非种植园在殖民时期大量生产；19 世纪末合成靛蓝工业化。
 decline_or_change: 1897 年德国巴斯夫等实现合成靛蓝工业规模生产，天然蓝草种植急剧衰落；现代艺术颜料多用合成靛蓝或替代蓝。
 dek_zh: 靛蓝来自植物叶，却必须经过氧化才显色；它既是东方染织的根，也是近代殖民贸易与合成化学的舞台。
-dek_en: Indigo comes from leaves but colours only after oxidation; it is both an Asian textile root and a stage for colonial
-  trade and synthetic chemistry.
+dek_en: Indigo comes from leaves but colours only after oxidation; it is both an Asian textile root and a stage for colonial trade and synthetic chemistry.
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 靛蓝不溶于水，传统染色需在碱性还原液中变成可溶隐色体，晾晒氧化后固着。
-  en: Indigo is insoluble; traditional dyeing reduces it to a soluble leuco form, which oxidizes back to blue on exposure
-    to air.
+  en: Indigo is insoluble; traditional dyeing reduces it to a soluble leuco form, which oxidizes back to blue on exposure to air.
 - zh: 印度靛蓝在 16–18 世纪大量输入欧洲，19 世纪与殖民地种植园经济紧密相连。
-  en: Indian indigo entered Europe in large quantities and became tied to colonial plantation economies in the nineteenth
-    century.
+  en: Indian indigo entered Europe in large quantities and became tied to colonial plantation economies in the nineteenth century.
 - zh: 在中国，蓝草制靛历史悠久，花青即与靛蓝体系相关。
   en: In China, indigo-bearing plants were cultivated since antiquity; huachine belongs to the same broad indigo family.
 - zh: 合成靛蓝于 1897 年由巴斯夫实现工业化，改变了全球染料市场。
@@ -44,7 +41,10 @@ sources:
   title_en: Anthony S. Travis, The Rainbow Makers, 1993
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
-
+hero: hokusai-great-wave-1831
+hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约1831，木版画，25.7 × 37.9 cm，多馆藏（版画多版）。
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

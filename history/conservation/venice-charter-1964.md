@@ -45,6 +45,11 @@ sources:
 - title_zh: ICOMOS, International Charters for Conservation and Restoration, 2004
   title_en: ICOMOS, International Charters for Conservation and Restoration, 2004
 today_ref: material-001
+hero: curated-wana-1350-crucifixion-by-paolo-veneziano-b-ae6187
+hero_caption_zh: Paolo Veneziano (att.) or his workshop《Crucifixion》，1350，圣像。
+hero_caption_en: Paolo Veneziano (att.) or his workshop, Crucifixion by Paolo Veneziano (Byzantine museum), 1350, Icon painting.
+hero_credit: 维基共享资源，Public domain；原作：Paolo Veneziano (att.) or his workshop；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Paolo Veneziano (att.) or his workshop; file page checked 2026-12-29'
 ---
 
 ## 中文

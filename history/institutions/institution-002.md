@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: giotto-lamentation-1305ce
+hero_caption_zh: 乔托·迪·邦多内《乔托〈哀悼基督〉》，约 1304—1306 年，湿壁画，礼拜堂壁面（原址尺度），意大利·帕多瓦斯克洛维尼礼拜堂。
+hero_caption_en: Giotto di Bondone, Giotto, Lamentation of Christ, Fresco, Chapel wall (in situ), Scrovegni Chapel, Padua, Italy.
+hero_credit: 原作：乔托·迪·邦多内；维基共享资源（CC BY-SA 3.0）
+hero_credit_en: 'Original: Giotto di Bondone; Wikimedia Commons (CC BY-SA 3.0)'
 ---
 
 ## 中文

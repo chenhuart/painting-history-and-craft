@@ -49,6 +49,11 @@ sources:
 - title_zh: Koen Janssens et al., 'Macro-XRF Scanning of Paintings', Analytical Chemistry, 2010s
   title_en: Koen Janssens et al., 'Macro-XRF Scanning of Paintings', Analytical Chemistry, 2010s
 today_ref: pigment
+hero: van-gogh-sunflowers-1888
+hero_caption_zh: 文森特·梵高《向日葵》，1888，油画（布面），92.1 × 73 cm，伦敦·国家美术馆。
+hero_caption_en: Vincent van Gogh, Sunflowers, 1888, oil on canvas, 92.1 × 73 cm, National Gallery, London.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

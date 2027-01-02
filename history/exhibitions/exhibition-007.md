@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: kirchner-street-berlin-1913
+hero_caption_zh: 恩斯特·路德维希·基尔希纳《柏林街景》，1913，油画（布面），121.3 × 91.1 cm，纽约·现代艺术博物馆。
+hero_caption_en: Ernst Ludwig Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

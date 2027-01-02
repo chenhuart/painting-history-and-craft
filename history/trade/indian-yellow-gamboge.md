@@ -49,6 +49,11 @@ sources:
 - title_zh: Sally Woodcock, Contemporary History of Artistic Pigments, 1993
   title_en: Sally Woodcock, Contemporary History of Artistic Pigments, 1993
 today_ref: material-001
+hero: cma-portrait-of-the-aged-akbar-1635
+hero_caption_zh: Govardhan《Portrait of the Aged Akbar》，c. 1640–50，蛋彩画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Govardhan (Indian, active c.1596–1645), Portrait of the Aged Akbar, c. 1640–50, Gum tempera and gold on paper, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Govardhan；馆藏号 1971.78
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Govardhan (Indian, active c.1596–1645); accession 1971.78'
 ---
 
 ## 中文

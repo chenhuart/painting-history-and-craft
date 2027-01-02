@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: vermeer-girl-pearl-earring-1665
+hero_caption_zh: 约翰内斯·维米尔《戴珍珠耳环的少女》，约1665，油画，44.5 × 39 cm，海牙·莫瑞泰斯皇家美术馆。
+hero_caption_en: Johannes Vermeer, Girl with a Pearl Earring, c. 1665, oil painting, 44.5 × 39 cm, Mauritshuis, The Hague.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

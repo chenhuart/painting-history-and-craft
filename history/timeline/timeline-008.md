@@ -38,6 +38,11 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: goya-third-of-may-1814
+hero_caption_zh: 弗朗西斯科·戈雅《1808年5月3日》，1814，油画（布面），268 × 347 cm，马德里·普拉多博物馆。
+hero_caption_en: Francisco Goya, The Third of May 1808, 1814, oil on canvas, 268 × 347 cm, Museo del Prado, Madrid.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

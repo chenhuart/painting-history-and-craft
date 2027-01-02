@@ -36,6 +36,11 @@ sources:
 - title_zh: Mayer, Ralph, The Artist's Handbook of Materials and Techniques, 1991
   title_en: Ralph Mayer, The Artist's Handbook of Materials and Techniques, 1991
 today_ref: poppy-oil
+hero: monet-impression-sunrise-1872
+hero_caption_zh: 克劳德·莫奈《印象·日出》，1872，油画（布面），48 × 63 cm，巴黎·马蒙丹莫奈美术馆。
+hero_caption_en: Claude Monet, Impression, Sunrise, 1872, oil on canvas, 48 × 63 cm, Musée Marmottan Monet, Paris.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

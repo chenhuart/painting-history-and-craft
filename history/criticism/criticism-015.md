@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: kandinsky-composition-viii-1923
+hero_caption_zh: 瓦西里·康定斯基《构成第八号》，1923 年 7 月，油画，140.3 × 200.7 厘米，纽约·古根海姆博物馆。
+hero_caption_en: Vasily Kandinsky, Composition 8, Oil on canvas, 140.3 × 200.7 cm, Solomon R. Guggenheim Museum, New York.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

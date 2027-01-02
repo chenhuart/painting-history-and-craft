@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: hunting-with-falcons-in-a-landscape-verso-calligraphy-of-chagh-1553
+hero_caption_zh: Abd al-Samad《风景中的猎鹰狩猎；背面：苏丹·穆罕默德·努尔（波斯，约》，c. 1558–60; borders added probably 1700s，蛋彩，克利夫兰艺术博物馆。
+hero_caption_en: 'Abd al-Samad, Hunting with falcons in a landscape; verso: Calligraphy of Chaghatai Turkish poems in praise of wine, Sultan Muhammad Nur (Persian, c. 1472–1536) and Mirza Muhammad (probably Persi, c. 1558–60; borders added probably 1700s, Gum tempera, ink, and gold on paper, Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

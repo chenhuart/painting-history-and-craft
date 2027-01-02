@@ -48,6 +48,11 @@ sources:
 - title_zh: Josef Albers, Interaction of Color, 1963
   title_en: Josef Albers, Interaction of Color, 1963
 today_ref: color
+hero: curated-eur-1411-anatomical-man-5787d2
+hero_caption_zh: Limbourg brothers《Anatomical Man》，1411，手抄本。
+hero_caption_en: Limbourg brothers, Anatomical Man, 1411, Illuminated manuscript.
+hero_credit: 维基共享资源，Public domain；原作：Limbourg brothers；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Limbourg brothers; file page checked 2026-12-29'
 ---
 
 ## 中文

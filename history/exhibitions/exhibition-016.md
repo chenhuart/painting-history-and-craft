@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: aic-the-herring-net-1885
+hero_caption_zh: Winslow Homer《The Herring Net》，1885，布面油画，76.5 × 122.9 cm (30 1/8 × 48 3/8 in.)，美国·芝加哥艺术博物馆。
+hero_caption_en: Winslow Homer (American, 1836–1910), The Herring Net, 1885, Oil on canvas, 76.5 × 122.9 cm (30 1/8 × 48 3/8 in.), Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Winslow Homer；馆藏号 1937.1039
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Winslow Homer (American, 1836–1910); accession 1937.1039'
 ---
 
 ## 中文

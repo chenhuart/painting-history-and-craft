@@ -43,7 +43,7 @@ sources:
 today_ref: material-001
 en_source: google_translate_gtx_2027-01-01
 hero: curated-eur-1620-judith-slaying-holofernes-99cc17
-hero_caption_zh: 阿耳忒弥西亚·真蒂莱斯基《阿耳忒弥西亚·真蒂莱斯基《朱迪斯斩杀赫罗弗尼斯》》，约1620年，布面油画。
+hero_caption_zh: 阿耳忒弥西亚·真蒂莱斯基《朱迪斯斩杀赫罗弗尼斯》，约1620年，布面油画。
 hero_caption_en: Artemisia Gentileschi, Judith Slaying Holofernes, c. 1620, Oil on canvas.
 hero_credit: 维基共享资源，Public domain；原作：阿耳忒弥西亚·真蒂莱斯基；文件页核对 2026-12-29
 hero_credit_en: 'Wikimedia Commons, Public domain; maker: Artemisia Gentileschi; file page checked 2026-12-29'

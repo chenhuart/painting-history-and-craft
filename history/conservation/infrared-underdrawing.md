@@ -49,6 +49,11 @@ sources:
 - title_zh: Jill Dunkerton, Susan Foister, Dillian Gordon, Dürer to Veronese, 1999
   title_en: Jill Dunkerton, Susan Foister, Dillian Gordon, Dürer to Veronese, 1999
 today_ref: cartoon
+hero: bosch-garden-earthly-delights-1500
+hero_caption_zh: 希罗尼穆斯·博斯《人间乐园》，约1490–1510，油画，205.5 × 384.9 cm，马德里·普拉多博物馆。
+hero_caption_en: Hieronymus Bosch, The Garden of Earthly Delights, c. 1490–1510, oil painting, 205.5 × 384.9 cm, Museo del Prado, Madrid.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

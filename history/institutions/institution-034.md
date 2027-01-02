@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: whistler-charing-cross-bridge-1896
+hero_caption_zh: 詹姆斯·麦克尼尔·惠斯勒《查令十字铁路桥》，1896，石版画，尺寸依馆藏著录，克利夫兰艺术博物馆。
+hero_caption_en: James McNeill Whistler, Charing Cross Railway Bridge, 1896, lithograph, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+hero_credit_en: Cleveland Museum of Art · CC0 1.0
 ---
 
 ## 中文

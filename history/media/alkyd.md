@@ -36,6 +36,11 @@ sources:
 - title_zh: 'Tate, Modern materials: alkyd media in painting'
   title_en: 'Tate, modern materials: alkyd media in painting'
 today_ref: material-001
+hero: heijnsbroek-crosslings-3-2004
+hero_caption_zh: 丰斯·海恩斯布鲁克《Crosslings 3（交错 3）》，2004，纸本水粉，54.9 × 42.5 cm，艺术家自发布（非博物馆馆藏）。
+hero_caption_en: Fons Heijnsbroek, Crosslings 3, 2004, gouache on paper, 54.9 × 42.5 cm, Artist-published (not a museum collection).
+hero_credit: Wikimedia Commons / 艺术家自发布 · CC0 1.0
+hero_credit_en: Wikimedia Commons · CC0 1.0
 ---
 
 ## 中文

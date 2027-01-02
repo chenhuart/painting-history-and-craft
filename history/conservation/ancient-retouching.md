@@ -51,6 +51,11 @@ sources:
   title_en: Nicholas Price, M. Kirby Talley Jr., Alessandra Melucco Vaccaro (eds.), Historical and Philosophical Issues in
     the Conservation of Cultural Heritage, 1996
 today_ref: material-001
+hero: sinai-christ-pantocrator-550ce
+hero_caption_zh: 拜占庭无名画师《西奈山基督全能者圣像》，约 6 世纪（550—600），木板蜡彩，木板圣像（约 84 × 45.5 厘米），埃及·圣凯瑟琳修道院。
+hero_caption_en: Anonymous Byzantine painter, Christ Pantocrator of Saint Catherine's Monastery, Sinai, Encaustic on wood, Icon panel (c. 84 × 45.5 cm), Saint Catherine's Monastery, Sinai, Egypt.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

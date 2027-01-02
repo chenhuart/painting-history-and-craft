@@ -45,6 +45,11 @@ sources:
 - title_zh: Jo Kirby et al., Natural Colorants for Dyeing and Lake Pigments, 2014
   title_en: Jo Kirby et al., Natural Colorants for Dyeing and Lake Pigments, 2014
 today_ref: material-001
+hero: curated-xrg-2019-epopeya-del-pueblo-mexicano-a3c455
+hero_caption_zh: 迭戈·里维拉《墨西哥人民史诗》（Epopeya del pueblo mexicano），壁画。
+hero_caption_en: 'Painting: Diego Rivera Photo: Drkgk, Epopeya del pueblo mexicano, 2019, Oil painting.'
+hero_credit: '维基共享资源，CC0；原作：Painting: Diego Rivera Photo: Drkgk；文件页核对 2026-12-29'
+hero_credit_en: 'Wikimedia Commons, CC0; maker: Painting: Diego Rivera Photo: Drkgk; file page checked 2026-12-29'
 ---
 
 ## 中文

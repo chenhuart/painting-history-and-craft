@@ -38,6 +38,11 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: sinai-christ-pantocrator-550ce
+hero_caption_zh: 拜占庭无名画师《西奈山基督全能者圣像》，约 6 世纪（550—600），木板蜡彩，木板圣像（约 84 × 45.5 厘米），埃及·圣凯瑟琳修道院。
+hero_caption_en: Anonymous Byzantine painter, Christ Pantocrator of Saint Catherine's Monastery, Sinai, Encaustic on wood, Icon panel (c. 84 × 45.5 cm), Saint Catherine's Monastery, Sinai, Egypt.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

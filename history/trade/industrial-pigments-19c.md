@@ -48,6 +48,11 @@ sources:
 - title_zh: Nicholas Eastaugh et al., Pigment Compendium, 2008
   title_en: Nicholas Eastaugh et al., Pigment Compendium, 2008
 today_ref: pigment
+hero: monet-rouen-cathedral-1894
+hero_caption_zh: 克劳德·莫奈《鲁昂大教堂，西立面，阳光》，1894，油画，100.1 × 65.8 厘米，华盛顿·美国国家美术馆。
+hero_caption_en: Claude Monet, Rouen Cathedral, West Façade, Sunlight, 1894, Oil on canvas, 100.1 × 65.8 cm, National Gallery of Art, Washington.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

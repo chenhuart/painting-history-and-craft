@@ -40,7 +40,7 @@ sources:
   title_en: Studies on the editions and transmission of the Jieziyuan huazhuan
 en_source: editorial_round54_2027-01-02
 hero: cle-2025-123-1700
-hero_caption_zh: 佚名《《芥子园画传》版画》，1700s，纸本设色，25.6 × 32.2 cm (10 1/16 × 12 11/16 in.)，克利夫兰艺术博物馆。
+hero_caption_zh: 佚名《芥子园画传》版画，1700s，纸本设色，25.6 × 32.2 cm，克利夫兰艺术博物馆。
 hero_caption_en: Unknown, Mustard Garden Print, 1700s, Polychrome woodblock print; ink and color on paper, 25.6 × 32.2 cm (10 1/16 × 12 11/16 in.), Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆，CC0
 hero_credit_en: Cleveland Museum of Art, CC0

@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: gorky-paesaggio-1945
+hero_caption_zh: 阿希尔·戈尔基《风景》，1945，油画（木板），未著录，蓬皮杜中心。
+hero_caption_en: Arshile Gorky, Paesaggio, 1945, Oil on panel, Centre Pompidou.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

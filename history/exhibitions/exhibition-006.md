@@ -40,6 +40,12 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: aic-landscape-with-two-poplars-1912
+hero_caption_zh: Vasily Kandinsky《Landscape with Two Poplars》，1912，布面油画，78.8 × 100.4 cm (31 × 39 1/2 in.)，美国·芝加哥艺术博物馆。
+hero_caption_en: Vasily Kandinsky Born Moscow (formerly Russian Empire, now Russia), 1866; died Neuilly-sur-Seine, France, 1944, Landscape with Two Poplars, 1912, Oil on canvas, 78.8 × 100.4 cm (31 × 39 1/2 in.), Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Vasily Kandinsky；馆藏号 1931.508
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Vasily Kandinsky
+  Born Moscow (formerly Russian Empire, now Russia), 1866; died Neuilly-sur-Seine, France, 1944; accession 1931.508'
 ---
 
 ## 中文

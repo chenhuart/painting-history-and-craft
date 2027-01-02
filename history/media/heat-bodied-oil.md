@@ -37,6 +37,11 @@ sources:
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: oil
+hero: rubens-descent-from-cross-1614
+hero_caption_zh: 彼得·保罗·鲁本斯《下十字架》，1612–1614，油画，421 × 311 cm，安特卫普圣母大教堂。
+hero_caption_en: Peter Paul Rubens, The Descent from the Cross, 1612–1614, oil painting, 421 × 311 cm, Cathedral of Our Lady, Antwerp.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

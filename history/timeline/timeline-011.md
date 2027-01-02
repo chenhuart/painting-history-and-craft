@@ -38,6 +38,11 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: mondrian-broadway-boogie-woogie-1943
+hero_caption_zh: 皮特·蒙德里安《百老汇爵士乐》，1942–1943，油画，127 × 127 厘米，纽约·现代艺术博物馆。
+hero_caption_en: Piet Mondrian, Broadway Boogie Woogie, 1942–1943, Oil on canvas, 127 × 127 cm, The Museum of Modern Art, New York.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -38,6 +38,11 @@ sources:
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: pigment
+hero: van-eyck-arnolfini-1434
+hero_caption_zh: 扬·凡·艾克《阿尔诺芬尼夫妇像》，1434，油画，82.2 × 60 cm，伦敦·国家美术馆。
+hero_caption_en: Jan van Eyck, The Arnolfini Portrait, 1434, oil painting, 82.2 × 60 cm, National Gallery, London.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: fan-kuan-travelers-1025
+hero_caption_zh: 范宽《溪山行旅图》，约1025，绢本设色，206.3 × 103.3 cm，台北·国立故宫博物院。
+hero_caption_en: Fan Kuan, Travelers Among Mountains and Streams, c. 1025, ink and colour on silk, 206.3 × 103.3 cm, National Palace Museum, Taipei.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

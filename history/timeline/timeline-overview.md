@@ -27,6 +27,11 @@ related:
 - type: timeline
   id: timeline-001
   title: 史前与早期文明的图像
+hero: fan-kuan-travelers-1025
+hero_caption_zh: 范宽《溪山行旅图》，约1025，绢本设色，206.3 × 103.3 cm，台北·国立故宫博物院。
+hero_caption_en: Fan Kuan, Travelers Among Mountains and Streams, c. 1025, ink and colour on silk, 206.3 × 103.3 cm, National Palace Museum, Taipei.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 本页汇总 450 条带来源的绘画史事件，按年代列出作品、作者与来源；15 个分期切片页各自附有对应事件表。

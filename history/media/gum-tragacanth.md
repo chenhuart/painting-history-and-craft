@@ -36,6 +36,11 @@ sources:
 - title_zh: Mayer, Ralph, The Artist's Handbook of Materials and Techniques, 1991
   title_en: Ralph Mayer, The Artist's Handbook of Materials and Techniques, 1991
 today_ref: material-001
+hero: curated-eur-1412-tres-riches-heures-du-duc-de-ber-23c79a
+hero_caption_zh: Limbourg brothers / Barthélemy d'Eyck《Tres Riches Heures du Duc de Berry - December》，1412，手抄本。
+hero_caption_en: Limbourg brothers / Barthélemy d'Eyck, Tres Riches Heures du Duc de Berry - December, 1412, Illuminated manuscript.
+hero_credit: 维基共享资源，Public domain；原作：Limbourg brothers / Barthélemy d'Eyck；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Limbourg brothers / Barthélemy d''Eyck; file page checked 2026-12-29'
 ---
 
 ## 中文

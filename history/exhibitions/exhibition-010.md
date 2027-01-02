@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: curated-xrg-1969-murales-de-vlady-en-la-bibliotec-80388a
+hero_caption_zh: 弗拉迪《米格尔·莱尔多·德·特哈达图书馆壁画》，1969。
+hero_caption_en: Luisalvaz, Murales de Vlady en la Biblioteca Miguel Lerdo de Tejada 9, 1969, Oil painting.
+hero_credit: 维基共享资源，CC BY-SA 4.0；原作：Luisalvaz；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, CC BY-SA 4.0; maker: Luisalvaz; file page checked 2026-12-29'
 ---
 
 ## 中文

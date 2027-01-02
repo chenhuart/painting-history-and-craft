@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: cma-books-and-scholars-accoutrements-1875
+hero_caption_zh: Yi Taek-gyun《Books and Scholars’ Accoutrements》，late 1800s，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Yi Taek-gyun (Korean, 1808–after 1883), Books and Scholars’ Accoutrements, late 1800s, Ten-panel folding screen; ink and color on silk, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Yi Taek-gyun；馆藏号 2011.37
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Yi Taek-gyun (Korean, 1808–after 1883); accession 2011.37'
 ---
 
 ## 中文

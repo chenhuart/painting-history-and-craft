@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: curated-eur-1660-view-of-delft-by-johannes-vermee-da9462
+hero_caption_zh: Johannes Vermeer《View of Delft》，1660，油画。
+hero_caption_en: Johannes Vermeer, View of Delft, 1660, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：Johannes Vermeer；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Johannes Vermeer; file page checked 2026-12-29'
 ---
 
 ## 中文

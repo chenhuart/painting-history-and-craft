@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: david-oath-of-horatii-1784
+hero_caption_zh: 雅克-路易·大卫《荷拉斯兄弟之誓》，1784，油画，330 × 425 cm，巴黎·卢浮宫。
+hero_caption_en: Jacques-Louis David, Oath of the Horatii, 1784, oil painting, 330 × 425 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

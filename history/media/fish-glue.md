@@ -37,6 +37,11 @@ sources:
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 today_ref: material-001
+hero: curated-eur-1411-anatomical-man-5787d2
+hero_caption_zh: Limbourg brothers《Anatomical Man》，1411，手抄本。
+hero_caption_en: Limbourg brothers, Anatomical Man, 1411, Illuminated manuscript.
+hero_credit: 维基共享资源，Public domain；原作：Limbourg brothers；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Limbourg brothers; file page checked 2026-12-29'
 ---
 
 ## 中文

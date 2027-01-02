@@ -46,6 +46,11 @@ sources:
 - title_zh: Isabella Nardi, The Theory of Citrasutras in Indian Painting, 2006
   title_en: Isabella Nardi, The Theory of Citrasutras in Indian Painting, 2006
 today_ref: color
+hero: ajanta-padmapani-cave1-450ce
+hero_caption_zh: 古印度无名画师《阿旃陀第一窟：莲花手菩萨》，约 5 世纪（450—500），岩壁壁画，人物高约 1.2 米（壁面局部），印度·阿旃陀石窟第一窟。
+hero_caption_en: Anonymous Indian painter, Bodhisattva Padmapani, Ajanta Cave 1, Mural painting on rock, Figure c. 1.2 m high (wall detail), Ajanta Caves, Cave 1, Maharashtra, India.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

@@ -37,6 +37,11 @@ sources:
 - title_zh: 'Tate, Modern materials: acrylic paints and grounds'
   title_en: 'Tate, modern materials: acrylic paints and grounds'
 today_ref: acrylic
+hero: heijnsbroek-winter-1984
+hero_caption_zh: 丰斯·海恩斯布鲁克《荷兰东部冬景》，1984，绘画（媒材未载），尺寸未载，艺术家自发布（非博物馆馆藏）。
+hero_caption_en: Fons Heijnsbroek, Winter Landscape in the East of the Netherlands, 1984, painting (medium not stated), dimensions not stated, Artist-published (not a museum collection).
+hero_credit: Wikimedia Commons / 艺术家自发布 · CC0 1.0
+hero_credit_en: Wikimedia Commons · CC0 1.0
 ---
 
 ## 中文

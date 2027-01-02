@@ -48,6 +48,11 @@ sources:
 - title_zh: Jonathan Israel, The Dutch Republic, 1995
   title_en: Jonathan Israel, The Dutch Republic, 1995
 today_ref: pigment
+hero: vermeer-girl-pearl-earring-1665
+hero_caption_zh: 约翰内斯·维米尔《戴珍珠耳环的少女》，约1665，油画，44.5 × 39 cm，海牙·莫瑞泰斯皇家美术馆。
+hero_caption_en: Johannes Vermeer, Girl with a Pearl Earring, c. 1665, oil painting, 44.5 × 39 cm, Mauritshuis, The Hague.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

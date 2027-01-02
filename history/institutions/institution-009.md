@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: summer-and-winter-landscapes-1607
+hero_caption_zh: '狩野 尚信《夏景与冬景》，1600s，纸本水墨，Framed: 154.7 × 331.2 cm (60 7/8 × 130 3/8 in.)，克利夫兰艺术博物馆。'
+hero_caption_en: 'Kano Naonobu, Summer and Winter Landscapes, 1600s, pair of six-panel folding screens; ink on gold- and silver-decorated paper, Framed: 154.7 × 331.2 cm (60 7/8 × 130 3/8 in.), Cleveland Museum of Art.'
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

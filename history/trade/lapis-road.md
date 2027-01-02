@@ -42,6 +42,11 @@ sources:
 - title_zh: Pliny the Elder, Natural History, books 33–37
   title_en: Pliny the Elder, Natural History, books 33–37
 today_ref: material-001
+hero: cma-coronation-of-the-virgin-1420
+hero_caption_zh: Fra Angelico《Coronation of the Virgin》，1420s，蛋彩画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Fra Angelico (Italian, 1400–1455), Coronation of the Virgin, 1420s, Tempera and gold on wood panel, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Fra Angelico；馆藏号 1944.79
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Fra Angelico (Italian, 1400–1455); accession 1944.79'
 ---
 
 ## 中文

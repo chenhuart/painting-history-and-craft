@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: cma-boy-drinking-1578
+hero_caption_zh: Annibale Carracci《Boy Drinking》，1582–83，布面油画，美国·克利夫兰艺术博物馆。
+hero_caption_en: Annibale Carracci (Italian, c. 1560–1609), Boy Drinking, 1582–83, Oil on canvas, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Annibale Carracci；馆藏号 1994.4
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Annibale Carracci (Italian, c. 1560–1609); accession 1994.4'
 ---
 
 ## 中文

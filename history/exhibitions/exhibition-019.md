@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: klimt-the-kiss-1908
+hero_caption_zh: 古斯塔夫·克里姆特《吻》，1907–1908，油画（布面，金箔），180 × 180 cm，维也纳·美景宫美术馆。
+hero_caption_en: Gustav Klimt, The Kiss, 1907–1908, oil and gold leaf on canvas, 180 × 180 cm, Belvedere, Vienna.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

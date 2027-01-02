@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: kandinsky-composition-vii-1913
+hero_caption_zh: 瓦西里·康定斯基《构成第七号》，1913，油画（布面），200.5 × 302 cm，莫斯科·特列季亚科夫画廊。
+hero_caption_en: Wassily Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, Tretyakov Gallery, Moscow.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

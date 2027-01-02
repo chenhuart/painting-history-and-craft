@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: fra-angelico-annunciation-1440
+hero_caption_zh: 弗拉·安杰利科《天使报喜》，约1438–1445，湿壁画，230 × 321 厘米，佛罗伦萨·圣马可博物馆。
+hero_caption_en: Fra Angelico, The Annunciation, c. 1438–1445, Fresco, 230 × 321 cm, Museo di San Marco, Florence.
+hero_credit: 维基共享资源，Public domain
+hero_credit_en: Wikimedia Commons, Public domain
 ---
 
 ## 中文

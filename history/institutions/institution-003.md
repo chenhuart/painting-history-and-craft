@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: a-genoese-lady-with-her-child-1623
+hero_caption_zh: Anthony van Dyck《一位热那亚女士和她的孩子》，c. 1623–25，油画，克利夫兰艺术博物馆。
+hero_caption_en: Anthony van Dyck, A Genoese Lady with Her Child, c. 1623–25, oil on canvas, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆，CC0
+hero_credit_en: Cleveland Museum of Art, CC0
 ---
 
 ## 中文

@@ -48,6 +48,11 @@ sources:
 - title_zh: Hermann von Helmholtz, Handbuch der physiologischen Optik, 1867
   title_en: Hermann von Helmholtz, Handbuch der physiologischen Optik, 1867
 today_ref: color
+hero: vermeer-view-of-delft-1660
+hero_caption_zh: 约翰内斯·维米尔《代尔夫特风景》，约1659–1661，油画，96.5 × 117.5 cm，海牙·莫瑞泰斯皇家美术馆。
+hero_caption_en: Johannes Vermeer, View of Delft, oil painting, 96.5 × 117.5 cm, Mauritshuis, The Hague.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

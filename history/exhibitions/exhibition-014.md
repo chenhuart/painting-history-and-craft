@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: curated-wana-1581-the-ottoman-army-marching-on-the-c048c8
+hero_caption_zh: Nakkaş Osman《The Ottoman Army Marching On The City Of Tunis In 1569 Ce》，1581，细密画。
+hero_caption_en: Nakkaş Osman, The Ottoman Army Marching On The City Of Tunis In 1569 Ce, 1581, Miniature painting.
+hero_credit: 维基共享资源，Public domain；原作：Nakkaş Osman；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Nakkaş Osman; file page checked 2026-12-29'
 ---
 
 ## 中文

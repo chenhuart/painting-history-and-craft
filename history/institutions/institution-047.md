@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: curated-chn-1368-qingming-in-brief-3024ae
+hero_caption_zh: 佚名《清明上河图（简本）》，1368，绢本设色。
+hero_caption_en: Unknown artist Unknown artist, Qingming in Brief, 1368, Painting.
+hero_credit: 维基共享资源，Public domain；原作：Unknown artist Unknown artist；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Unknown artist Unknown artist; file page checked 2026-12-29'
 ---
 
 ## 中文

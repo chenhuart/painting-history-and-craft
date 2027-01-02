@@ -49,6 +49,11 @@ sources:
 - title_zh: Amy Butler Greenfield, A Perfect Red, 2005
   title_en: Amy Butler Greenfield, A Perfect Red, 2005
 today_ref: palette
+hero: caravaggio-judith-1599
+hero_caption_zh: 卡拉瓦乔《朱迪斯斩首荷罗孚尼》，约1598–1599，油画，145 × 195 cm，罗马·巴贝里尼宫。
+hero_caption_en: Caravaggio, Judith Beheading Holofernes, oil painting, 145 × 195 cm, Palazzo Barberini, Rome.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

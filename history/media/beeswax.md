@@ -36,6 +36,11 @@ sources:
 - title_zh: Mayer, Ralph, The Artist's Handbook of Materials and Techniques, 1991
   title_en: Ralph Mayer, The Artist's Handbook of Materials and Techniques, 1991
 today_ref: material-089
+hero: fayum-mummy-portrait-young-woman-170ce
+hero_caption_zh: 罗马埃及时期无名画师《法尤姆木乃伊肖像：年轻女子》，约 170—200，木板蜡彩，木板肖像，洛杉矶·盖蒂博物馆。
+hero_caption_en: Anonymous Roman-Egyptian painter, Mummy Portrait of a Young Woman (Fayum), c. 170–200, Encaustic on wood, Portrait panel, J. Paul Getty Museum, Los Angeles.
+hero_credit: J. Paul Getty Museum，Public domain；维基共享资源
+hero_credit_en: J. Paul Getty Museum, Public domain; Wikimedia Commons
 ---
 
 ## 中文

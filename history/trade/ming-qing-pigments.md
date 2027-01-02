@@ -51,6 +51,11 @@ sources:
 - title_zh: Craig Clunas, Art in China, 1997
   title_en: Craig Clunas, Art in China, 1997
 today_ref: pigment
+hero: cma-mt-qingbian-1617
+hero_caption_zh: Dong Qichang《Mt. Qingbian》，1617，水墨设色，美国·克利夫兰艺术博物馆。
+hero_caption_en: Dong Qichang (Chinese, 1555–1636), Mt. Qingbian, 1617, Hanging scroll; ink on paper, Cleveland Museum of Art, USA.
+hero_credit: 克利夫兰艺术博物馆 Open Access，CC0；原作：Dong Qichang；馆藏号 1980.10
+hero_credit_en: 'Cleveland Museum of Art Open Access, CC0; artist: Dong Qichang (Chinese, 1555–1636); accession 1980.10'
 ---
 
 ## 中文

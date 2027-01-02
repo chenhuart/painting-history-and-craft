@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: michelangelo-creation-of-adam-1511
+hero_caption_zh: 米开朗基罗《创造亚当》，1511–1512，湿壁画，280 × 570 cm，梵蒂冈·西斯廷礼拜堂。
+hero_caption_en: Michelangelo, The Creation of Adam, 1511–1512, fresco, 280 × 570 cm, Sistine Chapel, Vatican.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: aivazovsky-ninth-wave-1850
+hero_caption_zh: 伊凡·艾瓦佐夫斯基《九级浪》，1850，油画（布面），221 × 332 cm，圣彼得堡·俄罗斯博物馆。
+hero_caption_en: Ivan Aivazovsky, The Ninth Wave, 1850, oil on canvas, 221 × 332 cm, State Russian Museum, St Petersburg.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

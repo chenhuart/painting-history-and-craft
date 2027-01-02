@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: manet-bar-folies-bergere-1882
+hero_caption_zh: 爱德华·马奈《女神游乐厅的吧台》，1882，油画（布面），96 × 130 cm，伦敦·考陶尔德美术馆。
+hero_caption_en: Édouard Manet, A Bar at the Folies-Bergère, 1882, oil on canvas, 96 × 130 cm, The Courtauld Gallery, London.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

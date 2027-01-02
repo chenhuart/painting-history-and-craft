@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: curated-chn-1600-ding-guanpeng-marici-qing-dynast-1db78f
+hero_caption_zh: 丁观鹏《摩利支天（Marici）》，1767。
+hero_caption_en: 丁觀鵬 Ding Guanpeng (Qing Dynasty), Ding Guanpeng - Marici (Qing Dynasty), 1767, Oil painting.
+hero_credit: 维基共享资源，Public domain；原作：丁觀鵬 Ding Guanpeng (Qing Dynasty)；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: 丁觀鵬 Ding Guanpeng (Qing Dynasty); file page checked 2026-12-29'
 ---
 
 ## 中文

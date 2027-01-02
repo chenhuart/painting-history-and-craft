@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: curated-wana-2012-byzantine-icon-bm-1852-1-02-1-752627
+hero_caption_zh: Marie-Lan Nguyen《Byzantine icon BM 1852.1-02.1》，2012，圣像。
+hero_caption_en: Marie-Lan Nguyen, Byzantine icon BM 1852.1-02.1, 2012, Icon painting.
+hero_credit: 维基共享资源，Public domain；原作：Marie-Lan Nguyen；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Marie-Lan Nguyen; file page checked 2026-12-29'
 ---
 
 ## 中文

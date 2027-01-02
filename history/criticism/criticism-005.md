@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: turner-fighting-temeraire-1839
+hero_caption_zh: 约瑟夫·马洛德·威廉·特纳《被拖去解体的无畏号》，1839，油画（布面），91 × 122 cm，伦敦·国家美术馆。
+hero_caption_en: J. M. W. Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, National Gallery, London.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

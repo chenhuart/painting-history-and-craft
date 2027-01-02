@@ -47,6 +47,11 @@ sources:
 - title_zh: Josef Albers, Interaction of Color, 1963
   title_en: Josef Albers, Interaction of Color, 1963
 today_ref: simultaneous-contrast
+hero: aic-oil-sketch-for-a-sunday-on-la-grande-jatte-1884
+hero_caption_zh: Georges Seurat《Oil Sketch for "A Sunday on La Grande Jatte — 1884"》，1884，木板油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Georges Seurat (French, 1859–1891), Oil Sketch for "A Sunday on La Grande Jatte — 1884", 1884, Oil on panel, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Georges Seurat；馆藏号 1981.15
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Georges Seurat (French, 1859–1891); accession 1981.15'
 ---
 
 ## 中文

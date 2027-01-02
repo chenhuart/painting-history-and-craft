@@ -49,6 +49,11 @@ sources:
 - title_zh: David C. Lindberg, Theories of Vision from Al-Kindi to Kepler, 1976
   title_en: David C. Lindberg, Theories of Vision from Al-Kindi to Kepler, 1976
 today_ref: material-001
+hero: curated-eur-1411-les-tr-s-riches-heures-du-duc-de-39912f
+hero_caption_zh: Limbourg brothers《Les Très Riches Heures du duc de Berry Janvier-2》，1411，手抄本。
+hero_caption_en: Limbourg brothers, Les Très Riches Heures du duc de Berry Janvier-2, 1411, Illuminated manuscript.
+hero_credit: 维基共享资源，Public domain；原作：Limbourg brothers；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, Public domain; maker: Limbourg brothers; file page checked 2026-12-29'
 ---
 
 ## 中文

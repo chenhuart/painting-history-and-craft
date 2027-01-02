@@ -38,6 +38,11 @@ sources:
   title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
 - title_zh: The Dictionary of Art, ed. Jane Turner, 1996
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
+hero: curated-xrg-2024-zapata-1966-by-david-alfaro-siqu-521102
+hero_caption_zh: 达维德·阿尔法罗·西凯罗斯《萨帕塔》，1966。
+hero_caption_en: José Luiz, 'Zapata' (1966) by David Alfaro Siqueiros - Museo Soumaya - Mexico 2024, 1966, Oil painting.
+hero_credit: 维基共享资源，CC BY-SA 4.0；原作：José Luiz；文件页核对 2026-12-29
+hero_credit_en: 'Wikimedia Commons, CC BY-SA 4.0; maker: José Luiz; file page checked 2026-12-29'
 ---
 
 ## 中文

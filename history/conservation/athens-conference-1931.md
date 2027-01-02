@@ -48,6 +48,11 @@ sources:
 - title_zh: ICOMOS, International Charters for Conservation and Restoration, 2004
   title_en: ICOMOS, International Charters for Conservation and Restoration, 2004
 today_ref: material-001
+hero: villa-of-livia-garden-fresco-20bce
+hero_caption_zh: 古罗马无名画师（摄影：Gleb Simonov）《利维娅别墅花园壁画》，约前 30—前 20，湿壁画，环墙花园壁画（原址地下厅），罗马·马西莫宫（罗马国家博物馆）。
+hero_caption_en: 'Anonymous Roman painter (photo: Gleb Simonov), Garden Fresco from the Villa of Livia, c. 30–20 BCE, Fresco, Continuous garden fresco (in situ hall), Palazzo Massimo, Museo Nazionale Romano, Rome.'
+hero_credit: Gleb Simonov，Public domain；维基共享资源
+hero_credit_en: Gleb Simonov, Public domain; Wikimedia Commons
 ---
 
 ## 中文

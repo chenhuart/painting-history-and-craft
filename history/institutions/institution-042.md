@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: posada-calavera-catrina-1910
+hero_caption_zh: 何塞·瓜达卢佩·波萨达《卡特里娜骷髅头》，c. 1910，版画，34.5 × 23 cm，Google Art Project。
+hero_caption_en: José Guadalupe Posada, Calavera de la Catrina (Skull of the Female Dandy), c. 1910, print, 34.5 × 23 cm, Google Art Project.
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

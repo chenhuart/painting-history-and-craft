@@ -36,6 +36,11 @@ sources:
 - title_zh: Joyce H. Townsend et al., The Development of Canvas Painting
   title_en: Joyce H. Townsend et al., The Development of Canvas Painting
 today_ref: linseed-oil
+hero: rembrandt-night-watch-1642
+hero_caption_zh: 伦勃朗《夜巡》，1642，油画，379.5 × 453.5 cm，阿姆斯特丹·国立博物馆。
+hero_caption_en: Rembrandt, The Night Watch, 1642, oil painting, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

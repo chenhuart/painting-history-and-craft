@@ -49,6 +49,11 @@ sources:
 - title_zh: 《延喜式》（Engishiki），10 世纪初
   title_en: Engishiki, early tenth century
 today_ref: pigment
+hero: hokusai-great-wave-1831
+hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约1831，木版画，25.7 × 37.9 cm，多馆藏（版画多版）。
+hero_caption_en: Katsushika Hokusai, The Great Wave off Kanagawa, woodblock print, 25.7 × 37.9 cm, Various collections (multiple impressions).
+hero_credit: 维基共享资源 · Public domain
+hero_credit_en: Wikimedia Commons · Public domain
 ---
 
 ## 中文

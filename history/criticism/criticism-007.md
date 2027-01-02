@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: caravaggio-calling-of-matthew-1600
+hero_caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，油画，322 × 340 cm，罗马·圣路易吉·德·弗朗切西教堂。
+hero_caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil painting, 322 × 340 cm, San Luigi dei Francesi, Rome.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

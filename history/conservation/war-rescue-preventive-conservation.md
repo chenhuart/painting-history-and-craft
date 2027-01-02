@@ -48,6 +48,11 @@ sources:
 - title_zh: Nicholas Price et al. (eds.), Historical and Philosophical Issues in the Conservation of Cultural Heritage, 1996
   title_en: Nicholas Price et al. (eds.), Historical and Philosophical Issues in the Conservation of Cultural Heritage, 1996
 today_ref: material-001
+hero: leonardo-mona-lisa-1503
+hero_caption_zh: 列奥纳多·达·芬奇《蒙娜丽莎》，约1503–1519，油画，77 × 53 cm，巴黎·卢浮宫。
+hero_caption_en: Leonardo da Vinci, Mona Lisa, c. 1503–1519, oil painting, 77 × 53 cm, Musée du Louvre, Paris.
+hero_credit: 维基共享资源
+hero_credit_en: 维基共享资源
 ---
 
 ## 中文

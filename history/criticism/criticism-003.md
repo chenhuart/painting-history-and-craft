@@ -40,6 +40,11 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 en_source: google_translate_gtx_2027-01-01
 
+hero: aic-lion-hunt-1860
+hero_caption_zh: Eugène Delacroix《Lion Hunt》，1860–61，布面油画，美国·芝加哥艺术博物馆。
+hero_caption_en: Eugène Delacroix (French, 1798–1863), Lion Hunt, 1860–61, Oil on canvas, Art Institute of Chicago, USA.
+hero_credit: 芝加哥艺术博物馆 Open Access（CC0）；原作：Eugène Delacroix；馆藏号 1922.404
+hero_credit_en: 'Art Institute of Chicago Open Access (CC0); artist: Eugène Delacroix (French, 1798–1863); accession 1922.404'
 ---
 
 ## 中文

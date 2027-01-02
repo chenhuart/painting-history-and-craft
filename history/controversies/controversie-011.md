@@ -7,97 +7,68 @@ aliases:
 - 修复是恢复原貌还是保留历史
 object_type: 艺术争议
 period: 20 世纪
-dek_zh: 修复是恢复原貌还是保留历史：布兰迪理论与清洗争论围绕原真性、可逆性与历史痕迹展开。
-dek_en: '修复是恢复原貌还是保留历史: 布兰迪理论与清洗争论围绕原真性、可逆性与历史痕迹展开.'
+dek_zh: 把画修回它“原本的样子”，还是保留它老去、被改、被修复的层层痕迹？一百多年来，修复的理论就在这两个极端之间摆动。
+dek_en: Restore a painting to what it supposedly was, or preserve the layers of its ageing, alteration and repair?
+  For a century and a half conservation theory has swung between the two.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 修复是恢复原貌还是保留历史是20 世纪的著名争议，涉及布兰迪理论与清洗争论围绕原真性、可逆性与历史痕迹展开。
-  en: '修复是恢复原貌还是保留历史 is a controversy of 20 世纪 concerning: 布兰迪理论与清洗争论围绕原真性、可逆性与历史痕迹展开.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 19 世纪维奥莱-勒-杜克主张把建筑恢复到一种“可能从未存在的完整状态”，代表了“复原派”。
+  en: Viollet-le-Duc's 'to reinstate a building in a state of completeness that may never have existed' stands for
+    restoration in its strong sense.
+- zh: 拉斯金反驳“修复”本身就是谎言，认为建筑的岁月痕迹才是价值所在。
+  en: Ruskin called restoration 'a lie from beginning to end' and valued the marks of age.
+- zh: 1963 年布兰迪《修复理论》提出：修复应恢复作品潜在的统一性，但须尊重其历史层与审美层。
+  en: 'Brandi''s Theory of Restoration (1963): restoration recovers the work''s potential unity while respecting
+    its historical and aesthetic dimensions.'
+- zh: 1964 年《威尼斯宪章》第九条：修复应止于推断开始之处；添补部分须与原文可区分。
+  en: 'The Venice Charter (1964), article 9: restoration stops where conjecture begins; added parts must be distinguishable
+    from the original.'
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
 - type: conservation
   id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: conservation
+  id: venice-charter-1964
+- type: conservation
+  id: athens-conference-1931
+- type: conservation
+  id: sistine-cleaning-debate
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Eugène Viollet-le-Duc, Dictionnaire raisonné de l'architecture française, 词条“Restauration”, 1854
+  title_en: Eugène Viollet-le-Duc, Dictionnaire raisonné de l'architecture française, article 'Restauration', 1854
+- title_zh: John Ruskin, The Seven Lamps of Architecture, 1849（“记忆之灯”）
+  title_en: John Ruskin, The Seven Lamps of Architecture, 1849 ('The Lamp of Memory')
+- title_zh: Cesare Brandi, Teoria del restauro, 1963；ICOMOS, The Venice Charter, 1964
+  title_en: Cesare Brandi, Teoria del restauro, 1963; ICOMOS, The Venice Charter, 1964
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-修复是恢复原貌还是保留历史是绘画史上一场持续于20 世纪的争议，焦点是：布兰迪理论与清洗争论围绕原真性、可逆性与历史痕迹展开。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+19 世纪中叶，法国建筑师维奥莱-勒-杜克（Viollet-le-Duc）给出过一句名言：修复一座建筑，不是去保存、修补或重建它，而是把它恢复到一个“可能从未存在过的完整状态”。这代表了“复原派”的态度——把作品修到它理想中的样子，哪怕那样子历史上从未有过。英国批评家约翰·拉斯金（John Ruskin）在《建筑的七盏明灯》（1849）里针锋相对：修复本身就是谎言，岁月留下的斑驳才是建筑的生命，“我们根本没有能力去修复”。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+这场争论在 20 世纪被两个文件定型。1931 年的《雅典宪章》第一次提出“最小干预”；1964 年的《威尼斯宪章》写得最清楚：修复应止于推定开始之处，任何为了美观或结构而添加的部分必须与原文可区分，而且应当留下记录。换句话说，修复不是“回到从前”，而是一次可被看见、可被追问的介入。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。布兰迪理论与清洗争论围绕原真性、可逆性与历史痕迹展开，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+意大利修复理论家切萨雷·布兰迪（Cesare Brandi）1963 年的《修复理论》为这套做法提供了哲学基础：作品既是审美的对象，又是历史的证据；修复应当恢复它“潜在的统一性”，但不得抹掉其走过的历史。他留下两个操作原则——“可识别性”（补笔要能看出是补的）与“可逆性”（改回去不受损）。此后“最小干预”“不改变历史层”“记录与公开”成为国际修复的通行准则。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+现实中的例子比比皆是：西斯廷天顶画的清洗，争的是“烟垢是不是原貌的一部分”；帕特农神庙大理石 1930 年代被用铜刀刮洗，是一次以“变白”为目标的破坏；而敦煌、敦煌壁画与庞贝壁画的加固，则更看重保住现存的一切。修复师面对一张画时，先要判断的往往不是“怎么补”，而是“补到哪一步为止”。
 
-在教学中，修复是恢复原貌还是保留历史适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕20 世纪的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+还有一个常被提起的要素是“包浆”（patina）：一层薄薄的旧色与光泽，是时间留在画面上的痕迹。20 世纪的修复多把包浆当作“脏”而洗去，近几十年则更倾向于保留——认为它既记录了作品的经历，也影响着画面整体的色调。这场争论因此有了第三个立场：不回到原貌，也不止于保留，而是让作品现在的样子——包括它老去的部分——继续存在。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解修复是恢复原貌还是保留历史，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。修复是恢复原貌还是保留历史可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。修复是恢复原貌还是保留历史的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论修复是恢复原貌还是保留历史应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，修复是恢复原貌还是保留历史之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，修复是恢复原貌还是保留历史也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+今天多数学者承认，两个极端都站不住：完全复原是造史，什么都不做任其毁坏也是失职。真正的答案往往在中间，且因物、因时、因人而异。这也解释了为什么每次重大修复都会引发争论——修复把关于“作品是什么”的价值判断，变成了看得见的行动。
 
 ## English
 
-Whether restoration restores the original appearance or preserves history is a controversy in the history of painting that lasted in the 20th century. The focus is: Brandy's theory and the cleaning debate revolve around authenticity, reversibility and historical traces. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+In the mid-19th century the French architect Viollet-le-Duc put it famously: to restore a building is not to preserve or repair it but to reinstate it 'in a state of completeness that may never have existed at any given time'. That is restoration in the strong sense — making a work what it ideally ought to be, even if it never was. John Ruskin answered in The Seven Lamps of Architecture (1849): restoration is a lie from beginning to end; the marks of age are the building's life, and 'we have no power to restore'.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+The 20th century wrote the quarrel into two documents. The Athens Charter of 1931 called for 'minimum intervention'; the Venice Charter of 1964 was clearest: restoration stops where conjecture begins, any addition for aesthetic or structural reasons must be distinguishable from the original and documented. Restoration, in other words, is not a return to the past but an intervention that can be seen and questioned.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. The Brandi theory and the purge debate revolve around authenticity, reversibility and historical traces, which means that neither party can draw conclusions based on intuition alone, but must explain the source of evidence, scope of application and uncertainty.
+The Italian theorist Cesare Brandi gave the practice a philosophical basis in Teoria del restauro (1963): the work is at once an aesthetic object and a historical document, and restoration should recover its 'potential unity' without erasing the history it has lived through. Two operating principles follow — recognisability (a retouching must show that it is one) and reversibility (undoing it should do no harm). Minimum intervention, respect for earlier layers, documentation and openness became the international standard.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+Examples are everywhere. The cleaning of the Sistine ceiling asked whether soot was part of the original; the Parthenon marbles were scrubbed with copper tools in the 1930s in the name of whiteness; conservation of the Dunhuang and Pompeian frescoes puts survival first. A conservator facing a picture often has to decide not how to retouch but where to stop.
 
-In teaching, whether restoration should restore the original appearance or preserve history is suitable as a method case: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Material analysis, source criticism and ethical judgment can be trained around relevant 20th century documents, restoration reports, legal texts and commentaries.
+One more element is patina: the thin film of aged colour and gloss that time leaves on a surface. Twentieth-century cleaning often treated it as dirt and removed it; recent practice tends to keep it, as a record of the work's life and part of its tone. Hence a third position in the argument: neither a return to the original nor mere preservation, but letting the work stay as it now is — old age included.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. Understanding whether restoration restores original appearance or preserves history is also about understanding how painting is constantly redefined in social conflicts and why a work's meaning never lies solely within the canvas.
-
-The time scale of the dispute is important. Whether restoration restores original appearance or preserves history may have been seen as a technical issue at the time, became an ethical issue decades later, and was recast as an issue of identity and rights in the age of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of whether restoration restores original appearance or preserves history are not limited to public opinion; it may give rise to new archival disclosure requirements, independent review committees, or transnational legal frameworks, thereby redistributing power between experts, collectors, and the public.
-
-In writing and teaching, discussions about whether restoration restores original appearance or preserves history should avoid reducing complex evidence into moral fables. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the question of whether restoration should restore its original appearance or preserve its history is brought up again and again because it goes to the very foundation of artistic value: who owns the work, who interprets it, and who bears the consequences of restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, whether restoration restores original appearance or preserves history also reminds us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Most scholars now accept that neither extreme holds: total reconstruction invents a past, and doing nothing abandons the work to decay. The answer lies in between and varies with object, time and person. That is why every major restoration becomes an argument — it turns a judgement about what a work is into visible action.

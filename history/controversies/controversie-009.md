@@ -7,97 +7,67 @@ aliases:
 - 油画传入中国的路径之争
 object_type: 艺术争议
 period: 16—20 世纪
-dek_zh: 油画传入中国的路径之争：传教士、广州外销画、留学与本土改造的多条路径。
-dek_en: '油画传入中国的路径之争: 传教士、广州外销画、留学与本土改造的多条路径.'
+dek_zh: 油画是经澳门、宫廷，还是广州外销画与上海土山湾进入中国的？起点之争，背后是“什么才算中国油画”。
+dek_en: Did oil painting enter China through Macau, the imperial court, the export studios of Canton or the Tushanwan
+  workshop? The quarrel over origins is really a quarrel about what counts as Chinese oil painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 油画传入中国的路径之争是16—20 世纪的著名争议，涉及传教士、广州外销画、留学与本土改造的多条路径。
-  en: '油画传入中国的路径之争 is a controversy of 16—20 世纪 concerning: 传教士、广州外销画、留学与本土改造的多条路径.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 万历二十九年（1601）利玛窦进京献礼，其中带有宗教画像；清初郎世宁等西洋画师入值内廷。
+  en: Matteo Ricci reached Beijing in 1601 with religious images among his gifts; in the early Qing Giuseppe Castiglione
+    and others served at court.
+- zh: 澳门出生的游文辉约 1610 年所绘《利玛窦像》，常被视为现存最早的中国油画。
+  en: The portrait of Matteo Ricci painted about 1610 by the Macau-born Manuel Pereira Yeou is often called the
+    earliest surviving Chinese oil painting.
+- zh: 18—19 世纪广州十三行的外销画（钱纳利、关乔昌等）成规模生产油画与通草画。
+  en: In the 18th–19th centuries the Canton export studios (Chinnery, Lamqua and others) produced oil paintings
+    and pith paper pictures at scale.
+- zh: 1860 年代上海土山湾画馆教授西画，后来被称作中国西洋画的摇篮。
+  en: From the 1860s the Tushanwan workshop in Shanghai taught Western painting and was later called the cradle
+    of Chinese Western-style art.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
 - type: methods
   id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: methods
+  id: oil-direct
+- type: trade
+  id: colonial-material-flows
+- type: chapters
+  id: 17-modernism-fracture
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 蘇精等关于明清传教士与西画入华的研究；《利玛窦像》现藏罗马耶稣会教堂
+  title_en: Studies on the Jesuits and Western painting in Ming–Qing China; the Ricci portrait is preserved in the
+    Church of the Gesù, Rome
+- title_zh: 万青屴等关于广州外销画的研究
+  title_en: Studies on the Canton export painters (e.g. Carl L. Crossman, The Decorative Arts of the China Trade,
+    1991)
+- title_zh: 关于土山湾画馆的史料与图录（上海徐家汇）
+  title_en: Sources and catalogues on the Tushanwan workshop, Xujiahui, Shanghai
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-油画传入中国的路径之争是绘画史上一场持续于16—20 世纪的争议，焦点是：传教士、广州外销画、留学与本土改造的多条路径。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+今天中国的美术学院里，油画是最主要的画种之一。它是怎么进来的？有三条路经常被提起。第一条是澳门与广州的海路：明代嘉靖年间葡萄牙人定居澳门后，耶稣会士带来了圣像画；约 1610 年，澳门出生的游文辉（Manuel Pereira Yeou）为利玛窦画像，这被认为是现存最早由中国人绘制的油画。第二条是宫廷：1601 年利玛窦进京，向万历帝呈献自鸣钟、圣像与宗教画；清康熙年间郎世宁来华，此后王致诚、艾启蒙等都在内廷作画，带来了西法的透视与明暗。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+第三条在 19 世纪：广州十三行一带的外销画作坊，雇佣本地画工为外商批量绘制港口、帆船、市井人物，用油画、水彩、通草画。英国画家钱纳利（George Chinnery）1825 年到澳门、广州，办过画室，本地画家关乔昌（Lamqua）向他学习并在广州开画店。再往后，1860 年代上海徐家汇的土山湾孤儿院设画馆，教授素描、水彩、油画、雕刻，被徐悲鸿等人视作中国西洋画的摇篮。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。传教士、广州外销画、留学与本土改造的多条路径，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+真正的争论在“起点”上。一派以澳门为源，强调游文辉的《利玛窦像》证明中国人 17 世纪初就掌握了油画；一派把宫廷放在前面，认为利玛窦与郎世宁才是油画入华的主线；还有一派认为外销画只是为洋人生产的商品，真正意义上的中国油画应当从 20 世纪初留学生归国、建立美术学校算起——李铁夫、冯钢百、李叔同、徐悲鸿、林风眠等人在东京、纽约、巴黎学油画，回国后把它变成一门学院学科。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+还有细节值得注意：早期油画多半是宗教画和为外销而作的商业画，题材以圣母、圣徒、港口与茶店为主，很少是中国画家自己的创作。要到 20 世纪，油画才被当作“艺术”而不是“技工活”来教：1906 年南京两江优级师范设图画手工科，1918 年国立北京美术学校成立，1928 年杭州国立艺术院设立——油画从此进入学院，有了自己的写生、构图与现代主义。
 
-在教学中，油画传入中国的路径之争适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕16—20 世纪的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
-
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解油画传入中国的路径之争，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。油画传入中国的路径之争可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。油画传入中国的路径之争的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论油画传入中国的路径之争应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，油画传入中国的路径之争之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，油画传入中国的路径之争也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+这不是简单的先后问题。以澳门为起点，中国油画史有三百年；以学院为起点，只有一百年。选哪一条路径作起点，也决定了怎样评判郎世宁的“宫廷油画”、外销画的“商业性”与早期油画家的身份。看完这一页，再看博物馆里的早期油画，不妨先问：这张画是为谁画的，画的是什么，画的人把自己当成工匠还是画家。
 
 ## English
 
-The dispute over the route by which oil paintings were introduced into China was a controversy in the history of painting that lasted from the 16th to the 20th century. The focus was on the multiple routes of missionaries, export paintings from Guangzhou, study abroad, and local transformation. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+In China's art academies today oil painting is one of the main disciplines. How did it arrive? Three routes are usually proposed. The first is the sea route through Macau and Canton: after the Portuguese settled at Macau in the Jiajing period, Jesuits brought devotional images with them. Around 1610 the Macau-born Manuel Pereira Yeou painted the portrait of Matteo Ricci, which is often called the earliest surviving oil painting by a Chinese hand. The second is the court: Ricci reached Beijing in 1601 and presented clocks, images and religious pictures to the Wanli emperor; in the Kangxi period Giuseppe Castiglione arrived, followed by Jean-Denis Attiret and Ignaz Sichelbarth, bringing Western perspective and light and shade into the imperial studios.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+The third route is 19th-century. Export workshops around the Canton factories painted for foreign merchants, turning out harbours, junks and street figures in oil, watercolour and pith paper. The British painter George Chinnery settled in Macau and Canton from 1825 and kept a studio; the local painter Lamqua studied with him and ran his own shop in Canton. Later, in the 1860s, the Jesuit orphanage at Tushanwan in Shanghai opened a painting workshop teaching drawing, watercolour, oil and sculpture, which Xu Beihong's generation remembered as the cradle of Western painting in China.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. The multiple paths of missionaries, Guangzhou export paintings, study abroad, and local transformation mean that neither party can draw conclusions based on intuition alone, but must explain the source of evidence, scope of application, and uncertainty.
+The real quarrel is over origins. One camp starts at Macau, arguing that Yeou's Ricci portrait proves that Chinese painters commanded oil in the early 17th century; one starts at the court, with Ricci and Castiglione as the main line; a third holds that export pictures were merchandise made for foreigners, and that Chinese oil painting truly begins with students returning from Tokyo, New York and Paris — Li Tiefu, Feng Gangbai, Li Shutong, Xu Beihong, Lin Fengmian — who turned it into an academic discipline.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+One more detail matters: the earliest oils were mostly religious images and merchandise made for export — Madonnas, saints, harbours and tea shops — rarely a Chinese painter's own invention. Only in the 20th century was oil taught as art rather than a trade: the drawing and handicraft department at Nanjing Liangjiang Normal College in 1906, the National Beijing Art School in 1918, the Hangzhou National Academy of Art in 1928. Oil painting entered the academy, with its own life class, composition and modernisms.
 
-In teaching, the dispute over how oil painting was introduced into China is suitable as a method case: let students take on different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Focusing on relevant documents, restoration reports, legal texts and commentaries from the 16th to 20th centuries, you can train in material analysis, source criticism and ethical judgment.
-
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand the dispute over the path of oil painting’s introduction into China is to understand how painting is constantly redefined in social conflicts, and why the meaning of a work is never limited to the canvas.
-
-The time scale of the dispute is important. The dispute over how oil paintings were introduced into China may have been seen as a technical issue at the time, but decades later it became an ethical issue, and in the era of globalization it was recast as an issue of identity and rights. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of the dispute over how oil paintings were introduced into China are not limited to public opinion; it may give rise to new archive disclosure requirements, independent review committees, or transnational legal frameworks, thus redistributing power between experts, collectors, and the public.
-
-In writing and teaching, when discussing the dispute over the route of oil painting’s introduction to China, we should avoid turning complex evidence into a moral fable. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-In the final analysis, the reason why the dispute over the route of oil painting into China is repeatedly mentioned is because it touches the foundation of artistic value: who owns the work, who interprets the work, and who bears the consequences of restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, the dispute over how oil paintings were introduced into China also reminds us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+The question is not chronology alone. Start at Macau and the history is three centuries long; start at the academy and it is one. Which beginning one chooses also decides how to judge 'court oil painting', the commercial nature of export art, and the identity of the early oil painters. Looking at the early oil paintings in a museum, ask first: who was this painted for, what is it, and did the painter see himself as a craftsman or an artist?

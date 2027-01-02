@@ -7,97 +7,68 @@ aliases:
 - 原作、复制品与版画的界限
 object_type: 艺术争议
 period: 15—21 世纪
-dek_zh: 原作、复制品与版画的界限：版画、摄影复制的署名与原作概念在机械复制时代重估。
-dek_en: '原作、复制品与版画的界限: 版画、摄影复制的署名与原作概念在机械复制时代重估.'
+dek_zh: 拉斐尔本人不刻版，却有大量“拉斐尔版画”；版画是复数的原作，复制品是另一回事——界线由制度画出来。
+dek_en: Raphael made no prints, yet 'Raphael engravings' fill the catalogues. A print is a multiple original; a
+  copy is another thing — and the line between them is drawn by institutions.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 原作、复制品与版画的界限是15—21 世纪的著名争议，涉及版画、摄影复制的署名与原作概念在机械复制时代重估。
-  en: '原作、复制品与版画的界限 is a controversy of 15—21 世纪 concerning: 版画、摄影复制的署名与原作概念在机械复制时代重估.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 本雅明 1935—1936 年的《机械复制时代的艺术作品》提出：复制使原作的“光晕”消逝。
+  en: Benjamin's 1935–36 essay argued that technical reproduction strips the work of its 'aura'.
+- zh: 版画被称为“复数的原作”：1961 年美国版画协会给出定义，要求作者亲自参与制版与印制。
+  en: 'Prints count as ''multiple originals'': the Print Council of America''s 1961 definition required the artist''s
+    own involvement in the plate and printing.'
+- zh: 16 世纪拉斐尔的设计由雷蒙迪等刻成铜版，大量印制流传；1797 年法国设立卢浮宫铜版画馆继续印售。
+  en: In the 16th century Raimondi and others engraved Raphael's designs in large numbers; the Chalcographie du
+    Louvre was founded in 1797 to keep printing.
+- zh: 中国古代的摹本与刻帖、《十竹斋书画谱》（1619—1633）的木版套印，也在讨论“原迹”与“复制”的关系。
+  en: In China, traced copies, engraved model calligraphies and the Ten Bamboo Studio Manual (1619–33) raised the
+    same questions of original and reproduction.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
 - type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+  id: woodcut
+- type: methods
+  id: copper-etching
+- type: methods
+  id: lithography
+- type: methods
+  id: screenprint
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Walter Benjamin, Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit, 1935–1936
+  title_en: Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction, 1935–36
+- title_zh: The Print Council of America, What Is an Original Print?, 1961
+  title_en: The Print Council of America, What Is an Original Print?, 1961
+- title_zh: 王伯敏《中国版画史》；《十竹斋书画谱》（1619—1633）
+  title_en: Wang Bomin, History of Chinese Printmaking; Ten Bamboo Studio Manual of Calligraphy and Painting (1619–33)
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-原作、复制品与版画的界限是绘画史上一场持续于15—21 世纪的争议，焦点是：版画、摄影复制的署名与原作概念在机械复制时代重估。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+1936 年，瓦尔特·本雅明在《机械复制时代的艺术作品》中提出：一件艺术品之所以是“原作”，在于它独一无二的此时此地（here and now），即它的“光晕”（aura）；照相、石印与电影让作品可以被无限复制，光晕也就随之消逝。这个论断至今仍是讨论复制问题的起点。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+但版画是一个麻烦的反例：它本是“复数”的——同一块版可以印出几十、几百张。16 世纪，拉斐尔画好构图，由马坎托尼奥·雷蒙迪（Marcantonio Raimondi）等刻成铜版，印出成千上万张；这些“拉斐尔版画”是复制品还是原作？17—18 世纪的欧洲，复制名画的雕版画是最大的图像生意，卢浮宫 1797 年设立的铜版画馆（Chalcographie du Louvre）至今仍用旧版印售。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。版画、摄影复制的署名与原作概念在机械复制时代重估，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+20 世纪中叶，版画界给出了一套制度性的回答：1961 年美国版画协会（Print Council of America）把“原作版画”定义为“由艺术家本人创作或监督制作的版，并亲自或在其监督下印制、签名的作品”。印数、签名、版的存毁，从此成为区分“版画原作”与“复制品”的标准——也就是说，这条界线不是由作品的本体决定的，而是由一套行规与市场约定画出来的。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+中国也有类似的历史：《十竹斋书画谱》（1619—1633）用木版套色印出书画谱，既是复制也是教材；书法的“摹本”“刻帖”让王羲之的字形得以流传，却也被视为“下真迹一等”。古人对“原迹”与“拓本”的等级之分，与今天版画的“原作/复制”之争，其实问的是同一个问题：图像的价值附着在什么上？
 
-在教学中，原作、复制品与版画的界限适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕15—21 世纪的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+版画的规则也并非一成不变。20 世纪 60 年代以后，丝网版画、单刷版画（monotype）与各种实验性印刷让“版”的概念一再扩张；而摄影作品的“原版”（vintage print）之争——同底片不同年代印出的照片，价格可以相差百倍——又把“原作”的标准从“版”挪到了“时间”。复制与原作，始终是行业与市场不断重划的一条线。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解原作、复制品与版画的界限，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。原作、复制品与版画的界限可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。原作、复制品与版画的界限的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论原作、复制品与版画的界限应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，原作、复制品与版画的界限之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，原作、复制品与版画的界限也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+今天，高清扫描、3D 打印与数字文件让复制品几乎无法与原件分辨，博物馆也开始制作“复制件”用于展示与教学。本雅明的判断仍然有效，但需要补充：光晕并不完全属于物本身，它也来自围绕原作建立起来的制度——收藏、展览、鉴定与故事。读这一页不妨想一想，当一张复制品挂进美术馆，它失去的是光晕，还是得到了另一种光晕？
 
 ## English
 
-The boundaries between originals, copies and prints were a controversy in the history of painting that lasted from the 15th to the 21st century. The focus was: the concepts of signature and original work in prints and photographic reproductions were revalued in the era of mechanical reproduction. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+In 1936 Walter Benjamin argued in 'The Work of Art in the Age of Mechanical Reproduction' that what makes a work original is its unique here and now, its 'aura'; photography, lithography and film allow endless copies, and the aura withers. The thesis remains the starting point for any discussion of reproduction.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+Prints are an awkward counter-case: they are multiples by nature — one plate can yield dozens or hundreds of impressions. In the 16th century Raphael supplied designs that Marcantonio Raimondi and others engraved on copper, and thousands of 'Raphael prints' circulated. Were these copies or originals? In 17th–18th-century Europe the reproductive engraving was the largest branch of the image trade; the Chalcographie du Louvre, founded in 1797, still prints from its old plates.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. The concepts of signature and originality in printmaking and photographic reproduction have been revalued in the era of mechanical reproduction, which means that neither party can draw conclusions based on intuition alone, but must explain the source of evidence, scope of application, and uncertainty.
+By the mid-20th century the print world produced an institutional answer. In 1961 the Print Council of America defined an original print as one whose plate was made by the artist or under the artist's supervision and printed under the artist's eye — with edition, signature and the fate of the plate as the marks of authenticity. The boundary between 'original print' and 'reproduction' is therefore set not by the object alone but by a body of trade rules and market conventions.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+China has a comparable history. The Ten Bamboo Studio Manual of Calligraphy and Painting of 1619–33 printed pictures in colour from woodblocks, at once reproduction and textbook; traced copies and engraved model calligraphies kept Wang Xizhi's characters alive while ranking 'a step below the original'. The old hierarchy of autograph and rubbing asks the same question as the modern print debate: what does an image's value attach to?
 
-In teaching, the boundaries between originals, reproductions and prints are suitable as method examples: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Material analysis, source criticism and ethical judgment can be trained around relevant documents, restoration reports, legal texts and commentaries from the 15th to the 21st centuries.
+Print rules move too. From the 1960s screenprints, monotypes and experimental processes stretched the idea of the plate; and the wrangle over 'vintage prints' in photography — the same negative printed decades apart can differ in price a hundredfold — moved the test of the original from the plate to the date. Original and copy is a line that trades and markets keep redrawing.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand the boundaries between originals, reproductions and prints is to understand how painting is constantly redefined in social conflicts and why the meaning of a work is never limited to the canvas.
-
-The time scale of the dispute is important. The boundaries between originals, reproductions and prints may have been seen as a technical issue at the time, became an ethical issue decades later, and were recast as issues of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of the boundaries between originals, reproductions and prints are not limited to public opinion; it may give rise to new archival disclosure requirements, independent review committees or transnational legal frameworks, thereby redistributing power between experts, collectors and the public.
-
-In writing and teaching, discussions of the boundaries between originals, reproductions, and engravings should avoid reducing complex evidence into moral fables. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the distinction between originals, copies and prints is brought up again and again because it goes to the very foundation of artistic value: who owns the work, who interprets it, and who bears the consequences of restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, the boundaries between originals, reproductions and prints also remind us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Today high-resolution scans, 3D printing and digital files make a copy nearly indistinguishable from the original, and museums make facsimiles for display and teaching. Benjamin still holds, with a qualification: aura is not wholly in the object — it is also produced by the institutions built around the original, its collection, exhibition, authentication and story. When a copy hangs in a museum, compare what it loses with the aura it gains.

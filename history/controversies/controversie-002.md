@@ -7,97 +7,68 @@ aliases:
 - 《根特祭坛画》的归属与断代
 object_type: 艺术争议
 period: 15 世纪—至今
-dek_zh: 《根特祭坛画》的归属与断代：凡·艾克兄弟分工、修复与科学检测不断修改对作品的解释。
-dek_en: '《根特祭坛画》的归属与断代: 凡·艾克兄弟分工、修复与科学检测不断修改对作品的解释.'
+dek_zh: 一块祭坛画上的题记说：胡伯特开创，弟弟扬完成。四百年来，兄弟二人各画了什么，始终没有定论。
+dek_en: An inscription on the frame says Hubert began and his brother Jan finished. Four centuries later, what each
+  brother actually painted is still unresolved.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《根特祭坛画》的归属与断代是15 世纪—至今的著名争议，涉及凡·艾克兄弟分工、修复与科学检测不断修改对作品的解释。
-  en: '《根特祭坛画》的归属与断代 is a controversy of 15 世纪—至今 concerning: 凡·艾克兄弟分工、修复与科学检测不断修改对作品的解释.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 《根特祭坛画》（《神秘羔羊的膜拜》）1432 年 5 月 6 日告成，藏于根特圣巴沃大教堂。
+  en: The Ghent Altarpiece (Adoration of the Mystic Lamb) was completed on 6 May 1432 and stands in St Bavo's Cathedral,
+    Ghent.
+- zh: 画框题记称胡伯特（Hubert）先起稿，扬（Jan van Eyck）续成，委托人约多库斯·维德。
+  en: The frame quatrain names Hubert as originator and Jan van Eyck as finisher, commissioned by Jodocus Vijd.
+- zh: 1934 年《公正的审判者》一板被盗，至今下落不明。
+  en: In 1934 the panel of The Just Judges was stolen and has never been recovered.
+- zh: 2012—2020 年大修揭出羔羊原本的面貌：16 世纪有人给它添了“四只耳朵”。
+  en: The 2012–20 restoration revealed the lamb's original face, overpainted with an extra pair of ears in the 16th
+    century.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
+- type: artists
+  id: van-eyck
+- type: methods
+  id: oil-tempera
 - type: methods
   id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: chapters
+  id: 02-from-divine-to-human
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Ludwig von Baldass, Jan van Eyck, 1952
+  title_en: Ludwig von Baldass, Jan van Eyck, 1952
+- title_zh: C. J. Purtle 等关于根特祭坛画题记与修复的研究
+  title_en: Studies on the Ghent Altarpiece inscription and its restoration, incl. the Getty/KIK-IRPA project publications
+    (2012–2020)
+- title_zh: 比利时皇家文化遗产研究所（KIK-IRPA）：根特祭坛画修复报告（2012—2020）
+  title_en: 'Royal Institute for Cultural Heritage (KIK-IRPA): Ghent Altarpiece conservation reports (2012–2020)'
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-《根特祭坛画》的归属与断代是绘画史上一场持续于15 世纪—至今的争议，焦点是：凡·艾克兄弟分工、修复与科学检测不断修改对作品的解释。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+《根特祭坛画》立在比利时根特圣巴沃大教堂的维德礼拜堂里。它由多块橡木板组成，合拢与打开呈现两套画面：外侧是报喜与供养人，内侧是天使、亚当夏娃、先祖与先知，中央下幅是《神秘羔羊的膜拜》——多翼祭坛画里场面最大、人物最多的一幅。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+画框上刻着四行拉丁文题记，大意是：无人能比的画家胡伯特·范艾克开了头，弟弟扬·范艾克在他之后完成；约多库斯·维德出资，1432 年 5 月 6 日安放。这几行字是全部争论的起点。它把作品说成两兄弟的合奏，却没有说清各人画了哪几块。19 世纪以来，学者按风格把上部安静、近乎雕塑感的亚当夏娃与先知分给胡伯特，把下幅充满空气感与细节的群像分给扬；也有人认为胡伯特只是设计了构图，甚至怀疑这名字本身是后人所加。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。凡·艾克兄弟分工、修复与科学检测不断修改对作品的解释，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+支持“两兄弟”的证据还有同代文献中零星提到的胡伯特其人与他的早逝（1426 年）。反对者则指出，祭坛画上找不到任何一处能被独立证明属于另一位画家的笔触，题记用词也像是为了抬高作品的血统。至今没有定论：胡伯特的份额，比他是否真的存在更争论不休。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+作品自身的遭遇同样影响归属研究。1934 年，下幅左侧的《公正的审判者》一板被盗，同案的另一板随后归还，这一板却从此消失——今天展出的是一份复制。2012 至 2020 年，在盖蒂基金会资助下，比利时皇家文化遗产研究所完成了全面修复与检测：被 16 世纪某人添画成“四只耳朵”的羔羊，露出了原本的脸；被覆盖的旧层与早期修补也逐一记录下来。
 
-在教学中，《根特祭坛画》的归属与断代适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕15 世纪—至今的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+内层画面的题材又给争论添了砝码：《神秘羔羊的膜拜》中央是立在祭坛上的羔羊，血流入圣杯，左右是成群的天使、先知、法官、骑士、隐士与朝圣者，来自《启示录》的意象层层叠叠。对这幅画的命运，归属研究之外还有一段流亡史：它 1794 年被法军运到巴黎，1815 年归还；一战时被德国运往柏林，1920 年送回；二战中又被纳粹掠到奥地利的盐矿，1945 年才回到根特。每一次拆运，都带来新的面板分离与重新拼装。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解《根特祭坛画》的归属与断代，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。《根特祭坛画》的归属与断代可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。《根特祭坛画》的归属与断代的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论《根特祭坛画》的归属与断代应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，《根特祭坛画》的归属与断代之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，《根特祭坛画》的归属与断代也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+所以《根特祭坛画》的归属之争不只是“谁画的”：它牵涉题记能不能当证据、风格分析能被推到多远、修复揭出的旧层又算不算史料。看这件作品时，先让眼睛在兄弟二人的两种空气感之间比较，再去想一句题记如何能左右四百年的判断。
 
 ## English
 
-The ownership and dating of the "Ghent Altarpiece" is a controversy in the history of painting that lasts from the 15th century to the present day. The focus is: the division of labor, restoration and scientific testing of the Van Eyck brothers' constant revision of the interpretation of the work. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+The Ghent Altarpiece stands in the Vijd chapel of St Bavo's Cathedral. Its oak panels, closed and opened, show two different worlds: the Annunciation and the donors on the outside; angels, Adam and Eve, ancestors and prophets inside, with the Adoration of the Mystic Lamb filling the lower centre.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+A four-line Latin quatrain on the frame says, in effect: the painter Hubert van Eyck, than whom none was greater, began it; his brother Jan, second in art, completed it; Judocus Vijd paid for it, and it was set up on 6 May 1432. That inscription is where every argument starts — it names two brothers but never says who painted which panel. Since the 19th century scholars have given the still, sculptural Adam and Eve and the prophets above to Hubert, and the atmospheric, densely detailed crowd below to Jan; others think Hubert merely designed the scheme, and a few have doubted that he existed at all.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. The Van Eyck brothers' division of labor, restoration, and scientific testing constantly revised the interpretation of the work, which meant that neither party could just draw conclusions based on intuition, but had to explain the source of the evidence, its scope of application, and its uncertainty.
+For Hubert there are a few contemporary mentions and an early death (1426). Against, no passage of the painting can be independently tied to another hand, and the wording of the verse looks like a bid for pedigree. The size of Hubert's share, more even than his existence, remains open.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, appraisal, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art so that painting is no longer just an aesthetic matter within experts.
+The painting's own history interferes with the inquiry. In 1934 the Just Judges panel was stolen; a companion panel was returned, this one never was — what hangs today is a copy. From 2012 to 2020, under a Getty Foundation grant, Belgium's Royal Institute for Cultural Heritage restored and examined the whole altarpiece: the lamb recast with four ears by a 16th-century overpainter recovered its own face, and overpainted layers and earlier repairs were recorded one by one.
 
-In teaching, the attribution and dating of the "Ghent Altarpiece" are suitable as method examples: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Focusing on relevant documents, restoration reports, legal texts and commentaries from the 15th century to the present day, you can train material analysis, source criticism and ethical judgment.
+The iconography of the inner panels adds its own weight to the argument: at the centre the Lamb stands on an altar, its blood running into a chalice, flanked by crowds of angels, prophets, judges, knights, hermits and pilgrims drawn from the Book of Revelation. The painting also has a history of exile: carried to Paris by French troops in 1794 and returned in 1815; taken to Berlin in the First World War and returned in 1920; seized by the Nazis in 1940 and recovered from a salt mine in Austria in 1945. Every removal meant panels separated and reassembled again.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand the attribution and dating of the Ghent Altarpiece is to understand how painting is constantly redefined in social conflicts, and why the meaning of a work is never limited to the canvas.
-
-The time scale of the dispute is important. The attribution and dating of the Ghent Altarpiece may have been viewed as a technical issue at the time, but became an ethical issue decades later, and were recast as an issue of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of the attribution and dating of the Ghent Altarpiece are not limited to public opinion; it may give rise to new archival disclosure requirements, independent review committees, or transnational legal frameworks, thereby redistributing power between experts, collectors, and the public.
-
-In writing and teaching, discussions about the attribution and dating of the Ghent Altarpiece should avoid turning complex evidence into a moral allegory. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the reason why the attribution and dating of the Ghent Altarpiece is brought up again and again is because it goes to the very foundation of artistic value: who owns the work, who interprets it, and who bears the consequences of its restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, the attribution and dating of the Ghent Altarpiece also remind us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+So the attribution debate is not only about who held the brush. It asks whether an inscription counts as evidence, how far stylistic analysis can go, and whether layers uncovered in conservation become documents in their own right. Look first at the two kinds of air in the altarpiece, then ask how four lines of verse could govern four centuries of judgement.

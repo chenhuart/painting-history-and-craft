@@ -7,97 +7,73 @@ aliases:
 - 恽寿平论画
 object_type: 画论
 period: 17 世纪
-dek_zh: 恽寿平论画：以南田画跋讨论没骨、逸气与写生。
-dek_en: '恽寿平论画: 以南田画跋讨论没骨、逸气与写生.'
+dek_zh: 恽寿平以“没骨”画花，不用墨线而立形；“作画在摄情，不可使鉴画者不生情”——他把画说成一种情感的传递。
+dek_en: Yun Shouping painted flowers without outlines ('boneless') and described painting as 'capturing feeling'
+  so that the viewer cannot help but respond.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 恽寿平论画成于中国17 世纪。
-  en: 恽寿平论画 was written in 中国 in 17 世纪.
-- zh: 以南田画跋讨论没骨、逸气与写生。
-  en: 以南田画跋讨论没骨、逸气与写生.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 恽寿平（1633—1690），名格，号南田，常州人；与四王、吴历并称“清初六家”。
+  en: Yun Shouping (1633–1690), style Nantian, of Changzhou, is counted with the Four Wangs and Wu Li among the
+    Six Masters of the early Qing.
+- zh: 他复兴“没骨”花卉：不用墨线勾勒，直接以色彩点染成形，追法北宋徐崇嗣。
+  en: He revived 'boneless' flower painting — colour modelling forms directly, without ink outline — after Xu Chongsi
+    of the Northern Song.
+- zh: “笔墨本无情，不可使运笔墨者无情。作画在摄情，不可使鉴画者不生情。”
+  en: '''Brush and ink have no feeling; let not him who wields them be without feeling. To paint is to capture feeling,
+    so that the viewer cannot but feel.'''
+- zh: “俗人论画，皆以设色为易，岂知渲染极难。画至着色，如入炉镕，重加锻炼，火候稍差，前功尽弃。”
+  en: '''The vulgar think colouring easy; they do not know how hard the washes are. To come to colour is like entering
+    the furnace — one wrong turn of the fire and all is lost.'''
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: movements
+  id: qing-court
+- type: artists
+  id: shen-zhou
+- type: chapters
+  id: 15-ming-qing-literati
+- type: trails
+  id: everyday
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 恽寿平《南田画跋》《瓯香馆集》
+  title_en: Yun Shouping, Nantian huaba; Ouxiang guan ji
+- title_zh: 恽寿平《没骨花卉册》等作品
+  title_en: Yun Shouping, albums of boneless flowers
+- title_zh: 故宫博物院、上海博物馆藏恽寿平作品及研究
+  title_en: Yun Shouping holdings and research, Palace Museum and Shanghai Museum
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-恽寿平论画是中国17 世纪的重要画论文献，内容要点是：以南田画跋讨论没骨、逸气与写生。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+恽寿平（1633—1690），名格，字寿平，号南田，常州武进人。他是清初最有独创性的画家之一，与王时敏、王鉴、王翚、王原祁、吴历并列，合称“清初六家”（四王吴恽）。
 
-理解恽寿平论画，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。以南田画跋讨论没骨、逸气与写生，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+他的名声主要来自“没骨”花卉。所谓没骨，是不用墨线勾出轮廓，而以色彩直接点染出花瓣、叶片与枝干的形状和转折。此法传为北宋徐崇嗣所创，元明以后渐失其传；恽寿平以写生入手，加以恢复，画出的花“如生”，清润明丽。他的《南田画跋》里留下了大量画论。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+最著名的是“摄情”说：“笔墨本无情，不可使运笔墨者无情。作画在摄情，不可使鉴画者不生情。”——笔墨本身是没有情的，但握笔的人不能没有情；作画是为了“摄”住那份情，好让看画的人也生出情来。这句话把“情”放在了笔墨与形色之上，也点出了他的创作态度：要对物写生，对花“传神”。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+他论设色也说得很实在：“俗人论画，皆以设色为易，岂知渲染极难。画至着色，如入炉镕，重加锻炼，火候稍差，前功尽弃。”色彩在他那里是一道比用墨还难的关。
 
-恽寿平论画也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+没骨法听来简单，做法却细：先以极淡的墨或色定形，再以含水的颜色一次染就，趁湿在瓣尖点上浓色或注入清水（所谓“撞水”“撞粉”），让色与色在纸上自然渗开；半干时再补花心、勾茎、点叶。他早年也画山水，后来“舍山水而专工花卉”，方有“常州派”的名声。
 
-对今天的读者，恽寿平论画提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把恽寿平论画与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+恽寿平晚年贫病，画名却大，仿冒他的赝本在当时就很多，他曾在题跋里为此感叹。今天博物馆里署“恽南田”的作品，有一部分实为后人仿作——风格与笔性仍是他那一派，而真假之间，正可见一个画派流传之广。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。恽寿平论画中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把恽寿平论画与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让恽寿平论画的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，恽寿平论画既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，恽寿平论画常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+恽寿平开创的“常州画派”在清代影响极大，乾隆、嘉庆年间的花鸟画家几乎都学他。读他的画，先看那花瓣的“没骨”怎样靠水与色晕开，再读《南田画跋》里讲“摄情”的那几句，就知道他画的不只是花的样子，更是看花人的那一点心动。
 
 ## English
 
-Yun Shouping's "On Painting" is an important painting theory document in China in the 17th century. The main points of the content are: discussing bonelessness, elegance and sketching with the postscript of Nantian's paintings. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Yun Shouping (1633–1690), born Yun Ge, style Nantian, came from Changzhou. One of the most original painters of the early Qing, he is ranked with the Four Wangs and Wu Li among the 'Six Masters'.
 
-To understand Yun Shouping's painting theory, we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. Using the postscript of Nantian's paintings to discuss bonelessness, elegance and sketching, this idea not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+His fame rests on 'boneless' (mogu) flower painting: no ink outline, only colour laid directly to build petals, leaves and stems through their turning forms. The method was attributed to Xu Chongsi of the Northern Song and had nearly died out; Yun revived it by painting from life, and his flowers look fresh and bright, almost breathing. The Nantian huaba (Colophons on Painting) collects his theory.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+Its best-known idea is 'capturing feeling': 'Brush and ink have no feeling; let not him who wields them be without feeling. To paint is to capture feeling, so that he who looks cannot but feel.' Feeling outranks ink and colour; the painter must observe the flower 'from life' and convey its spirit.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+On colour he is very concrete: 'The vulgar think colouring easy; they do not know how hard the washes are. To come to colour is like entering the furnace — one wrong turn of the fire and all previous work is lost.'
 
-Yun Shouping's theory of painting also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Mogu sounds simple and is not: a very light outline in pale ink or colour, then a single wet wash, and while it is still damp a stronger colour dropped on the petal tips or clear water let in (the so-called 'bumping water' and 'bumping powder') so that the colours bleed into one another; when half dry come the heart of the flower, the stems, the leaf dots. Yun began as a landscape painter and turned to flowers alone, and the Changzhou school was the result.
 
-For today's readers, Yun Shouping's paintings provide not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and inherited. Putting Yun Shouping's theory of painting together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+Yun was poor and ill in his last years, yet famous enough that forgeries of his work multiplied in his lifetime and he complained of them in his colophons. Some of the 'Yun Nantian' pictures in museums today are later pastiches — in style and touch still of his school, and testimony to how far it spread.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Yun Shouping's paintings have been translated and misunderstood many times before they became familiar terms today. Therefore, you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Yun Shouping's painting theory with the works of his contemporaries, we can see how the theory was selected, bypassed or reinterpreted. This is closer to historical reality than treating painting theory as an operating manual.
-
-Cross-cultural comparison can make the uniqueness of Yun Shouping's paintings clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Therefore, Yun Shouping's Theory of Painting is both a historical document and a still-growing interpretative tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Yun Shouping's paintings were often compiled, excerpted and turned into textbooks by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+The Changzhou school Yun founded dominated Qing flower painting for a century. Look at his petals first — see how water and colour bleed into shape without a line — then read the passage on 'capturing feeling': what he painted was not only the flower but the little stir in the one who looked.

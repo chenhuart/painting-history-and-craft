@@ -7,97 +7,66 @@ aliases:
 - 丢勒《测量指南》
 object_type: 画论
 period: '1525'
-dek_zh: 丢勒《测量指南》：将几何、比例与透视用于画家训练。
-dek_en: '丢勒《测量指南》: 将几何、比例与透视用于画家训练.'
+dek_zh: 1525 年，丢勒用德语写了一本《测量指南》：用木刻图教画家画透视、画圆、量比例——北方文艺复兴的一本“数学画法书”。
+dek_en: 'In 1525 Dürer published a book of measurement in German: woodcuts teaching artists perspective, circles
+  and proportion — a mathematics of painting for the northern Renaissance.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 丢勒《测量指南》成于德意志1525。
-  en: 丢勒《测量指南》 was written in 德意志 in 1525.
-- zh: 将几何、比例与透视用于画家训练。
-  en: 将几何、比例与透视用于画家训练.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 阿尔布雷希特·丢勒（1471—1528），纽伦堡画家、版画家与理论家，曾两度赴意大利（1494—95、1505—07）。
+  en: Albrecht Dürer (1471–1528), painter, printmaker and theorist of Nuremberg, travelled twice to Italy (1494–95,
+    1505–07).
+- zh: 《测量指南》（Underweysung der Messung）1525 年于纽伦堡出版，是第一部用德文写的几何学著作。
+  en: Underweysung der Messung appeared at Nuremberg in 1525, the first geometry book in German.
+- zh: 书中的木刻插图教人用网格把立体物画到纸上，被称为“丢勒的网格”。
+  en: Its woodcut illustrations teach transferring solid objects on to paper through a grid — 'Dürer's grid'.
+- zh: 另有《人体比例四书》（1528），把人体比例当作可测量、可变化的系统。
+  en: The Four Books on Human Proportion (1528) treated human proportion as a measurable, variable system.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
+- type: artists
+  id: durer
 - type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+  id: copper-etching
+- type: methods
+  id: woodcut
+- type: chapters
+  id: 02-from-divine-to-human
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Albrecht Dürer, Underweysung der Messung, Nürnberg, 1525
+  title_en: Albrecht Dürer, Underweysung der Messung, Nuremberg, 1525
+- title_zh: Albrecht Dürer, Vier Bücher von menschlicher Proportion, 1528
+  title_en: Albrecht Dürer, Vier Bücher von menschlicher Proportion, 1528
+- title_zh: Erwin Panofsky, The Life and Art of Albrecht Dürer, 1943
+  title_en: Erwin Panofsky, The Life and Art of Albrecht Dürer, 1943
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-丢勒《测量指南》是德意志1525的重要画论文献，内容要点是：将几何、比例与透视用于画家训练。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+阿尔布雷希特·丢勒（1471—1528）是纽伦堡的画家、版画家与理论家。他两次翻越阿尔卑斯山到意大利（1494—95 年、1505—07 年），把那里的透视与比例带回北方。1525 年，他在纽伦堡出版了《测量指南》（Underweysung der Messung，全名意为“用圆规与直尺测量之教程”），并用大量木刻插图讲解。
 
-理解丢勒《测量指南》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。将几何、比例与透视用于画家训练，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+这本书是第一部用德语写成的几何学著作。它从曲线、直线讲到平面、立体，再到多面体；对画家最有用的是透视部分：怎样把平面上的图形按视点投到画面上，怎样把立体的物件——比如一把鲁特琴（lute）——通过一个方格网一格一格地转画到纸上。后世的教程插图里常摹绘的“画家隔网画琴”就出自这里。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+他还把“测量”用于人体。1528 年出版的《人体比例四书》研究人体的比例关系，把不同的身长、肩宽、头身比列为可以测量和比较的图样，并承认“美”是相对的、可以有多种比例。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+丢勒对透视的兴趣不止于画法。他那幅“画家用网格画琴”的木刻后来被反复引用，成了“透视是一种人工建构”的象征。他自己也刻过《亚当与夏娃》（1504）这样把人体比例与古典理想结合的铜版画；他相信比例的美是“可测量的”，却又承认单一的“完美比例”并不存在。
 
-丢勒《测量指南》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+《测量指南》后来成了北方艺术家学透视的入门书。丢勒在书的末章感叹：几何是一切艺术的“真正基础”；一个画家懂了几何，才能不被眼睛的错觉牵着走。
 
-对今天的读者，丢勒《测量指南》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把丢勒《测量指南》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
-
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。丢勒《测量指南》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把丢勒《测量指南》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让丢勒《测量指南》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，丢勒《测量指南》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，丢勒《测量指南》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+丢勒的意义在于：他把画家从“手艺”带进“数学”。在阿尔卑斯山以北，他是第一个把文艺复兴的透视术、比例论写成教材的人。读《测量指南》，可把它当作北方文艺复兴的一件“技术文献”——它既是画法书，也是数学书。
 
 ## English
 
-Dürer's "Measuring Guide" is an important German painting theory document from 1525. The main points of the content are: using geometry, proportion and perspective for painter training. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Albrecht Dürer (1471–1528) was a painter, printmaker and theorist of Nuremberg. Twice he crossed the Alps to Italy (1494–95, 1505–07) and brought perspective and proportion back north. In 1525 he published at Nuremberg the Underweysung der Messung — 'instruction in measurement with compass and ruler' — illustrated with woodcuts of his own design.
 
-To understand Dürer's "Guide to Measurement", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The idea of ​​using geometry, proportion and perspective in the training of painters not only responded to specific works but also competed for the right to interpret in the painting circle at the time.
+The book is the first work of geometry written in German. It moves from curves and straight lines to planes, solids and polyhedra, and its central lesson for painters is perspective: how to project a figure on to the picture plane, and how to transfer a solid object — a lute, for instance — square by square through a grid. The woodcut of an artist drawing a lute through a gridded frame, endlessly reproduced, comes from here.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+He also applied measurement to the body. The Four Books on Human Proportion (1528) treats stature, shoulder width and head-to-body ratios as measurable and comparable types, and concedes that beauty is relative — there are many proportions.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+Dürer's interest in perspective went beyond technique. His woodcut of an artist drawing a lute through a gridded frame was quoted so often that it became the emblem of perspective as a construction. In his engraved Adam and Eve (1504) he joined human proportion to the classical ideal; and while he held that the beauty of proportion was measurable, he admitted that no single perfect proportion exists.
 
-Dürer's "Guide to Measurement" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+The Underweysung became the northern painter's primer of perspective. Dürer closes by calling geometry the 'true foundation' of all art: only a painter who knows it can keep from being led by the eye's illusions.
 
-For today's readers, Dürer's "Guide to Measurement" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Dürer's "Guide to Measurement" together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
-
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Dürer's "Guide to Measurement" have been translated and misunderstood many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Dürer's "Measuring Guide" with contemporaneous works shows how theories were selected, bypassed or reinterpreted, which is closer to historical reality than treating painting theory as an operating instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Dürer's Guide to Measurement clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Dürer's Guide to Measurement is therefore both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Dürer's "Guide to Measurement" was often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Dürer's importance is that he brought the painter from craft into mathematics. North of the Alps he was the first to turn Renaissance perspective and proportion into a textbook. Read the Underweysung as a document of northern technology: a painting manual that is also a mathematics book.

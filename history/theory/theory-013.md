@@ -7,93 +7,70 @@ aliases:
 - 阿尔伯蒂《论绘画》
 object_type: 画论
 period: '1435'
-dek_zh: 阿尔伯蒂《论绘画》：以透视、绘画起源与画家德性奠定文艺复兴理论。
-dek_en: '阿尔伯蒂《论绘画》: 以透视、绘画起源与画家德性奠定文艺复兴理论.'
+dek_zh: 1435 年，阿尔伯蒂用拉丁文写下《论绘画》：把画面当作一扇开向世界的窗，第一次系统讲述了线性透视与“historia”。
+dek_en: 'In 1435 Alberti wrote On Painting in Latin: the picture as an open window, the first systematic account
+  of linear perspective, and the ''historia'' as the painter''s highest task.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 阿尔伯蒂《论绘画》成于意大利1435。
-  en: 阿尔伯蒂《论绘画》 was written in 意大利 in 1435.
-- zh: 以透视、绘画起源与画家德性奠定文艺复兴理论。
-  en: 以透视、绘画起源与画家德性奠定文艺复兴理论.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 莱昂·巴蒂斯塔·阿尔伯蒂（1404—1472），佛罗伦萨人文主义者、建筑师，著《论绘画》《论建筑》等。
+  en: Leon Battista Alberti (1404–1472), Florentine humanist and architect, wrote On Painting and On Building.
+- zh: 《论绘画》1435 年（拉丁文，De pictura）成稿，次年译成意大利文，题献给布鲁内莱斯基。
+  en: De pictura was written in Latin in 1435 and translated into Italian the next year, dedicated to Brunelleschi.
+- zh: 全书三卷：第一卷讲点线面与透视；第二卷讲“historia”（叙事画）与构图；第三卷讲画家的修养。
+  en: 'Three books: points, lines and perspective; the ''historia'' and composition; the painter''s education.'
+- zh: “开窗”比喻：他说画面应像一扇开着的窗，透过它看见所画的世界。
+  en: 'The window: the picture surface should be thought of as an open window through which the painted world is
+    seen.'
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
+- type: chapters
+  id: 02-from-divine-to-human
 - type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+  id: fresco-buon
+- type: institutions
+  id: institution-001
+- type: theory
+  id: theory-014
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Leon Battista Alberti, De pictura, 1435（意大利文版 Della pittura, 1436）
+  title_en: Leon Battista Alberti, De pictura (1435); Della pittura (1436)
+- title_zh: Cecil Grayson 英译, On Painting, Penguin, 1991
+  title_en: Cecil Grayson (trans.), On Painting, Penguin, 1991
+- title_zh: Martin Kemp, The Science of Art, 1990
+  title_en: Martin Kemp, The Science of Art, 1990
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-阿尔伯蒂《论绘画》是意大利1435的重要画论文献，内容要点是：以透视、绘画起源与画家德性奠定文艺复兴理论。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+莱昂·巴蒂斯塔·阿尔伯蒂（1404—1472）是佛罗伦萨的人文主义者、作家、建筑师——他写过《论建筑》，也为里米尼的圣弗朗切斯科教堂与佛罗伦萨的鲁切拉伊宫操刀过设计。1435 年，他用拉丁文写成《论绘画》（De pictura），次年自己译成意大利文，题献给建筑师布鲁内莱斯基。
 
-理解阿尔伯蒂《论绘画》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。以透视、绘画起源与画家德性奠定文艺复兴理论，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+全书分三卷。第一卷从“点、线、面”讲起，把几何带进绘画：他给出线性透视的做法——先定地平线与视点（punto centrico），再以距离使景物的尺度随远近递减。他还提出一个著名的比喻：画面应当被设想成一扇开着的窗，画家透过它看见并描下外面的世界。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+第二卷讨论“historia”即叙事画，是全书的重心。他把构图分为三部分：轮廓（circumscriptio）、构成（compositio）与受光（receptio luminum）；又要求人物有动作、有情感（affetti），让看画的人被故事打动——他说，好画不仅让人看见，还要让人“感受到”。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+第三卷谈画家应该是什么样的人：要懂几何，要通文墨，要结交诗人与学者。文艺复兴后来所说的“画家不再是匠人，而是有学问的人”，在这里已被写下。
 
-阿尔伯蒂《论绘画》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+在方法上，阿尔伯蒂还给了画家一件实用的道具——“面纱”（velo）：一块画好方格的薄纱，隔纱看对象，把所见的格子一一摹到同样划格的纸面上。这把“看”变成了“量”，与他的透视理论互为表里。他还把画面分成轮廓、平面之间的组合（compositio）与明暗的铺陈三个层次，后来的学院教学大致沿用了这个框架。
 
-对今天的读者，阿尔伯蒂《论绘画》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把阿尔伯蒂《论绘画》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+《论绘画》在 16 世纪已有印本流传，成为意大利画家手边的读本。它把绘画从“手艺”抬到了“学问”的行列——与诗歌、修辞并列；后来文艺复兴画家的自我期许，几乎都以这本书为范。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。阿尔伯蒂《论绘画》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把阿尔伯蒂《论绘画》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让阿尔伯蒂《论绘画》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，阿尔伯蒂《论绘画》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，阿尔伯蒂《论绘画》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
+《论绘画》是西方艺术理论的开山之作之一。达·芬奇的手稿、瓦萨里的《名人传》与学院的透视教学，都可以看作它的延伸。读这一页，可对照布鲁内莱斯基与马萨乔的作品，感受那个“开窗”的比喻怎样在壁画上第一次被兑现。
 
 ## English
 
-Alberti's "On Painting" is an important Italian painting theory document from 1435. The main points of the content are: establishing the Renaissance theory based on perspective, the origin of painting and the painter's virtue. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Leon Battista Alberti (1404–1472) was a Florentine humanist, writer and architect — the author of On Building, the designer of the Tempio Malatestiano at Rimini and the Rucellai Palace in Florence. In 1435 he wrote De pictura (On Painting) in Latin and translated it himself into Italian the following year, dedicating it to Brunelleschi.
 
-To understand Alberti's "On Painting", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The Renaissance theory was based on perspective, the origin of painting and the virtues of painters. This idea not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+The first book begins with points, lines and planes and brings geometry into painting: it sets out a method of linear perspective — fix the horizon and the central vanishing point, and let size fall with distance. He also offers the famous figure that the picture plane should be thought of as an open window through which the painter looks out and draws the world.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+The second book, on the 'historia', is the heart of the work. Composition is divided into circumscription (outline), composition and the reception of light; figures must move and feel (affetti), so that the spectator is stirred — a good picture should make one not merely see but feel.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+The third book asks what kind of person a painter should be: learn geometry, read literature, keep company with poets and scholars. The Renaissance claim that the painter is a scholar rather than a craftsman is already stated here.
 
-Alberti's "On Painting" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+He also gave painters a practical device, the 'veil' (velo): a fine cloth ruled with a grid, through which one looks at the object and copies square by square on to ruled paper. Seeing becomes measuring, and the device is the counterpart of his perspective. He further divides the picture into outline, composition of planes, and the reception of light — the framework the academies later kept.
 
-For today's readers, Alberti's "On Painting" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and inherited. Putting Alberti's "On Painting" together with specific works, studio materials and institutions, we can see how concepts are embodied in brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+Printed in the 16th century, De pictura became a handbook on Italian painters' desks. It lifted painting from craft into learning, beside poetry and rhetoric; the self-image of the Renaissance artist was formed on it.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Alberti's "On Painting" have been translated and misread many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Alberti's "On Painting" with contemporary works shows how theories were selected, bypassed or reinterpreted, which is closer to historical reality than treating the theory of painting as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Alberti's On Painting clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Alberti's On Painting is thus both a historical document and a still-growing interpretative tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Alberti's "On Painting" was often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
+On Painting is one of the founding texts of Western art theory. Leonardo's notebooks, Vasari's Lives and the perspective lessons of the academies all extend it. Read this page beside Masaccio and Brunelleschi, and see how the window simile was first cashed out on a wall.

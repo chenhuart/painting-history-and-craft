@@ -7,97 +7,70 @@ aliases:
 - 雷诺兹《讲演录》
 object_type: 画论
 period: 18 世纪
-dek_zh: 雷诺兹《讲演录》：学院派趣味、历史画等级与“大风格”。
-dek_en: '雷诺兹《讲演录》: 学院派趣味、历史画等级与“大风格”.'
+dek_zh: 雷诺兹作为皇家美术学院首任院长，连讲十五年“大风格”：艺术要表现普遍的自然，而不是偶然的细节。
+dek_en: 'As first President of the Royal Academy, Reynolds lectured for fifteen years on the ''grand style'': art
+  should show general nature, not accidental detail.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 雷诺兹《讲演录》成于英国18 世纪。
-  en: 雷诺兹《讲演录》 was written in 英国 in 18 世纪.
-- zh: 学院派趣味、历史画等级与“大风格”。
-  en: 学院派趣味、历史画等级与“大风格”.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 约书亚·雷诺兹（1723—1792）1768 年出任英国皇家美术学院首任院长。
+  en: Joshua Reynolds (1723–1792) became the first President of the Royal Academy in 1768.
+- zh: 1769—1790 年间在学院年度颁奖礼上作了十五篇演讲，合称《讲演录》（Discourses on Art）。
+  en: His fifteen Discourses were delivered at the Academy's annual prize-giving between 1769 and 1790.
+- zh: 他主张“大风格”（grand style）：画家应表现“普遍的自然”，而非个别细节；历史画为最高画种。
+  en: He urged the 'grand style' — general nature rather than particular detail — with history painting as the highest
+    kind.
+- zh: 布莱克等后来的艺术家在书页上写下激烈的反驳，把他当作学院正统的靶子。
+  en: Blake and later artists wrote furious annotations in their copies, making him the target of academic orthodoxy.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: institutions
+  id: institution-001
+- type: movements
+  id: neoclassicism
+- type: movements
+  id: romanticism
+- type: artists
+  id: turner
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Joshua Reynolds, Discourses on Art, 1769–1790
+  title_en: Joshua Reynolds, Discourses on Art, 1769–1790
+- title_zh: Robert R. Wark (ed.), Discourses on Art, Yale, 1997
+  title_en: Robert R. Wark (ed.), Discourses on Art, Yale University Press, 1997
+- title_zh: William Blake, Annotations to Reynolds' Discourses, c. 1808
+  title_en: William Blake, Annotations to Reynolds' Discourses, c. 1808
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-雷诺兹《讲演录》是英国18 世纪的重要画论文献，内容要点是：学院派趣味、历史画等级与“大风格”。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+约书亚·雷诺兹（1723—1792）是 18 世纪英国最有影响的肖像画家，1768 年英国皇家美术学院成立时任第一任院长。从 1769 年起，他在学院每年的颁奖典礼上作一次演讲，到 1790 年共十五篇，合称《讲演录》（Discourses on Art）。
 
-理解雷诺兹《讲演录》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。学院派趣味、历史画等级与“大风格”，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+《讲演录》的核心是“大风格”（grand style）。第三篇讲得最集中：画家不应停留在个别的、偶然的细节上，而要表现“普遍的自然”——那些在所有人、所有时代身上都成立的形体与情感；因此要学会从古代大师那里归纳出“理想的美”。他还立了画种的等级：历史画最高，肖像与风景次之，静物最低——而画家要想“伟大”，就得画历史画。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+这些话其实是在为英国画家开药方：要练素描，要画人体，要临摹古物，要读诗与史。他要学生看的榜样是拉斐尔、米开朗基罗与雷吉安——这就是后来所谓“学院派”的标准配置。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+但《讲演录》也有其封闭的一面：它把美的标准定在少数古代范本上，把“个别”“偶然”贬低为琐碎。后来的英国画家威廉·布莱克在自己的《讲演录》上写满边注，逐条批驳说这是“对天才的压制”；19 世纪的拉斐尔前派与浪漫主义也都在反叛它。
 
-雷诺兹《讲演录》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+十五篇演讲里，第三篇（1770 年）讲“大风格”最系统；第七篇论素描与色彩，第十四篇讲艺术家的性格。他还强调“趣味”可以训练：看最好的作品、与最懂的人交往、多读好书。这句话后来被学院奉为箴言，也成了 19 世纪反学院派艺术家嘲讽的对象。
 
-对今天的读者，雷诺兹《讲演录》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把雷诺兹《讲演录》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+他自己的肖像画也在实践这套理论：让贵妇扮作缪斯、让海军军官坐在岩石上，引用米开朗基罗的姿势与拉斐尔的构图。他要的“大风格”，既是讲给学生听的，也是画给同代人看的。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。雷诺兹《讲演录》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把雷诺兹《讲演录》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让雷诺兹《讲演录》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，雷诺兹《讲演录》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，雷诺兹《讲演录》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+读《讲演录》，既可以把它当作 18 世纪学院艺术的“教科书”，也可以当作后来现代艺术反叛的那个“敌人”。它的主张与它的局限，是同一件事。
 
 ## English
 
-Reynolds' "Lectures" is an important British painting theory document in the 18th century. The main points of the content are: academic taste, historical painting hierarchy and "grand style". The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Joshua Reynolds (1723–1792) was the most influential English portrait painter of the 18th century and became the first President of the Royal Academy in 1768. From 1769 he gave a speech at the Academy's annual prize-giving; fifteen of them, down to 1790, make up the Discourses on Art.
 
-To understand Reynolds' "Lectures", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The idea of ​​academic taste, historical painting hierarchy and "grand style" not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+Its core is the 'grand style'. The third Discourse is the most concentrated statement: the painter should not rest in particular, accidental detail but present 'general nature' — the forms and passions common to all people at all times — and should extract 'ideal beauty' from the old masters. He also ranks the genres: history painting highest, portrait and landscape below, still life lowest; to be great, a painter must paint history.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+The advice was a prescription for English artists: draw, draw from the nude, copy the antique, read poetry and history. The models offered are Raphael, Michelangelo and the Bolognese — the standard repertoire of what we now call academic art.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+But the Discourses close doors as well. Beauty is fixed in a few ancient examples; the particular and accidental is demoted. William Blake filled his copy with angry annotations calling it a suppression of genius, and the Pre-Raphaelites and the Romantics rebelled against it in the next century.
 
-Reynolds' Lectures also have historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Of the fifteen Discourses, the third (1770) is the fullest on the grand style; the seventh treats drawing and colour, the fourteenth the artist's character. Taste, he insists, can be trained — look at the best works, keep the best company, read good books. The maxim became a motto of the academies and a target for the rebels of the next century.
 
-For today's readers, Reynolds' "Lectures" provide not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and inherited. Putting Reynolds' "Lectures" together with specific works, studio materials and systems, we can see how concepts are embodied in brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+His own portraits practise the theory: sitters cast as muses, a naval officer seated on a rock, poses quoted from Michelangelo and compositions from Raphael. The grand style was meant for the lecture room and for his own canvases at once.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Reynolds' Lectures have been transcribed and misread many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Reynolds' Lectures with contemporary works reveals how theories were selected, bypassed, or reinterpreted. This is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Reynolds' Lectures clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Reynolds' Lectures are thus both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Reynolds' "Lectures" are often selected, excerpted and turned into textbooks by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Read the Discourses both as the textbook of 18th-century academic art and as the enemy that modern art defined itself against. Its programme and its limits are the same thing.

@@ -7,97 +7,69 @@ aliases:
 - 女性艺术家为何被遗忘
 object_type: 艺术争议
 period: 20 世纪以后
-dek_zh: 女性艺术家为何被遗忘：诺克林式追问揭示学院、展览与艺术史叙事的结构性排除。
-dek_en: '女性艺术家为何被遗忘: 诺克林式追问揭示学院、展览与艺术史叙事的结构性排除.'
+dek_zh: 1971 年，琳达·诺克林问了一个简单的问题：“为什么没有伟大的女性艺术家？”答案不在天赋，而在制度。
+dek_en: 'In 1971 Linda Nochlin asked a simple question: ''Why have there been no great women artists?'' The answer
+  lay not in talent but in institutions.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 女性艺术家为何被遗忘是20 世纪以后的著名争议，涉及诺克林式追问揭示学院、展览与艺术史叙事的结构性排除。
-  en: '女性艺术家为何被遗忘 is a controversy of 20 世纪以后 concerning: 诺克林式追问揭示学院、展览与艺术史叙事的结构性排除.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 巴黎国立高等美术学院直到 1897 年才正式招收女生，此前女性无法接受系统的人体与历史画训练。
+  en: The École des Beaux-Arts in Paris only admitted women in 1897; until then they had no access to the figure
+    and history-painting training that made a academic career.
+- zh: 1971 年琳达·诺克林在《ARTnews》发表《为什么没有伟大的女性艺术家？》，把问题指向体制而非天才。
+  en: Linda Nochlin's 'Why Have There Been No Great Women Artists?' appeared in ARTnews in 1971 and pointed to institutions
+    rather than genius.
+- zh: 1976 年哈里斯与诺克林在洛杉矶郡立美术馆策划《1550—1950 年的女性艺术家》。
+  en: In 1976 Ann Sutherland Harris and Nochlin curated Women Artists, 1550–1950 at the Los Angeles County Museum
+    of Art.
+- zh: 阿特米希娅、贝尔特·莫里索、罗莎·博纳尔等作品，曾长期被归入“无名氏”或男性亲属名下。
+  en: Works by Artemisia Gentileschi, Berthe Morisot and Rosa Bonheur were long catalogued as anonymous or reassigned
+    to male relatives.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: artists
+  id: frida-kahlo
+- type: trails
+  id: room-of-women-painters
+- type: trails
+  id: who-paints-anonymous-women
+- type: chapters
+  id: 17-modernism-fracture
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Linda Nochlin, 'Why Have There Been No Great Women Artists?', ARTnews, January 1971
+  title_en: Linda Nochlin, 'Why Have There Been No Great Women Artists?', ARTnews, January 1971
+- title_zh: Ann Sutherland Harris & Linda Nochlin, Women Artists, 1550–1950, LACMA, 1976
+  title_en: Ann Sutherland Harris & Linda Nochlin, Women Artists, 1550–1950, LACMA, 1976
+- title_zh: Guerrilla Girls, The Guerrilla Girls' Bedside Companion to the History of Western Art, 1998
+  title_en: Guerrilla Girls, The Guerrilla Girls' Bedside Companion to the History of Western Art, 1998
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-女性艺术家为何被遗忘是绘画史上一场持续于20 世纪以后的争议，焦点是：诺克林式追问揭示学院、展览与艺术史叙事的结构性排除。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+20 世纪 70 年代以前，西方美术馆的“大师”名单里几乎只有男性。1971 年，艺术史家琳达·诺克林（Linda Nochlin）在《ARTnews》上发表《为什么没有伟大的女性艺术家？》，她没有把原因归于“女性缺乏天才”，而是把问题改写：伟大的艺术家是怎样被造就的？谁有机会进学院、画裸体模特、画历史画、拿罗马大奖？——女性的缺席，首先是制度的缺席。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+制度层面的排斥很具体：巴黎的皇家绘画与雕塑学院长期不收女性；国立高等美术学院到 1897 年才正式接纳女生。在此之前，女性不能参加人体写生课，也就画不了当时最受尊重的历史画与宗教画，无法参加罗马大奖的角逐，进不了官方展览与沙龙。没有这些台阶，“伟大”二字根本无从谈起。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。诺克林式追问揭示学院、展览与艺术史叙事的结构性排除，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+即便有例外，后世的书也常把它们抹去。阿特米希娅·真蒂莱斯基（Artemisia Gentileschi，1593—1653）当年声名不小，作品在 19 世纪后却逐渐被归为“无名氏”或她父亲奥拉齐奥的名下；贝尔特·莫里索、玛丽·卡萨特被视为“印象派的朋友”，罗莎·博纳尔、拉维妮娅·丰塔纳、索福尼斯巴·安圭索拉的名字则淡出画史。作品被“遗忘”的机制很朴素：不给作品编目、不写进教科书、不收藏、不展览。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+1970 年代的运动改变了这一局面。1976 年，安·萨瑟兰·哈里斯与诺克林在洛杉矶郡立美术馆策划了《1550—1950 年的女性艺术家》，第一次系统地把她们放回画史；1985 年，匿名艺术家团体“游击队女孩”发海报讽刺纽约大都会艺术博物馆：现代艺术部女性艺术家不到 5%，裸体却有 85% 是女性。1987 年，国家女性艺术博物馆在华盛顿成立。
 
-在教学中，女性艺术家为何被遗忘适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕20 世纪以后的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+这些名字今天重新被人记起：2016 年伦敦国家美术馆为阿特米希娅·真蒂莱斯基举办大型回顾展，2020 年她的《茱迪特斩首荷罗孚尼》在佛罗伦萨乌菲齐修复后展出，2022 年巡回至伦敦；2024 年，罗莎·博纳尔的一幅《马市》以数百万英镑成交。美术馆的收藏比例虽仍失衡，但被遗忘者的名单正在变短——这本身就是那篇文章留下的成果。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解女性艺术家为何被遗忘，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。女性艺术家为何被遗忘可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。女性艺术家为何被遗忘的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论女性艺术家为何被遗忘应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，女性艺术家为何被遗忘之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，女性艺术家为何被遗忘也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+今天的答案已不那么简单：女性艺术家被重新发现，拍卖纪录与回顾展接连出现，但美术馆的收藏与展览比例、教科书中的篇幅仍然失衡。“为什么被遗忘”的问题因此仍有现实意义——它问的不只是过去，也是此刻谁在写、谁在选、谁被记住。
 
 ## English
 
-Why female artists have been forgotten is a controversy in the history of painting that has continued since the 20th century. The focus is: Nochlin's questioning reveals the structural exclusion of the academy, exhibitions and art historical narratives. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+Before the 1970s the list of 'old masters' in Western museums was almost entirely male. In 1971 the art historian Linda Nochlin published 'Why Have There Been No Great Women Artists?' in ARTnews. She refused to blame female 'genius' and restated the question: how is a great artist made? Who gets to enter the academy, draw the nude, paint history, compete for the Rome Prize? Women's absence was first of all an institutional absence.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+The exclusions were concrete. The Académie royale de peinture et de sculpture did not admit women; the École des Beaux-Arts only took them formally from 1897. Until then women could not join the life class, and so could not paint the history painting and religious pictures that ranked highest, could not compete for the Prix de Rome, and could not reach the official Salon. Without these steps the word 'great' had nothing to stand on.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. Nochlin's questioning reveals the structural exclusion of the academy, exhibitions, and art historical narratives, which means that neither party can draw conclusions based on intuition alone, but must explain the source of evidence, scope of application, and uncertainty.
+Even the exceptions were written over. Artemisia Gentileschi (1593–1653), famous in her own day, drifted in the 19th century into 'anonymous' or into her father Orazio's catalogue; Berthe Morisot and Mary Cassatt became 'friends of the Impressionists'; Rosa Bonheur, Lavinia Fontana and Sofonisba Anguissola faded. The mechanism was plain: no catalogues, no textbooks, no acquisitions, no exhibitions.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+The 1970s changed the terms. In 1976 Ann Sutherland Harris and Nochlin curated Women Artists, 1550–1950 at the Los Angeles County Museum of Art, restoring them to the narrative for the first time on a large scale. In 1985 the Guerrilla Girls mocked the Metropolitan Museum with a poster: fewer than 5 per cent of the artists in its modern sections were women, while 85 per cent of the nudes were female. The National Museum of Women in the Arts opened in Washington in 1987.
 
-In teaching, why female artists are forgotten is a suitable method example: let students take on different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Material analysis, source criticism and ethical judgment can be trained around relevant documents, restoration reports, legal texts and commentaries after the 20th century.
+These names are being recovered: the National Gallery in London staged a major Artemisia Gentileschi retrospective in 2016, her Judith Beheading Holofernes went on show after conservation at the Uffizi in Florence in 2020 and travelled to London in 2022, and a Rosa Bonheur horse-fair picture brought several million pounds in 2024. The imbalance in collections persists, but the list of the forgotten is getting shorter — which is Nochlin's essay still at work.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand why women artists have been forgotten is to understand how painting is constantly redefined in the midst of social conflict, and why a work's meaning never lies solely within the canvas.
-
-The time scale of the dispute is important. Why female artists have been forgotten may have been seen as a technical issue at the time, turned into an ethical issue decades later, and then recast as an issue of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of why female artists are forgotten go beyond public opinion; they may give rise to new archival disclosure requirements, independent review boards, or transnational legal frameworks that redistribute power between experts, collectors, and the public.
-
-In writing and teaching, discussions about why women artists have been forgotten should avoid reducing complex evidence into moral fables. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the reason why women artists are forgotten is brought up again and again because it goes to the very foundation of artistic value: who owns the work, who interprets the work, and who bears the consequences of restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, why female artists are forgotten also reminds us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Today the answer is less simple: women artists are rediscovered, and auction records and retrospectives follow one another, yet acquisition rates, exhibition space and textbook pages remain unbalanced. 'Why they were forgotten' is still a live question — it asks not only about the past but about who writes, who selects and who is remembered now.

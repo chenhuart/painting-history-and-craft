@@ -7,93 +7,73 @@ aliases:
 - 包豪斯色彩课程文献
 object_type: 画论
 period: 1920 年代
-dek_zh: 包豪斯色彩课程文献：伊顿、康定斯基与阿尔伯斯的色彩与形式教学。
-dek_en: '包豪斯色彩课程文献: 伊顿、康定斯基与阿尔伯斯的色彩与形式教学.'
+dek_zh: 包豪斯的“预备课程”把色彩从模仿中解放出来：伊顿的色球、克利的讲课、康定斯基的《点线面》、阿尔伯斯的色彩实验，都在问“颜色自己会做什么”。
+dek_en: 'The Bauhaus preliminary course freed colour from imitation: Itten''s colour sphere, Klee''s lectures, Kandinsky''s
+  Point and Line to Plane, Albers''s experiments — all asking what colour does by itself.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 包豪斯色彩课程文献成于德国1920 年代。
-  en: 包豪斯色彩课程文献 was written in 德国 in 1920 年代.
-- zh: 伊顿、康定斯基与阿尔伯斯的色彩与形式教学。
-  en: 伊顿、康定斯基与阿尔伯斯的色彩与形式教学.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 包豪斯 1919 年建于魏玛，1925 年迁德绍，1932—33 年迁柏林后关闭。
+  en: The Bauhaus opened at Weimar in 1919, moved to Dessau in 1925 and to Berlin in 1932, closing in 1933.
+- zh: 伊顿（Johannes Itten）1919—1923 年主持“预备课程”（Vorkurs），1921 年提出色球模型，后总结“七种色彩对比”。
+  en: Johannes Itten ran the Vorkurs (preliminary course) from 1919 to 1923, devised the colour sphere in 1921 and
+    later named seven colour contrasts.
+- zh: 1923 年后阿尔伯斯（Josef Albers）接手预备课程，其《色彩交互作用》1963 年出版。
+  en: Josef Albers took over the Vorkurs from 1923; his Interaction of Color appeared in 1963.
+- zh: 克利与康定斯基在包豪斯讲授形式与色彩理论（《点、线、面》1926），强调“在做中学”。
+  en: Klee and Kandinsky taught form and colour theory (Point and Line to Plane, 1926), with 'learning by doing'
+    as the rule.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: color-theory
+  id: itten-bauhaus-colour
+- type: color-theory
+  id: kandinsky-albers
+- type: artists
+  id: kandinsky
+- type: chapters
+  id: 11-cubism-and-abstraction
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Johannes Itten, Kunst der Farbe (The Art of Colour), 1961
+  title_en: Johannes Itten, Kunst der Farbe (The Art of Colour), 1961
+- title_zh: Josef Albers, Interaction of Color, 1963
+  title_en: Josef Albers, Interaction of Color, 1963
+- title_zh: Paul Klee, Beiträge zur bildnerischen Formlehre（1921–22 讲座）
+  title_en: Paul Klee, Beiträge zur bildnerischen Formlehre (lectures, 1921–22)
+- title_zh: Wassily Kandinsky, Punkt und Linie zu Fläche, 1926
+  title_en: Wassily Kandinsky, Punkt und Linie zu Fläche, 1926
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-包豪斯色彩课程文献是德国1920 年代的重要画论文献，内容要点是：伊顿、康定斯基与阿尔伯斯的色彩与形式教学。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+1919 年，沃尔特·格罗皮乌斯在魏玛创办包豪斯（Bauhaus）。这所设计学校最有名的教学环节是“预备课程”（Vorkurs）：新生入学先上半年，做材料练习、色彩练习、形态练习，然后才决定进哪个工坊。这套课程把“基础知识”从临摹中解放出来——不是照着范本画，而是自己动手去试。
 
-理解包豪斯色彩课程文献，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。伊顿、康定斯基与阿尔伯斯的色彩与形式教学，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+色彩课的主持人约翰内斯·伊顿（Johannes Itten）1919 至 1923 年在包豪斯授课。他 1921 年画出“色球”（Farbenkugel）：一个由 12 个色相与 7 级明度组成的球体；后来在《色彩艺术》（1961）中总结出“七种色彩对比”——色相对比、明暗对比、冷暖对比、补色对比、同时对比、饱度对比、面积对比。这些概念至今仍是设计教学的基础。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+伊顿离开后，保罗·克利在 1921—22 年的讲课里从点、线、面谈到色彩的运动；康定斯基 1926 年出版《点、线、面》；约瑟夫·阿尔伯斯接手预备课程，用彩纸做色彩实验，教学生看到“同一种颜色在不同底色上会变成两种颜色”——这就是他 1963 年的《色彩交互作用》。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+包豪斯的色彩课有一个共同信念：“在做中学”（learning by doing）。学生不背定义，而是用材料与纸片去比较、去体验；色彩不是知识，是经验。
 
-包豪斯色彩课程文献也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+包豪斯关闭后，教员与学生把它的方法带到了世界各地：格罗皮乌斯在哈佛，莫霍利-纳吉在芝加哥创办“新包豪斯”（1937）并发展为设计学院，阿尔伯斯在黑山学院与耶鲁，马克斯·比尔在乌尔姆设计学院（1953）。伊顿的色彩课与阿尔伯斯的色彩实验，因此进入了战后美国与德国的设计教育。
 
-对今天的读者，包豪斯色彩课程文献提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把包豪斯色彩课程文献与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+包豪斯的色彩课与传统学院的色彩教学不同：它不教“怎样调出某一种颜色”，而是让学生在对比、错觉与材料的练习里体会色彩的相对性。这也被看作现代设计中的“色彩计划”与“色彩管理”的前史。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。包豪斯色彩课程文献中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把包豪斯色彩课程文献与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让包豪斯色彩课程文献的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，包豪斯色彩课程文献既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，包豪斯色彩课程文献常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
+包豪斯 1933 年在柏林关闭，但它的色彩教学随老师们流散到美国与世界各地，成为现代设计教育的基础。读这一页，可对照伊顿的色球与阿尔伯斯的彩纸练习：一个是色立体，一个是眼睛在错觉中的工作。
 
 ## English
 
-Bauhaus color course documents are important painting theory documents in Germany in the 1920s. The main contents are: the color and form teaching of Eton, Kandinsky and Albers. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+In 1919 Walter Gropius founded the Bauhaus at Weimar. Its most famous element was the Vorkurs, the preliminary course: for half a year, newcomers worked on materials, colour and form before choosing a workshop. Its premise was that basic knowledge should come from doing, not from copying models.
 
-To understand the Bauhaus color course literature, we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The teaching of color and form by Eaton, Kandinsky and Albers was a proposition that not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+Johannes Itten ran the colour work at Weimar from 1919 to 1923. In 1921 he drew his colour sphere, twelve hues arranged by seven steps of value, and later, in The Art of Colour (1961), set out seven colour contrasts — hue, light-dark, cold-warm, complementary, simultaneous, saturation and extension. These ideas remain basic to design teaching.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+After Itten left, Paul Klee's lectures of 1921–22 treated colour as movement from point and line; Kandinsky published Point and Line to Plane in 1926; Josef Albers took over the Vorkurs and had students work with coloured paper to see one colour change on different grounds — the core of Interaction of Color (1963).
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+One belief runs through all of it: learning by doing. Students did not memorise definitions but compared papers and materials with their own eyes; colour was experience rather than information.
 
-The Bauhaus color course literature also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+After the Bauhaus closed, its teachers and students carried the method abroad: Gropius to Harvard, Moholy-Nagy to Chicago where he founded the New Bauhaus in 1937, Albers to Black Mountain College and Yale, Max Bill to the Ulm school in 1953. Itten's colour course and Albers's colour experiments thus entered postwar design teaching in America and Germany.
 
-For today's readers, the Bauhaus color course literature provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. By putting the Bauhaus color course literature together with specific works, studio materials, and systems, we can see how concepts are translated into brushwork, scale, subject matter, and ways of viewing, and we can also understand why certain painting traditions continue to be reinterpreted across hundreds of years.
+The Bauhaus colour course differed from the academy's: it did not teach how to mix a given colour but let students feel the relativity of colour through contrast, illusion and materials — an ancestor of modern colour planning and colour management.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in the Bauhaus color course literature have been translated and misunderstood many times before they became familiar terms today, so you must pay attention to the editions and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing the Bauhaus color course literature with contemporaneous works shows how theory was chosen, bypassed or reinterpreted, which is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of the Bauhaus color course literature clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-The Bauhaus color course literature is therefore both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Bauhaus color course documents are often selected, excerpted and turned into textbooks by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
+The Bauhaus closed at Berlin in 1933, but its colour teaching travelled with its teachers to America and the world and became the basis of modern design education. Compare Itten's sphere with Albers's paper exercises: one is a solid of colour, the other is the eye at work in illusion.

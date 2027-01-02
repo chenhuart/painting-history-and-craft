@@ -7,97 +7,70 @@ aliases:
 - 伯格《观看之道》
 object_type: 画论
 period: '1972'
-dek_zh: 伯格《观看之道》：图像复制、性别凝视与观看的政治。
-dek_en: '伯格《观看之道》: 图像复制、性别凝视与观看的政治.'
+dek_zh: “看先于语言”；“男人行动，女人被看”——1972 年，伯格用四集电视与一本小书，把“怎样看”还给了观众。
+dek_en: '''Seeing comes before words''; ''men act and women appear''. In 1972 Berger''s four television programmes
+  and a small book handed ''how to look'' back to the viewer.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 伯格《观看之道》成于英国1972。
-  en: 伯格《观看之道》 was written in 英国 in 1972.
-- zh: 图像复制、性别凝视与观看的政治。
-  en: 图像复制、性别凝视与观看的政治.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 约翰·伯格（1926—2017），英国艺术批评家、作家；1972 年 BBC 电视系列与企鹅版《观看之道》先后问世。
+  en: John Berger (1926–2017), British critic and writer; the BBC series and the Penguin book Ways of Seeing both
+    appeared in 1972.
+- zh: 全书五篇文字加三篇图片随笔，开篇即“看先于语言”。
+  en: Five written chapters and three picture essays, opening 'Seeing comes before words'.
+- zh: “男人行动，女人呈现”（Men act and women appear）出自论裸像一章；区分了“被看”与“看”。
+  en: '''Men act and women appear'' comes from the chapter on the nude; it separates being seen from seeing.'
+- zh: 受本雅明影响：复制改变作品的光晕；油画与“占有”的资产阶级世界观相连。
+  en: 'Following Benjamin: reproduction alters aura; oil painting is tied to a bourgeois world of possession.'
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: theory
+  id: theory-023
+- type: chapters
+  id: 18-postwar-contemporary
+- type: trails
+  id: room-of-women-painters
+- type: trails
+  id: body
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: John Berger, Ways of Seeing, BBC and Penguin, 1972
+  title_en: John Berger, Ways of Seeing, BBC and Penguin, 1972
+- title_zh: Walter Benjamin, Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit, 1935–36
+  title_en: Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction, 1935–36
+- title_zh: John Berger, Permanent Red, 1960
+  title_en: John Berger, Permanent Red, 1960
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-伯格《观看之道》是英国1972的重要画论文献，内容要点是：图像复制、性别凝视与观看的政治。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+约翰·伯格（1926—2017）是英国的艺术批评家与小说家。1972 年，他为 BBC 制作了四集电视片《观看之道》（Ways of Seeing），同年企鹅出版社出了同名小书——五篇文字，夹着三篇纯图片的随笔，至今仍是视觉文化研究最普及的入门。
 
-理解伯格《观看之道》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。图像复制、性别凝视与观看的政治，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+全书开篇第一句是：“看先于语言。”（Seeing comes before words.）一个孩子在看懂文字之前，就已经在看了。伯格说，我们看东西的方式受知识与信仰的支配，而 20 世纪以来图像被大量复制，古典名画脱离了原来的教堂与宫殿，出现在画册、广告与屏幕上——它的意义也随之改变。这一层直接承自本雅明。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+最著名的是论裸像的一章：“男人行动，女人呈现。男人看女人，女人看自己被人看。”（Men act and women appear. Men look at women. Women watch themselves being looked at.）他区分“裸体”（nude）与“赤身”（naked）：前者是一种被展示、被观看的状态，后者只是没有衣服。这个区分后来成了艺术史与性别研究里的名句。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+他还指出：欧洲油画的历史与“占有”有关——画里的水果、绸缎、风景与女人，都是给买主“看我有”的一个证明；而现代广告则继承了这一套语言，只是把“拥有”换成了“你会成为”。
 
-伯格《观看之道》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+伯格的写作生涯很长：1950 年代以画评人闻名，1960 年出版《永久的红》，后来写摄影评论（《理解一张照片》）与小说，1972 年以《G.》获布克奖。《观看之道》与他早年这些“把艺术与政治放在一起看”的写作一脉相承；也正因直白与政治化，它曾被学术界批评为“过于简单”。
 
-对今天的读者，伯格《观看之道》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把伯格《观看之道》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+书的第一页还有一句话：“我们只看见我们注视的东西。注视是一种选择。”——这一句把全书的立场说完了：看从来不是被动的接受，而是带着位置、习惯与利益的选择。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。伯格《观看之道》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把伯格《观看之道》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让伯格《观看之道》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，伯格《观看之道》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，伯格《观看之道》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+《观看之道》把“怎样看”还给观众：名画不是神圣不可侵犯的，你可以问它的用途、它的买主、它给谁看。读它时，不妨做一本书里建议的练习——遮住一幅画的说明文字，只看图，你还能读出什么？
 
 ## English
 
-Berg's "Ways of Seeing" is an important painting theory document in the UK in 1972. The main points of the content are: image reproduction, gender gaze and the politics of seeing. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+John Berger (1926–2017) was a British art critic and novelist. In 1972 he made the four-part BBC series Ways of Seeing and published the small book of the same name — five written chapters interleaved with three picture essays — still the most widely read introduction to visual culture.
 
-To understand Berg's "Ways of Seeing", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The idea of ​​image reproduction, gendered gaze and the politics of viewing not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+It opens: 'Seeing comes before words.' A child looks and recognises before it can speak. Berger argues that how we see is shaped by knowledge and belief, and that since the 20th century, mass reproduction has lifted old master paintings out of their churches and palaces into the album, the advertisement and the screen, and changed their meaning with it — a point taken directly from Walter Benjamin.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+The best-known chapter, on the nude, gives the formula: 'Men act and women appear. Men look at women. Women watch themselves being looked at.' He distinguishes the 'nude' — a state of display, made to be looked at — from the 'naked', simply unclothed. The distinction became a commonplace of art history and gender studies.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+He also argues that European oil painting was bound up with possession: fruit, silk, landscape and women in the picture were a way of telling the owner 'what I have'. Modern advertising inherits the language, substituting 'what you might become'.
 
-Berg's "Ways of Seeing" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Berger's writing life was long: known as a critic in the 1950s, author of Permanent Red (1960), later of essays on photography (Understanding a Photograph) and of novels, he won the Booker Prize in 1972 with G. Ways of Seeing continues his earlier habit of thinking art and politics together; and for the same plainness and politics it has been criticized by academics as too simple.
 
-For today's readers, Berg's "Way of Seeing" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Berg's "Way of Seeing" together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and ways of seeing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+Another sentence on the opening pages: 'We only see what we look at. To look is an act of choice.' It states the whole book's position: seeing is never passive reception but a choice shaped by position, habit and interest.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Berg's "Ways of Seeing" have been translated and misread many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Berg's Ways of Seeing with contemporary works reveals how theories were selected, bypassed, or reinterpreted. This is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Berg's Ways of Seeing clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Berger's Ways of Seeing is thus both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Berg's "Ways of Seeing" has often been edited, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Ways of Seeing hands looking back to the viewer: a masterpiece is not untouchable; you may ask what it was for, who bought it, who looks. Try the exercise the book suggests — cover the caption of a picture, look at the image alone, and see what you can read.

@@ -7,93 +7,74 @@ aliases:
 - 顾恺之《论画》与《画云台山记》
 object_type: 画论
 period: 4—5 世纪
-dek_zh: 顾恺之《论画》与《画云台山记》：最早讨论传神、置陈布势与山水构想的画论文献。
-dek_en: '顾恺之《论画》与《画云台山记》: 最早讨论传神、置陈布势与山水构想的画论文献.'
+dek_zh: 顾恺之留下一篇画论、一篇画跋与一篇山水构图记；他把“传神”放到了绘画的中心。
+dek_en: Gu Kaizhi left one essay on painting, one on copying the masters and one on designing a mountain landscape.
+  In them the transmission of spirit became the centre of painting.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 顾恺之《论画》与《画云台山记》成于中国4—5 世纪。
-  en: 顾恺之《论画》与《画云台山记》 was written in 中国 in 4—5 世纪.
-- zh: 最早讨论传神、置陈布势与山水构想的画论文献。
-  en: 最早讨论传神、置陈布势与山水构想的画论文献.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 顾恺之（约 344—406），东晋画家、画论家，传世画作皆为宋以后摹本，如《女史箴图》《洛神赋图》。
+  en: Gu Kaizhi (c. 344–406), Eastern Jin painter and theorist; his surviving pictures are later copies such as
+    the Admonitions Scroll and the Nymph of the Luo River.
+- zh: 《论画》《魏晋胜流画赞》《画云台山记》三篇，靠张彦远《历代名画记》抄录才得以流传。
+  en: Three texts — Lun hua, Zan of the Wei–Jin masters, and Hua Yuntai shan ji — survive only because Zhang Yanyuan
+    copied them into his Lidai minghua ji.
+- zh: 名言“传神写照，正在阿堵中”，见《世说新语·巧艺》；又提出“迁想妙得”“以形写神”。
+  en: '''The transmission of spirit lies in just this'' (the eyes), recorded in Shishuo xinyu; and the phrases ''shift
+    the imagination, win the wonder'' and ''use form to convey spirit''.'
+- zh: 《画云台山记》是一篇山水画的设计说明，逐一交代山峰、水、树、人物与颜色的布置。
+  en: The Hua Yuntai shan ji is a design brief for a landscape, setting out mountains, water, trees, figures and
+    colours.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: artists
+  id: gu-kaizhi
+- type: theory
+  id: theory-002
+- type: theory
+  id: theory-003
+- type: chapters
+  id: 01-line-awakening
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 张彦远《历代名画记》卷一、卷二所录顾恺之《论画》《魏晋胜流画赞》《画云台山记》
+  title_en: Gu Kaizhi, Lun hua, Zan of the Wei–Jin Masters and Hua Yuntai shan ji, preserved in Zhang Yanyuan, Lidai
+    minghua ji, juan 1–2
+- title_zh: 刘义庆《世说新语·巧艺》
+  title_en: Liu Yiqing, Shishuo xinyu (A New Account of the Tales of the World), chapter on skill
+- title_zh: Susan Bush & Hsio-yen Shih, Early Chinese Texts on Painting (1985)
+  title_en: Susan Bush & Hsio-yen Shih, Early Chinese Texts on Painting (1985)
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-顾恺之《论画》与《画云台山记》是中国4—5 世纪的重要画论文献，内容要点是：最早讨论传神、置陈布势与山水构想的画论文献。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+顾恺之（约 344—406），字长康，小字虎头，晋陵无锡人。他是东晋最重要的画家，也是最早留下成篇画论的中国人。今天能见到的《女史箴图》（大英博物馆藏唐摹本）、《洛神赋图》（故宫博物院等藏宋摹本）、《列女仁智图》都是后世摹本，但“春蚕吐丝”般的线条、衣带飘举的人物仍然让人一眼认出他的风格。
 
-理解顾恺之《论画》与《画云台山记》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。最早讨论传神、置陈布势与山水构想的画论文献，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+顾恺之的三篇画论能传下来，靠的是张彦远《历代名画记》的抄录：《论画》评点曹不兴、卫协等前辈画家，开篇便说“凡画，人最难，次山水，次狗马；台榭一定器耳，难成而易好，不待迁想妙得也”；《魏晋胜流画赞》讨论临摹与品评，提出“以形写神”；《画云台山记》则是一幅道释山水画的构图说明，交代峰峦、崖壁、流水、树木与人物（张天师与弟子）怎样安排，甚至连哪里用丹、哪里用青都写到了。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+那句最著名的话出自《世说新语·巧艺》：人家问顾恺之画人为什么几年不点眼睛，他答道：“四体妍蚩，本无关于妙处；传神写照，正在阿堵中。”——形体画得美丑并不打紧，人能不能“活”在这双眼睛里才是关键。他又主张画家要“迁想妙得”：把自己的想象移入对方，才能把握对象的神气，而不是照着外形描摹。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+把“神”置于“形”之上，是顾恺之为中国画定下的方向。谢赫后来提出的“六法”，头一条“气韵生动”就可以追到这条线上；唐宋以后讲“写意”“传神”“不求形似”，也都从这里出发。
 
-顾恺之《论画》与《画云台山记》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+《女史箴图》今存九段（原十二段），每一段配一则箴文，人物的衣纹用高古游丝描，圆劲而不断；《洛神赋图》的宋摹本分藏故宫博物院、辽宁省博物馆与美国弗利尔美术馆，把曹植的赋逐段画成连续的长卷。《列女仁智图》亦为宋摹。所谓“春蚕吐丝”，说的正是那种圆劲连绵的线条。
 
-对今天的读者，顾恺之《论画》与《画云台山记》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把顾恺之《论画》与《画云台山记》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+顾恺之的“传神”不是玄谈，而有具体的办法。据《世说新语》等书记载，他画裴楷像，在面颊上添了三根毫毛，说“裴楷俊朗有识具，正此是其识具”；画谢鲲像，把人物放在山岩丘壑之间，因为谢鲲“一丘一壑”的性情正在于此。找对那一个细节，人物的神就出来了。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。顾恺之《论画》与《画云台山记》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把顾恺之《论画》与《画云台山记》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让顾恺之《论画》与《画云台山记》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，顾恺之《论画》与《画云台山记》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，顾恺之《论画》与《画云台山记》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+阅读时不妨对照他的两篇文字与画迹：在《洛神赋图》里找人物的眼神与衣纹，在《画云台山记》里看他怎样用文字“画”出一个山水空间。顾恺之的贡献不只在于几幅画，而在于他把“怎样才算一幅好画”变成了一个可以讨论的问题。
 
 ## English
 
-Gu Kaizhi's "On Painting" and "Painting Yuntai Mountain" are important painting theory documents from the 4th to 5th centuries in China. The main contents are: the earliest painting theory documents that discuss conveying spirit, setting layout, and landscape concepts. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Gu Kaizhi (c. 344–406), courtesy name Changkang, was the foremost painter of the Eastern Jin and the first Chinese painter to leave substantial writings on art. His surviving pictures — the Admonitions Scroll (a Tang copy in the British Museum), the Nymph of the Luo River (Song copies in Beijing and elsewhere), the Wise and Benevolent Women — are all later versions, yet the spring-silk line and the flowing drapery still mark his style.
 
-To understand Gu Kaizhi's "On Painting" and "Painting of Yuntai Mountain", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. It was the earliest painting theory document to discuss conveying spirit, layout, and landscape concepts. This proposition not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+His three texts survive because Zhang Yanyuan copied them into the Lidai minghua ji. Lun hua (On Painting) evaluates earlier painters and opens with the claim that figure painting is the hardest of all, then landscape, then animals, while buildings are mere contrivances; 'Zan of the Wei–Jin Masters' discusses copying and judgement and proposes 'using form to convey spirit'; the Hua Yuntai shan ji is a design brief for a Daoist mountain landscape, fixing the positions of peaks, cliffs, water, trees and figures — the Heavenly Master and his disciples — down to where vermilion and azurite go.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+The best-known sentence comes from the Shishuo xinyu: asked why he had not put in the eyes of a figure after years, Gu answered that the four limbs' comeliness had nothing to do with the mystery — 'the transmission of spirit lies in just this'. The painter should also 'shift the imagination and win the wonder': enter the subject imaginatively rather than copy its outline.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+Putting spirit above form set the course of later Chinese painting. The first of Xie He's Six Principles, 'spirit resonance and lively movement', runs back to this line, and the Tang and Song talk of xieyi and 'not seeking resemblance' starts here.
 
-Gu Kaizhi's "On Painting" and "Painting Yuntai Mountain" also have historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+The Admonitions Scroll now has nine of its twelve sections, each with its verse, the figures drawn in a single unbroken 'spring-silk' line; Song copies of the Nymph of the Luo River in Beijing, Shenyang and the Freer turn Cao Zhi's rhapsody into a continuous handscroll; the Wise and Benevolent Women likewise. 'Spring-worm silk' names exactly that round, continuous line.
 
-For today's readers, Gu Kaizhi's "On Painting" and "Painting of Yuntai Mountain" provide not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Gu Kaizhi's "On Painting" and "Painting Yuntai Mountain" together with specific works, studio materials and systems, we can see how concepts are implemented into brushwork, scale, subject matter and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+His 'transmission of spirit' was not mysticism but a method. He painted Pei Kai with three hairs added to the cheek, saying that Pei's clear intelligence 'lies exactly in these'; he set Xie Kun's portrait among rocks and ravines because a love of hills and valleys was the man's very nature. Find the right detail and the spirit comes through.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Gu Kaizhi's "On Painting" and "Painting Yuntai Mountain" have been transcribed and misread many times before they became familiar terms today. Therefore, you must pay attention to the versions and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Gu Kaizhi's "On Painting" and "Painting Yuntai Mountain" with contemporary works, we can see how theories were selected, bypassed or reinterpreted. This is closer to historical reality than treating painting theory as an operating manual.
-
-Cross-cultural comparison can make the uniqueness of Gu Kaizhi's "On Painting" and "Painting of Yuntai Mountain" clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Therefore, Gu Kaizhi's "On Painting" and "Painting of Yuntai Mountain" are both historical documents and still-growing interpretive tools. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Gu Kaizhi's "On Painting" and "Painting of Yuntai Mountain" were often compiled, excerpted and turned into textbooks by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Read the two essays beside the pictures: find the gaze and the folds in the Nymph of the Luo River, and watch Gu build a landscape out of words in the Yuntai text. His legacy is less a set of pictures than a question — what makes a painting good — that Chinese art never stopped asking.

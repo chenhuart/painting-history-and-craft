@@ -7,97 +7,66 @@ aliases:
 - “立体主义”得名
 object_type: 艺术争议
 period: 1908—1911
-dek_zh: “立体主义”得名：从布拉克几何风景的批评用语演变为运动标签。
-dek_en: '“立体主义”得名: 从布拉克几何风景的批评用语演变为运动标签.'
+dek_zh: 1908 年，布拉克的埃斯塔克房屋被秋季沙龙拒收；有人说是马蒂斯先叫它“小方块”，评论家把它写成了“立体主义”。
+dek_en: In 1908 Braque's Estaque houses were refused by the Salon d'Automne. Matisse is said to have called them
+  little cubes; a critic turned the joke into 'Cubism'.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: “立体主义”得名是1908—1911的著名争议，涉及从布拉克几何风景的批评用语演变为运动标签。
-  en: '“立体主义”得名 is a controversy of 1908—1911 concerning: 从布拉克几何风景的批评用语演变为运动标签.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 1908 年布拉克的《埃斯塔克之家》被秋季沙龙评审拒绝，遂在卡恩韦勒画廊展出。
+  en: Braque's Houses at L'Estaque was rejected by the 1908 Salon d'Automne and shown instead at Kahnweiler's gallery.
+- zh: 评论家沃塞勒把这种画法称作“立方体式的怪诞”，立体主义之名由此而来。
+  en: The critic Louis Vauxcelles described the work as 'cubist oddities', from which the name Cubism derives.
+- zh: 1908—1911 年是所谓“分析立体主义”时期，毕加索与布拉克在蒙马特工作室并行探索。
+  en: 1908–11 is the phase called Analytic Cubism, worked out by Picasso and Braque in parallel in Montmartre.
+- zh: 1912 年“黄金分割”画展、1913 年阿波利奈尔《立体派画家》之后，名称成为正式的艺术史范畴。
+  en: After the Section d'Or exhibition of 1912 and Apollinaire's Cubist Painters of 1913 the label became an art-historical
+    category.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: movements
+  id: cubism
+- type: artists
+  id: picasso
+- type: chapters
+  id: 11-cubism-and-abstraction
+- type: artists
+  id: gris
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: Louis Vauxcelles, Gil Blas（1908—1909 年间评布拉克埃斯塔克风景的评论）
+  title_en: Louis Vauxcelles in Gil Blas on Braque's Estaque landscapes (1908–09)
+- title_zh: 'Guillaume Apollinaire, Les Peintres cubistes: Méditations esthétiques, 1913'
+  title_en: 'Guillaume Apollinaire, Les Peintres cubistes: Méditations esthétiques, 1913'
+- title_zh: 'John Golding, Cubism: A History and an Analysis, 3rd ed. 1988'
+  title_en: 'John Golding, Cubism: A History and an Analysis, 3rd ed. 1988'
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-“立体主义”得名是绘画史上一场持续于1908—1911的争议，焦点是：从布拉克几何风景的批评用语演变为运动标签。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+1908 年，乔治·布拉克（Georges Braque）带着一批在法国南部埃斯塔克（L'Estaque）画的风景送到秋季沙龙，被评审拒绝。画里的房屋被简化成互相咬合的块面，树与天空也像用刀削出来的。布拉克转而同年在德国画商卡恩韦勒（Daniel-Henry Kahnweiler）位于巴黎的画廊办了个展。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+按当时流传的说法，评审之一马蒂斯看到这批画，说它们是用“小方块”（petits cubes）堆起来的；评论家路易·沃塞勒（Louis Vauxcelles）随后在《吉尔·布拉斯》上把这些房屋称作“立方体式的怪诞”（bizarreries cubiques）。一个词就这样从玩笑里长出来，成了“立体主义”（cubisme）。到 1911 年，它已经是评论界指称这批画家的通用名称。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。从布拉克几何风景的批评用语演变为运动标签，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+被命名的那几年（1908—1911），正是后来所说的“分析立体主义”：毕加索与布拉克在蒙马特的“洗衣船”画室里并肩工作，把对象拆成多视角的碎片，色调收紧到灰、褐、赭。布拉克的《埃斯塔克之家》、毕加索的《弹曼陀林的少女》一类作品里，透视不再是一个视点，而是几张视图的叠合。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+命名并不是他们自己的事。1912 年的“黄金分割”（Section d'Or）展览第一次把这群画家聚成一个流派；1913 年阿波利奈尔的《立体派画家：美学沉思》又把它理论化。名称反过来规定后人怎么看这段历史：分析立体主义、综合立体主义、拼贴——一套分期都是从“立体”这个词上头长出来的。
 
-在教学中，“立体主义”得名适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕1908—1911的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+这段合作后来被毕加索比作“两个登山者用绳子系在一起”：他们一起拆解静物、乐器、肖像，把报纸、木纹与字母引进画面；1912 年起，拼贴（papier collé）出现，绘画第一次把真实材料贴进了自身。关于“谁先谁后”的争执也从未停歇——布拉克说《埃斯塔克之家》早于《亚威农少女》的影响，毕加索则强调自己的开创；而两人谁都不愿承认对方是先驱。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解“立体主义”得名，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。“立体主义”得名可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。“立体主义”得名的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论“立体主义”得名应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，“立体主义”得名之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，“立体主义”得名也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+把命名经过讲清楚，有助于看清评价的错位：被叫作“立体主义”的画派，看重的往往不是立方体，而是时间与视角的并置。今天再看《埃斯塔克之家》，不妨先问：画面里的房子是哪几个视点拼成的？再想，一个评论家的嘲讽，怎样变成了现代艺术的旗号。
 
 ## English
 
-The name "Cubism" was a controversy in the history of painting that lasted from 1908 to 1911. The focus was: the evolution from a critical term of Braque's geometric landscape to a movement label. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+In 1908 Georges Braque submitted a group of landscapes painted at L'Estaque, in southern France, to the Salon d'Automne; the jury refused them. Houses were reduced to interlocking facets, trees and sky cut as if with a blade. Braque showed the pictures instead at Daniel-Henry Kahnweiler's Paris gallery later that year.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+As the story was told, the juror Matisse looked at them and spoke of 'little cubes'; the critic Louis Vauxcelles then described the houses in Gil Blas as 'bizarreries cubiques' — cubist oddities. A joke became a word, and by 1911 'cubisme' was the accepted name for this group.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. The evolution from a critical term of Braque's geometric landscape to a movement label means that neither party can draw conclusions based on intuition alone, but must explain the source of evidence, scope of application and uncertainty.
+The years the name covers, 1908–11, are what is now called Analytic Cubism: Picasso and Braque working side by side at the Bateau-Lavoir in Montmartre, breaking objects into fragments seen from several angles and narrowing the palette to grey, brown and ochre. In works such as Braque's Houses at L'Estaque and Picasso's Girl with a Mandolin, perspective is no longer a single vantage point but an overlay of views.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+The naming was none of their doing. The Section d'Or exhibition of 1912 brought the painters together as a school; Apollinaire's Les Peintres cubistes (1913) theorized it. The label then shaped the story: analytic and synthetic cubism, collage — the whole periodization grew out of the word 'cube'.
 
-In teaching, the name "Cubism" is suitable as a method example: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Relevant documents, restoration reports, legal texts and commentaries around 1908-1911 can train material analysis, source criticism and ethical judgment.
+Picasso later compared their partnership to two mountaineers roped together: in parallel they dismantled still lifes, instruments and portraits, admitted newspaper, wood grain and letters into the picture, and from 1912 paper collage tied the real things of the world into painting itself. The question of priority never settled — Braque claimed his Estaque pictures preceded the shock of Les Demoiselles d'Avignon, Picasso claimed the initiative — and neither would concede the other was first.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand how Cubism got its name is to understand how painting was constantly redefined in the midst of social conflict, and why a work's meaning never lies solely within the canvas.
-
-The time scale of the dispute is important. The name "Cubism" may have been seen as a technical issue at the time, became an ethical issue decades later, and was restated as an issue of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of the name "Cubism" are not limited to public opinion; it may give rise to new archive disclosure requirements, independent review committees, or transnational legal frameworks, thereby redistributing power between experts, collectors, and the public.
-
-In writing and teaching, discussions of the name "Cubism" should avoid reducing complex evidence into a moral allegory. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the name "Cubism" comes up again and again because it goes to the very foundation of artistic value: who owns the work, who interprets it, and who bears the consequences of its restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, the name "Cubism" also reminds us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Untangling the episode shows how far the name can mislead: what the 'Cubists' valued was rarely the cube but the coexistence of times and angles. Looking at Houses at L'Estaque, ask first which viewpoints make up its houses; then consider how a critic's mockery turned into a banner.

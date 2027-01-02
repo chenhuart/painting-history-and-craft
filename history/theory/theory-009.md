@@ -7,93 +7,73 @@ aliases:
 - 董其昌《画禅室随笔》
 object_type: 画论
 period: 17 世纪
-dek_zh: 董其昌《画禅室随笔》：南北宗论与文人画正统的建构。
-dek_en: '董其昌《画禅室随笔》: 南北宗论与文人画正统的建构.'
+dek_zh: 董其昌以禅宗分南北喻画：南宗为正脉，北宗“非吾曹当学”；“读万卷书，行万里路”也出自他论气韵的那段话。
+dek_en: Dong Qichang mapped painting onto the Northern and Southern schools of Chan. 'Read ten thousand books, walk
+  ten thousand miles' comes from his passage on qiyun.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 董其昌《画禅室随笔》成于中国17 世纪。
-  en: 董其昌《画禅室随笔》 was written in 中国 in 17 世纪.
-- zh: 南北宗论与文人画正统的建构。
-  en: 南北宗论与文人画正统的建构.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 董其昌（1555—1636），松江华亭人，万历十七年进士，官至南京礼部尚书，谥文敏。
+  en: Dong Qichang (1555–1636) of Huating was a jinshi of 1589 and rose to Minister of Rites at Nanjing; posthumous
+    name Wenmin.
+- zh: 《画禅室随笔》四卷，为后人辑其论画题跋与杂记，另有《容台集》行世。
+  en: The Huachanshi suibi in four juan was compiled from his colophons and notes; his collected prose survives
+    in Rongtai ji.
+- zh: “气韵不可学，此生而知之，自然天授。然亦有学得处：读万卷书，行万里路。”
+  en: '''Qiyun cannot be learned; it is innate... yet something can be learned: read ten thousand books, walk ten
+    thousand miles.'''
+- zh: 他以“禅家有南北二宗，唐时始分”起论，崇南宗（王维以下）而抑北宗（李思训、马夏一路）。
+  en: Opening with 'Chan split into North and South under the Tang', he favoured the Southern line from Wang Wei
+    and demoted the Northern.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: theory
+  id: theory-008
+- type: theory
+  id: theory-010
+- type: movements
+  id: ming-literati
+- type: chapters
+  id: 15-ming-qing-literati
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 董其昌《画禅室随笔》四卷；《容台集》
+  title_en: Dong Qichang, Huachanshi suibi, 4 juan; Rongtai ji
+- title_zh: 董其昌《画旨》《画眼》（后人辑录）
+  title_en: Dong Qichang, Huazhi; Huayan (later compilations)
+- title_zh: James Cahill, The Painter's Practice, 1994
+  title_en: James Cahill, The Painter's Practice, 1994
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-董其昌《画禅室随笔》是中国17 世纪的重要画论文献，内容要点是：南北宗论与文人画正统的建构。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+董其昌（1555—1636），字玄宰，号思白、香光，松江华亭人。万历十七年中进士，官至南京礼部尚书，谥文敏。他是晚明最负盛名的书画家与鉴藏家，也是“华亭派”的领袖；《画禅室随笔》四卷，是后人辑录他的画论与题跋而成，是我们了解其思想的主要来源。
 
-理解董其昌《画禅室随笔》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。南北宗论与文人画正统的建构，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+书中最核心的是“南北宗论”（另见《南北宗》一条）。他以禅宗的“南北二宗”起兴：“禅家有南北二宗，唐时始分。画之南北二宗，亦唐时分也。”南宗自王维的渲染起，经荆浩、关仝、董源、巨然、米氏父子，到元四家；北宗则是李思训父子的着色山水，传为赵伯驹、马远、夏圭、戴进、吴伟。南宗讲“顿悟”，北宗是“渐修”，结论是“非吾曹当学”。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+他对“气韵”的说法同样有名：“画家六法，一曰气韵生动。气韵不可学，此生而知之，自然天授。然亦有学得处：读万卷书，行万里路，胸中脱去尘浊，自然丘壑内营。”——他把“读万卷书，行万里路”配给了“气韵可学”的那一半，成为后世学画者的座右铭。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+此外，他极力主张以书入画、以笔墨论高下：论画先看是否“要有士气”，看树石之“皴法”、看用墨之“韵”。他自己的山水多仿古——仿董源、仿倪瓒、仿黄公望——但在仿古中求“集大成”，把宋元的图式转为“笔墨”的游戏。
 
-董其昌《画禅室随笔》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+董其昌还说“文人之画，自王右丞（王维）始”，把“文人画”与南北宗的谱系接在一处；后人另辑有《画旨》《画眼》等书，收了大量同类文字，真伪与来源常要分辨。他自己的山水则在“仿”字上下功夫：仿董源、仿巨然、仿倪瓒、仿黄公望，画上题“仿某某笔意”，把临习古人变成了文人画的正式语言。
 
-对今天的读者，董其昌《画禅室随笔》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把董其昌《画禅室随笔》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+董其昌还有一个更大胆的说法：“以境之奇怪论，则画不如山水；以笔墨之精妙论，则山水决不如画。”——论境界的奇险，画比不过真山水；论笔墨的精妙，真山水又比不过画。这句话把“笔墨”抬成了绘画自立的价值所在，也解释了他为什么把“仿古”当作一种创造。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。董其昌《画禅室随笔》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把董其昌《画禅室随笔》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让董其昌《画禅室随笔》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，董其昌《画禅室随笔》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，董其昌《画禅室随笔》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
+董其昌的影响极大：清初“四王”以他的理论为正统，画坛“南宗”一统；20 世纪以后，学者批评他门户之见太深、把画史写成一种“造谱系”。无论如何，读中国画论到明代，就绕不开这一个人和他的这本随笔。
 
 ## English
 
-Dong Qichang's "Essays on Painting the Zen Room" is an important painting theory document in China in the 17th century. The main points of the content are: the construction of northern and southern sects and the orthodoxy of literati painting. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Dong Qichang (1555–1636), courtesy name Xuanzai, of Songjiang near Shanghai, passed the jinshi examination in 1589 and served to Minister of Rites at Nanjing; his posthumous name is Wenmin. The most celebrated painter, calligrapher and connoisseur of the late Ming and leader of the Huating school, he is chiefly known through the Huachanshi suibi (Notes from the Hall of Painting and Chan) in four juan, compiled after his death from his colophons and notes.
 
-To understand Dong Qichang's "Essays on Painting a Zen Room", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The construction of the Northern and Southern sects and the orthodoxy of literati painting was a proposition that not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+Its centre is the theory of the Northern and Southern schools (see the entry on that subject). He opens with a Buddhist figure: 'Chan Buddhism split into Northern and Southern schools in the Tang; so did painting.' The Southern line runs from Wang Wei's washes through Jing Hao, Guan Tong, Dong Yuan, Juran and the Mi father and son to the Four Masters of the Yuan; the Northern line is the coloured landscape of Li Sixun and his son, passing to Zhao Boju, Ma Yuan, Xia Gui, Dai Jin and Wu Wei. The South stands for sudden enlightenment, the North for gradual practice; of the North he says, 'this is not what we should study'.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+His words on qiyun are just as famous: 'In the six principles the first is qiyun shengdong. Qiyun cannot be learned; it is innate, a gift of nature. Yet something can be learned: read ten thousand books, walk ten thousand miles, let the dust of the world fall from your breast, and the valleys and peaks will lodge within.' The motto he attached to the learnable half became the watchword of every later student of painting.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+He also insisted that calligraphy enter painting and that brush and ink decide rank: first 'there must be scholarly air', then the texture strokes of trees and rocks, then the resonance of ink. His own landscapes are mostly after the ancients — Dong Yuan, Ni Zan, Huang Gongwang — yet in copying he sought to 'gather the whole tradition', turning Song and Yuan compositions into a play of brush and ink.
 
-Dong Qichang's "Essays on Painting a Zen Room" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Dong also wrote that 'the painting of the literati begins with Wang Youcheng' (Wang Wei), joining the literati idea to the genealogies; later compilations such as Huazhi and Huayan gather many similar notes whose attribution must be checked. His own landscapes work in the character fang, 'after': after Dong Yuan, after Juran, after Ni Zan, after Huang Gongwang — inscribed 'in the manner of so-and-so', copying the ancients became the proper language of literati painting.
 
-For today's readers, Dong Qichang's "Essays on Painting the Zen Room" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Dong Qichang's "Essays on Painting a Zen Room" together with specific works, studio materials, and systems, we can see how concepts are translated into brushwork, scale, subject matter, and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+And a bolder sentence: 'If you judge by the strangeness of the scene, painting cannot match real mountains and waters; if you judge by the subtlety of brush and ink, mountains and waters can never match painting.' It sets brush and ink up as painting's own standard of value — and explains why he could treat 'copying the ancients' as creation.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Dong Qichang's "Essays on Painting a Zen Room" have been transcribed and misunderstood many times before they became familiar terms today. Therefore, you must pay attention to the version and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Dong Qichang's "Essays on Painting Zen Room" with contemporary works, one can see how theories were selected, bypassed, or reinterpreted. This is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparison can make the uniqueness of Dong Qichang's "Essays on Painting a Zen Room" clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Therefore, Dong Qichang's "Essays on Painting a Zen Room" is both a historical document and a still-growing interpretative tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Dong Qichang's "Essays on Painting a Zen Room" was often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
+Dong's influence was immense: the Four Wangs of the early Qing made his theory orthodoxy and the Southern line swept the field. Since the 20th century scholars have attacked his sectarianism and his rewriting of history as a 'constructed genealogy'. Either way, one cannot read far in Chinese art theory without meeting him.

@@ -7,93 +7,72 @@ aliases:
 - 谢赫《古画品录》与六法
 object_type: 画论
 period: 6 世纪
-dek_zh: 谢赫《古画品录》与六法：气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写。
-dek_en: '谢赫《古画品录》与六法: 气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写.'
+dek_zh: “气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写”——谢赫的六法，成了此后一千五百年中国画的总纲。
+dek_en: 'Spirit resonance, bone-method brushwork, response to objects, colour according to kind, composition, and
+  transmission by copying: Xie He''s Six Principles became the framework of Chinese painting for fifteen centuries.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 谢赫《古画品录》与六法成于中国6 世纪。
-  en: 谢赫《古画品录》与六法 was written in 中国 in 6 世纪.
-- zh: 气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写。
-  en: 气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 谢赫（活动于 5 世纪末—6 世纪初）著《古画品录》一卷，品评三国至南齐画家 27 人。
+  en: Xie He (active late 5th–early 6th century) wrote the Gu huapin lu, grading twenty-seven painters from the
+    Three Kingdoms to the Southern Qi.
+- zh: 六法依次为：气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写。
+  en: 'The six are: qiyun shengdong, gufa yongbi, yingwu xiangxing, suilei fucai, jingying weizhi, chuanyi moxie.'
+- zh: 六法原文为“一，气韵生动是也……”；钱钟书曾提出应读作“气韵，生动是也”，断句至今有争议。
+  en: 'How to punctuate the list is disputed: Qian Zhongshu argued for reading ''qiyun: shengdong is...'' — ''spirit
+    resonance: liveliness is...''.'
+- zh: 谢赫把顾恺之列入第三品，评语“迹不逮意，声过其实”，后来张彦远替顾恺之抱不平。
+  en: Xie He placed Gu Kaizhi in the third grade, saying his brush fell short of his intention and his fame exceeded
+    his work; Zhang Yanyuan later took Gu's side.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: theory
+  id: theory-001
+- type: theory
+  id: theory-004
+- type: artists
+  id: gu-kaizhi
+- type: chapters
+  id: 01-line-awakening
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 谢赫《古画品录》（《画品》）
+  title_en: Xie He, Gu huapin lu (Classification of Painters), 6th c.
+- title_zh: 张彦远《历代名画记》
+  title_en: Zhang Yanyuan, Lidai minghua ji, 9th c.
+- title_zh: 钱钟书《管锥编》（论《古画品录》六法断句）
+  title_en: Qian Zhongshu, Guanzhui bian, on the punctuation of the Six Principles
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-谢赫《古画品录》与六法是中国6 世纪的重要画论文献，内容要点是：气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+谢赫是南齐的画家与画论家，生平所知不多。他留下一卷《古画品录》（一名《画品》），给三国吴到南齐的二十七位画家排了六个等级，开头是那段著名的“六法”：“六法者何？一，气韵生动是也；二，骨法用笔是也；三，应物象形是也；四，随类赋彩是也；五，经营位置是也；六，传移模写是也。”
 
-理解谢赫《古画品录》与六法，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。气韵生动、骨法用笔、应物象形、随类赋彩、经营位置、传移模写，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+六个词，把绘画的几层问题都排了进去：气韵是作品的精神气度与生命感；骨法是笔下线条的力度与法度；应物象形指对物象形貌的把握；随类赋彩指按物类施色；经营位置是构图布局；传移模写则是临摹与传习。后世画家、理论家讨论中国画，几乎都要先回到这六个词。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+这六个词怎么读至今有争议。多数人读作“气韵生动”，把“生动”看成气韵的状态；钱钟书在《管锥编》里认为应当断为“气韵，生动是也”，即“气韵”就是“生动”。一字一顿，解释就不同：前者强调“气韵”里有生命力，后者干脆把气韵定义为生动——后者也更贴合谢赫把“气韵”列为第一的用意。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+谢赫的品评并不客气：他把陆探微列为第一品，把顾恺之放在第三品，说他“迹不逮意，声过其实”；唐代张彦远在《历代名画记》里为顾恺之抱不平，认为谢赫的评语不公。这段公案说明，“六法”从来不是一条抽象的规则，而是与具体的品评、等级和争辩绑在一起的。
 
-谢赫《古画品录》与六法也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+《古画品录》的写法近乎“排行榜”：每品先列画家，再给一句评语，如评卫协“古画之略，至协始精”。这种品评体在南朝很流行，钟嵘《诗品》评诗、庾肩吾《书品》评书都属一类。另有学者注意到，印度的绘画“六支”（ṣaḍaṅga）说与六法形式上颇为相似，怀疑其间有源流，但至今只是推测。
 
-对今天的读者，谢赫《古画品录》与六法提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把谢赫《古画品录》与六法与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+六法也不是六条并列的规则，而是有轻重的次序：谢赫把“气韵”列在第一，却把“传移模写”放在最末——前者是难以言传的境界，后者只是学习的手段。后世画家讲六法，多半也照这个轻重来排：先看气韵，再看笔墨，形似与赋彩又次之。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。谢赫《古画品录》与六法中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把谢赫《古画品录》与六法与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让谢赫《古画品录》与六法的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，谢赫《古画品录》与六法既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，谢赫《古画品录》与六法常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+六法的影响远远超出谢赫的时代。五代荆浩的“六要”、宋代郭若虚的“六法精论，万古不移”、明清画论中关于“气韵”的讨论，都从它生长出来；20 世纪西方学者翻译六法，为“气韵”一词——“spirit resonance”“rhythmic vitality”——也争论了几十年。读中国画论，这是第一站。
 
 ## English
 
-Xie He's "Records of Ancient Paintings" and "Six Methods" are important painting theory documents from the 6th century China. The main points of the content are: vivid charm, bone method and brush use, pictograms according to objects, color according to categories, management of positions, and transfer and imitation. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Xie He was a painter and theorist of the Southern Qi, of whose life little is known. He left one book, the Gu huapin lu (Classification of Painters), which graded twenty-seven painters from the Three Kingdoms through his own day into six ranks and opened with the famous Six Principles: 'What are the six? First, spirit resonance and lively movement; second, bone method and brush use; third, responding to things to give form; fourth, colour according to kind; fifth, arranging and positioning; sixth, transmitting by copying.'
 
-To understand Xie He's "Ancient Painting Pin Lu" and the Six Methods, we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The idea of ​​vivid charm, bone-based brushwork, pictograms of objects, coloring according to categories, management of position, and transference and imitation were both responses to specific works and competition for interpretation rights in the painting circle at that time.
+Six phrases cover the layers of painting: qiyun, the vital resonance of a work; gufa, the structured strength of the line; the grasp of an object's form; the colour proper to each kind; composition; and the transmission of models by copying. Later painters and writers almost always return to these words before anything else.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+How to read them is still argued. Most punctuate as 'spirit resonance and lively movement'; Qian Zhongshu proposed 'qiyun: liveliness is' — making liveliness the definition of qiyun rather than its companion, which suits Xie He's placing it first.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+His judgements were not gentle. Lu Tanwei heads the first grade; Gu Kaizhi is put in the third, with the remark that his brush falls short of his intention and his fame exceeds his work — a verdict Zhang Yanyuan would contest on Gu's behalf in the Tang. The episode shows that the Six Principles were never abstract rules; they were bound up with grading, ranking and argument.
 
-Xie He's "Ancient Paintings" and the Six Methods also have historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+The book works like a league table: each grade lists painters with a one-line verdict. The form was common in the Southern Dynasties — Zhong Rong's Shipin on poetry, Yu Jianwu's Shupin on calligraphy. Some scholars have noticed that the Indian doctrine of six limbs of painting (ṣaḍaṅga) resembles the Six Principles and suspected a link, but the connection remains conjecture.
 
-For today's readers, Xie He's "Ancient Paintings" and the Six Methods provide not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Xie He's "Ancient Painting Catalog" and the Six Methods together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+Nor are the six a flat list: Xie He put qiyun first and 'transmission by copying' last — the one an elusive quality, the other only a means of learning. Later painters weighed them in the same order: spirit first, brushwork next, resemblance and colour after.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Xie He's "Gu Painting Pin Lu" and "Six Methods" have been transcribed and misunderstood many times before they became familiar terms today. Therefore, you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Xie He's "Ancient Paintings" and "Six Methods" with contemporary works shows how theories were selected, bypassed or reinterpreted, which is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Xie He's "Ancient Paintings Record" and the Six Methods clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Therefore, Xie He's "Ancient Painting Pinlu" and the Six Methods are both historical documents and still-growing interpretive tools. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Xie He's "Ancient Painting Pinlu" and the Six Methods were often selected, excerpted and turned into textbooks by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+The influence of the list outlived Xie He by far. Jing Hao's Six Essentials in the Five Dynasties, Guo Ruoxu's 'six principles, valid for ten thousand ages', and Qing debates on qiyun all grow from it; in the 20th century Western translators fought for decades over qiyun — 'spirit resonance', 'rhythmic vitality'. This is the first stop for reading Chinese art theory.

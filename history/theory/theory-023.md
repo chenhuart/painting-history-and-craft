@@ -7,93 +7,69 @@ aliases:
 - 贡布里希《艺术与错觉》
 object_type: 画论
 period: '1960'
-dek_zh: 贡布里希《艺术与错觉》：图式、修正与知觉心理学解释再现史。
-dek_en: '贡布里希《艺术与错觉》: 图式、修正与知觉心理学解释再现史.'
+dek_zh: 贡布里希问：一幅画为什么“像”世界？他给出的答案是“制作先于匹配”“图式与修正”——与心理学和波普尔有关。
+dek_en: Gombrich asked why a picture 'looks like' the world. His answer — making comes before matching, schema and
+  correction — borrowed from psychology and from Karl Popper.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 贡布里希《艺术与错觉》成于英国1960。
-  en: 贡布里希《艺术与错觉》 was written in 英国 in 1960.
-- zh: 图式、修正与知觉心理学解释再现史。
-  en: 图式、修正与知觉心理学解释再现史.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: E. H. 贡布里希（1909—2001），原籍维也纳，曾任伦敦瓦尔堡研究院院长（1959—1976）。
+  en: E. H. Gombrich (1909–2001), born in Vienna, directed the Warburg Institute in London from 1959 to 1976.
+- zh: 《艺术与错觉》（1960）原为 1956 年美国国家美术馆 A. W. 梅隆讲座。
+  en: Art and Illusion (1960) grew out of his 1956 A. W. Mellon Lectures at the National Gallery of Art, Washington.
+- zh: 核心命题：“制作先于匹配”（making comes before matching）；“图式与修正”（schema and correction）。
+  en: 'Its core propositions: ''making comes before matching'', and ''schema and correction''.'
+- zh: 他借用波普尔的“猜想—反驳”模型，把风格史看成假设与检验的过程。
+  en: Borrowing Popper's conjecture-and-refutation model, he saw style as a process of hypothesis and test.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: chapters
+  id: 17-modernism-fracture
+- type: theory
+  id: theory-024
+- type: trails
+  id: continuous-narrative
+- type: color-theory
+  id: impressionist-colour
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 'E. H. Gombrich, Art and Illusion: A Study in the Psychology of Pictorial Representation, 1960'
+  title_en: 'E. H. Gombrich, Art and Illusion: A Study in the Psychology of Pictorial Representation, 1960'
+- title_zh: E. H. Gombrich, The Story of Art, 1950
+  title_en: E. H. Gombrich, The Story of Art, 1950
+- title_zh: Karl Popper, The Logic of Scientific Discovery
+  title_en: Karl R. Popper, The Logic of Scientific Discovery
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-贡布里希《艺术与错觉》是英国1960的重要画论文献，内容要点是：图式、修正与知觉心理学解释再现史。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+恩斯特·汉斯·贡布里希（1909—2001）生于维也纳，二战后到伦敦，长期主持瓦尔堡研究院（1959—1976）。他写的《艺术的故事》（1950）是全世界最普及的艺术史入门书；《艺术与错觉》（1960）则是更难、也更重要的一部：它要回答一个看似简单的问题——一幅画为什么“像”世界？
 
-理解贡布里希《艺术与错觉》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。图式、修正与知觉心理学解释再现史，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+他的答案是：像，不是被动地“照抄”，而是主动地“制作”。他提出“制作先于匹配”（making comes before matching）：画家总是先有一套“图式”（schema）——从老师与古人那里学来的画法——再根据眼前的对象去修正（correction）它。所谓写实，是一遍遍修正出来的，而不是一五一十照下来的。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+这套想法借自心理学与友人卡尔·波普尔的科学哲学。波普尔说，科学是靠“猜想—反驳”前进的；贡布里希说，绘画也是如此：每一幅写实的画，都是画家提出的一个“假设”，再由眼睛去检验、修正。于是艺术史就不再是“越画越像”的直线进步，而是一系列图式的变换。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+书中用大量例子说明这一点：古埃及人画人，知道哪边好看就画哪边，是另一种“图式”；希腊以来追求逼真；到了印象派与抽象画，图式又变。他还提出“观者的分享”（the beholder's share）——画中的空间与动感，一半来自观者根据经验做出的补全。
 
-贡布里希《艺术与错觉》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+贡布里希的论点也招来批评：有人说他过分依赖实验心理学，把艺术史写成了一种“视觉的解题”；也有人指出，他讨论的是“为什么能在平面上看见空间”，而对题材、宗教与社会意义谈得不够。诺曼·布列逊等“视觉文化”学者正是从这一点上另起炉灶的。
 
-对今天的读者，贡布里希《艺术与错觉》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把贡布里希《艺术与错觉》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+贡布里希所说的“错觉”不是欺骗，而是一种约定：我们之所以把一片涂抹看成一个人，是因为早已学会用这样的约定去看。艺术史的任务，因此是理解这些约定如何形成、如何改变。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。贡布里希《艺术与错觉》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把贡布里希《艺术与错觉》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让贡布里希《艺术与错觉》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，贡布里希《艺术与错觉》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，贡布里希《艺术与错觉》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
+《艺术与错觉》改变了艺术史的研究方式：从此，“我们怎样看”成了艺术史的核心问题之一。读它，可先看书中对“素描如何学会看”的讨论，再去看任何一张写实的画——你会开始注意，那些“像”的成就，是怎样被做出来的。
 
 ## English
 
-Gombrich's "Art and Illusion" is an important British painting theory document in the 1960s. The main contents are: schema, revision and perceptual psychology to explain the history of representation. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Ernst Hans Gombrich (1909–2001) was born in Vienna, moved to London after the war and directed the Warburg Institute from 1959 to 1976. His Story of Art (1950) is the world's most widely read introduction to art history; Art and Illusion (1960) is the harder and more important book — an attempt to answer a deceptively simple question: why does a picture look like the world?
 
-To understand Gombrich's "Art and Illusion", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. Schema, revision and perceptual psychology explain the history of representation. This proposition not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+His answer: likeness is not passive copying but active making. 'Making comes before matching': the painter begins with a schema — a way of drawing learned from teachers and predecessors — and then corrects it against the object before him. Realism, on this account, is a series of corrections, not a transcription of the eye.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+The argument borrows from experimental psychology and from the philosophy of his friend Karl Popper. Science advances by conjecture and refutation; painting, Gombrich says, does the same. Each naturalistic picture is a hypothesis which the eye then tests and corrects. The history of art is therefore not a straight line towards greater resemblance but a sequence of transformed schemata.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+He draws on many examples: Egyptian artists drawing a figure from its most telling angle had their own schema; Greece set out after likeness; Impressionism and abstraction changed the schema again. He also names 'the beholder's share': the space and movement in a picture are completed by the viewer from experience.
 
-Gombrich's "Art and Illusion" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Gombrich's argument drew criticism too: some found him too dependent on experimental psychology, turning art history into visual problem-solving; others noted that he explains why we see space on a flat surface but says little about subject matter, religion or social meaning. Norman Bryson and the visual-culture writers started from that gap.
 
-For today's readers, Gombrich's "Art and Illusion" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and inherited. Putting Gombrich's "Art and Illusion" together with specific works, studio materials and institutions, we can see how concepts are embodied in brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+Gombrich's 'illusion' is not deception but convention: we read a patch of paint as a person because we have learned to see by such conventions. The task of art history is therefore to understand how they form and how they change.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Gombrich's "Art and Illusion" have been translated and misread many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Gombrich's "Art and Illusion" with contemporary works shows how theories were selected, bypassed or reinterpreted, which is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Gombrich's Art and Illusion clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Gombrich's Art and Illusion is thus both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Gombrich's "Art and Illusion" is often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
+Art and Illusion changed how art history is written: how we see became one of its central questions. Begin with his account of how drawing learns to see, and then look at any naturalistic picture — you will start to notice how likeness is made.

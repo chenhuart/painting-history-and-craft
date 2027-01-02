@@ -7,97 +7,67 @@ aliases:
 - 西斯廷天顶画该不该清洗
 object_type: 艺术争议
 period: 1980—1994
-dek_zh: 西斯廷天顶画该不该清洗：清洗去除了数百年烟尘与光油，也引发原貌、色彩与伦理的长期争论。
-dek_en: '西斯廷天顶画该不该清洗: 清洗去除了数百年烟尘与光油，也引发原貌、色彩与伦理的长期争论.'
+dek_zh: 1980—1994 年梵蒂冈对米开朗基罗天顶画的清洗，洗去了数百年的烛烟与旧胶层，也洗出了修复伦理最大的一场争论。
+dek_en: When the Vatican cleaned Michelangelo's ceiling between 1980 and 1994, centuries of soot came away — and
+  so did any easy consensus about what restoration is allowed to do.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 西斯廷天顶画该不该清洗是1980—1994的著名争议，涉及清洗去除了数百年烟尘与光油，也引发原貌、色彩与伦理的长期争论。
-  en: '西斯廷天顶画该不该清洗 is a controversy of 1980—1994 concerning: 清洗去除了数百年烟尘与光油，也引发原貌、色彩与伦理的长期争论.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 清洗分两段进行：天顶 1980—1989，《最后的审判》1987—1994。
+  en: 'The campaign ran in two stages: the ceiling 1980–89, the Last Judgment 1987–94.'
+- zh: 被洗去的是烛烟、灰尘和 16—17 世纪涂上的动物胶保护层，不是米开朗基罗的颜料。
+  en: What came off was candle soot, dust and the animal-glue coatings laid over the fresco in the 16th–17th centuries,
+    not Michelangelo's paint.
+- zh: 主修复师是柯拉卢奇（Gianluigi Colalucci）；经费来自日本电视台（NTV）的捐赠。
+  en: Chief restorer Gianluigi Colalucci; the campaign was paid for by a gift from Nippon Television.
+- zh: 反对者以贝克（James Beck）为代表，认为清洗抹掉了天顶画最后的干后补笔与暗部。
+  en: James Beck led the opposition, arguing that the cleaning erased the fresco's final a secco touches and its
+    shadows.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
+- type: artists
+  id: michelangelo
 - type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+  id: sistine-cleaning-debate
+- type: methods
+  id: fresco-buon
+- type: conservation
+  id: venice-charter-1964
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 'James Beck & Michael Daley, Art Restoration: The Culture, the Business and the Scandal, 1993'
+  title_en: 'James Beck & Michael Daley, Art Restoration: The Culture, the Business and the Scandal, 1993'
+- title_zh: 梵蒂冈博物馆：西斯廷礼拜堂修复报告与图录（1980—1994）
+  title_en: 'Vatican Museums: reports and catalogues of the Sistine Chapel restoration (1980–1994)'
+- title_zh: 'Carlo Pietrangeli 等编, The Sistine Chapel: A Glorious Restoration, 1994'
+  title_en: 'Carlo Pietrangeli et al., The Sistine Chapel: A Glorious Restoration, 1994'
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-西斯廷天顶画该不该清洗是绘画史上一场持续于1980—1994的争议，焦点是：清洗去除了数百年烟尘与光油，也引发原貌、色彩与伦理的长期争论。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+西斯廷礼拜堂的天顶画是米开朗基罗受教皇尤利乌斯二世之命，在 1508 至 1512 年间画成的；二十多年后，他又在同一间礼拜堂的祭坛墙上画了《最后的审判》（1536—1541）。到 20 世纪，这两处壁画已经被三百多年的烛烟、炭火、灰尘和反复涂刷的胶层盖成了灰褐色。1970 年代，梵蒂冈博物馆开始考虑清洗，先在局部做了试洗，随后在 1980 年正式动工。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+清洗由柯拉卢奇主持，技术路线并不神秘：用蒸馏水软化表面，以棉纸、纤维素浆把污层吸起，再用去离子水冲洗；遇到颜料的薄弱处就停下来。天顶部分到 1989 年完成，《最后的审判》到 1994 年完成，前后十四年。经费来自日本电视台的捐赠，这也是争议的引子之一：有人质疑一家电视台的赞助是否会影响“洗到什么程度”的判断。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。清洗去除了数百年烟尘与光油，也引发原貌、色彩与伦理的长期争论，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+最激烈的反对来自艺术史家詹姆斯·贝克和艺术批评家迈克尔·戴利。他们在 1993 年出版的《修复：文化、生意与丑闻》中提出，米开朗基罗在湿壁画完成之后，又用干壁画的方法补画过最终的暗部和轮廓——这些最后的笔触恰恰被当作“旧胶层”洗掉了；清洗后明亮、几乎像糖果一样的颜色，是修复师“重新画过”的米开朗基罗。支持者则回答：被洗掉的层次在显微镜下是动物胶加烟垢，不是颜料；1980 年代留下的对比试片让任何人可以亲眼比较。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+争论的真正价值，不在谁赢。它逼着整个学界去回答几个此前含混的问题：一件作品的“原貌”该以哪一年为准？老化本身是不是作品的一部分？修复的边界应该由化学分析、艺术史判断还是公众争论来划定？此后，梵蒂冈与意大利的修复机构密集发表报告，修复过程的每一步都被拍照、记录、公开，修复这件事第一次成了大众媒体里的现场。
 
-在教学中，西斯廷天顶画该不该清洗适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕1980—1994的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+被清洗的天顶由九个故事场景组成，从《神分光暗》到《诺亚醉酒》，四周是十二位先知与女巫，角上画着被后世称为“裸体青年”（ignudi）的人物。修复队在天顶下搭起可升降的脚手架，每清完一块就拍照记录；1980 年代起，梵蒂冈陆续出版彩版的分卷报告。对观众来说，最直观的变化是色彩：原先灰褐一片的画面里，出现了青金石蓝、铜绿与粉红的衣袍。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解西斯廷天顶画该不该清洗，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。西斯廷天顶画该不该清洗可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。西斯廷天顶画该不该清洗的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论西斯廷天顶画该不该清洗应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，西斯廷天顶画该不该清洗之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，西斯廷天顶画该不该清洗也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+今天回看，西斯廷的清洗基本被接受为一次成功的干预；但“该不该洗”并没有标准答案，它只是把问题问得更清楚：修复不可能是“回到从前”，它是一次有依据、有记录、也有代价的介入。读这一页，不妨把它当作修复伦理的入口，再去看《威尼斯宪章》与布兰迪的《修复理论》。
 
 ## English
 
-Whether the Sistine ceiling painting should be cleaned was a controversy in the history of painting that lasted from 1980 to 1994. The focus was that cleaning removed hundreds of years of soot and varnish, and also triggered long-term debates about the original appearance, color and ethics. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+Michelangelo painted the Sistine ceiling for Pope Julius II between 1508 and 1512, and some two decades later added the Last Judgment on the altar wall (1536–41). By the 20th century three centuries of candle smoke, brazier fumes, dust and repeated glue coatings had turned both into a brown-grey murk. The Vatican Museums began testing possible cleaning in the 1970s; the campaign proper started in 1980.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+Under Gianluigi Colalucci the method was deliberately unglamorous: softened with distilled water, drawn out with cotton and cellulose poultices, rinsed with deionised water, stopped wherever the paint looked fragile. The ceiling was finished in 1989 and the Last Judgment in 1994 — fourteen years in all. The money came from Nippon Television, itself a source of suspicion: could a broadcaster's sponsorship shape decisions about how far to clean?
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. Cleaning removes hundreds of years of soot and varnish, and also triggers long-term debates about the original appearance, color, and ethics. This means that no one can draw conclusions based on intuition alone, and must explain the source of evidence, scope of application, and uncertainty.
+The sharpest opposition came from the art historian James Beck and the critic Michael Daley. In Art Restoration: The Culture, the Business and the Scandal (1993) they argued that Michelangelo had finished the fresco with a secco touches — the last shadows and outlines — and that these were being removed as 'old glue'; the bright, almost candy-coloured result, on this view, is a repainted Michelangelo. The restorers replied that the layers coming away were animal glue and soot, not paint, and pointed to test patches left visible for anyone to compare.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+The dispute matters less for who was right than for the questions it forced into the open. Which moment in a work's life is its 'original state'? Is ageing part of the work? Who draws the line between cleaning and repainting — chemists, art historians, or the public? The Vatican's dense publication of photographs and reports made restoration itself a public event.
 
-In teaching, the question of whether the Sistine Ceiling should be cleaned is suitable as a method case: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Relevant documents, restoration reports, legal texts and comments from 1980 to 1994 can be used to train material analysis, source criticism and ethical judgment.
+The ceiling holds nine narrative scenes, from the Separation of Light from Darkness to the Drunkenness of Noah, framed by prophets and sibyls and the corner figures later called ignudi. The restorers worked from a scaffold lowered in sections, photographing each patch as it came clean; from the 1980s the Vatican issued the reports in illustrated volumes. For visitors the most immediate change was colour: out of the brown-grey murk came azurite blues, coppers and rose-pink draperies.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand whether the Sistine Ceiling should be cleaned is to understand how painting is constantly redefined in social conflicts, and why a work's meaning never lies solely within the canvas.
-
-The time scale of the dispute is important. Whether or not the Sistine ceiling painting should be cleaned may have been seen as a technical issue at the time, but became an ethical issue decades later, and was recast as an issue of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of whether the Sistine Ceiling should be purged are not limited to public opinion. It may give rise to new archive disclosure requirements, independent review committees or transnational legal frameworks, thereby redistributing power between experts, collectors and the public.
-
-In writing and teaching, discussions about whether the Sistine Ceiling should be cleaned should avoid turning complex evidence into a moral allegory. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the question of whether the Sistine Ceiling should be cleaned is brought up again and again because it touches on the very basis of artistic value: who owns the work, who interprets it, and who bears the consequences of its restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, whether the Sistine Ceiling should be purged also reminds us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Today the Sistine cleaning is broadly accepted as a success. Yet the question in the title has no settled answer, only a clearer one: restoration cannot be a return to the past; it is an argued, documented and costly intervention. This page is a way into that ethics — follow it with the Venice Charter and Brandi's Theory of Restoration.

@@ -7,97 +7,70 @@ aliases:
 - 拉斯金《现代画家》
 object_type: 画论
 period: 19 世纪
-dek_zh: 拉斯金《现代画家》：自然真实、道德想象与特纳的辩护。
-dek_en: '拉斯金《现代画家》: 自然真实、道德想象与特纳的辩护.'
+dek_zh: 1843 年，年轻的拉斯金为特纳辩护，写出《现代画家》：画的价值在于“对自然的忠实”，在于伟大思想的数量。
+dek_en: 'In 1843 the young Ruskin wrote Modern Painters in defence of Turner: the worth of a picture lies in its
+  truth to nature and in the greatness of its ideas.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 拉斯金《现代画家》成于英国19 世纪。
-  en: 拉斯金《现代画家》 was written in 英国 in 19 世纪.
-- zh: 自然真实、道德想象与特纳的辩护。
-  en: 自然真实、道德想象与特纳的辩护.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 约翰·拉斯金（1819—1900），英国艺术评论家，1843 年出版《现代画家》第一卷（署名“牛津毕业生”）。
+  en: John Ruskin (1819–1900), English critic, published the first volume of Modern Painters in 1843 under the pseudonym
+    'A Graduate of Oxford'.
+- zh: 《现代画家》共五卷（1843—1860），为特纳辩护，主张“对自然的忠实”。
+  en: Modern Painters ran to five volumes (1843–60), defending Turner and demanding 'truth to nature'.
+- zh: 他指出画家的最高目标是把最伟大的思想传达给观者；提出“情感谬误”（pathetic fallacy）等概念。
+  en: Its test of the greatest picture is that it conveys the greatest ideas; it also named the 'pathetic fallacy'.
+- zh: 他晚年倡导“眼睛的纯真”（innocence of the eye），支持拉斐尔前派，影响工艺美术运动。
+  en: He later urged 'the innocence of the eye', championed the Pre-Raphaelites and shaped the Arts and Crafts movement.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: artists
+  id: turner
+- type: movements
+  id: romanticism
+- type: chapters
+  id: 06-reason-and-storm
+- type: trails
+  id: sky-sea-mountain-sublime
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: John Ruskin, Modern Painters, 5 vols., 1843–1860
+  title_en: John Ruskin, Modern Painters, 5 vols., 1843–1860
+- title_zh: John Ruskin, The Elements of Drawing, 1857
+  title_en: John Ruskin, The Elements of Drawing, 1857
+- title_zh: 'Tim Hilton, John Ruskin: The Early Years, 2000'
+  title_en: 'Tim Hilton, John Ruskin: The Early Years, 2000'
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-拉斯金《现代画家》是英国19 世纪的重要画论文献，内容要点是：自然真实、道德想象与特纳的辩护。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+约翰·拉斯金（1819—1900）1843 年才二十四岁，以“牛津的毕业生”为笔名出版了《现代画家》第一卷。当时英国画坛批评特纳的画是“涂在画布上的肥皂泡”；拉斯金站出来替他辩护：特纳画的是空气、云、山与光的真实样子，是古往今来最忠实于自然的风景画家。
 
-理解拉斯金《现代画家》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。自然真实、道德想象与特纳的辩护，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+《现代画家》一共五卷，后期写于 1846、1856、1860 年。它的第一条标准是“对自然的忠实”（truth to nature）：画家要画眼睛真正看见的东西，而不是从画谱上学来的陈套。他给“伟大的画”下的判语是：“把最多的、最伟大的思想传达给观者的画，就是最伟大的画。”
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+1856 年，他又提出“情感谬误”（pathetic fallacy）：把人的感情赋给自然物——“愤怒的云”“哭泣的柳树”——在诗歌中可以动人，但诗人应当知道那是自己加上去的。这个概念后来影响很大，也显示了他作为维多利亚时代批评家的特点：既重感情，又警惕感情。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+拉斯金还提出了“眼睛的纯真”：看画时要把脑中的成见清空，像一个孩子那样去看。他晚年支持年轻的拉斐尔前派，反对工业时代粗劣的复制品，也影响了后来的工艺美术运动。
 
-拉斯金《现代画家》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+《现代画家》越写越长，也越来越不像“为特纳辩护”：第三卷（1856）讨论“情感谬误”与崇高的观念，第四卷（1856）谈山岳与云雾之美，第五卷（1860）论“哥特式的性质”。晚年他把注意力转向社会批评，在《威尼斯之石》《芝麻与百合》里为劳动者与自然辩护——艺术与生活在他那里原是一件事。
 
-对今天的读者，拉斯金《现代画家》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把拉斯金《现代画家》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+拉斯金说，画的目的不是“复制”自然，而是“解释”自然；他另写有《素描的要素》教人怎样看。为特纳辩护的那本《现代画家》，后来被看作现代艺术批评的开端。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。拉斯金《现代画家》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把拉斯金《现代画家》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让拉斯金《现代画家》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，拉斯金《现代画家》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，拉斯金《现代画家》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+读《现代画家》时，不妨把它当作 19 世纪英国关于“什么叫好的艺术”的那场长长辩论的第一声。它开启了现代艺术批评，也留下了一个至今仍被追问的标准：忠实于自然，究竟是什么意思？
 
 ## English
 
-Ruskin's "Modern Painters" is an important British painting theory document in the 19th century. The main points of the content are: natural reality, moral imagination and Turner's defense. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+In 1843 John Ruskin (1819–1900), then twenty-four, published the first volume of Modern Painters under the name 'A Graduate of Oxford'. The British press had been calling Turner's pictures 'soapsuds on canvas'; Ruskin came to his defence: Turner painted what air, cloud, mountain and light actually look like, and was the most faithful landscape painter of any age.
 
-To understand Ruskin's "Modern Painters", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. Natural reality, moral imagination and Turner's defense, this proposition not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+Modern Painters ran to five volumes (1843, 1846, 1856, 1860). Its first standard is truth to nature: the painter should paint what the eye sees, not the conventions learned from manuals. Its verdict on greatness: 'the greatest picture is that which conveys to the mind of the spectator the greatest number of the greatest ideas.'
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+In 1856 he named the 'pathetic fallacy' — attributing human feelings to nature, 'angry clouds', 'weeping willows'. It may move in poetry, but the poet should know it is his own addition. The idea was widely taken up, and shows the Victorian critic in him: feeling, but on guard against feeling.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+Ruskin also urged 'the innocence of the eye' — to look as a child looks, with the mind's preconceptions emptied. In later life he championed the young Pre-Raphaelites and fought the cheap reproductions of industrial England, and his ideas fed the Arts and Crafts movement.
 
-Ruskin's "Modern Painters" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+The later volumes grow longer and less like a defence of Turner: the third (1856) treats the pathetic fallacy and the sublime, the fourth (1856) the beauty of mountains and clouds, the fifth (1860) the nature of Gothic. In old age he turned to social criticism, defending labour and nature in The Stones of Venice and Sesame and Lilies — art and life were one thing to him.
 
-For today's readers, Ruskin's "Modern Painters" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Ruskin's "Modern Painters" together with specific works, studio materials and institutions, we can see how concepts are embodied in brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+The purpose of a picture, Ruskin said, is not to copy nature but to interpret it; The Elements of Drawing taught how to look. The book that began as a defence of Turner came to be seen as the beginning of modern art criticism.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Ruskin's "Modern Painters" have been translated and misread many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Ruskin's "Modern Painters" with contemporary works reveals how theories were chosen, bypassed, or reinterpreted, which is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Ruskin's "Modern Painters" clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Ruskin's Modern Painters is thus both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Ruskin's "Modern Painters" was often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Read Modern Painters as the opening voice in a long Victorian argument about what good art is. It founded modern art criticism and left a question still worth asking: what does 'true to nature' really mean?

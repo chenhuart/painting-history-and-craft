@@ -7,97 +7,69 @@ aliases:
 - 洛马佐《绘画论》
 object_type: 画论
 period: '1584'
-dek_zh: 洛马佐《绘画论》：米兰画派理论，讨论比例、运动与色彩。
-dek_en: '洛马佐《绘画论》: 米兰画派理论，讨论比例、运动与色彩.'
+dek_zh: 米兰画家洛马佐失明后写出《绘画论》：把比例、运动、光、色、透视分成条目逐一讨论，又用“七根柱子”把大师排进神殿。
+dek_en: Blind in his thirties, the Milanese painter Lomazzo wrote a treatise that itemised proportion, motion, light,
+  colour and perspective — and set the masters as seven columns of a temple.
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 洛马佐《绘画论》成于意大利1584。
-  en: 洛马佐《绘画论》 was written in 意大利 in 1584.
-- zh: 米兰画派理论，讨论比例、运动与色彩。
-  en: 米兰画派理论，讨论比例、运动与色彩.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 乔瓦尼·保罗·洛马佐（1538—1592），米兰画家，约 1571 年失明后专事写作。
+  en: Giovanni Paolo Lomazzo (1538–1592), a Milanese painter, turned to writing after going blind around 1571.
+- zh: 《绘画论》（Trattato dell'arte della pittura, scoltura et architettura）1584 年在米兰出版，共七卷。
+  en: The Trattato dell'arte della pittura, scoltura et architettura was published at Milan in 1584 in seven books.
+- zh: 《绘画的神殿之理念》（Idea del tempio della pittura，1590）把七位大师设为七根立柱。
+  en: The Idea del tempio della pittura (1590) sets seven masters as the seven columns of a temple.
+- zh: 他讨论“maniera”（手法）、“grazia”（优雅）与“capriccio”（奇想），是风格主义理论的重要文本。
+  en: His discussion of maniera, grazia and capriccio makes him a key text of Mannerist theory.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: chapters
+  id: 04-drama-and-power
+- type: theory
+  id: theory-014
+- type: theory
+  id: theory-016
+- type: movements
+  id: mannerism
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: G. P. Lomazzo, Trattato dell'arte della pittura, scoltura et architettura, Milano, 1584
+  title_en: G. P. Lomazzo, Trattato dell'arte della pittura, scoltura et architettura, Milan, 1584
+- title_zh: G. P. Lomazzo, Idea del tempio della pittura, 1590
+  title_en: G. P. Lomazzo, Idea del tempio della pittura, 1590
+- title_zh: Anthony Blunt, Artistic Theory in Italy 1450–1600, 1940
+  title_en: Anthony Blunt, Artistic Theory in Italy 1450–1600, 1940
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-洛马佐《绘画论》是意大利1584的重要画论文献，内容要点是：米兰画派理论，讨论比例、运动与色彩。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+乔瓦尼·保罗·洛马佐（1538—1592）是米兰的画家。他三十三岁左右失明（约 1571 年），此后不能再画，转而把画室与读书的全部积累写成书。1584 年，他的《绘画论》（Trattato dell'arte della pittura, scoltura et architettura）在米兰出版，七卷，是 16 世纪最系统的一部绘画理论著作。
 
-理解洛马佐《绘画论》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。米兰画派理论，讨论比例、运动与色彩，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+洛马佐把绘画拆成几个可以分开讨论的题目：比例（proporzione）、运动（moto）、光（luce）、色彩（colore）、透视（prospettiva）、人体各部、姿态与情感表现……每一卷都先列古人与同代人的说法，再给出自己的分类和例证。这种“分门别类”的写法，上承阿尔伯蒂，下为 17 世纪学院的教学开了路。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+他另一部《绘画的神殿之理念》（1590）用法典式的比喻：把绘画说成一座神殿，七位大师——米开朗基罗、提香、拉斐尔、列奥纳多、曼特尼亚等——是支撑殿宇的七根柱子。神殿的“理念”（idea）从一位大师传给下一位，构成一个风格的血脉。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+在洛马佐那里，评价艺术的关键词是“maniera”（手法、个人风格）、“grazia”（优雅）与“capriccio”（奇想）。这些词后来在整个欧洲的理论里也都用得很广。
 
-洛马佐《绘画论》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+洛马佐晚年笔耕不辍：《绘画论》之外还写了《绘画的神殿之理念》等书。他把“理念”（idea）看作画家的内在之眼——艺术家先在心中形成完善的形象，再把它带到纸上或墙上；这个“idea”与瓦萨里的“disegno”一脉相承，同是学院派艺术理论的基石。
 
-对今天的读者，洛马佐《绘画论》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把洛马佐《绘画论》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+洛马佐的“神殿”比喻后来被学院当作课题：谁是柱子，谁是基石，谁只是门墙。17 世纪学院里的古典派与“现代派”之争，往往就是在这座比喻的神殿里排座位。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。洛马佐《绘画论》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把洛马佐《绘画论》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让洛马佐《绘画论》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，洛马佐《绘画论》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，洛马佐《绘画论》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+洛马佐的贡献在于：他第一次试图给“画得好不好”建立一个可以分条列项的体系，而不是只凭直觉。读《绘画论》，会看到 16 世纪的人已经开始像做学问一样研究画法——虽然那学问里也混着星相影响的信念。
 
 ## English
 
-Lomazzo's "On Painting" is an important Italian painting theory document from 1584. The main content is: the theory of the Milan School, discussing proportion, movement and color. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Giovanni Paolo Lomazzo (1538–1592) was a Milanese painter. Blind by about 1571, in his early thirties, he could no longer paint and turned instead to writing. His Trattato dell'arte della pittura, scoltura et architettura appeared at Milan in 1584 in seven books — the most systematic treatise on painting of the 16th century.
 
-To understand Lomazzo's "On Painting", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The theory of the Milan School discussed proportion, movement and color. This proposition not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+Lomazzo breaks painting into separate topics: proportion, motion, light, colour, perspective, the parts of the body, gesture and the expression of passion. Each book lists what the ancients and the moderns said, then offers his own classification and examples. The manner of proceeding goes back to Alberti and forward to the teaching of the 17th-century academies.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+His Idea del tempio della pittura (1590) builds a temple in which seven masters — Michelangelo, Titian, Raphael, Leonardo, Mantegna among them — are the seven columns; the 'idea' of art is handed on from one to the next like a lineage.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+The keywords in his judgements are maniera (personal handling), grazia (grace) and capriccio (whim, invention) — all of which spread across European theory.
 
-Lomazzo's "On Painting" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Lomazzo kept writing to the end: besides the Trattato he published the Idea del tempio della pittura and other works. He treats the 'idea' as the painter's inner eye — the artist forms a perfected image within and then carries it to paper or wall — a notion in direct line with Vasari's disegno and a foundation stone of academic theory.
 
-For today's readers, Lomazzo's "On Painting" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and inherited. Putting Lomazzo's "On Painting" together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and ways of viewing, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+Lomazzo's temple became an academic exercise: who were the columns, who the foundation, who only the porch. The 17th-century academic quarrel between the ancients and the moderns was often a seating plan inside this metaphorical temple.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Lomazzo's "On Painting" have been translated and misread many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Lomazzo's "On Painting" with contemporary works shows how theories were selected, bypassed or reinterpreted, which is closer to historical reality than treating the theory of painting as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of Lomazzo's Essay on Painting clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Lomazzo's Treatise on Painting is thus both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Lomazzo's "On Painting" was often selected, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Lomazzo's importance is that he tried, for the first time, to make the question 'what makes a painting good' answerable in an orderly system. In his treatise one sees the 16th century beginning to study painting as a discipline — even if that discipline still mixes in beliefs we would call astrology.

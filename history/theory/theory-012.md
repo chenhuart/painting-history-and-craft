@@ -7,97 +7,68 @@ aliases:
 - 《芥子园画传》
 object_type: 画论
 period: 17 世纪
-dek_zh: 《芥子园画传》：木刻版画谱，把山水、花鸟、人物程式教材化。
-dek_en: '《芥子园画传》: 木刻版画谱，把山水、花鸟、人物程式教材化.'
+dek_zh: 1679 年，李渔作序的《芥子园画传》在南京刊行：树石、兰竹、人物都拆成“起手式”与口诀，成了中国画最早的公共教材。
+dek_en: 'In 1679 the Jieziyuan huazhuan, with a preface by Li Yu, was printed at Nanjing: trees, rocks, bamboo and
+  figures broken into first steps and formulas — the first public textbook of Chinese painting.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《芥子园画传》成于中国17 世纪。
-  en: 《芥子园画传》 was written in 中国 in 17 世纪.
-- zh: 木刻版画谱，把山水、花鸟、人物程式教材化。
-  en: 木刻版画谱，把山水、花鸟、人物程式教材化.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 康熙十八年（1679）初集刊于南京，李渔作序，其婿沈心友主持，王概兄弟编绘。
+  en: The first series appeared at Nanjing in 1679; Li Yu wrote the preface, his son-in-law Shen Xinyou managed
+    it, and the Wang brothers drew and edited.
+- zh: 初集分树、石、人物屋宇等谱，二集、三集续出花鸟草虫；后有《四集》人物。
+  en: The first series covers trees, rocks and architecture; later series add flowers, birds, insects — and figures.
+- zh: 全书把画法拆成起手式、程式与口诀，木版套印（饾版）使图文明晰。
+  en: The book breaks method into starting formulas, schemata and rhymes; colour woodblock printing keeps text and
+    picture clear.
+- zh: 近世齐白石、潘天寿、傅抱石等都曾临摹它入门，被视作中国画的“启蒙书”。
+  en: Modern masters from Qi Baishi to Pan Tianshou and Fu Baoshi learned from it; it is called the primer of Chinese
+    painting.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: theory
+  id: theory-011
+- type: theory
+  id: theory-009
+- type: movements
+  id: qing-court
+- type: trails
+  id: print-reproduction
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 《芥子园画传》初集（1679）、二集、三集（1701），李渔序
+  title_en: Jieziyuan huazhuan, first series 1679; second and third series 1701
+- title_zh: 齐白石自述（《齐白石老人自述》）中临摹画传的回忆
+  title_en: Qi Baishi's reminiscences on copying the manual
+- title_zh: 关于《芥子园画传》版本与流传的研究
+  title_en: Studies on the editions and transmission of the Jieziyuan huazhuan
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-《芥子园画传》是中国17 世纪的重要画论文献，内容要点是：木刻版画谱，把山水、花鸟、人物程式教材化。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+康熙十八年（1679），一本叫《芥子园画传》的画谱在南京刊行，书前有李渔的序，因而得名于他在南京的宅园“芥子园”。全书由李渔的女婿沈心友主持，王概、王蓍、王臬兄弟编绘——初集以山水树石为主，把自己学画的方法一图一文地拆解出来；此后二集、三集陆续补入兰竹、梅菊、草虫、花卉、翎毛，清代后期又有《四集》专收人物。
 
-理解《芥子园画传》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。木刻版画谱，把山水、花鸟、人物程式教材化，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+《芥子园画传》的写法很像今天的“教程”：先列《画学浅说》，总论取法、笔墨与纸绢；再按科目分谱——树谱讲枝干、叶点、丛树、枯树的各种式样；山石谱讲轮廓、皴法与山势；兰竹谱从“起手式”开始，教你第一笔怎样撇叶、第二笔怎样穿插。每种图式旁配口诀，口诀又有对仗的句子，便于记诵。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+它用木版彩色套印（饾版）印制，图样清晰，价格便宜，因此流传极广——学画的人不必再求名师藏稿，一册在手，临摹有本。近世齐白石少年时家贫，借到一部《芥子园画传》，花了半年时间把其中的图样描摹了一遍；潘天寿、傅抱石也回忆过自己临摹它的经历。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+《画传》的版本很多：初集五卷（树、山石、人物屋宇、兰、竹）刊于 1679 年；二集、三集续出；到光绪年间，画家巢勋又补绘人物一集，通称“巢氏四集本”，成为晚清以来最流行的本子。此书很早就传到日本，江户画家也翻刻临摹，对日本南画有过影响。
 
-《芥子园画传》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+《画传》的读者不限于画家：文人、藏家与刻工也拿它来辨识画法、讨论品第。它把“雅”的品味拆成可以教的程式，也因此招来日后“程式化”的指责——成也程式，败也程式。
 
-对今天的读者，《芥子园画传》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把《芥子园画传》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
-
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。《芥子园画传》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把《芥子园画传》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让《芥子园画传》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，《芥子园画传》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，《芥子园画传》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+20 世纪初，随着“美术革命”与西式美术教育的兴起，《芥子园画传》一度被批评为“程式化”的源头，说它让人只会照搬符号。但它的本意并非让人画千篇一律的东西，而是给初学者一套可以上手的方法。今天想学中国画，它仍是一本值得翻一翻的旧书。
 
 ## English
 
-"The Mustard Seed Garden Painting Biography" is an important painting theory document in China in the 17th century. The main contents are: woodblock prints, which turn landscapes, flowers and birds, and figures into stylized teaching materials. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+In 1679 a painting manual called the Jieziyuan huazhuan was printed at Nanjing. Li Yu wrote its preface, and the book took its name from his garden there, the 'Mustard Seed Garden'. Managed by Li Yu's son-in-law Shen Xinyou and drawn and compiled by the Wang brothers, Gai, Shi and Nie, the first series deals with landscape, trees and rocks; later series add orchids, bamboo, plum, chrysanthemums, insects, flowers and birds, and a further volume of figures.
 
-To understand "The Painted Biography of Mustard Seed Garden", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. Woodblock prints turned landscapes, flowers, birds, and characters into stylized teaching materials. This idea not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+The book works much like a modern course. It opens with 'Shallow Talks on the Study of Painting' on models, brush and ink, paper and silk; then takes up each subject in turn — how trunks branch, how dots of leaves combine into clumps, how bare trees differ; how rocks are outlined and textured; how orchid and bamboo leaves start from a first stroke and cross a second. Each formula carries a rhymed mnemonic to fix it in memory.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+Printed in colour from woodblocks, cheap and clear, it spread everywhere: a student no longer needed a master's secret drafts. The young Qi Baishi borrowed a copy and spent half a year tracing every plate; Pan Tianshou and Fu Baoshi recalled copying it too.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+The editions are many: the first series in five juan — trees, rocks, buildings and figures, orchids, bamboo — printed in 1679; two more series followed; in the Guangxu period the painter Chao Xun added a volume of figures, the 'Chao four-series' edition that became standard after the late Qing. The book reached Japan early, was recut and copied by Edo painters and influenced the Japanese Nanga.
 
-"The Mustard Seed Garden Painting Biography" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+Its readers were not painters only: scholars, collectors and block-cutters used it to recognise methods and argue about rank. It broke the taste for 'elegance' down into teachable formulae — and for that was later blamed for formulaic painting: its success and its failure were the same thing.
 
-For today's readers, "The Mustard Seed Garden Painting Biography" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting "The Mustard Seed Garden Painting Biography" together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
-
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in "The Mustard Seed Garden Painting Biography" have been transcribed and misunderstood many times before they became familiar terms today, so you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing "The Mustard Seed Garden Painting Biography" with contemporary works, one can see how theories were selected, bypassed, or reinterpreted. This is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparisons can make the uniqueness of "The Mustard Seed Garden Painting Biography" clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-The Mustard Seed Garden Painting Biography is therefore both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that "The Painting Biography of Mustard Seed Garden" was often compiled, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+In the early 20th century, with the 'art revolution' and Western-style art schools, the manual was criticized as the source of formulaic painting. Yet its aim was not sameness but a set of methods a beginner could use. For anyone learning Chinese painting today, it is still worth opening.

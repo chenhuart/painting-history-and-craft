@@ -7,97 +7,72 @@ aliases:
 - 米芾《画史》
 object_type: 画论
 period: 11—12 世纪
-dek_zh: 米芾《画史》：以鉴赏家眼光记录作品真伪、笔墨与收藏趣味。
-dek_en: '米芾《画史》: 以鉴赏家眼光记录作品真伪、笔墨与收藏趣味.'
+dek_zh: 米芾的《画史》是一册鉴藏笔记：品评晋唐名迹，教人看纸绢印章；也是他第一次把董源抬到“平淡天真”的神品。
+dek_en: 'Mi Fu''s Huashi is a connoisseur''s notebook: it grades old masters, tells you how to read silk, seals
+  and inscriptions — and first raised Dong Yuan to the rank of ''plain and heavenly''.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 米芾《画史》成于中国11—12 世纪。
-  en: 米芾《画史》 was written in 中国 in 11—12 世纪.
-- zh: 以鉴赏家眼光记录作品真伪、笔墨与收藏趣味。
-  en: 以鉴赏家眼光记录作品真伪、笔墨与收藏趣味.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 米芾（1051—1107），北宋书法家、鉴藏家，著《画史》一卷及《书史》《宝章待访录》等。
+  en: Mi Fu (1051–1107), calligrapher and connoisseur, wrote the Huashi (History of Painting) and the Shushi (History
+    of Calligraphy).
+- zh: 他评董源“平淡天真多，唐无此品，在毕宏上。近世神品，格高无与比也”。
+  en: 'On Dong Yuan: ''plain and heavenly in great measure — no such rank in the Tang; above Bi Hong. Among recent
+    works, a spirit-grade, matchless in stature.'''
+- zh: 《画史》记录了他所见的名迹、纸绢鉴别、印章题跋与市场价格。
+  en: The book records the works he saw, how to judge silk and paper, seals and colophons — and prices.
+- zh: 他创“米点”云山：以横点积墨写江南烟雨，与其子米友仁并称“米氏云山”。
+  en: His 'Mi dots' — horizontal ink dabs for misty southern hills — gave the 'Mi landscape', carried on by his
+    son Mi Youren.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: theory
+  id: theory-006
+- type: artists
+  id: muqi
+- type: trails
+  id: mountains-landscape
+- type: chapters
+  id: 03-northern-mirror
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 米芾《画史》
+  title_en: Mi Fu, Huashi (History of Painting), c. 1101
+- title_zh: 米芾《书史》《宝章待访录》
+  title_en: Mi Fu, Shushi; Baozhang daifanglu
+- title_zh: 高居翰《江岸送别》等关于宋代绘画史与鉴藏的讨论
+  title_en: James Cahill and others on Song painting and connoisseurship
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-米芾《画史》是中国11—12 世纪的重要画论文献，内容要点是：以鉴赏家眼光记录作品真伪、笔墨与收藏趣味。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+米芾（1051—1107），初名黻，字元章，祖籍太原，后居襄阳、丹徒，世称“米襄阳”。他是北宋最有名的书法家之一，也是眼光极毒的鉴藏家。他写的《画史》一卷（约成于 1101 年前后），不是一部正经的通史，而是一册随手记下的见闻：哪家的画好，哪家的不可信，纸是什么年代，印是谁的，价钱几何。
 
-理解米芾《画史》，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。以鉴赏家眼光记录作品真伪、笔墨与收藏趣味，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+《画史》里最有分量的一句评语，是给董源的：“董源平淡天真多，唐无此品，在毕宏上。近世神品，格高无与比也。”在北宋，董源的名声远不如李成、范宽，是米芾这句话把他抬了起来。此后“董巨”一路成为南宗山水的源头，源头就在这本笔记里。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+书里还保留了大量鉴藏的实技：怎样从绢的纹路判断年代，怎样看纸的帘纹，印章、题跋、装裱与流传如何互相印证；他也记下了当时书画交易的价格与作伪的手法。《画史》因此既是画论，也是一部早期“鉴藏学”的教科书。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+米芾本人的画迹几无存世，但他和儿子米友仁画的“米氏云山”——用横向的墨点层层积染江南的烟雨——被后世反复摹仿。他那句“平淡天真”也成了文人画的审美标准：不靠奇险与雕琢，而以平淡见天真。
 
-米芾《画史》也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+《画史》常被引用的还有他对鉴藏的告诫：看画不可只看名头，要验绢素、看笔法、核印识；他也记下了当时人以摹本冒充真迹、把新绢做旧的手段。米芾的品评语言尖刻、爱憎分明，读起来不像史书，更像一份带着情绪的现场记录。
 
-对今天的读者，米芾《画史》提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把米芾《画史》与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+“米点”山水与“平淡天真”的趣味是同一件事：不勾不皴，以横向的墨点层层积成山形，浓淡相间，山顶上加些重点，云烟便活起来。后世把这种画法叫“米点皴”，把它当作写意山水的一大源头。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。米芾《画史》中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把米芾《画史》与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让米芾《画史》的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，米芾《画史》既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，米芾《画史》常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+读《画史》不妨把它当作一份私人的“看画笔记”：它告诉你北宋一位眼光极高的人怎样看画、买画、辨伪，也让你知道，一个画家的地位如何在别人的笔下被重新排定。
 
 ## English
 
-Mi Fu's "History of Painting" is an important painting theory document from the 11th to 12th centuries in China. The main points of the content are: recording the authenticity of works, pen and ink, and collecting interests from the perspective of a connoisseur. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Mi Fu (1051–1107), courtesy name Yuanzhang, was born in Taiyuan, raised in Xiangyang and later lived at Dantu; he is often called Mi Xiangyang. One of the finest calligraphers of the Northern Song and a formidable connoisseur, he wrote a one-juan Huashi (History of Painting) around 1101 — not a formal history but a notebook of what he saw: whose work was good, whose could not be trusted, what age the silk was, whose seal it was, what it cost.
 
-To understand Mi Fu's "History of Painting", we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. The idea of ​​recording the authenticity, pen and ink, and collection interest of works with a connoisseur’s eye not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+Its weightiest sentence is on Dong Yuan: 'plain and heavenly in great measure — no such rank in the Tang; above Bi Hong; among recent works, a spirit-grade, matchless in stature.' In Northern Song circles Dong Yuan ranked far below Li Cheng and Fan Kuan; Mi Fu's sentence raised him, and from it grew the 'Dong–Juran' line that became the source of Southern-school landscape.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+The book is also full of technique: how to date silk by its weave, how to read paper, how seals, colophons and mountings support one another; and it records the prices and the forgeries of the day. The Huashi is therefore both theory and an early manual of connoisseurship.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+Almost none of Mi Fu's paintings survive, but the 'Mi landscape' he and his son Mi Youren made — horizontal ink dabs piled into misty southern hills — was copied for centuries. His phrase 'plain and heavenly' became a standard of literati taste: no violence, no polish, only quiet naturalness.
 
-Mi Fu's "History of Painting" also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+The Huashi is also quoted for its warnings on connoisseurship: never judge by a name, check the silk, the brushwork and the seals; and he notes how copies were passed off as originals and new silk aged. His language is sharp and partisan — less a history than a field notebook written with feeling.
 
-For today's readers, Mi Fu's "History of Painting" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Mi Fu's "History of Painting" together with specific works, studio materials and systems, we can see how concepts are translated into brushwork, scale, subject matter and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+The 'Mi dots' and the taste for 'plain and heavenly' are one thing: no outline, no texture strokes, only horizontal ink dabs piled into hills, light and dark alternating, with heavier dots on the summits until the mist begins to live. Later painters named the 'Mi-dot texture' and treated it as a fountainhead of free-hand landscape.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Mi Fu's "History of Painting" have been transcribed and misread many times before they became familiar terms today. Therefore, you must pay attention to the edition and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Mi Fu's "History of Painting" with contemporary works, we can see how theories were selected, bypassed or reinterpreted. This is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparison can make the uniqueness of Mi Fu's "History of Painting" clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Therefore, Mi Fu's "History of Painting" is both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Mi Fu's "History of Painting" was often compiled, excerpted and turned into a textbook by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+Read the Huashi as a private looking-book: it shows how one sharply attentive man in the Northern Song looked, bought and debunked paintings — and how a painter's rank can be reset by another man's pen.

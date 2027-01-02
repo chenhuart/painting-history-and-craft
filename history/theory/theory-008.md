@@ -7,93 +7,74 @@ aliases:
 - 赵孟頫“古意”论
 object_type: 画论
 period: 13 世纪
-dek_zh: 赵孟頫“古意”论：倡“作画贵有古意”，以书法性用笔改造元代绘画。
-dek_en: '赵孟頫“古意”论: 倡“作画贵有古意”，以书法性用笔改造元代绘画.'
+dek_zh: “作画贵有古意，若无古意，虽工无益。”赵孟頫把“古”当作革新——越过南宋院体，回到唐五代；又说“书画本来同”。
+dek_en: '''In painting, value is in the ancient intent; without it, however skilled, the work is nothing.'' Zhao
+  Mengfu used antiquity as reform — and argued that calligraphy and painting are one.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 赵孟頫“古意”论成于中国13 世纪。
-  en: 赵孟頫“古意”论 was written in 中国 in 13 世纪.
-- zh: 倡“作画贵有古意”，以书法性用笔改造元代绘画。
-  en: 倡“作画贵有古意”，以书法性用笔改造元代绘画.
-- zh: 它是理解绘画观念、教学与评价体系的重要文本。
-  en: It is a key text for understanding ideas, teaching and evaluation.
+- zh: 赵孟頫（1254—1322），字子昂，号松雪道人，湖州人，宋宗室后裔，入元官至翰林学士承旨。
+  en: Zhao Mengfu (1254–1322), style Songxue, of Huzhou, a Song imperial clansman who served the Yuan to the rank
+    of Hanlin academician.
+- zh: “作画贵有古意，若无古意，虽工无益……吾所作画，似乎简率，然识者知其近古，故以为佳。”
+  en: '''Painting values the ancient intent... my own paintings look perhaps simple and careless, but those who
+    know see that they are near the ancient.'''
+- zh: 《秀石疏林图》题诗：“石如飞白木如籀，写竹还应八法通。若也有人能会此，须知书画本来同。”
+  en: 'His quatrain on Old Trees and Bamboo: ''Rocks like flying-white, trees like seal script, bamboo through the
+    eight methods — who understands this knows calligraphy and painting were always one.'''
+- zh: 代表作《鹊华秋色图》（1295）、《水村图》（1302）、《秋郊饮马图》，开元代文人画之先。
+  en: Works such as Autumn Colors on the Que and Hua Mountains (1295) and Water Village (1302) opened the way for
+    Yuan literati painting.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: movements
+  id: yuan-literati
+- type: chapters
+  id: 04-drama-and-power
+- type: trails
+  id: mountains-landscape
+- type: theory
+  id: theory-009
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: 赵孟頫题跋（“作画贵有古意”条，见《清河书画舫》等录）
+  title_en: Zhao Mengfu's colophons (the 'ancient intent' passage, recorded in Qinghe shuhuafang and other compilations)
+- title_zh: 赵孟頫《秀石疏林图》《鹊华秋色图》《水村图》，故宫博物院、台北故宫博物院藏
+  title_en: Zhao Mengfu, Old Trees and Bamboo; Autumn Colors on the Que and Hua Mountains; Water Village (Palace
+    Museum, Beijing / Taipei)
+- title_zh: 何惠鉴、方闻等关于元代文人画的研究
+  title_en: Wai-kam Ho; Wen C. Fong, studies on Yuan literati painting
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-赵孟頫“古意”论是中国13 世纪的重要画论文献，内容要点是：倡“作画贵有古意”，以书法性用笔改造元代绘画。画论与画室实践之间并非简单的“理论指导实践”，它往往先为已经出现的技法命名，再通过教学、抄本、刊刻或学院课程把经验固定为规范。
+赵孟頫（1254—1322），字子昂，号松雪道人，湖州吴兴人，宋太祖后裔。宋亡后他应元世祖之召出仕，官至翰林学士承旨，封魏国公，谥文敏——这重身份让后世对他褒贬不一，但他在书画上的地位无人能撼。
 
-理解赵孟頫“古意”论，先要还原它的写作情境与文本形态。它可能出自画家、鉴赏家、官员或学院教授之手，为论战、教学、备忘或家族收藏而写；其流传方式（抄本、刻本、注疏、译本）决定了它影响谁。倡“作画贵有古意”，以书法性用笔改造元代绘画，这一主张在当时的绘画圈中既回应具体作品，也争夺解释权。
+他在一段题跋里说：“作画贵有古意，若无古意，虽工无益。今人但知用笔纤细，傅色浓艳，便自谓能手，殊不知古意既亏，百病横生，岂可观也。吾所作画，似乎简率，然识者知其近古，故以为佳。”这段话是元代画风的宣言：所谓“古意”，不是模仿古人的图样，而是越过南宋院体（马远、夏圭那一路）的巧密，回到唐五代董源、李成那种简率、浑厚的气象。
 
-它说了什么？第一，它建立了若干核心概念，让后人可以用可传授的语言讨论构图、笔墨、色彩、光或再现。第二，它常隐含一套作品等级：什么题材更高、哪种笔法更雅、什么赞助或观众更值得服务。第三，它把绘画与其他领域（诗、书法、科学、宗教、哲学）联系起来，为绘画争取文化地位。
+他的另一句名言是把书法与绘画打通。题《秀石疏林图》诗云：“石如飞白木如籀，写竹还应八法通。若也有人能会此，须知书画本来同。”飞白、籀书（大篆）、永字八法——书法里的笔法名称，被他一一对应到石头、树木和竹叶的画法上。“书画同源”从此不再只是一句口号，而成了可以实践的用笔方法。
 
-在画史上的作用可分为三层。首先，它进入教学：画谱、课徒稿、学院讲演与抄本把理论变成练习。其次，它影响创作自我理解，使画家在题跋、书信或宣言中引用其术语。再次，它为收藏与批评提供标准，决定哪些古画被推崇、哪些被忽视。
+赵孟頫的实践同样重要：《鹊华秋色图》（1295）为友人周密画济南的鹊山与华不注山，用青绿设色，却简淡清旷；《水村图》（1302）以水墨写江南水乡；《秀石疏林图》则把“书画本来同”的题诗直接写在画上。
 
-赵孟頫“古意”论也有历史局限。后世常把它简化为几句口号，忽略其具体语境与内部矛盾；文字中的“自然”“古意”“气韵”等词在不同时代含义并不相同。今天阅读应同时看版本、注疏与同时代反例，避免把后世建构的体系倒推给原作者。
+赵孟頫论书法有“结字因时相传，用笔千古不易”之说，与他的“书画本来同”是一个意思：字形可以变，用笔的原则不变。他的山水也有两种面貌：一种如《鹊华秋色图》的青绿设色，一种如《水村图》的水墨平远。后人说他“以书入画”，大半是从这两种面貌的笔线里看出来的。
 
-对今天的读者，赵孟頫“古意”论提供的不只是古代美学格言，更是一套观察绘画如何被组织、评价和传承的方法。把赵孟頫“古意”论与具体作品、画室材料和制度放在一起，可以看见观念怎样落地为笔法、尺幅、题材与观看方式，也能理解为什么某些绘画传统能跨越数百年仍被重新解释。
+赵孟頫的妻子管道昇也善墨竹，儿子赵雍、赵麟皆有画名，“赵氏一门”的书与画，说明“书画本来同”在他家里不只是一句口号，也是一门可以传下去的家学。他的书法人称“赵体”，圆转流丽，与他的画线一脉相通。
 
-画论文本的传播史往往比文本本身更能说明问题。抄本、刻本、注疏、译本与学院教材，使同一段文字在不同时代被赋予不同用途：有时是画家师徒相授的口诀，有时是文人身份的标志，有时是学院课程的纲领。赵孟頫“古意”论中的概念经过多次转写与误读，才成为今天熟悉的术语，因此阅读时必须注意版本与注释。
-
-理论与实践之间存在缝隙。画家在画室中面对的颜料、基底、光线、赞助人与观众，远比文本中的原则复杂；许多名作并不严格遵循当时画论，反而通过偏离规则创造新路。把赵孟頫“古意”论与同时代作品对照，可以看出理论如何被选择、绕过或重新解释，这比把画论当作操作说明书更接近历史真实。
-
-跨文化比较能让赵孟頫“古意”论的独特性更清楚。中国画论重视笔墨、气韵与师承，欧洲画论重视透视、比例、德性与历史画等级，印度与伊斯兰世界则各有关于色彩、想象与书法的理论。把它们并置不是比较高低，而是理解不同绘画体系如何定义“什么是画”“画家应具备什么”“谁有资格评价”。
-
-因此，赵孟頫“古意”论既是历史文献，也是仍在生长的解释工具。后来的画家、修复师、策展人与观众不断从中取出不同的概念，回应各自时代的问题；今天阅读它，最有价值的不是背诵结论，而是学习它如何提出问题、组织概念，并把绘画放进更广阔的文化与知觉之中。
-
-另需注意，赵孟頫“古意”论常被后世选编、节录与教科书化。完整的论证、例证与时代语境被删去后，只剩下几句便于引用的口号；这会遮蔽文本内部的犹豫与矛盾。回到全本、注释与相关手稿，才能看见理论如何在与作品、教学和论战的磨合中形成，而非天生完备。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
+他的“古意”其实是一次“托古改制”：借古人名义，为新的文人画争得正统。元四家（黄公望、吴镇、倪瓒、王蒙）都受他影响，明代董其昌更把他列为南宗谱系里的关键人物。看赵孟頫，既要看他的画，也要看他的字——两者在他这里是同一件事。
 
 ## English
 
-Zhao Mengfu's "Ancient Meaning" Theory is an important painting theory document in China in the 13th century. The main points of the content are: advocating "painting with ancient meaning" and using calligraphy to transform Yuan Dynasty painting. The relationship between painting theory and studio practice is not simply "theory guides practice". It often names the techniques that have already appeared, and then fixes the experience into norms through teaching, copying, publishing or academy courses.
+Zhao Mengfu (1254–1322), courtesy name Zi'ang, art name Songxue, came from Wuxing in Huzhou and was a descendant of the Song imperial house. After the Song fell he answered Kublai Khan's summons and rose to Hanlin academician, was created Duke of Wei and given the posthumous name Wenmin — an identity that has divided opinion ever since, though his standing as calligrapher and painter is secure.
 
-To understand Zhao Mengfu's "ancient meaning" theory, we must first restore its writing situation and text form. It may have been written by a painter, connoisseur, official, or academic professor, for polemics, teaching, memoranda, or family collections; the method of its circulation (copies, engravings, commentaries, translations) determines who it affects. He advocated "the importance of painting with ancient meanings" and used calligraphy to transform Yuan Dynasty paintings. This idea not only responded to specific works but also competed for the right to interpret in the painting circle at that time.
+In a colophon he wrote: 'In painting, value lies in the ancient intent; without it, however skilled, the work is nothing. People today only know slender brushwork and thick bright colour and call themselves masters, not knowing that when the ancient intent is gone a hundred ills arise... My own paintings look perhaps simple and careless, but those who know see that they are near the ancient.' This is the manifesto of Yuan painting: 'ancient intent' means not copying old images but passing beyond the Southern Song academy's fineness (Ma Yuan, Xia Gui) to the plain, full manner of Dong Yuan and Li Cheng in the Tang and Five Dynasties.
 
-What does it say? First, it establishes a number of core concepts that allow future generations to discuss composition, pen and ink, color, light, or representation in a teachable language. Second, it often implies a hierarchy of works: which subject matter is superior, which writing style is more elegant, which patronage or audience is more worthy of service. Third, it connects painting with other fields (poetry, calligraphy, science, religion, philosophy) and strives for cultural status for painting.
+His other famous sentence yokes calligraphy to painting. On Old Trees and Bamboo: 'Rocks like flying-white, trees like seal script, bamboo through the eight methods — who understands this knows calligraphy and painting were always one.' The names of brush techniques are mapped one by one onto rocks, trunks and bamboo leaves; the unity of the two arts became a technique rather than a slogan.
 
-Its role in the history of painting can be divided into three levels. First, it enters teaching: drawings, lesson manuscripts, academic lectures and transcripts turn theory into practice. Secondly, it affects creative self-understanding, allowing painters to quote their terms in inscriptions, letters or manifestos. Thirdly, it provides standards for collection and criticism, deciding which ancient paintings are respected and which are ignored.
+His practice matters as much: Autumn Colors on the Que and Hua Mountains (1295), painted for his friend Zhou Mi, uses blue-green colour yet stays spare and cool; Water Village (1302) is ink on paper; Old Trees and Bamboo carries the quatrain itself on the sheet.
 
-Zhao Mengfu’s theory of “ancient meaning” also has historical limitations. Later generations often reduced it to a few slogans, ignoring its specific context and internal contradictions; words such as "natural", "ancient meaning" and "qiyun" in the text have different meanings in different eras. When reading today, you should look at the version, commentaries, and contemporary counterexamples at the same time to avoid inferring the system constructed by later generations to the original author.
+His saying about calligraphy — 'the structure of characters changes with the times; the use of the brush is unchanging through the ages' — means the same as 'calligraphy and painting were always one': forms change, the principle of the brush does not. His landscapes run in two veins, the blue-green colour of Autumn Colors on the Que and Hua Mountains and the ink-level distance of Water Village, and later critics' talk of 'calligraphy entering painting' comes from the line in both.
 
-For today's readers, Zhao Mengfu's theory of "ancient meaning" provides not only ancient aesthetic maxims, but also a set of methods for observing how paintings are organized, evaluated and passed down. Putting Zhao Mengfu's theory of "ancient meaning" together with specific works, studio materials, and systems, we can see how concepts are translated into brushwork, scale, subject matter, and viewing methods, and we can also understand why certain painting traditions can still be reinterpreted across hundreds of years.
+His wife, Guan Daosheng, painted bamboo in ink, and his sons Zhao Yong and Zhao Lin both made names as painters. In the Zhao household 'calligraphy and painting were always one' was not a slogan but a craft handed down. His own calligraphy, the 'Zhao style', round and flowing, runs on the same line as his drawing.
 
-The history of the dissemination of pictorial texts is often more revealing than the texts themselves. Copies, engravings, annotations, translations and college textbooks have given the same text different uses in different eras: sometimes it is a formula taught by painters and apprentices, sometimes it is a symbol of a scholar's identity, and sometimes it is the outline of an academy's curriculum. The concepts in Zhao Mengfu's "Ancient Meaning" theory have gone through many transliterations and misreadings before they became familiar terms today. Therefore, you must pay attention to the version and annotations when reading.
-
-There is a gap between theory and practice. The paints, substrates, light, patrons, and audiences faced by painters in the studio are far more complex than the principles in the text; many famous paintings do not strictly follow the painting theories of the time, but instead create new paths by deviating from the rules. Comparing Zhao Mengfu's theory of "ancient meaning" with contemporary works shows how the theory was selected, bypassed or reinterpreted. This is closer to historical reality than treating painting theory as an instruction manual.
-
-Cross-cultural comparison can make the uniqueness of Zhao Mengfu's "ancient meaning" theory clearer. Chinese painting theory attaches great importance to pen and ink, charm and inheritance, European painting theory emphasizes perspective, proportion, morality and historical painting grades, while India and the Islamic world have their own theories about color, imagination and calligraphy. Juxtaposing them is not to compare high and low, but to understand how different painting systems define "what is painting", "what a painter should have" and "who is qualified to evaluate".
-
-Therefore, Zhao Mengfu’s theory of “ancient meaning” is both a historical document and a still-growing interpretive tool. Later painters, restorers, curators and viewers continued to extract different concepts from it to respond to the issues of their respective eras. The most valuable thing about reading it today is not to recite the conclusions, but to learn how it raises questions, organizes concepts, and puts paintings into broader culture and perception.
-
-It should also be noted that Zhao Mengfu's "ancient meaning" theory was often compiled, excerpted and turned into textbooks by later generations. After complete arguments, examples and historical context are deleted, only a few slogans for easy quotation are left; this will obscure the hesitation and contradiction within the text. Only by returning to the full text, notes, and related manuscripts can we see how the theory was formed through interaction with works, teachings, and polemics, rather than being inherently complete.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
+His 'ancient intent' was reform in the name of antiquity: a way of claiming legitimacy for a new literati painting. The Four Masters of the Yuan all learned from him, and Dong Qichang placed him at the centre of the Southern line. Look at his painting together with his calligraphy — for him they were one thing.

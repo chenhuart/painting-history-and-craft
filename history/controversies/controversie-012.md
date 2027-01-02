@@ -7,97 +7,70 @@ aliases:
 - 殖民掠夺与文物回归
 object_type: 艺术争议
 period: 19—21 世纪
-dek_zh: 殖民掠夺与文物回归：原产地、博物馆普世性与国际法之间的持续争端。
-dek_en: '殖民掠夺与文物回归: 原产地、博物馆普世性与国际法之间的持续争端.'
+dek_zh: 帕特农的大理石、圆明园的兽首、贝宁的青铜器、敦煌的经卷——它们怎样离开原乡，又该怎样回去？
+dek_en: 'The Parthenon marbles, the zodiac heads of Yuanmingyuan, the bronzes of Benin, the Dunhuang scrolls: how
+  did they leave, and how might they return?'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 殖民掠夺与文物回归是19—21 世纪的著名争议，涉及原产地、博物馆普世性与国际法之间的持续争端。
-  en: '殖民掠夺与文物回归 is a controversy of 19—21 世纪 concerning: 原产地、博物馆普世性与国际法之间的持续争端.'
-- zh: 争议双方围绕原真性、证据、所有权与公共解释展开。
-  en: The sides dispute authenticity, evidence, ownership and public interpretation.
-- zh: 它推动绘画史把修复、制度与伦理纳入研究。
-  en: It pushes painting history to include conservation, institutions and ethics.
+- zh: 1801—1812 年埃尔金伯爵运走帕特农神庙大理石，1816 年入藏大英博物馆。
+  en: Lord Elgin removed the Parthenon marbles in 1801–12; the British Museum acquired them in 1816.
+- zh: 1860 年圆明园被劫掠焚毁；1897 年英国远征贝宁，掠走数千件青铜器与象牙雕。
+  en: Yuanmingyuan was looted and burned in 1860; the 1897 Benin expedition carried off thousands of bronzes and
+    ivories.
+- zh: 1970 年联合国教科文组织公约与 1995 年国际统一私法协会公约，构成追索文物的国际法基础。
+  en: The 1970 UNESCO Convention and the 1995 UNIDROIT Convention form the legal basis for restitution claims.
+- zh: 2020—2022 年间，法国、德国、荷兰陆续向贝宁、塞内加尔、尼日利亚、印度尼西亚等国归还文物。
+  en: Between 2020 and 2022 France, Germany and the Netherlands returned objects to Benin, Senegal, Nigeria, Indonesia
+    and elsewhere.
 related:
-- type: media
-  id: linseed-oil
-  title: 亚麻仁油
-- type: pigments
-  id: lead-white
-  title: 铅白
-- type: methods
-  id: oil-indirect
-  title: 油画间接法
-- type: conservation
-  id: brandi-theory
-  title: 布兰迪《修复理论》
+- type: institutions
+  id: institution-001
+- type: trade
+  id: colonial-material-flows
+- type: trails
+  id: pilgrimage-trade-colonization
+- type: chapters
+  id: 18-postwar-contemporary
 sources:
-- title_zh: Hugh Honour, John Fleming, A World History of Art, 7th ed. 2005
-  title_en: Hugh Honour and John Fleming, A World History of Art, 7th ed. 2005
-- title_zh: The Dictionary of Art, ed. Jane Turner, 1996
-  title_en: The Dictionary of Art, ed. Jane Turner, 1996
-en_source: google_translate_gtx_2027-01-01
-
+- title_zh: UNESCO, Convention on the Means of Prohibiting the Illicit Import, Export and Transfer of Ownership
+    of Cultural Property, 1970
+  title_en: UNESCO, Convention on the Means of Prohibiting the Illicit Import, Export and Transfer of Ownership
+    of Cultural Property, 1970
+- title_zh: UNIDROIT Convention on Stolen or Illegally Exported Cultural Objects, 1995
+  title_en: UNIDROIT Convention on Stolen or Illegally Exported Cultural Objects, 1995
+- title_zh: Bénédicte Savoy 等关于殖民时期文物入藏欧洲的研究
+  title_en: Studies on colonial-era collections in Europe, e.g. Bénédicte Savoy & Felwine Sarr, Rapport sur la restitution
+    du patrimoine culturel africain, 2018
+en_source: editorial_round54_2027-01-02
 ---
 
 ## 中文
 
-殖民掠夺与文物回归是绘画史上一场持续于19—21 世纪的争议，焦点是：原产地、博物馆普世性与国际法之间的持续争端。争议之所以重要，不是因为双方谁“对”，而是因为它暴露了艺术价值、所有权、历史证据与公共记忆之间的张力。
+许多今天挂在欧美博物馆里的名作，是在战争、殖民与不对等的交易中离开原乡的。最著名的例子是帕特农神庙的大理石雕：1801 至 1812 年，英国驻奥斯曼帝国大使埃尔金伯爵把它们从雅典运走，1816 年由大英博物馆购入。1860 年，英法联军劫掠并焚毁圆明园；1897 年，英国军队远征西非贝宁王国，掠走数千件青铜浮雕与象牙雕；1907 年，斯坦因从敦煌藏经洞带走大批经卷与绢画。
 
-争议的第一方通常强调作品的原初意图、审美完整或传统规范：他们可能主张恢复被遮蔽的画面、维护经典归属、反对市场与政治干预。另一方则强调历史层次、证据链、制度性不公或观众的重新解释权。双方都能举出文献、作品与口述材料，争论因此很少能被单一证据终结。
+离开的方式决定了它们能不能回来。19 世纪时几乎没有国际法可以援引；直到 1970 年，联合国教科文组织通过《关于禁止和防止非法进出口文化财产和非法转让其所有权的方法的公约》，才有了一项对缔约国生效的追索依据；1995 年的《国际统一私法协会公约》进一步规定，被盗或被非法出口的文物应当归还。但这两份公约都只管生效之后的流动，对 1970 年以前的事，大多是道德与政治问题。
 
-事实与证据现状需要分开陈述。可验证的部分包括作品的材料、年代、修复记录、展览与市场档案；仍有争议的部分包括作者意图、审美判断、口述历史与法律归属。原产地、博物馆普世性与国际法之间的持续争端，意味着任何一方都不能只凭直觉下结论，必须说明证据来源、适用范围与不确定性。
+变化在最近十几年加速。2021 年，法国把 26 件达荷美王国文物归还贝宁，并把一件军刀归还塞内加尔；德国在 2022 年与尼日利亚签署协议，将把一千多件贝宁青铜器的所有权移交；荷兰也向印度尼西亚与斯里兰卡归还数百件藏品。大英博物馆则提出以“长期借展”方式处理帕特农大理石，但希腊方面坚持所有权的完整归还；英国 1963 年《大英博物馆法》限制了馆藏处置，成为法律障碍。
 
-它为什么改变绘画史？第一，它迫使研究者反思“原作”“真迹”“原貌”等概念，把修复、鉴定、收藏与展览纳入绘画史。第二，它揭示艺术制度中的权力：学院、博物馆、拍卖行、国家与媒体如何决定谁能被看见。第三，它让公众参与艺术讨论，使绘画不再只是专家内部的审美问题。
+中国追索的路径有诉讼、外交谈判、商业回购与捐赠。2009 年佳士得拍卖圆明园鼠首与兔首，中国收藏家蔡铭超在拍下后拒绝付款，成为一场轰动的事件；何鸿燊则分别购得并捐赠了猪首与马首。这些案例说明，回归的路往往是法律、资本与舆论的混合。
 
-在教学中，殖民掠夺与文物回归适合作为方法案例：让学生分别扮演不同立场，列出证据、反证与可核查的问题，而不是急于站队。围绕19—21 世纪的相关文献、修复报告、法律文本与评论，可以训练材料分析、来源批判和伦理判断。
+法律之外还有一批“软性”文件：1998 年的《华盛顿原则》处理纳粹掠夺的艺术品，2009 年的《特雷津宣言》把范围扩大到二战与殖民时期；国际博物馆协会的职业道德准则要求会员馆不收藏来源不清的文物。这些文件没有强制力，却成了谈判桌上的共同语言，也让“来源研究”（provenance research）成为各大博物馆的常规工作。
 
-这场争议没有简单终点。它留下的制度后果——更透明的档案、更谨慎的修复、更多元的艺术史叙事——仍在影响今天的博物馆与市场。理解殖民掠夺与文物回归，也就是理解绘画如何在社会冲突中被不断重新定义，以及为什么一件作品的意义从来不只在画布之内。
-
-争议的时间尺度很重要。殖民掠夺与文物回归可能在当时被视为技术问题，几十年后变成伦理问题，又在全球化时代被重述为身份与权利问题。不同阶段的参与者、证据与公众情绪都会改变争论的性质。梳理时间线，区分“当时争论什么”与“今天如何记忆”，能避免把后世立场投射到过去。
-
-争议还会改变制度和法律。修复规范、博物馆伦理、文物返还公约、拍卖披露规则与艺术家署名权，许多都来自具体争端的推动。殖民掠夺与文物回归的后果不只停留在舆论层面，它可能催生新的档案公开要求、独立审查委员会或跨国法律框架，从而重新分配专家、收藏者与公众之间的权力。
-
-在写作与教学中，讨论殖民掠夺与文物回归应避免把复杂证据压成道德寓言。更有价值的是列出可核查的事实、各方的价值前提与仍未解决的问题，并说明不同答案会带来什么后果。这样的处理既尊重历史的不确定性，也让读者理解绘画史为何总在争论中更新。
-
-归根结底，殖民掠夺与文物回归之所以反复被提起，是因为它触及艺术价值的根基：谁拥有作品，谁解释作品，谁承担修复与展示的后果。争议未必带来共识，但它让原本隐蔽的制度与假设显形，也为后来更透明的档案、更谨慎的伦理和更多元的艺术史写作提供了动力。
-
-最后，殖民掠夺与文物回归也提醒我们，公共讨论的质量取决于证据公开与程序公正。修复报告、检测数据、收藏来源与审查记录越透明，争论越可能从立场对峙转向问题解决。正因如此，许多博物馆与研究机构在争议之后建立了更严格的档案与伦理规范，让后来的判断有据可查。
-
-本页为绘画史分站出版级重编内容的一部分，配有互链、关键事实与参考书目，便于与年表、流派、作品和制度页交叉阅读。文中涉及年代、归属或争议处均以现存研究与馆藏记录为参照；读者若需进一步研究，可从文末来源与相关阅读追踪原始文献、馆藏目录与技术报告。
-
-本页在编写时兼顾了通史脉络与专题深度：先交代时间、地点与制度语境，再说明它如何影响画家的材料、题材与观看方式，随后联系当代研究与馆藏实践。读者可把它当作进一步探索的起点，结合图像、原始文献与博物馆档案形成自己的判断，而不必把任何概括当作终极结论。
-
-从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+争议的另一面是“普世博物馆”论：大英博物馆、卢浮宫等认为，藏品集中在世界性博物馆可以让更多人看到人类文明的“共同遗产”。来源国则强调这些文物与本地历史、宗教与身份的联系，认为“看得见”不能代替“属于谁”。两种逻辑的冲突，至今没有中间道路可走——这正是这一页值得细读的原因。
 
 ## English
 
-Colonial plunder and the return of cultural relics is a controversy in the history of painting that lasted from the 19th to the 21st century. The focus is: the ongoing dispute between the place of origin, the universality of museums and international law. The controversy matters not because either side is “right,” but because it exposes the tensions between artistic value, ownership, historical evidence, and public memory.
+Many famous works now hanging in European and American museums left their homes through war, colonization and unequal exchange. The most famous case is the Parthenon marbles: between 1801 and 1812 Lord Elgin, British ambassador to the Ottoman Empire, had them shipped from Athens, and in 1816 the British Museum bought them. In 1860 Anglo-French forces looted and burned the Yuanmingyuan; in 1897 a British expedition against the Kingdom of Benin carried off thousands of bronze plaques and ivories; in 1907 Aurel Stein took a great cache of manuscripts and silk paintings from the Library Cave at Dunhuang.
 
-The first party in the dispute usually emphasizes the original intention, aesthetic integrity or traditional norms of the work: they may advocate the restoration of obscured images, maintain classic belonging, and oppose market and political interference. The other side emphasizes historical layers, chains of evidence, institutional injustice, or the audience’s right to reinterpretation. Both sides can cite documents, writings, and oral accounts, so arguments are rarely settled by a single piece of evidence.
+How they left determines whether they can come back. In the 19th century there was almost no law to appeal to. Only with the 1970 UNESCO Convention on the means of prohibiting the illicit import, export and transfer of ownership of cultural property did states parties gain grounds for claims; the 1995 UNIDROIT Convention went further, requiring the return of stolen or illegally exported objects. But both govern movements after they entered into force; for what happened before 1970 the matter is largely moral and political.
 
-Facts and the current state of evidence need to be stated separately. The verifiable parts include the work’s materials, age, restoration records, exhibition and market archives; the still controversial parts include the author’s intention, aesthetic judgment, oral history and legal attribution. Ongoing disputes between origin, museum universality and international law mean that neither party can simply jump to intuitive conclusions and must explain the sources of evidence, scope of application and uncertainties.
+The last decade has quickened the pace. In 2021 France returned twenty-six objects to Benin and a sword to Senegal; in 2022 Germany agreed to transfer ownership of more than a thousand Benin bronzes to Nigeria; the Netherlands returned hundreds of objects to Indonesia and Sri Lanka. The British Museum proposes a 'long-term loan' of the Parthenon marbles, while Greece insists on full ownership; the British Museum Act of 1963 restricts deaccession and remains a legal obstacle.
 
-Why did it change the history of painting? First, it forces researchers to reflect on concepts such as “original work”, “authentic work” and “original appearance”, and incorporate restoration, identification, collection and exhibition into the history of painting. Second, it reveals the power within art institutions: how academies, museums, auction houses, the state and the media determine who can be seen. Third, it engages the public in discussions about art, making painting no longer just an aesthetic matter within experts.
+China's routes have combined litigation, negotiation, purchase and donation. When Christie's offered the rat and rabbit heads from Yuanmingyuan in 2009, the collector Cai Mingchao bid and then refused to pay, causing a sensation; Stanley Ho bought and donated the pig and horse heads. Such cases show that repatriation mixes law, money and public opinion.
 
-In teaching, colonial plunder and the return of cultural relics are suitable examples of methods: let students play different positions and list evidence, counter-evidence and verifiable questions, rather than rushing to take sides. Focusing on relevant documents, restoration reports, legal texts and commentaries from the 19th to the 21st centuries, you can train in material analysis, source criticism and ethical judgment.
+Beyond the treaties stands a body of soft law: the 1998 Washington Principles on Nazi-confiscated art, the 2009 Terezin Declaration extending to the Second World War and colonial contexts, and the ICOM code of ethics, which asks member museums not to acquire objects of unclear provenance. These texts bind no one, yet they supply the common language of negotiation and have made provenance research standard work in major museums.
 
-There is no simple end point to this controversy. The institutional consequences it left behind—more transparent archives, more careful restoration, more diverse art historical narratives—still influence museums and the market today. To understand colonial plunder and the return of cultural relics is to understand how painting is constantly redefined in social conflicts, and why the meaning of a work is never limited to the canvas.
-
-The time scale of the dispute is important. Colonial plunder and the return of cultural relics may have been viewed as technical issues at the time, became ethical issues decades later, and were recast as issues of identity and rights in the era of globalization. Participants, evidence and public sentiment at different stages can change the nature of the debate. Sorting out the timeline and distinguishing "what was debated at the time" and "how to remember it today" can avoid projecting the positions of later generations onto the past.
-
-Controversy also changes institutions and laws. Restoration codes, museum ethics, restitution conventions, auction disclosure rules and artist authorship rights are all driven by specific disputes. The consequences of colonial plunder and the return of cultural relics are not limited to public opinion; they may give rise to new archive disclosure requirements, independent review committees, or transnational legal frameworks, thereby redistributing power between experts, collectors, and the public.
-
-In writing and teaching, discussions of colonial plunder and the return of cultural artifacts should avoid reducing complex evidence into moral fables. Far more valuable would be to lay out the verifiable facts, each party’s value propositions and open questions, and explain the consequences of different answers. This kind of treatment not only respects the uncertainty of history, but also allows readers to understand why the history of painting is always updated amidst controversy.
-
-Ultimately, the reason why colonial plunder and the return of cultural relics are brought up again and again is because it goes to the very foundation of artistic value: who owns the work, who interprets the work, and who bears the consequences of restoration and display. Controversy may not bring about consensus, but it makes the originally hidden systems and assumptions visible, and also provides impetus for later more transparent archives, more cautious ethics, and more diverse art history writing.
-
-Finally, colonial plunder and the return of cultural relics also remind us that the quality of public discussion depends on the disclosure of evidence and procedural fairness. The more transparent restoration reports, inspection data, collection provenance and review records are, the more likely it is that arguments will move from confrontation to problem resolution. For this reason, many museums and research institutions have established stricter archival and ethical codes in the aftermath of controversies to make subsequent judgments well-documented.
-
-This page is part of the publication-grade re-edited content of the History of Painting site, with links, key facts and bibliographies for easy cross-reading with the chronology, genres, works and institutions pages. Any references to chronology, attribution or disputes in the article are based on existing research and collection records; if readers need further research, they can trace the original documents, collection catalogues, and technical reports from the sources and related readings at the end of the article.
-
-This page was written with both general historical context and topical depth in mind: it first explains the time, place, and institutional context, then explains how it affects the painter's materials, themes, and ways of viewing, and then connects it with contemporary research and collection practices. Readers can use it as a starting point for further exploration and form their own judgments based on images, original documents and museum archives, without taking any generalization as the final conclusion.
-
-In terms of research methods, this page puts image analysis, material history and institutional history in the same framework: first confirm the age, author or attribution of the work, substrate and pigments, then examine its original space, patron and audience, and finally compare how subsequent collections, restorations and exhibitions have changed its appearance. This kind of multi-layered reading can avoid reducing the history of painting to a linear list of masterpieces by famous artists, and also allows readers to see the different meanings given to works in different historical stages.
+On the other side stands the 'universal museum' argument: the British Museum and the Louvre hold that concentration in world museums lets more people see the 'common heritage of humanity'. Source countries stress the ties between objects and local history, religion and identity, and answer that being visible is no substitute for belonging. The two logics have found no middle road — which is why this page deserves a careful reading.
